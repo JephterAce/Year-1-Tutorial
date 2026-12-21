@@ -1,6 +1,6 @@
 # Learnwise release gate register
 
-**Status date:** 2026-11-02  
+**Status date:** 2026-12-21 (evidence update; gate table last reviewed 2026-11-02 except where marked)  
 **Branch:** `secondary-school-platform-foundation`  
 **Release posture:** NOT APPROVED FOR PRODUCTION OR PUBLIC STUDENT USE
 
@@ -20,6 +20,19 @@ The latest recorded GitHub Actions run on the branch head must be checked before
 
 These tests use disposable CI infrastructure and fake Paystack responses. They do not prove operation against a live provider account, a real storage service, a deployed environment or real student devices.
 
+## Evidence update 2026-12-21
+
+Recorded from read-only checks of the staging services on this date. These are observations, not approvals. Release posture is unchanged: NOT APPROVED FOR PRODUCTION OR PUBLIC STUDENT USE.
+
+- **Staging deployment:** the Render service `learnwise-staging-api` runs the branch code (auto-deploy off; every deploy is a manual staging deploy). Logs showed no errors or warnings between 2026-11-28 and 2026-12-21 apart from a harmless build-time user-ID notice.
+- **CI:** the owner reported green checks after the duplicate workflow file was removed and both workflows were pinned to `ubuntu-24.04` (the `ubuntu-latest` runner moved to Ubuntu 26.04, which broke the PostgreSQL 16 restore rehearsal and Playwright). The Actions page was not independently viewed for this update.
+- **Storage:** the private storage acceptance test passed for both the audio bucket and the R2 exports bucket on staging (2026-11-17), including denial of unsigned access.
+- **Payments:** staging data show one successful Paystack sandbox payment (2026-11-17) with one processed webhook and one entitlement granted, preceded by 15 failed attempts that were not investigated. One owner payment alert email was recorded as sent on 2026-11-19.
+- **Administrator controls:** suspend/reactivate student and withdraw/restore topic controls with reasons and audit events are deployed (`/admin/moderation`). They have unit tests with a stand-in database; they have not had database-backed UAT on staging.
+- **Backup/restore rehearsal (2026-12-21):** a branch copy of the staging database was created and matched the source on table count (43), migrations (21), subjects, topics, students, payments and audit events. This proves the copy mechanism, not a timed production restore, and it was done on the free Neon plan.
+- **Known risks recorded:** (1) the Neon Free plan history window is 6 hours, so an accidental change found later than that cannot be rewound; (2) the Render free web service sleeps after 15 minutes idle; (3) an R2 access key was pasted into an earlier chat and has not been replaced (owner decision 2026-12-21: defer; replace before any real student data); (4) student registration remains disabled by design.
+- **Unchanged blockers:** privacy/legal and safeguarding sign-off, NERDC access and licence, independent teacher verification, operational owner, and real-device/accessibility UAT.
+
 ## Release gates
 
 | Workstream | Repository preparation | External evidence required | Release status |
@@ -27,10 +40,10 @@ These tests use disposable CI infrastructure and fake Paystack responses. They d
 | PostgreSQL and CI | Migration runner, disposable PostgreSQL CI, schema and end-to-end tests | Owner-approved managed DB, access controls, backup/restore rehearsal, production migration plan | CI verified; production DB not connected |
 | Student/admin interfaces | Student catalogue, account/profile, lesson and assessment pages; admin prototype/auth foundations | Full browser/device acceptance, accessibility review, role-by-role admin tests, real DB-backed UAT | Partial; UAT outstanding |
 | Assessments | Server-authoritative timing, snapshots, grading, attempts, reports and database integration tests | Teacher assessment review, browser/mobile/network recovery tests, admin adjudication UAT | CI flow verified; operational acceptance outstanding |
-| Payments | Server-priced Paystack checkout and mocked webhook/verification/idempotency tests | Owner supplies Paystack test credentials through secret manager; real sandbox transaction, webhook delivery/retry, reconciliation and refund tests | Mocked CI only; sandbox account test outstanding |
-| Private audio | Short-lived signed access tokens, entitlement checks and private local-root path confinement | Approved private object-storage provider/bucket, credentials in secret manager, upload/stream/range tests and access-log review | Local private-storage foundation; provider adapter/UAT outstanding |
+| Payments | Server-priced Paystack checkout and mocked webhook/verification/idempotency tests | Owner supplies Paystack test credentials through secret manager; real sandbox transaction, webhook delivery/retry, reconciliation and refund tests | Sandbox purchase completed once on staging (2026-11-17); duplicate/delayed webhook, refund/reversal and reconciliation tests outstanding |
+| Private audio | Short-lived signed access tokens, entitlement checks and private local-root path confinement | Approved private object-storage provider/bucket, credentials in secret manager, upload/stream/range tests and access-log review | Staging storage acceptance passed (upload, retrieval, checksum, unsigned access denied, deletion) for audio and R2 exports; streaming/range tests and access-log review outstanding |
 | Privacy and safeguarding | Private-by-default profile, consent capture, access boundaries, audit and export serialization foundations | Nigerian counsel/privacy professional review, safeguarding lead approval, guardian/child consent and retention decisions, incident-response sign-off | Not approved |
-| Hosting and operations | Non-root container, health endpoint, deployment/operations documentation | Hosting account and credentials, real staging environment, TLS/DNS, secrets, monitoring/alerts, backup/restore proof and owner deployment approval | Prepared only; no staging deployed |
+| Hosting and operations | Non-root container, health endpoint, deployment/operations documentation | Hosting account and credentials, real staging environment, TLS/DNS, secrets, monitoring/alerts, backup/restore proof and owner deployment approval | Staging live on Render free plan with managed Neon database; backup rehearsal done 2026-12-21; monitoring/alerts, paid always-on plan, DNS/TLS decision and operational owner outstanding |
 | NERDC curriculum | Versioned source register, import template, provenance/rights metadata, evidence-gated publication workflow | Authorised NERDC materials/access and licence; independent teacher verification; cohort/term applicability evidence | No authorised curriculum corpus imported; not verified |
 
 ## Owner-provided prerequisites

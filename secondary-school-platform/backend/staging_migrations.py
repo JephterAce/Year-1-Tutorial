@@ -20,8 +20,32 @@ class MigrationChecksumError(RuntimeError):
     pass
 
 
+class MigrationDiscoveryError(RuntimeError):
+    """Safe, secret-free diagnostic for bundled migration files."""
+
+    def __init__(self, code):
+        super().__init__(code)
+        self.code = code
+
+
+def db_diagnostic(exc):
+    """Map a DB exception to a safe code; never leak message/DSN."""
+    sqlstate = getattr(exc, "sqlstate", None) or ""
+    if sqlstate == "42501":
+        return "db_permission_denied"
+    if sqlstate == "42P01":
+        return "db_table_missing"
+    if sqlstate.startswith("08"):
+        return "db_connection_failed"
+    if sqlstate:
+        return "db_error_" + sqlstate.lower()
+    return "db_error"
+
+
 def discover_migrations(directory=None):
     directory = Path(directory) if directory else MIGRATIONS_DIR
+    if not directory.is_dir():
+        raise MigrationDiscoveryError("migrations_dir_missing")
     found = []
     for path in sorted(directory.iterdir()):
         match = _NAME.match(path.name)
@@ -33,6 +57,8 @@ def discover_migrations(directory=None):
                 "sha256": hashlib.sha256(sql.encode()).hexdigest(),
                 "sql": sql,
             })
+    if not found:
+        raise MigrationDiscoveryError("migrations_empty")
     numbers = [m["number"] for m in found]
     if numbers != sorted(set(numbers)):
         raise MigrationChecksumError("Duplicate staging migration numbers")
@@ -47,8 +73,9 @@ def _ensure_tracking(conn):
     )
 
 
-def _recorded(conn):
-    _ensure_tracking(conn)
+def _recorded(conn, create=True):
+    if create:
+        _ensure_tracking(conn)
     rows = conn.execute(
         "SELECT version, sha256 FROM learnwise_schema_migrations"
     ).fetchall()
@@ -56,9 +83,15 @@ def _recorded(conn):
 
 
 def migration_status(conn):
-    recorded = _recorded(conn)
+    # Discover first so a missing bundle is reported even if DB is fine,
+    # and stay read-only: GET must not require CREATE privilege.
+    migrations = discover_migrations()
+    exists = conn.execute(
+        "SELECT to_regclass('learnwise_schema_migrations') AS reg"
+    ).fetchone()
+    recorded = _recorded(conn, create=False) if exists and exists["reg"] else {}
     items = []
-    for migration in discover_migrations():
+    for migration in migrations:
         prior = recorded.get(migration["version"])
         if prior is None:
             state = "pending"

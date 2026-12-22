@@ -5,7 +5,8 @@ from unittest.mock import patch
 
 import app as app_module
 from curriculum_import import validate_curriculum_row, AI_DRAFTED_LABEL, DRAFT_VERSION
-from staging_migrations import discover_migrations, apply_staging_migrations, MigrationChecksumError
+from staging_migrations import (discover_migrations, apply_staging_migrations,
+    MigrationChecksumError, MigrationDiscoveryError, db_diagnostic, migration_status)
 
 ROOT = Path(__file__).resolve().parent
 
@@ -88,6 +89,51 @@ class StagingMigrationTests(unittest.TestCase):
             self.assertEqual(client.get("/api/v1/admin/staging-migrations").status_code, 404)
             self.assertEqual(
                 client.post("/api/v1/admin/staging-migrations/apply", json={}).status_code, 404)
+
+
+class ContainerLayoutTests(unittest.TestCase):
+    def test_migrations_found_in_container_layout(self):
+        # Simulate image: /app/staging_migrations.py + /app/migrations/*.sql
+        import importlib.util, shutil, tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            app_dir = Path(tmp) / "app"; (app_dir / "migrations").mkdir(parents=True)
+            shutil.copy(ROOT / "staging_migrations.py", app_dir)
+            for sql in (ROOT / "migrations").glob("*.sql"):
+                shutil.copy(sql, app_dir / "migrations")
+            spec = importlib.util.spec_from_file_location(
+                "sm_container", app_dir / "staging_migrations.py")
+            mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+            versions = [m["version"] for m in mod.discover_migrations()]
+            self.assertTrue(any(v.startswith("022_") for v in versions))
+            self.assertTrue(any(v.startswith("023_") for v in versions))
+            self.assertTrue(any(v.startswith("024_") for v in versions))
+
+    def test_missing_dir_diagnostic(self):
+        with self.assertRaises(MigrationDiscoveryError) as ctx:
+            discover_migrations("/nonexistent/migrations")
+        self.assertEqual(ctx.exception.code, "migrations_dir_missing")
+
+    def test_db_diagnostic_codes_no_secrets(self):
+        class E(Exception):
+            sqlstate = "42501"
+        self.assertEqual(db_diagnostic(E("secret dsn")), "db_permission_denied")
+        self.assertEqual(db_diagnostic(Exception("x")), "db_error")
+
+    def test_status_read_only_when_tracking_absent(self):
+        class Conn:
+            def execute(self, sql, params=None):
+                assert "CREATE" not in sql.upper()
+                class R:
+                    def fetchone(self): return {"reg": None}
+                return R()
+        status = migration_status(Conn())
+        self.assertEqual(status["pending_count"], len(status["migrations"]))
+        self.assertGreaterEqual(status["pending_count"], 3)
+
+    def test_dockerfile_bundles_and_asserts_migrations(self):
+        dockerfile = (ROOT / "Dockerfile").read_text()
+        self.assertIn("COPY backend/migrations/ ./migrations/", dockerfile)
+        self.assertIn("discover_migrations", dockerfile)
 
 
 if __name__ == "__main__":

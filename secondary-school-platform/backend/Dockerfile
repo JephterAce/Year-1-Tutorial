@@ -4,6 +4,11 @@ WORKDIR /app
 COPY backend/requirements.txt ./requirements.txt
 RUN pip install --no-cache-dir -r requirements.txt
 COPY backend/ ./
+COPY backend/migrations/ ./migrations/
+RUN test -f migrations/022_synthetic_qa_source_kind.sql \
+ && test -f migrations/023_guardian_consent.sql \
+ && test -f migrations/024_ai_drafted_unofficial.sql \
+ && python -c "from staging_migrations import discover_migrations; assert len(discover_migrations()) >= 3"
 COPY frontend/ ./frontend/
 COPY admin/ ./admin/
 RUN useradd --system --uid 10001 learnwise && chown -R learnwise:learnwise /app

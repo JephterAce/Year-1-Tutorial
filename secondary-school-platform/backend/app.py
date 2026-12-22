@@ -1088,13 +1088,18 @@ def staging_migrations_status():
     except PermissionError:
         return jsonify({"error": "forbidden"}), 403
     from database import connection
-    from staging_migrations import migration_status
+    from staging_migrations import migration_status, MigrationDiscoveryError, db_diagnostic
     try:
         with connection() as conn:
             return jsonify(migration_status(conn)), 200
-    except Exception:
+    except MigrationDiscoveryError as exc:
+        app.logger.exception("Staging migrations bundle missing")
+        return jsonify({"error": "staging_migrations_unavailable",
+                        "diagnostic": exc.code}), 503
+    except Exception as exc:
         app.logger.exception("Staging migration status failed")
-        return jsonify({"error": "staging_migrations_unavailable"}), 503
+        return jsonify({"error": "staging_migrations_unavailable",
+                        "diagnostic": db_diagnostic(exc)}), 503
 
 
 @app.post("/api/v1/admin/staging-migrations/apply")
@@ -1113,16 +1118,22 @@ def apply_staging_migrations_route():
     except PermissionError:
         return jsonify({"error": "forbidden"}), 403
     from database import connection
-    from staging_migrations import apply_staging_migrations, MigrationChecksumError
+    from staging_migrations import (apply_staging_migrations, MigrationChecksumError,
+                                    MigrationDiscoveryError, db_diagnostic)
     try:
         with connection() as conn:
             result = apply_staging_migrations(conn, session["admin_id"])
         return jsonify(result), 200
     except MigrationChecksumError:
         return jsonify({"error": "migration_checksum_mismatch"}), 409
-    except Exception:
+    except MigrationDiscoveryError as exc:
+        app.logger.exception("Staging migrations bundle missing")
+        return jsonify({"error": "staging_migrations_unavailable",
+                        "diagnostic": exc.code}), 503
+    except Exception as exc:
         app.logger.exception("Staging migration apply failed")
-        return jsonify({"error": "staging_migrations_unavailable"}), 503
+        return jsonify({"error": "staging_migrations_unavailable",
+                        "diagnostic": db_diagnostic(exc)}), 503
 
 @app.post("/api/v1/admin/diagnostics/smtp")
 def admin_smtp_diagnostic():

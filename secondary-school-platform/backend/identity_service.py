@@ -295,6 +295,16 @@ def provision_synthetic_qa_student():
     }
 
 
+def current_synthetic_qa_student():
+    """Return the single pending/active synthetic QA identity, if any."""
+    with connection() as conn:
+        row = conn.execute(
+            """SELECT id,account_status,synthetic_qa_expires_at FROM students
+               WHERE is_synthetic_qa=true AND account_status IN ('pending','active')
+               ORDER BY created_at DESC LIMIT 1"""
+        ).fetchone()
+    return dict(row) if row else None
+
 def revoke_synthetic_qa_student(student_id):
     """Revoke an explicitly marked QA identity and all its sessions/tokens."""
     with connection() as conn:

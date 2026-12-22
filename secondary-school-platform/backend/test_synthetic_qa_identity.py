@@ -114,6 +114,42 @@ class SyntheticQAIdentityRouteTests(unittest.TestCase):
             response = self.client.post("/api/v1/auth/register", json={})
         self.assertEqual(response.status_code, 503)
 
+    def test_current_qa_identity_is_not_found_outside_staging_gate(self):
+        with patch.dict(os.environ, {"APP_ENV": "production", "STAGING_QA_IDENTITY_ENABLED": "true"}):
+            response = self.client.get("/api/v1/admin/qa-identities/current")
+        self.assertEqual(response.status_code, 404)
+
+    def test_current_qa_identity_requires_admin_session(self):
+        with patch.dict(os.environ, self.staging_flags), patch("app._current_admin", return_value=None):
+            response = self.client.get("/api/v1/admin/qa-identities/current")
+        self.assertEqual(response.status_code, 401)
+
+    def test_current_qa_identity_returns_pending_identity_for_revoke(self):
+        current = {
+            "id": "synthetic-id",
+            "account_status": "pending",
+            "synthetic_qa_expires_at": datetime(2026, 11, 9, tzinfo=timezone.utc),
+        }
+        with patch.dict(os.environ, self.staging_flags), \
+             patch("app._current_admin", return_value=self.owner_session()), \
+             patch("identity_service.current_synthetic_qa_student", return_value=current):
+            response = self.client.get("/api/v1/admin/qa-identities/current")
+        self.assertEqual(response.status_code, 200)
+        body = response.get_json()
+        self.assertTrue(body["synthetic_qa"])
+        self.assertEqual(body["student_id"], "synthetic-id")
+        self.assertEqual(body["account_status"], "pending")
+        self.assertNotIn("email", body)
+
+    def test_current_qa_identity_reports_none_when_absent(self):
+        with patch.dict(os.environ, self.staging_flags), \
+             patch("app._current_admin", return_value=self.owner_session()), \
+             patch("identity_service.current_synthetic_qa_student", return_value=None):
+            response = self.client.get("/api/v1/admin/qa-identities/current")
+        self.assertEqual(response.status_code, 200)
+        self.assertFalse(response.get_json()["synthetic_qa"])
+        self.assertIsNone(response.get_json()["student_id"])
+
 
 if __name__ == "__main__":
     unittest.main()

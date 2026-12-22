@@ -704,6 +704,34 @@ def _qa_identity_gate():
     )
 
 
+@app.get("/api/v1/admin/qa-identities/current")
+def current_staging_qa_identity():
+    if not _qa_identity_gate():
+        return jsonify({"error": "not_found"}), 404
+    session = _current_admin()
+    if not session:
+        return jsonify({"error": "unauthenticated"}), 401
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    from identity_service import current_synthetic_qa_student
+    try:
+        student = current_synthetic_qa_student()
+    except Exception:
+        app.logger.exception("Synthetic QA lookup failed")
+        return jsonify({"error": "qa_identity_unavailable"}), 503
+    if not student:
+        return jsonify({"synthetic_qa": False, "student_id": None})
+    expires = student.get("synthetic_qa_expires_at")
+    return jsonify({
+        "synthetic_qa": True,
+        "student_id": str(student["id"]),
+        "account_status": student.get("account_status"),
+        "expires_at": expires.isoformat() if expires else None,
+    })
+
 @app.post("/api/v1/admin/qa-identities")
 def provision_staging_qa_identity():
     if not _qa_identity_gate():

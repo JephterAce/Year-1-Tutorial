@@ -1074,6 +1074,56 @@ def expire_pending_guardian_accounts():
         return jsonify({"error": "guardian_cleanup_unavailable"}), 503
 
 
+
+@app.get("/api/v1/admin/staging-migrations")
+def staging_migrations_status():
+    if os.environ.get("APP_ENV", "").strip().lower() != "staging":
+        return jsonify({"error": "not_found"}), 404
+    session = _current_admin()
+    if not session:
+        return jsonify({"error": "unauthenticated"}), 401
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    from database import connection
+    from staging_migrations import migration_status
+    try:
+        with connection() as conn:
+            return jsonify(migration_status(conn)), 200
+    except Exception:
+        app.logger.exception("Staging migration status failed")
+        return jsonify({"error": "staging_migrations_unavailable"}), 503
+
+
+@app.post("/api/v1/admin/staging-migrations/apply")
+def apply_staging_migrations_route():
+    if os.environ.get("APP_ENV", "").strip().lower() != "staging":
+        return jsonify({"error": "not_found"}), 404
+    payload = request.get_json(silent=True)
+    if request.data and payload != {}:
+        return jsonify({"error": "request_body_not_allowed"}), 400
+    session = _current_admin(require_csrf=True)
+    if not session:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    from database import connection
+    from staging_migrations import apply_staging_migrations, MigrationChecksumError
+    try:
+        with connection() as conn:
+            result = apply_staging_migrations(conn, session["admin_id"])
+        return jsonify(result), 200
+    except MigrationChecksumError:
+        return jsonify({"error": "migration_checksum_mismatch"}), 409
+    except Exception:
+        app.logger.exception("Staging migration apply failed")
+        return jsonify({"error": "staging_migrations_unavailable"}), 503
+
 @app.post("/api/v1/admin/diagnostics/smtp")
 def admin_smtp_diagnostic():
     # This endpoint is deliberately opt-in and staging-only. It sends only to

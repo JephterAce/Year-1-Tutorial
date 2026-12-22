@@ -609,14 +609,18 @@ def create_curriculum_source_record():
         return jsonify({"error":"source_title_and_section_required"}),400
     if parsed.scheme!="https" or not parsed.hostname or parsed.username or parsed.password:
         return jsonify({"error":"https_source_url_required"}),400
-    if source_kind not in {"official_nerdc","school_scheme","teacher_reference","synthetic_qa","other"}:
+    if source_kind not in {"official_nerdc","school_scheme","teacher_reference","synthetic_qa","ai_drafted_unofficial","other"}:
         return jsonify({"error":"invalid_source_kind"}),400
     if licence_status not in {"metadata_only","permission_requested","permission_granted","restricted","unknown"}:
         return jsonify({"error":"invalid_licence_status"}),400
     try:
         with connection() as conn:
             subject=conn.execute("SELECT id FROM subjects WHERE slug=%s AND is_active=true",(subject_slug,)).fetchone()
-            version=conn.execute("SELECT id FROM curriculum_versions WHERE version_code='nerdc_ssec_2025' AND status='active'").fetchone()
+            if source_kind=="ai_drafted_unofficial":
+                licence_status="metadata_only"
+                version=conn.execute("SELECT id FROM curriculum_versions WHERE version_code='ai_drafted_unofficial_draft'").fetchone()
+            else:
+                version=conn.execute("SELECT id FROM curriculum_versions WHERE version_code='nerdc_ssec_2025' AND status='active'").fetchone()
             if not subject or not version:
                 return jsonify({"error":"subject_or_curriculum_version_unavailable"}),404
             row=conn.execute(
@@ -627,11 +631,15 @@ def create_curriculum_source_record():
                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,'source_captured',%s,%s,%s)
                    RETURNING id,created_at""",
                 (subject["id"],class_level,title,url,data.get("source_version"),
-                 data.get("source_date") or None,section,(data.get("notes") or "")[:2000],
+                 data.get("source_date") or None,section,(("AI-drafted, unofficial, not NERDC-authorised. "+(data.get("notes") or ""))[:2000]
+                  if source_kind=="ai_drafted_unofficial" else (data.get("notes") or "")[:2000]),
                  version["id"],source_kind,licence_status),
             ).fetchone()
             _audit(conn,session,"admin.curriculum_source.captured","curriculum_source_record",1)
-        return jsonify({"source_id":str(row["id"]),"verification_status":"source_captured",
+        return jsonify({"source_id":str(row["id"]),"source_kind":source_kind,
+                        "label":("AI-drafted, unofficial, not NERDC-authorised"
+                                 if source_kind=="ai_drafted_unofficial" else None),
+                        "verification_status":"source_captured",
                         "created_at":row["created_at"].isoformat()}),201
     except Exception:
         return jsonify({"error":"curriculum_source_save_failed"}),503
@@ -673,7 +681,7 @@ def create_curriculum_topic_draft():
     try:
         with connection() as conn:
             source=conn.execute(
-                """SELECT c.id,c.subject_id,c.class_level,c.source_url,c.source_version,
+                """SELECT c.id,c.subject_id,c.class_level,c.source_url,c.source_version,c.source_kind,
                           c.source_section,c.curriculum_version_id,s.slug AS subject_slug
                    FROM curriculum_source_records c JOIN subjects s ON s.id=c.subject_id
                    WHERE c.id=%s AND c.class_level=%s AND s.slug=%s
@@ -696,7 +704,9 @@ def create_curriculum_topic_draft():
                  source["curriculum_version_id"],source_id,(data.get("curriculum_theme") or "")[:180],
                  (data.get("curriculum_subtopic") or "")[:180],source["source_url"],
                  source["source_version"],source["source_section"],
-                 (data.get("curriculum_evidence_note") or "")[:2000]),
+                 (("AI-drafted, unofficial, not NERDC-authorised. "+(data.get("curriculum_evidence_note") or ""))[:2000]
+                  if source["source_kind"]=="ai_drafted_unofficial"
+                  else (data.get("curriculum_evidence_note") or "")[:2000])),
             ).fetchone()
             _audit(conn,session,"admin.curriculum_topic.created","topic",1)
         return jsonify({"topic_id":str(row["id"]),"status":"draft",
@@ -731,6 +741,11 @@ def review_curriculum_source_record(source_id):
         return jsonify({"error":"review_status_and_reviewer_required"}),400
     try:
         with connection() as conn:
+            if status=="approved":
+                kind=conn.execute("SELECT source_kind FROM curriculum_source_records WHERE id=%s",(source_id,)).fetchone()
+                if kind and kind["source_kind"]=="ai_drafted_unofficial":
+                    return jsonify({"error":"ai_drafted_unofficial_cannot_be_approved",
+                                    "label":"AI-drafted, unofficial, not NERDC-authorised"}),409
             row=conn.execute(
                 """UPDATE curriculum_source_records SET verification_status=%s,
                      reviewed_by=%s,reviewed_at=now()
@@ -794,6 +809,9 @@ def publish_curriculum_topic(topic_id):
                 (topic_id,),
             ).fetchone()
             if not row: return jsonify({"error":"draft_topic_with_source_required"}),409
+            if row["source_kind"]=="ai_drafted_unofficial" or row["version_code"]=="ai_drafted_unofficial_draft":
+                return jsonify({"error":"ai_drafted_unofficial_publish_blocked",
+                                "label":"AI-drafted, unofficial, not NERDC-authorised"}),409
             if not row["has_approved_content"]:
                 return jsonify({"error":"teacher_approved_lesson_content_required"}),409
             if row["verification_status"]!="approved" or row["version_code"]!="nerdc_ssec_2025" or row["version_status"]!="active":

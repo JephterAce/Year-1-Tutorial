@@ -85,11 +85,19 @@ def create_topic_checkout(student_id, topic_id, opener=urlopen):
         if not student:
             raise PaymentOrderError("account_not_ready", "Verify your account before purchasing.", 403)
         topic = conn.execute(
-            """SELECT id,title,price_kobo,currency FROM topics
-               WHERE id=%s AND status='published' FOR SHARE""", (topic_id,)
+            """SELECT t.id,t.title,t.price_kobo,t.currency,c.source_kind,v.version_code
+               FROM topics t
+               LEFT JOIN curriculum_source_records c ON c.id=t.curriculum_source_record_id
+               LEFT JOIN curriculum_versions v ON v.id=t.curriculum_version_id
+               WHERE t.id=%s AND t.status='published'
+                 AND t.curriculum_status='published' FOR SHARE OF t""", (topic_id,)
         ).fetchone()
         if not topic:
             raise PaymentOrderError("topic_unavailable", "This lesson is not available for purchase.", 404)
+        if topic["source_kind"] == "ai_drafted_unofficial" or topic["version_code"] == "ai_drafted_unofficial_draft":
+            raise PaymentOrderError(
+                "ai_drafted_unofficial_not_for_sale",
+                "AI-drafted, unofficial, not NERDC-authorised content is draft-only and not for sale.", 403)
         amount = topic["price_kobo"]
         if isinstance(amount, bool) or not isinstance(amount, int) or amount < 100000 or topic["currency"] != "NGN":
             raise PaymentOrderError("invalid_price", "This lesson has invalid payment settings.", 503)

@@ -7,6 +7,8 @@ from dataclasses import dataclass
 from urllib.parse import urlparse
 
 TARGET_VERSION = "nerdc_ssec_2025"
+DRAFT_VERSION = "ai_drafted_unofficial_draft"
+AI_DRAFTED_LABEL = "AI-drafted, unofficial, not NERDC-authorised"
 CLASSES = {"SS1", "SS2", "SS3"}
 SUBJECTS = {
     "english-language", "general-mathematics", "further-mathematics",
@@ -21,7 +23,7 @@ TERM_STATES = {
     "school_scheme_required", "not_assigned",
 }
 APPROVABLE_SOURCE_KINDS = {"official_nerdc", "school_scheme", "teacher_reference"}
-RECOGNISED_SOURCE_KINDS = APPROVABLE_SOURCE_KINDS | {"synthetic_qa"}  # staging QA only, never official
+RECOGNISED_SOURCE_KINDS = APPROVABLE_SOURCE_KINDS | {"synthetic_qa", "ai_drafted_unofficial"}
 
 
 @dataclass(frozen=True)
@@ -53,7 +55,18 @@ def validate_curriculum_row(row, *, for_publication=False):
         errors.append("class_level must be SS1, SS2 or SS3")
     if row.get("subject_slug") and row["subject_slug"] not in SUBJECTS:
         errors.append("subject_slug is outside the approved six-subject product scope")
-    if row.get("curriculum_version") and row["curriculum_version"] != TARGET_VERSION:
+    if row.get("source_kind") == "ai_drafted_unofficial":
+        if row.get("curriculum_version") != DRAFT_VERSION:
+            errors.append("ai_drafted_unofficial rows must use the draft curriculum version")
+        if row.get("review_status") in {"approved", "published"}:
+            errors.append("ai_drafted_unofficial rows are draft-only and cannot be approved")
+        if row.get("term_mapping_status") in {"official_term_allocation", "school_scheme_verified"}:
+            errors.append("ai_drafted_unofficial rows cannot claim verified term mapping")
+        label_text = " ".join(str(row.get(k, "")) for k in
+                              ("source_title", "notes", "curriculum_evidence_note"))
+        if AI_DRAFTED_LABEL not in label_text:
+            errors.append(f"ai_drafted_unofficial rows must be labelled '{AI_DRAFTED_LABEL}'")
+    elif row.get("curriculum_version") and row["curriculum_version"] != TARGET_VERSION:
         errors.append("Only the target revised 2025 NERDC SSEC version is accepted")
     if row.get("source_url") and not _http_url(row["source_url"]):
         errors.append("source_url must be an HTTPS source")
@@ -80,6 +93,8 @@ def validate_curriculum_row(row, *, for_publication=False):
     if for_publication:
         if row.get("source_kind") == "synthetic_qa":
             errors.append("synthetic_qa sources must not be published as curriculum content")
+        if row.get("source_kind") == "ai_drafted_unofficial":
+            errors.append("ai_drafted_unofficial sources must not be published or sold")
         if row.get("review_status") != "approved":
             errors.append("publication requires approved review status")
         if not str(row.get("reviewed_by", "")).strip():

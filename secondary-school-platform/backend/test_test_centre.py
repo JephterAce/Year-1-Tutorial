@@ -126,7 +126,7 @@ class ExamSectionsTest(unittest.TestCase):
         c = tc.catalogue()["exams"]
         for code in ("NECO","NABTEB","GCE","POSTUTME","IJMB","JUPEB"):
             self.assertEqual(c[code]["category"], "national")
-            self.assertEqual(c[code]["price_kobo"], 200000)
+            self.assertEqual(c[code]["price_kobo"], 500000)
             self.assertGreater(sum(s["practice_questions"] for s in c[code]["subjects"]), 0)
         for code in ("IGCSE","SAT","IELTS","TOEFL"):
             self.assertEqual(c[code]["category"], "international")
@@ -134,10 +134,11 @@ class ExamSectionsTest(unittest.TestCase):
             self.assertGreater(sum(s["practice_questions"] for s in c[code]["subjects"]), 0)
         r = tc.start_attempt("s1","exam",exam="NECO",subject_slug="biology",question_count=5,agreed=True)
         self.assertEqual(r["total"], 5)
-    def test_all_access_national_only(self):
+    def test_all_access_exams_separate(self):
         import advanced as a
         a._mem["bundle"].clear()
         a.grant_bundle("sx","test","r1",service_code="all_access")
-        self.assertTrue(a.has_service("sx","neco_test"))
+        self.assertFalse(a.has_service("sx","neco_test"))
+        self.assertTrue(a.has_service("sx","exam_plan"))
         self.assertFalse(a.has_service("sx","sat_test"))
         self.assertEqual(a.price_for("NG","ielts_test")["amount"], 5000)

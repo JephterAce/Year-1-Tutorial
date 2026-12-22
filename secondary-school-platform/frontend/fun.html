@@ -92,8 +92,8 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 </section>
 
 <section class="card bundle"><h2>🎟️ Plans &amp; pricing</h2>
-<p>Each service is <strong>₦2,000/week</strong> in Nigeria: <strong>Study Partners</strong>, <strong>Exam Plan</strong>, <strong>JAMB TEST</strong> and <strong>WAEC TEST</strong>.
-Or get <strong>All-Access</strong> — all four services for <strong>₦4,000/week</strong> (the price of two).
+<p><strong>ALL examination practices are ₦5,000/week each</strong> in Nigeria (JAMB, WAEC, NECO, NABTEB, GCE, Post-UTME, IJMB, JUPEB, BECE, IGCSE, SAT, IELTS, TOEFL), with Basic/Advanced/Pro 30-minute deep study.
+Study Partners and Exam Plan are ₦2,000/week each, or <strong>All-Access</strong> (both) for <strong>₦4,000/week</strong>.
 Course modules and module after-tests stay <span class="free" style="background:#137a4a;color:#fff;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:900">FREE</span> — no pass needed.</p>
 <div class="countryrow"><div><label for="country">Your country (prices in your local currency)</label>
 <select id="country">
@@ -693,20 +693,20 @@ const COUNTRIES={
 const SERVICES=[
  {code:"study_partners",icon:"🤝",name:"Study Partners",desc:"Find partners studying your subjects and cheer each other on."},
  {code:"exam_plan",icon:"🗓️",name:"Exam Plan",desc:"Exam countdown, predicted score and a simple daily study plan."},
- {code:"jamb_test",icon:"📝",name:"JAMB TEST",desc:"Timed JAMB-style practice tests in the Test Centre."},
- {code:"waec_test",icon:"📘",name:"WAEC TEST",desc:"Timed WAEC-style practice tests."},
- {code:"neco_test",icon:"📗",name:"NECO SSCE TEST",desc:"Separate NECO section, ₦2,000/week."},
- {code:"nabteb_test",icon:"🛠️",name:"NABTEB TEST",desc:"Separate NABTEB section, ₦2,000/week."},
- {code:"gce_test",icon:"🎓",name:"GCE TEST",desc:"WAEC/NECO private GCE, ₦2,000/week."},
- {code:"postutme_test",icon:"🏛️",name:"Post-UTME TEST",desc:"University screening practice, ₦2,000/week."},
- {code:"ijmb_test",icon:"📚",name:"IJMB TEST",desc:"IJMB A-level practice, ₦2,000/week."},
- {code:"jupeb_test",icon:"📖",name:"JUPEB TEST",desc:"JUPEB foundation practice, ₦2,000/week."},
- {code:"bece_test",icon:"🧒",name:"BECE TEST",desc:"JSS BECE practice, ₦2,000/week."},
+ {code:"jamb_test",icon:"📝",name:"JAMB TEST",desc:"Timed JAMB practice + 30-min deep study, ₦5,000/week."},
+ {code:"waec_test",icon:"📘",name:"WAEC TEST",desc:"Timed WAEC practice + 30-min deep study, ₦5,000/week."},
+ {code:"neco_test",icon:"📗",name:"NECO SSCE TEST",desc:"Separate NECO section, ₦5,000/week."},
+ {code:"nabteb_test",icon:"🛠️",name:"NABTEB TEST",desc:"Separate NABTEB section, ₦5,000/week."},
+ {code:"gce_test",icon:"🎓",name:"GCE TEST",desc:"WAEC/NECO private GCE, ₦5,000/week."},
+ {code:"postutme_test",icon:"🏛️",name:"Post-UTME TEST",desc:"University screening practice, ₦5,000/week."},
+ {code:"ijmb_test",icon:"📚",name:"IJMB TEST",desc:"IJMB A-level practice, ₦5,000/week."},
+ {code:"jupeb_test",icon:"📖",name:"JUPEB TEST",desc:"JUPEB foundation practice, ₦5,000/week."},
+ {code:"bece_test",icon:"🧒",name:"BECE TEST",desc:"JSS BECE practice, ₦5,000/week."},
  {code:"igcse_test",icon:"🌍",name:"Cambridge IGCSE TEST",desc:"International, ₦5,000/week."},
  {code:"sat_test",icon:"🇺🇸",name:"SAT TEST",desc:"International, ₦5,000/week."},
  {code:"ielts_test",icon:"🗣️",name:"IELTS TEST",desc:"International, ₦5,000/week."},
  {code:"toefl_test",icon:"🎧",name:"TOEFL TEST",desc:"International, ₦5,000/week."},
- {code:"all_access",icon:"🎟️",name:"All-Access",desc:"All national services together for ₦4,000/week. International exams are separate.",best:true}
+ {code:"all_access",icon:"🎟️",name:"All-Access",desc:"Study Partners + Exam Plan for ₦4,000/week. Examination practices are ₦5,000/week each.",best:true}
 ];
 let bundleStatus=null;
 function selectedCountry(){
@@ -730,7 +730,7 @@ function serviceState(code){
  const entry=serviceEntry(code);
  const allEntry=code==="all_access"?entry:serviceEntry("all_access");
  const legacyActive=!!(bundleStatus&&bundleStatus.active);
- const allActive=!!(allEntry&&allEntry.active)||legacyActive;
+ const allActive=(!code.endsWith("_test"))&&((!!(allEntry&&allEntry.active))||legacyActive);
  const ownActive=!!(entry&&entry.active)||(code==="all_access"&&legacyActive);
  const creditsRaw=(entry&&pick(entry,["free_week_credits","credits"]))??
   (bundleStatus&&pick(bundleStatus,["free_week_credits","credits"]));
@@ -756,7 +756,7 @@ function renderPlans(){
   card.append(el("h3",svc.icon+" "+svc.name+(svc.best?" ⭐ Best value":"")));
   card.append(el("p",svc.desc));
   const priceEl=el("p");
-  priceEl.append(el("span",priceText(svc.best?2:1),"price"),document.createTextNode(" / week"));
+  priceEl.append(el("span",priceText(svc.best?2:(svc.code.endsWith("_test")?2.5:1)),"price"),document.createTextNode(" / week"));
   card.append(priceEl);
   if(state.active){
    card.append(el("p","✅ Active"+(state.viaAllAccess?" via All-Access":"")+
@@ -766,7 +766,7 @@ function renderPlans(){
   }
   if(state.known)card.append(el("p","🎁 Free-week credits: "+state.credits,"muted"));
   const buy=el("button",(state.active?"Buy another week — ":"Buy ")+
-   (state.active?"":svc.name+" — ")+priceText(svc.best?2:1)+"/week","btn");
+   (state.active?"":svc.name+" — ")+priceText(svc.best?2:(svc.code.endsWith("_test")?2.5:1))+"/week","btn");
   buy.onclick=()=>checkoutService(svc,buy);
   const redeem=el("button",state.known&&state.credits>0
    ?"Redeem a free week ("+state.credits+" left)"

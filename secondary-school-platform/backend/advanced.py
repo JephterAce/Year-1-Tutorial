@@ -72,23 +72,23 @@ SERVICES = {
         "product_code": "exam_plan_7day"},
     "jamb_test": {
         "service_code": "jamb_test", "label": "JAMB Test",
-        "price_kobo": SERVICE_PRICE_KOBO, "days": BUNDLE_DAYS,
+        "price_kobo": 500000, "category": "national", "days": BUNDLE_DAYS,
         "product_code": "jamb_test_7day"},
     "waec_test": {
         "service_code": "waec_test", "label": "WAEC Test",
-        "price_kobo": SERVICE_PRICE_KOBO, "days": BUNDLE_DAYS,
+        "price_kobo": 500000, "category": "national", "days": BUNDLE_DAYS,
         "product_code": "waec_test_7day"},
     **{code: {"service_code": code, "label": label, "price_kobo": price,
               "days": BUNDLE_DAYS, "product_code": code + "_7day",
               "category": cat}
        for code, label, price, cat in [
-           ("bece_test", "BECE Test", SERVICE_PRICE_KOBO, "national"),
-           ("neco_test", "NECO SSCE Test", SERVICE_PRICE_KOBO, "national"),
-           ("nabteb_test", "NABTEB Test", SERVICE_PRICE_KOBO, "national"),
-           ("gce_test", "GCE Test", SERVICE_PRICE_KOBO, "national"),
-           ("postutme_test", "Post-UTME Test", SERVICE_PRICE_KOBO, "national"),
-           ("ijmb_test", "IJMB Test", SERVICE_PRICE_KOBO, "national"),
-           ("jupeb_test", "JUPEB Test", SERVICE_PRICE_KOBO, "national"),
+           ("bece_test", "BECE Test", 500000, "national"),
+           ("neco_test", "NECO SSCE Test", 500000, "national"),
+           ("nabteb_test", "NABTEB Test", 500000, "national"),
+           ("gce_test", "GCE Test", 500000, "national"),
+           ("postutme_test", "Post-UTME Test", 500000, "national"),
+           ("ijmb_test", "IJMB Test", 500000, "national"),
+           ("jupeb_test", "JUPEB Test", 500000, "national"),
            ("igcse_test", "Cambridge IGCSE Test", 500000, "international"),
            ("sat_test", "SAT Test", 500000, "international"),
            ("ielts_test", "IELTS Test", 500000, "international"),
@@ -1219,7 +1219,7 @@ def price_for(country, service=ALL_ACCESS, service_code=None):
     floor_applied = per_service < floor
     if floor_applied:
         per_service = floor
-    multiplier = 2 if code == ALL_ACCESS else (2.5 if SERVICES[code].get("category")=="international" else 1)
+    multiplier = 2 if code == ALL_ACCESS else (2.5 if code.endswith("_test") else 1)
     # Round up to whole minor units so rounding never dips below floor.
     minor_units = math.ceil(per_service * Decimal(str(multiplier)) * 100)
     amount = Decimal(minor_units) / 100
@@ -1248,8 +1248,9 @@ def _covers(row, service_code):
     covers only itself (never all_access)."""
     if _row_service(row) == service_code:
         return True
-    return _row_service(row) == ALL_ACCESS and \
-        SERVICES.get(service_code, {}).get("category") != "international"
+    # All-Access covers Study Partners + Exam Plan; every examination
+    # practice is NGN5,000/week bought separately.
+    return _row_service(row) == ALL_ACCESS and not service_code.endswith("_test")
 
 
 def _bundle_rows(student_id):

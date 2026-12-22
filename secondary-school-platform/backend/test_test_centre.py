@@ -20,7 +20,7 @@ class TestCentreTests(unittest.TestCase):
 
     def test_catalogue_years_and_label(self):
         data = self.client.get("/api/v1/test-centre").get_json()
-        self.assertIn("not JAMB/WAEC/BECE past questions", data["label"])
+        self.assertIn("not past questions of any examination body", data["label"])
         self.assertEqual(data["exams"]["JAMB"]["years"][0], 1978)
         self.assertEqual(data["exams"]["JAMB"]["years"][-1], 2026)
         self.assertEqual(data["exams"]["WAEC"]["years"][0], 1952)
@@ -84,7 +84,7 @@ class TestCentreTests(unittest.TestCase):
     def test_question_counts_seeded(self):
         from test_centre import exam_questions, module_questions
         qs = exam_questions()
-        self.assertEqual(len(qs), 1500)
+        self.assertEqual(len(qs), 2480)
         self.assertEqual(sum(1 for q in qs if q["exam"]=="JAMB"),180)
         self.assertEqual(sum(1 for q in qs if q["exam"]=="WAEC"),810)
         self.assertEqual(sum(1 for q in qs if q["exam"]=="BECE"),510)
@@ -119,3 +119,25 @@ class TestCentreTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class ExamSectionsTest(unittest.TestCase):
+    def test_separate_exams_prices_questions(self):
+        import test_centre as tc
+        c = tc.catalogue()["exams"]
+        for code in ("NECO","NABTEB","GCE","POSTUTME","IJMB","JUPEB"):
+            self.assertEqual(c[code]["category"], "national")
+            self.assertEqual(c[code]["price_kobo"], 200000)
+            self.assertGreater(sum(s["practice_questions"] for s in c[code]["subjects"]), 0)
+        for code in ("IGCSE","SAT","IELTS","TOEFL"):
+            self.assertEqual(c[code]["category"], "international")
+            self.assertEqual(c[code]["price_kobo"], 500000)
+            self.assertGreater(sum(s["practice_questions"] for s in c[code]["subjects"]), 0)
+        r = tc.start_attempt("s1","exam",exam="NECO",subject_slug="biology",question_count=5,agreed=True)
+        self.assertEqual(r["total"], 5)
+    def test_all_access_national_only(self):
+        import advanced as a
+        a._mem["bundle"].clear()
+        a.grant_bundle("sx","test","r1",service_code="all_access")
+        self.assertTrue(a.has_service("sx","neco_test"))
+        self.assertFalse(a.has_service("sx","sat_test"))
+        self.assertEqual(a.price_for("NG","ielts_test")["amount"], 5000)

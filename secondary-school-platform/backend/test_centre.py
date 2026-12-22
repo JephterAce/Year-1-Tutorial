@@ -24,7 +24,11 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-EXAM_YEARS = {"JAMB": list(range(1978, 2027)), "WAEC": list(range(1952, 2027)), "BECE": list(range(1990, 2027))}
+EXAM_YEARS = {"JAMB": list(range(1978, 2027)), "WAEC": list(range(1952, 2027)), "BECE": list(range(1990, 2027)),
+ "NECO": list(range(2000, 2027)), "NABTEB": list(range(1993, 2027)), "GCE": list(range(1952, 2027)),
+ "POSTUTME": list(range(2005, 2027)), "IJMB": list(range(1970, 2027)), "JUPEB": list(range(2014, 2027)),
+ "IGCSE": list(range(1988, 2027)), "SAT": list(range(1926, 2027)),
+ "IELTS": list(range(1989, 2027)), "TOEFL": list(range(1964, 2027))}
 SUBJECTS = [
     ("english-language", "English Language"),
     ("general-mathematics", "General Mathematics"),
@@ -44,7 +48,26 @@ JSS_SUBJECTS = [
     ("home-economics", "Home Economics"), ("business-studies", "Business Studies"),
 ] + [('jss-christian-religious-studies', 'Christian Religious Studies'), ('jss-islamic-religious-studies', 'Islamic Religious Studies'), ('jss-french', 'French'), ('jss-yoruba-language', 'Yoruba Language'), ('cultural-creative-arts', 'Cultural and Creative Arts'), ('jss-physical-health-education', 'Physical and Health Education'), ('security-education', 'Security Education')]
 ALL_SUBJECTS = SUBJECTS + JSS_SUBJECTS
-EXAM_SUBJECTS = {"JAMB": SUBJECTS, "WAEC": SUBJECTS, "BECE": JSS_SUBJECTS}
+_CORE = [x for x in SUBJECTS if x[0] in ("english-language","general-mathematics","biology","chemistry","physics","government","economics","literature-in-english")]
+_IGCSE = [x for x in SUBJECTS if x[0] in ("english-language","general-mathematics","biology","chemistry","physics","geography","economics","computer-studies")]
+EXAM_SUBJECTS = {"JAMB": SUBJECTS, "WAEC": SUBJECTS, "BECE": JSS_SUBJECTS,
+ "NECO": _CORE, "NABTEB": _CORE, "GCE": _CORE, "POSTUTME": _CORE,
+ "IJMB": _CORE, "JUPEB": _CORE, "IGCSE": _IGCSE,
+ "SAT": [x for x in SUBJECTS if x[0] in ("english-language","general-mathematics")],
+ "IELTS": [x for x in SUBJECTS if x[0]=="english-language"],
+ "TOEFL": [x for x in SUBJECTS if x[0]=="english-language"]}
+# Each exam is its own section/tab/product. National NGN2,000/week,
+# international NGN5,000/week (owner suggestion). All-Access covers
+# national services only; international exams are bought separately.
+EXAMS = {}
+for _code,_label in [("JAMB","JAMB"),("WAEC","WAEC"),("BECE","BECE"),("NECO","NECO SSCE"),
+ ("NABTEB","NABTEB"),("GCE","GCE (WAEC/NECO private)"),("POSTUTME","Post-UTME"),
+ ("IJMB","IJMB"),("JUPEB","JUPEB")]:
+    EXAMS[_code]={"code":_code,"label":_label,"category":"national","price_kobo":200000,
+                  "service_code":_code.lower()+"_test"}
+for _code,_label in [("IGCSE","Cambridge IGCSE"),("SAT","SAT"),("IELTS","IELTS"),("TOEFL","TOEFL")]:
+    EXAMS[_code]={"code":_code,"label":_label,"category":"international","price_kobo":500000,
+                  "service_code":_code.lower()+"_test"}
 CLASSES = ("JSS1","JSS2","JSS3","SS1","SS2","SS3")
 RULES = [
     "Stay on this test screen until you submit. If you leave the screen "
@@ -61,7 +84,7 @@ RULES = [
     "When time finishes your answers are marked automatically and your score "
     "is displayed.",
 ]
-LABEL = "Original practice questions in exam style — not JAMB/WAEC/BECE past questions."
+LABEL = "Original practice questions in exam style — not past questions of any examination body."
 
 
 class TestCentreError(Exception):
@@ -159,7 +182,10 @@ def catalogue():
     exams = {}
     for exam, years in EXAM_YEARS.items():
         exams[exam] = {
-            "title": exam + " TEST",
+            "title": EXAMS[exam]["label"] + " TEST",
+            "label": EXAMS[exam]["label"], "category": EXAMS[exam]["category"],
+            "price_kobo": EXAMS[exam]["price_kobo"],
+            "service_code": EXAMS[exam]["service_code"],
             "years": years,
             "subjects": [
                 {"subject_slug": slug, "subject": name,
@@ -271,7 +297,7 @@ def start_attempt(student_id, kind, exam=None, subject_slug=None,
     if kind not in ("exam", "module"):
         raise TestCentreError("Unknown test type.")
     if kind == "exam" and exam not in EXAM_YEARS:
-        raise TestCentreError("Choose JAMB, WAEC or BECE TEST.")
+        raise TestCentreError("Choose an exam TEST section.")
     if subject_slug not in dict(ALL_SUBJECTS):
         raise TestCentreError("Choose a subject.")
     try:

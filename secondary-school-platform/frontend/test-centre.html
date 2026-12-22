@@ -22,14 +22,9 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Practise JAMB and WAEC-style questions for SS1–SS3 subjects on Think Tank, with timed tests and instant feedback."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank Test Centre — JAMB &amp; WAEC Practice"><meta property="og:description" content="Practise JAMB and WAEC-style questions for SS1–SS3 subjects on Think Tank, with timed tests and instant feedback."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank Test Centre — JAMB &amp; WAEC Practice"><meta name="twitter:description" content="Practise JAMB and WAEC-style questions for SS1–SS3 subjects on Think Tank, with timed tests and instant feedback."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg"><link rel="apple-touch-icon" href="/icons/icon.svg"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
 <body><header><b>Think Tank</b><div>Test Centre · <a href="/fun.html" style="color:#6ee7bd">🎮 Fun Zone</a> · <a href="/index.html" style="color:#cfe0ff">Home</a></div></header><main>
 <section id="setup" class="card">
-<h1>JAMB, WAEC &amp; BECE TEST</h1>
+<h1>Exam Test Centre</h1><p class="muted">National exams ₦2,000/week each · International exams ₦5,000/week each · All-Access ₦4,000/week covers national services.</p>
 <p class="muted" id="label">Original practice questions in exam style — not JAMB/WAEC past questions. Sign in first if asked.</p>
-<div class="tabs" role="tablist">
-<button data-kind="JAMB" aria-selected="true">JAMB TEST</button>
-<button data-kind="WAEC" aria-selected="false">WAEC TEST</button>
-<button data-kind="BECE" aria-selected="false">BECE TEST (JSS)</button>
-<button data-kind="module" aria-selected="false">Module after-test · FREE</button>
-</div>
+<div class="tabs" role="tablist" id="examTabs"></div>
 <div class="bundle" id="bundleBanner" aria-live="polite">
 <p style="margin:0 0 8px"><strong id="bundleTitle">🎟️ Pass required</strong></p>
 <p style="margin:0 0 10px" id="bundleText">JAMB TEST and WAEC TEST are <span class="price">₦2,000/week</span> each in Nigeria, or get <strong>All-Access</strong> (Study Partners, Exam Plan, JAMB TEST and WAEC TEST) for <span class="price">₦4,000/week</span>. Course modules and module after-tests are <span class="free">FREE</span>.</p>
@@ -101,7 +96,9 @@ function priceText(multiplier){
  const c=COUNTRIES[selectedCountry()];
  return c.symbol+(c.perService*multiplier).toLocaleString();
 }
-function serviceCode(){return kind==="WAEC"?"waec_test":"jamb_test"}
+function examMeta(){return catalogue&&catalogue.exams[kind]?catalogue.exams[kind]:{label:kind,price_kobo:200000,service_code:kind.toLowerCase()+"_test",category:"national"}}
+function serviceCode(){return examMeta().service_code}
+function examPriceText(){const m=examMeta();return priceText(m.price_kobo/200000)}
 function serviceEntry(code){
  const services=bundleStatus&&bundleStatus.services;
  if(services&&typeof services==="object"&&services[code]!==undefined){
@@ -150,14 +147,14 @@ function showBundle(){
  }else{
   $("bundleBanner").classList.remove("active");
   $("bundleTitle").textContent="🎟️ "+kind+" TEST pass required";
-  $("bundleText").textContent=kind+" TEST is "+priceText(1)+"/week in "+c.label+
+  $("bundleText").textContent=kind+" TEST is "+examPriceText()+"/week in "+c.label+
    " ("+c.currency+" "+c.perService.toLocaleString()+"). Or get All-Access — Study Partners, "+
    "Exam Plan, JAMB TEST and WAEC TEST — for "+priceText(2)+"/week ("+c.currency+" "+
    (c.perService*2).toLocaleString()+"). Course modules and module after-tests are FREE."+
    (state.credits>0?" You have "+state.credits+" free-week credit"+(state.credits===1?"":"s")+" to redeem. 🎁":"");
  }
- $("bundleBuy").textContent="Buy "+kind+" TEST — "+priceText(1)+"/week";
- $("bundleBuyAll").textContent="Buy All-Access — "+priceText(2)+"/week";
+ $("bundleBuy").textContent="Buy "+examMeta().label+" TEST — "+examPriceText()+"/week";
+$("bundleBuyAll").textContent="Buy All-Access — "+priceText(2)+"/week";
  $("bundleBuyAll").disabled=allState.active&&!state.viaAllAccess;
  $("bundleRedeem").disabled=state.known&&state.credits<=0;
  $("bundleRedeem").textContent=state.credits>0
@@ -204,19 +201,27 @@ $("country").addEventListener("change",()=>{
  try{localStorage.setItem("thinktank_country",selectedCountry())}catch(e){}
  showBundle();
 });
-document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
- kind=b.dataset.kind;
- document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));
+function selectKind(k){kind=k;
+ document.querySelectorAll("#examTabs button").forEach(x=>x.setAttribute("aria-selected",x.dataset.kind===k?"true":"false"));
  $("yearWrap").classList.toggle("hidden",kind==="module");
  $("classWrap").classList.toggle("hidden",kind!=="module");
- showBundle();
- fillYears();});
+ if(catalogue&&kind!=="module"){const subjects=catalogue.exams[kind].subjects;
+  $("subject").replaceChildren(...subjects.map(s=>{const o=document.createElement("option");o.value=s.subject_slug;o.textContent=s.subject+" ("+s.practice_questions+")";return o}));}
+ showBundle();fillYears();}
+function buildTabs(){const tabs=$("examTabs");tabs.replaceChildren();
+ const groups=[["national","🇳🇬 National exams"],["international","🌍 International exams"]];
+ for(const [cat,label] of groups){const h=document.createElement("strong");h.textContent=label;h.style.width="100%";tabs.append(h);
+  for(const code of Object.keys(catalogue.exams)){const m=catalogue.exams[code];if(m.category!==cat)continue;
+   const b=document.createElement("button");b.dataset.kind=code;b.textContent=m.label+" TEST · "+(m.price_kobo===500000?"₦5,000":"₦2,000")+"/week";
+   b.setAttribute("aria-selected",code===kind?"true":"false");b.onclick=()=>selectKind(code);tabs.append(b);}}
+ const h=document.createElement("strong");h.textContent="Free";h.style.width="100%";tabs.append(h);
+ const b=document.createElement("button");b.dataset.kind="module";b.textContent="Module after-test · FREE";
+ b.setAttribute("aria-selected","false");b.onclick=()=>selectKind("module");tabs.append(b);}
 function fillYears(){if(!catalogue||kind==="module")return;const years=catalogue.exams[kind].years;
  $("year").replaceChildren(...years.slice().reverse().map(y=>{const o=document.createElement("option");o.value=y;o.textContent=y;return o}));}
 async function load(){try{catalogue=await api("/api/v1/test-centre",{method:"GET"});
  $("label").textContent=catalogue.label+" Sign in first if asked.";
- const subjects=catalogue.exams.JAMB.subjects;
- $("subject").replaceChildren(...subjects.map(s=>{const o=document.createElement("option");o.value=s.subject_slug;o.textContent=s.subject;return o}));
+ buildTabs();selectKind("JAMB");
  $("rules").replaceChildren(...catalogue.rules.map(r=>{const li=document.createElement("li");li.textContent=r;return li}));
  fillYears();timing();loadHistory();
 }catch(e){$("msg").textContent=e.message}}
@@ -243,7 +248,7 @@ $("start").onclick=async()=>{try{
  try{await document.documentElement.requestFullscreen()}catch(e){}
 }catch(e){
  if(e.status===402||e.code==="bundle_required"){
-  $("msg").textContent="🎟️ This exam test needs a "+kind+" TEST pass ("+priceText(1)+"/week) or All-Access ("+priceText(2)+"/week). Buy one or redeem a free week above — module after-tests stay FREE.";
+  $("msg").textContent="🎟️ This exam test needs a "+kind+" TEST pass ("+examPriceText()+"/week) or All-Access ("+priceText(2)+"/week). Buy one or redeem a free week above — module after-tests stay FREE.";
   loadBundle();
   $("bundleBanner").scrollIntoView({behavior:"smooth",block:"center"});
  }else $("msg").textContent=e.message+" (You may need to sign in at /account first.)"}};

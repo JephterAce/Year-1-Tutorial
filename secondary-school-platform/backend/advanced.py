@@ -3,7 +3,7 @@ all-access 7-day entitlements, and extended leaderboards.
 
 Pricing assumptions (OWNER REVIEW before charging): each individual
 service (study_partners, exam_plan, jamb_test, waec_test) is NGN 2,000
-per week. The all_access bundle is assumed to be NGN 4,000 per week -
+per week. The all_access bundle is NGN 4,000 per week (owner-confirmed) -
 double one service and half the NGN 8,000 cost of buying all four
 services separately; the owner has not explicitly confirmed that bundle
 price. Country pricing (PRICING below) is per service per week, with
@@ -55,8 +55,7 @@ LABEL = gamification.LABEL
 BUNDLE_DAYS = 7
 BUNDLE_PRODUCT_CODE = "bundle_7day"
 SERVICE_PRICE_KOBO = 200000         # NGN 2,000 per service per week
-# Assumption (owner review): all_access is NGN 4,000/week - double one
-# service, half of buying all four services separately (NGN 8,000).
+# Owner-confirmed: all_access is NGN 4,000/week.
 BUNDLE_PRICE_KOBO = 400000          # NGN 4,000 all-access per week
 ALL_ACCESS = "all_access"
 # Per-service unlocks, each NGN 2,000/week, plus the all_access bundle
@@ -79,6 +78,21 @@ SERVICES = {
         "service_code": "waec_test", "label": "WAEC Test",
         "price_kobo": SERVICE_PRICE_KOBO, "days": BUNDLE_DAYS,
         "product_code": "waec_test_7day"},
+    **{code: {"service_code": code, "label": label, "price_kobo": price,
+              "days": BUNDLE_DAYS, "product_code": code + "_7day",
+              "category": cat}
+       for code, label, price, cat in [
+           ("bece_test", "BECE Test", SERVICE_PRICE_KOBO, "national"),
+           ("neco_test", "NECO SSCE Test", SERVICE_PRICE_KOBO, "national"),
+           ("nabteb_test", "NABTEB Test", SERVICE_PRICE_KOBO, "national"),
+           ("gce_test", "GCE Test", SERVICE_PRICE_KOBO, "national"),
+           ("postutme_test", "Post-UTME Test", SERVICE_PRICE_KOBO, "national"),
+           ("ijmb_test", "IJMB Test", SERVICE_PRICE_KOBO, "national"),
+           ("jupeb_test", "JUPEB Test", SERVICE_PRICE_KOBO, "national"),
+           ("igcse_test", "Cambridge IGCSE Test", 500000, "international"),
+           ("sat_test", "SAT Test", 500000, "international"),
+           ("ielts_test", "IELTS Test", 500000, "international"),
+           ("toefl_test", "TOEFL Test", 500000, "international")]},
     ALL_ACCESS: {
         "service_code": ALL_ACCESS, "label": "All Access",
         "price_kobo": BUNDLE_PRICE_KOBO, "days": BUNDLE_DAYS,
@@ -1205,9 +1219,9 @@ def price_for(country, service=ALL_ACCESS, service_code=None):
     floor_applied = per_service < floor
     if floor_applied:
         per_service = floor
-    multiplier = 2 if code == ALL_ACCESS else 1
+    multiplier = 2 if code == ALL_ACCESS else (2.5 if SERVICES[code].get("category")=="international" else 1)
     # Round up to whole minor units so rounding never dips below floor.
-    minor_units = math.ceil(per_service * multiplier * 100)
+    minor_units = math.ceil(per_service * Decimal(str(multiplier)) * 100)
     amount = Decimal(minor_units) / 100
     return {
         "country": cc,
@@ -1232,7 +1246,10 @@ def _row_service(row):
 def _covers(row, service_code):
     """An all_access row covers every service; a single-service row
     covers only itself (never all_access)."""
-    return _row_service(row) in (service_code, ALL_ACCESS)
+    if _row_service(row) == service_code:
+        return True
+    return _row_service(row) == ALL_ACCESS and \
+        SERVICES.get(service_code, {}).get("category") != "international"
 
 
 def _bundle_rows(student_id):

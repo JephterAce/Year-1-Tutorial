@@ -66,8 +66,8 @@ def _index():
             items.append({
                 "kind": "question",
                 "title": q.get("topic") or q.get("prompt", "")[:80],
-                "subject": data["subject"],
-                "subject_slug": data["subject_slug"],
+                "subject": q.get("subject") or data.get("subject") or q.get("subject_slug"),
+                "subject_slug": q.get("subject_slug") or data.get("subject_slug"),
                 "class_level": None, "exam": q.get("exam"),
                 "url": "/test-centre",
                 "label": "Original practice — not JAMB/WAEC past questions",

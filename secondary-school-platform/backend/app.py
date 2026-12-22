@@ -503,12 +503,14 @@ def start_assessment_attempt(attempt_id):
     data = request.get_json(silent=True) or {}
     if data.get("kind") == "exam":
         from advanced import has_service
-        service = "jamb_test" if str(data.get("exam")).upper() == "JAMB" else "waec_test"
+        from test_centre import EXAMS as _EXAMS
+        _exam = _EXAMS.get(str(data.get("exam")).upper(), {})
+        service = _exam.get("service_code", "waec_test")
         try:
             if not has_service(student_id, service):
                 return jsonify({"error": "bundle_required",
-                                "message": "JAMB/WAEC exam practice is part of the \u20a62,000/week bundle. Module after-tests stay free.",
-                                "price_kobo": 200000, "service_code": service}), 402
+                                "message": "This exam practice needs its own weekly pass. Module after-tests stay free.",
+                                "price_kobo": _exam.get("price_kobo", 200000), "service_code": service}), 402
         except Exception:
             app.logger.exception("Bundle check failed")
             return jsonify({"error": "bundle_unavailable"}), 503
@@ -2198,6 +2200,15 @@ def start_test_centre_attempt():
     if not student_id:
         return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
     data = request.get_json(silent=True) or {}
+    if data.get("kind") == "exam" and os.environ.get("DATABASE_URL"):
+        from test_centre import EXAMS as _EXAMS
+        from advanced import has_service
+        _exam = _EXAMS.get(str(data.get("exam")).upper())
+        if _exam and not has_service(student_id, _exam["service_code"]):
+            return jsonify({"error": "bundle_required",
+                            "message": _exam["label"] + " TEST needs its own weekly pass.",
+                            "price_kobo": _exam["price_kobo"],
+                            "service_code": _exam["service_code"]}), 402
     try:
         return jsonify(start_attempt(
             student_id, data.get("kind"), exam=data.get("exam"),

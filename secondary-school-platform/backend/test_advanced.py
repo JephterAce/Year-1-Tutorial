@@ -278,7 +278,7 @@ class AdvancedTests(unittest.TestCase):
         self.assertFalse(self.a.has_bundle("s1"))
         status = self.a.bundle_status("s1")
         self.assertFalse(status["active"])
-        # all_access bundle: NGN 4,000/week (assumption, owner review).
+        # all_access bundle: NGN 4,000/week (owner-confirmed).
         self.assertEqual(status["price_kobo"], 400000)
         self.assertEqual(status["price_naira"], 4000)
         self.assertEqual(self.a.BUNDLE_PRICE_KOBO, 400000)
@@ -331,8 +331,10 @@ class AdvancedTests(unittest.TestCase):
     def test_services_catalogue_prices(self):
         self.assertEqual(
             set(self.a.SERVICES),
-            {"study_partners", "exam_plan", "jamb_test", "waec_test",
-             "all_access"})
+            {"study_partners", "exam_plan", "jamb_test", "waec_test", "bece_test",
+             "neco_test", "nabteb_test", "gce_test", "postutme_test",
+             "ijmb_test", "jupeb_test", "igcse_test", "sat_test",
+             "ielts_test", "toefl_test", "all_access"})
         for code in ("study_partners", "exam_plan", "jamb_test",
                      "waec_test"):
             self.assertEqual(self.a.SERVICES[code]["price_kobo"], 200000)
@@ -408,8 +410,10 @@ class AdvancedTests(unittest.TestCase):
         self.assertTrue(upgraded["active"])
         self.assertTrue(self.a.has_bundle("s1", now=now))
         for code in self.a.SERVICES:
-            self.assertTrue(self.a.has_service("s1", code, now=now), code)
-            self.assertTrue(upgraded["services"][code]["active"], code)
+            # All-Access covers national services; international separate.
+            expected = self.a.SERVICES[code].get("category") != "international"
+            self.assertEqual(self.a.has_service("s1", code, now=now), expected, code)
+            self.assertEqual(upgraded["services"][code]["active"], expected, code)
         # A service bought while all_access covers it queues after the
         # bundle expiry instead of overlapping it.
         queued = self.a.grant_bundle(
@@ -578,6 +582,7 @@ class AdvancedTests(unittest.TestCase):
             "UNIQUE (student_id, source, source_ref, service_code)", sql)
         self.assertIn("service_code TEXT NOT NULL DEFAULT 'all_access'",
                       sql)
+        sql += open("migrations/037_exam_sections.sql").read()
         for code in self.a.SERVICES:
             self.assertIn("'{}'".format(code), sql)
         self.assertIn("product_code", sql)

@@ -1,6 +1,6 @@
 """Telegram subscription bot with verified Paystack payments.
 
-Students: pay, status, join links, receipts, help, self-service payment check.
+Students: choose PSB Year 1-4 package, pay, status, join links, receipts, help, self-service payment check.
 Admin: stats, members, expiring, find, grant, revoke, broadcast, export, backup.
 Safety: signature-checked webhooks, double verification, duplicate protection,
 self-healing reconcile, abandoned-checkout nudges, optional gatekeeper.
@@ -28,7 +28,7 @@ TG_SECRET = os.environ.get("TG_WEBHOOK_SECRET", "change-me")
 ADMIN_IDS = {int(x) for x in os.environ.get("ADMIN_IDS", "").replace(" ", "").split(",") if x}
 GRACE_DAYS = int(os.environ.get("GRACE_DAYS", "5"))
 REMIND_DAYS = int(os.environ.get("REMIND_DAYS", "5"))
-PRICE_NAIRA = int(os.environ.get("PRICE_NAIRA", "2000"))
+PRICE_NAIRA = int(os.environ.get("PRICE_NAIRA", "5000"))
 PLAN_DAYS = int(os.environ.get("PLAN_DAYS", "30"))
 BUSINESS = os.environ.get("BUSINESS_NAME", "Year 1 Tutorials")
 SUPPORT = os.environ.get("SUPPORT_CONTACT", "@JephterEmmanuel").strip()
@@ -39,6 +39,46 @@ GATEKEEPER = os.environ.get("GATEKEEPER", "off").strip().lower() == "on"
 SUMMARY_HOUR = int(os.environ.get("SUMMARY_HOUR", "8"))
 DB_PATH = os.environ.get("DB_PATH", "/data/subs.db")
 AMOUNT_KOBO = PRICE_NAIRA * 100
+
+
+def _env_int(name, default):
+    try:
+        return int(os.environ.get(name, "") or default)
+    except ValueError:
+        return int(default)
+
+
+def _pkg(level):
+    """Package config for a PSB level. Year 1 falls back to the legacy
+    GROUP_ID / CHANNEL_ID / PRICE_NAIRA / PLAN_DAYS variables."""
+    group = os.environ.get(f"GROUP_ID_Y{level}", "").strip()
+    channel = os.environ.get(f"CHANNEL_ID_Y{level}", "").strip()
+    if level == 1:
+        group = group or GROUP_ID
+        channel = channel or CHANNEL_ID
+    price = _env_int(f"PRICE_NAIRA_Y{level}", PRICE_NAIRA)
+    days = _env_int(f"PLAN_DAYS_Y{level}", PLAN_DAYS)
+    return {"level": level, "name": f"Year {level}", "group_id": group,
+            "channel_id": channel, "price": price, "days": days,
+            "amount_kobo": price * 100}
+
+
+PACKAGES = {level: _pkg(level) for level in (1, 2, 3, 4)}
+
+
+def package(level):
+    try:
+        level = int(level)
+    except (TypeError, ValueError):
+        level = 1
+    return PACKAGES.get(level, PACKAGES[1])
+
+
+def level_of(row, default=1):
+    try:
+        return int(row["level"])
+    except Exception:
+        return default
 
 TG = f"https://api.telegram.org/bot{BOT_TOKEN}"
 PS = "https://api.paystack.co"
@@ -67,18 +107,56 @@ def db(sql, args=(), fetch=None):
 
 
 for _ddl in (
-    "CREATE TABLE IF NOT EXISTS subs (tg_id INTEGER PRIMARY KEY, email TEXT, expiry TEXT, last_reminded TEXT, removed INTEGER DEFAULT 0)",
-    "CREATE TABLE IF NOT EXISTS refs (ref TEXT PRIMARY KEY, tg_id INTEGER, email TEXT, processed INTEGER DEFAULT 0, created TEXT, nudged INTEGER DEFAULT 0)",
+    "CREATE TABLE IF NOT EXISTS subs (tg_id INTEGER, level INTEGER DEFAULT 1, email TEXT, expiry TEXT, last_reminded TEXT, removed INTEGER DEFAULT 0, PRIMARY KEY (tg_id, level))",
+    "CREATE TABLE IF NOT EXISTS refs (ref TEXT PRIMARY KEY, tg_id INTEGER, email TEXT, processed INTEGER DEFAULT 0, created TEXT, nudged INTEGER DEFAULT 0, level INTEGER DEFAULT 1)",
     "CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT)",
     "CREATE TABLE IF NOT EXISTS emails (tg_id INTEGER PRIMARY KEY, email TEXT)",
     "CREATE TABLE IF NOT EXISTS users (tg_id INTEGER PRIMARY KEY, first_name TEXT, username TEXT, joined TEXT, blocked INTEGER DEFAULT 0)",
-    "CREATE TABLE IF NOT EXISTS payments (ref TEXT PRIMARY KEY, tg_id INTEGER, email TEXT, amount INTEGER, channel TEXT, paid_at TEXT)",
+    "CREATE TABLE IF NOT EXISTS payments (ref TEXT PRIMARY KEY, tg_id INTEGER, email TEXT, amount INTEGER, channel TEXT, paid_at TEXT, level INTEGER DEFAULT 1)",
 ):
     db(_ddl)
-try:
-    db("ALTER TABLE refs ADD COLUMN nudged INTEGER DEFAULT 0")
-except sqlite3.OperationalError:
-    pass
+
+
+def _columns(table):
+    return {r["name"] for r in db(f"PRAGMA table_info({table})", (), "all")}
+
+
+def _migrate_db():
+    """Idempotent, no-data-loss migration to multi-level schema.
+
+    Legacy subs had PRIMARY KEY(tg_id); rebuild with PRIMARY KEY(tg_id, level)
+    copying every row as level 1. refs/payments gain a level column default 1.
+    Safe to run on every startup."""
+    if "level" not in _columns("subs"):
+        with lock:
+            con = sqlite3.connect(DB_PATH)
+            try:
+                con.executescript(
+                    "BEGIN;"
+                    "CREATE TABLE subs_new (tg_id INTEGER, level INTEGER DEFAULT 1, email TEXT, expiry TEXT,"
+                    " last_reminded TEXT, removed INTEGER DEFAULT 0, PRIMARY KEY (tg_id, level));"
+                    "INSERT OR IGNORE INTO subs_new (tg_id, level, email, expiry, last_reminded, removed)"
+                    " SELECT tg_id, 1, email, expiry, last_reminded, removed FROM subs;"
+                    "DROP TABLE subs;"
+                    "ALTER TABLE subs_new RENAME TO subs;"
+                    "COMMIT;")
+            finally:
+                con.close()
+    for table, col, ddl in (
+            ("refs", "nudged", "ALTER TABLE refs ADD COLUMN nudged INTEGER DEFAULT 0"),
+            ("refs", "level", "ALTER TABLE refs ADD COLUMN level INTEGER DEFAULT 1"),
+            ("payments", "level", "ALTER TABLE payments ADD COLUMN level INTEGER DEFAULT 1")):
+        if col not in _columns(table):
+            try:
+                db(ddl)
+            except sqlite3.OperationalError:
+                pass
+    db("UPDATE subs SET level=1 WHERE level IS NULL")
+    db("UPDATE refs SET level=1 WHERE level IS NULL")
+    db("UPDATE payments SET level=1 WHERE level IS NULL")
+
+
+_migrate_db()
 
 
 # ============================== Helpers ==============================
@@ -106,8 +184,8 @@ def parse_date(s):
     return datetime.strptime(s, "%Y-%m-%d").date()
 
 
-def bar(d):
-    n = max(0, min(10, round(10 * d / PLAN_DAYS)))
+def bar(d, level=1):
+    n = max(0, min(10, round(10 * d / package(level)["days"])))
     return "\u25b0" * n + "\u25b1" * (10 - n)
 
 
@@ -191,14 +269,20 @@ def save_email(uid, email):
     db("INSERT INTO emails (tg_id,email) VALUES (?,?) ON CONFLICT(tg_id) DO UPDATE SET email=?", (uid, email, email))
 
 
-def get_sub(uid):
-    return db("SELECT * FROM subs WHERE tg_id=?", (uid,), "one")
+def get_sub(uid, level=1):
+    return db("SELECT * FROM subs WHERE tg_id=? AND level=?", (uid, package(level)["level"]), "one")
+
+
+def get_subs(uid):
+    return db("SELECT * FROM subs WHERE tg_id=? ORDER BY level", (uid,), "all")
 
 
 # ============================ Access control ============================
-def invite_links():
+def invite_links(level=1):
+    pkg = package(level)
     out, errs = [], []
-    for text, chat in (("\U0001F465 Join the group", GROUP_ID), ("\U0001F4DA Join the materials channel", CHANNEL_ID)):
+    for text, chat in ((f"\U0001F465 Join the Year {pkg['level']} group", pkg["group_id"]),
+                       (f"\U0001F4DA Join the Year {pkg['level']} materials channel", pkg["channel_id"])):
         if not chat:
             continue
         r = tg("createChatInviteLink", chat_id=int(chat), member_limit=1, expire_date=int(time.time()) + 86400)
@@ -209,8 +293,9 @@ def invite_links():
     return out, errs
 
 
-def grant(tg_id, days, email=None):
-    row = get_sub(tg_id)
+def grant(tg_id, days, email=None, level=1):
+    level = package(level)["level"]
+    row = get_sub(tg_id, level)
     base = today()
     if row and row["removed"] == 0:
         old = parse_date(row["expiry"])
@@ -218,19 +303,19 @@ def grant(tg_id, days, email=None):
             base = old
     new_exp = base + timedelta(days=days)
     iso = new_exp.isoformat()
-    db("INSERT INTO subs (tg_id,email,expiry,last_reminded,removed) VALUES (?,?,?,NULL,0) "
-       "ON CONFLICT(tg_id) DO UPDATE SET expiry=?, last_reminded=NULL, removed=0, email=COALESCE(?, email)",
-       (tg_id, email, iso, iso, email))
+    db("INSERT INTO subs (tg_id,level,email,expiry,last_reminded,removed) VALUES (?,?,?,?,NULL,0) "
+       "ON CONFLICT(tg_id,level) DO UPDATE SET expiry=?, last_reminded=NULL, removed=0, email=COALESCE(?, email)",
+       (tg_id, level, email, iso, iso, email))
     return new_exp
 
 
-def send_access(uid, headline):
-    links, errs = invite_links()
+def send_access(uid, headline, level=1):
+    links, errs = invite_links(level)
     if links:
         markup = {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]}
         return send(uid, headline + "\n\nTap below to join. Each link works <b>once</b> and expires in 24 hours. "
                                     "Lost it? Tap \U0001F517 My links.", markup)
-    alert_admins(f"\u26a0\ufe0f Could not create join links for {label(uid)} (<code>{uid}</code>): "
+    alert_admins(f"\u26a0\ufe0f Could not create Year {package(level)['level']} join links for {label(uid)} (<code>{uid}</code>): "
                  f"{esc('; '.join(errs) or 'no chat configured')}. Check the bot is an admin in the group and "
                  "channel with the 'Invite users' permission.")
     return send(uid, headline + "\n\nI could not create your join links just now. The admin has been alerted "
@@ -243,9 +328,10 @@ def remove_from(chat, uid):
         tg("unbanChatMember", chat_id=int(chat), user_id=uid, only_if_banned=True)
 
 
-def remove_member(uid):
-    remove_from(GROUP_ID, uid)
-    remove_from(CHANNEL_ID, uid)
+def remove_member(uid, level=1):
+    pkg = package(level)
+    remove_from(pkg["group_id"], uid)
+    remove_from(pkg["channel_id"], uid)
 
 
 # =============================== Payments ===============================
@@ -253,10 +339,12 @@ def ps_headers():
     return {"Authorization": f"Bearer {PAYSTACK_SECRET}"}
 
 
-def start_payment(tg_id, email):
-    ref = "sub_" + uuid.uuid4().hex[:18]
-    body = {"email": email, "amount": AMOUNT_KOBO, "currency": "NGN", "reference": ref,
-            "metadata": {"telegram_id": tg_id}}
+def start_payment(tg_id, email, level=1):
+    pkg = package(level)
+    ref = f"sub_y{pkg['level']}_" + uuid.uuid4().hex[:16]
+    body = {"email": email, "amount": pkg["amount_kobo"], "currency": "NGN", "reference": ref,
+            "metadata": {"telegram_id": tg_id, "level": pkg["level"],
+                         "package": f"psb_year_{pkg['level']}"}}
     if BOT_USERNAME:
         body["callback_url"] = f"https://t.me/{BOT_USERNAME}"
     try:
@@ -267,7 +355,8 @@ def start_payment(tg_id, email):
     if not r.get("status"):
         print("initialize failed", r)
         return None
-    db("INSERT INTO refs (ref,tg_id,email,created) VALUES (?,?,?,?)", (ref, tg_id, email, now().isoformat()))
+    db("INSERT INTO refs (ref,tg_id,email,created,level) VALUES (?,?,?,?,?)",
+       (ref, tg_id, email, now().isoformat(), pkg["level"]))
     return r["data"]["authorization_url"]
 
 
@@ -286,21 +375,39 @@ def process_payment(ref):
     d = (v.get("data") or {}) if v.get("status") else {}
     if d.get("status") != "success" or d.get("reference") != ref:
         return "unpaid"
-    if d.get("amount") != AMOUNT_KOBO or d.get("currency") != "NGN":
+    # Level comes from our own refs row (created at initialize), never from
+    # client-supplied data alone. Cross-check Paystack metadata if present.
+    pkg = package(level_of(row))
+    meta = d.get("metadata") or {}
+    if isinstance(meta, str):
+        try:
+            meta = json.loads(meta)
+        except Exception:
+            meta = {}
+    meta_level = meta.get("level") if isinstance(meta, dict) else None
+    meta_tg = meta.get("telegram_id") if isinstance(meta, dict) else None
+    if (meta_level is not None and int(meta_level) != pkg["level"]) or \
+            (meta_tg is not None and int(meta_tg) != int(row["tg_id"])):
+        alert_admins(f"\U0001F6A8 <b>Payment metadata mismatch - access NOT granted</b>\nRef: <code>{esc(ref)}</code>")
+        return "mismatch"
+    if d.get("amount") != pkg["amount_kobo"] or d.get("currency") != "NGN":
         alert_admins(f"\U0001F6A8 <b>Payment mismatch - access NOT granted</b>\nRef: <code>{esc(ref)}</code>\n"
-                     f"Paid: {esc(d.get('amount'))} {esc(d.get('currency'))} (expected {AMOUNT_KOBO} NGN)\n"
+                     f"Paid: {esc(d.get('amount'))} {esc(d.get('currency'))} "
+                     f"(expected {pkg['amount_kobo']} NGN for Year {pkg['level']})\n"
                      f"Student: {label(row['tg_id'])} (<code>{row['tg_id']}</code>)")
         return "mismatch"
     if db("UPDATE refs SET processed=1 WHERE ref=? AND processed=0", (ref,)) != 1:
         return "duplicate"
     uid, email = row["tg_id"], row["email"]
-    exp = grant(uid, PLAN_DAYS, email)
+    exp = grant(uid, pkg["days"], email, level=pkg["level"])
     channel = d.get("channel") or "n/a"
-    db("INSERT OR IGNORE INTO payments (ref,tg_id,email,amount,channel,paid_at) VALUES (?,?,?,?,?,?)",
-       (ref, uid, email, PRICE_NAIRA, channel, now().isoformat()))
-    send_access(uid, f"\u2705 <b>Payment confirmed - thank you!</b>\n\nAmount: {naira(PRICE_NAIRA)}\n"
-                     f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>")
-    alert_admins(f"\U0001F4B0 <b>Payment received</b>: {naira(PRICE_NAIRA)}\nStudent: {label(uid)} (<code>{uid}</code>)\n"
+    db("INSERT OR IGNORE INTO payments (ref,tg_id,email,amount,channel,paid_at,level) VALUES (?,?,?,?,?,?,?)",
+       (ref, uid, email, pkg["price"], channel, now().isoformat(), pkg["level"]))
+    send_access(uid, f"\u2705 <b>Payment confirmed - thank you!</b>\n\nPackage: <b>PSB Year {pkg['level']}</b>\n"
+                     f"Amount: {naira(pkg['price'])}\n"
+                     f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>", level=pkg["level"])
+    alert_admins(f"\U0001F4B0 <b>Payment received</b>: {naira(pkg['price'])} (Year {pkg['level']})\n"
+                 f"Student: {label(uid)} (<code>{uid}</code>)\n"
                  f"Email: {esc(email)}\nVia: {esc(channel)}\nActive until: {fdate(exp)}")
     return "ok"
 
@@ -321,7 +428,7 @@ def paystack_webhook():
             if res == "unknown":
                 alert_admins(f"\u2139\ufe0f A payment arrived that did not start in the bot.\nRef: <code>{esc(ref)}</code>\n"
                              f"Email: {esc((d.get('customer') or {}).get('email'))}\nAmount: {naira((d.get('amount') or 0) / 100)}\n"
-                             "If it is a student, use /grant TELEGRAM_ID 30")
+                             "If it is a student, use /grant TELEGRAM_ID 30 [level]")
             elif res == "unpaid":
                 alert_admins(f"\u26a0\ufe0f Paystack sent success but verification disagrees. Access NOT granted.\n"
                              f"Ref: <code>{esc(ref)}</code>")
@@ -339,67 +446,98 @@ def check_payments(uid):
 
 
 # ============================ Student screens ============================
-PAY_BTN = f"\U0001F4B3 Pay {naira(PRICE_NAIRA)}"
+PAY_BTN = "\U0001F4B3 Pay / Renew"
 STATUS_BTN = "\U0001F4C5 My status"
 LINKS_BTN = "\U0001F517 My links"
-HELP_BTN = "\u2753 Help"
+HELP_BTN = "❓ Help"
 CONTACT_BTN = "\U0001F4AC Contact me"
 MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": HELP_BTN}, {"text": CONTACT_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
-RENEW_MARKUP = {"inline_keyboard": [[{"text": "\U0001F504 Renew now", "callback_data": "pay"}]]
-                + ([[{"text": "\U0001F4AC Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])}
-awaiting_email = set()
+awaiting_email = {}  # uid -> level
+
+
+def renew_markup(level=1):
+    return {"inline_keyboard": [[{"text": f"\U0001F504 Renew Year {package(level)['level']}",
+                                  "callback_data": f"pay:{package(level)['level']}"}]]
+            + ([[{"text": "\U0001F4AC Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])}
+
+
+RENEW_MARKUP = renew_markup(1)
+
+
+def level_keyboard():
+    return {"inline_keyboard": [[{"text": f"PSB Year {lvl} - {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days",
+                                  "callback_data": f"level:{lvl}"}] for lvl in (1, 2, 3, 4)]}
+
+
+def choose_level(uid):
+    send(uid, "Choose your level \U0001F447 Each level has its own tutorial group and materials channel.",
+         level_keyboard())
+
+
+def active_subs(uid):
+    return [r for r in get_subs(uid) if not r["removed"] and parse_date(r["expiry"]) >= today()]
 
 
 def do_start(uid, frm):
-    awaiting_email.discard(uid)
-    row = get_sub(uid)
+    awaiting_email.pop(uid, None)
     extra = ""
-    if row and not row["removed"] and parse_date(row["expiry"]) >= today():
-        extra = f"\n\n\u2705 You are active until <b>{fdate(parse_date(row['expiry']))}</b>."
+    act = active_subs(uid)
+    if act:
+        extra = "\n\n✅ Active: " + ", ".join(
+            f"<b>Year {level_of(r)}</b> until <b>{fdate(parse_date(r['expiry']))}</b>" for r in act)
+    prices = ", ".join(f"Year {lvl} {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days" for lvl in (1, 2, 3, 4))
     send(uid, f"Hi {esc(frm.get('first_name') or 'there')}! \U0001F44B Welcome to <b>{esc(BUSINESS)}</b>.\n\n"
-              f"{naira(PRICE_NAIRA)} gives you <b>{PLAN_DAYS} days</b> of access to the tutorial group and the "
-              "materials channel.\n\n<b>How it works</b>\n1\ufe0f\u20e3 Tap <b>Pay</b> and type your email\n"
-              "2\ufe0f\u20e3 Pay by card, bank transfer or USSD\n3\ufe0f\u20e3 Your join links arrive here automatically"
+              f"PSB tutorials for <b>Years 1-4</b> ({prices}). Each level gives access to that level's "
+              "tutorial group and materials channel. You may hold more than one level.\n\n"
+              "<b>How it works</b>\n1️⃣ Choose your level below and type your email\n"
+              "2️⃣ Pay by card, bank transfer or USSD\n3️⃣ Your join links arrive here automatically"
               "\n\nQuestions? Tap \U0001F4AC <b>Contact me</b> any time." + extra, MAIN_KEYBOARD)
+    choose_level(uid)
 
 
-def ask_email(uid):
-    awaiting_email.add(uid)
-    send(uid, "\U0001F4E7 Please type the email address for your payment receipt.", MAIN_KEYBOARD)
+def ask_email(uid, level=1):
+    awaiting_email[uid] = package(level)["level"]
+    send(uid, f"\U0001F4E7 Please type the email address for your Year {package(level)['level']} payment receipt.",
+         MAIN_KEYBOARD)
 
 
-def do_pay(uid, email=None):
+def do_pay(uid, email=None, level=None):
+    if level is None:
+        choose_level(uid)
+        return
+    pkg = package(level)
     email = (email or get_email(uid) or "").strip().lower()
     if not valid_email(email):
         if email:
             send(uid, "That does not look like a valid email.")
-        ask_email(uid)
+        ask_email(uid, pkg["level"])
         return
     save_email(uid, email)
-    awaiting_email.discard(uid)
+    awaiting_email.pop(uid, None)
     note = ""
-    row = get_sub(uid)
+    row = get_sub(uid, pkg["level"])
     if row and not row["removed"] and parse_date(row["expiry"]) >= today():
-        note = (f"You are active until <b>{fdate(parse_date(row['expiry']))}</b>. Renewing now "
-                f"<b>adds {PLAN_DAYS} days on top</b> - you lose nothing.\n\n")
-    url = start_payment(uid, email)
+        note = (f"You are active for Year {pkg['level']} until <b>{fdate(parse_date(row['expiry']))}</b>. "
+                f"Renewing now <b>adds {pkg['days']} days on top</b> - you lose nothing.\n\n")
+    url = start_payment(uid, email, level=pkg["level"])
     if not url:
         send(uid, "Sorry, I could not create a payment link right now. Please try again in a minute.", MAIN_KEYBOARD)
         return
-    send(uid, note + f"Tap below to pay <b>{naira(PRICE_NAIRA)}</b> for {PLAN_DAYS} days. Card, bank transfer and USSD all work.\n"
-                     f"\U0001F4E7 Receipt email: {esc(email)}\n\nAfter paying, your join links arrive here automatically. "
-                     "If they do not show up within a few minutes, tap <b>I have paid</b>.",
-         {"inline_keyboard": [[{"text": f"\U0001F4B3 Pay {naira(PRICE_NAIRA)} now", "url": url}],
-                              [{"text": "\u2705 I have paid - check now", "callback_data": "check"}],
-                              [{"text": "\u270f\ufe0f Change email", "callback_data": "email"}]]
+    send(uid, note + f"Tap below to pay <b>{naira(pkg['price'])}</b> for <b>PSB Year {pkg['level']}</b> "
+                     f"({pkg['days']} days). Card, bank transfer and USSD all work.\n"
+                     f"\U0001F4E7 Receipt email: {esc(email)}\n\nAfter paying, your Year {pkg['level']} join links "
+                     "arrive here automatically. If they do not show up within a few minutes, tap <b>I have paid</b>.",
+         {"inline_keyboard": [[{"text": f"\U0001F4B3 Pay {naira(pkg['price'])} now", "url": url}],
+                              [{"text": "✅ I have paid - check now", "callback_data": "check"}],
+                              [{"text": "✏️ Change email", "callback_data": f"email:{pkg['level']}"}]]
                              + ([[{"text": "\U0001F4AC Need help? Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])})
 
 
 def do_check(uid):
     if check_payments(uid):
-        return  # send_access already messaged the student
-    send(uid, "I do not see a confirmed payment yet. \u23f3 Bank transfers can take a few minutes. "
+        return
+    send(uid, "I do not see a confirmed payment yet. ⏳ Bank transfers can take a few minutes. "
               "Try again shortly, and if it still does not show, contact support with your payment receipt.",
          support_markup())
 
@@ -416,57 +554,71 @@ def do_contact(uid):
 
 
 def do_status(uid):
-    row = get_sub(uid)
-    if not row or row["removed"]:
+    rows = [r for r in get_subs(uid) if not r["removed"]]
+    if not rows:
         send(uid, "You do not have an active subscription yet. Tap <b>Pay</b> to get started \U0001F680", MAIN_KEYBOARD)
         return
-    exp = parse_date(row["expiry"])
-    d = (exp - today()).days
-    if d >= 0:
-        text = (f"\U0001F4C5 <b>Your subscription</b>\n\n\u2705 Active\nExpires: <b>{fdate(exp)}</b>\n"
-                f"Days left: <b>{d}</b>\n{bar(d)}")
-        if d <= REMIND_DAYS:
-            text += "\n\n\u23f3 Renew early and the days add on top."
-    else:
-        left = GRACE_DAYS + d + 1
-        text = (f"\U0001F4C5 <b>Your subscription</b>\n\n\u26a0\ufe0f Expired {-d} day(s) ago ({fdate(exp)})\n"
-                f"Access ends in <b>{left} day(s)</b>. Renew now to stay in.")
-    send(uid, text, RENEW_MARKUP if d <= REMIND_DAYS else MAIN_KEYBOARD)
+    blocks, renew_level = [], None
+    for row in rows:
+        lvl = level_of(row)
+        exp = parse_date(row["expiry"])
+        d = (exp - today()).days
+        if d >= 0:
+            text = (f"<b>PSB Year {lvl}</b>\n✅ Active\nExpires: <b>{fdate(exp)}</b>\n"
+                    f"Days left: <b>{d}</b>\n{bar(d, lvl)}")
+            if d <= REMIND_DAYS:
+                text += "\n⏳ Renew early and the days add on top."
+                renew_level = lvl
+        else:
+            left = GRACE_DAYS + d + 1
+            text = (f"<b>PSB Year {lvl}</b>\n⚠️ Expired {-d} day(s) ago ({fdate(exp)})\n"
+                    f"Access ends in <b>{left} day(s)</b>. Renew now to stay in.")
+            renew_level = lvl
+        blocks.append(text)
+    send(uid, "\U0001F4C5 <b>Your subscriptions</b>\n\n" + "\n\n".join(blocks),
+         renew_markup(renew_level) if renew_level else MAIN_KEYBOARD)
 
 
 def do_links(uid):
-    row = get_sub(uid)
-    if row and not row["removed"] and parse_date(row["expiry"]) >= today():
-        links, errs = invite_links()
-        if links:
-            send(uid, "Here are your fresh one-time join links (valid 24 hours):",
-                 {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]})
-        else:
-            alert_admins(f"\u26a0\ufe0f Could not create links for {label(uid)}: {esc('; '.join(errs))}")
-            send(uid, "I could not create your links right now. The admin has been alerted.", MAIN_KEYBOARD)
-    elif row and not row["removed"]:
+    act = active_subs(uid)
+    if act:
+        for row in act:
+            lvl = level_of(row)
+            links, errs = invite_links(lvl)
+            if links:
+                send(uid, f"Here are your fresh one-time <b>Year {lvl}</b> join links (valid 24 hours):",
+                     {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]})
+            else:
+                alert_admins(f"⚠️ Could not create Year {lvl} links for {label(uid)}: {esc('; '.join(errs))}")
+                send(uid, f"I could not create your Year {lvl} links right now. The admin has been alerted.",
+                     MAIN_KEYBOARD)
+    elif any(not r["removed"] for r in get_subs(uid)):
         send(uid, "Your subscription has expired. Renew to get new links.", RENEW_MARKUP)
     else:
         send(uid, "You need an active subscription first. Tap <b>Pay</b> to subscribe.", MAIN_KEYBOARD)
 
 
 def do_receipts(uid):
-    rows = db("SELECT * FROM payments WHERE tg_id=? ORDER BY paid_at DESC LIMIT 5", (uid,), "all")
+    rows = db("SELECT * FROM payments WHERE tg_id=? ORDER BY paid_at DESC LIMIT 10", (uid,), "all")
     if not rows:
         send(uid, "No payments found yet.", MAIN_KEYBOARD)
         return
-    lines = [f"\u2022 {naira(r['amount'])} on {fdate(datetime.fromisoformat(r['paid_at']).date())} "
+    lines = [f"• Year {level_of(r)}: {naira(r['amount'])} on {fdate(datetime.fromisoformat(r['paid_at']).date())} "
              f"(<code>{esc(r['ref'])}</code>)" for r in rows]
     send(uid, "\U0001F9FE <b>Your last payments</b>\n\n" + "\n".join(lines), MAIN_KEYBOARD)
 
 
 def do_help(uid):
-    send(uid, "\u2753 <b>Help</b>\n\n<b>How long is access?</b> " + f"{PLAN_DAYS} days per payment.\n\n"
-              "<b>How do I pay?</b> Tap Pay, type your email, and use the button. Card, bank transfer and USSD work.\n\n"
-              "<b>I paid but got no links.</b> Tap \u201cI have paid\u201d under the payment message, or wait a few minutes.\n\n"
-              "<b>My link expired.</b> Tap \U0001F517 My links for a fresh one.\n\n"
-              f"<b>Can I renew early?</b> Yes. The {PLAN_DAYS} days are added on top of what you have left.\n\n"
-              "<b>Reminders:</b> I message you before your plan ends and for a few days after."
+    prices = "\n".join(f"• Year {lvl}: {naira(PACKAGES[lvl]['price'])} / {PACKAGES[lvl]['days']} days"
+                        for lvl in (1, 2, 3, 4))
+    send(uid, "❓ <b>Help</b>\n\n<b>Packages</b>\n" + prices + "\nEach level has its own group and materials channel; "
+              "you may hold several levels at once.\n\n"
+              "<b>How do I pay?</b> Tap Pay, choose your level, type your email, and use the button. "
+              "Card, bank transfer and USSD work.\n\n"
+              "<b>I paid but got no links.</b> Tap “I have paid” under the payment message, or wait a few minutes.\n\n"
+              "<b>My link expired.</b> Tap \U0001F517 My links for fresh ones.\n\n"
+              "<b>Can I renew early?</b> Yes. Days are added on top of that level's remaining days.\n\n"
+              "<b>Reminders:</b> I message you before each level ends and for a few days after."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
 
@@ -475,26 +627,40 @@ ADMIN_CMDS = {"/admin", "/stats", "/members", "/expiring", "/find", "/grant", "/
               "/broadcast", "/announce", "/export", "/backup"}
 
 
+def parse_level_token(tok, default=1):
+    """Accept 2, y2, year2, level2 (case-insensitive); else default."""
+    if tok is None:
+        return default
+    t = str(tok).strip().lower().replace("year", "").replace("level", "").lstrip("y")
+    return int(t) if t in ("1", "2", "3", "4") else default
+
+
 def stats_text():
     t = today()
-    subs = db("SELECT tg_id, expiry FROM subs WHERE removed=0", (), "all")
+    subs = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0", (), "all")
     active = soon = grace = unreachable = 0
+    per_level = {lvl: 0 for lvl in (1, 2, 3, 4)}
+    seen_unreachable = set()
     for r in subs:
         d = (parse_date(r["expiry"]) - t).days
         if d >= 0:
             active += 1
+            per_level[level_of(r)] += 1
             soon += 1 if d <= 7 else 0
         else:
             grace += 1
-        u = db("SELECT blocked FROM users WHERE tg_id=?", (r["tg_id"],), "one")
-        if u is None or u["blocked"]:
-            unreachable += 1
+        if r["tg_id"] not in seen_unreachable:
+            u = db("SELECT blocked FROM users WHERE tg_id=?", (r["tg_id"],), "one")
+            if u is None or u["blocked"]:
+                unreachable += 1
+                seen_unreachable.add(r["tg_id"])
     ym, ymd = t.strftime("%Y-%m"), t.isoformat()
     rm = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s FROM payments WHERE substr(paid_at,1,7)=?", (ym,), "one")
     rt = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s FROM payments WHERE substr(paid_at,1,10)=?", (ymd,), "one")
     ra = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s FROM payments", (), "one")
     users = db("SELECT COUNT(*) c FROM users", (), "one")["c"]
-    text = (f"\U0001F4CA <b>Stats</b>\n\nActive members: <b>{active}</b>\nExpiring within 7 days: <b>{soon}</b>\n"
+    levels_line = " · ".join(f"Y{lvl}: {per_level[lvl]}" for lvl in (1, 2, 3, 4))
+    text = (f"\U0001F4CA <b>Stats</b>\n\nActive subscriptions: <b>{active}</b> ({levels_line})\nExpiring within 7 days: <b>{soon}</b>\n"
             f"In grace period: <b>{grace}</b>\n\nToday: {naira(rt['s'])} ({rt['c']} payments)\n"
             f"This month: {naira(rm['s'])} ({rm['c']} payments)\nAll time: {naira(ra['s'])} ({ra['c']} payments)\n\n"
             f"People who started the bot: {users}")
@@ -510,7 +676,7 @@ def member_lines(rows):
     for r in rows:
         d = (parse_date(r["expiry"]) - t).days
         flag = "\u26a0\ufe0f" if d < 0 else ("\u23f3" if d <= REMIND_DAYS else "\u2705")
-        out.append(f"{flag} {label(r['tg_id'])} <code>{r['tg_id']}</code> - {fdate(parse_date(r['expiry']))} ({d}d)")
+        out.append(f"{flag} Y{level_of(r)} {label(r['tg_id'])} <code>{r['tg_id']}</code> - {fdate(parse_date(r['expiry']))} ({d}d)")
     return out
 
 
@@ -519,14 +685,23 @@ def send_long(uid, text):
         send(uid, text[i:i + 3800])
 
 
-def do_members(uid):
-    rows = db("SELECT tg_id, expiry FROM subs WHERE removed=0 ORDER BY expiry", (), "all")
-    send_long(uid, f"\U0001F465 <b>Members: {len(rows)}</b>\n\n" + ("\n".join(member_lines(rows)) or "None yet."))
+def do_members(uid, level=None):
+    if level:
+        rows = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0 AND level=? ORDER BY expiry", (level,), "all")
+        title = f"Year {level} members"
+    else:
+        rows = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0 ORDER BY level, expiry", (), "all")
+        title = "Members (all levels)"
+    send_long(uid, f"\U0001F465 <b>{title}: {len(rows)}</b>\n\n" + ("\n".join(member_lines(rows)) or "None yet."))
 
 
-def do_expiring(uid, days=7):
+def do_expiring(uid, days=7, level=None):
     end = (today() + timedelta(days=days)).isoformat()
-    rows = db("SELECT tg_id, expiry FROM subs WHERE removed=0 AND expiry<=? ORDER BY expiry", (end,), "all")
+    if level:
+        rows = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0 AND level=? AND expiry<=? ORDER BY expiry",
+                  (level, end), "all")
+    else:
+        rows = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0 AND expiry<=? ORDER BY level, expiry", (end,), "all")
     send_long(uid, f"\u23f3 <b>Expiring within {days} days (and overdue): {len(rows)}</b>\n\n"
               + ("\n".join(member_lines(rows)) or "Nobody."))
 
@@ -543,13 +718,17 @@ def do_find(uid, q):
         send(uid, "Nobody found. Use: /find 123456789, /find @username or /find email")
         return
     t = row["tg_id"]
-    sub = get_sub(t)
+    subs = get_subs(t)
     pay = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s FROM payments WHERE tg_id=?", (t,), "one")
-    if sub and not sub["removed"]:
-        d = (parse_date(sub["expiry"]) - today()).days
-        state = f"Active until {fdate(parse_date(sub['expiry']))} ({d} days)"
-    elif sub:
-        state = "Removed (expired)"
+    if subs:
+        parts = []
+        for sub in subs:
+            if sub["removed"]:
+                parts.append(f"Year {level_of(sub)}: removed (expired)")
+            else:
+                d = (parse_date(sub["expiry"]) - today()).days
+                parts.append(f"Year {level_of(sub)}: until {fdate(parse_date(sub['expiry']))} ({d} days)")
+        state = "; ".join(parts)
     else:
         state = "Never subscribed"
     send(uid, f"\U0001F50E <b>{label(t)}</b>\nID: <code>{t}</code>\nEmail: {esc(get_email(t) or 'not given')}\n"
@@ -559,13 +738,13 @@ def do_find(uid, q):
 def export_csv():
     out = io.StringIO()
     w = csv.writer(out)
-    w.writerow(["telegram_id", "name", "username", "email", "expires", "days_left", "status"])
-    rows = db("SELECT s.tg_id, s.expiry, s.removed, e.email, u.first_name, u.username FROM subs s "
-              "LEFT JOIN emails e ON e.tg_id=s.tg_id LEFT JOIN users u ON u.tg_id=s.tg_id ORDER BY s.expiry", (), "all")
+    w.writerow(["telegram_id", "level", "name", "username", "email", "expires", "days_left", "status"])
+    rows = db("SELECT s.tg_id, s.level, s.expiry, s.removed, e.email, u.first_name, u.username FROM subs s "
+              "LEFT JOIN emails e ON e.tg_id=s.tg_id LEFT JOIN users u ON u.tg_id=s.tg_id ORDER BY s.level, s.expiry", (), "all")
     for r in rows:
         d = (parse_date(r["expiry"]) - today()).days
         status = "removed" if r["removed"] else ("active" if d >= 0 else "grace")
-        w.writerow([r["tg_id"], r["first_name"] or "", r["username"] or "", r["email"] or "", r["expiry"], d, status])
+        w.writerow([r["tg_id"], level_of(r), r["first_name"] or "", r["username"] or "", r["email"] or "", r["expiry"], d, status])
     return out.getvalue().encode("utf-8-sig")
 
 
@@ -600,8 +779,9 @@ def bulk_send(ids, body, admin_id):
 
 def do_admin_menu(uid):
     send(uid, "\U0001F6E0 <b>Admin panel</b>\n\n"
-              "/stats - money and members at a glance\n/members - everyone active\n/expiring 7 - who is about to expire\n"
-              "/find ID, @username or email\n/grant ID 30 - give or extend access\n/revoke ID - remove someone now\n"
+              "/stats - money and members at a glance\n/members [level] - everyone active\n/expiring 7 [level] - who is about to expire\n"
+              "/find ID, @username or email\n/grant ID 30 [level] - give/extend access (default Year 1)\n"
+              "/revoke ID [level|all] - remove someone now (default Year 1)\n"
               "/broadcast message - message active members\n/announce message - message everyone who started the bot\n"
               "/export - spreadsheet of members\n/backup - download the database",
          {"inline_keyboard": [[{"text": "\U0001F4CA Stats", "callback_data": "a:stats"},
@@ -617,36 +797,46 @@ def admin_command(uid, cmd, rest, arg_text):
     elif cmd == "/stats":
         send(uid, stats_text())
     elif cmd == "/members":
-        do_members(uid)
+        do_members(uid, parse_level_token(rest[0], None) if rest else None)
     elif cmd == "/expiring":
-        do_expiring(uid, int(rest[0]) if rest and rest[0].isdigit() else 7)
+        do_expiring(uid, int(rest[0]) if rest and rest[0].isdigit() else 7,
+                    parse_level_token(rest[1], None) if len(rest) > 1 else None)
     elif cmd == "/find":
         do_find(uid, arg_text)
     elif cmd in ("/grant", "/extend"):
         try:
             target = int(rest[0])
-            days = int(rest[1]) if len(rest) > 1 else PLAN_DAYS
-            exp = grant(target, days)
-            ok = send_access(target, f"\U0001F381 <b>Access granted</b>\nYou now have access until <b>{fdate(exp)}</b>.")
-            send(uid, f"Done \u2705 <code>{target}</code> is active until {fdate(exp)}."
+            days = int(rest[1]) if len(rest) > 1 and rest[1].lstrip("-").isdigit() else PLAN_DAYS
+            level = parse_level_token(rest[2], 1) if len(rest) > 2 else 1
+            exp = grant(target, days, level=level)
+            ok = send_access(target, f"\U0001F381 <b>Access granted - PSB Year {level}</b>\n"
+                                     f"You now have access until <b>{fdate(exp)}</b>.", level=level)
+            send(uid, f"Done \u2705 <code>{target}</code> Year {level} is active until {fdate(exp)}."
                  + ("" if ok else "\n\u26a0\ufe0f I could not message them - they must open the bot and tap Start first. "
                                   "Then ask them to tap \U0001F517 My links."))
         except Exception:
-            send(uid, "Use: /grant TELEGRAM_ID 30")
+            send(uid, "Use: /grant TELEGRAM_ID 30 [level]  (level 1-4, default 1)")
     elif cmd == "/revoke":
         try:
             target = int(rest[0])
-            remove_member(target)
-            db("UPDATE subs SET removed=1 WHERE tg_id=?", (target,))
-            send(uid, f"\u2705 <code>{target}</code> removed from the group and channel.")
+            if len(rest) > 1 and rest[1].lower() == "all":
+                for lvl in (1, 2, 3, 4):
+                    remove_member(target, lvl)
+                db("UPDATE subs SET removed=1 WHERE tg_id=?", (target,))
+                send(uid, f"\u2705 <code>{target}</code> removed from all levels.")
+            else:
+                level = parse_level_token(rest[1], 1) if len(rest) > 1 else 1
+                remove_member(target, level)
+                db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (target, level))
+                send(uid, f"\u2705 <code>{target}</code> removed from the Year {level} group and channel.")
         except Exception:
-            send(uid, "Use: /revoke TELEGRAM_ID")
+            send(uid, "Use: /revoke TELEGRAM_ID [level|all]  (default level 1)")
     elif cmd in ("/broadcast", "/announce"):
         if not arg_text:
             send(uid, f"Use: {cmd} your message")
             return
         if cmd == "/broadcast":
-            ids = [r["tg_id"] for r in db("SELECT tg_id FROM subs WHERE removed=0", (), "all")]
+            ids = [r["tg_id"] for r in db("SELECT DISTINCT tg_id FROM subs WHERE removed=0", (), "all")]
         else:
             ids = [r["tg_id"] for r in db("SELECT tg_id FROM users WHERE blocked=0", (), "all")]
         send(uid, f"\U0001F4E3 Sending to {len(ids)} people...")
@@ -681,10 +871,17 @@ def on_message(msg):
 
     if cmd == "/start":
         do_start(uid, frm)
-    elif cmd == "/pay" or text == PAY_BTN:
-        do_pay(uid, rest[0] if rest else None)
+    elif cmd == "/pay" or text == PAY_BTN or text.startswith("\U0001F4B3 Pay"):
+        # /pay [level] [email]  e.g. /pay, /pay 2, /pay 2 name@gmail.com, /pay name@gmail.com (Year 1)
+        level, email = None, None
+        for tok in rest:
+            if "@" in tok:
+                email = tok
+            elif parse_level_token(tok, None):
+                level = parse_level_token(tok)
+        do_pay(uid, email, level=level)
     elif cmd == "/email":
-        ask_email(uid)
+        ask_email(uid, parse_level_token(rest[0], 1) if rest else 1)
     elif cmd == "/status" or text == STATUS_BTN:
         do_status(uid)
     elif cmd == "/links" or text == LINKS_BTN:
@@ -696,14 +893,14 @@ def on_message(msg):
     elif cmd == "/contact" or text == CONTACT_BTN:
         do_contact(uid)
     elif cmd == "/cancel":
-        awaiting_email.discard(uid)
+        awaiting_email.pop(uid, None)
         send(uid, "Cancelled.", MAIN_KEYBOARD)
     elif uid in ADMIN_IDS and cmd in ADMIN_CMDS:
         admin_command(uid, cmd, rest, arg_text)
     elif uid in awaiting_email:
         email = text.strip().lower()
         if valid_email(email):
-            do_pay(uid, email)
+            do_pay(uid, email, level=awaiting_email.get(uid, 1))
         else:
             send(uid, "That does not look like an email. Please type it again, e.g. name@gmail.com (or /cancel).")
     else:
@@ -717,10 +914,12 @@ def on_callback(cq):
     record_user(frm)
     if data == "pay":
         do_pay(uid)
+    elif data.startswith("level:") or data.startswith("pay:"):
+        do_pay(uid, level=parse_level_token(data.split(":", 1)[1], 1))
     elif data == "check":
         do_check(uid)
-    elif data == "email":
-        ask_email(uid)
+    elif data == "email" or data.startswith("email:"):
+        ask_email(uid, parse_level_token(data.split(":", 1)[1], 1) if ":" in data else 1)
     elif data.startswith("a:") and uid in ADMIN_IDS:
         what = data[2:]
         if what == "stats":
@@ -737,9 +936,15 @@ def on_callback(cq):
 
 def on_chat_member(cm):
     chat_id = str(cm.get("chat", {}).get("id"))
-    names = {str(GROUP_ID): "the group", str(CHANNEL_ID): "the channel"}
-    if chat_id not in names or not chat_id.strip("-"):
+    chats = {}
+    for lvl, pkg in PACKAGES.items():
+        if pkg["group_id"]:
+            chats[str(pkg["group_id"])] = (lvl, f"the Year {lvl} group")
+        if pkg["channel_id"]:
+            chats[str(pkg["channel_id"])] = (lvl, f"the Year {lvl} channel")
+    if chat_id not in chats or not chat_id.strip("-"):
         return
+    level, chat_name = chats[chat_id]
     new, old = cm["new_chat_member"], cm["old_chat_member"]
     user = new["user"]
     if user.get("is_bot") or new["status"] not in ("member", "restricted") or old["status"] not in ("left", "kicked"):
@@ -747,17 +952,17 @@ def on_chat_member(cm):
     uid = user["id"]
     if uid in ADMIN_IDS:
         return
-    sub = get_sub(uid)
-    if sub and not sub["removed"]:
+    sub = get_sub(uid, level)
+    if sub and not sub["removed"] and parse_date(sub["expiry"]) >= today() - timedelta(days=GRACE_DAYS):
         return
     who = f"{esc(user.get('first_name') or 'Someone')} (<code>{uid}</code>)"
     if GATEKEEPER:
         remove_from(chat_id, uid)
-        alert_admins(f"\U0001F6AB Removed {who}: joined {names[chat_id]} without an active subscription.")
-        send(uid, "You need an active subscription to join. Open me and tap <b>Pay</b> to subscribe.")
+        alert_admins(f"\U0001F6AB Removed {who}: joined {chat_name} without an active Year {level} subscription.")
+        send(uid, f"You need an active Year {level} subscription to join. Open me and tap <b>Pay</b> to subscribe.")
     else:
-        alert_admins(f"\U0001F440 {who} joined {names[chat_id]} without an active subscription.\n"
-                     f"Remove with /revoke {uid}, or set GATEKEEPER=on to auto-remove.")
+        alert_admins(f"\U0001F440 {who} joined {chat_name} without an active Year {level} subscription.\n"
+                     f"Remove with /revoke {uid} {level}, or set GATEKEEPER=on to auto-remove.")
 
 
 @app.route("/telegram", methods=["POST"])
@@ -802,11 +1007,13 @@ def reconcile_and_nudge():
             continue
         if age >= timedelta(minutes=60) and not r["nudged"]:
             db("UPDATE refs SET nudged=1 WHERE ref=?", (r["ref"],))
-            later = db("SELECT 1 FROM refs WHERE tg_id=? AND processed=1 AND created>?", (r["tg_id"], r["created"]), "one")
+            lvl = level_of(r)
+            later = db("SELECT 1 FROM refs WHERE tg_id=? AND level=? AND processed=1 AND created>?",
+                       (r["tg_id"], lvl, r["created"]), "one")
             if not later:
-                send(r["tg_id"], "Hey \U0001F44B I noticed you started a payment but it did not go through. "
+                send(r["tg_id"], f"Hey \U0001F44B I noticed you started a Year {lvl} payment but it did not go through. "
                                  "Need a hand? You can try again below.",
-                     {"inline_keyboard": [[{"text": "\U0001F504 Try again", "callback_data": "pay"}]]
+                     {"inline_keyboard": [[{"text": "\U0001F504 Try again", "callback_data": f"pay:{lvl}"}]]
                                           + ([[{"text": "\U0001F4AC Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])})
 
 
@@ -816,25 +1023,27 @@ def daily_job():
     for row in db("SELECT * FROM subs WHERE removed=0", (), "all"):
         d = (parse_date(row["expiry"]) - t).days
         uid = row["tg_id"]
+        lvl = level_of(row)
         name = esc(first_name(uid))
         if d < -GRACE_DAYS:
-            remove_member(uid)
-            db("UPDATE subs SET removed=1 WHERE tg_id=?", (uid,))
-            removed_today.append(uid)
-            send(uid, f"Hi {name}, your subscription ended and you were removed from the group and channel. "
-                      "Renew any time to come back \U0001F499", RENEW_MARKUP)
+            remove_member(uid, lvl)
+            db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (uid, lvl))
+            removed_today.append(f"{uid} (Y{lvl})")
+            send(uid, f"Hi {name}, your Year {lvl} subscription ended and you were removed from the "
+                      f"Year {lvl} group and channel. Renew any time to come back \U0001F499", renew_markup(lvl))
         elif d <= REMIND_DAYS and row["last_reminded"] != t.isoformat():
             if d > 1:
-                text = f"\u23f0 Hi {name}! Your subscription ends in <b>{d} days</b> ({fdate(parse_date(row['expiry']))})."
+                text = f"\u23f0 Hi {name}! Your Year {lvl} subscription ends in <b>{d} days</b> ({fdate(parse_date(row['expiry']))})."
             elif d == 1:
-                text = f"\u23f0 Hi {name}! Your subscription ends <b>tomorrow</b>."
+                text = f"\u23f0 Hi {name}! Your Year {lvl} subscription ends <b>tomorrow</b>."
             elif d == 0:
-                text = f"\u23f0 Hi {name}! Your subscription ends <b>today</b>."
+                text = f"\u23f0 Hi {name}! Your Year {lvl} subscription ends <b>today</b>."
             else:
-                text = (f"\u26a0\ufe0f Hi {name}, your subscription expired {-d} day(s) ago. "
+                text = (f"\u26a0\ufe0f Hi {name}, your Year {lvl} subscription expired {-d} day(s) ago. "
                         f"You will be removed in <b>{GRACE_DAYS + d + 1} day(s)</b>.")
-            send(uid, text + f"\nRenew now - the {PLAN_DAYS} days add on top of what you have left.", RENEW_MARKUP)
-            db("UPDATE subs SET last_reminded=? WHERE tg_id=?", (t.isoformat(), uid))
+            send(uid, text + f"\nRenew now - the {package(lvl)['days']} days add on top of what you have left.",
+                 renew_markup(lvl))
+            db("UPDATE subs SET last_reminded=? WHERE tg_id=? AND level=?", (t.isoformat(), uid, lvl))
     summary = f"\u2600\ufe0f <b>Daily summary - {fdate(t)}</b>\n\n" + stats_text()
     if removed_today:
         summary += "\n\n\U0001F6AA Removed today: " + ", ".join(f"<code>{x}</code>" for x in removed_today)
@@ -870,7 +1079,7 @@ def setup():
         BOT_USERNAME = me["result"].get("username", "")
     tg("setMyCommands", commands=[
         {"command": "start", "description": "Welcome and subscribe"},
-        {"command": "pay", "description": f"Pay {naira(PRICE_NAIRA)} for {PLAN_DAYS} days"},
+        {"command": "pay", "description": "Choose level and pay (Years 1-4)"},
         {"command": "status", "description": "Check your days left"},
         {"command": "links", "description": "Get your join links again"},
         {"command": "receipts", "description": "See your payments"},
@@ -883,16 +1092,16 @@ def setup():
             {"command": "members", "description": "Active members"},
             {"command": "expiring", "description": "Who expires soon"},
             {"command": "find", "description": "Look someone up"},
-            {"command": "grant", "description": "Give access: /grant ID 30"},
-            {"command": "revoke", "description": "Remove: /revoke ID"},
+            {"command": "grant", "description": "Give access: /grant ID 30 [level]"},
+            {"command": "revoke", "description": "Remove: /revoke ID [level|all]"},
             {"command": "broadcast", "description": "Message active members"},
             {"command": "announce", "description": "Message everyone"},
             {"command": "export", "description": "Members spreadsheet"},
             {"command": "backup", "description": "Download database"},
             {"command": "start", "description": "Student view"}])
     tg("setMyShortDescription", short_description=f"{BUSINESS}: subscribe and get instant access."[:120])
-    tg("setMyDescription", description=(f"Welcome to {BUSINESS}! Subscribe for {naira(PRICE_NAIRA)} / {PLAN_DAYS} days to get "
-                                        "instant access to the tutorial group and materials channel. Tap Start to begin.")[:500])
+    tg("setMyDescription", description=(f"Welcome to {BUSINESS}! PSB Years 1-4 tutorials. Subscribe per level to get "
+                                        "instant access to that level's tutorial group and materials channel. Tap Start to begin.")[:500])
     if PUBLIC_URL:
         tg("setWebhook", url=f"{PUBLIC_URL}/telegram", secret_token=TG_SECRET,
            allowed_updates=["message", "callback_query", "chat_member"])

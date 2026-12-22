@@ -1895,32 +1895,24 @@ def student_toggle_saved_lesson(topic_id):
 
 @app.get("/api/v1/search")
 def global_search():
+    """Search Bank: topics, lessons, questions and subjects, exact first."""
     query = request.args.get("q", "").strip()[:100]
-    if len(query) < 2:
-        return jsonify({"query": query, "topics": [], "subjects": []}), 200
-    if not os.environ.get("DATABASE_URL"):
-        needle = query.lower()
-        topics = [{"topic_id": None, "title": item["title"], "summary": None,
-                   "class_level": None, "subject": item["subject"],
-                   "subject_slug": item["subject"].lower().replace(" ", "-"),
-                   "url": "/index.html#catalog", "demo": True}
-                  for item in DEMO_CATALOGUE
-                  if needle in (item["title"] + " " + item["subject"]).lower()]
-        subjects = [{"slug": s["subject_slug"], "name": s["subject"],
-                     "url": "/index.html#subjects"}
-                    for s in topics if needle in s["subject"].lower()]
-        seen, unique_subjects = set(), []
-        for subject in subjects:
-            if subject["slug"] not in seen:
-                seen.add(subject["slug"]); unique_subjects.append(subject)
-        return jsonify({"query": query, "topics": topics,
-                        "subjects": unique_subjects, "is_demo": True}), 200
     try:
-        from discovery import search_catalogue
-        return jsonify(search_catalogue(query)), 200
+        from search_bank import search_bank
+        result = search_bank(query)
     except Exception:
-        app.logger.exception("Global search failed")
+        app.logger.exception("Search Bank failed")
         return jsonify({"error": "search_unavailable"}), 503
+    result["topics"] = result["exact"] + result["related"]
+    result["subjects"] = [r for r in result["topics"]
+                          if r["kind"] == "subject"]
+    return jsonify(result), 200
+
+
+@app.get("/search")
+@app.get("/search.html")
+def search_bank_page():
+    return send_from_directory(_FRONTEND_DIR, "search.html")
 
 
 @app.get("/api/v1/student/continue-learning")

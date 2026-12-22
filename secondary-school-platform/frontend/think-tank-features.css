@@ -42,3 +42,16 @@ html[data-theme="light"] img{filter:none}
 .tt-msg{font-size:13px;min-height:18px}
 @media (max-width:560px){.tt-panel{top:58px}.tt-tool{width:36px!important;height:36px;min-height:36px;font-size:15px}}
 @media print{.tt-tools,.tt-panel{display:none!important}}
+
+/* Search Bank: long visible bar on every section */
+.tt-searchbank{position:sticky;top:0;z-index:1100;display:flex;gap:8px;align-items:center;width:100%;box-sizing:border-box;padding:10px 5vw;background:var(--white,#fff);border-bottom:2px solid #4263eb;box-shadow:0 6px 18px #0f1a3a1f}
+.tt-searchbank form{flex:1;display:flex;gap:8px;align-items:center;position:relative}
+.tt-searchbank input{flex:1;width:100%;min-height:44px;border:2px solid #4263eb;border-radius:999px;padding:0 18px;font-size:16px;background:var(--paper,#f4f7fd);color:var(--ink,#16213d)}
+.tt-searchbank .tt-go{min-height:44px;border:0;border-radius:999px;padding:0 20px;background:linear-gradient(135deg,#3b5bdb,#5f7cf5);color:#fff;font-weight:800;cursor:pointer}
+.tt-suggest{position:absolute;top:52px;left:0;right:0;background:var(--white,#fff);border:1px solid var(--line,#dbe3f2);border-radius:16px;box-shadow:0 24px 60px #0f1a3a40;overflow:hidden;z-index:1202}
+.tt-suggest[hidden]{display:none}
+.tt-suggest a{display:block;padding:11px 16px;text-decoration:none;color:inherit;border-bottom:1px solid var(--line,#dbe3f2)}
+.tt-suggest a b{display:block;font-size:14px}.tt-suggest a span{font-size:12.5px;color:var(--muted,#5b6b87)}
+.tt-suggest .tt-head{padding:8px 16px;font-weight:800;font-size:12px;text-transform:uppercase;color:var(--muted,#5b6b87)}
+@media(max-width:560px){.tt-searchbank{padding:8px 10px}.tt-searchbank .tt-go{padding:0 14px}}
+@media print{.tt-searchbank{display:none!important}}

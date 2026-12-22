@@ -113,39 +113,87 @@
     applyTheme(currentTheme() === "dark" ? "light" : "dark", true);
   });
 
-  /* --- Global search ---------------------------------------------------- */
-  document.getElementById("ttSearchBtn").addEventListener("click", function () {
-    if (!showPanel("search",
-      "<h2>Search Think Tank</h2><p>Find topics and subjects.</p>" +
-      '<input class="tt-search" id="ttSearchInput" type="search" ' +
-      'placeholder="e.g. quadratic, cells, English…" aria-label="Search topics and subjects">' +
-      '<div id="ttSearchResults"></div>')) return;
-    var input = document.getElementById("ttSearchInput");
-    var results = document.getElementById("ttSearchResults");
-    input.focus();
-    var timer = null;
-    input.addEventListener("input", function () {
-      clearTimeout(timer);
-      var query = input.value.trim();
-      if (query.length < 2) { results.innerHTML = ""; return; }
-      timer = setTimeout(function () {
-        api("/api/v1/search?q=" + encodeURIComponent(query)).then(function (res) {
-          if (!res.ok) { results.innerHTML = "<p>Search is unavailable right now.</p>"; return; }
-          var html = "";
-          (res.data.subjects || []).forEach(function (s) {
-            html += '<a class="tt-item" href="' + esc(s.url) + '"><b>📚 ' + esc(s.name) +
-              "</b><span>Subject</span></a>";
-          });
-          (res.data.topics || []).forEach(function (t) {
-            html += '<a class="tt-item" href="' + esc(t.url) + '"><b>' + esc(t.title) +
-              "</b><span>" + esc(t.subject) +
-              (t.class_level ? " · " + esc(t.class_level) : "") + "</span></a>";
-          });
-          results.innerHTML = html || "<p>No topics or subjects matched. Try another word.</p>";
-        }).catch(function () { results.innerHTML = "<p>Search is unavailable right now.</p>"; });
-      }, 250);
-    });
+  /* --- Search Bank: long bar on every section ------------------------- */
+  var bank = document.createElement("div");
+  bank.className = "tt-searchbank";
+  bank.innerHTML =
+    '<form id="ttBankForm" role="search">' +
+    '<input id="ttBankInput" type="search" autocomplete="off" ' +
+    'placeholder="🔍 Search Bank — search any topic, lesson or question…" ' +
+    'aria-label="Search Bank: search topics, lessons and questions">' +
+    '<button type="button" class="tt-tool" id="ttVoiceBtn" title="Voice search" aria-label="Voice search" hidden>🎤</button>' +
+    '<button type="submit" class="tt-go">Search</button>' +
+    '<div class="tt-suggest" id="ttSuggest" hidden></div></form>';
+  document.body.insertBefore(bank, document.body.firstChild);
+  var bankInput = document.getElementById("ttBankInput");
+  var suggest = document.getElementById("ttSuggest");
+  var recentSearches = [];
+  try { recentSearches = JSON.parse(localStorage.getItem("tt-recent-searches") || "[]"); } catch (e) {}
+  function saveRecent(q) {
+    recentSearches = [q].concat(recentSearches.filter(function (x) { return x !== q; })).slice(0, 8);
+    try { localStorage.setItem("tt-recent-searches", JSON.stringify(recentSearches)); } catch (e) {}
+  }
+  function goSearch(q) { if (q.trim()) { saveRecent(q.trim()); location.href = "/search?q=" + encodeURIComponent(q.trim()); } }
+  document.getElementById("ttBankForm").addEventListener("submit", function (e) {
+    e.preventDefault(); goSearch(bankInput.value);
   });
+  document.getElementById("ttSearchBtn").addEventListener("click", function () {
+    bankInput.focus(); bankInput.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  document.addEventListener("keydown", function (e) {
+    var tag = (document.activeElement || {}).tagName;
+    if ((e.key === "/" && tag !== "INPUT" && tag !== "TEXTAREA") ||
+        ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) {
+      e.preventDefault(); bankInput.focus();
+    }
+  });
+  var bankTimer = null;
+  bankInput.addEventListener("input", function () {
+    clearTimeout(bankTimer);
+    var q = bankInput.value.trim();
+    if (q.length < 2) { suggest.hidden = true; return; }
+    bankTimer = setTimeout(function () {
+      api("/api/v1/search?q=" + encodeURIComponent(q)).then(function (res) {
+        if (!res.ok) { suggest.hidden = true; return; }
+        var items = (res.data.exact || []).concat(res.data.related || []).slice(0, 8);
+        var html = items.map(function (r) {
+          return '<a href="' + esc(r.url) + '"><b>' + esc(r.title) + "</b><span>" +
+            esc(r.kind) + " · " + esc(r.subject) +
+            (r.class_level ? " · " + esc(r.class_level) : "") + "</span></a>";
+        }).join("");
+        if (recentSearches.length) {
+          html += '<div class="tt-head">Recent searches</div>' + recentSearches.slice(0, 4).map(function (r) {
+            return '<a href="/search?q=' + encodeURIComponent(r) + '"><b>🕘 ' + esc(r) + "</b></a>";
+          }).join("");
+        }
+        html += '<div class="tt-head">🔥 Trending</div>' + (res.data.trending || []).slice(0, 4).map(function (r) {
+          return '<a href="/search?q=' + encodeURIComponent(r) + '"><b>' + esc(r) + "</b></a>";
+        }).join("");
+        suggest.innerHTML = html || '<div class="tt-head">No matches yet — press Search</div>';
+        suggest.hidden = false;
+      }).catch(function () { suggest.hidden = true; });
+    }, 200);
+  });
+  bankInput.addEventListener("focus", function () {
+    if (bankInput.value.trim().length >= 2) bankInput.dispatchEvent(new Event("input"));
+  });
+  document.addEventListener("click", function (e) {
+    if (!bank.contains(e.target)) suggest.hidden = true;
+  });
+  var SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (SpeechRec) {
+    var voiceBtn = document.getElementById("ttVoiceBtn");
+    voiceBtn.hidden = false;
+    voiceBtn.addEventListener("click", function () {
+      var rec = new SpeechRec();
+      rec.lang = "en-NG";
+      rec.onresult = function (e) {
+        bankInput.value = e.results[0][0].transcript;
+        goSearch(bankInput.value);
+      };
+      rec.start();
+    });
+  }
 
   /* --- Bookmarks + Continue Learning + weak-topic coach ----------------- */
   var savedBtn = document.getElementById("ttSavedBtn");

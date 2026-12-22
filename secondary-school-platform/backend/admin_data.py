@@ -1,4 +1,5 @@
 """Read-only, role-gated admin operational views."""
+import os
 from flask import Blueprint, jsonify, request
 from database import connection
 from admin_policy import require
@@ -608,7 +609,7 @@ def create_curriculum_source_record():
         return jsonify({"error":"source_title_and_section_required"}),400
     if parsed.scheme!="https" or not parsed.hostname or parsed.username or parsed.password:
         return jsonify({"error":"https_source_url_required"}),400
-    if source_kind not in {"official_nerdc","school_scheme","teacher_reference","other"}:
+    if source_kind not in {"official_nerdc","school_scheme","teacher_reference","synthetic_qa","other"}:
         return jsonify({"error":"invalid_source_kind"}),400
     if licence_status not in {"metadata_only","permission_requested","permission_granted","restricted","unknown"}:
         return jsonify({"error":"invalid_licence_status"}),400
@@ -799,6 +800,8 @@ def publish_curriculum_topic(topic_id):
                 return jsonify({"error":"approved_active_curriculum_source_required"}),409
             if row["licence_status"] not in {"metadata_only","permission_granted"}:
                 return jsonify({"error":"source_rights_review_required"}),409
+            if row["source_kind"]=="synthetic_qa" and os.environ.get("APP_ENV","").strip().lower()!="staging":
+                return jsonify({"error":"synthetic_qa_publish_staging_only"}),409
             if mapping=="official_term_allocation" and row["source_kind"]!="official_nerdc":
                 return jsonify({"error":"official_term_mapping_requires_official_source"}),409
             if mapping=="school_scheme_verified" and row["source_kind"]!="school_scheme":

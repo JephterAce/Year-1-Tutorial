@@ -26,7 +26,7 @@ class PostgreSQLSchemaIntegrationTests(unittest.TestCase):
             ).fetchall()
             self.assertEqual(len(rows), 22)
             self.assertEqual(rows[0][0], "000_DATABASE_SCHEMA.sql")
-            self.assertEqual(rows[-1][0], "021_synthetic_qa_identity.sql")
+            self.assertEqual(rows[-1][0], "022_synthetic_qa_source_kind.sql")
 
 
     def test_ai_quota_and_lesson_content_tables_exist(self):

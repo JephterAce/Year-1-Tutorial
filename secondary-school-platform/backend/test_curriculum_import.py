@@ -51,6 +51,14 @@ class CurriculumImportTests(unittest.TestCase):
         result = validate_curriculum_row(valid_row(source_kind="teacher_reference"))
         self.assertIn("official term allocation requires an official NERDC source", result.errors)
 
+    def test_synthetic_qa_recognised_but_not_publishable_or_official(self):
+        row=valid_row(source_kind="synthetic_qa",term_mapping_status="not_assigned")
+        self.assertTrue(validate_curriculum_row(row).valid)
+        result=validate_curriculum_row(row,for_publication=True)
+        self.assertTrue(any("synthetic_qa" in e for e in result.errors))
+        official=validate_curriculum_row(valid_row(source_kind="synthetic_qa"))
+        self.assertIn("official term allocation requires an official NERDC source",official.errors)
+
     def test_publication_fails_without_teacher_review(self):
         row = valid_row(review_status="mapped", reviewed_by="", reviewed_at="")
         result = validate_curriculum_row(row, for_publication=True)

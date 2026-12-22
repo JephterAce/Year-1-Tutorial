@@ -21,6 +21,7 @@ TERM_STATES = {
     "school_scheme_required", "not_assigned",
 }
 APPROVABLE_SOURCE_KINDS = {"official_nerdc", "school_scheme", "teacher_reference"}
+RECOGNISED_SOURCE_KINDS = APPROVABLE_SOURCE_KINDS | {"synthetic_qa"}  # staging QA only, never official
 
 
 @dataclass(frozen=True)
@@ -56,7 +57,7 @@ def validate_curriculum_row(row, *, for_publication=False):
         errors.append("Only the target revised 2025 NERDC SSEC version is accepted")
     if row.get("source_url") and not _http_url(row["source_url"]):
         errors.append("source_url must be an HTTPS source")
-    if row.get("source_kind") and row["source_kind"] not in APPROVABLE_SOURCE_KINDS:
+    if row.get("source_kind") and row["source_kind"] not in RECOGNISED_SOURCE_KINDS:
         errors.append("source_kind is not recognised")
     if row.get("review_status") and row["review_status"] not in REVIEW_STATES:
         errors.append("review_status is not recognised")
@@ -77,6 +78,8 @@ def validate_curriculum_row(row, *, for_publication=False):
         warnings.append("Term placement remains unassigned; do not display this as a term-specific lesson")
 
     if for_publication:
+        if row.get("source_kind") == "synthetic_qa":
+            errors.append("synthetic_qa sources must not be published as curriculum content")
         if row.get("review_status") != "approved":
             errors.append("publication requires approved review status")
         if not str(row.get("reviewed_by", "")).strip():

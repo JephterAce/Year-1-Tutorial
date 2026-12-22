@@ -78,7 +78,8 @@
  <div class="layout">
   <section class="card"><div class="cardhead"><h2>Capture official source</h2><span class="status info">Draft evidence</span></div>
    <div class="formgrid"><div class="field"><label for="sourceClass">Class</label><select id="sourceClass"><option>SS1</option><option>SS2</option><option>SS3</option></select></div><div class="field"><label for="sourceSubject">Subject</label><select id="sourceSubject"><option value="english-language">English Language</option><option value="general-mathematics">General Mathematics</option><option value="further-mathematics">Further Mathematics</option><option value="biology">Biology</option><option value="chemistry">Chemistry</option><option value="physics">Physics</option></select></div></div>
-   <div class="field"><label for="sourceTitle">Source title</label><input id="sourceTitle" placeholder="Exact official curriculum document title"></div>
+   <div class="field"><label for="sourceKind">Source kind</label><select id="sourceKind"><option value="official_nerdc">Official NERDC</option><option value="school_scheme">School scheme</option><option value="teacher_reference">Teacher reference</option><option value="synthetic_qa">Synthetic QA (staging only, not official)</option><option value="other">Other</option></select></div>
+   <div class="field"><label for="sourceTitle">Source title</label><input id="sourceTitle" placeholder="Exact source document title"></div>
    <div class="field"><label for="sourceUrl">HTTPS source URL</label><input id="sourceUrl" placeholder="https://…"></div>
    <div class="formgrid"><div class="field"><label for="sourceVersion">Version / date</label><input id="sourceVersion" placeholder="e.g. October 2025"></div><div class="field"><label for="sourceSection">Page / section reference</label><input id="sourceSection" placeholder="e.g. printed page 1"></div></div>
    <div class="field"><label for="sourceNotes">Evidence notes</label><textarea id="sourceNotes" placeholder="What was captured and checked?"></textarea></div>
@@ -97,7 +98,7 @@
    <p class="muted" id="topicCreateStatus" aria-live="polite"></p>
   </section>
  </div>
- <div class="card" style="margin:15px 0"><div class="cardhead"><h2>Captured source register</h2><button class="btn secondary" onclick="loadCurriculumSources()">Refresh sources</button></div><div id="curriculumSourceList" class="empty">Load source records after admin sign-in.</div></div>
+ <div class="card" style="margin:15px 0"><div class="cardhead"><h2>Captured source register</h2><button class="btn secondary" onclick="loadCurriculumSources()">Refresh sources</button></div><div class="field"><label for="sourceReviewerName">Qualified reviewer name (for source approval)</label><input id="sourceReviewerName" placeholder="Name of reviewer who verified source and page/section"></div><div id="curriculumSourceList" class="empty">Load source records after admin sign-in.</div></div>
  <div class="card" style="margin:15px 0"><div class="cardhead"><h2>Publish reviewed topic</h2><span class="status">Separate approval</span></div>
   <div class="formgrid"><div class="field"><label for="publishTopicId">Topic ID</label><input id="publishTopicId" placeholder="Select a draft topic"></div><div class="field"><label for="publishReviewer">Teacher reviewer name</label><input id="publishReviewer" placeholder="Qualified subject reviewer"></div></div>
   <div class="field"><label for="publishEvidence">Curriculum evidence note</label><textarea id="publishEvidence" placeholder="Describe source section, topic mapping and review evidence"></textarea></div>
@@ -232,7 +233,7 @@ async function captureCurriculumSource(){
    source_version:document.getElementById('sourceVersion').value.trim(),
    source_section:document.getElementById('sourceSection').value.trim(),
    notes:document.getElementById('sourceNotes').value.trim(),
-   source_kind:'official_nerdc',licence_status:'metadata_only'
+   source_kind:document.getElementById('sourceKind').value,licence_status:'metadata_only'
   },'POST');
   document.getElementById('topicSourceId').value=data.source_id;
   status.textContent='Source captured as '+data.source_id+'. It is not yet approved for publication.';
@@ -248,7 +249,7 @@ async function loadCurriculumSources(){
    const row=document.createElement('div');row.className='row';
    const detail=document.createElement('div');
    addAdminText(detail,'b',item.source_title+' · '+item.subject+' · '+item.class_level);
-   addAdminText(detail,'small',(item.verification_status||'')+' · '+(item.source_section||'No section')+' · '+item.id);
+   addAdminText(detail,'small',(item.verification_status||'')+' · '+(item.source_kind||'')+(item.source_kind==='synthetic_qa'?' (staging QA, not official)':'')+' · '+(item.source_section||'No section')+' · '+item.id);
    const action=document.createElement('button');action.className='btn secondary';action.textContent=item.verification_status==='source_captured'?'Approve source':'Copy ID';
    action.addEventListener('click',async()=>{if(item.verification_status==='source_captured')await reviewCurriculumSource(item.id);else{document.getElementById('topicSourceId').value=item.id;toast('Source ID selected')}});
    row.append(detail,action);box.append(row);
@@ -257,8 +258,9 @@ async function loadCurriculumSources(){
  }catch(e){box.textContent=e.message}
 }
 async function reviewCurriculumSource(id){
- const reviewer=prompt('Enter the qualified reviewer name who verified this source and its page/section reference:');
- if(!reviewer)return;
+ const input=document.getElementById('sourceReviewerName');
+ const reviewer=input?input.value.trim():'';
+ if(reviewer.length<2){toast('Enter the qualified reviewer name in the reviewer field first.');if(input)input.focus();return}
  try{await adminApi('/api/v1/admin/curriculum-sources/'+encodeURIComponent(id)+'/review',{verification_status:'approved',reviewer_name:reviewer},'POST');toast('Source approved.');loadCurriculumSources()}
  catch(e){toast(e.message)}
 }

@@ -698,7 +698,7 @@ def list_curriculum_topics():
     if error: return error
     class_level=request.args.get("class_level")
     subject_slug=request.args.get("subject")
-    if class_level and class_level not in {"SS1","SS2","SS3"}:
+    if class_level and class_level not in {"JSS1","JSS2","JSS3","SS1","SS2","SS3"}:
         return jsonify({"error":"invalid_class_level"}),400
     try:
         with connection() as conn:
@@ -749,7 +749,7 @@ def create_curriculum_source_record():
     source_kind=data.get("source_kind","official_nerdc")
     licence_status=data.get("licence_status","metadata_only")
     parsed=urlparse(url)
-    if class_level not in {"SS1","SS2","SS3"} or not isinstance(subject_slug,str):
+    if class_level not in {"JSS1","JSS2","JSS3","SS1","SS2","SS3"} or not isinstance(subject_slug,str):
         return jsonify({"error":"invalid_class_or_subject"}),400
     if not 5<=len(title)<=240 or not section or len(section)>500:
         return jsonify({"error":"source_title_and_section_required"}),400
@@ -812,7 +812,7 @@ def create_curriculum_topic_draft():
     slug=(data.get("slug") or "").strip().lower()
     title=(data.get("title") or "").strip()
     objectives=data.get("learning_objectives",[])
-    if class_level not in {"SS1","SS2","SS3"} or not isinstance(subject_slug,str):
+    if class_level not in {"JSS1","JSS2","JSS3","SS1","SS2","SS3"} or not isinstance(subject_slug,str):
         return jsonify({"error":"invalid_class_or_subject"}),400
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+){0,7}",slug):
         return jsonify({"error":"invalid_topic_slug"}),400
@@ -1074,7 +1074,7 @@ def set_video_slot():
     class_level = str(data.get("class_level") or "").strip()
     topic_title = str(data.get("topic_title") or "").strip()[:200]
     title = str(data.get("title") or "").strip()[:160] or None
-    if not subject_slug or class_level not in ("SS1", "SS2", "SS3") or not topic_title:
+    if not subject_slug or class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3") or not topic_title:
         return jsonify({"error": "invalid_topic",
                         "message": "subject_slug, class_level (SS1-SS3) and topic_title are required."}), 400
     try:

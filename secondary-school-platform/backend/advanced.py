@@ -38,7 +38,7 @@ import gamification
 
 try:
     import test_centre
-    SUBJECTS = list(test_centre.SUBJECTS)
+    SUBJECTS = list(test_centre.ALL_SUBJECTS)
 except Exception:  # pragma: no cover - test_centre always ships alongside
     SUBJECTS = [
         ("english-language", "English Language"),

@@ -230,7 +230,7 @@ def create_assessment():
     title, class_level = data.get("title"), data.get("class_level")
     if not isinstance(title, str) or not 3 <= len(title.strip()) <= 180:
         return jsonify({"error": "assessment_title_invalid"}), 400
-    if class_level not in {"SS1", "SS2", "SS3"}:
+    if class_level not in {"JSS1","JSS2","JSS3","SS1", "SS2", "SS3"}:
         return jsonify({"error": "invalid_class_level"}), 400
     try:
         subject_id = _uuid(data.get("subject_id"))

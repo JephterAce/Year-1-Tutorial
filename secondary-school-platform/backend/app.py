@@ -1172,6 +1172,33 @@ def load_staging_ai_drafted_topics_route():
         return jsonify({"error": "staging_topic_load_unavailable"}), 503
 
 
+@app.post("/api/v1/admin/staging-ai-drafted-lessons/load")
+def load_staging_ai_drafted_lessons_route():
+    if os.environ.get("APP_ENV", "").strip().lower() != "staging":
+        return jsonify({"error": "not_found"}), 404
+    payload = request.get_json(silent=True)
+    if request.data and payload != {}:
+        return jsonify({"error": "request_body_not_allowed"}), 400
+    session = _current_admin(require_csrf=True)
+    if not session:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    from database import connection
+    from staging_lesson_loader import load_ai_drafted_lessons
+    try:
+        with connection() as conn:
+            result = load_ai_drafted_lessons(
+                conn, session["admin_id"], session.get("email", ""))
+        return jsonify(result), 200
+    except Exception:
+        app.logger.exception("staging_ai_drafted_lessons_load failed")
+        return jsonify({"error": "staging_lesson_load_unavailable"}), 503
+
+
 @app.post("/api/v1/admin/diagnostics/smtp")
 def admin_smtp_diagnostic():
     # This endpoint is deliberately opt-in and staging-only. It sends only to

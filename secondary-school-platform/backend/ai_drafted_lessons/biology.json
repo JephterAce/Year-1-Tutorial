@@ -1,0 +1,3032 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Biology",
+  "subject_slug": "biology",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction/branches/careers",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Biology is the scientific study of living things, from bacteria in soil to tilapia in a pond and mango trees in a compound. It helps Nigerians improve farming, health, food storage and care of rivers, forests and wildlife.",
+        "learning_objectives": [
+          "Define biology and name its major branches.",
+          "Link branches of biology to everyday Nigerian problems.",
+          "Identify careers that use biological knowledge."
+        ],
+        "sections": [
+          {
+            "heading": "What biology studies",
+            "body": "Biologists ask testable questions about how organisms are built, how they obtain food and energy, how they reproduce, and how they interact with their surroundings. Careful observation, measurement, experiments and records separate a scientific conclusion from a mere opinion. For example, comparing maize growth with and without compost, while keeping water and sunlight similar, can show whether compost truly improves growth in that school garden."
+          },
+          {
+            "heading": "Major branches",
+            "body": "Botany studies plants, zoology studies animals, and microbiology studies organisms too small to see clearly without a microscope, such as many bacteria and fungi. Ecology examines relationships between organisms and their environment, genetics studies inheritance, and physiology investigates how body systems work. These branches overlap: studying cassava mosaic disease may involve plant physiology, viruses, insect carriers and farm ecology at the same time."
+          },
+          {
+            "heading": "Careers and responsibilities",
+            "body": "Biological knowledge supports doctors, nurses, pharmacists, laboratory scientists, veterinary officers, farmers, fisheries officers, teachers, conservation workers and food-quality inspectors. A fisheries officer may test pond water before stocking fingerlings, while a public-health worker tracks mosquito breeding sites. Because living things can be harmed by careless work, biologists must handle specimens humanely, dispose of waste safely and report results honestly. Good records also protect communities from avoidable harm."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Biology",
+            "definition": "The scientific study of living organisms and their interactions."
+          },
+          {
+            "term": "Microbiology",
+            "definition": "The study of microscopic organisms such as bacteria and many fungi."
+          },
+          {
+            "term": "Ecology",
+            "definition": "The study of interactions between organisms and their environment."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A school wants to know whether neem-leaf extract reduces aphids on okra. Design a fair test.",
+            "steps": [
+              "Choose two similar okra beds with similar aphid numbers.",
+              "Spray one bed with extract and the other with the same volume of water.",
+              "Keep watering, sunlight and counting method the same.",
+              "Count aphids on marked leaves after the same number of days and compare."
+            ],
+            "answer": "The bed with the greater fall in aphid numbers, under otherwise similar conditions, gives evidence about the extract; repeating the test strengthens the conclusion."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which branch mainly studies microscopic organisms?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Botany"
+            },
+            {
+              "id": "b",
+              "text": "Microbiology"
+            },
+            {
+              "id": "c",
+              "text": "Zoology"
+            },
+            {
+              "id": "d",
+              "text": "Geology"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Microbiology studies organisms such as bacteria that usually need a microscope to be seen clearly."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A fair test changes several conditions at once so results come faster.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "A fair test changes one main variable at a time so the cause of any difference can be identified."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student counts aphids on 6 leaves and finds 4 aphids on each leaf. How many aphids were counted in total?",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "6 × 4 = 24 aphids."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Characteristics of living things",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A goat, a hibiscus plant and the yeast used in baking are all alive, although they look very different. Living things share a set of characteristics that separate them from non-living objects such as stones, water and a parked motorcycle.",
+        "learning_objectives": [
+          "List the main characteristics of living things.",
+          "Give Nigerian examples of each characteristic.",
+          "Distinguish living, dead and non-living things with reasons."
+        ],
+        "sections": [
+          {
+            "heading": "Movement, nutrition and respiration",
+            "body": "Living things move, although plants usually move slowly, as when a young maize shoot bends towards light. They take in materials for nutrition: green plants make food by photosynthesis, while animals eat plants or other animals. Respiration releases energy from food inside cells. A running student, a sprouting bean seed and active yeast all respire, even though only the student shows obvious whole-body movement."
+          },
+          {
+            "heading": "Growth, reproduction and sensitivity",
+            "body": "Living things grow by making new cells and materials, not simply by swelling with water. They reproduce to produce new individuals, whether a hen lays eggs, a pawpaw produces seeds, or a yam sett sprouts. They also respond to stimuli: a goat turns towards a sound, roots grow downwards, and the sensitive plant folds its leaflets when touched. Such responses help survival."
+          },
+          {
+            "heading": "Excretion and the full picture",
+            "body": "Excretion removes waste products made by chemical reactions in cells, such as carbon dioxide from respiration and urea in urine. No single characteristic should be used alone: a car moves and uses fuel but does not grow, reproduce or maintain itself from within. A dry seed may appear inactive, yet it is alive if it can germinate when water, oxygen and suitable temperature are provided."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Nutrition",
+            "definition": "Taking in or making food materials needed for energy and growth."
+          },
+          {
+            "term": "Respiration",
+            "definition": "Chemical release of energy from food substances inside cells."
+          },
+          {
+            "term": "Stimulus",
+            "definition": "A change in the surroundings that can cause a response."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Decide whether a dry cowpea seed and a piece of charcoal are living.",
+            "steps": [
+              "Check for cells and the ability to carry out life processes.",
+              "Place the seed in moist conditions; it can germinate, grow and respire.",
+              "Charcoal came from wood but cannot feed, grow or reproduce.",
+              "Judge by the full set of characteristics, not appearance alone."
+            ],
+            "answer": "The cowpea seed is living but dormant; the charcoal is non-living material from a once-living plant."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which process releases energy from food inside cells?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Excretion"
+            },
+            {
+              "id": "b",
+              "text": "Respiration"
+            },
+            {
+              "id": "c",
+              "text": "Reproduction"
+            },
+            {
+              "id": "d",
+              "text": "Sensitivity"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Respiration is the chemical release of energy from food substances in cells."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Plants cannot respond to stimuli because they do not walk about.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Plants respond, for example shoots grow towards light and roots grow downwards."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "The characteristics commonly listed are movement, respiration, sensitivity, growth, reproduction, excretion and nutrition. How many are listed here?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "Count them: movement, respiration, sensitivity, growth, reproduction, excretion and nutrition make seven."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Classification (kingdoms)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "With millions of species on Earth, biologists need an organised system for naming and grouping organisms. Classification places organisms with shared features together, making it easier to study a tilapia, a mushroom, a mango tree or the bacteria that sour milk.",
+        "learning_objectives": [
+          "Explain why organisms are classified.",
+          "Name the five kingdoms commonly taught in school biology.",
+          "Place familiar Nigerian organisms in suitable kingdoms."
+        ],
+        "sections": [
+          {
+            "heading": "Why classify",
+            "body": "Classification is more than making lists. It shows relationships, helps scientists communicate across languages, and can predict features of a newly found organism from its relatives. A farmer who knows that cowpea and groundnut are legumes may expect root nodules containing nitrogen-fixing bacteria. Good classification uses several features, including cell structure, nutrition and reproduction, rather than size or habitat alone, which can mislead."
+          },
+          {
+            "heading": "The five kingdoms",
+            "body": "In the five-kingdom scheme often used in Nigerian secondary schools, Monera contains bacteria, Protista contains many single-celled eukaryotes such as Amoeba and Paramecium, and Fungi contains moulds, yeasts and mushrooms. Plantae contains plants such as maize and hibiscus, while Animalia contains animals such as goats, grasshoppers and tilapia. Scientists continue to revise classification as DNA evidence reveals deeper relationships. Viruses are not placed in these kingdoms."
+          },
+          {
+            "heading": "Using features carefully",
+            "body": "Bacteria have cells without a membrane-bound nucleus, so they belong to Monera in this scheme. Fungi absorb food from their surroundings and do not photosynthesise, even though a mushroom grows from the ground like a plant. Green plants make food using chlorophyll, while animals generally ingest food. Euglena is a useful warning: it can photosynthesise yet also move like an animal, so classification must weigh cell structure carefully."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Classification",
+            "definition": "Grouping organisms according to shared features and relationships."
+          },
+          {
+            "term": "Kingdom",
+            "definition": "A very broad group in classification, such as Plantae or Animalia."
+          },
+          {
+            "term": "Species",
+            "definition": "A group of organisms that can interbreed to produce fertile offspring under natural conditions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Classify a mushroom, a mango tree, a goat and the bacterium that causes cholera into kingdoms.",
+            "steps": [
+              "Mushroom: absorbs food, no chlorophyll, so Fungi.",
+              "Mango tree: photosynthetic plant, so Plantae.",
+              "Goat: multicellular animal that ingests food, so Animalia.",
+              "Cholera bacterium: bacterial cell without a membrane-bound nucleus, so Monera."
+            ],
+            "answer": "Mushroom–Fungi; mango–Plantae; goat–Animalia; cholera bacterium–Monera."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In the five-kingdom scheme, mushrooms belong to which kingdom?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Plantae"
+            },
+            {
+              "id": "b",
+              "text": "Animalia"
+            },
+            {
+              "id": "c",
+              "text": "Fungi"
+            },
+            {
+              "id": "d",
+              "text": "Monera"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Mushrooms are fungi; they absorb food and do not photosynthesise."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Classification should be based on habitat alone.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Several features, including cell structure, nutrition and reproduction, should be used."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many kingdoms are there in the five-kingdom scheme named in this lesson?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "Monera, Protista, Fungi, Plantae and Animalia make five kingdoms."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Organisation of life",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A human body is not a heap of separate parts. Cells form tissues, tissues build organs, and organs work together in systems. The same idea applies to a hibiscus plant, whose roots, stem and leaves depend on one another.",
+        "learning_objectives": [
+          "State the levels of organisation from cell to organism.",
+          "Give plant and animal examples at each level.",
+          "Explain division of labour in multicellular organisms."
+        ],
+        "sections": [
+          {
+            "heading": "From cells to tissues",
+            "body": "The cell is the basic structural and functional unit of life. Similar cells working together form a tissue: muscle tissue contracts, nerve tissue carries impulses, and xylem tissue conducts water in plants. A single-celled organism such as Amoeba must carry out feeding, movement and excretion within one cell, while multicellular organisms share tasks among many specialised cells. Specialisation makes each tissue efficient at its task."
+          },
+          {
+            "heading": "Organs and systems",
+            "body": "Different tissues combine to form an organ with a particular job. The heart contains muscle, nerve and connective tissues and pumps blood; a leaf contains photosynthetic tissue, veins and protective epidermis and makes food. Organs that cooperate form a system, such as the digestive system breaking down food or the root and shoot systems of a maize plant absorbing water and capturing light."
+          },
+          {
+            "heading": "The whole organism",
+            "body": "Systems must be coordinated if the organism is to survive. When a student runs to catch a bus in Lagos, muscles need more oxygen and glucose, so breathing and heart rate rise. In a wilting tomato plant, poor water uptake by roots affects leaf cells, photosynthesis and growth. Organisation therefore means both structure and teamwork: each level depends on the levels below and above it."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Tissue",
+            "definition": "A group of similar cells working together for a function."
+          },
+          {
+            "term": "Organ",
+            "definition": "A structure made of different tissues working together."
+          },
+          {
+            "term": "System",
+            "definition": "A group of organs cooperating to carry out major functions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Arrange these in order: heart, muscle cell, circulatory system, goat, cardiac muscle tissue.",
+            "steps": [
+              "Start with the smallest unit: muscle cell.",
+              "Similar cells form cardiac muscle tissue.",
+              "Tissues form the heart, an organ.",
+              "The heart works in the circulatory system of the goat."
+            ],
+            "answer": "Muscle cell → cardiac muscle tissue → heart → circulatory system → goat."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is the correct order of organisation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Organ → cell → tissue → system"
+            },
+            {
+              "id": "b",
+              "text": "Cell → tissue → organ → system"
+            },
+            {
+              "id": "c",
+              "text": "Tissue → system → cell → organ"
+            },
+            {
+              "id": "d",
+              "text": "System → organ → cell → tissue"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Cells form tissues, tissues form organs, and organs form systems."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A leaf is an organ because it contains different tissues working together.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "A leaf combines tissues such as epidermis, photosynthetic tissue and veins."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A diagram labels cell, tissue, organ, system and organism. How many levels of organisation are labelled?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "There are five levels in the list."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Cell structure",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cells are the building blocks of living things. A cheek cell, an onion epidermal cell and a leaf cell share some structures, but their differences match their jobs. Understanding these parts explains feeding, growth, inheritance and energy release.",
+        "learning_objectives": [
+          "Identify major cell structures and their functions.",
+          "Compare typical plant and animal cells.",
+          "Relate cell specialisation to function."
+        ],
+        "sections": [
+          {
+            "heading": "Shared structures",
+            "body": "Most plant and animal cells have a cell membrane controlling what enters and leaves, cytoplasm where many reactions occur, and a nucleus containing DNA that directs cell activities. Mitochondria release energy during aerobic respiration, while ribosomes make proteins. A muscle cell needs many mitochondria because contraction uses much energy; a cell making digestive enzymes needs many ribosomes. Membranes also separate reactions inside the cell."
+          },
+          {
+            "heading": "Plant cell features",
+            "body": "Typical plant cells also have a cellulose cell wall outside the membrane, giving support and shape. Chloroplasts containing chlorophyll capture light for photosynthesis in green parts such as mango leaves. A large permanent vacuole filled with cell sap helps keep the cell firm. Root hair cells have no chloroplasts because they are underground, showing that not every plant cell contains every plant feature."
+          },
+          {
+            "heading": "Specialised cells",
+            "body": "Cells become specialised by developing structures suited to their work. Red blood cells carry oxygen and, in humans, lose their nucleus to make more room for haemoglobin. Sperm cells have a tail for swimming, nerve cells are long for carrying impulses, and root hair cells have a long projection increasing surface area for absorbing water and mineral ions from soil."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Nucleus",
+            "definition": "Cell structure containing DNA that controls cell activities."
+          },
+          {
+            "term": "Mitochondrion",
+            "definition": "Structure where much energy is released during aerobic respiration."
+          },
+          {
+            "term": "Chloroplast",
+            "definition": "Plant cell structure containing chlorophyll for photosynthesis."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student sees a cell with a cell wall, chloroplasts and a large vacuole. Identify it and justify the answer.",
+            "steps": [
+              "Cell wall and large permanent vacuole point to a plant cell.",
+              "Chloroplasts show it comes from a green, photosynthetic part.",
+              "Animal cells lack a cellulose wall and chloroplasts."
+            ],
+            "answer": "It is a plant cell, probably from a leaf or another green tissue."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which structure controls the activities of most cells?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Vacuole"
+            },
+            {
+              "id": "b",
+              "text": "Nucleus"
+            },
+            {
+              "id": "c",
+              "text": "Cell wall"
+            },
+            {
+              "id": "d",
+              "text": "Cytoplasm"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The nucleus contains DNA that directs cell activities."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Every plant cell contains chloroplasts.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Root cells underground usually lack chloroplasts because they receive no light."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A microscope field shows 3 rows of 8 onion cells. How many cells are shown?",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "3 × 8 = 24 cells."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Cell and environment (diffusion/osmosis)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cells constantly exchange substances with their surroundings. Oxygen enters a fish through its gills, water enters root hairs from soil, and a piece of yam placed in strong salt solution loses water. Diffusion and osmosis explain much of this movement.",
+        "learning_objectives": [
+          "Define diffusion and osmosis.",
+          "Predict movement of water into or out of cells.",
+          "Explain examples such as wilting and turgor."
+        ],
+        "sections": [
+          {
+            "heading": "Diffusion",
+            "body": "Diffusion is the net movement of particles from a region of higher concentration to a region of lower concentration, down a concentration gradient. It needs no energy from the cell. Oxygen diffuses from water into fish blood at the gills, and carbon dioxide diffuses out. Diffusion is faster over short distances and across large surface areas, which is why gills and alveoli are thin and folded."
+          },
+          {
+            "heading": "Osmosis in cells",
+            "body": "Osmosis is the movement of water through a partially permeable membrane from a dilute solution to a more concentrated solution. If a plant cell is placed in dilute solution, water enters, the vacuole swells and the cell becomes turgid, pressing against the wall. In concentrated salt solution, water leaves, the cytoplasm shrinks from the wall and the cell is plasmolysed."
+          },
+          {
+            "heading": "Why it matters",
+            "body": "Turgid cells help soft stems and leaves stay firm; when many cells lose water in dry harmattan weather, a pepper plant wilts. Animal cells have no wall, so they may burst in very dilute solution or shrink in concentrated solution. Farmers use this knowledge when applying fertiliser: too much fertiliser makes soil solution concentrated and can draw water out of roots."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Diffusion",
+            "definition": "Net movement of particles from higher to lower concentration."
+          },
+          {
+            "term": "Osmosis",
+            "definition": "Movement of water through a partially permeable membrane from dilute to more concentrated solution."
+          },
+          {
+            "term": "Turgid",
+            "definition": "Firm because water has entered a plant cell and pressed cytoplasm against the wall."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Two yam strips each weigh 10 g. After 30 minutes in solutions, strip A weighs 11 g and strip B weighs 8 g. Interpret the results.",
+            "steps": [
+              "Strip A gained 1 g, so water entered by osmosis; its solution was more dilute than cell sap.",
+              "Strip B lost 2 g, so water left by osmosis; its solution was more concentrated than cell sap.",
+              "Percentage change for A is +10% and for B is −20%."
+            ],
+            "answer": "A was in a dilute solution and B in a concentrated solution."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Osmosis is the movement of water through a partially permeable membrane from:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Concentrated to dilute solution"
+            },
+            {
+              "id": "b",
+              "text": "Dilute to more concentrated solution"
+            },
+            {
+              "id": "c",
+              "text": "Low pressure to high pressure only"
+            },
+            {
+              "id": "d",
+              "text": "Inside a nucleus to outside"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Water moves by osmosis from a dilute solution to a more concentrated solution."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Diffusion requires energy released by respiration.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Diffusion is passive movement down a concentration gradient."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A potato strip increases in mass from 20 g to 22 g. What is the percentage increase?",
+          "answer_key": {
+            "value": 10
+          },
+          "explanation": "Increase = 2 g; 2 ÷ 20 × 100 = 10%."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Nutrition in plants/animals",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nutrition is how organisms obtain materials for energy, growth and repair. A maize plant makes its own food in sunlight, while a goat, a grasshopper and a student must eat food made by other organisms.",
+        "learning_objectives": [
+          "Describe photosynthesis and its requirements.",
+          "Compare autotrophic and heterotrophic nutrition.",
+          "Explain why a balanced diet matters."
+        ],
+        "sections": [
+          {
+            "heading": "Photosynthesis in plants",
+            "body": "Green plants are autotrophs: they make glucose from carbon dioxide and water using light energy captured by chlorophyll, releasing oxygen. The glucose may be used in respiration, stored as starch in yam tubers, or built into cellulose and proteins with mineral ions from soil. Light intensity, carbon dioxide concentration and temperature can limit the rate, so a shaded okra plant grows more slowly than one in open sun."
+          },
+          {
+            "heading": "Animal nutrition",
+            "body": "Animals are heterotrophs and must ingest food. Herbivores such as goats eat grasses and leaves, carnivores such as lions eat other animals, and omnivores such as humans eat both plant and animal foods. Some organisms feed differently: fungi absorb digested food, and parasites such as tapeworms live in or on a host. Teeth, beaks and digestive systems are adapted to the food eaten."
+          },
+          {
+            "heading": "Nutrients and health",
+            "body": "A balanced diet supplies carbohydrates and fats for energy, proteins for growth and repair, vitamins and mineral salts for protection and regulation, fibre for gut movement, and water. Nigerian meals can be balanced by combining foods such as beans, rice, vegetables, fish, eggs and fruit. Too little protein can stunt growth, while excess energy intake over time can lead to obesity and related diseases."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Autotroph",
+            "definition": "Organism that makes its own food, usually by photosynthesis."
+          },
+          {
+            "term": "Photosynthesis",
+            "definition": "Making glucose from carbon dioxide and water using light energy."
+          },
+          {
+            "term": "Balanced diet",
+            "definition": "Diet containing all needed nutrients in suitable amounts."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A destarched hibiscus leaf is partly covered with foil and left in sunlight, then tested with iodine. Predict the result.",
+            "steps": [
+              "Destarching removes stored starch so new starch can be detected.",
+              "Uncovered parts photosynthesise and make starch, turning blue-black with iodine.",
+              "Covered parts receive no light, make no starch and stay brownish-yellow."
+            ],
+            "answer": "Only the uncovered part turns blue-black, showing light is needed for photosynthesis."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which substances are raw materials for photosynthesis?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Glucose and oxygen"
+            },
+            {
+              "id": "b",
+              "text": "Carbon dioxide and water"
+            },
+            {
+              "id": "c",
+              "text": "Starch and protein"
+            },
+            {
+              "id": "d",
+              "text": "Nitrogen and glucose"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Plants use carbon dioxide and water, with light energy, to make glucose."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fungi make food by photosynthesis because they grow on soil.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Fungi have no chlorophyll; they absorb food from living or dead matter."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A meal contains 50 g carbohydrate, 20 g protein and 10 g fat. What is the total mass of these three nutrients in grams?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "50 + 20 + 10 = 80 g."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Transport in plants/animals",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Food made in a mango leaf must reach roots and fruits, while oxygen taken in by a student's lungs must reach the toes. Transport systems move materials around organisms too large for diffusion alone.",
+        "learning_objectives": [
+          "Describe transport in flowering plants.",
+          "Outline the human circulatory system.",
+          "Explain why large organisms need transport systems."
+        ],
+        "sections": [
+          {
+            "heading": "Transport in plants",
+            "body": "Xylem vessels carry water and mineral ions from roots to leaves, mainly upwards, driven largely by evaporation from leaves called transpiration. Phloem tubes carry dissolved sugars from leaves to growing or storage parts such as fruits and yam tubers; this is translocation. Root hairs absorb water, and stomata in leaves allow gas exchange but also lose water vapour, especially on hot, windy days."
+          },
+          {
+            "heading": "Transport in animals",
+            "body": "In humans, the heart pumps blood through arteries away from the heart, capillaries where exchange with cells occurs, and veins back to the heart. Red blood cells carry oxygen, plasma carries dissolved substances, white blood cells defend against disease, and platelets help clotting. Fish have a single circulation, while mammals have a double circulation separating oxygenated and deoxygenated blood. Valves in veins and heart prevent backflow."
+          },
+          {
+            "heading": "Why diffusion is not enough",
+            "body": "Diffusion works well over tiny distances but is far too slow across a large body. A student sprinting in Abuja needs rapid delivery of oxygen and glucose to leg muscles and rapid removal of carbon dioxide. Transport systems solve this by moving materials in bulk, then letting diffusion complete the short final step between capillaries and cells, or between leaf veins and photosynthetic cells."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Xylem",
+            "definition": "Plant tissue conducting water and mineral ions, mainly upwards."
+          },
+          {
+            "term": "Phloem",
+            "definition": "Plant tissue transporting dissolved sugars around the plant."
+          },
+          {
+            "term": "Capillary",
+            "definition": "Tiny blood vessel where exchange with body cells occurs."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A ring of bark including phloem is removed from a mango branch, but xylem is left. Predict the effect above the ring.",
+            "steps": [
+              "Leaves still receive water through intact xylem, so they may not wilt at once.",
+              "Sugars made in leaves cannot move down past the ring through phloem.",
+              "Sugars accumulate above the ring and that part may swell."
+            ],
+            "answer": "Swelling above the ring shows phloem transports sugars from leaves to other parts."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which tissue carries water from roots to leaves?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Phloem"
+            },
+            {
+              "id": "b",
+              "text": "Xylem"
+            },
+            {
+              "id": "c",
+              "text": "Epidermis"
+            },
+            {
+              "id": "d",
+              "text": "Cambium only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Xylem vessels conduct water and mineral ions upwards."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Arteries always carry oxygenated blood.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "The pulmonary artery carries deoxygenated blood from the heart to the lungs."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student's heart beats 72 times per minute. How many beats is that in 5 minutes at the same rate?",
+          "answer_key": {
+            "value": 360
+          },
+          "explanation": "72 × 5 = 360 beats."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Tissues/supporting systems",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A plantain stem stands upright without bones, while a goat needs a skeleton to support its body and protect organs. Tissues and supporting systems give shape, strength, movement and protection.",
+        "learning_objectives": [
+          "Name plant supporting tissues and their roles.",
+          "Describe functions of the animal skeleton.",
+          "Compare support in plants and animals."
+        ],
+        "sections": [
+          {
+            "heading": "Support in plants",
+            "body": "Plant cells gain firmness when turgid, as water presses against cellulose walls. Collenchyma gives flexible support in growing stems, while sclerenchyma and xylem vessels have thickened, often lignified walls giving strength. A young okra stem bends in wind without snapping, but old woody stems of a mango tree support heavy branches because much secondary xylem has formed. Woody support also resists strong seasonal winds."
+          },
+          {
+            "heading": "Animal skeletons",
+            "body": "Animals may have a hydrostatic skeleton, as in earthworms; an exoskeleton, as in grasshoppers and crabs; or an endoskeleton, as in fish, goats and humans. The human skeleton supports the body, protects the brain, heart and lungs, allows movement with muscles at joints, produces blood cells in bone marrow, and stores minerals such as calcium. Skeleton size also limits how large animals grow."
+          },
+          {
+            "heading": "Joints, muscles and posture",
+            "body": "Bones meet at joints. Hinge joints at the knee and elbow allow movement mainly in one plane, while ball-and-socket joints at the shoulder and hip allow wider movement. Cartilage reduces friction and ligaments hold bones together; tendons attach muscles to bones. Good posture, exercise and enough calcium and vitamin D help keep bones strong, while fractures need prompt medical care."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Collenchyma",
+            "definition": "Living plant tissue giving flexible support to growing parts."
+          },
+          {
+            "term": "Exoskeleton",
+            "definition": "Hard outer skeleton, as in insects and crabs."
+          },
+          {
+            "term": "Ligament",
+            "definition": "Tough tissue connecting bone to bone at a joint."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain why a wilting pepper plant droops even though its stem tissues are still present.",
+            "steps": [
+              "Support in soft stems depends partly on turgid cells.",
+              "When water is lost, cells become flaccid and press less against their walls.",
+              "The stem can no longer hold leaves upright, so it droops.",
+              "Watering restores turgor if cells are not badly damaged."
+            ],
+            "answer": "Drooping is mainly loss of turgor; watering can restore firmness."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which tissue gives flexible support in growing plant stems?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Collenchyma"
+            },
+            {
+              "id": "b",
+              "text": "Phloem"
+            },
+            {
+              "id": "c",
+              "text": "Epidermis"
+            },
+            {
+              "id": "d",
+              "text": "Mesophyll"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Collenchyma supports growing parts while allowing bending."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Ligaments attach muscles to bones.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Tendons attach muscles to bones; ligaments connect bone to bone."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A grasshopper has 3 pairs of walking legs. How many walking legs does it have?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "3 pairs × 2 = 6 legs."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Basic ecology",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Ecology studies how organisms live together and with their surroundings. A school garden, the Lagos Lagoon and a savanna grassland each contain living organisms interacting with light, water, soil and one another.",
+        "learning_objectives": [
+          "Define key ecological terms.",
+          "Construct simple food chains and webs.",
+          "Explain energy flow and interdependence."
+        ],
+        "sections": [
+          {
+            "heading": "Organisms and environment",
+            "body": "A habitat is where an organism lives, a population is all members of one species in an area, and a community is all the populations living together. The ecosystem includes the community plus non-living factors such as rainfall, temperature, soil and sunlight. Tilapia in a pond depend on dissolved oxygen and algae, while also being affected by fishing and pollution."
+          },
+          {
+            "heading": "Feeding relationships",
+            "body": "Producers such as grasses and algae make food by photosynthesis. Herbivores eat producers, carnivores eat other animals, and decomposers such as fungi and bacteria break down dead matter, returning nutrients to soil. A food chain might run grass → grasshopper → frog → snake. In reality, most organisms eat or are eaten by several species, forming a food web. Arrows in food chains show energy transfer direction."
+          },
+          {
+            "heading": "Energy and change",
+            "body": "Energy flows from producers through consumers, but much is lost as heat, movement, waste and uneaten parts at each step, so food chains are usually short. Removing frogs from a rice farm could increase insect pests and reduce food for snakes and birds. Ecology therefore helps Nigerians manage farms, fisheries and forests without destroying the relationships that keep them productive."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Habitat",
+            "definition": "Place where an organism normally lives."
+          },
+          {
+            "term": "Producer",
+            "definition": "Organism that makes its own food, usually by photosynthesis."
+          },
+          {
+            "term": "Decomposer",
+            "definition": "Organism that breaks down dead matter and wastes."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "In a pond, algae are eaten by small crustaceans, which are eaten by tilapia fingerlings, which are eaten by a heron. Write the food chain and name the producer.",
+            "steps": [
+              "Start with the organism that makes food: algae.",
+              "Arrows point to the eater: algae → crustaceans → tilapia fingerlings → heron.",
+              "Algae are producers; the others are consumers."
+            ],
+            "answer": "Algae → crustaceans → tilapia fingerlings → heron; algae are the producers."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which organisms return nutrients from dead matter to the soil?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Producers"
+            },
+            {
+              "id": "b",
+              "text": "Decomposers"
+            },
+            {
+              "id": "c",
+              "text": "Herbivores"
+            },
+            {
+              "id": "d",
+              "text": "Predators"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Decomposers such as fungi and bacteria break down dead matter."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Energy is recycled completely through a food chain with no losses.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Much energy is lost as heat and in waste at each feeding level."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A food chain has grass, grasshopper, frog and snake. How many consumer levels are there?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Grasshopper, frog and snake are consumers, making three consumer levels."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Growth/irritability/movement",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Growth, irritability and movement help organisms survive and reproduce. A bean seedling grows towards light, a goat turns at a sudden sound, and a grasshopper jumps away from danger.",
+        "learning_objectives": [
+          "Distinguish growth from simple swelling or movement.",
+          "Explain irritability with plant and animal examples.",
+          "Describe types of movement in organisms."
+        ],
+        "sections": [
+          {
+            "heading": "Growth",
+            "body": "Growth is a permanent increase in size and dry mass resulting from cell division, cell enlargement and making new materials. A maize seedling grows as roots and shoot lengthen and new leaves form. Animals grow in a more limited pattern and eventually reach adult size, while many plants keep growing at root and shoot tips throughout life. Food, water, light and health affect growth rate."
+          },
+          {
+            "heading": "Irritability",
+            "body": "Irritability, or sensitivity, is the ability to detect and respond to stimuli. Plant shoots grow towards light, roots grow towards water and downwards, and some flowers open or close with light. Animals use sense organs and nerves for faster responses: a student pulls a hand from a hot pot, and a tilapia darts away from a shadow over the pond."
+          },
+          {
+            "heading": "Movement",
+            "body": "Movement may involve the whole organism, as in walking, swimming and flying, or only parts, as in a beating heart, waving cilia, or opening stomata. Amoeba flows by pseudopodia, Euglena swims with a flagellum, and earthworms move by contracting muscles against a fluid-filled body. Movement helps organisms find food, escape enemies, find mates and disperse seeds or offspring. Cilia also sweep mucus from human airways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Growth",
+            "definition": "Permanent increase in size and dry mass of an organism."
+          },
+          {
+            "term": "Irritability",
+            "definition": "Ability to detect and respond to stimuli."
+          },
+          {
+            "term": "Stimulus",
+            "definition": "Change in the environment that causes a response."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A potted hibiscus near a window bends towards the light. Explain this response.",
+            "steps": [
+              "Light is the stimulus and the shoot tip detects its direction.",
+              "Cells on the shaded side elongate more than those on the lit side.",
+              "Unequal growth bends the shoot towards light.",
+              "This improves light capture for photosynthesis."
+            ],
+            "answer": "The shoot shows positive phototropism, bending towards light by unequal growth."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which response is a plant shoot growing towards light?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Geotropism"
+            },
+            {
+              "id": "b",
+              "text": "Phototropism"
+            },
+            {
+              "id": "c",
+              "text": "Hydrotropism"
+            },
+            {
+              "id": "d",
+              "text": "Thigmotropism"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Growth towards light is positive phototropism."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A balloon getting bigger as air is pumped in is an example of growth.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Growth is a permanent increase in living material, not inflation with air."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A seedling grows from 6 cm to 15 cm in 3 days. What is its average growth per day in centimetres?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Growth = 9 cm; 9 ÷ 3 = 3 cm per day."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Reproduction (asexual/sexual, plants/animals, reproductive health)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Reproduction produces new individuals and continues a species. Yam can be propagated from setts, hibiscus from stem cuttings, and humans reproduce sexually. Understanding reproduction also supports respectful, healthy choices.",
+        "learning_objectives": [
+          "Compare asexual and sexual reproduction.",
+          "Describe reproduction in flowering plants and animals.",
+          "State basic reproductive-health practices."
+        ],
+        "sections": [
+          {
+            "heading": "Asexual and sexual reproduction",
+            "body": "Asexual reproduction involves one parent and produces offspring genetically identical to the parent, as in bacteria dividing, yeast budding, or cassava grown from stem cuttings. It is fast and useful in farming but offers little variation if disease strikes. Sexual reproduction involves gametes from two parents, usually sperm and egg, producing varied offspring that may adapt better to changing conditions."
+          },
+          {
+            "heading": "Plants and animals",
+            "body": "In flowering plants, pollination transfers pollen to a stigma, fertilisation joins male and female gametes, and seeds form inside fruits. Insects, wind, birds and bats can pollinate flowers such as okra and mango. In mammals, fertilisation is internal, the embryo develops in the uterus, and the young are nourished after birth with milk. Fish and frogs often fertilise eggs externally in water."
+          },
+          {
+            "heading": "Reproductive health",
+            "body": "Reproductive health means caring for the reproductive system and making informed, respectful decisions. It includes good hygiene, avoiding sexually transmitted infections including HIV through abstinence or correct condom use, seeking medical care for symptoms, and understanding that pregnancy should be planned when partners are mature and able to care for a child. Consent, respect and accurate information from health workers are essential."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Gamete",
+            "definition": "Sex cell, such as sperm or egg, used in sexual reproduction."
+          },
+          {
+            "term": "Fertilisation",
+            "definition": "Fusion of male and female gametes to form a zygote."
+          },
+          {
+            "term": "Pollination",
+            "definition": "Transfer of pollen from anther to stigma."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A farmer plants cassava stem cuttings from one healthy plant and also grows cassava from seeds. Compare the offspring.",
+            "steps": [
+              "Cuttings reproduce asexually, so plants are genetically identical to the parent.",
+              "Seed offspring come from sexual reproduction and vary genetically.",
+              "Identical cuttings give uniform yield but share susceptibility to disease.",
+              "Varied seedlings may include some resistant plants."
+            ],
+            "answer": "Cuttings give uniform clones; seedlings give variation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is an example of asexual reproduction?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cassava from stem cuttings"
+            },
+            {
+              "id": "b",
+              "text": "Maize from seeds"
+            },
+            {
+              "id": "c",
+              "text": "Goat giving birth"
+            },
+            {
+              "id": "d",
+              "text": "Frog eggs fertilised in water"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Stem cuttings involve one parent and produce clones."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Sexual reproduction usually produces genetically varied offspring.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Combining gametes from two parents creates new genetic combinations."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A flower has 5 petals and 10 stamens. How many more stamens than petals does it have?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "10 − 5 = 5 more stamens."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Growth/germination",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A dry maize grain looks lifeless, yet with water and warmth it can produce roots and a shoot within days. Germination begins growth, and measuring seedlings shows how conditions affect development.",
+        "learning_objectives": [
+          "State conditions needed for germination.",
+          "Describe stages of germination in maize and beans.",
+          "Measure and interpret growth data."
+        ],
+        "sections": [
+          {
+            "heading": "Conditions for germination",
+            "body": "Most seeds need water, oxygen and a suitable temperature to germinate. Water softens the seed coat, activates enzymes and allows food reserves to be digested and moved to the growing embryo. Oxygen is needed for respiration to release energy. Light is not required by many seeds, such as maize and cowpea, although some small seeds germinate better in light. Dormant seeds may also need time or special treatment."
+          },
+          {
+            "heading": "Stages of germination",
+            "body": "In maize, the radicle emerges first and grows downwards to form roots, then the coleoptile pushes the young shoot upwards. In beans, the hypocotyl may lift the cotyledons above soil. Stored starch, protein and oil are broken down by enzymes into soluble substances used by growing cells. Once green leaves open, photosynthesis begins and the seedling depends less on stored food."
+          },
+          {
+            "heading": "Measuring growth",
+            "body": "Growth can be measured by height, leaf number, fresh mass or dry mass. Dry mass is more reliable because fresh mass changes with water content. When a seed germinates, dry mass first falls as stored food is respired, then rises when photosynthesis exceeds respiration. Farmers test seed viability before planting so they do not waste land and labour on dead seed."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Germination",
+            "definition": "Development of a seed into a seedling when conditions are suitable."
+          },
+          {
+            "term": "Radicle",
+            "definition": "Embryonic root that usually emerges first during germination."
+          },
+          {
+            "term": "Dormancy",
+            "definition": "Period when a living seed does not germinate even though it is alive."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Out of 50 cowpea seeds placed on moist cotton wool, 42 germinate. Calculate percentage germination and interpret it.",
+            "steps": [
+              "Percentage germination = germinated ÷ total × 100.",
+              "42 ÷ 50 × 100 = 84%.",
+              "Most seeds are viable, but the farmer should sow a little extra to allow for failures."
+            ],
+            "answer": "Percentage germination is 84%, showing good seed viability."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which condition is not generally required for germination of maize seed?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Water"
+            },
+            {
+              "id": "b",
+              "text": "Oxygen"
+            },
+            {
+              "id": "c",
+              "text": "Suitable temperature"
+            },
+            {
+              "id": "d",
+              "text": "Strong light"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Maize seeds can germinate in darkness if water, oxygen and suitable temperature are present."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The radicle usually emerges before the shoot during germination.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The embryonic root emerges first to absorb water and anchor the seedling."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If 36 out of 40 seeds germinate, what is the percentage germination?",
+          "answer_key": {
+            "value": 90
+          },
+          "explanation": "36 ÷ 40 × 100 = 90%."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Respiration",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Every living cell needs energy to grow, move substances and build new materials. Respiration releases that energy from food, whether in a sprinting student, a germinating bean or yeast raising dough.",
+        "learning_objectives": [
+          "Write the word equation for aerobic respiration.",
+          "Compare aerobic and anaerobic respiration.",
+          "Explain gas exchange surfaces."
+        ],
+        "sections": [
+          {
+            "heading": "Aerobic respiration",
+            "body": "Aerobic respiration uses oxygen to break down glucose completely into carbon dioxide and water, releasing much energy. It occurs mainly in mitochondria. A student running, a goat grazing and roots absorbing mineral ions all depend on this energy. Breathing moves air into and out of lungs, but respiration itself is the chemical process inside cells, so the two terms should not be confused."
+          },
+          {
+            "heading": "Anaerobic respiration",
+            "body": "When oxygen is insufficient, some cells respire anaerobically and release less energy. In human muscles during vigorous exercise, glucose forms lactic acid, which can cause fatigue and cramps. Yeast produces ethanol and carbon dioxide, a process used in baking and brewing. Some bacteria also respire without oxygen. Anaerobic respiration is useful briefly but cannot sustain most animal cells for long."
+          },
+          {
+            "heading": "Gas exchange",
+            "body": "Gas exchange surfaces are thin, moist and have a large surface area, with a good blood supply in animals. Human alveoli, fish gills and insect tracheoles fit this pattern, while plant leaves exchange gases through stomata. Tilapia in a poorly aerated pond may gasp at the surface because dissolved oxygen is low. Keeping pond water clean and not overstocking fish helps maintain oxygen levels."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Aerobic respiration",
+            "definition": "Release of energy from glucose using oxygen."
+          },
+          {
+            "term": "Anaerobic respiration",
+            "definition": "Release of energy from glucose without oxygen, producing less energy."
+          },
+          {
+            "term": "Alveolus",
+            "definition": "Tiny air sac in the lung where gas exchange occurs."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student measures breathing rate as 16 breaths per minute at rest and 32 after running. Explain the change.",
+            "steps": [
+              "Running muscles respire faster and need more oxygen.",
+              "They also produce more carbon dioxide to remove.",
+              "Breathing rate and depth increase, bringing in more air.",
+              "Heart rate also rises to deliver oxygen faster."
+            ],
+            "answer": "Breathing doubles to supply oxygen and remove carbon dioxide during exercise."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "What are the products of aerobic respiration in cells?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Glucose and oxygen"
+            },
+            {
+              "id": "b",
+              "text": "Carbon dioxide, water and energy"
+            },
+            {
+              "id": "c",
+              "text": "Lactic acid only"
+            },
+            {
+              "id": "d",
+              "text": "Ethanol and carbon dioxide"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Glucose + oxygen → carbon dioxide + water + energy."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Breathing and respiration mean exactly the same thing.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Breathing moves air; respiration is energy release inside cells."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Breathing rate rises from 15 to 30 breaths per minute. By how many breaths per minute did it increase?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "30 − 15 = 15 breaths per minute."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Excretion",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cells produce waste substances that would poison the body if they accumulated. Excretion removes metabolic wastes such as carbon dioxide, urea and excess salts, keeping the internal environment suitable for life.",
+        "learning_objectives": [
+          "Define excretion and distinguish it from egestion.",
+          "Describe roles of lungs, skin, liver and kidneys.",
+          "Explain urine formation simply."
+        ],
+        "sections": [
+          {
+            "heading": "What excretion means",
+            "body": "Excretion is removal of waste products of metabolism. Carbon dioxide from respiration is exhaled by the lungs, urea made in the liver is removed by kidneys in urine, and sweat removes water, salts and a little urea through skin. Egestion is different: it removes undigested food as faeces, and that material was never part of body cells. Plants excrete some wastes into vacuoles, bark or fallen leaves."
+          },
+          {
+            "heading": "The kidney",
+            "body": "Each kidney contains many nephrons. Blood is filtered under pressure in the glomerulus, and useful substances such as glucose, amino acids, salts and much water are reabsorbed into blood. Urea, excess salts and excess water remain to form urine, which passes through ureters to the bladder and out through the urethra. Drinking enough clean water helps kidneys work, especially in hot weather."
+          },
+          {
+            "heading": "Balance and health",
+            "body": "Excretion also regulates water and salt balance. On a hot day in Sokoto, more water is lost in sweat, so urine becomes smaller in volume and more concentrated. Kidney failure is dangerous because urea and excess fluid build up; dialysis or transplant may be needed. Avoiding misuse of drugs and treating infections promptly helps protect kidneys. Persistent swelling or reduced urine needs medical attention."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Excretion",
+            "definition": "Removal of metabolic waste products from the body."
+          },
+          {
+            "term": "Urea",
+            "definition": "Nitrogenous waste made in the liver from excess amino acids."
+          },
+          {
+            "term": "Nephron",
+            "definition": "Filtering unit of the kidney where urine is formed."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "After football on a hot afternoon, a student's urine is dark yellow and small in volume. Explain why.",
+            "steps": [
+              "Much water was lost as sweat to cool the body.",
+              "Blood water level falls, so kidneys reabsorb more water.",
+              "Less water remains in urine, making it concentrated and darker.",
+              "Drinking water restores balance."
+            ],
+            "answer": "Kidneys conserved water after sweating, producing concentrated urine."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which organ makes urea from excess amino acids?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kidney"
+            },
+            {
+              "id": "b",
+              "text": "Liver"
+            },
+            {
+              "id": "c",
+              "text": "Lung"
+            },
+            {
+              "id": "d",
+              "text": "Skin"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The liver converts excess amino acids to urea; kidneys remove it in urine."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Removal of faeces is excretion.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Faeces removal is egestion of undigested food, not metabolic waste."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A person produces about 1.5 litres of urine daily. How many litres is that in 4 days at the same rate?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "1.5 × 4 = 6 litres."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Digestion",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A plate of rice and beans must be broken into small soluble molecules before cells can use it. Digestion combines mechanical breakdown, such as chewing, with chemical digestion by enzymes.",
+        "learning_objectives": [
+          "Outline the human digestive system.",
+          "State roles of major digestive enzymes.",
+          "Explain absorption in the small intestine."
+        ],
+        "sections": [
+          {
+            "heading": "Mouth to stomach",
+            "body": "Teeth cut and grind food while saliva moistens it and amylase begins starch digestion. The oesophagus pushes food to the stomach by peristalsis. Stomach acid kills many microbes and provides the right conditions for pepsin, which begins protein digestion. Churning mixes food into a semi-liquid chyme. Eating slowly and chewing well helps digestion and reduces choking risk. The epiglottis helps prevent food entering airways."
+          },
+          {
+            "heading": "Small intestine and enzymes",
+            "body": "Most digestion and absorption occur in the small intestine. Bile from the liver, stored in the gall bladder, emulsifies fats into small droplets. Pancreatic and intestinal enzymes complete digestion: amylase breaks starch to maltose and then glucose, proteases break proteins to amino acids, and lipase breaks fats to fatty acids and glycerol. Enzymes work best at suitable temperature and pH."
+          },
+          {
+            "heading": "Absorption and the large intestine",
+            "body": "Villi lining the small intestine give a huge surface area, are thin-walled and rich in blood capillaries, so glucose and amino acids pass quickly into blood. Fatty acids and glycerol enter lacteals. The large intestine absorbs water and salts, forming faeces. Fibre from vegetables and whole grains adds bulk and helps prevent constipation, while clean food and water reduce diarrhoeal disease."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Enzyme",
+            "definition": "Biological catalyst that speeds up a chemical reaction."
+          },
+          {
+            "term": "Villus",
+            "definition": "Finger-like projection in the small intestine increasing absorption surface."
+          },
+          {
+            "term": "Peristalsis",
+            "definition": "Wave of muscle contraction pushing food along the gut."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student chews bread for a long time and it begins to taste sweet. Explain.",
+            "steps": [
+              "Saliva contains amylase.",
+              "Amylase begins breaking starch in bread into maltose, a sugar.",
+              "Maltose tastes sweet, so prolonged chewing makes bread taste sweeter."
+            ],
+            "answer": "Salivary amylase converts some starch to sweet maltose."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Where does most absorption of digested food occur?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Stomach"
+            },
+            {
+              "id": "b",
+              "text": "Small intestine"
+            },
+            {
+              "id": "c",
+              "text": "Large intestine"
+            },
+            {
+              "id": "d",
+              "text": "Oesophagus"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Villi in the small intestine absorb most digested food."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Bile is an enzyme that digests fat.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Bile emulsifies fat into droplets; lipase digests fat chemically."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Food takes about 4 hours to leave the stomach and 5 hours in the small intestine. What is the total of these two times in hours?",
+          "answer_key": {
+            "value": 9
+          },
+          "explanation": "4 + 5 = 9 hours."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Transport",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Transport links every part of an organism. In SS2, focus on how blood, xylem and phloem move substances efficiently, and how structure matches function in vessels and the heart.",
+        "learning_objectives": [
+          "Compare arteries, veins and capillaries.",
+          "Describe the path of blood through the heart.",
+          "Explain transpiration and translocation."
+        ],
+        "sections": [
+          {
+            "heading": "Blood vessels",
+            "body": "Arteries have thick muscular and elastic walls to withstand high pressure as blood leaves the heart. Veins have thinner walls and valves to prevent backflow as blood returns at lower pressure. Capillaries are one cell thick, allowing exchange of oxygen, glucose, carbon dioxide and wastes with tissues. In the legs, muscle contractions help squeeze veins and return blood upwards. Pulse is felt where arteries lie near skin."
+          },
+          {
+            "heading": "The heart and circulation",
+            "body": "The right side of the heart receives deoxygenated blood from the body and pumps it to the lungs. The left side receives oxygenated blood from lungs and pumps it to the body; its wall is thicker because it pumps further. Valves prevent backflow. This double circulation keeps oxygenated and deoxygenated blood separate, supporting the high energy needs of mammals such as goats and humans."
+          },
+          {
+            "heading": "Plant transport revisited",
+            "body": "Transpiration is loss of water vapour from leaves, mainly through stomata, creating a pull that draws water up xylem from roots. It cools leaves and delivers mineral ions, but excessive loss causes wilting. Translocation in phloem moves sugars from sources such as leaves to sinks such as fruits, roots and growing tips. A yam tuber is a sink while filling and a source when sprouting."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Artery",
+            "definition": "Blood vessel carrying blood away from the heart."
+          },
+          {
+            "term": "Valve",
+            "definition": "Structure preventing backflow of blood."
+          },
+          {
+            "term": "Transpiration",
+            "definition": "Loss of water vapour from plant leaves, mainly through stomata."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Trace a drop of blood from the left ventricle to a toe muscle and back to the right atrium.",
+            "steps": [
+              "Left ventricle pumps oxygenated blood into the aorta.",
+              "Arteries carry it towards the leg and foot.",
+              "Capillaries in toe muscle exchange oxygen and wastes.",
+              "Veins return deoxygenated blood to the right atrium."
+            ],
+            "answer": "Aorta → leg arteries → capillaries → veins → right atrium."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Why do veins contain valves?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To make blood oxygenated"
+            },
+            {
+              "id": "b",
+              "text": "To prevent backflow"
+            },
+            {
+              "id": "c",
+              "text": "To filter urea"
+            },
+            {
+              "id": "d",
+              "text": "To produce red blood cells"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Valves stop blood flowing backwards in low-pressure veins."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The left ventricle wall is thicker than the right because it pumps blood to the whole body.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The left ventricle pumps against higher pressure to the body."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If stroke volume is 70 ml and heart rate is 70 beats per minute, cardiac output is 70 × 70 ml per minute. What is it in ml per minute?",
+          "answer_key": {
+            "value": 4900
+          },
+          "explanation": "70 × 70 = 4900 ml per minute."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Flowering plants/fruits",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Flowers are the reproductive structures of flowering plants. A hibiscus flower, an okra flower and a maize tassel all contain parts that lead to seeds and fruits after pollination and fertilisation.",
+        "learning_objectives": [
+          "Identify parts of a typical flower.",
+          "Distinguish pollination types and agents.",
+          "Explain fruit and seed formation and dispersal."
+        ],
+        "sections": [
+          {
+            "heading": "Parts of a flower",
+            "body": "A typical flower has sepals protecting the bud, petals attracting pollinators, stamens producing pollen in anthers, and carpels with stigma, style and ovary containing ovules. Hibiscus shows these parts clearly. Maize is different: male flowers form the tassel and female flowers form the cob with silks that catch wind-borne pollen. Structure matches the method of pollination. Nectaries, when present, reward visiting pollinators."
+          },
+          {
+            "heading": "Pollination and fertilisation",
+            "body": "Pollination is transfer of pollen from anther to stigma, by insects, wind, birds, bats or water. Insect-pollinated flowers are often colourful, scented and produce nectar; wind-pollinated flowers produce much light pollen and have feathery stigmas. After pollination, a pollen tube grows to an ovule and fertilisation occurs, forming a zygote that develops into an embryo inside a seed. Only compatible pollen usually grows successfully."
+          },
+          {
+            "heading": "Fruits and dispersal",
+            "body": "After fertilisation, the ovary usually develops into fruit and ovules become seeds. Mango and pawpaw fruits attract animals that disperse seeds, coconut can float in water, and some seeds have wings or hooks for wind or animal fur. Dispersal reduces competition with the parent plant and allows colonising new areas, important for plants along Nigerian roadsides, farms and riverbanks. Some fruits are eaten and seeds pass unharmed."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Stamen",
+            "definition": "Male part of a flower, made of filament and anther."
+          },
+          {
+            "term": "Ovary",
+            "definition": "Part of carpel containing ovules; develops into fruit after fertilisation."
+          },
+          {
+            "term": "Dispersal",
+            "definition": "Spreading of seeds or fruits away from the parent plant."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A hibiscus flower is covered with a bag before opening, excluding insects, and produces few seeds. Explain.",
+            "steps": [
+              "Hibiscus is mainly insect-pollinated.",
+              "Bagging prevents insects bringing pollen to the stigma.",
+              "Less pollination means fewer ovules fertilised and fewer seeds.",
+              "Some self-pollination may still occur, so seed number is low rather than always zero."
+            ],
+            "answer": "Excluding pollinators reduces pollination, fertilisation and seed formation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which part of the flower develops into fruit after fertilisation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Petal"
+            },
+            {
+              "id": "b",
+              "text": "Ovary"
+            },
+            {
+              "id": "c",
+              "text": "Anther"
+            },
+            {
+              "id": "d",
+              "text": "Sepal"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The ovary develops into fruit and ovules become seeds."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Wind-pollinated flowers usually produce large amounts of light pollen.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Much pollen is needed because wind transfer is wasteful."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A flower has 5 sepals, 5 petals and 10 stamens. How many of these parts are there in total?",
+          "answer_key": {
+            "value": 20
+          },
+          "explanation": "5 + 5 + 10 = 20 parts."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Habitats/ecology",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria contains mangrove swamps, rainforests, savannas, rivers and farmlands. Each habitat has conditions to which organisms are adapted, and human activities can protect or damage these living systems.",
+        "learning_objectives": [
+          "Describe major Nigerian habitats and adaptations.",
+          "Explain competition, predation and symbiosis.",
+          "Discuss effects of pollution and conservation."
+        ],
+        "sections": [
+          {
+            "heading": "Habitats and adaptations",
+            "body": "In Niger Delta mangroves, trees tolerate salty, waterlogged mud with breathing roots and seeds that germinate on the parent. In northern savanna, grasses survive dry seasons with deep roots and animals such as antelopes graze widely. In rainforest around Cross River, tall trees compete for light and many animals live in the canopy. Adaptations are features that improve survival and reproduction in a habitat."
+          },
+          {
+            "heading": "Interactions between organisms",
+            "body": "Organisms compete for food, light, water, space and mates. Predators such as owls hunt rodents, helping control pest numbers. Symbiosis includes mutualism, where both benefit, as in legumes and nitrogen-fixing root bacteria; commensalism, where one benefits without much harm; and parasitism, where a parasite such as a tick benefits at the host's expense. These interactions shape communities. Removing one species can affect many others."
+          },
+          {
+            "heading": "Human impact and conservation",
+            "body": "Oil spills, bush burning, overfishing, deforestation and plastic waste damage habitats and reduce biodiversity. Fertiliser runoff can cause algal blooms that lower oxygen in ponds and rivers. Conservation includes protecting reserves, replanting trees, controlling fishing, reducing pollution and farming in ways that keep soil covered. Healthy ecosystems provide food, clean water, flood control and medicines. Local communities must benefit from conservation efforts."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Adaptation",
+            "definition": "Feature that improves survival and reproduction in a habitat."
+          },
+          {
+            "term": "Mutualism",
+            "definition": "Relationship where both organisms benefit."
+          },
+          {
+            "term": "Biodiversity",
+            "definition": "Variety of living organisms in an area."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain why mangrove trees have roots that stick up out of mud.",
+            "steps": [
+              "Mangrove mud is waterlogged and poor in oxygen.",
+              "Upright breathing roots, called pneumatophores, take in air through pores.",
+              "Oxygen reaches underground roots for respiration.",
+              "This adaptation lets mangroves survive in salty swamps."
+            ],
+            "answer": "Pneumatophores supply oxygen to roots in waterlogged mud."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which relationship benefits both organisms?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Parasitism"
+            },
+            {
+              "id": "b",
+              "text": "Mutualism"
+            },
+            {
+              "id": "c",
+              "text": "Predation"
+            },
+            {
+              "id": "d",
+              "text": "Competition"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "In mutualism both partners benefit, such as legumes and root bacteria."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fertiliser runoff can reduce oxygen in a pond by encouraging algal growth.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Algal blooms and their decay can lower dissolved oxygen."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A survey records 12 bird species, 8 fish species and 20 plant species. How many species were recorded in total?",
+          "answer_key": {
+            "value": 40
+          },
+          "explanation": "12 + 8 + 20 = 40 species."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Population studies",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "How many grasshoppers live in a school field, or how many tilapia are in a pond? Population studies estimate numbers, distribution and change so farmers and conservation workers can make decisions.",
+        "learning_objectives": [
+          "Define population size and density.",
+          "Use quadrats and capture-recapture methods.",
+          "Interpret population growth and limiting factors."
+        ],
+        "sections": [
+          {
+            "heading": "Size and density",
+            "body": "A population is all members of one species in a defined area at a given time. Population density is number per unit area or volume. Counting every individual is possible for goats in a pen but not for grasses in a field or fish in a lake, so ecologists sample carefully and estimate. Random sampling reduces bias and repeated samples improve reliability."
+          },
+          {
+            "heading": "Sampling methods",
+            "body": "Quadrats are square frames placed randomly to count plants or slow animals; results are scaled up to the whole area. For mobile animals, capture-mark-recapture catches and marks a sample, releases it, then catches again and counts how many are marked. The method assumes marks do not harm animals, marked animals mix evenly, and births, deaths and migration are small during the study."
+          },
+          {
+            "heading": "Growth and limits",
+            "body": "Populations grow when births and immigration exceed deaths and emigration. Food, water, space, disease, predators and weather limit growth, giving a carrying capacity for a habitat. A pond overstocked with tilapia may have low oxygen and slow growth. Human population growth increases demand for food, housing and water, making planning and resource protection important. Seasonal rainfall strongly affects many Nigerian populations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Population density",
+            "definition": "Number of individuals per unit area or volume."
+          },
+          {
+            "term": "Quadrat",
+            "definition": "Square frame used to sample organisms in an area."
+          },
+          {
+            "term": "Carrying capacity",
+            "definition": "Largest population an environment can support over time."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "In a 100 m² field, five random 1 m² quadrats contain 4, 6, 5, 7 and 3 grass plants. Estimate the total number.",
+            "steps": [
+              "Mean per quadrat = (4+6+5+7+3) ÷ 5 = 5 plants per m².",
+              "Field area is 100 m².",
+              "Estimated total = 5 × 100 = 500 plants."
+            ],
+            "answer": "About 500 grass plants are estimated in the field."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which method is suitable for estimating mobile animal populations?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Quadrat only"
+            },
+            {
+              "id": "b",
+              "text": "Capture-mark-recapture"
+            },
+            {
+              "id": "c",
+              "text": "Counting seeds"
+            },
+            {
+              "id": "d",
+              "text": "Measuring rainfall"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Capture-mark-recapture estimates numbers of mobile animals."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Random quadrat placement helps reduce sampling bias.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Random placement avoids choosing only dense or sparse patches."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Mean density is 8 plants per m² in a 50 m² plot. Estimate the total number of plants.",
+          "answer_key": {
+            "value": 400
+          },
+          "explanation": "8 × 50 = 400 plants."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Regulation of internal environment/homeostasis",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Your body keeps temperature, water, salts and blood glucose within narrow limits even when weather or meals change. This regulation, called homeostasis, keeps cells working properly.",
+        "learning_objectives": [
+          "Define homeostasis and negative feedback.",
+          "Explain temperature and water regulation.",
+          "Describe blood glucose control."
+        ],
+        "sections": [
+          {
+            "heading": "Negative feedback",
+            "body": "Homeostasis maintains a stable internal environment despite external change. Most control uses negative feedback: a sensor detects change, a control centre coordinates a response, and effectors reverse the change. If body temperature rises during football, sweating and widening of skin blood vessels increase heat loss. When temperature falls back, these responses reduce. This prevents dangerous extremes. Feedback keeps conditions suitable for enzyme activity."
+          },
+          {
+            "heading": "Temperature and water",
+            "body": "Humans maintain core temperature near 37°C. In cold conditions, shivering generates heat and skin vessels narrow to reduce heat loss. Water balance is controlled mainly by kidneys under the hormone ADH: when blood is concentrated, more ADH causes kidneys to reabsorb more water, producing small volumes of concentrated urine. Thirst also encourages drinking, important during harmattan or after exercise. Fever is a regulated rise, not simple overheating."
+          },
+          {
+            "heading": "Blood glucose",
+            "body": "After eating rice or yam, blood glucose rises. The pancreas releases insulin, which helps cells take up glucose and the liver store it as glycogen. When glucose falls, glucagon promotes glycogen breakdown to glucose. In diabetes, insulin production or response is faulty, so blood glucose stays high and needs medical management through diet, exercise and sometimes medication. Regular meals help prevent dangerous glucose swings."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Homeostasis",
+            "definition": "Maintenance of a stable internal environment."
+          },
+          {
+            "term": "Negative feedback",
+            "definition": "Response that reverses a change and restores balance."
+          },
+          {
+            "term": "Insulin",
+            "definition": "Pancreatic hormone that lowers blood glucose."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain what happens to urine after a student drinks a large amount of water.",
+            "steps": [
+              "Blood becomes more dilute.",
+              "Less ADH is released from the pituitary gland.",
+              "Kidneys reabsorb less water.",
+              "A larger volume of dilute urine is produced."
+            ],
+            "answer": "Urine becomes larger in volume and more dilute."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which hormone lowers blood glucose?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Glucagon"
+            },
+            {
+              "id": "b",
+              "text": "Insulin"
+            },
+            {
+              "id": "c",
+              "text": "Adrenaline"
+            },
+            {
+              "id": "d",
+              "text": "Thyroxine"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Insulin promotes glucose uptake and storage as glycogen."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Negative feedback amplifies a change until it becomes extreme.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Negative feedback reverses change and restores balance."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Normal core temperature is about 37°C. A thermometer reads 39°C. How many degrees above 37°C is this?",
+          "answer_key": {
+            "value": 2
+          },
+          "explanation": "39 − 37 = 2 degrees."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Endocrine glands",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Endocrine glands release hormones directly into blood. These chemical messengers act more slowly than nerves but can affect growth, metabolism, reproduction and responses to stress throughout the body.",
+        "learning_objectives": [
+          "Name major endocrine glands and hormones.",
+          "Explain roles of insulin, thyroxine and adrenaline.",
+          "Compare hormonal and nervous control."
+        ],
+        "sections": [
+          {
+            "heading": "Major glands",
+            "body": "The pituitary gland in the brain releases growth hormone and controls several other glands. The thyroid releases thyroxine, which regulates metabolic rate. Adrenal glands release adrenaline for emergency responses. The pancreas releases insulin and glucagon, ovaries release oestrogen and progesterone, and testes release testosterone. Hormones travel in blood but affect only target cells with suitable receptors. Receptors explain why hormones affect specific organs."
+          },
+          {
+            "heading": "Hormones in action",
+            "body": "Adrenaline prepares the body for action: heart rate and breathing increase, blood is directed to muscles, and glucose is released for energy, useful when escaping danger. Thyroxine shortage in childhood can slow growth and development, while iodine deficiency can cause goitre. Growth hormone excess or shortage during childhood affects height. Hormone balance is therefore vital for health. Iodised salt helps prevent iodine deficiency disorders."
+          },
+          {
+            "heading": "Hormones versus nerves",
+            "body": "Nervous control is fast, brief and directed along neurones to specific muscles or glands. Hormonal control is slower to start, longer lasting and spread through blood to target organs. Both systems work together: seeing danger triggers nerves quickly, then adrenaline sustains the response. The hypothalamus links brain and pituitary, coordinating temperature, thirst, hunger and hormone release. Both systems ultimately maintain survival and reproduction."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Hormone",
+            "definition": "Chemical messenger carried in blood to target cells."
+          },
+          {
+            "term": "Endocrine gland",
+            "definition": "Ductless gland releasing hormones into blood."
+          },
+          {
+            "term": "Target cell",
+            "definition": "Cell with receptors that respond to a particular hormone."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student about to run a race feels her heart pounding. Explain the role of adrenaline.",
+            "steps": [
+              "Stress or anticipation stimulates adrenal glands.",
+              "Adrenaline enters blood and reaches heart and muscles.",
+              "Heart rate and breathing increase, delivering more oxygen and glucose.",
+              "This prepares muscles for vigorous activity."
+            ],
+            "answer": "Adrenaline increases heart rate and energy supply for action."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which gland releases thyroxine?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Adrenal"
+            },
+            {
+              "id": "b",
+              "text": "Thyroid"
+            },
+            {
+              "id": "c",
+              "text": "Pancreas"
+            },
+            {
+              "id": "d",
+              "text": "Ovary"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The thyroid gland releases thyroxine."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Hormones travel through ducts to their target organs.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Endocrine hormones are carried in the blood."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A lesson names pituitary, thyroid, adrenal, pancreas, ovary and testis. How many glands are named?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "There are six glands in the list."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Nervous system/eye",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The nervous system detects stimuli and coordinates fast responses. When a ball flies towards a student, eyes detect it, the brain interprets it, and muscles move the hands to catch it.",
+        "learning_objectives": [
+          "Outline neurones and reflex arcs.",
+          "Describe brain and spinal cord functions.",
+          "Explain eye structure and common defects."
+        ],
+        "sections": [
+          {
+            "heading": "Neurones and reflexes",
+            "body": "Sensory neurones carry impulses from receptors to the central nervous system, relay neurones connect within it, and motor neurones carry impulses to effectors such as muscles. A reflex arc, such as withdrawing a hand from a hot pot, is fast and protective because it may involve the spinal cord before conscious thought. Synapses pass signals chemically between neurones. Myelin insulation speeds impulses along many neurones."
+          },
+          {
+            "heading": "Brain and spinal cord",
+            "body": "The brain interprets senses, stores memory, controls thought and coordinates movement; the cerebrum handles conscious activities, cerebellum balance and coordination, and medulla controls breathing and heart rate. The spinal cord carries impulses between brain and body and coordinates many reflexes. Protective bones, membranes and fluid surround them, but head and spine injuries still need urgent medical attention. Sleep also supports memory and brain health."
+          },
+          {
+            "heading": "The eye",
+            "body": "Light enters through the cornea and pupil, whose size is controlled by the iris. The lens focuses light onto the retina, where rod and cone cells detect light and colour and send impulses through the optic nerve. Accommodation changes lens shape for near and far objects. Short sight, long sight and cataracts can blur vision; glasses, treatment or surgery may help."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Neurone",
+            "definition": "Nerve cell specialised for carrying impulses."
+          },
+          {
+            "term": "Reflex",
+            "definition": "Fast automatic response to a stimulus."
+          },
+          {
+            "term": "Retina",
+            "definition": "Light-sensitive layer at the back of the eye."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Trace the path of impulses when a student touches a hot kettle and pulls away.",
+            "steps": [
+              "Heat receptors in skin detect the stimulus.",
+              "Sensory neurone carries impulses to spinal cord.",
+              "Relay neurone passes signal to motor neurone.",
+              "Motor neurone stimulates arm muscles to contract and withdraw the hand."
+            ],
+            "answer": "Receptor → sensory neurone → relay neurone → motor neurone → muscle."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which part of the eye focuses light onto the retina?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Iris"
+            },
+            {
+              "id": "b",
+              "text": "Lens"
+            },
+            {
+              "id": "c",
+              "text": "Optic nerve"
+            },
+            {
+              "id": "d",
+              "text": "Sclera"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The lens, with the cornea, focuses light on the retina."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Reflex actions are usually slow because they require conscious thought first.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Reflexes are fast and automatic, often coordinated by the spinal cord."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A reflex arc in this lesson has receptor, sensory neurone, relay neurone, motor neurone and effector. How many components are listed?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "There are five components."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Genetics/heredity",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Children may resemble parents in height, blood group or earlobe shape, yet siblings differ. Genetics studies how characteristics are inherited through genes passed in gametes.",
+        "learning_objectives": [
+          "Define gene, allele, genotype and phenotype.",
+          "Use Punnett squares for monohybrid crosses.",
+          "Explain dominant and recessive inheritance."
+        ],
+        "sections": [
+          {
+            "heading": "Genes and alleles",
+            "body": "A gene is a length of DNA coding for a characteristic or protein. Alleles are alternative forms of a gene, such as alleles for tall or short pea plants. Genotype is the allele combination an organism has, while phenotype is the observable characteristic. A dominant allele shows its effect even with one copy; a recessive allele shows only when both copies are recessive."
+          },
+          {
+            "heading": "Monohybrid crosses",
+            "body": "In a cross between two heterozygous parents, Tt × Tt, gametes carry T or t. A Punnett square gives genotypes TT, Tt, Tt and tt, a 1:2:1 genotype ratio. If T is dominant for tallness, phenotypes are three tall to one short. Such ratios are probabilities for each offspring, not guarantees for a small family or a few seeds. Larger samples usually approach expected ratios closer."
+          },
+          {
+            "heading": "Heredity in everyday life",
+            "body": "Farmers use heredity when selecting maize with drought tolerance or goats that grow well, while doctors use family history to assess risks of inherited conditions such as sickle cell disease. Environment also matters: nutrition affects height, and sunlight affects plant growth. Good genetics therefore considers both inherited alleles and conditions in which organisms develop. Genetic testing requires consent and proper counselling."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Allele",
+            "definition": "Alternative form of a gene."
+          },
+          {
+            "term": "Genotype",
+            "definition": "Allele combination possessed by an organism."
+          },
+          {
+            "term": "Phenotype",
+            "definition": "Observable characteristic of an organism."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Cross Tt × tt, where T is dominant for tallness. Predict offspring phenotypes.",
+            "steps": [
+              "Tt parent produces T and t gametes; tt parent produces only t gametes.",
+              "Offspring genotypes are Tt and tt in equal proportions.",
+              "Tt plants are tall; tt plants are short."
+            ],
+            "answer": "About half tall and half short offspring are expected."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "What is the phenotype ratio from Tt × Tt when T is dominant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1 tall : 1 short"
+            },
+            {
+              "id": "b",
+              "text": "3 tall : 1 short"
+            },
+            {
+              "id": "c",
+              "text": "All short"
+            },
+            {
+              "id": "d",
+              "text": "1 tall : 3 short"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "TT and Tt are tall, tt is short, giving 3:1."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A recessive allele shows its effect when only one copy is present with a dominant allele.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "A recessive allele is masked by a dominant allele."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "In Tt × Tt, how many of the four Punnett-square boxes contain tt?",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "Only one of four boxes is tt."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Chromosomes/genes",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Inside the nucleus, DNA is organised into chromosomes carrying genes. These instructions help build proteins that determine characteristics, from blood group to the enzymes that digest food.",
+        "learning_objectives": [
+          "Describe chromosomes, DNA and genes.",
+          "Compare mitosis and meiosis.",
+          "Explain mutation and its effects."
+        ],
+        "sections": [
+          {
+            "heading": "DNA, genes and chromosomes",
+            "body": "DNA is a double helix made of bases adenine, thymine, cytosine and guanine, paired A with T and C with G. A gene is a section of DNA coding for a protein or functional product. Chromosomes are long DNA molecules wrapped with proteins; humans normally have 46 chromosomes in body cells, arranged in 23 pairs, with one of each pair from each parent."
+          },
+          {
+            "heading": "Cell division",
+            "body": "Mitosis produces two genetically identical daughter cells with the full chromosome number, for growth and repair, such as healing a cut or a maize root tip growing. Meiosis occurs in reproductive organs and halves chromosome number to produce gametes; in humans, sperm and eggs have 23 chromosomes. Fertilisation restores 46. Meiosis also shuffles alleles, increasing variation among offspring. Errors in division can produce abnormal chromosome numbers."
+          },
+          {
+            "heading": "Mutation",
+            "body": "A mutation is a change in DNA sequence or chromosome structure. Some mutations have no effect, some are harmful, and a few may be advantageous in a particular environment. Sickle cell disease results from a changed haemoglobin gene. Radiation, some chemicals and copying errors can cause mutations. Mutations in gametes can be inherited; mutations in body cells usually are not passed to children."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Chromosome",
+            "definition": "Thread-like structure of DNA and protein carrying genes."
+          },
+          {
+            "term": "Meiosis",
+            "definition": "Cell division halving chromosome number to form gametes."
+          },
+          {
+            "term": "Mutation",
+            "definition": "Change in DNA sequence or chromosome structure."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A human body cell has 46 chromosomes. State chromosome numbers in a sperm cell and in the zygote after fertilisation.",
+            "steps": [
+              "Meiosis halves chromosome number in gametes, so sperm has 23.",
+              "Egg also has 23 chromosomes.",
+              "Fertilisation combines them: 23 + 23 = 46 in the zygote."
+            ],
+            "answer": "Sperm: 23 chromosomes; zygote: 46 chromosomes."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which division produces gametes with half the chromosome number?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mitosis"
+            },
+            {
+              "id": "b",
+              "text": "Meiosis"
+            },
+            {
+              "id": "c",
+              "text": "Binary fission"
+            },
+            {
+              "id": "d",
+              "text": "Budding"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Meiosis halves chromosome number for sexual reproduction."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Mitosis normally produces genetically identical daughter cells.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Mitosis copies chromosomes and divides them equally."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Humans have 23 pairs of chromosomes in body cells. How many chromosomes is that in total?",
+          "answer_key": {
+            "value": 46
+          },
+          "explanation": "23 × 2 = 46 chromosomes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Sex determination/linked traits",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "In humans, sex is usually determined by X and Y chromosomes inherited at fertilisation. Some genes lie on these chromosomes, so certain traits show patterns linked to sex.",
+        "learning_objectives": [
+          "Explain human sex determination.",
+          "Predict sex ratios using a genetic cross.",
+          "Describe sex-linked inheritance with examples."
+        ],
+        "sections": [
+          {
+            "heading": "X and Y chromosomes",
+            "body": "Human females usually have two X chromosomes, XX, and males have one X and one Y, XY. Eggs always carry an X chromosome. Sperm carry either X or Y. If an X-bearing sperm fertilises the egg, the child is XX and usually female; if a Y-bearing sperm fertilises it, the child is XY and usually male. Each conception has roughly equal chances."
+          },
+          {
+            "heading": "Sex-linked genes",
+            "body": "Genes on the X chromosome are sex-linked. Red-green colour blindness and haemophilia are usually recessive X-linked conditions. Males have only one X, so one recessive allele can show the condition. Females with one affected X are usually carriers who may pass the allele to children. This explains why these conditions are more common in males. Pedigree charts help trace such inheritance patterns."
+          },
+          {
+            "heading": "Using crosses carefully",
+            "body": "Genetic crosses predict probabilities, not certainties for an individual child. A carrier mother and unaffected father have, for each son, about a one-in-two chance the son is affected, and for each daughter about a one-in-two chance she is a carrier. Families with concerns should seek qualified medical and genetic advice rather than relying on classroom examples alone. Each pregnancy is an independent chance event."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Sex chromosome",
+            "definition": "Chromosome involved in determining sex, X or Y in humans."
+          },
+          {
+            "term": "Carrier",
+            "definition": "Person with one recessive allele who usually does not show the condition but can pass it on."
+          },
+          {
+            "term": "Sex-linked trait",
+            "definition": "Trait controlled by a gene on a sex chromosome."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Cross a carrier mother XᴴXʰ with an unaffected father XᴴY for haemophilia, where h is recessive. Predict outcomes for sons.",
+            "steps": [
+              "Mother gives Xᴴ or Xʰ; father gives Xᴴ to daughters or Y to sons.",
+              "Sons receiving Xᴴ are unaffected; sons receiving Xʰ are affected.",
+              "Each son has about a 50% chance of being affected."
+            ],
+            "answer": "About half of sons are expected to be affected."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which sperm determines a usually male child in humans?",
+          "options": [
+            {
+              "id": "a",
+              "text": "X-bearing sperm"
+            },
+            {
+              "id": "b",
+              "text": "Y-bearing sperm"
+            },
+            {
+              "id": "c",
+              "text": "Sperm with no chromosome"
+            },
+            {
+              "id": "d",
+              "text": "Egg with Y chromosome"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "A Y-bearing sperm gives XY, usually male."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Males are more likely to show recessive X-linked conditions because they have one X chromosome.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "One recessive allele on the single X can show its effect."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "In XX × XY, how many of the four Punnett-square boxes are XY?",
+          "answer_key": {
+            "value": 2
+          },
+          "explanation": "Two of four boxes are XY, giving about half male offspring."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Variation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "No two goats in a herd are exactly alike, and maize plants differ in height and cob size. Variation comes from genes, environment, or both, and it is essential for adaptation and breeding.",
+        "learning_objectives": [
+          "Distinguish continuous and discontinuous variation.",
+          "Explain genetic and environmental causes.",
+          "Describe uses of variation in breeding."
+        ],
+        "sections": [
+          {
+            "heading": "Types of variation",
+            "body": "Continuous variation shows a range of values, such as height, mass and milk yield, often influenced by many genes and environment. Discontinuous variation falls into distinct groups, such as blood group or ability to roll the tongue, usually controlled by one or few genes. Measuring heights of SS3 students and plotting a histogram usually gives a bell-shaped distribution. Histograms display continuous variation especially clearly."
+          },
+          {
+            "heading": "Causes of variation",
+            "body": "Genetic variation arises from mutation, independent assortment and crossing over in meiosis, and random fertilisation. Environmental variation comes from nutrition, disease, light, water and training; identical twins may differ in mass if diets differ. Most characteristics, such as crop yield, reflect both genes and environment, so good seed still needs fertile soil and water. Sexual reproduction shuffles alleles every generation."
+          },
+          {
+            "heading": "Variation and breeding",
+            "body": "Farmers select organisms with desirable variation, such as cassava resistant to mosaic disease or chickens laying many eggs, and breed from them over generations. This artificial selection can improve food production but may reduce genetic diversity if only few parents are used. Keeping varied local breeds and seed varieties protects against new diseases and climate change. Inbreeding can expose harmful recessive alleles."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Continuous variation",
+            "definition": "Variation showing a range of values, such as height."
+          },
+          {
+            "term": "Discontinuous variation",
+            "definition": "Variation in distinct categories, such as blood group."
+          },
+          {
+            "term": "Artificial selection",
+            "definition": "Humans breeding organisms with chosen desirable traits."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Student heights range smoothly from 145 cm to 185 cm, while blood groups are A, B, AB or O. Classify each variation.",
+            "steps": [
+              "Height has many intermediate values, so it is continuous.",
+              "Blood group falls into distinct categories, so it is discontinuous.",
+              "Height is affected by many genes and nutrition; blood group mainly by alleles."
+            ],
+            "answer": "Height: continuous; blood group: discontinuous."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is an example of discontinuous variation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Height"
+            },
+            {
+              "id": "b",
+              "text": "Mass"
+            },
+            {
+              "id": "c",
+              "text": "Blood group"
+            },
+            {
+              "id": "d",
+              "text": "Milk yield"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Blood group falls into distinct categories."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: All variation is caused by genes alone.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Environment also causes variation, and many traits reflect both."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Heights measured are 150, 160, 170 and 180 cm. What is the range in centimetres?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "Range = 180 − 150 = 30 cm."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Evolution/adaptation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Evolution explains how populations change over generations as inherited variation is acted on by natural selection. Adaptations help organisms survive in habitats from mangrove swamps to dry savanna.",
+        "learning_objectives": [
+          "Explain natural selection.",
+          "Give evidence for evolution.",
+          "Link adaptation to survival and reproduction."
+        ],
+        "sections": [
+          {
+            "heading": "Natural selection",
+            "body": "Within a population, individuals vary in inherited traits. Those better suited to the environment are more likely to survive, reproduce and pass alleles to offspring. Over generations, advantageous alleles become more common. Peppered moths are a classic example, and antibiotic resistance in bacteria shows selection happening quickly when medicines are misused. Selection acts on phenotypes, but allele frequencies change. Selection requires heritable variation in a population."
+          },
+          {
+            "heading": "Evidence for evolution",
+            "body": "Fossils show organisms that lived in the past and transitional forms linking groups. Comparative anatomy reveals homologous structures, such as similar bone patterns in human arms, bat wings and whale flippers, suggesting common ancestry. DNA comparisons also show relationships: species with more similar DNA are usually more closely related. Selective breeding shows inherited traits can change rapidly under strong selection."
+          },
+          {
+            "heading": "Adaptation in Nigeria",
+            "body": "Mangroves tolerate salt and waterlogged mud, savanna grasses regrow after fire and grazing, and desert-adapted animals conserve water. Sickle cell trait illustrates balanced selection: carriers have some protection against severe malaria, while people with two sickle alleles develop sickle cell disease. Adaptations are not perfect or planned; they are outcomes of variation and selection in particular environments. Environments change, so adaptations may lose advantage."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Evolution",
+            "definition": "Change in inherited characteristics of populations over generations."
+          },
+          {
+            "term": "Natural selection",
+            "definition": "Process where better-adapted individuals survive and reproduce more."
+          },
+          {
+            "term": "Fossil",
+            "definition": "Preserved remains or traces of organisms from the past."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain how antibiotic resistance spreads in bacteria in a hospital.",
+            "steps": [
+              "Some bacteria have mutations giving resistance.",
+              "Antibiotic kills sensitive bacteria but resistant ones survive.",
+              "Resistant bacteria reproduce and pass resistance alleles to offspring.",
+              "Resistance becomes common, so correct antibiotic use is essential."
+            ],
+            "answer": "Selection by antibiotic favours resistant bacteria."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which statement best describes natural selection?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Organisms change because they need to"
+            },
+            {
+              "id": "b",
+              "text": "Better-adapted individuals reproduce more and pass on alleles"
+            },
+            {
+              "id": "c",
+              "text": "All individuals survive equally"
+            },
+            {
+              "id": "d",
+              "text": "Acquired traits are always inherited"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Inherited advantageous traits become more common through differential reproduction."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fossils provide evidence about organisms that lived in the past.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Fossils preserve remains or traces of past life."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A resistant bacterium divides every 20 minutes. How many divisions occur in 60 minutes?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "60 ÷ 20 = 3 divisions."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Reproductive behaviour",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Animals do more than produce gametes: they find mates, court, mate, and often care for young. These behaviours increase the chance that offspring survive to reproduce themselves.",
+        "learning_objectives": [
+          "Describe courtship and mating behaviour.",
+          "Compare parental care strategies.",
+          "Explain how behaviour affects reproductive success."
+        ],
+        "sections": [
+          {
+            "heading": "Finding and attracting mates",
+            "body": "Many animals use signals to attract mates: male frogs call near ponds in the rainy season, birds sing and display bright feathers, and some insects release pheromones. Courtship helps partners recognise the correct species, assess health and synchronise mating. In some species males compete or defend territories, while females choose among displaying males, influencing which alleles are passed on. Signals also warn rivals away from territories."
+          },
+          {
+            "heading": "Mating and fertilisation",
+            "body": "Mating behaviour brings gametes together. Fish such as tilapia may release eggs and sperm into water or a nest, so timing and closeness matter for external fertilisation. Mammals and birds use internal fertilisation, protecting gametes from drying. Seasonal breeding matches births or hatching with rains and food availability, improving survival of young in Nigerian savanna and forest habitats. Synchrony greatly increases fertilisation success in water."
+          },
+          {
+            "heading": "Parental care",
+            "body": "Parental care ranges from none in many fish that lay thousands of eggs, to nest building, incubation, feeding and protection in birds, and prolonged nursing and teaching in mammals. Hens brood eggs and lead chicks to food; goats lick newborn kids and allow suckling. More care usually means fewer offspring but higher survival, a trade-off shaped by natural selection. Care also teaches young where to feed."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Courtship",
+            "definition": "Behaviour that attracts and helps select a mate."
+          },
+          {
+            "term": "Pheromone",
+            "definition": "Chemical signal released by an animal affecting others of its species."
+          },
+          {
+            "term": "Parental care",
+            "definition": "Behaviour by parents that improves offspring survival."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Compare a tilapia laying many eggs in water with a hen incubating few eggs.",
+            "steps": [
+              "Tilapia produce many eggs because external fertilisation and predation cause heavy losses.",
+              "Hen produces fewer eggs but incubates and protects chicks.",
+              "Both strategies can succeed if enough offspring survive to breed.",
+              "Care trades quantity for higher survival per offspring."
+            ],
+            "answer": "Many eggs with little care contrasts with few eggs and much care."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "What is a main function of courtship behaviour?",
+          "options": [
+            {
+              "id": "a",
+              "text": "To digest food"
+            },
+            {
+              "id": "b",
+              "text": "To attract and help select a mate"
+            },
+            {
+              "id": "c",
+              "text": "To make gametes"
+            },
+            {
+              "id": "d",
+              "text": "To regulate temperature"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Courtship signals help mates find and assess each other."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Parental care always increases the number of offspring produced.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Care often means fewer offspring but better survival."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A hen lays 10 eggs and 8 hatch. What percentage of eggs hatched?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "8 ÷ 10 × 100 = 80%."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Practical drawing/specimens",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Biology practical work rewards careful observation. A clear labelled drawing of a hibiscus flower, a tilapia or a leaf shows features better than a hurried sketch with shading and guessed parts.",
+        "learning_objectives": [
+          "Make accurate labelled biological drawings.",
+          "Handle and observe specimens safely.",
+          "Record observations and measurements properly."
+        ],
+        "sections": [
+          {
+            "heading": "Observing specimens",
+            "body": "Begin by looking carefully at size, shape, colour, texture and arrangement of parts before drawing. Use a hand lens or microscope where appropriate and note magnification. Handle living specimens gently, wash hands after practical work, and never taste unknown materials. For preserved specimens, follow teacher instructions and dispose of waste as directed. Observation should record what is seen, not what a textbook says should be there."
+          },
+          {
+            "heading": "Drawing technique",
+            "body": "Use a sharp pencil, draw large clear outlines with single lines, and avoid shading or sketchy double lines. Keep proportions accurate: a grasshopper drawing should show head, thorax, abdomen, antennae, eyes, wings and three pairs of legs in correct positions. Label lines should be straight, horizontal where possible, not cross each other, and labels written clearly outside the drawing. Add a title and magnification."
+          },
+          {
+            "heading": "Records and interpretation",
+            "body": "Tables should have headings with units, and measurements should be repeated where possible. In an experiment on osmosis with yam strips, record initial and final mass and calculate percentage change. Conclusions must follow from results and mention limitations, such as small sample size. Neat records let another student repeat the work and check whether results agree. Units must accompany every measurement you record."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Magnification",
+            "definition": "How many times larger an image is than the actual object."
+          },
+          {
+            "term": "Specimen",
+            "definition": "Organism or part of an organism used for study."
+          },
+          {
+            "term": "Label line",
+            "definition": "Straight line connecting a label to the part it names."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A leaf is 4 cm long and a drawing of it is 12 cm long. Calculate magnification.",
+            "steps": [
+              "Magnification = image size ÷ actual size.",
+              "12 cm ÷ 4 cm = 3.",
+              "State as ×3 with the title."
+            ],
+            "answer": "The drawing magnification is ×3."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is good biological drawing practice?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Heavy shading"
+            },
+            {
+              "id": "b",
+              "text": "Sketchy double outlines"
+            },
+            {
+              "id": "c",
+              "text": "Large clear outline with straight label lines"
+            },
+            {
+              "id": "d",
+              "text": "Labels crossing the drawing"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Clear outlines and straight, uncrossed label lines are expected."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: You should draw parts you expect from a textbook even if they are not visible on the specimen.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Draw and label what you actually observe."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An insect is 2 cm long and its drawing is 10 cm long. What is the magnification?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "10 ÷ 2 = 5, so magnification is ×5."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Revision",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Revision turns separate topics into connected understanding before examinations. The goal is not rereading everything passively, but testing yourself, correcting errors and linking ideas across SS1 to SS3 biology.",
+        "learning_objectives": [
+          "Plan revision across major biology themes.",
+          "Use active recall and past-question practice.",
+          "Link topics such as cells, transport and genetics."
+        ],
+        "sections": [
+          {
+            "heading": "Organise by themes",
+            "body": "Group topics into themes: cells and organisation; nutrition, respiration, excretion and transport; reproduction and growth; ecology and populations; coordination, genetics and evolution. For each theme, list key definitions, diagrams to draw, processes to explain and calculations to practise. A timetable spreading topics over days, with short focused sessions, beats one long night of cramming before an examination. Prioritise weak topics rather than favourite ones."
+          },
+          {
+            "heading": "Active recall",
+            "body": "Close the book and write or say what you remember, then check and correct gaps. Practise labelled diagrams of the heart, flower, eye and nephron until they are accurate without copying. Answer questions under timed conditions, mark them honestly, and keep an error notebook. Explaining osmosis or a Punnett square aloud to a classmate reveals weak points quickly. Sleep between sessions strengthens memory consolidation."
+          },
+          {
+            "heading": "Linking ideas",
+            "body": "Examiners reward connections. Photosynthesis links leaves, xylem, phloem, respiration and food chains. Genetics links chromosomes, meiosis, variation, evolution and breeding. Homeostasis links nerves, hormones, kidneys and blood glucose. When answering, define terms, use examples such as maize, tilapia or goats where relevant, and structure long answers with clear points rather than writing everything you know without order. Direct answers usually earn marks more reliably."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Active recall",
+            "definition": "Testing memory by retrieving information without looking."
+          },
+          {
+            "term": "Error notebook",
+            "definition": "Record of mistakes and corrections used for revision."
+          },
+          {
+            "term": "Theme",
+            "definition": "Group of related topics studied together."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student keeps losing marks on genetics crosses. Plan a revision session.",
+            "steps": [
+              "Review definitions: allele, genotype, phenotype, dominant and recessive.",
+              "Work one Punnett square slowly, naming gametes first.",
+              "Answer three timed questions and mark them.",
+              "Record errors, correct them, and retry a similar question next day."
+            ],
+            "answer": "Targeted practice with correction fixes the specific weakness."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which revision method is most effective?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rereading notes silently only"
+            },
+            {
+              "id": "b",
+              "text": "Active recall with checking and correction"
+            },
+            {
+              "id": "c",
+              "text": "Highlighting every line"
+            },
+            {
+              "id": "d",
+              "text": "Cramming all night without sleep"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Retrieving, checking and correcting builds durable memory."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Linking topics, such as photosynthesis and food chains, helps answer examination questions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Connections help apply knowledge to new questions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student revises 4 topics per day for 6 days. How many topic sessions is that?",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "4 × 6 = 24 topic sessions."
+        }
+      ]
+    }
+  ]
+}

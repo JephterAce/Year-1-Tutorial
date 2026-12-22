@@ -1338,9 +1338,13 @@ def load_staging_ai_drafted_topics_route():
         with connection() as conn:
             result = load_ai_drafted_topics(conn, session["admin_id"])
         return jsonify(result), 200
-    except Exception:
-        app.logger.exception("staging_ai_drafted_topics_load failed")
-        return jsonify({"error": "staging_topic_load_unavailable"}), 503
+    except Exception as exc:
+        from staging_migrations import db_diagnostic, safe_sqlstate
+        diagnostic = db_diagnostic(exc)
+        app.logger.warning("staging_topics_load diagnostic=%s sqlstate=%s",
+                           diagnostic, safe_sqlstate(exc) or "none")
+        return jsonify({"error": "staging_topic_load_unavailable",
+                        "diagnostic": diagnostic}), 503
 
 
 @app.post("/api/v1/admin/staging-ai-drafted-lessons/load")
@@ -1625,6 +1629,7 @@ def stream_private_audio(topic_id, asset_id):
                 media_path, mimetype=row["mime_type"] or "application/octet-stream",
                 conditional=True, etag=True, max_age=0,
             )
+        response.headers["Content-Disposition"] = "inline"
         response.headers["Cache-Control"] = "private, no-store"
         response.headers["X-Content-Type-Options"] = "nosniff"
         response.headers["Content-Security-Policy"] = "default-src 'none'"
@@ -1835,10 +1840,10 @@ def get_student_topic(topic_id):
 
 @app.get("/api/v1/topics/<topic_id>/podcast/transcript")
 def podcast_transcript(topic_id):
-    """Podcast perk: transcript, downloadable notes, chapters, traps.
+    """Podcast perk: on-site transcript/notes, chapters, traps.
 
-    Entitled Podcast buyers only (legacy NULL-style entitlement counts).
-    ?download=1 returns the notes as a .txt attachment.
+    Entitled Podcast buyers only. Stream/read on site only: no download
+    or attachment variant is offered (owner instruction).
     """
     from database import connection, table_columns
     student = _current_student()
@@ -1869,11 +1874,9 @@ def podcast_transcript(topic_id):
             return jsonify({"error": "transcript_pending"}), 404
         record = {**record, "subject": topic["subject"]}
         notes = build_podcast_notes(record)
-        if request.args.get("download") == "1":
-            from flask import Response
-            return Response(notes["notes"], mimetype="text/plain",
-                            headers={"Content-Disposition":
-                                     "attachment; filename=think-tank-podcast-notes.txt"})
+        if request.args.get("download"):
+            return jsonify({"error": "download_not_available",
+                            "message": "Audio, video and notes stream on Think Tank only and cannot be downloaded."}), 403
         return jsonify({"topic_title": topic["title"], **notes}), 200
     except Exception:
         app.logger.exception("Podcast transcript failed")

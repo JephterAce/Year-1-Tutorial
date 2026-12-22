@@ -44,7 +44,7 @@ def parse_video_url(url):
             raise VideoLessonError("invalid_video_url",
                                    "That YouTube link has no valid video id.")
         return {"provider": "youtube", "video_id": video_id,
-                "embed_url": f"https://www.youtube-nocookie.com/embed/{video_id}?rel=0",
+                "embed_url": f"https://www.youtube-nocookie.com/embed/{video_id}?rel=0&modestbranding=1&iv_load_policy=3",
                 "poster_url": f"https://i.ytimg.com/vi/{video_id}/hqdefault.jpg",
                 "watch_url": f"https://www.youtube.com/watch?v={video_id}"}
     if host in ("vimeo.com", "player.vimeo.com"):
@@ -54,7 +54,7 @@ def parse_video_url(url):
             raise VideoLessonError("invalid_video_url",
                                    "That Vimeo link has no valid video id.")
         return {"provider": "vimeo", "video_id": video_id,
-                "embed_url": f"https://player.vimeo.com/video/{video_id}?dnt=1",
+                "embed_url": f"https://player.vimeo.com/video/{video_id}?dnt=1&download=0&title=0&byline=0&portrait=0",
                 "poster_url": None,
                 "watch_url": f"https://vimeo.com/{video_id}"}
     raise VideoLessonError(
@@ -87,7 +87,7 @@ def public_video(row):
 
 
 def build_podcast_notes(record):
-    """Transcript + downloadable notes, chapters, mnemonics, exam traps.
+    """On-site transcript + notes, chapters, mnemonics, exam traps.
 
     Built from the podcast script itself (no extra cost): chapters are
     estimated by word position at 140 wpm, exam traps are the script's

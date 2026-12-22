@@ -110,6 +110,39 @@ def paystack_webhook():
         return jsonify({"error": "webhook_unavailable"}), 503
 
 
+# Shared Think Tank features (day/night, notification centre, search,
+# bookmarks, Continue Learning, weak-topic coach) live in
+# frontend/think-tank-features.{css,js} and are injected into every HTML
+# page here, so no page template needs its own copy of the toolbar.
+_FEATURES_HEAD = (
+    "<script>(function(){try{var t=localStorage.getItem('tt-theme');"
+    "if(t!=='dark'&&t!=='light'){t=window.matchMedia&&"
+    "matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}"
+    "document.documentElement.dataset.theme=t;"
+    "document.documentElement.classList.add('tt-'+t);"
+    "document.documentElement.style.colorScheme=t;}catch(e){}})();</script>"
+    '<link rel="stylesheet" href="/assets/think-tank-features.css">'
+)
+_FEATURES_BODY = '<script src="/assets/think-tank-features.js" defer></script>'
+
+
+@app.after_request
+def inject_shared_features(response):
+    if response.status_code == 200 and response.mimetype == "text/html":
+        # send_from_directory streams files (direct passthrough); load the
+        # page so the shared toolbar can be injected before it is sent.
+        response.direct_passthrough = False
+        html = response.get_data(as_text=True)
+        if "think-tank-features" not in html and "</head>" in html:
+            html = html.replace("</head>", _FEATURES_HEAD + "</head>", 1)
+            if "</body>" in html:
+                html = html.replace("</body>", _FEATURES_BODY + "</body>", 1)
+            else:
+                html += _FEATURES_BODY
+            response.set_data(html)
+    return response
+
+
 @app.after_request
 def security_headers(response):
     response.headers.setdefault("X-Content-Type-Options", "nosniff")
@@ -564,7 +597,8 @@ def create_topic_checkout(topic_id):
         return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
     data = request.get_json(silent=True) or {}
     try:
-        result = create_topic_checkout(student["student_id"], topic_id)
+        result = create_topic_checkout(student["student_id"], topic_id,
+                                       audio_style=data.get("audio_style"))
         return jsonify(result), 201
     except PaymentOrderError as exc:
         return jsonify({"error": exc.code, "message": str(exc)}), exc.status
@@ -1500,6 +1534,7 @@ app.register_blueprint(admin_moderation)
 @app.post("/api/v1/topics/<topic_id>/audio/<asset_id>/access")
 def create_private_audio_access(topic_id, asset_id):
     from audio_media import issue_audio_token, AudioAccessError
+    from audio_lessons import entitlement_style_clause, podcast_gate_clause
     from database import connection
     student = _current_student(require_csrf=True)
     if not student:
@@ -1507,18 +1542,16 @@ def create_private_audio_access(topic_id, asset_id):
     try:
         with connection() as conn:
             row = conn.execute(
-                """SELECT a.storage_key FROM lesson_assets a
+                f"""SELECT a.storage_key FROM lesson_assets a
                    JOIN topics t ON t.id=a.topic_id
                    WHERE a.id=%s AND a.topic_id=%s AND t.status='published'
                      AND a.review_status='approved'
                      AND a.asset_type IN ('teacher_audio','podcast_audio')
-                     AND (a.asset_type <> 'podcast_audio' OR EXISTS (
-                       SELECT 1 FROM podcast_scripts ps
-                       WHERE ps.topic_id=t.id AND ps.audio_asset_id=a.id
-                         AND ps.status='approved'))
+                     AND {podcast_gate_clause(conn)}
                      AND EXISTS (SELECT 1 FROM entitlements e
                                  WHERE e.student_id=%s AND e.topic_id=t.id
-                                   AND e.revoked_at IS NULL)""",
+                                   AND e.revoked_at IS NULL
+                                   {entitlement_style_clause(conn)})""",
                 (asset_id, topic_id, student["student_id"]),
             ).fetchone()
         if not row:
@@ -1544,6 +1577,7 @@ def create_private_audio_access(topic_id, asset_id):
 @app.get("/api/v1/private-audio/<topic_id>/<asset_id>")
 def stream_private_audio(topic_id, asset_id):
     from audio_media import verify_audio_token, resolve_private_audio_path, AudioAccessError
+    from audio_lessons import entitlement_style_clause, podcast_gate_clause
     from database import connection
     from flask import send_file
     student = _current_student()
@@ -1556,14 +1590,16 @@ def stream_private_audio(topic_id, asset_id):
             return jsonify({"error": "audio_access_denied"}), 403
         with connection() as conn:
             row = conn.execute(
-                """SELECT a.storage_key,a.mime_type FROM lesson_assets a
+                f"""SELECT a.storage_key,a.mime_type FROM lesson_assets a
                    JOIN topics t ON t.id=a.topic_id
                    WHERE a.id=%s AND a.topic_id=%s AND t.status='published'
                      AND a.review_status='approved'
                      AND a.asset_type IN ('teacher_audio','podcast_audio')
+                     AND {podcast_gate_clause(conn)}
                      AND EXISTS (SELECT 1 FROM entitlements e
                                  WHERE e.student_id=%s AND e.topic_id=t.id
-                                   AND e.revoked_at IS NULL)""",
+                                   AND e.revoked_at IS NULL
+                                   {entitlement_style_clause(conn)})""",
                 (asset_id, topic_id, student["student_id"]),
             ).fetchone()
         if not row or claims.get("key") != row["storage_key"]:
@@ -1600,9 +1636,108 @@ def stream_private_audio(topic_id, asset_id):
         return jsonify({"error": "audio_unavailable"}), 503
 
 
+@app.route("/api/v1/topics/<topic_id>/audio/<audio_style>/request",
+           methods=["GET", "POST"])
+def request_topic_audio(topic_id, audio_style):
+    """On-demand generation queue/cache for one entitled audio style.
+
+    Cache hit (ready approved asset) -> 200 ready + asset_id for the
+    signed player. Cache miss -> POST queues ONE deduped generation
+    request (migration 032) and returns 202 audio pending; GET only
+    reports status. Generation itself never runs here: the owner batch
+    generates + uploads + approves (see AUDIO_GENERATION.md).
+    """
+    from audio_lessons import (AUDIO_PRODUCTS, AudioLessonError,
+                               entitlement_style_clause, normalise_audio_style,
+                               podcast_gate_clause)
+    from database import connection, table_columns
+    student = _current_student(require_csrf=(request.method == "POST"))
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        style = normalise_audio_style(audio_style, default=None)
+    except AudioLessonError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    asset_type = AUDIO_PRODUCTS[style]["asset_type"]
+    try:
+        with connection() as conn:
+            topic = conn.execute(
+                """SELECT t.id,t.title,t.class_level,s.slug AS subject_slug
+                   FROM topics t JOIN subjects s ON s.id=t.subject_id
+                   WHERE t.id=%s AND t.status='published'
+                     AND t.curriculum_status='published'""",
+                (topic_id,)).fetchone()
+            if not topic:
+                return jsonify({"error": "topic_not_found"}), 404
+            entitled = conn.execute(
+                f"""SELECT 1 FROM entitlements e
+                    WHERE e.student_id=%s AND e.topic_id=%s
+                      AND e.revoked_at IS NULL
+                      {entitlement_style_clause(conn, "'" + asset_type + "'")}
+                    LIMIT 1""",
+                (student["student_id"], topic_id)).fetchone()
+            if not entitled:
+                return jsonify({
+                    "error": "audio_not_entitled",
+                    "message": f"Buy {AUDIO_PRODUCTS[style]['title'].lower()} "
+                               "for this topic first."}), 403
+            ready = conn.execute(
+                f"""SELECT a.id FROM lesson_assets a
+                    JOIN topics t ON t.id=a.topic_id
+                    WHERE a.topic_id=%s AND a.asset_type=%s
+                      AND a.review_status='approved'
+                      AND {podcast_gate_clause(conn)}
+                    ORDER BY a.version DESC LIMIT 1""",
+                (topic_id, asset_type)).fetchone()
+            if ready:
+                if table_columns(conn, "audio_generation_requests")[
+                        "audio_generation_requests"]:
+                    conn.execute(
+                        """UPDATE audio_generation_requests
+                           SET status='ready', updated_at=now()
+                           WHERE topic_id=%s AND audio_style=%s
+                             AND status <> 'ready'""", (topic_id, style))
+                return jsonify({"status": "ready", "audio_status": "ready",
+                                "audio_style": style,
+                                "asset_id": str(ready["id"])}), 200
+            queued = False
+            if request.method == "POST" and table_columns(
+                    conn, "audio_generation_requests")["audio_generation_requests"]:
+                script_hash = None
+                try:
+                    from audio_scripts import find_script
+                    record = find_script(topic["subject_slug"],
+                                         topic["class_level"],
+                                         topic["title"], style)
+                    script_hash = record["script_sha256"] if record else None
+                except Exception:
+                    script_hash = None
+                conn.execute(
+                    """INSERT INTO audio_generation_requests
+                         (topic_id,audio_style,script_sha256,first_requested_by)
+                       VALUES (%s,%s,%s,%s)
+                       ON CONFLICT (topic_id,audio_style) DO UPDATE
+                         SET request_count =
+                               audio_generation_requests.request_count + 1,
+                             updated_at = now()""",
+                    (topic_id, style, script_hash, student["student_id"]))
+                queued = True
+            return jsonify({
+                "status": "queued" if queued else "pending",
+                "audio_status": "pending", "audio_style": style,
+                "message": "Audio pending: your chosen audio is in the "
+                           "generation queue and will appear here as soon "
+                           "as it is ready."}), 202
+    except Exception:
+        app.logger.exception("Audio generation request failed")
+        return jsonify({"error": "audio_request_unavailable"}), 503
+
+
 @app.get("/api/v1/topics/<topic_id>")
 def get_student_topic(topic_id):
-    from database import connection
+    from audio_lessons import (ASSET_TYPE_TO_STYLE, audio_options,
+                               entitlement_style_clause, podcast_gate_clause)
+    from database import connection, table_columns
     student = _current_student()
     if not student:
         return jsonify({"error": "unauthenticated"}), 401
@@ -1626,27 +1761,53 @@ def get_student_topic(topic_id):
             ).fetchone()
             if not topic:
                 return jsonify({"error": "topic_not_found"}), 404
-            entitlement = conn.execute(
-                """SELECT 1 FROM entitlements WHERE student_id=%s AND topic_id=%s
-                   AND revoked_at IS NULL LIMIT 1""",
+            # Owned audio styles (legacy NULL style = both). Shown with the
+            # choice cards BEFORE payment, plus honest ready/pending state.
+            has_style = "audio_style" in table_columns(
+                conn, "entitlements")["entitlements"]
+            style_expr = "audio_style" if has_style else "NULL"
+            entitlement_rows = conn.execute(
+                f"""SELECT {style_expr} AS audio_style FROM entitlements
+                   WHERE student_id=%s AND topic_id=%s AND revoked_at IS NULL""",
                 (student["student_id"], topic_id),
-            ).fetchone()
+            ).fetchall()
+            entitlement = bool(entitlement_rows)
+            if any(r["audio_style"] is None for r in entitlement_rows):
+                owned_styles = ["normal", "podcast"]
+            else:
+                owned_styles = sorted({r["audio_style"] for r in entitlement_rows})
+            ready_rows = conn.execute(
+                f"""SELECT DISTINCT a.asset_type FROM lesson_assets a
+                   JOIN topics t ON t.id=a.topic_id
+                   WHERE a.topic_id=%s AND a.review_status='approved'
+                     AND a.asset_type IN ('teacher_audio','podcast_audio')
+                     AND {podcast_gate_clause(conn)}""",
+                (topic_id,),
+            ).fetchall()
+            availability = {ASSET_TYPE_TO_STYLE[r["asset_type"]]: "ready"
+                            for r in ready_rows}
             assets = []
             if entitlement:
                 assets = conn.execute(
-                    """SELECT id,asset_type,duration_seconds,mime_type
-                       FROM lesson_assets WHERE topic_id=%s AND review_status='approved'
-                         AND asset_type IN ('teacher_audio','podcast_audio','transcript','notes')
-                         AND (asset_type <> 'podcast_audio' OR EXISTS (
-                           SELECT 1 FROM podcast_scripts ps
-                           WHERE ps.topic_id=lesson_assets.topic_id
-                             AND ps.audio_asset_id=lesson_assets.id AND ps.status='approved'))
-                       ORDER BY asset_type,version DESC""",
-                    (topic_id,),
+                    f"""SELECT a.id,a.asset_type,a.duration_seconds,a.mime_type
+                       FROM lesson_assets a
+                       JOIN topics t ON t.id=a.topic_id
+                       WHERE a.topic_id=%s AND a.review_status='approved'
+                         AND a.asset_type IN ('teacher_audio','podcast_audio','transcript','notes')
+                         AND {podcast_gate_clause(conn)}
+                         AND (a.asset_type NOT IN ('teacher_audio','podcast_audio')
+                              OR EXISTS (SELECT 1 FROM entitlements e
+                                         WHERE e.student_id=%s AND e.topic_id=t.id
+                                           AND e.revoked_at IS NULL
+                                           {entitlement_style_clause(conn)}))
+                       ORDER BY a.asset_type,a.version DESC""",
+                    (topic_id, student["student_id"]),
                 ).fetchall()
         result = {key: (str(value) if key == "id" else value)
                   for key, value in topic.items()}
         result["has_access"] = bool(entitlement)
+        result["owned_audio_styles"] = owned_styles
+        result["audio_options"] = audio_options(owned_styles, availability)
         result["assets"] = [
             {"id": str(a["id"]), "asset_type": a["asset_type"],
              "duration_seconds": a["duration_seconds"], "mime_type": a["mime_type"]}
@@ -1708,6 +1869,197 @@ def student_remove_saved_lesson(topic_id):
     except Exception:
         app.logger.exception("Student remove saved lesson failed")
         return jsonify({"error": "remove_saved_lesson_unavailable"}), 503
+
+
+# --- Think Tank features: bookmarks toggle, global search, Continue
+# Learning, weak-topic coach, Notification Centre (migration 033) ---
+@app.post("/api/v1/student/saved-lessons/<topic_id>/toggle")
+def student_toggle_saved_lesson(topic_id):
+    import uuid
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        topic_id = str(uuid.UUID(topic_id))
+    except (TypeError, ValueError, AttributeError):
+        return jsonify({"error": "lesson_not_available"}), 404
+    try:
+        from student_saved_lessons import toggle_lesson, SavedLessonError
+        return jsonify(toggle_lesson(student["student_id"], topic_id)), 200
+    except SavedLessonError as exc:
+        return jsonify({"error": exc.code}), exc.status
+    except Exception:
+        app.logger.exception("Student bookmark toggle failed")
+        return jsonify({"error": "bookmark_unavailable"}), 503
+
+
+@app.get("/api/v1/search")
+def global_search():
+    query = request.args.get("q", "").strip()[:100]
+    if len(query) < 2:
+        return jsonify({"query": query, "topics": [], "subjects": []}), 200
+    if not os.environ.get("DATABASE_URL"):
+        needle = query.lower()
+        topics = [{"topic_id": None, "title": item["title"], "summary": None,
+                   "class_level": None, "subject": item["subject"],
+                   "subject_slug": item["subject"].lower().replace(" ", "-"),
+                   "url": "/index.html#catalog", "demo": True}
+                  for item in DEMO_CATALOGUE
+                  if needle in (item["title"] + " " + item["subject"]).lower()]
+        subjects = [{"slug": s["subject_slug"], "name": s["subject"],
+                     "url": "/index.html#subjects"}
+                    for s in topics if needle in s["subject"].lower()]
+        seen, unique_subjects = set(), []
+        for subject in subjects:
+            if subject["slug"] not in seen:
+                seen.add(subject["slug"]); unique_subjects.append(subject)
+        return jsonify({"query": query, "topics": topics,
+                        "subjects": unique_subjects, "is_demo": True}), 200
+    try:
+        from discovery import search_catalogue
+        return jsonify(search_catalogue(query)), 200
+    except Exception:
+        app.logger.exception("Global search failed")
+        return jsonify({"error": "search_unavailable"}), 503
+
+
+@app.get("/api/v1/student/continue-learning")
+def student_continue_learning():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "unauthenticated"}), 401
+    try:
+        from discovery import continue_learning
+        return jsonify(continue_learning(student["student_id"])), 200
+    except Exception:
+        app.logger.exception("Continue learning failed")
+        return jsonify({"error": "continue_learning_unavailable"}), 503
+
+
+@app.get("/api/v1/student/weak-topics")
+def student_weak_topics():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "unauthenticated"}), 401
+    try:
+        from discovery import weak_topic_coach
+        return jsonify(weak_topic_coach(
+            student["student_id"], student.get("class_level"))), 200
+    except Exception:
+        app.logger.exception("Weak-topic coach failed")
+        return jsonify({"error": "weak_topics_unavailable"}), 503
+
+
+@app.get("/api/v1/student/notifications")
+def student_notifications_list():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "unauthenticated"}), 401
+    try:
+        from notifications import list_notifications
+        limit = request.args.get("limit", 50)
+        return jsonify(list_notifications(
+            student["student_id"], limit=int(limit) if str(limit).isdigit() else 50,
+            unread_only=request.args.get("unread_only") in ("1", "true"))), 200
+    except Exception:
+        app.logger.exception("Notification list failed")
+        return jsonify({"error": "notifications_unavailable"}), 503
+
+
+@app.put("/api/v1/student/notifications/preferences")
+def student_notification_preferences():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        from notifications import set_preference, NotificationError
+        return jsonify(set_preference(
+            student["student_id"], data.get("notifications_enabled"))), 200
+    except NotificationError as exc:
+        return jsonify({"error": exc.code}), exc.status
+    except Exception:
+        app.logger.exception("Notification preference update failed")
+        return jsonify({"error": "notifications_unavailable"}), 503
+
+
+@app.post("/api/v1/student/notifications/read-all")
+def student_notifications_read_all():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        from notifications import mark_all_read
+        return jsonify(mark_all_read(student["student_id"])), 200
+    except Exception:
+        app.logger.exception("Notification read-all failed")
+        return jsonify({"error": "notifications_unavailable"}), 503
+
+
+@app.post("/api/v1/student/notifications/<notification_id>/read")
+def student_notification_read(notification_id):
+    import uuid
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        notification_id = str(uuid.UUID(notification_id))
+    except (TypeError, ValueError, AttributeError):
+        return jsonify({"error": "notification_not_found"}), 404
+    try:
+        from notifications import mark_read, NotificationError
+        return jsonify(mark_read(student["student_id"], notification_id)), 200
+    except NotificationError as exc:
+        return jsonify({"error": exc.code}), exc.status
+    except Exception:
+        app.logger.exception("Notification mark-read failed")
+        return jsonify({"error": "notifications_unavailable"}), 503
+
+
+def _broadcast_admin(require_csrf=False):
+    """Admin session authorised to broadcast (owner/support), else None.
+    Returns (session, error_response)."""
+    session = _current_admin(require_csrf=require_csrf)
+    if not session:
+        return None, (jsonify({"error": "unauthenticated_or_csrf_failed"}), 401)
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "student.support")
+    except PermissionError:
+        return None, (jsonify({"error": "forbidden"}), 403)
+    return session, None
+
+
+@app.post("/api/v1/admin/notifications/broadcast")
+def admin_notification_broadcast():
+    session, error = _broadcast_admin(require_csrf=True)
+    if error:
+        return error
+    data = request.get_json(silent=True) or {}
+    try:
+        from notifications import broadcast_to_students, NotificationError
+        result = broadcast_to_students(
+            session["admin_id"], data.get("title"), data.get("body"),
+            data.get("link_url"))
+        return jsonify(result), 201
+    except NotificationError as exc:
+        return jsonify({"error": exc.code}), exc.status
+    except Exception:
+        app.logger.exception("Admin broadcast failed")
+        return jsonify({"error": "broadcast_unavailable"}), 503
+
+
+@app.get("/api/v1/admin/notifications/broadcasts")
+def admin_notification_broadcasts():
+    session, error = _broadcast_admin()
+    if error:
+        return error
+    try:
+        from notifications import list_broadcasts
+        return jsonify(list_broadcasts()), 200
+    except Exception:
+        app.logger.exception("Admin broadcast list failed")
+        return jsonify({"error": "broadcast_unavailable"}), 503
 
 
 @app.get("/api/v1/student/podcasts")
@@ -1942,6 +2294,10 @@ def student_stylesheet():
 @app.get("/assets/<path:filename>")
 def student_assets(filename):
     return send_from_directory(_FRONTEND_DIR, filename)
+
+# PWA/SEO/share/data-light public routes (scaling_public.py).
+from scaling_public import register_scaling_routes
+register_scaling_routes(app, _FRONTEND_DIR)
 
 @app.get("/admin/login")
 def admin_login_page():

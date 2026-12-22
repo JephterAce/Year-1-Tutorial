@@ -28,7 +28,11 @@ __all__ = [
     "WEEKLY_BUNDLE_PRODUCT_CODE",
     "create_bundle_checkout",
     "create_topic_checkout",
+    "AUDIO_PRODUCTS",
 ]
+
+
+from audio_lessons import AUDIO_PRODUCTS, AudioLessonError, normalise_audio_style
 
 
 class PaymentOrderError(ValueError):
@@ -128,8 +132,26 @@ def _mark_order_failed(reference):
         )
 
 
-def create_topic_checkout(student_id, topic_id, opener=urlopen):
+def create_topic_checkout(student_id, topic_id, audio_style=None, opener=urlopen):
+    """Initialise a per-topic audio checkout for the style chosen BEFORE payment.
+
+    Normal audio is NGN 1,000/topic (100000 kobo, incl. after-exam revision
+    listening); Podcast audio is NGN 2,000/topic (200000 kobo, two hosts
+    basic -> advanced -> pro, Q&A/FAQ, direct AI teaching). The amount is
+    always the fixed server price for the chosen style - never the client's
+    amount and no longer the topic row's price_kobo. No audio_style means
+    Normal (older clients). Staging still requires a Paystack sk_test_ key
+    via _checkout_config(); nothing here can take a live payment on staging.
+    Fulfilment (database.fulfil_verified_payment) grants the topic
+    entitlement for exactly this style after webhook verification.
+    """
     secret, base_url = _checkout_config()
+    try:
+        style = normalise_audio_style(audio_style)
+    except AudioLessonError as exc:
+        raise PaymentOrderError(exc.code, str(exc), exc.status) from exc
+    product = AUDIO_PRODUCTS[style]
+    amount = product["price_kobo"]
     if not re.fullmatch(r"[0-9a-fA-F-]{36}", str(topic_id)):
         raise PaymentOrderError("invalid_topic", "Choose a valid lesson.", 400)
     reference = "lw_" + uuid4().hex
@@ -149,30 +171,61 @@ def create_topic_checkout(student_id, topic_id, opener=urlopen):
             raise PaymentOrderError(
                 "ai_drafted_unofficial_not_for_sale",
                 "AI-drafted, unofficial, not NERDC-authorised content is draft-only and not for sale.", 403)
-        amount = topic["price_kobo"]
-        if isinstance(amount, bool) or not isinstance(amount, int) or amount < 100000 or topic["currency"] != "NGN":
+        if topic["currency"] != "NGN":
             raise PaymentOrderError("invalid_price", "This lesson has invalid payment settings.", 503)
+        columns = table_columns(conn, "payment_transactions", "entitlements")
+        # Already owned = this style, or a legacy (NULL style) entitlement.
+        style_clause = (" AND (audio_style IS NULL OR audio_style=%s)"
+                        if "audio_style" in columns["entitlements"] else "")
         existing = conn.execute(
-            """SELECT 1 FROM entitlements WHERE student_id=%s AND topic_id=%s
-               AND revoked_at IS NULL LIMIT 1""", (student_id, topic_id)
+            f"""SELECT 1 FROM entitlements WHERE student_id=%s AND topic_id=%s
+               AND revoked_at IS NULL{style_clause} LIMIT 1""",
+            (student_id, topic_id, style) if style_clause else (student_id, topic_id)
         ).fetchone()
         if existing:
-            raise PaymentOrderError("already_owned", "You already have access to this lesson.", 409)
+            raise PaymentOrderError(
+                "already_owned",
+                f"You already have {product['title'].lower()} access to this lesson.", 409)
+        insert_columns = ["student_id", "topic_id", "provider",
+                          "provider_reference", "amount_kobo", "currency", "status"]
+        values = ["%s", "%s", "'paystack'", "%s", "%s", "'NGN'", "'initialized'"]
+        params = [student_id, topic_id, reference, amount]
+        if "product_code" in columns["payment_transactions"]:
+            insert_columns.append("product_code")
+            values.append("%s"); params.append(product["product_code"])
+        if "audio_style" in columns["payment_transactions"]:
+            insert_columns.append("audio_style")
+            values.append("%s"); params.append(style)
+        if "provider_payload" in columns["payment_transactions"]:
+            terms = {"product_code": product["product_code"], "audio_style": style,
+                     "currency": "NGN", "amount_minor": amount}
+            try:
+                from psycopg.types.json import Jsonb
+                terms = Jsonb(terms)
+            except Exception:
+                terms = json.dumps(terms)
+            insert_columns.append("provider_payload")
+            values.append("%s"); params.append(terms)
         conn.execute(
-            """INSERT INTO payment_transactions
-               (student_id,topic_id,provider,provider_reference,amount_kobo,currency,status)
-               VALUES (%s,%s,'paystack',%s,%s,'NGN','initialized')""",
-            (student_id, topic_id, reference, amount)
+            "INSERT INTO payment_transactions (%s) VALUES (%s)"
+            % (", ".join(insert_columns), ", ".join(values)),
+            tuple(params),
         )
         email = student["email"]
     try:
-        checkout = _initialise_with_paystack(email, reference, amount, base_url + "/payment-return",
-                                             secret, opener=opener)
+        checkout = _initialise_with_paystack(
+            email, reference, amount, base_url + "/payment-return", secret,
+            opener=opener,
+            metadata={"product_code": product["product_code"],
+                      "audio_style": style, "topic_id": str(topic_id)})
     except Exception:
         _mark_order_failed(reference)
         raise
     return {"reference": reference, "amount_kobo": amount, "currency": "NGN",
-            "topic_title": topic["title"], **checkout}
+            "topic_title": topic["title"], "audio_style": style,
+            "product_code": product["product_code"],
+            "product_title": f"{product['title']} - {topic['title']}",
+            **checkout}
 
 
 def _normalise_service_code(service_code):

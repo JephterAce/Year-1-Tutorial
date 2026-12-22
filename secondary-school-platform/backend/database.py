@@ -23,6 +23,13 @@ BUNDLE_ALL_ACCESS_SERVICE_CODE = "all_access"
 # Mirrors advanced.SERVICES / the 029 bundle_entitlements CHECK constraint.
 BUNDLE_SERVICE_CODES = ("study_partners", "exam_plan", "jamb_test",
                         "waec_test", BUNDLE_ALL_ACCESS_SERVICE_CODE)
+# Per-topic audio products (see audio_lessons.AUDIO_PRODUCTS): the student
+# chooses Normal (NGN 1,000/topic) or Podcast (NGN 2,000/topic) before
+# payment; fulfilment grants exactly that style.
+AUDIO_PRODUCT_PRICES_KOBO = {"topic_audio_normal": 100000,
+                             "topic_audio_podcast": 200000}
+AUDIO_PRODUCT_STYLES = {"topic_audio_normal": "normal",
+                        "topic_audio_podcast": "podcast"}
 
 
 def database_url():
@@ -232,7 +239,10 @@ def fulfil_verified_payment(reference, verified_transaction):
     service_code = None
     with connection() as conn:
         columns = table_columns(conn, "payment_transactions",
-                                "bundle_entitlements")
+                                "bundle_entitlements", "entitlements")
+        audio_style_expr = ("p.audio_style"
+                            if "audio_style" in columns["payment_transactions"]
+                            else "NULL")
         service_expr, country_expr, payload_expr = _payment_select_expressions(
             columns["payment_transactions"])
         # LEFT JOIN: weekly-bundle orders have topic_id NULL and no topic row.
@@ -243,12 +253,12 @@ def fulfil_verified_payment(reference, verified_transaction):
             SELECT p.id, p.student_id, p.topic_id, p.product_code,
                    p.provider_reference, p.amount_kobo, p.currency, p.status,
                    %s AS service_code, %s AS country,
-                   %s AS provider_payload, t.title
+                   %s AS provider_payload, %s AS audio_style, t.title
             FROM payment_transactions p
             LEFT JOIN topics t ON t.id = p.topic_id
             WHERE p.provider = 'paystack' AND p.provider_reference = %%s
             FOR UPDATE OF p
-            """ % (service_expr, country_expr, payload_expr),
+            """ % (service_expr, country_expr, payload_expr, audio_style_expr),
             (reference,),
         ).fetchone()
         if not payment:
@@ -264,10 +274,23 @@ def fulfil_verified_payment(reference, verified_transaction):
         if payment["status"] not in ("initialized", "pending", "successful"):
             raise ValueError("Learnwise order is not eligible for fulfilment")
         is_bundle = payment.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE
+        audio_style = None
         if is_bundle:
             service_code = _validate_bundle_terms(payment)
         elif payment["topic_id"] is None:
             raise ValueError("Learnwise order has no product to fulfil")
+        else:
+            payload = payment.get("provider_payload")
+            audio_style = payment.get("audio_style") or \
+                AUDIO_PRODUCT_STYLES.get(payment.get("product_code")) or \
+                (payload.get("audio_style") if isinstance(payload, dict) else None)
+            if audio_style is not None:
+                expected_product = "topic_audio_" + str(audio_style)
+                if audio_style not in ("normal", "podcast") or \
+                        payment.get("product_code") not in (None, expected_product) or \
+                        payment["currency"] != "NGN" or \
+                        payment["amount_kobo"] != AUDIO_PRODUCT_PRICES_KOBO[expected_product]:
+                    raise ValueError("Audio order has invalid payment terms")
 
         conn.execute(
             """
@@ -352,15 +375,31 @@ def fulfil_verified_payment(reference, verified_transaction):
                 if grant_service == BUNDLE_ALL_ACCESS_SERVICE_CODE \
                 else "Weekly bundle - %s (7 days)" % grant_service
         else:
-            conn.execute(
-                """
-                INSERT INTO entitlements(student_id,topic_id,payment_id,grant_reason)
-                VALUES (%s,%s,%s,'purchase')
-                ON CONFLICT (student_id,topic_id,payment_id) DO NOTHING
-                """,
-                (payment["student_id"], payment["topic_id"], payment["id"]),
-            )
+            if "audio_style" in columns["entitlements"]:
+                conn.execute(
+                    """
+                    INSERT INTO entitlements
+                      (student_id,topic_id,payment_id,grant_reason,audio_style)
+                    VALUES (%s,%s,%s,'purchase',%s)
+                    ON CONFLICT (student_id,topic_id,payment_id) DO NOTHING
+                    """,
+                    (payment["student_id"], payment["topic_id"],
+                     payment["id"], audio_style),
+                )
+            else:
+                conn.execute(
+                    """
+                    INSERT INTO entitlements(student_id,topic_id,payment_id,grant_reason)
+                    VALUES (%s,%s,%s,'purchase')
+                    ON CONFLICT (student_id,topic_id,payment_id) DO NOTHING
+                    """,
+                    (payment["student_id"], payment["topic_id"], payment["id"]),
+                )
             product_label = payment["title"]
+            if audio_style:
+                product_label = "%s audio - %s" % (
+                    "Podcast" if audio_style == "podcast" else "Normal",
+                    payment["title"])
         email_payload = {
             "reference": reference,
             "amount_major": verified_transaction["amount_kobo"] / 100,
@@ -379,6 +418,7 @@ def fulfil_verified_payment(reference, verified_transaction):
         )
     return {"status": "successful", "reference": reference, "notification": "queued",
             "product_code": payment.get("product_code"),
+            "audio_style": audio_style if not is_bundle else None,
             "service_code": service_code, "currency": verified_currency}
 
 

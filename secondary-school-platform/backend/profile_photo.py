@@ -16,9 +16,20 @@ from database import connection
 MAX_PHOTO_BYTES = 512 * 1024
 
 AVATAR_IDS = (
+    # Original icon set (migration 028).
     "avatar-owl", "avatar-book", "avatar-rocket", "avatar-atom",
     "avatar-leaf", "avatar-globe", "avatar-star", "avatar-flask",
     "avatar-pencil", "avatar-calculator", "avatar-music", "avatar-trophy",
+    # Original archetypes (migration 030; artwork in frontend/avatars.js,
+    # grouped For Him / For Her / For Everyone there).
+    "avatar-ninja-scholar", "avatar-alien-hero", "avatar-shadow-hunter",
+    "avatar-caped-guardian", "avatar-armoured-knight", "avatar-football-star",
+    "avatar-boy-scientist", "avatar-king-scholar", "avatar-fashion-star",
+    "avatar-magical-dreamer", "avatar-girl-scientist", "avatar-princess-scholar",
+    "avatar-mermaid-scholar", "avatar-afro-queen", "avatar-coding-queen",
+    "avatar-basketball-star", "avatar-sea-buddy", "avatar-robot-pal",
+    "avatar-super-sprinter", "avatar-astronaut-explorer", "avatar-artist-creator",
+    "avatar-chef-scholar", "avatar-gamer-scholar", "avatar-nature-guardian",
 )
 
 _PNG_MAGIC = b"\x89PNG\r\n\x1a\n"

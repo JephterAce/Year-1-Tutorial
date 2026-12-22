@@ -26,6 +26,10 @@ class Scripts(HTMLParser):
 
 def main():
     pages = list((ROOT / "frontend").glob("*.html")) + list((ROOT / "admin").glob("*.html"))
+    for script in sorted((ROOT / "frontend").glob("*.js")):
+        result = subprocess.run(["node", "--check", str(script)], capture_output=True, text=True)
+        if result.returncode:
+            raise SystemExit(f"{script.name} failed syntax check:\n{result.stderr}")
     for page in pages:
         parser = Scripts()
         parser.feed(page.read_text(encoding="utf-8"))

@@ -189,6 +189,7 @@ def upload_audio_asset():
     asset_type=request.form.get("asset_type","")
     if asset_type not in {"teacher_audio","podcast_audio"}:
         return jsonify({"error":"invalid_asset_type"}),400
+    request.max_content_length=101*1024*1024
     uploaded=request.files.get("file")
     if not uploaded or not uploaded.filename:
         return jsonify({"error":"audio_file_required"}),400
@@ -259,10 +260,155 @@ def review_audio_asset(asset_id):
               WHERE id=%s AND asset_type IN ('teacher_audio','podcast_audio')
               RETURNING id,review_status""",(status,asset_id)).fetchone()
             if not row: return jsonify({"error":"asset_not_found"}),404
+            from database import table_columns
+            if table_columns(conn,"topic_audio_slots")["topic_audio_slots"]:
+                conn.execute(
+                    """UPDATE topic_audio_slots
+                       SET status=CASE WHEN %s='approved' THEN 'ready'
+                                       ELSE 'pending' END,
+                           updated_at=now()
+                       WHERE asset_id=%s""",(status,asset_id))
             _audit(conn,session,"admin.audio_asset.reviewed","lesson_asset",1)
         return jsonify({"asset":{"id":str(row["id"]),"review_status":row["review_status"]}}),200
     except Exception:
         return jsonify({"error":"audio_review_unavailable"}),503
+
+
+@admin_data.get("/api/v1/admin/audio-slots")
+def list_audio_slots_view():
+    """NotebookLM upload slots: one per topic per style, pending until ready."""
+    session, error = _denied("audio.upload")
+    if error:
+        session, error = _denied("audio.review")
+        if error: return error
+    from audio_lessons import AudioLessonError, list_audio_slots
+    try:
+        result = list_audio_slots(
+            style=request.args.get("audio_style"),
+            class_level=request.args.get("class_level"),
+            status=request.args.get("status"),
+            limit=request.args.get("limit", "200"))
+        with connection() as conn:
+            _audit(conn, session, "admin.audio_slots.viewed",
+                   "topic_audio_slots", len(result["items"]))
+        return jsonify(result), 200
+    except (AudioLessonError, ValueError, TypeError) as exc:
+        return jsonify({"error": getattr(exc, "code", "invalid_filter"),
+                        "message": str(exc)}), 400
+    except Exception:
+        return jsonify({"error": "admin_audio_slots_unavailable"}), 503
+
+
+@admin_data.post("/api/v1/admin/audio-slots/<slot_id>/upload")
+def upload_audio_slot(slot_id):
+    """Owner uploads NotebookLM audio into a topic/style slot.
+
+    MP3/M4A/WAV only, <=100 MB, extension+MIME+signature must agree.
+    Stored privately as a pending-review lesson asset; the slot becomes
+    'ready' only when that asset is review-approved (existing review
+    endpoint). Until then students honestly see "audio pending".
+    """
+    from uuid import UUID, uuid4
+    from admin_auth import validate_admin_csrf
+    from audio_lessons import (AUDIO_PRODUCTS, AudioLessonError,
+                               validate_audio_upload)
+    from audio_storage import (put_private_audio_object,
+                               delete_private_audio_object, AudioStorageError)
+    session = _session()
+    if not session: return jsonify({"error": "unauthenticated"}), 401
+    if not validate_admin_csrf(session, request.headers.get("X-CSRF-Token", "")):
+        return jsonify({"error": "csrf_failed"}), 401
+    try:
+        require(session["principal"], "audio.upload")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    try:
+        slot_id = str(UUID(slot_id))
+    except (TypeError, ValueError, AttributeError):
+        return jsonify({"error": "invalid_slot_id"}), 400
+    request.max_content_length = 101 * 1024 * 1024
+    uploaded = request.files.get("file")
+    if not uploaded or not uploaded.filename:
+        return jsonify({"error": "audio_file_required",
+                        "message": "Choose the NotebookLM MP3, M4A or WAV file."}), 400
+    try:
+        uploaded.stream.seek(0, 2)
+        size = uploaded.stream.tell()
+        uploaded.stream.seek(0)
+        signature = uploaded.stream.read(16)
+        uploaded.stream.seek(0)
+        extension, mime = validate_audio_upload(
+            uploaded.filename, uploaded.mimetype, size, signature)
+    except AudioLessonError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        return jsonify({"error": "invalid_audio_upload"}), 400
+    try:
+        with connection() as conn:
+            slot = conn.execute(
+                """SELECT s.*, t.id AS linked_topic_id FROM topic_audio_slots s
+                   LEFT JOIN topics t ON t.id=s.topic_id WHERE s.id=%s""",
+                (slot_id,)).fetchone()
+            if not slot:
+                return jsonify({"error": "slot_not_found"}), 404
+            if not slot["topic_id"]:
+                # Topic may have been loaded after migration 031 seeded slots.
+                match = conn.execute(
+                    """SELECT t.id FROM topics t
+                       JOIN subjects sub ON sub.id=t.subject_id
+                       WHERE sub.slug=%s AND t.class_level=%s AND t.title=%s
+                       LIMIT 1""",
+                    (slot["subject_slug"], slot["class_level"],
+                     slot["topic_title"])).fetchone()
+                if not match:
+                    return jsonify({
+                        "error": "topic_not_loaded",
+                        "message": "Load this draft topic first, then upload its audio."}), 409
+                slot = dict(slot); slot["topic_id"] = match["id"]
+            asset_type = AUDIO_PRODUCTS[slot["audio_style"]]["asset_type"]
+            version = conn.execute(
+                """SELECT COALESCE(MAX(version),0)+1 AS next_version
+                   FROM lesson_assets WHERE topic_id=%s AND asset_type=%s""",
+                (slot["topic_id"], asset_type)).fetchone()["next_version"]
+        object_key = (f"topics/{slot['topic_id']}/{asset_type}/"
+                      f"notebooklm-{uuid4().hex}{extension}")
+        put_private_audio_object(object_key, uploaded.stream, mime, size)
+        try:
+            with connection() as conn:
+                asset = conn.execute(
+                    """INSERT INTO lesson_assets
+                         (topic_id,asset_type,storage_key,mime_type,version,review_status)
+                       VALUES (%s,%s,%s,%s,%s,'pending') RETURNING id""",
+                    (slot["topic_id"], asset_type, object_key, mime, version)
+                ).fetchone()
+                conn.execute(
+                    """UPDATE topic_audio_slots
+                       SET topic_id=%s, asset_id=%s,
+                           status='uploaded_pending_review',
+                           original_filename=%s, mime_type=%s,
+                           file_size_bytes=%s, uploaded_by=%s,
+                           uploaded_at=now(), updated_at=now()
+                       WHERE id=%s""",
+                    (slot["topic_id"], asset["id"],
+                     uploaded.filename[:255], mime, size,
+                     session["admin_id"], slot_id))
+                _audit(conn, session, "admin.audio_slot.uploaded",
+                       "topic_audio_slot", 1)
+        except Exception:
+            delete_private_audio_object(object_key)
+            raise
+        return jsonify({
+            "slot": {"id": slot_id, "topic_id": str(slot["topic_id"]),
+                     "topic_title": slot["topic_title"],
+                     "audio_style": slot["audio_style"],
+                     "status": "uploaded_pending_review",
+                     "asset_id": str(asset["id"])},
+            "message": "Uploaded privately. Approve the audio asset to make "
+                       "this slot ready for entitled students."}), 201
+    except AudioStorageError:
+        return jsonify({"error": "private_audio_storage_unavailable"}), 503
+    except Exception:
+        return jsonify({"error": "audio_slot_upload_failed"}), 503
 
 
 @admin_data.post("/api/v1/admin/podcast-scripts")

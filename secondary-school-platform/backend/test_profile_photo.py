@@ -63,9 +63,14 @@ class ValidationTests(unittest.TestCase):
         with self.assertRaises(ProfilePhotoError):
             pp.validate_photo(b"")
 
-    def test_twelve_unique_avatar_ids(self):
-        self.assertEqual(len(pp.AVATAR_IDS), 12)
-        self.assertEqual(len(set(pp.AVATAR_IDS)), 12)
+    def test_thirty_six_unique_avatar_ids(self):
+        # Original 12 icons + 24 original archetypes (migration 030).
+        self.assertEqual(len(pp.AVATAR_IDS), 36)
+        self.assertEqual(len(set(pp.AVATAR_IDS)), 36)
+        for avatar_id in ("avatar-ninja-scholar", "avatar-fashion-star",
+                          "avatar-sea-buddy", "avatar-afro-queen",
+                          "avatar-king-scholar", "avatar-robot-pal"):
+            self.assertIn(avatar_id, pp.AVATAR_IDS)
 
 
 class ServiceTests(unittest.TestCase):
@@ -205,21 +210,60 @@ class MigrationAndFrontendTests(unittest.TestCase):
         for column in ("avatar_id", "profile_photo_data",
                        "profile_photo_mime", "profile_photo_updated_at"):
             self.assertIn(column, sql)
-        for avatar_id in pp.AVATAR_IDS:
+        for avatar_id in pp.AVATAR_IDS[:12]:  # original set only
             self.assertIn(avatar_id, sql)
         self.assertIn("699052", sql)
         self.assertIn("students_profile_photo_complete_check", sql)
 
-    def test_frontend_avatar_grid_and_upload_wiring(self):
-        html = (Path(__file__).resolve().parents[1]
-                / "frontend" / "index.html").read_text()
+    def test_migration_030_expands_avatar_constraint(self):
+        sql = (Path(__file__).parent / "migrations"
+               / "030_expanded_avatars.sql").read_text()
         for avatar_id in pp.AVATAR_IDS:
-            self.assertIn(avatar_id, html)
-        for needle in ('id="avatarGrid"', "chooseAvatar", "deleteProfilePhoto",
-                       "/api/v1/student/profile/avatar",
-                       "/api/v1/student/profile/photo",
-                       "512*1024", "FormData", "X-CSRF-Token"):
-            self.assertIn(needle, html)
+            self.assertIn(avatar_id, sql)
+        self.assertIn("DROP CONSTRAINT IF EXISTS students_avatar_id_check", sql)
+        self.assertIn("ADD CONSTRAINT students_avatar_id_check", sql)
+
+    def test_frontend_avatar_grid_and_upload_wiring(self):
+        frontend = Path(__file__).resolve().parents[1] / "frontend"
+        html = (frontend / "index.html").read_text()
+        avatars_js = (frontend / "avatars.js").read_text()
+        for avatar_id in pp.AVATAR_IDS:
+            self.assertIn(avatar_id, avatars_js)
+        # Gender-balanced grouped picker: 8 new For Him, 8 For Her,
+        # 8 new For Everyone plus the original 12 icons.
+        self.assertEqual(avatars_js.count('group: "him"'), 8)
+        self.assertEqual(avatars_js.count('group: "her"'), 8)
+        self.assertEqual(avatars_js.count('group: "everyone"'), 20)
+        for label in ("For Him", "For Her", "For Everyone",
+                      "Ninja Scholar", "Alien Hero", "Sea Buddy",
+                      "Fashion Star", "Shadow Hunter", "Caped Guardian",
+                      "Armoured Knight", "Magical Dreamer",
+                      "Football Star", "Girl Scientist", "Boy Scientist",
+                      "Princess Scholar", "Robot Pal", "Mermaid Scholar",
+                      "Super Sprinter", "Afro Queen", "King Scholar",
+                      "Anyone can choose any avatar"):
+            self.assertIn(label, avatars_js)
+        # Original archetypes only: no copyrighted character names.
+        for banned in ("Naruto", "Ben 10", "Ben10", "SpongeBob", "Barbie",
+                       "Marvel", "Solo Leveling", "Superman", "Batman",
+                       "Spider-Man", "Iron Man"):
+            self.assertNotIn(banned, avatars_js)
+        # Inline SVG picker wired into profile, account and Fun Zone;
+        # profile-photo upload remains on the profile page.
+        for page, needles in (
+                ("index.html", ('id="avatarGrid"', "chooseAvatar",
+                                "deleteProfilePhoto", "512*1024", "FormData")),
+                ("account.html", ('id="accountAvatarGrid"',
+                                  "chooseAccountAvatar")),
+                ("fun.html", ('id="funAvatarGrid"', "chooseFunAvatar",
+                              "avatar_id"))):
+            text = (frontend / page).read_text()
+            self.assertIn("/assets/avatars.js", text, page)
+            self.assertIn("/api/v1/student/profile/avatar", text, page)
+            for needle in needles:
+                self.assertIn(needle, text, page)
+        self.assertIn("/api/v1/student/profile/photo", html)
+        self.assertIn("X-CSRF-Token", html)
 
 
 if __name__ == "__main__":

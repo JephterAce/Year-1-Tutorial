@@ -130,7 +130,10 @@ class PodcastScriptTests(unittest.TestCase):
 
 class PodcastLibraryTests(unittest.TestCase):
     def test_library_returns_only_approved_entitled_podcast_assets(self):
-        fake = FakeConnection([FakeCursor(rows=[{
+        # Two information_schema probes (audio_style/slot columns) precede
+        # the main query since per-style entitlements landed.
+        fake = FakeConnection([FakeCursor(rows=[]), FakeCursor(rows=[]),
+                               FakeCursor(rows=[{
             "topic_id":"topic-1","topic_title":"Cell Structure","subject":"Biology",
             "class_level":"SS1","asset_id":"asset-1","duration_seconds":420,
             "podcast_title":"Inside the Cell","script_version":2
@@ -139,9 +142,9 @@ class PodcastLibraryTests(unittest.TestCase):
             result = podcast_production.list_student_podcasts("student-1")
         self.assertEqual(result["items"][0]["asset_id"], "asset-1")
         self.assertEqual(result["items"][0]["title"], "Inside the Cell")
-        sql = fake.calls[0][0]
+        sql = fake.calls[-1][0]
         self.assertIn("a.review_status='approved'", sql)
-        self.assertIn("p.status='approved'", sql)
+        self.assertIn("ps.status='approved'", sql)
         self.assertIn("e.revoked_at IS NULL", sql)
         self.assertIn("t.status='published'", sql)
         self.assertIn("t.curriculum_status='published'", sql)
@@ -153,13 +156,14 @@ class StudentLearningRouteSecurityTests(unittest.TestCase):
         self.client = app.test_client()
 
 
-    def test_podcast_audio_requires_approved_script(self):
-        fake = FakeConnection([FakeCursor(None)])
+    def test_podcast_audio_requires_approved_script_or_ready_slot(self):
+        fake = FakeConnection([FakeCursor(rows=[]), FakeCursor(rows=[]),
+                               FakeCursor(None)])
         with patch("app._current_student", return_value={"student_id":"student-1"}), \
              patch("database.connection", return_value=fake):
             response = self.client.post("/api/v1/topics/topic-1/audio/asset-1/access")
         self.assertEqual(response.status_code, 404)
-        self.assertIn("ps.status='approved'", fake.calls[0][0])
+        self.assertIn("ps.status='approved'", fake.calls[-1][0])
 
     def test_podcast_library_requires_student_session(self):
         with patch("app._current_student", return_value=None):

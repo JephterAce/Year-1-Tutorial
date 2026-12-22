@@ -50,6 +50,31 @@ def save_lesson(student_id, topic_id):
     return {"saved": True, "already_saved": inserted is None}
 
 
+def toggle_lesson(student_id, topic_id):
+    """Bookmark if not saved, un-bookmark if saved. One round-trip for UI."""
+    with connection() as conn:
+        removed = conn.execute(
+            """DELETE FROM student_saved_topics
+               WHERE student_id=%s AND topic_id=%s RETURNING topic_id""",
+            (student_id, topic_id),
+        ).fetchone()
+        if removed:
+            return {"saved": False, "removed": True}
+        topic = conn.execute(
+            """SELECT id FROM topics WHERE id=%s AND status='published'
+               AND curriculum_status='published'""",
+            (topic_id,),
+        ).fetchone()
+        if not topic:
+            raise SavedLessonError("lesson_not_available", 404)
+        conn.execute(
+            """INSERT INTO student_saved_topics(student_id,topic_id)
+               VALUES (%s,%s) ON CONFLICT (student_id,topic_id) DO NOTHING""",
+            (student_id, topic_id),
+        )
+    return {"saved": True, "removed": False}
+
+
 def remove_saved_lesson(student_id, topic_id):
     with connection() as conn:
         removed = conn.execute(

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Think Tank</title>
+  <desc id="desc">Mint letter T with a ring on a navy rounded square.</desc>
+  <!-- Original vector equivalent of the former icon-192/512/maskable PNGs.
+       Full-bleed background and a centred motif keep it safe when a
+       platform applies a maskable-icon crop. -->
+  <rect width="512" height="512" fill="#101b35"/>
+  <rect x="40" y="40" width="432" height="432" rx="96" fill="#172746"/>
+  <path fill="#6ee7bd" d="M140 176h216v56h-78v168h-60V232h-78z"/>
+  <circle cx="368" cy="156" r="52" fill="none" stroke="#6ee7bd" stroke-width="18"/>
+</svg>

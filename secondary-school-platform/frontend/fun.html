@@ -67,7 +67,7 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 .champ b{display:block}.pass{color:#137a4a;font-weight:800}.fail{color:#b3261e;font-weight:800}
 .planlist{margin:8px 0;padding-left:20px}.planlist li{margin:6px 0}
 @media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.hero h1{font-size:24px}.card{padding:17px}}
-</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
+</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Earn XP, badges and streaks, join quiz battles and invite friends to learn with you on Think Tank."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank Fun Zone — XP, Badges &amp; Battles"><meta property="og:description" content="Earn XP, badges and streaks, join quiz battles and invite friends to learn with you on Think Tank."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank Fun Zone — XP, Badges &amp; Battles"><meta name="twitter:description" content="Earn XP, badges and streaks, join quiz battles and invite friends to learn with you on Think Tank."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg"><link rel="apple-touch-icon" href="/icons/icon.svg"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
 <body>
 <header><b>Think Tank</b><div>Fun Zone 🎮</div>
 <nav><a href="/index.html">Home</a><a href="/modules.html">Course modules</a><a href="/test-centre.html">JAMB / WAEC TEST</a><a href="/fun.html" aria-current="page">Fun Zone</a><a href="/account.html">Account</a></nav>
@@ -135,6 +135,12 @@ Course modules and module after-tests stay <span class="free" style="background:
 <h3>👥 My partners</h3><div id="partnerList" aria-live="polite"><p class="muted">Loading…</p></div>
 </section>
 
+<section class="card"><h2>🎭 Your avatar</h2>
+<p class="muted">Pick a character for your profile, leaderboard and study partners. Choosing an avatar replaces any private profile photo.</p>
+<div class="row"><div class="tt-avatar-preview" id="funAvatarPreview">S</div><p class="muted" id="funAvatarMsg" aria-live="polite">Loading your avatar…</p></div>
+<div id="funAvatarGrid" aria-label="Built-in avatars"></div>
+</section>
+
 <section class="card"><h2>🎖️ Your badges</h2>
 <div class="badges" id="badgeGrid"><p class="muted">Loading badges…</p></div>
 </section>
@@ -180,6 +186,7 @@ Course modules and module after-tests stay <span class="free" style="background:
 <div id="referralBody" aria-live="polite"><p class="muted">Loading your referral code…</p></div>
 </section>
 </main>
+<script src="/assets/avatars.js"></script>
 <script>
 const $=id=>document.getElementById(id);
 function cookie(n){const v=document.cookie.split("; ").find(x=>x.startsWith(n+"="));return v?decodeURIComponent(v.slice(n.length+1)):""}
@@ -400,8 +407,10 @@ async function loadLeaderboard(){
    const rank=Number(pick(row,["rank","position"])||(i+1));
    tr.append(el("td",rank===1?"🥇":rank===2?"🥈":rank===3?"🥉":String(rank)));
    const who=el("td");
+   const rowAvatar=pick(row,["avatar_id","avatarId"]);
+   if(rowAvatar&&window.ThinkTankAvatars&&ThinkTankAvatars.byId(rowAvatar)){const face=el("span",undefined,"tt-avatar-art");face.style.cssText="width:30px;height:30px;display:inline-block;vertical-align:middle;margin-right:8px";face.innerHTML=ThinkTankAvatars.svg(rowAvatar);face.title=ThinkTankAvatars.byId(rowAvatar).label;who.append(face)}
    const initials=pick(row,["initials"]);
-   if(initials)who.append(el("span",String(initials),"chip"));
+   if(initials&&!rowAvatar)who.append(el("span",String(initials),"chip"));
    who.append(document.createTextNode(String(pick(row,["display_name","name","username","student_name"])||"Student")+(isYou?" (you)":"")));
    tr.append(who);
    const xp=pick(row,["xp","total_xp","points","score"]);
@@ -648,7 +657,11 @@ function initialsOf(person){
 }
 function personCard(person){
  const card=el("div",undefined,"person");
- card.append(el("span",initialsOf(person),"avatar"));
+ const avatarId=pick(person,["avatar_id","avatarId"]);
+ const face=el("span",undefined,"avatar");
+ if(avatarId&&window.ThinkTankAvatars&&ThinkTankAvatars.byId(avatarId)){face.innerHTML=ThinkTankAvatars.svg(avatarId);face.style.overflow="hidden";face.title=ThinkTankAvatars.byId(avatarId).label}
+ else face.textContent=initialsOf(person);
+ card.append(face);
  const grow=el("div",undefined,"grow");
  grow.append(el("h3",String(pick(person,["display_name","name","username","student_name"])||"Student")));
  const meta=[];
@@ -967,6 +980,11 @@ $("partnerSubjectsSave").onclick=async()=>{
 renderLessonCards();
 subjectChecks("examSubjects",[]);
 subjectChecks("partnerSubjects",[]);
+let funAvatarState=null;
+function renderFunAvatar(){const box=$("funAvatarPreview");if(funAvatarState&&funAvatarState.has_photo){const img=document.createElement("img");img.alt="Your profile photo";img.src=funAvatarState.photo_url+"?v="+Date.now();box.replaceChildren(img);$("funAvatarMsg").textContent="You are using your private profile photo. Pick an avatar below to switch."}else if(funAvatarState&&window.ThinkTankAvatars&&ThinkTankAvatars.byId(funAvatarState.avatar_id)){box.innerHTML=ThinkTankAvatars.svg(funAvatarState.avatar_id);$("funAvatarMsg").textContent="Your avatar: "+ThinkTankAvatars.byId(funAvatarState.avatar_id).label}else{box.textContent="S";$("funAvatarMsg").textContent="No avatar yet — choose one below."}if(window.ThinkTankAvatars)ThinkTankAvatars.renderPicker($("funAvatarGrid"),(funAvatarState&&!funAvatarState.has_photo)?funAvatarState.avatar_id:null,chooseFunAvatar)}
+async function loadFunAvatar(){try{funAvatarState=await api("/api/v1/student/profile/avatar");renderFunAvatar()}catch(e){$("funAvatarMsg").textContent="Sign in to choose your avatar.";if(window.ThinkTankAvatars)ThinkTankAvatars.renderPicker($("funAvatarGrid"),null,chooseFunAvatar)}}
+async function chooseFunAvatar(id){try{funAvatarState=await api("/api/v1/student/profile/avatar",{avatar_id:id},"PUT");renderFunAvatar()}catch(e){$("funAvatarMsg").textContent=friendlyError(e,"That avatar could not be saved — please try again.")}}
+loadFunAvatar();
 loadMe().then(loadCountdown);
 loadBundle();
 loadExamPlan().then(loadCountdown);

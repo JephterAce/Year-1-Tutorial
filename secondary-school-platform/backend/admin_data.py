@@ -1021,3 +1021,88 @@ def list_admin_lesson_content(topic_id):
         } for r in rows]}),200
     except Exception:
         return jsonify({"error":"admin_lesson_content_unavailable"}),503
+
+
+@admin_data.get("/api/v1/admin/video-slots")
+def list_video_slots_view():
+    """Video aid slots (external embeds only; free-plan safe)."""
+    session, error = _denied("audio.upload")
+    if error:
+        session, error = _denied("audio.review")
+        if error: return error
+    try:
+        with connection() as conn:
+            rows = conn.execute(
+                """SELECT subject_slug,class_level,topic_title,audio_style,
+                          slot_index,provider,video_id,title,status,updated_at
+                   FROM topic_video_slots
+                   ORDER BY subject_slug,class_level,topic_title,audio_style,slot_index
+                   LIMIT 500""").fetchall()
+            _audit(conn, session, "admin.video_slots.viewed", "topic_video_slots", len(rows))
+        return jsonify({"items": [dict(r, updated_at=r["updated_at"].isoformat()
+                    if r["updated_at"] else None) for r in rows],
+                "slots_per_topic": {"normal": 1, "podcast": 3},
+                "note": "Paste YouTube unlisted or Vimeo links. No video files "
+                        "are hosted on Think Tank (free-plan safe)."}), 200
+    except Exception:
+        return jsonify({"error": "admin_video_slots_unavailable",
+                        "message": "Apply migration 034 first."}), 503
+
+
+@admin_data.put("/api/v1/admin/video-slots")
+def set_video_slot():
+    """Admin sets/replaces one topic video link (Normal 1, Podcast 1-3)."""
+    from admin_auth import validate_admin_csrf
+    from audio_lessons import normalise_audio_style, AudioLessonError
+    from video_lessons import parse_video_url, validate_slot, VideoLessonError
+    session = _session()
+    if not session: return jsonify({"error": "unauthenticated"}), 401
+    if not validate_admin_csrf(session, request.headers.get("X-CSRF-Token", "")):
+        return jsonify({"error": "csrf_failed"}), 401
+    try:
+        require(session["principal"], "audio.upload")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    data = request.get_json(silent=True) or {}
+    try:
+        style = normalise_audio_style(data.get("audio_style"), default=None)
+        index = validate_slot(style, data.get("slot_index", 1))
+        video = parse_video_url(data.get("url"))
+    except (AudioLessonError, VideoLessonError) as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    subject_slug = str(data.get("subject_slug") or "").strip()[:80]
+    class_level = str(data.get("class_level") or "").strip()
+    topic_title = str(data.get("topic_title") or "").strip()[:200]
+    title = str(data.get("title") or "").strip()[:160] or None
+    if not subject_slug or class_level not in ("SS1", "SS2", "SS3") or not topic_title:
+        return jsonify({"error": "invalid_topic",
+                        "message": "subject_slug, class_level (SS1-SS3) and topic_title are required."}), 400
+    try:
+        with connection() as conn:
+            topic = conn.execute(
+                """SELECT t.id FROM topics t JOIN subjects sub ON sub.id=t.subject_id
+                   WHERE sub.slug=%s AND t.class_level=%s AND t.title=%s LIMIT 1""",
+                (subject_slug, class_level, topic_title)).fetchone()
+            row = conn.execute(
+                """INSERT INTO topic_video_slots
+                     (subject_slug,class_level,topic_title,topic_id,audio_style,
+                      slot_index,provider,video_id,embed_url,poster_url,title,
+                      status,updated_by)
+                   VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,'ready',%s)
+                   ON CONFLICT (subject_slug,class_level,topic_title,audio_style,slot_index)
+                   DO UPDATE SET topic_id=EXCLUDED.topic_id, provider=EXCLUDED.provider,
+                     video_id=EXCLUDED.video_id, embed_url=EXCLUDED.embed_url,
+                     poster_url=EXCLUDED.poster_url, title=EXCLUDED.title,
+                     status='ready', updated_by=EXCLUDED.updated_by, updated_at=now()
+                   RETURNING id,audio_style,slot_index,provider,status""",
+                (subject_slug, class_level, topic_title,
+                 topic["id"] if topic else None, style, index, video["provider"],
+                 video["video_id"], video["embed_url"], video["poster_url"],
+                 title, session["admin_id"])).fetchone()
+            _audit(conn, session, "admin.video_slot.set", "topic_video_slot", 1)
+        return jsonify({"slot": {"id": str(row["id"]), "audio_style": row["audio_style"],
+                        "slot_index": row["slot_index"], "provider": row["provider"],
+                        "status": row["status"]}}), 200
+    except Exception:
+        return jsonify({"error": "admin_video_slot_unavailable",
+                        "message": "Apply migration 034 first."}), 503

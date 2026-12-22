@@ -1749,7 +1749,7 @@ def get_student_topic(topic_id):
         with connection() as conn:
             topic = conn.execute(
                 """SELECT t.id,t.class_level,t.title,t.summary,t.learning_objectives,
-                          t.price_kobo,t.currency,s.name AS subject
+                          t.price_kobo,t.currency,s.name AS subject,s.slug AS subject_slug
                    FROM topics t JOIN subjects s ON s.id=t.subject_id
                    LEFT JOIN curriculum_versions cv ON cv.id=t.curriculum_version_id
                    LEFT JOIN curriculum_source_records csr ON csr.id=t.curriculum_source_record_id
@@ -1803,11 +1803,25 @@ def get_student_topic(topic_id):
                        ORDER BY a.asset_type,a.version DESC""",
                     (topic_id, student["student_id"]),
                 ).fetchall()
+            videos = []
+            if owned_styles and table_columns(conn, "topic_video_slots")["topic_video_slots"]:
+                from video_lessons import public_video
+                vrows = conn.execute(
+                    """SELECT audio_style,slot_index,provider,title,embed_url,
+                              poster_url,status FROM topic_video_slots
+                       WHERE status='ready' AND audio_style = ANY(%s)
+                         AND (topic_id=%s OR (subject_slug=%s AND class_level=%s
+                              AND topic_title=%s))
+                       ORDER BY audio_style,slot_index""",
+                    (owned_styles, topic_id, topic["subject_slug"],
+                     topic["class_level"], topic["title"])).fetchall()
+                videos = [public_video(dict(r)) for r in vrows]
         result = {key: (str(value) if key == "id" else value)
                   for key, value in topic.items()}
         result["has_access"] = bool(entitlement)
         result["owned_audio_styles"] = owned_styles
         result["audio_options"] = audio_options(owned_styles, availability)
+        result["videos"] = videos
         result["assets"] = [
             {"id": str(a["id"]), "asset_type": a["asset_type"],
              "duration_seconds": a["duration_seconds"], "mime_type": a["mime_type"]}
@@ -1817,6 +1831,53 @@ def get_student_topic(topic_id):
     except Exception:
         app.logger.exception("Student topic detail failed")
         return jsonify({"error": "topic_unavailable"}), 503
+
+
+@app.get("/api/v1/topics/<topic_id>/podcast/transcript")
+def podcast_transcript(topic_id):
+    """Podcast perk: transcript, downloadable notes, chapters, traps.
+
+    Entitled Podcast buyers only (legacy NULL-style entitlement counts).
+    ?download=1 returns the notes as a .txt attachment.
+    """
+    from database import connection, table_columns
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "unauthenticated"}), 401
+    try:
+        with connection() as conn:
+            topic = conn.execute(
+                """SELECT t.title,t.class_level,s.name AS subject,s.slug AS subject_slug
+                   FROM topics t JOIN subjects s ON s.id=t.subject_id WHERE t.id=%s""",
+                (topic_id,)).fetchone()
+            if not topic:
+                return jsonify({"error": "topic_not_found"}), 404
+            has_style = "audio_style" in table_columns(conn, "entitlements")["entitlements"]
+            clause = "AND (audio_style IS NULL OR audio_style='podcast')" if has_style else ""
+            entitled = conn.execute(
+                f"""SELECT 1 FROM entitlements WHERE student_id=%s AND topic_id=%s
+                    AND revoked_at IS NULL {clause} LIMIT 1""",
+                (student["student_id"], topic_id)).fetchone()
+            if not entitled:
+                return jsonify({"error": "podcast_not_entitled",
+                                "message": "Transcript and notes come with Podcast audio (NGN 2,000)."}), 403
+        from audio_scripts import find_script
+        from video_lessons import build_podcast_notes
+        record = find_script(topic["subject_slug"], topic["class_level"],
+                             topic["title"], "podcast")
+        if not record:
+            return jsonify({"error": "transcript_pending"}), 404
+        record = {**record, "subject": topic["subject"]}
+        notes = build_podcast_notes(record)
+        if request.args.get("download") == "1":
+            from flask import Response
+            return Response(notes["notes"], mimetype="text/plain",
+                            headers={"Content-Disposition":
+                                     "attachment; filename=think-tank-podcast-notes.txt"})
+        return jsonify({"topic_title": topic["title"], **notes}), 200
+    except Exception:
+        app.logger.exception("Podcast transcript failed")
+        return jsonify({"error": "transcript_unavailable"}), 503
 
 
 @app.get("/api/v1/student/saved-lessons")

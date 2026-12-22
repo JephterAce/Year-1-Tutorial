@@ -6,7 +6,8 @@ from unittest.mock import patch
 import app as app_module
 from curriculum_import import validate_curriculum_row, AI_DRAFTED_LABEL, DRAFT_VERSION
 from staging_migrations import (discover_migrations, apply_staging_migrations,
-    MigrationChecksumError, MigrationDiscoveryError, db_diagnostic, migration_status)
+    MigrationApplyError, MigrationChecksumError, MigrationDiscoveryError,
+    db_diagnostic, migration_status, safe_sqlstate)
 
 ROOT = Path(__file__).resolve().parent
 
@@ -82,6 +83,51 @@ class StagingMigrationTests(unittest.TestCase):
         recorded = {m["version"]: "0" * 64 for m in discover_migrations()}
         with self.assertRaises(MigrationChecksumError):
             apply_staging_migrations(FakeConn(recorded), "admin-1")
+
+    def test_tracking_table_permission_denied_fails_closed(self):
+        class Denied(Exception):
+            sqlstate = "42501"
+        class Conn:
+            def __init__(self): self.sql = []
+            def execute(self, sql, params=None):
+                self.sql.append(sql)
+                if "CREATE TABLE IF NOT EXISTS learnwise_schema_migrations" in sql:
+                    raise Denied("permission denied for schema public; dsn=secret")
+                class R:
+                    def fetchall(self): return []
+                return R()
+        conn = Conn()
+        with self.assertRaises(MigrationApplyError) as ctx:
+            apply_staging_migrations(conn, "admin-1")
+        self.assertEqual(ctx.exception.code,
+                         "db_permission_denied_at_tracking_table")
+        self.assertEqual(ctx.exception.sqlstate, "42501")
+        self.assertNotIn("secret", str(ctx.exception))
+        # Fail closed: no migration SQL was attempted.
+        self.assertFalse(any("ALTER TABLE" in q for q in conn.sql))
+
+    def test_migration_phase_named_in_diagnostic(self):
+        class Boom(Exception):
+            sqlstate = "23514"
+        class Conn(FakeConn):
+            def execute(self, sql, params=None):
+                if "synthetic_qa" in sql and "ALTER TABLE" in sql:
+                    raise Boom("check violated")
+                return super().execute(sql, params)
+        with self.assertRaises(MigrationApplyError) as ctx:
+            apply_staging_migrations(Conn(), "admin-1")
+        self.assertEqual(ctx.exception.code, "db_error_23514_at_migration_022")
+
+    def test_safe_sqlstate_rejects_garbage(self):
+        class E(Exception):
+            sqlstate = "x'; DROP"
+        self.assertEqual(safe_sqlstate(E()), "")
+        self.assertEqual(db_diagnostic(E()), "db_error")
+
+    def test_operations_ui_displays_diagnostic(self):
+        html = (ROOT.parent / "admin" / "operations.html").read_text()
+        self.assertIn("e.payload.diagnostic", html)
+        self.assertIn("migrationError(e)", html)
 
     def test_routes_404_outside_staging(self):
         client = app_module.app.test_client()

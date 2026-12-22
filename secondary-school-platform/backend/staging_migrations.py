@@ -20,6 +20,21 @@ class MigrationChecksumError(RuntimeError):
     pass
 
 
+class MigrationApplyError(RuntimeError):
+    """Safe, secret-free diagnostic naming the phase that failed.
+
+    Code shape: <db_diagnostic>_at_<phase>, e.g.
+    db_permission_denied_at_tracking_table or db_error_23514_at_migration_023.
+    Fail-closed: nothing is applied past the failing phase and the caller's
+    transaction rolls back.
+    """
+
+    def __init__(self, code, sqlstate=""):
+        super().__init__(code)
+        self.code = code
+        self.sqlstate = sqlstate if re.fullmatch(r"[0-9A-Z]{5}", sqlstate or "") else ""
+
+
 class MigrationDiscoveryError(RuntimeError):
     """Safe, secret-free diagnostic for bundled migration files."""
 
@@ -28,9 +43,14 @@ class MigrationDiscoveryError(RuntimeError):
         self.code = code
 
 
+def safe_sqlstate(exc):
+    state = getattr(exc, "sqlstate", None) or ""
+    return state if re.fullmatch(r"[0-9A-Z]{5}", state) else ""
+
+
 def db_diagnostic(exc):
     """Map a DB exception to a safe code; never leak message/DSN."""
-    sqlstate = getattr(exc, "sqlstate", None) or ""
+    sqlstate = safe_sqlstate(exc)
     if sqlstate == "42501":
         return "db_permission_denied"
     if sqlstate == "42P01":
@@ -107,8 +127,21 @@ def migration_status(conn):
 def apply_staging_migrations(conn, admin_id):
     """Apply pending migrations >=022; caller owns the transaction."""
     from psycopg.types.json import Jsonb
-    conn.execute("SELECT pg_advisory_xact_lock(hashtext(%s))", (_LOCK_KEY,))
-    recorded = _recorded(conn)
+
+    def run(phase, fn):
+        try:
+            return fn()
+        except (MigrationChecksumError, MigrationDiscoveryError):
+            raise
+        except Exception as exc:
+            raise MigrationApplyError(
+                f"{db_diagnostic(exc)}_at_{phase}", safe_sqlstate(exc)) from None
+
+    run("advisory_lock", lambda: conn.execute(
+        "SELECT pg_advisory_xact_lock(hashtext(%s))", (_LOCK_KEY,)))
+    # Fail closed: if the tracking table cannot be created/read (e.g. the app
+    # role lacks CREATE), do not attempt migrations untracked.
+    recorded = run("tracking_table", lambda: _recorded(conn))
     applied, skipped = [], []
     for migration in discover_migrations():
         prior = recorded.get(migration["version"])
@@ -118,15 +151,14 @@ def apply_staging_migrations(conn, admin_id):
                     f"Checksum changed for applied migration {migration['version']}")
             skipped.append(migration["version"])
             continue
-        conn.execute(migration["sql"])
-        conn.execute(
+        phase = f"migration_{migration['number']:03d}"
+        run(phase, lambda m=migration: conn.execute(m["sql"]))
+        run(phase, lambda m=migration: conn.execute(
             "INSERT INTO learnwise_schema_migrations(version,sha256) VALUES (%s,%s)",
-            (migration["version"], migration["sha256"]),
-        )
+            (m["version"], m["sha256"])))
         applied.append(migration["version"])
-    conn.execute(
+    run("audit", lambda: conn.execute(
         """INSERT INTO audit_events(actor_admin_id,event_type,entity_type,entity_id,details)
            VALUES (%s,'admin.staging_migrations.applied','schema_migrations','staging',%s)""",
-        (admin_id, Jsonb({"applied": applied, "skipped": skipped})),
-    )
+        (admin_id, Jsonb({"applied": applied, "skipped": skipped}))))
     return {"applied": applied, "skipped": skipped}

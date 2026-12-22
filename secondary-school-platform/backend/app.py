@@ -797,6 +797,41 @@ def provision_staging_qa_identity():
         return jsonify({"error": "qa_identity_unavailable"}), 503
 
 
+@app.post("/api/v1/admin/qa-identities/<student_id>/verify")
+def verify_staging_qa_identity(student_id):
+    # Staging-only bypass of the email verification link for the synthetic
+    # QA identity, owner-approved for Gate 1 acceptance. Same gate, session,
+    # permission and audit pattern as revocation.
+    if not _qa_identity_gate():
+        return jsonify({"error": "not_found"}), 404
+    session = _current_admin(require_csrf=True)
+    if not session:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    try:
+        parsed_id = str(UUID(student_id))
+    except (ValueError, TypeError):
+        return jsonify({"error": "invalid_identity"}), 400
+    from identity_service import verify_synthetic_qa_student, IdentityError
+    from admin_auth import record_admin_audit
+    try:
+        verify_synthetic_qa_student(parsed_id)
+        record_admin_audit(
+            session["admin_id"], "synthetic_qa_identity_verified_bypass",
+            "synthetic_qa_student", parsed_id, {},
+        )
+        return jsonify({"verified": True, "account_status": "active"}), 200
+    except IdentityError:
+        return jsonify({"error": "qa_identity_not_found"}), 404
+    except Exception:
+        app.logger.exception("Synthetic QA verification bypass failed")
+        return jsonify({"error": "qa_identity_verify_unavailable"}), 503
+
+
 @app.post("/api/v1/admin/qa-identities/<student_id>/revoke")
 def revoke_staging_qa_identity(student_id):
     if not _qa_identity_gate():

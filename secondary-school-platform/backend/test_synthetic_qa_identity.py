@@ -151,5 +151,42 @@ class SyntheticQAIdentityRouteTests(unittest.TestCase):
         self.assertIsNone(response.get_json()["student_id"])
 
 
+    def test_verify_bypass_is_not_found_outside_staging_gate(self):
+        with patch.dict(os.environ, {"APP_ENV": "production", "STAGING_QA_IDENTITY_ENABLED": "true"}):
+            response = self.client.post(
+                "/api/v1/admin/qa-identities/368bc950-ac90-400f-9aaa-51179f26d017/verify")
+        self.assertEqual(response.status_code, 404)
+
+    def test_verify_bypass_requires_admin_session_and_csrf(self):
+        with patch.dict(os.environ, self.staging_flags), patch("app._current_admin", return_value=None):
+            response = self.client.post(
+                "/api/v1/admin/qa-identities/368bc950-ac90-400f-9aaa-51179f26d017/verify")
+        self.assertEqual(response.status_code, 401)
+
+    def test_verify_bypass_activates_pending_synthetic_identity(self):
+        with patch.dict(os.environ, self.staging_flags), \
+             patch("app._current_admin", return_value=self.owner_session()), \
+             patch("identity_service.verify_synthetic_qa_student") as verify, \
+             patch("admin_auth.record_admin_audit") as audit:
+            response = self.client.post(
+                "/api/v1/admin/qa-identities/368bc950-ac90-400f-9aaa-51179f26d017/verify")
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.get_json()["verified"])
+        self.assertEqual(response.get_json()["account_status"], "active")
+        verify.assert_called_once_with("368bc950-ac90-400f-9aaa-51179f26d017")
+        audit.assert_called_once()
+
+    def test_verify_bypass_refuses_non_synthetic_or_non_pending_identity(self):
+        from identity_service import IdentityError
+        with patch.dict(os.environ, self.staging_flags), \
+             patch("app._current_admin", return_value=self.owner_session()), \
+             patch("identity_service.verify_synthetic_qa_student",
+                   side_effect=IdentityError("Pending synthetic QA identity was not found.")), \
+             patch("admin_auth.record_admin_audit") as audit:
+            response = self.client.post(
+                "/api/v1/admin/qa-identities/368bc950-ac90-400f-9aaa-51179f26d017/verify")
+        self.assertEqual(response.status_code, 404)
+        audit.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()

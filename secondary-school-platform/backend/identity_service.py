@@ -305,6 +305,38 @@ def current_synthetic_qa_student():
         ).fetchone()
     return dict(row) if row else None
 
+def verify_synthetic_qa_student(student_id):
+    """Staging bypass: mark a pending synthetic QA identity email-verified.
+
+    Only an unexpired, explicitly synthetic, still-pending identity can be
+    verified this way; real students are never affected.
+    """
+    with connection() as conn:
+        student = conn.execute(
+            """SELECT id FROM students
+               WHERE id=%s AND is_synthetic_qa=true
+                 AND account_status='pending'
+                 AND synthetic_qa_expires_at > now()
+               FOR UPDATE""",
+            (student_id,),
+        ).fetchone()
+        if not student:
+            raise IdentityError("Pending synthetic QA identity was not found.")
+        conn.execute(
+            """UPDATE identity_tokens SET consumed_at=now()
+               WHERE student_id=%s AND consumed_at IS NULL
+                 AND purpose IN ('verify_email','verify_qa_email')""",
+            (student_id,),
+        )
+        conn.execute(
+            """UPDATE students SET email_verified_at=now(),account_status='active',
+                      updated_at=now()
+               WHERE id=%s AND is_synthetic_qa=true AND account_status='pending'""",
+            (student_id,),
+        )
+    return True
+
+
 def revoke_synthetic_qa_student(student_id):
     """Revoke an explicitly marked QA identity and all its sessions/tokens."""
     with connection() as conn:

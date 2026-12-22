@@ -208,8 +208,9 @@ def withdraw_topic(topic_id):
     try:
         with connection() as conn:
             row = conn.execute(
-                """UPDATE topics SET status='archived',updated_at=now()
-                   WHERE id=%s AND status='published' RETURNING id""",
+                """UPDATE topics SET status='archived',curriculum_status='approved',updated_at=now()
+                   WHERE id=%s AND status='published' AND curriculum_status='published'
+                   RETURNING id""",
                 (topic_id,),
             ).fetchone()
             if not row:
@@ -240,7 +241,7 @@ def restore_topic(topic_id):
         with connection() as conn:
             # Only a topic last withdrawn through this workflow may be restored here.
             row = conn.execute(
-                """UPDATE topics SET status='published',updated_at=now()
+                """UPDATE topics SET status='published',curriculum_status='published',updated_at=now()
                    WHERE id=%s AND status='archived'
                      AND (SELECT a.event_type FROM audit_events a
                           WHERE a.entity_type='topic' AND a.entity_id=%s

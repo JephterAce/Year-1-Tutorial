@@ -122,6 +122,10 @@ class AdminModerationTests(unittest.TestCase):
         self.assertEqual(r.status_code, 200)
         self.assertEqual(r.get_json()["status"], "archived")
         self.assertIn("status='published'", conn.calls[0][0])
+        # Regression: migration 010 trigger requires both statuses published
+        # or both not; withdraw must clear curriculum_status too.
+        self.assertIn("SET status='archived',curriculum_status='approved'", conn.calls[0][0])
+        self.assertIn("curriculum_status='published'", conn.calls[0][0])
         self.assertIn("admin.topic.withdrawn", conn.calls[1][0])
 
     def test_restore_is_limited_to_topics_last_withdrawn_here(self):
@@ -131,6 +135,7 @@ class AdminModerationTests(unittest.TestCase):
         self.assertEqual(r.status_code, 200)
         sql = conn.calls[0][0]
         self.assertIn("status='archived'", sql)
+        self.assertIn("SET status='published',curriculum_status='published'", sql)
         self.assertIn("ORDER BY a.id DESC LIMIT 1", sql)
         self.assertIn("='admin.topic.withdrawn'", sql)
         self.assertEqual(conn.calls[0][1], (TID, TID))

@@ -56,8 +56,8 @@ def catalogue():
     term_raw = request.args.get("term")
     search = request.args.get("q", "").strip()[:100] or None
 
-    if class_level and class_level not in ("SS1", "SS2", "SS3"):
-        return jsonify({"error": "invalid_class", "message": "Class must be SS1, SS2 or SS3."}), 400
+    if class_level and class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
+        return jsonify({"error": "invalid_class", "message": "Class must be JSS1-JSS3 or SS1-SS3."}), 400
     term_number = None
     if term_raw:
         try:

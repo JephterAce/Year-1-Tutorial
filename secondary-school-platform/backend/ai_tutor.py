@@ -65,7 +65,7 @@ def _provider_endpoint():
 
 def build_tutor_messages(class_level, question, topic_context=None, history=None, trusted_lesson_context=None):
     """Build bounded prompts; user-supplied text is always untrusted input."""
-    if class_level not in {"SS1", "SS2", "SS3"}:
+    if class_level not in {"JSS1","JSS2","JSS3","SS1", "SS2", "SS3"}:
         raise ValueError("A valid student class level is required.")
     if not isinstance(question, str) or not question.strip():
         raise ValueError("Enter a question for your AI teacher.")

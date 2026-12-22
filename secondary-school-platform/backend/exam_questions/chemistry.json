@@ -1,0 +1,907 @@
+{
+  "label": "Original practice questions in JAMB/WAEC style - not past questions",
+  "subject": "Chemistry",
+  "subject_slug": "chemistry",
+  "questions": [
+    {
+      "id": "chem-jamb-001",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Atomic structure",
+      "prompt": "An atom with atomic number 11 and mass number 23 contains",
+      "options": [
+        "11 protons, 12 neutrons",
+        "12 protons, 11 neutrons",
+        "11 protons, 23 neutrons",
+        "23 protons, 11 neutrons"
+      ],
+      "answer_index": 0,
+      "explanation": "Protons = atomic number = 11; neutrons = 23-11 = 12."
+    },
+    {
+      "id": "chem-jamb-002",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Atomic structure",
+      "prompt": "The electronic configuration of chlorine (atomic number 17) is",
+      "options": [
+        "2,8,7",
+        "2,8,8",
+        "2,7,8",
+        "2,8,6"
+      ],
+      "answer_index": 0,
+      "explanation": "Electrons fill shells as 2, then 8, then 7."
+    },
+    {
+      "id": "chem-jamb-003",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Periodic table",
+      "prompt": "Elements in the same group of the periodic table have the same number of",
+      "options": [
+        "electron shells",
+        "valence electrons",
+        "neutrons",
+        "isotopes"
+      ],
+      "answer_index": 1,
+      "explanation": "Group members share the same outer-shell electron count."
+    },
+    {
+      "id": "chem-jamb-004",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Periodic table",
+      "prompt": "Which element is a noble gas?",
+      "options": [
+        "Chlorine",
+        "Argon",
+        "Sodium",
+        "Sulfur"
+      ],
+      "answer_index": 1,
+      "explanation": "Argon is in Group 18, the noble gases."
+    },
+    {
+      "id": "chem-jamb-005",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Chemical bonding",
+      "prompt": "Sodium chloride is held together mainly by",
+      "options": [
+        "covalent bonds",
+        "ionic bonds",
+        "hydrogen bonds",
+        "metallic bonds"
+      ],
+      "answer_index": 1,
+      "explanation": "Na+ and Cl- attract electrostatically in an ionic lattice."
+    },
+    {
+      "id": "chem-jamb-006",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Chemical bonding",
+      "prompt": "A molecule of methane, CH4, contains",
+      "options": [
+        "ionic bonds",
+        "single covalent bonds",
+        "double bonds only",
+        "coordinate bonds only"
+      ],
+      "answer_index": 1,
+      "explanation": "Carbon shares electrons singly with each hydrogen."
+    },
+    {
+      "id": "chem-jamb-007",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Mole concept",
+      "prompt": "How many moles are in 44 g of carbon dioxide? (C=12, O=16)",
+      "options": [
+        "0.5 mol",
+        "1 mol",
+        "2 mol",
+        "4 mol"
+      ],
+      "answer_index": 1,
+      "explanation": "Molar mass of CO2 is 44 g/mol, so 44 g is 1 mol."
+    },
+    {
+      "id": "chem-jamb-008",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Mole concept",
+      "prompt": "The volume occupied by 2 mol of a gas at s.t.p. (molar volume 22.4 dm3) is",
+      "options": [
+        "11.2 dm3",
+        "22.4 dm3",
+        "44.8 dm3",
+        "67.2 dm3"
+      ],
+      "answer_index": 2,
+      "explanation": "2 x 22.4 = 44.8 dm3."
+    },
+    {
+      "id": "chem-jamb-009",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Stoichiometry",
+      "prompt": "In the reaction 2H2 + O2 -> 2H2O, 4 mol of H2 react completely with",
+      "options": [
+        "1 mol O2",
+        "2 mol O2",
+        "4 mol O2",
+        "8 mol O2"
+      ],
+      "answer_index": 1,
+      "explanation": "Ratio H2:O2 is 2:1, so 4 mol H2 need 2 mol O2."
+    },
+    {
+      "id": "chem-jamb-010",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Acids and bases",
+      "prompt": "A solution with pH 2 is",
+      "options": [
+        "strongly alkaline",
+        "weakly alkaline",
+        "strongly acidic",
+        "neutral"
+      ],
+      "answer_index": 2,
+      "explanation": "pH below 7 is acidic; pH 2 is strongly acidic."
+    },
+    {
+      "id": "chem-jamb-011",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Acids and bases",
+      "prompt": "Which substance neutralises an acid to form a salt and water only?",
+      "options": [
+        "Metal carbonate",
+        "Metal oxide",
+        "Metal",
+        "Hydrogen carbonate"
+      ],
+      "answer_index": 1,
+      "explanation": "Acid + metal oxide -> salt + water."
+    },
+    {
+      "id": "chem-jamb-012",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Salts",
+      "prompt": "Copper(II) sulfate crystals are commonly prepared by reacting dilute sulfuric acid with excess",
+      "options": [
+        "copper metal",
+        "copper(II) oxide",
+        "copper carbonate solution only",
+        "sodium sulfate"
+      ],
+      "answer_index": 1,
+      "explanation": "Insoluble CuO reacts with acid; excess is filtered off before crystallisation."
+    },
+    {
+      "id": "chem-jamb-013",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Electrolysis",
+      "prompt": "During electrolysis of dilute sulfuric acid with inert electrodes, the gas at the cathode is",
+      "options": [
+        "oxygen",
+        "hydrogen",
+        "sulfur dioxide",
+        "carbon dioxide"
+      ],
+      "answer_index": 1,
+      "explanation": "H+ ions are discharged at the cathode to form hydrogen."
+    },
+    {
+      "id": "chem-jamb-014",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Electrolysis",
+      "prompt": "In electrolysis, oxidation occurs at the",
+      "options": [
+        "cathode",
+        "anode",
+        "salt bridge",
+        "electrolyte surface"
+      ],
+      "answer_index": 1,
+      "explanation": "Oxidation is loss of electrons and occurs at the anode."
+    },
+    {
+      "id": "chem-jamb-015",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Redox",
+      "prompt": "In the reaction Zn + CuSO4 -> ZnSO4 + Cu, zinc is",
+      "options": [
+        "reduced",
+        "oxidised",
+        "a catalyst",
+        "precipitated"
+      ],
+      "answer_index": 1,
+      "explanation": "Zinc loses electrons (0 to +2), so it is oxidised."
+    },
+    {
+      "id": "chem-jamb-016",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Rates of reaction",
+      "prompt": "Increasing the temperature increases reaction rate mainly because particles",
+      "options": [
+        "move slower",
+        "collide more frequently and with more energy",
+        "become larger",
+        "stop colliding"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher kinetic energy gives more frequent, more energetic collisions."
+    },
+    {
+      "id": "chem-jamb-017",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Chemical equilibrium",
+      "prompt": "For N2 + 3H2 <=> 2NH3, increasing pressure shifts equilibrium",
+      "options": [
+        "to the left",
+        "to the right",
+        "nowhere",
+        "to make more N2 only"
+      ],
+      "answer_index": 1,
+      "explanation": "The right side has fewer gas moles (2 vs 4), so pressure favours it."
+    },
+    {
+      "id": "chem-jamb-018",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Organic chemistry",
+      "prompt": "The general formula of alkanes is",
+      "options": [
+        "CnH2n",
+        "CnH2n+2",
+        "CnH2n-2",
+        "CnHn"
+      ],
+      "answer_index": 1,
+      "explanation": "Alkanes are saturated: CnH2n+2."
+    },
+    {
+      "id": "chem-jamb-019",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Organic chemistry",
+      "prompt": "Ethene decolourises bromine water because it undergoes",
+      "options": [
+        "substitution",
+        "addition",
+        "combustion",
+        "fermentation"
+      ],
+      "answer_index": 1,
+      "explanation": "The C=C double bond undergoes addition with bromine."
+    },
+    {
+      "id": "chem-jamb-020",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Organic chemistry",
+      "prompt": "The functional group in ethanol is",
+      "options": [
+        "-COOH",
+        "-OH",
+        "-CHO",
+        "-NH2"
+      ],
+      "answer_index": 1,
+      "explanation": "Alcohols contain the hydroxyl -OH group."
+    },
+    {
+      "id": "chem-jamb-021",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Organic chemistry",
+      "prompt": "Complete combustion of methane produces",
+      "options": [
+        "CO and H2",
+        "CO2 and H2O",
+        "C and H2O",
+        "CO2 only"
+      ],
+      "answer_index": 1,
+      "explanation": "CH4 + 2O2 -> CO2 + 2H2O."
+    },
+    {
+      "id": "chem-jamb-022",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Gas laws",
+      "prompt": "At constant temperature, doubling the pressure on a fixed mass of gas will",
+      "options": [
+        "double its volume",
+        "halve its volume",
+        "keep volume same",
+        "quadruple its volume"
+      ],
+      "answer_index": 1,
+      "explanation": "Boyle's law: pressure and volume are inversely proportional."
+    },
+    {
+      "id": "chem-jamb-023",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Gas laws",
+      "prompt": "A gas at 27 C is heated to 127 C at constant pressure. Its volume will",
+      "options": [
+        "decrease",
+        "increase",
+        "stay the same",
+        "become zero"
+      ],
+      "answer_index": 1,
+      "explanation": "Charles's law: volume rises with absolute temperature."
+    },
+    {
+      "id": "chem-jamb-024",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Energetics",
+      "prompt": "An exothermic reaction is one that",
+      "options": [
+        "absorbs heat from surroundings",
+        "releases heat to surroundings",
+        "needs a catalyst",
+        "never occurs spontaneously"
+      ],
+      "answer_index": 1,
+      "explanation": "Exothermic reactions give out heat; products have less energy."
+    },
+    {
+      "id": "chem-jamb-025",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Separation techniques",
+      "prompt": "The best method to obtain pure water from seawater in the laboratory is",
+      "options": [
+        "filtration",
+        "distillation",
+        "decantation",
+        "chromatography"
+      ],
+      "answer_index": 1,
+      "explanation": "Distillation vaporises and condenses water, leaving salts behind."
+    },
+    {
+      "id": "chem-jamb-026",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Water and solutions",
+      "prompt": "Hard water is caused mainly by dissolved",
+      "options": [
+        "sodium chloride",
+        "calcium and magnesium salts",
+        "sugar",
+        "oxygen"
+      ],
+      "answer_index": 1,
+      "explanation": "Ca2+ and Mg2+ ions cause hardness."
+    },
+    {
+      "id": "chem-jamb-027",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Metals",
+      "prompt": "Which metal reacts most vigorously with cold water?",
+      "options": [
+        "Iron",
+        "Copper",
+        "Potassium",
+        "Zinc"
+      ],
+      "answer_index": 2,
+      "explanation": "Potassium is high in the reactivity series and reacts violently with water."
+    },
+    {
+      "id": "chem-jamb-028",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Metals",
+      "prompt": "Iron is extracted from haematite in a blast furnace using",
+      "options": [
+        "electrolysis",
+        "carbon/carbon monoxide as reducing agent",
+        "hydrogen peroxide",
+        "dilute acid"
+      ],
+      "answer_index": 1,
+      "explanation": "Carbon monoxide reduces iron(III) oxide to iron."
+    },
+    {
+      "id": "chem-jamb-029",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Non-metals",
+      "prompt": "Chlorine is used in water treatment mainly as a",
+      "options": [
+        "fertiliser",
+        "disinfectant",
+        "fuel",
+        "catalyst"
+      ],
+      "answer_index": 1,
+      "explanation": "Chlorine kills microorganisms in water."
+    },
+    {
+      "id": "chem-jamb-030",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Air and environment",
+      "prompt": "The gas that makes up about 78% of dry air is",
+      "options": [
+        "oxygen",
+        "nitrogen",
+        "carbon dioxide",
+        "argon"
+      ],
+      "answer_index": 1,
+      "explanation": "Nitrogen is about 78% of air by volume."
+    },
+    {
+      "id": "chem-waec-031",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Atomic structure",
+      "prompt": "Isotopes of an element have the same number of protons but different numbers of",
+      "options": [
+        "electrons in neutral atoms",
+        "neutrons",
+        "protons",
+        "shells always"
+      ],
+      "answer_index": 1,
+      "explanation": "Isotopes differ in neutron number and mass number."
+    },
+    {
+      "id": "chem-waec-032",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Periodic table",
+      "prompt": "Sodium, magnesium and aluminium are in the same",
+      "options": [
+        "group",
+        "period",
+        "block of noble gases",
+        "family of halogens"
+      ],
+      "answer_index": 1,
+      "explanation": "They are in Period 3, with three electron shells."
+    },
+    {
+      "id": "chem-waec-033",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Chemical bonding",
+      "prompt": "Which substance conducts electricity when molten but not as a solid?",
+      "options": [
+        "Copper",
+        "Sodium chloride",
+        "Diamond",
+        "Sulfur"
+      ],
+      "answer_index": 1,
+      "explanation": "Ions in molten NaCl are mobile; in the solid they are fixed."
+    },
+    {
+      "id": "chem-waec-034",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Chemical bonding",
+      "prompt": "Graphite conducts electricity because it has",
+      "options": [
+        "ionic bonds",
+        "delocalised electrons",
+        "no carbon atoms",
+        "hydrogen bonds"
+      ],
+      "answer_index": 1,
+      "explanation": "Delocalised electrons move between layers."
+    },
+    {
+      "id": "chem-waec-035",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Mole concept",
+      "prompt": "The relative molecular mass of H2SO4 is (H=1, S=32, O=16)",
+      "options": [
+        "82",
+        "98",
+        "106",
+        "49"
+      ],
+      "answer_index": 1,
+      "explanation": "2(1)+32+4(16)=98."
+    },
+    {
+      "id": "chem-waec-036",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Mole concept",
+      "prompt": "25 cm3 of 0.1 mol/dm3 NaOH contains",
+      "options": [
+        "0.0025 mol",
+        "0.025 mol",
+        "0.25 mol",
+        "2.5 mol"
+      ],
+      "answer_index": 0,
+      "explanation": "Moles = 0.1 x 25/1000 = 0.0025 mol."
+    },
+    {
+      "id": "chem-waec-037",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Acids and bases",
+      "prompt": "Methyl orange in an alkaline solution is",
+      "options": [
+        "red",
+        "yellow",
+        "colourless",
+        "blue-black"
+      ],
+      "answer_index": 1,
+      "explanation": "Methyl orange is yellow in alkali and red in acid."
+    },
+    {
+      "id": "chem-waec-038",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Acids and bases",
+      "prompt": "Which oxide is acidic?",
+      "options": [
+        "MgO",
+        "CaO",
+        "CO2",
+        "Na2O"
+      ],
+      "answer_index": 2,
+      "explanation": "Carbon dioxide is a non-metal oxide and is acidic."
+    },
+    {
+      "id": "chem-waec-039",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Salts",
+      "prompt": "A salt that is insoluble in water is",
+      "options": [
+        "sodium chloride",
+        "potassium nitrate",
+        "barium sulfate",
+        "ammonium sulfate"
+      ],
+      "answer_index": 2,
+      "explanation": "Barium sulfate is insoluble and used as a white precipitate test."
+    },
+    {
+      "id": "chem-waec-040",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Electrolysis",
+      "prompt": "The product at the anode during electrolysis of concentrated sodium chloride solution is mainly",
+      "options": [
+        "hydrogen",
+        "oxygen",
+        "chlorine",
+        "sodium"
+      ],
+      "answer_index": 2,
+      "explanation": "Chloride ions are preferentially discharged in concentrated solution."
+    },
+    {
+      "id": "chem-waec-041",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Redox",
+      "prompt": "The oxidation number of sulfur in H2SO4 is",
+      "options": [
+        "+2",
+        "+4",
+        "+6",
+        "-2"
+      ],
+      "answer_index": 2,
+      "explanation": "2(+1)+S+4(-2)=0, so S=+6."
+    },
+    {
+      "id": "chem-waec-042",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Rates of reaction",
+      "prompt": "A catalyst increases reaction rate by",
+      "options": [
+        "increasing temperature",
+        "providing a lower activation energy pathway",
+        "being consumed",
+        "increasing product mass"
+      ],
+      "answer_index": 1,
+      "explanation": "Catalysts lower activation energy and are regenerated."
+    },
+    {
+      "id": "chem-waec-043",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Chemical equilibrium",
+      "prompt": "A reversible reaction at equilibrium has",
+      "options": [
+        "stopped completely",
+        "equal forward and reverse rates",
+        "only products",
+        "no reactants"
+      ],
+      "answer_index": 1,
+      "explanation": "At dynamic equilibrium forward and reverse rates are equal."
+    },
+    {
+      "id": "chem-waec-044",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Organic chemistry",
+      "prompt": "The IUPAC name of CH3CH2CH3 is",
+      "options": [
+        "methane",
+        "ethane",
+        "propane",
+        "butane"
+      ],
+      "answer_index": 2,
+      "explanation": "Three carbons in an alkane chain is propane."
+    },
+    {
+      "id": "chem-waec-045",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Organic chemistry",
+      "prompt": "Ethanoic acid reacts with sodium carbonate to give",
+      "options": [
+        "hydrogen",
+        "carbon dioxide",
+        "oxygen",
+        "chlorine"
+      ],
+      "answer_index": 1,
+      "explanation": "Acid + carbonate -> salt + water + carbon dioxide."
+    },
+    {
+      "id": "chem-waec-046",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Organic chemistry",
+      "prompt": "Soap is made by heating fats/oils with",
+      "options": [
+        "dilute acid",
+        "sodium hydroxide solution",
+        "water only",
+        "ethanol"
+      ],
+      "answer_index": 1,
+      "explanation": "Saponification hydrolyses fats with alkali to soap and glycerol."
+    },
+    {
+      "id": "chem-waec-047",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Gas laws",
+      "prompt": "The S.I. unit of pressure is the",
+      "options": [
+        "joule",
+        "pascal",
+        "kelvin",
+        "mole"
+      ],
+      "answer_index": 1,
+      "explanation": "Pressure is measured in pascals (N/m2)."
+    },
+    {
+      "id": "chem-waec-048",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Energetics",
+      "prompt": "Bond breaking is generally",
+      "options": [
+        "exothermic",
+        "endothermic",
+        "neither",
+        "always spontaneous"
+      ],
+      "answer_index": 1,
+      "explanation": "Energy must be supplied to break bonds."
+    },
+    {
+      "id": "chem-waec-049",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Separation techniques",
+      "prompt": "Paper chromatography separates substances based on their different",
+      "options": [
+        "boiling points",
+        "solubilities and adsorption",
+        "densities only",
+        "magnetic properties"
+      ],
+      "answer_index": 1,
+      "explanation": "Components move at different rates due to solubility/adsorption differences."
+    },
+    {
+      "id": "chem-waec-050",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Solutions",
+      "prompt": "A saturated solution at a given temperature",
+      "options": [
+        "can dissolve much more solute",
+        "contains the maximum dissolved solute at that temperature",
+        "contains no solute",
+        "is always concentrated in colour"
+      ],
+      "answer_index": 1,
+      "explanation": "Saturation means no more solute dissolves at that temperature."
+    },
+    {
+      "id": "chem-waec-051",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Metals",
+      "prompt": "Aluminium is extracted by electrolysis because it is",
+      "options": [
+        "unreactive",
+        "too reactive to be reduced by carbon economically",
+        "a noble metal",
+        "liquid at room temperature"
+      ],
+      "answer_index": 1,
+      "explanation": "Aluminium is high in the reactivity series, so electrolysis is used."
+    },
+    {
+      "id": "chem-waec-052",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Metals",
+      "prompt": "Rusting of iron requires",
+      "options": [
+        "oxygen only",
+        "water only",
+        "oxygen and water",
+        "carbon dioxide only"
+      ],
+      "answer_index": 2,
+      "explanation": "Both air (oxygen) and moisture are needed for rusting."
+    },
+    {
+      "id": "chem-waec-053",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Non-metals",
+      "prompt": "Sulfur dioxide is a major cause of",
+      "options": [
+        "ozone healing",
+        "acid rain",
+        "hard water",
+        "global cooling"
+      ],
+      "answer_index": 1,
+      "explanation": "SO2 dissolves in rain to form acidic precipitation."
+    },
+    {
+      "id": "chem-waec-054",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Industrial chemistry",
+      "prompt": "Ammonia is manufactured industrially by the",
+      "options": [
+        "Contact process",
+        "Haber process",
+        "Solvay process",
+        "Frasch process"
+      ],
+      "answer_index": 1,
+      "explanation": "The Haber process reacts nitrogen and hydrogen over an iron catalyst."
+    },
+    {
+      "id": "chem-waec-055",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Industrial chemistry",
+      "prompt": "The Contact process is used to manufacture",
+      "options": [
+        "ammonia",
+        "tetraoxosulfate(VI) acid (sulfuric acid)",
+        "sodium carbonate",
+        "ethanol"
+      ],
+      "answer_index": 1,
+      "explanation": "Sulfuric acid is made by the Contact process."
+    },
+    {
+      "id": "chem-waec-056",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Atomic structure",
+      "prompt": "The particle with a relative charge of -1 and negligible mass is the",
+      "options": [
+        "proton",
+        "neutron",
+        "electron",
+        "alpha particle"
+      ],
+      "answer_index": 2,
+      "explanation": "Electrons carry -1 relative charge."
+    },
+    {
+      "id": "chem-waec-057",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Chemical bonding",
+      "prompt": "Hydrogen bonding is strongest in",
+      "options": [
+        "methane",
+        "water",
+        "hydrogen sulfide",
+        "ethane"
+      ],
+      "answer_index": 1,
+      "explanation": "O-H...O hydrogen bonds make water's boiling point unusually high."
+    },
+    {
+      "id": "chem-waec-058",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Stoichiometry",
+      "prompt": "What mass of calcium carbonate (Mr=100) decomposes to give 0.5 mol of CO2? CaCO3 -> CaO + CO2",
+      "options": [
+        "25 g",
+        "50 g",
+        "100 g",
+        "200 g"
+      ],
+      "answer_index": 1,
+      "explanation": "1 mol CaCO3 gives 1 mol CO2, so 0.5 mol is 50 g."
+    },
+    {
+      "id": "chem-waec-059",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Acids and bases",
+      "prompt": "Dilute hydrochloric acid reacts with zinc to produce",
+      "options": [
+        "oxygen",
+        "hydrogen",
+        "chlorine",
+        "carbon dioxide"
+      ],
+      "answer_index": 1,
+      "explanation": "Metal + acid -> salt + hydrogen for reactive metals."
+    },
+    {
+      "id": "chem-waec-060",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Environmental chemistry",
+      "prompt": "Which gas is mainly responsible for depletion of the ozone layer?",
+      "options": [
+        "Carbon dioxide",
+        "Chlorofluorocarbons (CFCs)",
+        "Methane",
+        "Nitrogen"
+      ],
+      "answer_index": 1,
+      "explanation": "CFCs release chlorine radicals that destroy ozone."
+    }
+  ]
+}

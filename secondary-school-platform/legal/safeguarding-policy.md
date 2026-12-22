@@ -1,5 +1,14 @@
 # Think Tank safeguarding and child protection policy
 
+> **Owner decision 2026-12-22:** Emmanuel removed the 18+ limit and the
+> guardian-approval gate (students may enter university before 18).
+> Registration now activates on email verification with no age screen.
+> Guardian-consent code remains dormant behind a flag (default off).
+> This draft still needs qualified Nigerian privacy/safeguarding review;
+> removing the gate increases legal risk for under-18 students and that
+> risk is the owner's recorded decision, not legal clearance.
+
+
 > **DRAFT — version draft-1, drafted 22 December 2026. Not legal advice.**
 > Adapted for an online-only pilot from free Nigerian-context school
 > safeguarding templates. It has not been reviewed by a qualified safeguarding

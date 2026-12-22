@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Think Tank Test Centre — JAMB TEST &amp; WAEC TEST</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.5 system-ui,sans-serif}
+header{background:#101b35;color:#fff;padding:18px 5vw}header b{font-size:22px}
+main{max-width:960px;margin:24px auto;padding:0 16px}.card{background:#fff;border:1px solid #e3e9f2;border-radius:16px;padding:22px;margin:16px 0}
+.tabs{display:flex;gap:10px;flex-wrap:wrap}.tabs button,.btn{background:#172746;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer}
+.tabs button[aria-selected="false"]{background:#e8edf5;color:#172033}.btn.secondary{background:#e8edf5;color:#172033}.btn:disabled{opacity:.45}
+label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;padding:11px;border:1px solid #dce3ed;border-radius:9px;width:100%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.grid{grid-template-columns:1fr}}
+.muted{color:#65738a;font-size:13px}.hidden{display:none}.warn{background:#fff3df;color:#8a3d00;padding:12px;border-radius:10px;font-weight:700}
+.choice{display:block;border:1px solid #dfe4ec;border-radius:10px;padding:12px;margin:8px 0}.choice input{width:auto;margin-right:10px}
+.timer{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.noselect{user-select:none;-webkit-user-select:none}.score{font-size:34px;font-weight:800}
+</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
+<body><header><b>Think Tank</b><div>Test Centre</div></header><main>
+<section id="setup" class="card">
+<h1>JAMB TEST &amp; WAEC TEST</h1>
+<p class="muted" id="label">Original practice questions in exam style — not JAMB/WAEC past questions. Sign in first if asked.</p>
+<div class="tabs" role="tablist">
+<button data-kind="JAMB" aria-selected="true">JAMB TEST</button>
+<button data-kind="WAEC" aria-selected="false">WAEC TEST</button>
+<button data-kind="module" aria-selected="false">Module after-test</button>
+</div>
+<div class="grid">
+<div><label for="subject">Subject</label><select id="subject"></select></div>
+<div id="yearWrap"><label for="year">Year</label><select id="year"></select>
+<p class="muted">Year folders run from inception to 2026. Seeded questions are original practice in that year's style.</p></div>
+<div id="classWrap" class="hidden"><label for="classLevel">Class module</label>
+<select id="classLevel"><option>SS1</option><option>SS2</option><option>SS3</option></select></div>
+<div><label for="count">How many questions do you want?</label>
+<input id="count" type="number" min="1" max="200" value="20">
+<p class="muted" id="timing"></p></div>
+</div>
+<h2>Test rules — read before you start</h2><ol id="rules"></ol>
+<label><input type="checkbox" id="agree" style="width:auto"> I agree to these rules.</label>
+<p><button class="btn" id="start" disabled>Start test</button></p>
+<p class="muted" id="msg" aria-live="polite"></p>
+<h2>Your progress</h2><div id="history" class="muted">Loading…</div>
+</section>
+
+<section id="test" class="card hidden noselect">
+<div class="row"><strong id="testName"></strong><span class="timer" id="timer"></span></div>
+<p class="warn hidden" id="warning" role="alert"></p>
+<div id="questionArea"></div>
+<div class="row"><button class="btn secondary" id="prev">Previous</button>
+<span id="position"></span><button class="btn secondary" id="next">Next</button>
+<button class="btn" id="submit">Submit test</button></div>
+</section>
+
+<section id="result" class="card hidden">
+<h2>Your result</h2><p class="score" id="score"></p><p id="resultMsg"></p>
+<div id="review"></div>
+<p><button class="btn" onclick="location.reload()">Back to Test Centre</button></p>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+let kind="JAMB",catalogue=null,attempt=null,questions=[],answers={},index=0,deadline=0,timer=null,active=false,lastViolation=0;
+function cookie(n){const v=document.cookie.split("; ").find(x=>x.startsWith(n+"="));return v?decodeURIComponent(v.slice(n.length+1)):""}
+async function api(path,options={}){const r=await fetch(path,{credentials:"same-origin",...options,headers:{"Content-Type":"application/json","X-CSRF-Token":cookie("learnwise_csrf"),...(options.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.message||d.error||"Request failed");return d}
+function minutes(n){return Math.max(1,Math.ceil(n*40/60))}
+function timing(){$("timing").textContent="Time allowed: "+minutes(Number($("count").value||0))+" minutes (40 minutes for 60 questions, pro-rated)."}
+$("count").addEventListener("input",timing);
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
+ kind=b.dataset.kind;
+ document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));
+ $("yearWrap").classList.toggle("hidden",kind==="module");
+ $("classWrap").classList.toggle("hidden",kind!=="module");
+ fillYears();});
+function fillYears(){if(!catalogue||kind==="module")return;const years=catalogue.exams[kind].years;
+ $("year").replaceChildren(...years.slice().reverse().map(y=>{const o=document.createElement("option");o.value=y;o.textContent=y;return o}));}
+async function load(){try{catalogue=await api("/api/v1/test-centre",{method:"GET"});
+ $("label").textContent=catalogue.label+" Sign in first if asked.";
+ const subjects=catalogue.exams.JAMB.subjects;
+ $("subject").replaceChildren(...subjects.map(s=>{const o=document.createElement("option");o.value=s.subject_slug;o.textContent=s.subject;return o}));
+ $("rules").replaceChildren(...catalogue.rules.map(r=>{const li=document.createElement("li");li.textContent=r;return li}));
+ fillYears();timing();loadHistory();
+}catch(e){$("msg").textContent=e.message}}
+async function loadHistory(){try{const d=await api("/api/v1/test-centre/history",{method:"GET"});
+ if(!d.items.length){$("history").textContent="No tests yet. Your scores will show here.";return}
+ $("history").replaceChildren(...d.items.map(i=>{const p=document.createElement("p");
+  p.textContent=(i.exam?i.exam+" TEST":"Module after-test")+" · "+i.subject_slug+" · "+
+   (i.score===null||i.score===undefined?i.status:i.score+"/"+i.total+" ("+i.percentage+"%)")+
+   " · "+new Date(i.started_at).toLocaleString();return p}));
+}catch(e){$("history").textContent="Sign in to see your progress."}}
+$("agree").onchange=()=>$("start").disabled=!$("agree").checked;
+$("start").onclick=async()=>{try{
+ const body=kind==="module"
+  ?{kind:"module",subject_slug:$("subject").value,class_level:$("classLevel").value,
+    question_count:Number($("count").value),agreed:true}
+  :{kind:"exam",exam:kind,subject_slug:$("subject").value,year_style:Number($("year").value),
+    question_count:Number($("count").value),agreed:true};
+ const d=await api("/api/v1/test-centre/attempts",{method:"POST",body:JSON.stringify(body)});
+ attempt=d.attempt_id;questions=d.questions;answers=d.answers||{};deadline=Date.parse(d.deadline_at);
+ index=0;active=true;
+ $("testName").textContent=(kind==="module"?"Module after-test":kind+" TEST")+" · "+d.total+" questions · "+d.minutes_allowed+" minutes";
+ $("setup").classList.add("hidden");$("result").classList.add("hidden");$("test").classList.remove("hidden");
+ render();tick();timer=setInterval(tick,500);
+ try{await document.documentElement.requestFullscreen()}catch(e){}
+}catch(e){$("msg").textContent=e.message+" (You may need to sign in at /account first.)"}};
+function render(){const q=questions[index],area=$("questionArea");area.replaceChildren();
+ const head=document.createElement("p");head.className="muted";
+ head.textContent="Question "+(index+1)+" of "+questions.length+(q.topic?" · "+q.topic:"");area.append(head);
+ const prompt=document.createElement("h3");prompt.textContent=q.prompt;area.append(prompt);
+ if(q.options&&q.options.length){q.options.forEach((opt,i)=>{
+  const label=document.createElement("label");label.className="choice";
+  const input=document.createElement("input");input.type="radio";input.name="answer";input.checked=answers[q.id]===i;
+  input.onchange=()=>save(q.id,i);label.append(input,document.createTextNode(opt));area.append(label);});}
+ else{const input=document.createElement("input");input.type="number";input.step="any";
+  input.value=answers[q.id]??"";input.onchange=()=>save(q.id,input.value);area.append(input);}
+ $("position").textContent=(index+1)+" / "+questions.length;
+ $("prev").disabled=index===0;$("next").disabled=index===questions.length-1;}
+async function save(qid,value){answers[qid]=value;
+ try{const d=await api("/api/v1/test-centre/attempts/"+attempt+"/answers/"+qid,
+  {method:"PUT",body:JSON.stringify({answer:value})});
+  if(d.status&&d.status!=="in_progress")showResult(d);}catch(e){}}
+$("prev").onclick=()=>{if(index>0){index--;render()}};
+$("next").onclick=()=>{if(index<questions.length-1){index++;render()}};
+function tick(){if(!active)return;const left=Math.max(0,deadline-Date.now());
+ const s=Math.ceil(left/1000);
+ $("timer").textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+ if(left<=0)submit();}
+async function submit(){if(!active)return;active=false;clearInterval(timer);
+ try{showResult(await api("/api/v1/test-centre/attempts/"+attempt+"/submit",
+  {method:"POST",body:"{}"}));}catch(e){active=true;timer=setInterval(tick,500);}}
+$("submit").onclick=submit;
+function showResult(r){active=false;clearInterval(timer);
+ if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
+ $("test").classList.add("hidden");$("setup").classList.add("hidden");$("result").classList.remove("hidden");
+ $("score").textContent=r.score+" / "+r.total+"  ("+r.percentage+"%)";
+ $("resultMsg").textContent=r.message||("Status: "+r.status.replaceAll("_"," "));
+ $("review").replaceChildren(...(r.review||[]).map(item=>{const d=document.createElement("div");
+  d.className="card";const h=document.createElement("strong");
+  h.textContent=(item.correct?"✓ ":"✗ ")+item.prompt;d.append(h);
+  const p=document.createElement("p");
+  p.textContent="Your answer: "+(item.your_answer??"—")+" · Correct answer: "+item.correct_answer+
+   (item.explanation?" · "+item.explanation:"");d.append(p);return d}));}
+async function violation(event){if(!active)return;
+ const now=Date.now();if(now-lastViolation<1500)return;lastViolation=now;
+ try{const r=await api("/api/v1/test-centre/attempts/"+attempt+"/violation",
+  {method:"POST",body:JSON.stringify({event})});
+  if(r.warning){$("warning").classList.remove("hidden");$("warning").textContent=r.message;}
+  if(r.status&&r.status!=="in_progress")showResult(r);
+ }catch(e){}}
+document.addEventListener("visibilitychange",()=>{if(active&&document.hidden)violation("visibility_hidden")});
+window.addEventListener("blur",()=>{if(active)violation("window_blur")});
+document.addEventListener("fullscreenchange",()=>{if(active&&!document.fullscreenElement)violation("fullscreen_exit")});
+document.addEventListener("contextmenu",e=>{if(active)e.preventDefault()});
+["copy","cut","paste","selectstart","dragstart"].forEach(n=>
+ document.addEventListener(n,e=>{if(active)e.preventDefault()}));
+document.addEventListener("keydown",e=>{if(active&&(e.ctrlKey||e.metaKey)&&
+ ["c","x","v","a","p","s"].includes(e.key.toLowerCase()))e.preventDefault()});
+load();
+</script></body></html>

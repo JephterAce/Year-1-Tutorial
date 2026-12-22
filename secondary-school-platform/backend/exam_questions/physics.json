@@ -1,0 +1,907 @@
+{
+  "label": "Original practice questions in JAMB/WAEC style - not past questions",
+  "subject": "Physics",
+  "subject_slug": "physics",
+  "questions": [
+    {
+      "id": "phys-jamb-001",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Kinematics",
+      "prompt": "A body starts from rest and accelerates uniformly at 2 m/s^2 for 5 s. What is its final velocity?",
+      "options": [
+        "5 m/s",
+        "10 m/s",
+        "15 m/s",
+        "25 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "v = u + at = 0 + (2 x 5) = 10 m/s."
+    },
+    {
+      "id": "phys-jamb-002",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Kinematics",
+      "prompt": "A car moving at 10 m/s accelerates uniformly at 2 m/s^2 for 4 s. How far does it travel in this time?",
+      "options": [
+        "40 m",
+        "48 m",
+        "56 m",
+        "64 m"
+      ],
+      "answer_index": 2,
+      "explanation": "s = ut + (1/2)at^2 = (10 x 4) + (0.5 x 2 x 16) = 40 + 16 = 56 m."
+    },
+    {
+      "id": "phys-jamb-003",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Projectile motion",
+      "prompt": "A ball is thrown vertically upward at 20 m/s. Taking g = 10 m/s^2 and neglecting air resistance, what is the greatest height reached?",
+      "options": [
+        "20 m",
+        "10 m",
+        "30 m",
+        "40 m"
+      ],
+      "answer_index": 0,
+      "explanation": "At the top v = 0, so h = u^2/(2g) = 400/20 = 20 m."
+    },
+    {
+      "id": "phys-jamb-004",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Newton's laws",
+      "prompt": "What net force is needed to give a mass of 5 kg an acceleration of 3 m/s^2?",
+      "options": [
+        "2 N",
+        "8 N",
+        "30 N",
+        "15 N"
+      ],
+      "answer_index": 3,
+      "explanation": "F = ma = 5 x 3 = 15 N."
+    },
+    {
+      "id": "phys-jamb-005",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Momentum",
+      "prompt": "What is the momentum of a 2 kg object moving at 6 m/s?",
+      "options": [
+        "3 kg m/s",
+        "8 kg m/s",
+        "12 kg m/s",
+        "18 kg m/s"
+      ],
+      "answer_index": 2,
+      "explanation": "p = mv = 2 x 6 = 12 kg m/s."
+    },
+    {
+      "id": "phys-jamb-006",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Impulse",
+      "prompt": "A constant force of 10 N acts on a body for 0.5 s. What impulse is delivered?",
+      "options": [
+        "2 N s",
+        "5 N s",
+        "10 N s",
+        "20 N s"
+      ],
+      "answer_index": 1,
+      "explanation": "Impulse = Ft = 10 x 0.5 = 5 N s."
+    },
+    {
+      "id": "phys-jamb-007",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Work",
+      "prompt": "A force of 50 N moves a load 4 m in the direction of the force. How much work is done?",
+      "options": [
+        "12.5 J",
+        "46 J",
+        "54 J",
+        "200 J"
+      ],
+      "answer_index": 3,
+      "explanation": "W = Fd = 50 x 4 = 200 J."
+    },
+    {
+      "id": "phys-jamb-008",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Kinetic energy",
+      "prompt": "What is the kinetic energy of a 2 kg mass moving at 4 m/s?",
+      "options": [
+        "16 J",
+        "8 J",
+        "32 J",
+        "64 J"
+      ],
+      "answer_index": 0,
+      "explanation": "KE = (1/2)mv^2 = 0.5 x 2 x 16 = 16 J."
+    },
+    {
+      "id": "phys-jamb-009",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Potential energy",
+      "prompt": "Taking g = 10 m/s^2, what is the gravitational potential energy gained by a 5 kg mass lifted through 2 m?",
+      "options": [
+        "10 J",
+        "100 J",
+        "50 J",
+        "200 J"
+      ],
+      "answer_index": 1,
+      "explanation": "PE = mgh = 5 x 10 x 2 = 100 J."
+    },
+    {
+      "id": "phys-jamb-010",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Power",
+      "prompt": "A machine does 600 J of work in 3 s. What is its power?",
+      "options": [
+        "100 W",
+        "300 W",
+        "200 W",
+        "1800 W"
+      ],
+      "answer_index": 2,
+      "explanation": "P = work/time = 600/3 = 200 W."
+    },
+    {
+      "id": "phys-jamb-011",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Circular motion",
+      "prompt": "A particle moves in a circle of radius 5 m at a constant speed of 10 m/s. What is its centripetal acceleration?",
+      "options": [
+        "20 m/s^2",
+        "2 m/s^2",
+        "5 m/s^2",
+        "50 m/s^2"
+      ],
+      "answer_index": 0,
+      "explanation": "a = v^2/r = 100/5 = 20 m/s^2."
+    },
+    {
+      "id": "phys-jamb-012",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Gravitation",
+      "prompt": "An object is taken from the Earth to the Moon, where the acceleration due to gravity is smaller. Which statement is correct?",
+      "options": [
+        "Its mass decreases but its weight stays the same",
+        "Both its mass and weight stay the same",
+        "Both its mass and weight decrease",
+        "Its mass stays the same but its weight decreases"
+      ],
+      "answer_index": 3,
+      "explanation": "Mass is the amount of matter and does not change; weight = mg decreases when g is smaller."
+    },
+    {
+      "id": "phys-jamb-013",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Friction",
+      "prompt": "The coefficient of static friction between a block and a surface is 0.4. If the normal reaction is 50 N, what is the maximum static frictional force?",
+      "options": [
+        "2 N",
+        "12.5 N",
+        "20 N",
+        "125 N"
+      ],
+      "answer_index": 2,
+      "explanation": "Maximum friction = mu x N = 0.4 x 50 = 20 N."
+    },
+    {
+      "id": "phys-jamb-014",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Pressure",
+      "prompt": "A force of 200 N acts normally on an area of 0.5 m^2. What is the pressure?",
+      "options": [
+        "100 Pa",
+        "400 Pa",
+        "250 Pa",
+        "1000 Pa"
+      ],
+      "answer_index": 1,
+      "explanation": "Pressure = force/area = 200/0.5 = 400 Pa."
+    },
+    {
+      "id": "phys-jamb-015",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Density",
+      "prompt": "A material has mass 0.8 kg and volume 0.001 m^3. What is its density?",
+      "options": [
+        "80 kg/m^3",
+        "1250 kg/m^3",
+        "8000 kg/m^3",
+        "800 kg/m^3"
+      ],
+      "answer_index": 3,
+      "explanation": "Density = mass/volume = 0.8/0.001 = 800 kg/m^3."
+    },
+    {
+      "id": "phys-jamb-016",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Archimedes' principle",
+      "prompt": "An object displaces 0.002 m^3 of water of density 1000 kg/m^3. Taking g = 10 m/s^2, what is the upthrust on it?",
+      "options": [
+        "20 N",
+        "2 N",
+        "10 N",
+        "200 N"
+      ],
+      "answer_index": 0,
+      "explanation": "Upthrust = weight of displaced water = rho V g = 1000 x 0.002 x 10 = 20 N."
+    },
+    {
+      "id": "phys-jamb-017",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Simple harmonic motion",
+      "prompt": "A pendulum completes one oscillation in 0.5 s. What is its frequency?",
+      "options": [
+        "0.5 Hz",
+        "2 Hz",
+        "1 Hz",
+        "4 Hz"
+      ],
+      "answer_index": 1,
+      "explanation": "f = 1/T = 1/0.5 = 2 Hz."
+    },
+    {
+      "id": "phys-jamb-018",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Waves",
+      "prompt": "A wave of frequency 50 Hz has wavelength 0.4 m. What is its speed?",
+      "options": [
+        "5 m/s",
+        "12.5 m/s",
+        "20 m/s",
+        "125 m/s"
+      ],
+      "answer_index": 2,
+      "explanation": "v = f x wavelength = 50 x 0.4 = 20 m/s."
+    },
+    {
+      "id": "phys-jamb-019",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Sound",
+      "prompt": "An echo is heard 0.5 s after a sound is made. If the speed of sound is 340 m/s, how far away is the reflecting surface?",
+      "options": [
+        "85 m",
+        "42.5 m",
+        "170 m",
+        "340 m"
+      ],
+      "answer_index": 0,
+      "explanation": "The sound travels to the surface and back, so distance = vt/2 = (340 x 0.5)/2 = 85 m."
+    },
+    {
+      "id": "phys-jamb-020",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Reflection",
+      "prompt": "Which statement about the image formed by a plane mirror is correct?",
+      "options": [
+        "It is real, magnified, and inverted",
+        "It is virtual, diminished, and upright",
+        "It is real, the same size as the object, and upright",
+        "It is virtual, the same size as the object, and laterally inverted"
+      ],
+      "answer_index": 3,
+      "explanation": "A plane mirror forms a virtual, same-size, laterally inverted image as far behind the mirror as the object is in front."
+    },
+    {
+      "id": "phys-jamb-021",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Refraction",
+      "prompt": "Light travels at 3.0 x 10^8 m/s in vacuum. What is its speed in a medium of refractive index 1.5?",
+      "options": [
+        "1.5 x 10^8 m/s",
+        "3.0 x 10^8 m/s",
+        "2.0 x 10^8 m/s",
+        "4.5 x 10^8 m/s"
+      ],
+      "answer_index": 2,
+      "explanation": "n = c/v, so v = c/n = (3.0 x 10^8)/1.5 = 2.0 x 10^8 m/s."
+    },
+    {
+      "id": "phys-jamb-022",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Lenses",
+      "prompt": "A converging lens has focal length 0.25 m. What is its power?",
+      "options": [
+        "0.25 dioptres",
+        "4 dioptres",
+        "2 dioptres",
+        "25 dioptres"
+      ],
+      "answer_index": 1,
+      "explanation": "Power = 1/f = 1/0.25 = 4 dioptres."
+    },
+    {
+      "id": "phys-jamb-023",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Heat",
+      "prompt": "How much heat is needed to raise the temperature of 2 kg of water by 10 degrees Celsius? (Specific heat capacity of water = 4200 J/kg per degree Celsius)",
+      "options": [
+        "4200 J",
+        "8400 J",
+        "168000 J",
+        "84000 J"
+      ],
+      "answer_index": 3,
+      "explanation": "Q = mc x temperature change = 2 x 4200 x 10 = 84000 J."
+    },
+    {
+      "id": "phys-jamb-024",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Gas laws",
+      "prompt": "A fixed mass of gas at constant temperature has pressure 100 kPa and volume 2 litres. What is its pressure when compressed to 1 litre?",
+      "options": [
+        "200 kPa",
+        "50 kPa",
+        "100 kPa",
+        "400 kPa"
+      ],
+      "answer_index": 0,
+      "explanation": "Boyle's law: P1V1 = P2V2, so P2 = (100 x 2)/1 = 200 kPa."
+    },
+    {
+      "id": "phys-jamb-025",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Thermal expansion",
+      "prompt": "Why does a bimetallic strip bend when heated?",
+      "options": [
+        "The two metals expand by exactly the same amount",
+        "The two metals expand by different amounts",
+        "One metal melts while the other stays solid",
+        "Both metals contract on heating"
+      ],
+      "answer_index": 1,
+      "explanation": "The metals have different expansivities, so one becomes longer than the other and the strip curves."
+    },
+    {
+      "id": "phys-jamb-026",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Electrostatics",
+      "prompt": "Two point charges are moved so that their separation is doubled. The electrostatic force between them becomes",
+      "options": [
+        "one-half of its former value",
+        "twice its former value",
+        "one-quarter of its former value",
+        "four times its former value"
+      ],
+      "answer_index": 2,
+      "explanation": "By Coulomb's law the force varies as 1/r^2, so doubling r divides the force by 4."
+    },
+    {
+      "id": "phys-jamb-027",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Electric fields",
+      "prompt": "A charge of 2 C experiences a force of 20 N at a point in an electric field. What is the electric field strength at that point?",
+      "options": [
+        "10 N/C",
+        "4 N/C",
+        "18 N/C",
+        "40 N/C"
+      ],
+      "answer_index": 0,
+      "explanation": "E = F/q = 20/2 = 10 N/C."
+    },
+    {
+      "id": "phys-jamb-028",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Electric current",
+      "prompt": "A charge of 12 C flows through a wire in 3 s. What is the current?",
+      "options": [
+        "0.25 A",
+        "9 A",
+        "36 A",
+        "4 A"
+      ],
+      "answer_index": 3,
+      "explanation": "I = Q/t = 12/3 = 4 A."
+    },
+    {
+      "id": "phys-jamb-029",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Ohm's law",
+      "prompt": "A current of 2 A flows through a 6 ohm resistor. What is the potential difference across it?",
+      "options": [
+        "3 V",
+        "4 V",
+        "12 V",
+        "18 V"
+      ],
+      "answer_index": 2,
+      "explanation": "V = IR = 2 x 6 = 12 V."
+    },
+    {
+      "id": "phys-jamb-030",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Resistors in series",
+      "prompt": "Resistors of 4 ohms and 6 ohms are connected in series. What is their combined resistance?",
+      "options": [
+        "1.5 ohms",
+        "10 ohms",
+        "2.4 ohms",
+        "24 ohms"
+      ],
+      "answer_index": 1,
+      "explanation": "In series resistances add: 4 + 6 = 10 ohms."
+    },
+    {
+      "id": "phys-waec-001",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Resistors in parallel",
+      "prompt": "Resistors of 6 ohms and 3 ohms are connected in parallel. What is their combined resistance?",
+      "options": [
+        "1.5 ohms",
+        "4.5 ohms",
+        "9 ohms",
+        "2 ohms"
+      ],
+      "answer_index": 3,
+      "explanation": "1/R = 1/6 + 1/3 = 1/2, so R = 2 ohms."
+    },
+    {
+      "id": "phys-waec-002",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Electrical power",
+      "prompt": "A lamp connected to a 12 V supply draws a current of 2 A. What power does it use?",
+      "options": [
+        "24 W",
+        "6 W",
+        "10 W",
+        "14 W"
+      ],
+      "answer_index": 0,
+      "explanation": "P = VI = 12 x 2 = 24 W."
+    },
+    {
+      "id": "phys-waec-003",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Electrical energy",
+      "prompt": "An appliance rated 2 kW is used for 3 hours. How much electrical energy does it consume?",
+      "options": [
+        "0.67 kWh",
+        "6 kWh",
+        "5 kWh",
+        "9 kWh"
+      ],
+      "answer_index": 1,
+      "explanation": "Energy = power x time = 2 kW x 3 h = 6 kWh."
+    },
+    {
+      "id": "phys-waec-004",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Capacitance",
+      "prompt": "A capacitor stores 20 microcoulombs of charge when the potential difference across it is 5 V. What is its capacitance?",
+      "options": [
+        "0.25 microfarads",
+        "15 microfarads",
+        "4 microfarads",
+        "100 microfarads"
+      ],
+      "answer_index": 2,
+      "explanation": "C = Q/V = 20/5 = 4 microfarads."
+    },
+    {
+      "id": "phys-waec-005",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Electromagnetism",
+      "prompt": "A wire of length 0.4 m carrying 2 A is placed at right angles to a magnetic field of flux density 0.5 T. What force acts on it?",
+      "options": [
+        "0.4 N",
+        "0.1 N",
+        "0.8 N",
+        "4 N"
+      ],
+      "answer_index": 0,
+      "explanation": "F = BIL = 0.5 x 2 x 0.4 = 0.4 N."
+    },
+    {
+      "id": "phys-waec-006",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Transformers",
+      "prompt": "An ideal transformer has 1000 turns on the primary coil and 100 turns on the secondary. If the primary voltage is 240 V, what is the secondary voltage?",
+      "options": [
+        "2.4 V",
+        "120 V",
+        "2400 V",
+        "24 V"
+      ],
+      "answer_index": 3,
+      "explanation": "Vs/Vp = Ns/Np = 100/1000, so Vs = 240 x 0.1 = 24 V."
+    },
+    {
+      "id": "phys-waec-007",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Alternating current",
+      "prompt": "An alternating voltage has a peak value of about 141 V. What is its r.m.s. value, approximately?",
+      "options": [
+        "70 V",
+        "141 V",
+        "100 V",
+        "200 V"
+      ],
+      "answer_index": 2,
+      "explanation": "V(rms) = V(peak)/sqrt(2) = 141/1.414, which is approximately 100 V."
+    },
+    {
+      "id": "phys-waec-008",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Photoelectric effect",
+      "prompt": "Which statement about the photoelectric effect is correct?",
+      "options": [
+        "Electrons are emitted whenever the light is bright enough, at any frequency",
+        "No electrons are emitted if the frequency is below the threshold frequency, however bright the light",
+        "Increasing the frequency below threshold increases the number of electrons emitted",
+        "The threshold frequency depends only on the brightness of the light"
+      ],
+      "answer_index": 1,
+      "explanation": "Emission requires each photon to have at least the work-function energy, so the frequency must reach the threshold value."
+    },
+    {
+      "id": "phys-waec-009",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Photons",
+      "prompt": "Taking Planck's constant as 6.6 x 10^-34 J s, what is the energy of a photon of frequency 5.0 x 10^14 Hz?",
+      "options": [
+        "3.3 x 10^-20 J",
+        "6.6 x 10^-19 J",
+        "3.3 x 10^-18 J",
+        "3.3 x 10^-19 J"
+      ],
+      "answer_index": 3,
+      "explanation": "E = hf = 6.6 x 10^-34 x 5.0 x 10^14 = 33 x 10^-20 = 3.3 x 10^-19 J."
+    },
+    {
+      "id": "phys-waec-010",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Atomic physics",
+      "prompt": "What is the charge on an alpha particle?",
+      "options": [
+        "+2e",
+        "-2e",
+        "+1e",
+        "0"
+      ],
+      "answer_index": 0,
+      "explanation": "An alpha particle is a helium nucleus with two protons, so its charge is +2e."
+    },
+    {
+      "id": "phys-waec-011",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Radioactivity",
+      "prompt": "A radioactive sample has mass 80 g and half-life 5 years. How much remains after 15 years?",
+      "options": [
+        "20 g",
+        "10 g",
+        "26.7 g",
+        "40 g"
+      ],
+      "answer_index": 1,
+      "explanation": "15 years is 3 half-lives, so the mass is halved three times: 80 to 40 to 20 to 10 g."
+    },
+    {
+      "id": "phys-waec-012",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Nuclear physics",
+      "prompt": "Nuclear fission is best described as",
+      "options": [
+        "two light nuclei joining to form a heavier nucleus",
+        "an atom gaining an electron",
+        "a heavy nucleus splitting into lighter nuclei",
+        "a chemical reaction in which a substance burns"
+      ],
+      "answer_index": 2,
+      "explanation": "In fission a heavy nucleus such as uranium-235 splits into lighter nuclei, releasing energy."
+    },
+    {
+      "id": "phys-waec-013",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "X-rays",
+      "prompt": "X-rays are produced in an X-ray tube when",
+      "options": [
+        "fast-moving electrons strike a metal target",
+        "protons are stopped by a plastic screen",
+        "a radioactive source is heated",
+        "sound waves pass through a vacuum"
+      ],
+      "answer_index": 0,
+      "explanation": "Electrons accelerated through a high voltage give up energy as X-rays when they hit the metal target."
+    },
+    {
+      "id": "phys-waec-014",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Semiconductors",
+      "prompt": "In a p-type semiconductor, the majority charge carriers are",
+      "options": [
+        "electrons",
+        "neutrons",
+        "protons",
+        "holes"
+      ],
+      "answer_index": 3,
+      "explanation": "Doping with a trivalent impurity creates holes, which are the majority carriers in p-type material."
+    },
+    {
+      "id": "phys-waec-015",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Logic gates",
+      "prompt": "The output of an AND gate is 1 only when",
+      "options": [
+        "at least one input is 1",
+        "neither input is 1",
+        "both inputs are 1",
+        "exactly one input is 1"
+      ],
+      "answer_index": 2,
+      "explanation": "An AND gate gives output 1 only if input A AND input B are both 1."
+    },
+    {
+      "id": "phys-waec-016",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Units",
+      "prompt": "What is the SI unit of momentum?",
+      "options": [
+        "kg m/s^2",
+        "kg m/s",
+        "kg/m^3",
+        "J/s"
+      ],
+      "answer_index": 1,
+      "explanation": "Momentum = mass x velocity, so its unit is kg x m/s = kg m/s."
+    },
+    {
+      "id": "phys-waec-017",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Vectors",
+      "prompt": "Forces of 3 N and 4 N act at right angles to each other. What is the magnitude of their resultant?",
+      "options": [
+        "1 N",
+        "7 N",
+        "12 N",
+        "5 N"
+      ],
+      "answer_index": 3,
+      "explanation": "Resultant = sqrt(3^2 + 4^2) = sqrt(25) = 5 N."
+    },
+    {
+      "id": "phys-waec-018",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Moments",
+      "prompt": "A force of 20 N acts at a perpendicular distance of 0.5 m from a pivot. What is its moment about the pivot?",
+      "options": [
+        "10 N m",
+        "2.5 N m",
+        "5 N m",
+        "40 N m"
+      ],
+      "answer_index": 0,
+      "explanation": "Moment = force x perpendicular distance = 20 x 0.5 = 10 N m."
+    },
+    {
+      "id": "phys-waec-019",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Elasticity",
+      "prompt": "A spring of force constant 150 N/m is stretched by a force of 30 N. What is the extension?",
+      "options": [
+        "0.05 m",
+        "0.2 m",
+        "5 m",
+        "180 m"
+      ],
+      "answer_index": 1,
+      "explanation": "From F = kx, x = F/k = 30/150 = 0.2 m."
+    },
+    {
+      "id": "phys-waec-020",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Capillarity",
+      "prompt": "Water rises in a narrow glass tube mainly because",
+      "options": [
+        "cohesion within the water is stronger than adhesion to the glass",
+        "water is denser than glass",
+        "adhesion between water and glass is stronger than cohesion within the water",
+        "the tube is heated by the water"
+      ],
+      "answer_index": 2,
+      "explanation": "Strong adhesion to the glass pulls the water up the capillary tube."
+    },
+    {
+      "id": "phys-waec-021",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Terminal velocity",
+      "prompt": "A falling object reaches terminal velocity when",
+      "options": [
+        "the upward forces balance its weight, so its acceleration is zero",
+        "its weight becomes zero",
+        "air resistance disappears",
+        "it stops moving"
+      ],
+      "answer_index": 0,
+      "explanation": "At terminal velocity drag plus upthrust equals weight, the resultant force is zero, and speed stays constant."
+    },
+    {
+      "id": "phys-waec-022",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Heat transfer",
+      "prompt": "Convection is the main method of heat transfer in",
+      "options": [
+        "solids, by vibration of particles only",
+        "a vacuum, by electromagnetic waves",
+        "metals, by free electrons only",
+        "fluids, where warmer, less dense material rises"
+      ],
+      "answer_index": 3,
+      "explanation": "Convection currents form in liquids and gases as heated fluid expands, becomes less dense, and rises."
+    },
+    {
+      "id": "phys-waec-023",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Latent heat",
+      "prompt": "How much heat is needed to melt 0.2 kg of ice at 0 degrees Celsius? (Specific latent heat of fusion of ice = 336000 J/kg)",
+      "options": [
+        "1680 J",
+        "33600 J",
+        "67200 J",
+        "134400 J"
+      ],
+      "answer_index": 2,
+      "explanation": "Q = mL = 0.2 x 336000 = 67200 J."
+    },
+    {
+      "id": "phys-waec-024",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Gas laws",
+      "prompt": "A fixed mass of gas at constant pressure has volume 2 litres at 300 K. What is its volume at 600 K?",
+      "options": [
+        "1 litre",
+        "4 litres",
+        "2 litres",
+        "6 litres"
+      ],
+      "answer_index": 1,
+      "explanation": "Charles's law: V/T is constant, so V2 = 2 x 600/300 = 4 litres."
+    },
+    {
+      "id": "phys-waec-025",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Doppler effect",
+      "prompt": "A source of sound moves towards a stationary observer. The observer hears a sound of",
+      "options": [
+        "lower frequency than the source emits",
+        "the same frequency but greater wavelength",
+        "lower frequency and shorter wavelength",
+        "higher frequency than the source emits"
+      ],
+      "answer_index": 3,
+      "explanation": "Approach compresses the wavefronts, shortening the wavelength and raising the observed frequency."
+    },
+    {
+      "id": "phys-waec-026",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Interference",
+      "prompt": "Constructive interference occurs where the path difference between two coherent waves is",
+      "options": [
+        "a whole number of wavelengths",
+        "half a wavelength",
+        "a quarter of a wavelength",
+        "an odd number of half-wavelengths"
+      ],
+      "answer_index": 0,
+      "explanation": "Waves arrive in phase and reinforce when the path difference is 0, 1, 2, ... wavelengths."
+    },
+    {
+      "id": "phys-waec-027",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Total internal reflection",
+      "prompt": "Light travels in a medium of refractive index 2.0 towards air. What is the critical angle?",
+      "options": [
+        "15 degrees",
+        "30 degrees",
+        "45 degrees",
+        "60 degrees"
+      ],
+      "answer_index": 1,
+      "explanation": "sin c = 1/n = 1/2 = 0.5, so c = 30 degrees."
+    },
+    {
+      "id": "phys-waec-028",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Dispersion",
+      "prompt": "When white light passes through a glass prism, which colour is deviated the most?",
+      "options": [
+        "Red",
+        "Yellow",
+        "Violet",
+        "Green"
+      ],
+      "answer_index": 2,
+      "explanation": "Violet light has the shortest wavelength and is refracted most, so it is deviated most."
+    },
+    {
+      "id": "phys-waec-029",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Electromagnetic spectrum",
+      "prompt": "Which of the following has the highest frequency?",
+      "options": [
+        "Gamma rays",
+        "Radio waves",
+        "Infrared radiation",
+        "Ultraviolet radiation"
+      ],
+      "answer_index": 0,
+      "explanation": "Gamma rays lie at the highest-frequency end of the electromagnetic spectrum."
+    },
+    {
+      "id": "phys-waec-030",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Rotational motion",
+      "prompt": "A wheel turns through 12 radians in 3 s at a steady rate. What is its angular speed?",
+      "options": [
+        "0.25 rad/s",
+        "9 rad/s",
+        "36 rad/s",
+        "4 rad/s"
+      ],
+      "answer_index": 3,
+      "explanation": "Angular speed = angle/time = 12/3 = 4 rad/s."
+    }
+  ]
+}

@@ -388,8 +388,14 @@ class GuardianRouteTests(unittest.TestCase):
         self.assertEqual(response.get_json()["error"],
                          "birth_year_month_required")
 
+    @patch("identity_email.send_identity_link")
     @patch("identity_service.register_student")
-    def test_minor_registration_rejected_while_guardian_flow_dark(self, register):
+    def test_minor_registration_allowed_no_guardian_gate_by_default(
+            self, register, send_verify):
+        # Owner decision 2026-12-22: no 18+ limit / guardian gate by default.
+        register.return_value = {
+            "student": {"email": "learner@example.com"},
+            "verification_token": "secret-verify", "guardian_token": None}
         with patch.dict(os.environ, {"STUDENT_REGISTRATION_ENABLED": "true"}):
             os.environ.pop("GUARDIAN_CONSENT_ENABLED", None)
             response = self.client.post("/api/v1/auth/register", json={
@@ -401,8 +407,9 @@ class GuardianRouteTests(unittest.TestCase):
                 "guardian_relationship": "mother",
                 "guardian_email": "parent@example.com",
                 "accept_terms": True, "accept_privacy": True})
-        self.assertEqual(response.status_code, 503)
-        register.assert_not_called()
+        self.assertEqual(response.status_code, 202)
+        self.assertIsNone(register.call_args.kwargs["birth_year_month"])
+        self.assertIsNone(register.call_args.kwargs["guardian_email"])
 
     @patch("identity_email.send_guardian_invite")
     @patch("identity_email.send_identity_link")

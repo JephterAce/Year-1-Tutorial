@@ -158,28 +158,22 @@ def register():
     data = request.get_json(silent=True) or {}
     if data.get("accept_terms") is not True or data.get("accept_privacy") is not True:
         return jsonify({"error": "consent_required"}), 400
-    if _guardian_consent_enabled() and not data.get("birth_year_month"):
-        # Age screen is mandatory once the guardian flow is enabled; without
-        # it a minor could bypass guardian consent entirely.
+    # Owner decision 2026-12-22: no 18+ limit and no guardian approval gate.
+    # Students register and activate on email verification. The guardian
+    # flow stays in the code dormant behind GUARDIAN_CONSENT_ENABLED
+    # (default off); only if it is explicitly switched on does the age
+    # screen/guardian step apply again.
+    guardian_on = _guardian_consent_enabled()
+    if guardian_on and not data.get("birth_year_month"):
         return jsonify({"error": "birth_year_month_required"}), 400
-    if not _guardian_consent_enabled() and data.get("birth_year_month"):
-        # Guardian flow is dark: do not create a minor account that cannot
-        # complete consent (the service also fails closed to pending_guardian).
-        from identity_policy import age_band_for
-        try:
-            band = age_band_for(data.get("birth_year_month"))
-        except ValueError:
-            band = None
-        if band == "13_17":
-            return jsonify({"error": "registration_temporarily_disabled"}), 503
     try:
         result = register_student(
             data.get("email"), data.get("username"), data.get("display_name"),
             data.get("class_level"), data.get("password"),
-            birth_year_month=data.get("birth_year_month"),
-            guardian_name=data.get("guardian_name"),
-            guardian_relationship=data.get("guardian_relationship"),
-            guardian_email=data.get("guardian_email"),
+            birth_year_month=data.get("birth_year_month") if guardian_on else None,
+            guardian_name=data.get("guardian_name") if guardian_on else None,
+            guardian_relationship=data.get("guardian_relationship") if guardian_on else None,
+            guardian_email=data.get("guardian_email") if guardian_on else None,
         )
         send_identity_link(result["student"]["email"], result["verification_token"], "verify")
         if result.get("guardian_token") and result.get("guardian_email"):
@@ -1667,6 +1661,103 @@ def student_assessment_history():
 
 
 
+
+# --- JAMB TEST / WAEC TEST centre + module after-tests -------------------
+def _test_student():
+    """Signed-in student when a database is configured; guest in demo mode."""
+    if os.environ.get("DATABASE_URL"):
+        student = _current_student(require_csrf=True)
+        return student["student_id"] if student else None
+    return "demo-student"
+
+
+@app.get("/api/v1/test-centre")
+def test_centre_catalogue():
+    from test_centre import catalogue
+    return jsonify(catalogue()), 200
+
+
+@app.get("/api/v1/modules")
+def course_modules():
+    from test_centre import modules
+    return jsonify(modules()), 200
+
+
+@app.post("/api/v1/test-centre/attempts")
+def start_test_centre_attempt():
+    from test_centre import start_attempt, TestCentreError
+    student_id = _test_student()
+    if not student_id:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(start_attempt(
+            student_id, data.get("kind"), exam=data.get("exam"),
+            subject_slug=data.get("subject_slug"),
+            class_level=data.get("class_level"),
+            year_style=data.get("year_style"), topic=data.get("topic"),
+            question_count=data.get("question_count", 20),
+            agreed=data.get("agreed"))), 201
+    except TestCentreError as exc:
+        return jsonify({"error": "test_centre_error", "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Test centre start failed")
+        return jsonify({"error": "test_centre_unavailable"}), 503
+
+
+@app.put("/api/v1/test-centre/attempts/<attempt_id>/answers/<question_id>")
+def save_test_centre_answer(attempt_id, question_id):
+    from test_centre import save_answer, TestCentreError
+    student_id = _test_student()
+    if not student_id:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(save_answer(student_id, attempt_id, question_id,
+                                   data.get("answer"))), 200
+    except TestCentreError as exc:
+        return jsonify({"error": "test_centre_error", "message": str(exc)}), exc.status
+
+
+@app.post("/api/v1/test-centre/attempts/<attempt_id>/violation")
+def test_centre_violation(attempt_id):
+    from test_centre import record_violation, TestCentreError
+    student_id = _test_student()
+    if not student_id:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(record_violation(student_id, attempt_id,
+                                        data.get("event", "left_screen"))), 200
+    except TestCentreError as exc:
+        return jsonify({"error": "test_centre_error", "message": str(exc)}), exc.status
+
+
+@app.post("/api/v1/test-centre/attempts/<attempt_id>/submit")
+def submit_test_centre_attempt(attempt_id):
+    from test_centre import submit, TestCentreError
+    student_id = _test_student()
+    if not student_id:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        return jsonify(submit(student_id, attempt_id)), 200
+    except TestCentreError as exc:
+        return jsonify({"error": "test_centre_error", "message": str(exc)}), exc.status
+
+
+@app.get("/api/v1/test-centre/history")
+def test_centre_history():
+    from test_centre import history
+    student_id = _test_student()
+    if not student_id:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        return jsonify(history(student_id)), 200
+    except Exception:
+        app.logger.exception("Test centre history failed")
+        return jsonify({"error": "test_centre_unavailable"}), 503
+
+
 # Same-origin student and administrator web pages.
 # Static assets are copied into the container by backend/Dockerfile.
 _BACKEND_DIR = os.path.dirname(__file__)
@@ -1690,6 +1781,16 @@ def student_assessment_page():
 def student_lesson_page():
     return send_from_directory(_FRONTEND_DIR, "lesson.html")
 
+@app.get("/test-centre")
+def test_centre_page():
+    return send_from_directory(_FRONTEND_DIR, "test-centre.html")
+
+
+@app.get("/modules")
+def modules_page():
+    return send_from_directory(_FRONTEND_DIR, "modules.html")
+
+
 @app.get("/guardian")
 def guardian_consent_page():
     return send_from_directory(_FRONTEND_DIR, "guardian.html")
@@ -1710,6 +1811,16 @@ def student_assessment_alias():
 @app.get("/lesson.html")
 def student_lesson_alias():
     return send_from_directory(_FRONTEND_DIR, "lesson.html")
+
+@app.get("/test-centre.html")
+def test_centre_alias():
+    return send_from_directory(_FRONTEND_DIR, "test-centre.html")
+
+
+@app.get("/modules.html")
+def modules_alias():
+    return send_from_directory(_FRONTEND_DIR, "modules.html")
+
 
 @app.get("/guardian.html")
 def guardian_consent_alias():

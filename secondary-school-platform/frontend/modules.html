@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Think Tank Course Modules</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.5 system-ui,sans-serif}
+header{background:#101b35;color:#fff;padding:18px 5vw}header b{font-size:22px}
+main{max-width:1000px;margin:24px auto;padding:0 16px}.card{background:#fff;border:1px solid #e3e9f2;border-radius:16px;padding:22px;margin:16px 0}
+.muted{color:#65738a;font-size:13px}details{border-top:1px solid #e3e9f2;padding:12px 0}summary{font-weight:700;cursor:pointer}
+li{margin:6px 0}a{color:#174ea6;font-weight:700}
+</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
+<body><header><b>Think Tank</b><div>Course modules</div></header><main>
+<section class="card"><h1>Course modules</h1>
+<p class="muted" id="label">Loading modules…</p>
+<p><a href="/test-centre">Go to JAMB TEST / WAEC TEST / module after-test →</a></p>
+<div id="groups"></div></section></main>
+<script>
+fetch("/api/v1/modules",{credentials:"same-origin"}).then(r=>r.json()).then(d=>{
+ document.getElementById("label").textContent=
+  d.total_topics+" topics · "+(d.label||"")+" Draft lessons for teacher verification.";
+ const wrap=document.getElementById("groups");
+ d.groups.forEach(g=>{
+  const details=document.createElement("details");
+  const summary=document.createElement("summary");
+  summary.textContent=g.subject+" · "+g.class_level+" ("+g.topics.length+" topics)";
+  const ul=document.createElement("ul");
+  g.topics.forEach(t=>{const li=document.createElement("li");li.textContent=t;ul.append(li)});
+  const p=document.createElement("p");
+  const a=document.createElement("a");a.href="/test-centre";
+  a.textContent="Take the "+g.class_level+" "+g.subject+" after-test";
+  p.append(a);details.append(summary,ul,p);wrap.append(details);});
+}).catch(e=>{document.getElementById("label").textContent="Could not load modules: "+e.message});
+</script></body></html>

@@ -1647,6 +1647,10 @@ def student_assessment_page():
 def student_lesson_page():
     return send_from_directory(_FRONTEND_DIR, "lesson.html")
 
+@app.get("/guardian")
+def guardian_consent_page():
+    return send_from_directory(_FRONTEND_DIR, "guardian.html")
+
 
 @app.get("/index.html")
 def student_home_alias():
@@ -1663,6 +1667,10 @@ def student_assessment_alias():
 @app.get("/lesson.html")
 def student_lesson_alias():
     return send_from_directory(_FRONTEND_DIR, "lesson.html")
+
+@app.get("/guardian.html")
+def guardian_consent_alias():
+    return send_from_directory(_FRONTEND_DIR, "guardian.html")
 
 @app.get("/learnwise-ui.css")
 def student_stylesheet():

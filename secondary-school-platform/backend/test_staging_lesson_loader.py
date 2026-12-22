@@ -68,7 +68,7 @@ class FakeConn:
 class StagingLessonLoaderTests(unittest.TestCase):
     def test_all_218_lessons_valid_and_match_topics(self):
         counts = expected_counts()
-        self.assertEqual(counts["total"], 218)
+        self.assertEqual(counts["total"], 1190)
         expected = {(g["subject_slug"], g["class_level"], t)
                     for g in load_groups() for t in g["topics"]}
         seen = set()
@@ -85,14 +85,14 @@ class StagingLessonLoaderTests(unittest.TestCase):
     def test_load_all_then_idempotent(self):
         conn = FakeConn()
         first = load_ai_drafted_lessons(conn, "admin-1", "owner@example.com")
-        self.assertEqual(first["lessons_created"], 218)
+        self.assertEqual(first["lessons_created"], 1190)
         self.assertEqual(first["lessons_skipped"], 0)
         self.assertEqual(first["topics_missing"], 0)
         self.assertGreaterEqual(first["practice_questions_created"], 654)
         self.assertEqual(first["label"], LABEL)
         second = load_ai_drafted_lessons(conn, "admin-1")
         self.assertEqual(second["lessons_created"], 0)
-        self.assertEqual(second["lessons_skipped"], 218)
+        self.assertEqual(second["lessons_skipped"], 1190)
         self.assertTrue(any("audit_events" in s for s, _ in conn.executed))
 
     def test_route_404_outside_staging(self):

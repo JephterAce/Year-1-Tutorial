@@ -49,7 +49,7 @@ class TutorPromptTests(unittest.TestCase):
 
     def test_rejects_invalid_class_and_empty_question(self):
         with self.assertRaises(ValueError):
-            build_tutor_messages("JSS3", "Explain fractions")
+            build_tutor_messages("JSS9", "Explain fractions")
         with self.assertRaises(ValueError):
             build_tutor_messages("SS1", "  ")
 

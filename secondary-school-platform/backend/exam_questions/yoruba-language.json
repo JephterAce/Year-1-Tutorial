@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "Yoruba Language",
+ "subject_slug": "yoruba-language",
+ "questions": [
+  {
+   "id": "yor-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Tones",
+   "prompt": "Yorùbá tones number",
+   "options": [
+    "three",
+    "two",
+    "four",
+    "five"
+   ],
+   "answer_index": 0,
+   "explanation": "High mid low."
+  },
+  {
+   "id": "yor-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Alphabet",
+   "prompt": "Ṣ sounds like English",
+   "options": [
+    "s",
+    "ch",
+    "z",
+    "sh"
+   ],
+   "answer_index": 3,
+   "explanation": "Underdot s = sh."
+  },
+  {
+   "id": "yor-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Parts of speech",
+   "prompt": "In Yorùbá, «ìwé» refers to",
+   "options": [
+    "child",
+    "road",
+    "book",
+    "house"
+   ],
+   "answer_index": 2,
+   "explanation": "Ìwé book."
+  },
+  {
+   "id": "yor-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Greetings",
+   "prompt": "Ẹ kú àárọ̀ means",
+   "options": [
+    "thank you",
+    "good morning",
+    "good night",
+    "goodbye"
+   ],
+   "answer_index": 1,
+   "explanation": "Morning greeting."
+  },
+  {
+   "id": "yor-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Family",
+   "prompt": "Ẹ̀gbọ́n means",
+   "options": [
+    "elder sibling",
+    "younger sibling",
+    "mother",
+    "wife"
+   ],
+   "answer_index": 0,
+   "explanation": "Elder sibling."
+  },
+  {
+   "id": "yor-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Market",
+   "prompt": "Ẹló ni? means",
+   "options": [
+    "where?",
+    "who?",
+    "when?",
+    "how much?"
+   ],
+   "answer_index": 3,
+   "explanation": "Price question."
+  },
+  {
+   "id": "yor-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Culture",
+   "prompt": "Dùndún is",
+   "options": [
+    "food",
+    "dance only",
+    "talking drum",
+    "cloth"
+   ],
+   "answer_index": 2,
+   "explanation": "Talking drum."
+  },
+  {
+   "id": "yor-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Folktale",
+   "prompt": "Ìjàpá is",
+   "options": [
+    "monkey",
+    "tortoise",
+    "leopard",
+    "elephant"
+   ],
+   "answer_index": 1,
+   "explanation": "Tortoise character."
+  },
+  {
+   "id": "yor-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Sentence",
+   "prompt": "Yorùbá word order is mainly",
+   "options": [
+    "SVO",
+    "OVS",
+    "VSO",
+    "OSV"
+   ],
+   "answer_index": 0,
+   "explanation": "Subject verb object."
+  },
+  {
+   "id": "yor-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Aspect",
+   "prompt": "Marker ń shows",
+   "options": [
+    "completed",
+    "future",
+    "negation",
+    "ongoing action"
+   ],
+   "answer_index": 3,
+   "explanation": "Progressive marker."
+  },
+  {
+   "id": "yor-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Proverbs",
+   "prompt": "Ìwà lẹwà means",
+   "options": [
+    "clothes beauty",
+    "age beauty",
+    "character is beauty",
+    "wealth is beauty"
+   ],
+   "answer_index": 2,
+   "explanation": "Character beautifies."
+  },
+  {
+   "id": "yor-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Essay",
+   "prompt": "Ìparí means",
+   "options": [
+    "body",
+    "conclusion",
+    "introduction",
+    "title"
+   ],
+   "answer_index": 1,
+   "explanation": "Essay conclusion."
+  },
+  {
+   "id": "yor-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Poetry",
+   "prompt": "Oríkì is",
+   "options": [
+    "praise poetry",
+    "hunters chant",
+    "drama",
+    "novel"
+   ],
+   "answer_index": 0,
+   "explanation": "Praise poetry."
+  },
+  {
+   "id": "yor-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Drama",
+   "prompt": "Hubert Ogunde is best remembered for pioneering",
+   "options": [
+    "Nok art",
+    "radio only",
+    "film only",
+    "Yorùbá theatre"
+   ],
+   "answer_index": 3,
+   "explanation": "Travelling theatre."
+  },
+  {
+   "id": "yor-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Ceremonies",
+   "prompt": "Ìsọmọlórúkọ is",
+   "options": [
+    "funeral",
+    "housewarming",
+    "naming ceremony",
+    "wedding"
+   ],
+   "answer_index": 2,
+   "explanation": "Naming ceremony."
+  },
+  {
+   "id": "yor-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Religion",
+   "prompt": "In Yorùbá belief, Olódùmarè is",
+   "options": [
+    "drum",
+    "supreme creator",
+    "òrìṣà of iron",
+    "festival"
+   ],
+   "answer_index": 1,
+   "explanation": "Supreme being."
+  },
+  {
+   "id": "yor-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Translation",
+   "prompt": "Good translation conveys",
+   "options": [
+    "meaning/context",
+    "words only",
+    "length",
+    "tone only"
+   ],
+   "answer_index": 0,
+   "explanation": "Meaning first."
+  },
+  {
+   "id": "yor-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Debate",
+   "prompt": "Ní èrò mi means",
+   "options": [
+    "for example",
+    "however",
+    "finally",
+    "in my opinion"
+   ],
+   "answer_index": 3,
+   "explanation": "Opinion phrase."
+  },
+  {
+   "id": "yor-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Letter",
+   "prompt": "Ìròyìn means",
+   "options": [
+    "essay",
+    "poem",
+    "report/news",
+    "letter"
+   ],
+   "answer_index": 2,
+   "explanation": "Report/news."
+  },
+  {
+   "id": "yor-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Authors",
+   "prompt": "Fagunwa wrote in",
+   "options": [
+    "Arabic only",
+    "Yorùbá",
+    "French",
+    "Latin"
+   ],
+   "answer_index": 1,
+   "explanation": "Yorùbá novelist."
+  },
+  {
+   "id": "yor-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "History",
+   "prompt": "Ilé-Ifẹ̀ is known as",
+   "options": [
+    "cultural/spiritual centre",
+    "oil city",
+    "port only",
+    "desert town"
+   ],
+   "answer_index": 0,
+   "explanation": "Ancient centre."
+  },
+  {
+   "id": "yor-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Modern society",
+   "prompt": "Yorùbá preservation needs",
+   "options": [
+    "silence",
+    "English only",
+    "no books",
+    "home/school use"
+   ],
+   "answer_index": 3,
+   "explanation": "Daily use preserves."
+  },
+  {
+   "id": "yor-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Literature",
+   "prompt": "Àfihàn means",
+   "options": [
+    "proverb",
+    "folktale",
+    "metaphor",
+    "simile"
+   ],
+   "answer_index": 2,
+   "explanation": "Metaphor."
+  },
+  {
+   "id": "yor-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Exam",
+   "prompt": "Ìdánwò means",
+   "options": [
+    "result",
+    "examination",
+    "preparation",
+    "mock only"
+   ],
+   "answer_index": 1,
+   "explanation": "Examination."
+  },
+  {
+   "id": "yor-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Alphabet",
+   "prompt": "Ẹ is",
+   "options": [
+    "open e",
+    "sh",
+    "ng",
+    "silent"
+   ],
+   "answer_index": 0,
+   "explanation": "Open vowel."
+  },
+  {
+   "id": "yor-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Greetings",
+   "prompt": "Báwo ni? means",
+   "options": [
+    "where?",
+    "how much?",
+    "goodbye",
+    "how are you?"
+   ],
+   "answer_index": 3,
+   "explanation": "How are you."
+  },
+  {
+   "id": "yor-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Family",
+   "prompt": "Àbúrò means",
+   "options": [
+    "father",
+    "husband",
+    "younger sibling",
+    "elder sibling"
+   ],
+   "answer_index": 2,
+   "explanation": "Younger sibling."
+  },
+  {
+   "id": "yor-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Aspect",
+   "prompt": "Ti marks",
+   "options": [
+    "question",
+    "completed action",
+    "ongoing",
+    "future"
+   ],
+   "answer_index": 1,
+   "explanation": "Perfect marker."
+  },
+  {
+   "id": "yor-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Poetry",
+   "prompt": "Ijálá belongs to",
+   "options": [
+    "hunters",
+    "traders",
+    "farmers only",
+    "fishermen"
+   ],
+   "answer_index": 0,
+   "explanation": "Hunters chant."
+  },
+  {
+   "id": "yor-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Culture",
+   "prompt": "Aṣọ òkè is",
+   "options": [
+    "drum",
+    "food",
+    "mask",
+    "woven prestige cloth"
+   ],
+   "answer_index": 3,
+   "explanation": "Woven cloth."
+  }
+ ]
+}

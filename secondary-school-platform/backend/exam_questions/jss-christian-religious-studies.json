@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in BECE style - not past questions",
+ "subject": "Christian Religious Studies JSS",
+ "subject_slug": "jss-christian-religious-studies",
+ "questions": [
+  {
+   "id": "crs-bece-001",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Bible",
+   "prompt": "The first book of the Bible is",
+   "options": [
+    "Exodus",
+    "Genesis",
+    "Psalms",
+    "Matthew"
+   ],
+   "answer_index": 1,
+   "explanation": "Genesis opens the Bible with creation."
+  },
+  {
+   "id": "crs-bece-002",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Creation",
+   "prompt": "Humans are made in God's",
+   "options": [
+    "shadow",
+    "temple",
+    "image",
+    "garden"
+   ],
+   "answer_index": 2,
+   "explanation": "Genesis 1:27."
+  },
+  {
+   "id": "crs-bece-003",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Fall",
+   "prompt": "Who tempted Eve in Genesis?",
+   "options": [
+    "Moses",
+    "An angel of light",
+    "Adam",
+    "The serpent"
+   ],
+   "answer_index": 3,
+   "explanation": "The serpent questioned God's word."
+  },
+  {
+   "id": "crs-bece-004",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Abraham",
+   "prompt": "Abraham's son of promise was",
+   "options": [
+    "Isaac",
+    "Ishmael",
+    "Jacob",
+    "Esau"
+   ],
+   "answer_index": 0,
+   "explanation": "Isaac was born to Sarah as promised."
+  },
+  {
+   "id": "crs-bece-005",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Exodus",
+   "prompt": "The Passover lamb's blood was placed on",
+   "options": [
+    "the altar only",
+    "doorposts",
+    "Moses' staff",
+    "the Red Sea"
+   ],
+   "answer_index": 1,
+   "explanation": "It marked Israelite homes."
+  },
+  {
+   "id": "crs-bece-006",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Commandments",
+   "prompt": "'Honour your father and mother' is a command about",
+   "options": [
+    "Sabbath",
+    "stealing",
+    "family respect",
+    "coveting"
+   ],
+   "answer_index": 2,
+   "explanation": "It governs children's duty to parents."
+  },
+  {
+   "id": "crs-bece-007",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Jesus' birth",
+   "prompt": "The angel who announced Jesus' birth to Mary was",
+   "options": [
+    "Michael",
+    "Raphael",
+    "Uriel",
+    "Gabriel"
+   ],
+   "answer_index": 3,
+   "explanation": "Luke 1 names Gabriel."
+  },
+  {
+   "id": "crs-bece-008",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Baptism",
+   "prompt": "Jesus was baptised in the River",
+   "options": [
+    "Jordan",
+    "Nile",
+    "Euphrates",
+    "Niger"
+   ],
+   "answer_index": 0,
+   "explanation": "John baptised at the Jordan."
+  },
+  {
+   "id": "crs-bece-009",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Parables",
+   "prompt": "The Prodigal Son's father represents God's",
+   "options": [
+    "anger",
+    "mercy",
+    "indifference",
+    "wealth"
+   ],
+   "answer_index": 1,
+   "explanation": "He welcomed the repentant son."
+  },
+  {
+   "id": "crs-bece-010",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Miracles",
+   "prompt": "Jesus fed a multitude with",
+   "options": [
+    "seven baskets of meat",
+    "manna",
+    "five loaves and two fish",
+    "one loaf only"
+   ],
+   "answer_index": 2,
+   "explanation": "The feeding miracle began with five loaves and two fish."
+  },
+  {
+   "id": "crs-bece-011",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Sermon on the Mount",
+   "prompt": "'Blessed are the merciful' promises they shall obtain",
+   "options": [
+    "riches",
+    "land",
+    "power",
+    "mercy"
+   ],
+   "answer_index": 3,
+   "explanation": "Matthew 5:7."
+  },
+  {
+   "id": "crs-bece-012",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Prayer",
+   "prompt": "'Give us this day our daily bread' asks for",
+   "options": [
+    "provision",
+    "fame",
+    "revenge",
+    "long speeches"
+   ],
+   "answer_index": 0,
+   "explanation": "It trusts God for daily needs."
+  },
+  {
+   "id": "crs-bece-013",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Disciples",
+   "prompt": "Peter's brother was",
+   "options": [
+    "James",
+    "Andrew",
+    "John",
+    "Philip"
+   ],
+   "answer_index": 1,
+   "explanation": "Andrew brought Peter to Jesus."
+  },
+  {
+   "id": "crs-bece-014",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Last Supper",
+   "prompt": "The bread at the Last Supper symbolised Jesus'",
+   "options": [
+    "crown",
+    "staff",
+    "body",
+    "tomb"
+   ],
+   "answer_index": 2,
+   "explanation": "Jesus said, 'This is my body.'"
+  },
+  {
+   "id": "crs-bece-015",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Resurrection",
+   "prompt": "Who first found the empty tomb in the Gospels?",
+   "options": [
+    "Pilate",
+    "Herod",
+    "The chief priests",
+    "Women followers of Jesus"
+   ],
+   "answer_index": 3,
+   "explanation": "Women came early on the first day."
+  },
+  {
+   "id": "crs-bece-016",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Pentecost",
+   "prompt": "At Pentecost disciples spoke in",
+   "options": [
+    "other languages",
+    "whispers only",
+    "Latin only",
+    "signs only"
+   ],
+   "answer_index": 0,
+   "explanation": "Visitors heard their own languages."
+  },
+  {
+   "id": "crs-bece-017",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "Children are taught to",
+   "options": [
+    "despise parents",
+    "honour parents",
+    "ignore home duties",
+    "rule parents"
+   ],
+   "answer_index": 1,
+   "explanation": "The commandment requires honour."
+  },
+  {
+   "id": "crs-bece-018",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Forgiveness",
+   "prompt": "Joseph forgave his brothers in",
+   "options": [
+    "Babylon",
+    "Rome",
+    "Egypt",
+    "Nineveh"
+   ],
+   "answer_index": 2,
+   "explanation": "He revealed himself and provided food."
+  },
+  {
+   "id": "crs-bece-019",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Integrity",
+   "prompt": "Daniel refused to stop",
+   "options": [
+    "eating bread",
+    "serving the king at all",
+    "wearing clothes",
+    "praying to God"
+   ],
+   "answer_index": 3,
+   "explanation": "He prayed despite the decree."
+  },
+  {
+   "id": "crs-bece-020",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Leadership",
+   "prompt": "Joseph stored grain during years of",
+   "options": [
+    "plenty",
+    "famine only",
+    "war",
+    "drought only"
+   ],
+   "answer_index": 0,
+   "explanation": "Storage in plenty prepared for famine."
+  },
+  {
+   "id": "crs-bece-021",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Persecution",
+   "prompt": "Stephen prayed for his",
+   "options": [
+    "wealth",
+    "killers",
+    "escape",
+    "followers only"
+   ],
+   "answer_index": 1,
+   "explanation": "He asked God not to hold the sin against them."
+  },
+  {
+   "id": "crs-bece-022",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Giving",
+   "prompt": "The widow gave",
+   "options": [
+    "a bag of gold",
+    "land",
+    "two small coins",
+    "a temple"
+   ],
+   "answer_index": 2,
+   "explanation": "Her small gift was sacrificial."
+  },
+  {
+   "id": "crs-bece-023",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Peace",
+   "prompt": "A mediator should be",
+   "options": [
+    "biased",
+    "violent",
+    "secretive",
+    "fair and calm"
+   ],
+   "answer_index": 3,
+   "explanation": "Fairness builds trust."
+  },
+  {
+   "id": "crs-bece-024",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Church in Nigeria",
+   "prompt": "Churches support society through",
+   "options": [
+    "education and charity",
+    "discrimination",
+    "violence",
+    "fraud"
+   ],
+   "answer_index": 0,
+   "explanation": "Many run schools and relief work."
+  },
+  {
+   "id": "crs-bece-025",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Bible",
+   "prompt": "The Gospels are found in the",
+   "options": [
+    "Old Testament",
+    "New Testament",
+    "Apocrypha only",
+    "Psalms"
+   ],
+   "answer_index": 1,
+   "explanation": "Matthew, Mark, Luke and John are Gospels."
+  },
+  {
+   "id": "crs-bece-026",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Commandments",
+   "prompt": "Coveting means",
+   "options": [
+    "working hard",
+    "saving money",
+    "wrongly desiring another's possession",
+    "admiring beauty"
+   ],
+   "answer_index": 2,
+   "explanation": "It is an inward wrong desire."
+  },
+  {
+   "id": "crs-bece-027",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Parables",
+   "prompt": "The Sower's seed represents",
+   "options": [
+    "money",
+    "rain",
+    "wheat prices",
+    "God's word"
+   ],
+   "answer_index": 3,
+   "explanation": "Jesus explained the seed as the word."
+  },
+  {
+   "id": "crs-bece-028",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Miracles",
+   "prompt": "Lazarus was raised in",
+   "options": [
+    "Bethany",
+    "Nazareth",
+    "Cana",
+    "Samaria"
+   ],
+   "answer_index": 0,
+   "explanation": "John 11 places it at Bethany."
+  },
+  {
+   "id": "crs-bece-029",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Disciples",
+   "prompt": "'Fishers of people' means",
+   "options": [
+    "selling fish",
+    "gathering people to God",
+    "building boats",
+    "taxing fishermen"
+   ],
+   "answer_index": 1,
+   "explanation": "It describes evangelistic mission."
+  },
+  {
+   "id": "crs-bece-030",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Stewardship",
+   "prompt": "A good steward keeps",
+   "options": [
+    "secret debts",
+    "wasteful habits",
+    "clear records",
+    "no plan"
+   ],
+   "answer_index": 2,
+   "explanation": "Accountability requires records."
+  }
+ ]
+}

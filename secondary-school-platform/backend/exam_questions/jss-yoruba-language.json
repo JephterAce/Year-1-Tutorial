@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in BECE style - not past questions",
+ "subject": "Yoruba Language JSS",
+ "subject_slug": "jss-yoruba-language",
+ "questions": [
+  {
+   "id": "yor-bece-001",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Alphabet",
+   "prompt": "Which is a Yoruba vowel with underdot?",
+   "options": [
+    "b",
+    "ẹ",
+    "gb",
+    "ṣ"
+   ],
+   "answer_index": 1,
+   "explanation": "Ẹ is a vowel; ṣ is consonant."
+  },
+  {
+   "id": "yor-bece-002",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Greetings",
+   "prompt": "'Ẹ káalẹ́' means",
+   "options": [
+    "good morning",
+    "goodbye",
+    "good evening",
+    "thank you"
+   ],
+   "answer_index": 2,
+   "explanation": "Káalẹ́ is evening."
+  },
+  {
+   "id": "yor-bece-003",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Numbers",
+   "prompt": "'Mẹ́jọ' means",
+   "options": [
+    "six",
+    "nine",
+    "ten",
+    "eight"
+   ],
+   "answer_index": 3,
+   "explanation": "Mẹ́jọ is eight."
+  },
+  {
+   "id": "yor-bece-004",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "'Ìyá' means",
+   "options": [
+    "mother",
+    "father",
+    "child",
+    "wife"
+   ],
+   "answer_index": 0,
+   "explanation": "Ìyá is mother."
+  },
+  {
+   "id": "yor-bece-005",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Body",
+   "prompt": "'Ojú' means",
+   "options": [
+    "ear",
+    "eye/face",
+    "hand",
+    "leg"
+   ],
+   "answer_index": 1,
+   "explanation": "Ojú is eye or face."
+  },
+  {
+   "id": "yor-bece-006",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "'Funfun' means",
+   "options": [
+    "black",
+    "red",
+    "white",
+    "green"
+   ],
+   "answer_index": 2,
+   "explanation": "Funfun is white."
+  },
+  {
+   "id": "yor-bece-007",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "School",
+   "prompt": "'Akẹ́kọ̀ọ́' means",
+   "options": [
+    "teacher",
+    "school",
+    "book",
+    "student"
+   ],
+   "answer_index": 3,
+   "explanation": "Akẹ́kọ̀ọ́ learns."
+  },
+  {
+   "id": "yor-bece-008",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Sentences",
+   "prompt": "'Wọ́n' means",
+   "options": [
+    "they",
+    "we",
+    "I",
+    "you"
+   ],
+   "answer_index": 0,
+   "explanation": "Wọ́n is they."
+  },
+  {
+   "id": "yor-bece-009",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Proverbs",
+   "prompt": "'Òwe' means",
+   "options": [
+    "tale",
+    "proverb",
+    "song",
+    "drama"
+   ],
+   "answer_index": 1,
+   "explanation": "Òwe is proverb."
+  },
+  {
+   "id": "yor-bece-010",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Folktales",
+   "prompt": "'Ìjàpá' is the",
+   "options": [
+    "lion",
+    "horse",
+    "tortoise",
+    "goat"
+   ],
+   "answer_index": 2,
+   "explanation": "Ìjàpá is tortoise."
+  },
+  {
+   "id": "yor-bece-011",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Names",
+   "prompt": "'Orúkọ' means",
+   "options": [
+    "family",
+    "prayer",
+    "festival",
+    "name"
+   ],
+   "answer_index": 3,
+   "explanation": "Orúkọ is name."
+  },
+  {
+   "id": "yor-bece-012",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Occupations",
+   "prompt": "'Ọjà' means",
+   "options": [
+    "market",
+    "farm",
+    "house",
+    "school"
+   ],
+   "answer_index": 0,
+   "explanation": "Ọjà is market."
+  },
+  {
+   "id": "yor-bece-013",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Food",
+   "prompt": "'Iṣu' means",
+   "options": [
+    "beans",
+    "yam",
+    "maize",
+    "rice"
+   ],
+   "answer_index": 1,
+   "explanation": "Iṣu is yam."
+  },
+  {
+   "id": "yor-bece-014",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Verbs",
+   "prompt": "'Mo ti lọ' means",
+   "options": [
+    "I am going",
+    "I will go",
+    "I have gone",
+    "I did not go"
+   ],
+   "answer_index": 2,
+   "explanation": "Ti marks completion."
+  },
+  {
+   "id": "yor-bece-015",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Comprehension",
+   "prompt": "'Tani' asks",
+   "options": [
+    "where",
+    "when",
+    "why",
+    "who"
+   ],
+   "answer_index": 3,
+   "explanation": "Tani asks who."
+  },
+  {
+   "id": "yor-bece-016",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Festivals",
+   "prompt": "'Àṣà' means",
+   "options": [
+    "culture",
+    "market",
+    "drum",
+    "food"
+   ],
+   "answer_index": 0,
+   "explanation": "Àṣà is culture."
+  },
+  {
+   "id": "yor-bece-017",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Oríkì",
+   "prompt": "'Dùndún' is a",
+   "options": [
+    "cloth",
+    "talking drum",
+    "food",
+    "dance only"
+   ],
+   "answer_index": 1,
+   "explanation": "Dùndún mimics tones."
+  },
+  {
+   "id": "yor-bece-018",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Marriage",
+   "prompt": "'Ìgbéyàwó' means",
+   "options": [
+    "naming",
+    "festival",
+    "marriage",
+    "funeral"
+   ],
+   "answer_index": 2,
+   "explanation": "Ìgbéyàwó is marriage."
+  },
+  {
+   "id": "yor-bece-019",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Leadership",
+   "prompt": "'Ọba' means",
+   "options": [
+    "chief only",
+    "farmer",
+    "student",
+    "king"
+   ],
+   "answer_index": 3,
+   "explanation": "Ọba is king."
+  },
+  {
+   "id": "yor-bece-020",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Drama",
+   "prompt": "'Orin' means",
+   "options": [
+    "song",
+    "play",
+    "dance",
+    "letter"
+   ],
+   "answer_index": 0,
+   "explanation": "Orin is song."
+  },
+  {
+   "id": "yor-bece-021",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Letters",
+   "prompt": "'Lẹ́tà' means",
+   "options": [
+    "book",
+    "letter",
+    "proverb",
+    "name"
+   ],
+   "answer_index": 1,
+   "explanation": "Lẹ́tà is letter."
+  },
+  {
+   "id": "yor-bece-022",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Idioms",
+   "prompt": "Idioms are best understood by",
+   "options": [
+    "spelling",
+    "length",
+    "context",
+    "volume"
+   ],
+   "answer_index": 2,
+   "explanation": "Context gives figurative meaning."
+  },
+  {
+   "id": "yor-bece-023",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Translation",
+   "prompt": "'Èdè Gẹ̀ẹ́sì' means",
+   "options": [
+    "French",
+    "Hausa",
+    "Arabic",
+    "English"
+   ],
+   "answer_index": 3,
+   "explanation": "Gẹ̀ẹ́sì refers to English."
+  },
+  {
+   "id": "yor-bece-024",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Modern culture",
+   "prompt": "'Adire' is",
+   "options": [
+    "dyed cloth",
+    "drum",
+    "soup",
+    "festival"
+   ],
+   "answer_index": 0,
+   "explanation": "Adire is textile."
+  },
+  {
+   "id": "yor-bece-025",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Greetings",
+   "prompt": "'Ẹ ṣé' means",
+   "options": [
+    "goodbye",
+    "thank you",
+    "please",
+    "welcome"
+   ],
+   "answer_index": 1,
+   "explanation": "Ẹ ṣé expresses thanks."
+  },
+  {
+   "id": "yor-bece-026",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Numbers",
+   "prompt": "'Mẹ́wàá' means",
+   "options": [
+    "twenty",
+    "five",
+    "ten",
+    "seven"
+   ],
+   "answer_index": 2,
+   "explanation": "Mẹ́wàá is ten."
+  },
+  {
+   "id": "yor-bece-027",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "'Ẹ̀gbọ́n' means",
+   "options": [
+    "younger sibling",
+    "father",
+    "uncle",
+    "elder sibling"
+   ],
+   "answer_index": 3,
+   "explanation": "Ẹ̀gbọ́n is senior sibling."
+  },
+  {
+   "id": "yor-bece-028",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Body",
+   "prompt": "'Ọwọ́' means",
+   "options": [
+    "hand",
+    "head",
+    "stomach",
+    "back"
+   ],
+   "answer_index": 0,
+   "explanation": "Ọwọ́ is hand."
+  },
+  {
+   "id": "yor-bece-029",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "School",
+   "prompt": "'Ìwé' means",
+   "options": [
+    "bag",
+    "book",
+    "pen",
+    "chair"
+   ],
+   "answer_index": 1,
+   "explanation": "Ìwé is book."
+  },
+  {
+   "id": "yor-bece-030",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Food",
+   "prompt": "'Ẹ̀wà' means",
+   "options": [
+    "yam",
+    "rice",
+    "beans",
+    "maize"
+   ],
+   "answer_index": 2,
+   "explanation": "Ẹ̀wà is beans."
+  }
+ ]
+}

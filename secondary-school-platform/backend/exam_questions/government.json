@@ -1,0 +1,487 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised. Original practice questions in WAEC style - not past questions",
+  "subject": "Government",
+  "subject_slug": "government",
+  "questions": [
+    {
+      "id": "gov-waec-001",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2015,
+      "topic": "Government",
+      "prompt": "Government is best defined as the institution that",
+      "options": [
+        "controls religion only",
+        "sells goods",
+        "makes and enforces laws",
+        "owns all families"
+      ],
+      "answer_index": 2,
+      "explanation": "Government makes and enforces laws."
+    },
+    {
+      "id": "gov-waec-002",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2016,
+      "topic": "State",
+      "prompt": "Which is an element of a state?",
+      "options": [
+        "One party",
+        "Sovereignty",
+        "One language",
+        "One religion"
+      ],
+      "answer_index": 1,
+      "explanation": "Sovereignty is an element of statehood."
+    },
+    {
+      "id": "gov-waec-003",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2017,
+      "topic": "Republic",
+      "prompt": "In a republic, the head of state is",
+      "options": [
+        "elected",
+        "appointed by army",
+        "a priest",
+        "hereditary"
+      ],
+      "answer_index": 0,
+      "explanation": "Republican heads are elected."
+    },
+    {
+      "id": "gov-waec-004",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2018,
+      "topic": "Democracy",
+      "prompt": "Universal adult suffrage means",
+      "options": [
+        "only graduates vote",
+        "voting is secret only",
+        "only elders vote",
+        "qualified adults may vote"
+      ],
+      "answer_index": 3,
+      "explanation": "Qualified adults have the vote."
+    },
+    {
+      "id": "gov-waec-005",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2019,
+      "topic": "Constitution",
+      "prompt": "A law inconsistent with the constitution is",
+      "options": [
+        "a decree",
+        "a manifesto",
+        "supreme",
+        "void to that extent"
+      ],
+      "answer_index": 3,
+      "explanation": "Constitutional supremacy voids inconsistent laws."
+    },
+    {
+      "id": "gov-waec-006",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2020,
+      "topic": "Separation of powers",
+      "prompt": "Which arm interprets laws?",
+      "options": [
+        "Executive",
+        "Legislature",
+        "Judiciary",
+        "Civil service"
+      ],
+      "answer_index": 2,
+      "explanation": "The judiciary interprets laws."
+    },
+    {
+      "id": "gov-waec-007",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2021,
+      "topic": "Political parties",
+      "prompt": "A party manifesto states its",
+      "options": [
+        "court cases",
+        "programme",
+        "bank balance",
+        "members' ages"
+      ],
+      "answer_index": 1,
+      "explanation": "It states policies."
+    },
+    {
+      "id": "gov-waec-008",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2022,
+      "topic": "Elections",
+      "prompt": "INEC is responsible for",
+      "options": [
+        "conducting elections",
+        "fighting corruption only",
+        "building roads",
+        "issuing passports"
+      ],
+      "answer_index": 0,
+      "explanation": "INEC conducts elections."
+    },
+    {
+      "id": "gov-waec-009",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2023,
+      "topic": "Democracy",
+      "prompt": "Rule of law means",
+      "options": [
+        "law governs rulers and citizens",
+        "majority may oppress",
+        "courts are ignored",
+        "rulers are above law"
+      ],
+      "answer_index": 0,
+      "explanation": "All are subject to law."
+    },
+    {
+      "id": "gov-waec-010",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2024,
+      "topic": "Federalism",
+      "prompt": "Nigeria is a",
+      "options": [
+        "monarchy",
+        "confederation of villages",
+        "unitary state",
+        "federation"
+      ],
+      "answer_index": 3,
+      "explanation": "Nigeria is federal."
+    },
+    {
+      "id": "gov-waec-011",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2025,
+      "topic": "Federalism",
+      "prompt": "Defence belongs to the",
+      "options": [
+        "Residual powers",
+        "Local list",
+        "Exclusive List",
+        "Concurrent List"
+      ],
+      "answer_index": 2,
+      "explanation": "Defence is exclusively federal."
+    },
+    {
+      "id": "gov-waec-012",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2026,
+      "topic": "Local government",
+      "prompt": "Nigeria has how many LGAs?",
+      "options": [
+        "360",
+        "774",
+        "109",
+        "36"
+      ],
+      "answer_index": 1,
+      "explanation": "There are 774 LGAs."
+    },
+    {
+      "id": "gov-waec-013",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2015,
+      "topic": "Legislature",
+      "prompt": "The National Assembly is",
+      "options": [
+        "unicameral",
+        "bicameral",
+        "appointed",
+        "judicial"
+      ],
+      "answer_index": 1,
+      "explanation": "It has two chambers."
+    },
+    {
+      "id": "gov-waec-014",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2016,
+      "topic": "Executive",
+      "prompt": "The President is commander-in-chief of the",
+      "options": [
+        "armed forces",
+        "Senate",
+        "civil service only",
+        "judiciary"
+      ],
+      "answer_index": 0,
+      "explanation": "He commands the armed forces."
+    },
+    {
+      "id": "gov-waec-015",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2017,
+      "topic": "Judiciary",
+      "prompt": "The highest court in Nigeria is the",
+      "options": [
+        "High Court",
+        "Magistrates' Court",
+        "Customary Court",
+        "Supreme Court"
+      ],
+      "answer_index": 3,
+      "explanation": "The Supreme Court is highest."
+    },
+    {
+      "id": "gov-waec-016",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2018,
+      "topic": "Human rights",
+      "prompt": "Which is a fundamental right?",
+      "options": [
+        "Tax exemption",
+        "Right to bribe",
+        "Fair hearing",
+        "Free mansion"
+      ],
+      "answer_index": 2,
+      "explanation": "Fair hearing is protected."
+    },
+    {
+      "id": "gov-waec-017",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2019,
+      "topic": "Pressure groups",
+      "prompt": "A pressure group seeks to",
+      "options": [
+        "command army",
+        "form government",
+        "influence policy",
+        "conduct elections"
+      ],
+      "answer_index": 2,
+      "explanation": "It influences policy without governing."
+    },
+    {
+      "id": "gov-waec-018",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2020,
+      "topic": "Ideologies",
+      "prompt": "Capitalism emphasises",
+      "options": [
+        "abolition of markets",
+        "private ownership",
+        "common ownership of all",
+        "one-party rule"
+      ],
+      "answer_index": 1,
+      "explanation": "Private ownership and markets are central."
+    },
+    {
+      "id": "gov-waec-019",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2021,
+      "topic": "Public opinion",
+      "prompt": "Public opinion is",
+      "options": [
+        "collective citizen views",
+        "a court judgement",
+        "a party constitution",
+        "a military order"
+      ],
+      "answer_index": 0,
+      "explanation": "It is citizens' collective view."
+    },
+    {
+      "id": "gov-waec-020",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2022,
+      "topic": "Checks and balances",
+      "prompt": "Judicial review allows courts to",
+      "options": [
+        "make budgets",
+        "command troops",
+        "register parties",
+        "declare actions unconstitutional"
+      ],
+      "answer_index": 3,
+      "explanation": "Courts review constitutionality."
+    },
+    {
+      "id": "gov-waec-021",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2023,
+      "topic": "Pre-colonial systems",
+      "prompt": "Many Igbo communities governed through",
+      "options": [
+        "emperors",
+        "colonial residents",
+        "parties",
+        "village assemblies"
+      ],
+      "answer_index": 3,
+      "explanation": "Authority was decentralised."
+    },
+    {
+      "id": "gov-waec-022",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2024,
+      "topic": "Colonial rule",
+      "prompt": "Indirect rule governed through",
+      "options": [
+        "unions",
+        "students",
+        "traditional authorities",
+        "elected presidents"
+      ],
+      "answer_index": 2,
+      "explanation": "It used traditional rulers under supervision."
+    },
+    {
+      "id": "gov-waec-023",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2025,
+      "topic": "Constitutions",
+      "prompt": "Nigeria became a republic in",
+      "options": [
+        "1960",
+        "1963",
+        "1979",
+        "1999"
+      ],
+      "answer_index": 1,
+      "explanation": "Republican constitution, 1963."
+    },
+    {
+      "id": "gov-waec-024",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2026,
+      "topic": "Nationalism",
+      "prompt": "Nigeria gained independence in",
+      "options": [
+        "1960",
+        "1963",
+        "1999",
+        "1954"
+      ],
+      "answer_index": 0,
+      "explanation": "Independence was in 1960."
+    },
+    {
+      "id": "gov-waec-025",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2015,
+      "topic": "Military rule",
+      "prompt": "Military governments rule mainly by",
+      "options": [
+        "decrees",
+        "referendums",
+        "acts",
+        "custom"
+      ],
+      "answer_index": 0,
+      "explanation": "They use decrees."
+    },
+    {
+      "id": "gov-waec-026",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2016,
+      "topic": "ECOWAS",
+      "prompt": "ECOWAS promotes",
+      "options": [
+        "global monarchy",
+        "colonial rule",
+        "one-party states",
+        "West African integration"
+      ],
+      "answer_index": 3,
+      "explanation": "It promotes regional integration."
+    },
+    {
+      "id": "gov-waec-027",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2017,
+      "topic": "African Union",
+      "prompt": "The AU replaced the",
+      "options": [
+        "Commonwealth",
+        "UN",
+        "OAU",
+        "ECOWAS"
+      ],
+      "answer_index": 2,
+      "explanation": "AU succeeded OAU."
+    },
+    {
+      "id": "gov-waec-028",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2018,
+      "topic": "Foreign policy",
+      "prompt": "Africa is described as the ___ of Nigeria's foreign policy",
+      "options": [
+        "market only",
+        "centrepiece",
+        "enemy",
+        "colony"
+      ],
+      "answer_index": 1,
+      "explanation": "Africa is the centrepiece."
+    },
+    {
+      "id": "gov-waec-029",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2019,
+      "topic": "Transition",
+      "prompt": "The Fourth Republic began in",
+      "options": [
+        "1993",
+        "1999",
+        "2015",
+        "1983"
+      ],
+      "answer_index": 1,
+      "explanation": "It began in 1999."
+    },
+    {
+      "id": "gov-waec-030",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2020,
+      "topic": "Elections",
+      "prompt": "The annulled election was held on",
+      "options": [
+        "12 June 1993",
+        "1 October 1960",
+        "29 May 1999",
+        "15 January 1966"
+      ],
+      "answer_index": 0,
+      "explanation": "12 June 1993."
+    }
+  ]
+}

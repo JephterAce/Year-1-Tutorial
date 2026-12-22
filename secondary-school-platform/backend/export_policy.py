@@ -8,7 +8,7 @@ from datetime import date
 import re
 
 ALLOWED_FORMATS = frozenset({"csv", "json"})
-ALLOWED_CLASSES = frozenset({"SS1", "SS2", "SS3"})
+ALLOWED_CLASSES = frozenset({"JSS1","JSS2","JSS3","SS1", "SS2", "SS3"})
 MAX_BULK_ROWS = 1_000
 MAX_DATE_RANGE_DAYS = 366
 
@@ -78,7 +78,7 @@ def validate_export_request(payload: dict) -> ExportRequest:
     classes = payload.get("class_levels", [])
     subjects = payload.get("subject_slugs", [])
     if not isinstance(classes, list) or any(c not in ALLOWED_CLASSES for c in classes):
-        raise ValueError("Class filters may contain only SS1, SS2 and SS3.")
+        raise ValueError("Class filters may contain only JSS1-JSS3 and SS1-SS3.")
     if not isinstance(subjects, list) or any(
         not isinstance(s, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", s)
         for s in subjects

@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Mathematics",
+  "subject_slug": "mathematics",
+  "questions": [
+    {
+      "id": "m-bece-001",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS1",
+      "topic": "Whole Numbers and Place Value",
+      "prompt": "300,000 + 4,000 + 20 equals ___.",
+      "options": [
+        "304,020",
+        "340,020",
+        "304,200",
+        "34,020"
+      ],
+      "answer_index": 0,
+      "explanation": "Add place values."
+    },
+    {
+      "id": "m-bece-002",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS1",
+      "topic": "Factors, Multiples, HCF and LCM",
+      "prompt": "Which is prime?",
+      "options": [
+        "21",
+        "29",
+        "33",
+        "39"
+      ],
+      "answer_index": 1,
+      "explanation": "29 has factors 1 and 29 only."
+    },
+    {
+      "id": "m-bece-003",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS1",
+      "topic": "Fractions",
+      "prompt": "3/5 x 10/9 equals ___.",
+      "options": [
+        "2/3",
+        "1/3",
+        "27/50",
+        "5/6"
+      ],
+      "answer_index": 0,
+      "explanation": "30/45 simplifies to 2/3."
+    },
+    {
+      "id": "m-bece-004",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS1",
+      "topic": "Decimals and Percentages",
+      "prompt": "Price falls N200 to N160. Percentage decrease?",
+      "options": [
+        "40%",
+        "25%",
+        "20%",
+        "16%"
+      ],
+      "answer_index": 2,
+      "explanation": "40/200x100=20%."
+    },
+    {
+      "id": "m-bece-005",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS1",
+      "topic": "Integers and Directed Numbers",
+      "prompt": "Temperature rises from -3 to 7 degrees. Rise is ___.",
+      "options": [
+        "4",
+        "10",
+        "-10",
+        "7"
+      ],
+      "answer_index": 1,
+      "explanation": "7-(-3)=10."
+    },
+    {
+      "id": "m-bece-006",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS1",
+      "topic": "Ratio and Proportion",
+      "prompt": "Ratio of 50cm to 2m simplified is ___.",
+      "options": [
+        "50:2",
+        "1:4",
+        "25:1",
+        "1:25"
+      ],
+      "answer_index": 1,
+      "explanation": "50cm:200cm=1:4."
+    },
+    {
+      "id": "m-bece-007",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS1",
+      "topic": "Algebraic Expressions",
+      "prompt": "Factorise 10x+15.",
+      "options": [
+        "5(2x+3)",
+        "10(x+5)",
+        "5(x+3)",
+        "2(5x+15)"
+      ],
+      "answer_index": 0,
+      "explanation": "Common factor 5."
+    },
+    {
+      "id": "m-bece-008",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS1",
+      "topic": "Simple Equations",
+      "prompt": "Solve 3(x+2)=21.",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer_index": 1,
+      "explanation": "x+2=7, x=5."
+    },
+    {
+      "id": "m-bece-009",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS1",
+      "topic": "Angles and Lines",
+      "prompt": "Co-interior angles sum to ___.",
+      "options": [
+        "90",
+        "180",
+        "360",
+        "270"
+      ],
+      "answer_index": 1,
+      "explanation": "C-shape angles are supplementary."
+    },
+    {
+      "id": "m-bece-010",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS1",
+      "topic": "Perimeter and Area",
+      "prompt": "Parallelogram base 8cm height 5cm area is ___.",
+      "options": [
+        "13",
+        "20",
+        "40",
+        "80"
+      ],
+      "answer_index": 2,
+      "explanation": "8x5=40 square cm."
+    },
+    {
+      "id": "m-bece-011",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS2",
+      "topic": "Indices and Standard Form",
+      "prompt": "Square root of 81 is ___.",
+      "options": [
+        "8",
+        "9",
+        "18",
+        "40.5"
+      ],
+      "answer_index": 1,
+      "explanation": "9x9=81."
+    },
+    {
+      "id": "m-bece-012",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS2",
+      "topic": "Algebraic Expansion and Factorisation",
+      "prompt": "Expand (x-3)(x+4).",
+      "options": [
+        "x^2+x-12",
+        "x^2-x-12",
+        "x^2+7x-12",
+        "x^2+x+12"
+      ],
+      "answer_index": 0,
+      "explanation": "-3+4=1, -3x4=-12."
+    },
+    {
+      "id": "m-bece-013",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS2",
+      "topic": "Linear Equations and Inequalities",
+      "prompt": "Solve 2(x+3)=14.",
+      "options": [
+        "x=4",
+        "x=5",
+        "x=7",
+        "x=2"
+      ],
+      "answer_index": 0,
+      "explanation": "x+3=7."
+    },
+    {
+      "id": "m-bece-014",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS2",
+      "topic": "Simultaneous Equations",
+      "prompt": "2x+y=11 and x+y=7. x equals ___.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Subtract equations: x=4."
+    },
+    {
+      "id": "m-bece-015",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS2",
+      "topic": "Pythagoras Theorem",
+      "prompt": "Which is a triple?",
+      "options": [
+        "2,3,4",
+        "6,8,10",
+        "5,6,7",
+        "4,5,6"
+      ],
+      "answer_index": 1,
+      "explanation": "36+64=100."
+    },
+    {
+      "id": "m-bece-016",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS2",
+      "topic": "Circles: Parts and Theorems",
+      "prompt": "Radius to tangent makes angle ___.",
+      "options": [
+        "45",
+        "90",
+        "180",
+        "30"
+      ],
+      "answer_index": 1,
+      "explanation": "They are perpendicular."
+    },
+    {
+      "id": "m-bece-017",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS2",
+      "topic": "Volume and Surface Area",
+      "prompt": "Surface area units are ___.",
+      "options": [
+        "cm",
+        "cm squared",
+        "cm cubed",
+        "litres"
+      ],
+      "answer_index": 1,
+      "explanation": "Area uses square units."
+    },
+    {
+      "id": "m-bece-018",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS2",
+      "topic": "Statistics: Mean, Median and Mode",
+      "prompt": "Range of 3,15,7,20 is ___.",
+      "options": [
+        "17",
+        "23",
+        "13",
+        "20"
+      ],
+      "answer_index": 0,
+      "explanation": "20-3=17."
+    },
+    {
+      "id": "m-bece-019",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS2",
+      "topic": "Probability Basics",
+      "prompt": "Impossible event probability is ___.",
+      "options": [
+        "1",
+        "0.5",
+        "0",
+        "-1"
+      ],
+      "answer_index": 2,
+      "explanation": "Zero means impossible."
+    },
+    {
+      "id": "m-bece-020",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS2",
+      "topic": "Coordinates and Graphs",
+      "prompt": "y-intercept of y=-x+5 is ___.",
+      "options": [
+        "-1",
+        "5",
+        "0",
+        "1"
+      ],
+      "answer_index": 1,
+      "explanation": "Constant term 5."
+    },
+    {
+      "id": "m-bece-021",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS3",
+      "topic": "Number Bases",
+      "prompt": "Digits allowed in base eight are ___.",
+      "options": [
+        "0-8",
+        "0-7",
+        "1-8",
+        "0-9"
+      ],
+      "answer_index": 1,
+      "explanation": "Digits less than base."
+    },
+    {
+      "id": "m-bece-022",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS3",
+      "topic": "Sets",
+      "prompt": "20 pupils, 12 like rice, 9 like beans, 4 both. Neither?",
+      "options": [
+        "1",
+        "3",
+        "5",
+        "7"
+      ],
+      "answer_index": 1,
+      "explanation": "Only rice8 only beans5 both4 total17 neither3."
+    },
+    {
+      "id": "m-bece-023",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS3",
+      "topic": "Variation",
+      "prompt": "Fare = 200+50d is ___ variation.",
+      "options": [
+        "Direct",
+        "Inverse",
+        "Partial",
+        "Joint"
+      ],
+      "answer_index": 2,
+      "explanation": "Fixed plus varying part."
+    },
+    {
+      "id": "m-bece-024",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS3",
+      "topic": "Quadratic Equations",
+      "prompt": "Solve x(x-5)=0.",
+      "options": [
+        "x=0 or5",
+        "x=5 only",
+        "x=0 only",
+        "x=-5"
+      ],
+      "answer_index": 0,
+      "explanation": "Each factor zero."
+    },
+    {
+      "id": "m-bece-025",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS3",
+      "topic": "Trigonometric Ratios",
+      "prompt": "Angle looking down from horizontal is ___.",
+      "options": [
+        "Elevation",
+        "Depression",
+        "Reflex",
+        "Bearing"
+      ],
+      "answer_index": 1,
+      "explanation": "Depression looks downward."
+    },
+    {
+      "id": "m-bece-026",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS3",
+      "topic": "Bearings and Scale Drawing",
+      "prompt": "Bearings are measured from ___.",
+      "options": [
+        "South anticlockwise",
+        "North clockwise",
+        "East clockwise",
+        "West anticlockwise"
+      ],
+      "answer_index": 1,
+      "explanation": "North clockwise always."
+    },
+    {
+      "id": "m-bece-027",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS3",
+      "topic": "Circle Theorems",
+      "prompt": "Angles in same segment are ___.",
+      "options": [
+        "Supplementary",
+        "Equal",
+        "Complementary",
+        "Reflex"
+      ],
+      "answer_index": 1,
+      "explanation": "Same segment theorem."
+    },
+    {
+      "id": "m-bece-028",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS3",
+      "topic": "Mensuration: Cylinders, Cones and Spheres",
+      "prompt": "Hemisphere volume r=3 pi=22/7 approx ___.",
+      "options": [
+        "56.6",
+        "113.1",
+        "28.3",
+        "84.8"
+      ],
+      "answer_index": 0,
+      "explanation": "Half of 4/3 pi27."
+    },
+    {
+      "id": "m-bece-029",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS3",
+      "topic": "Statistics: Frequency Tables and Charts",
+      "prompt": "Tally groups are usually in ___.",
+      "options": [
+        "Threes",
+        "Fives",
+        "Tens",
+        "Twos"
+      ],
+      "answer_index": 1,
+      "explanation": "Groups of five."
+    },
+    {
+      "id": "m-bece-030",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS3",
+      "topic": "Simple Interest and Financial Mathematics",
+      "prompt": "Interest on N10,000 at 10% for 2 years is ___.",
+      "options": [
+        "N1,000",
+        "N2,000",
+        "N12,000",
+        "N200"
+      ],
+      "answer_index": 1,
+      "explanation": "10000x10x2/100."
+    }
+  ]
+}

@@ -109,14 +109,14 @@ class AudioCatalogTests(unittest.TestCase):
 
     def test_seed_covers_218_topics_both_styles_all_pending(self):
         slots = build_seed_metadata()
-        self.assertEqual(len(slots), 436)
+        self.assertEqual(len(slots), 2380)
         self.assertEqual(len({(s["subject_slug"], s["class_level"],
-                               s["topic_title"]) for s in slots}), 218)
+                               s["topic_title"]) for s in slots}), 1190)
         self.assertTrue(all(s["status"] == "pending" for s in slots))
         self.assertEqual({s["audio_style"] for s in slots}, {"normal", "podcast"})
         seed_file = json.loads((Path(__file__).parent / "audio_lesson_seed.json")
                                .read_text())
-        self.assertEqual(seed_file["total_slots"], 436)
+        self.assertEqual(seed_file["total_slots"], 2380)
 
     def test_migration_031_seeds_slots_and_style_columns(self):
         sql = (Path(__file__).parent / "migrations"
@@ -206,8 +206,8 @@ class AudioScriptTests(unittest.TestCase):
         from audio_scripts import load_scripts, MANIFEST_PATH
         scripts = load_scripts()
         manifest = json.loads(MANIFEST_PATH.read_text())["items"]
-        self.assertEqual(len(scripts), 436)
-        self.assertEqual(len(manifest), 436)
+        self.assertEqual(len(scripts), 2380)
+        self.assertEqual(len(manifest), 2380)
         by_key = {(m["subject_slug"], m["class_level"], m["topic_title"],
                    m["audio_style"]): m for m in manifest}
         for record in scripts:
@@ -234,8 +234,8 @@ class AudioScriptTests(unittest.TestCase):
         text = audio_scripts.SCRIPTS_PATH.read_text(encoding="ascii")
         payload = json.loads(gzip_module.decompress(
             base64.b64decode(text)).decode("utf-8"))
-        self.assertEqual(payload["total_scripts"], 436)
-        self.assertEqual(len(payload["scripts"]), 436)
+        self.assertEqual(payload["total_scripts"], 2380)
+        self.assertEqual(len(payload["scripts"]), 2380)
         self.assertFalse(audio_scripts.SCRIPTS_GZ_PATH.exists())
 
     def test_load_scripts_falls_back_to_legacy_gz(self):

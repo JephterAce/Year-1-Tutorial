@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "Food and Nutrition",
+ "subject_slug": "food-and-nutrition",
+ "questions": [
+  {
+   "id": "fdn-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Nutrients",
+   "prompt": "Which nutrient is the main energy source?",
+   "options": [
+    "Protein",
+    "Carbohydrate",
+    "Vitamin C",
+    "Iron"
+   ],
+   "answer_index": 1,
+   "explanation": "Carbohydrates supply most dietary energy."
+  },
+  {
+   "id": "fdn-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Proteins",
+   "prompt": "Kwashiorkor is caused mainly by deficiency of",
+   "options": [
+    "fat",
+    "water",
+    "fibre",
+    "protein"
+   ],
+   "answer_index": 3,
+   "explanation": "Protein deficiency causes kwashiorkor."
+  },
+  {
+   "id": "fdn-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Vitamins",
+   "prompt": "Night blindness is associated with deficiency of vitamin",
+   "options": [
+    "D",
+    "K",
+    "A",
+    "C"
+   ],
+   "answer_index": 2,
+   "explanation": "Vitamin A supports vision in dim light."
+  },
+  {
+   "id": "fdn-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Minerals",
+   "prompt": "Iron is needed to form",
+   "options": [
+    "starch",
+    "haemoglobin",
+    "bone only",
+    "fat"
+   ],
+   "answer_index": 1,
+   "explanation": "Iron is central to haemoglobin."
+  },
+  {
+   "id": "fdn-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Balanced diet",
+   "prompt": "A balanced diet contains",
+   "options": [
+    "only energy foods",
+    "all nutrients in right proportions",
+    "no fat",
+    "only imported foods"
+   ],
+   "answer_index": 1,
+   "explanation": "Balance means correct proportions."
+  },
+  {
+   "id": "fdn-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Hygiene",
+   "prompt": "Cross-contamination occurs when",
+   "options": [
+    "food is hot",
+    "hands are washed",
+    "food is covered",
+    "raw meat germs reach cooked food"
+   ],
+   "answer_index": 3,
+   "explanation": "Germs transfer from raw to ready food."
+  },
+  {
+   "id": "fdn-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Cereals",
+   "prompt": "Parboiled rice retains more",
+   "options": [
+    "salt",
+    "fat",
+    "B vitamins",
+    "sugar"
+   ],
+   "answer_index": 2,
+   "explanation": "Parboiling drives nutrients into grain."
+  },
+  {
+   "id": "fdn-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Legumes",
+   "prompt": "Rice and beans together improve",
+   "options": [
+    "water content",
+    "protein quality",
+    "colour only",
+    "salt content"
+   ],
+   "answer_index": 1,
+   "explanation": "Amino acids complement each other."
+  },
+  {
+   "id": "fdn-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Animal foods",
+   "prompt": "Fresh fish has",
+   "options": [
+    "sunken eyes",
+    "red gills",
+    "sour smell",
+    "soft flesh"
+   ],
+   "answer_index": 1,
+   "explanation": "Red gills indicate freshness."
+  },
+  {
+   "id": "fdn-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Cooking",
+   "prompt": "Steaming vegetables briefly helps retain",
+   "options": [
+    "salt",
+    "fat",
+    "sugar",
+    "vitamins"
+   ],
+   "answer_index": 3,
+   "explanation": "Less leaching and heat damage."
+  },
+  {
+   "id": "fdn-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Preservation",
+   "prompt": "Smoking fish preserves by",
+   "options": [
+    "freezing",
+    "salting only",
+    "adding water",
+    "drying and smoke compounds"
+   ],
+   "answer_index": 3,
+   "explanation": "Heat, drying and smoke inhibit germs."
+  },
+  {
+   "id": "fdn-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Spoilage",
+   "prompt": "Swollen canned food should be",
+   "options": [
+    "sold cheaply",
+    "eaten quickly",
+    "discarded",
+    "boiled and eaten"
+   ],
+   "answer_index": 2,
+   "explanation": "Swelling may indicate dangerous bacteria."
+  },
+  {
+   "id": "fdn-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Special diets",
+   "prompt": "Pregnant women especially need",
+   "options": [
+    "iron and folate",
+    "alcohol",
+    "excess salt",
+    "no protein"
+   ],
+   "answer_index": 0,
+   "explanation": "Iron/folate prevent anaemia and birth defects."
+  },
+  {
+   "id": "fdn-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Equipment",
+   "prompt": "Work triangle links sink, cooker and",
+   "options": [
+    "bed",
+    "gate",
+    "toilet",
+    "fridge/storage"
+   ],
+   "answer_index": 3,
+   "explanation": "These are kitchen work centres."
+  },
+  {
+   "id": "fdn-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Diseases",
+   "prompt": "Excess salt is linked with",
+   "options": [
+    "scurvy",
+    "rickets",
+    "hypertension",
+    "goitre"
+   ],
+   "answer_index": 2,
+   "explanation": "Salt raises blood pressure."
+  },
+  {
+   "id": "fdn-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Additives",
+   "prompt": "Food labels help consumers check",
+   "options": [
+    "recipes of rivals",
+    "allergens and expiry",
+    "weather",
+    "price of land"
+   ],
+   "answer_index": 1,
+   "explanation": "Labels declare allergens and dates."
+  },
+  {
+   "id": "fdn-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Catering",
+   "prompt": "Buffet service means guests",
+   "options": [
+    "serve themselves",
+    "cook food",
+    "wash plates",
+    "pay no money"
+   ],
+   "answer_index": 0,
+   "explanation": "Buffet is self-service."
+  },
+  {
+   "id": "fdn-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Costing",
+   "prompt": "Selling price should cover cost plus",
+   "options": [
+    "loss",
+    "waste only",
+    "tax only",
+    "profit"
+   ],
+   "answer_index": 3,
+   "explanation": "Price = total cost + profit."
+  },
+  {
+   "id": "fdn-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Hygiene laws",
+   "prompt": "Food handlers must report",
+   "options": [
+    "hobbies",
+    "age",
+    "illness",
+    "salary"
+   ],
+   "answer_index": 2,
+   "explanation": "Illness can contaminate food."
+  },
+  {
+   "id": "fdn-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Community",
+   "prompt": "Enriched pap improves complementary feeding by adding",
+   "options": [
+    "colour",
+    "protein and energy",
+    "water only",
+    "salt"
+   ],
+   "answer_index": 1,
+   "explanation": "Groundnut/egg/milk enrich pap."
+  },
+  {
+   "id": "fdn-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Processing",
+   "prompt": "Value addition means",
+   "options": [
+    "processing to increase worth",
+    "wasting produce",
+    "lowering quality",
+    "hiding labels"
+   ],
+   "answer_index": 0,
+   "explanation": "Processing raises value and shelf life."
+  },
+  {
+   "id": "fdn-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Fats",
+   "prompt": "Fat helps absorption of vitamin",
+   "options": [
+    "C",
+    "B1",
+    "B12",
+    "A"
+   ],
+   "answer_index": 3,
+   "explanation": "Vitamin A is fat-soluble."
+  },
+  {
+   "id": "fdn-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Water",
+   "prompt": "Oral rehydration solution treats",
+   "options": [
+    "obesity",
+    "anaemia",
+    "dehydration from diarrhoea",
+    "goitre"
+   ],
+   "answer_index": 2,
+   "explanation": "It replaces water and salts."
+  },
+  {
+   "id": "fdn-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Fruits",
+   "prompt": "Whole fruit is preferable to juice because it retains",
+   "options": [
+    "protein",
+    "fibre",
+    "salt",
+    "fat"
+   ],
+   "answer_index": 1,
+   "explanation": "Fibre remains in whole fruit."
+  },
+  {
+   "id": "fdn-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Milk",
+   "prompt": "Pasteurisation kills",
+   "options": [
+    "harmful germs",
+    "calcium",
+    "protein",
+    "lactose"
+   ],
+   "answer_index": 0,
+   "explanation": "Heat destroys pathogens."
+  },
+  {
+   "id": "fdn-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Menu",
+   "prompt": "À la carte items are",
+   "options": [
+    "free",
+    "set only",
+    "uncooked",
+    "separately priced"
+   ],
+   "answer_index": 3,
+   "explanation": "Each dish has its own price."
+  },
+  {
+   "id": "fdn-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Portion control",
+   "prompt": "Standard recipes ensure",
+   "options": [
+    "unknown cost",
+    "poor quality",
+    "consistent portions",
+    "more waste"
+   ],
+   "answer_index": 2,
+   "explanation": "Consistency controls cost/quality."
+  },
+  {
+   "id": "fdn-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Safety",
+   "prompt": "Pot handles should be turned",
+   "options": [
+    "toward children",
+    "outward",
+    "inward",
+    "upward"
+   ],
+   "answer_index": 2,
+   "explanation": "Inward handles prevent knocks and spills."
+  },
+  {
+   "id": "fdn-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Deficiency",
+   "prompt": "Goitre results from lack of",
+   "options": [
+    "iodine",
+    "iron",
+    "calcium",
+    "vitamin C"
+   ],
+   "answer_index": 0,
+   "explanation": "Iodine supports thyroid function."
+  },
+  {
+   "id": "fdn-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Practical",
+   "prompt": "Mise en place is done",
+   "options": [
+    "after serving",
+    "during eating",
+    "next day",
+    "before cooking"
+   ],
+   "answer_index": 3,
+   "explanation": "Preparation precedes cooking."
+  }
+ ]
+}

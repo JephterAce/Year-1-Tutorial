@@ -20,17 +20,17 @@ class TestCentreTests(unittest.TestCase):
 
     def test_catalogue_years_and_label(self):
         data = self.client.get("/api/v1/test-centre").get_json()
-        self.assertIn("not JAMB/WAEC past questions", data["label"])
+        self.assertIn("not JAMB/WAEC/BECE past questions", data["label"])
         self.assertEqual(data["exams"]["JAMB"]["years"][0], 1978)
         self.assertEqual(data["exams"]["JAMB"]["years"][-1], 2026)
         self.assertEqual(data["exams"]["WAEC"]["years"][0], 1952)
-        self.assertEqual(len(data["exams"]["JAMB"]["subjects"]), 6)
+        self.assertEqual(len(data["exams"]["JAMB"]["subjects"]), 27)
         self.assertTrue(any("third time" in r for r in data["rules"]))
 
     def test_modules_218(self):
         data = self.client.get("/api/v1/modules").get_json()
-        self.assertEqual(data["total_topics"], 218)
-        self.assertEqual(len(data["groups"]), 18)
+        self.assertEqual(data["total_topics"], 1190)
+        self.assertEqual(len(data["groups"]), 132)
 
     def test_exam_flow_auto_marked_and_violations(self):
         # rules agreement required
@@ -84,9 +84,10 @@ class TestCentreTests(unittest.TestCase):
     def test_question_counts_seeded(self):
         from test_centre import exam_questions, module_questions
         qs = exam_questions()
-        self.assertEqual(len(qs), 360)
-        for exam in ("JAMB", "WAEC"):
-            self.assertEqual(sum(1 for q in qs if q["exam"] == exam), 180)
+        self.assertEqual(len(qs), 1500)
+        self.assertEqual(sum(1 for q in qs if q["exam"]=="JAMB"),180)
+        self.assertEqual(sum(1 for q in qs if q["exam"]=="WAEC"),810)
+        self.assertEqual(sum(1 for q in qs if q["exam"]=="BECE"),510)
         self.assertGreaterEqual(len(module_questions()), 600)
 
     def test_registration_no_age_gate_by_default(self):

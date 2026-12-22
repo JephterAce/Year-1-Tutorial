@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in BECE style - not past questions",
+ "subject": "French JSS",
+ "subject_slug": "jss-french",
+ "questions": [
+  {
+   "id": "fr-bece-001",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Greetings",
+   "prompt": "'Bonsoir' means",
+   "options": [
+    "good morning",
+    "good evening",
+    "goodbye",
+    "thank you"
+   ],
+   "answer_index": 1,
+   "explanation": "Bonsoir is evening greeting."
+  },
+  {
+   "id": "fr-bece-002",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Numbers",
+   "prompt": "'Soixante' means",
+   "options": [
+    "sixteen",
+    "seventy",
+    "sixty",
+    "six"
+   ],
+   "answer_index": 2,
+   "explanation": "Soixante is sixty."
+  },
+  {
+   "id": "fr-bece-003",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "'Le frère' means",
+   "options": [
+    "father",
+    "uncle",
+    "cousin",
+    "brother"
+   ],
+   "answer_index": 3,
+   "explanation": "Frère is brother."
+  },
+  {
+   "id": "fr-bece-004",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "School",
+   "prompt": "'Un livre' is",
+   "options": [
+    "a book",
+    "a pen",
+    "a ruler",
+    "a bag"
+   ],
+   "answer_index": 0,
+   "explanation": "Livre means book."
+  },
+  {
+   "id": "fr-bece-005",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "'Vert' means",
+   "options": [
+    "red",
+    "green",
+    "yellow",
+    "black"
+   ],
+   "answer_index": 1,
+   "explanation": "Vert is green."
+  },
+  {
+   "id": "fr-bece-006",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Days",
+   "prompt": "'Vendredi' is",
+   "options": [
+    "Monday",
+    "Sunday",
+    "Friday",
+    "Wednesday"
+   ],
+   "answer_index": 2,
+   "explanation": "Vendredi is Friday."
+  },
+  {
+   "id": "fr-bece-007",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Food",
+   "prompt": "'Le pain' means",
+   "options": [
+    "rice",
+    "fish",
+    "meat",
+    "bread"
+   ],
+   "answer_index": 3,
+   "explanation": "Pain is bread."
+  },
+  {
+   "id": "fr-bece-008",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Verbs",
+   "prompt": "Nous ___ (aimer) le français.",
+   "options": [
+    "aimons",
+    "aime",
+    "aimez",
+    "aiment"
+   ],
+   "answer_index": 0,
+   "explanation": "Nous aimons."
+  },
+  {
+   "id": "fr-bece-009",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Être/Avoir",
+   "prompt": "Tu ___ treize ans.",
+   "options": [
+    "es",
+    "as",
+    "est",
+    "ai"
+   ],
+   "answer_index": 1,
+   "explanation": "Age uses avoir: tu as."
+  },
+  {
+   "id": "fr-bece-010",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Home",
+   "prompt": "'La chambre' means",
+   "options": [
+    "kitchen",
+    "garden",
+    "bedroom",
+    "door"
+   ],
+   "answer_index": 2,
+   "explanation": "Chambre is bedroom."
+  },
+  {
+   "id": "fr-bece-011",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Routine",
+   "prompt": "'Je me lève' means",
+   "options": [
+    "I go to bed",
+    "I wash",
+    "I eat",
+    "I get up"
+   ],
+   "answer_index": 3,
+   "explanation": "Se lever is get up."
+  },
+  {
+   "id": "fr-bece-012",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Weather",
+   "prompt": "'Il pleut' means",
+   "options": [
+    "it is raining",
+    "it is hot",
+    "it is cold",
+    "it is sunny"
+   ],
+   "answer_index": 0,
+   "explanation": "Pleuvoir is to rain."
+  },
+  {
+   "id": "fr-bece-013",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Market",
+   "prompt": "'Cher' means",
+   "options": [
+    "cheap",
+    "expensive",
+    "big",
+    "new"
+   ],
+   "answer_index": 1,
+   "explanation": "Cher is expensive."
+  },
+  {
+   "id": "fr-bece-014",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Directions",
+   "prompt": "'À droite' means",
+   "options": [
+    "to the left",
+    "straight",
+    "to the right",
+    "behind"
+   ],
+   "answer_index": 2,
+   "explanation": "Droite is right."
+  },
+  {
+   "id": "fr-bece-015",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Past tense",
+   "prompt": "Hier, nous ___ regardé un film.",
+   "options": [
+    "sommes",
+    "êtes",
+    "ont",
+    "avons"
+   ],
+   "answer_index": 3,
+   "explanation": "Nous avons regardé."
+  },
+  {
+   "id": "fr-bece-016",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Future",
+   "prompt": "Demain, je ___ étudier.",
+   "options": [
+    "vais",
+    "suis",
+    "ai",
+    "est"
+   ],
+   "answer_index": 0,
+   "explanation": "Je vais plus infinitive."
+  },
+  {
+   "id": "fr-bece-017",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Health",
+   "prompt": "'J'ai mal aux dents' means pain in the",
+   "options": [
+    "legs",
+    "teeth",
+    "arms",
+    "eyes"
+   ],
+   "answer_index": 1,
+   "explanation": "Dents are teeth."
+  },
+  {
+   "id": "fr-bece-018",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Professions",
+   "prompt": "'Un agriculteur' is a",
+   "options": [
+    "doctor",
+    "teacher",
+    "farmer",
+    "driver"
+   ],
+   "answer_index": 2,
+   "explanation": "Agriculteur farms."
+  },
+  {
+   "id": "fr-bece-019",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Transport",
+   "prompt": "'L'avion' means",
+   "options": [
+    "train",
+    "boat",
+    "bicycle",
+    "plane"
+   ],
+   "answer_index": 3,
+   "explanation": "Avion is aeroplane."
+  },
+  {
+   "id": "fr-bece-020",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Environment",
+   "prompt": "'Planter des arbres' means",
+   "options": [
+    "plant trees",
+    "cut trees",
+    "burn waste",
+    "fetch water"
+   ],
+   "answer_index": 0,
+   "explanation": "Planter is plant."
+  },
+  {
+   "id": "fr-bece-021",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Comparisons",
+   "prompt": "'Moins cher que' means",
+   "options": [
+    "more expensive than",
+    "less expensive than",
+    "as expensive as",
+    "very expensive"
+   ],
+   "answer_index": 1,
+   "explanation": "Moins...que is less than."
+  },
+  {
+   "id": "fr-bece-022",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Questions",
+   "prompt": "'Où' asks",
+   "options": [
+    "when",
+    "why",
+    "where",
+    "who"
+   ],
+   "answer_index": 2,
+   "explanation": "Où asks place."
+  },
+  {
+   "id": "fr-bece-023",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Negation",
+   "prompt": "Je ne parle ___ français. (not)",
+   "options": [
+    "jamais pas",
+    "rien",
+    "plus pas",
+    "pas"
+   ],
+   "answer_index": 3,
+   "explanation": "Ne...pas forms negation."
+  },
+  {
+   "id": "fr-bece-024",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Letters",
+   "prompt": "'À bientôt' means",
+   "options": [
+    "see you soon",
+    "dear friend",
+    "thank you",
+    "good night"
+   ],
+   "answer_index": 0,
+   "explanation": "À bientôt is see you soon."
+  },
+  {
+   "id": "fr-bece-025",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Alphabet",
+   "prompt": "The French letter 'é' is heard in",
+   "options": [
+    "mère",
+    "café",
+    "vous",
+    "vin"
+   ],
+   "answer_index": 1,
+   "explanation": "Café ends with é sound."
+  },
+  {
+   "id": "fr-bece-026",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Numbers",
+   "prompt": "'Quatre-vingt-dix' means",
+   "options": [
+    "eighty",
+    "seventy",
+    "ninety",
+    "sixty"
+   ],
+   "answer_index": 2,
+   "explanation": "Four twenties plus ten."
+  },
+  {
+   "id": "fr-bece-027",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "'Ma tante' means",
+   "options": [
+    "my mother",
+    "my sister",
+    "my grandmother",
+    "my aunt"
+   ],
+   "answer_index": 3,
+   "explanation": "Tante is aunt."
+  },
+  {
+   "id": "fr-bece-028",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "School",
+   "prompt": "'Écoutez' means",
+   "options": [
+    "listen",
+    "write",
+    "open",
+    "sit"
+   ],
+   "answer_index": 0,
+   "explanation": "Écouter is listen."
+  },
+  {
+   "id": "fr-bece-029",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Food",
+   "prompt": "'Je voudrais de l'eau' is a request for",
+   "options": [
+    "bread",
+    "water",
+    "rice",
+    "milk"
+   ],
+   "answer_index": 1,
+   "explanation": "Eau is water."
+  },
+  {
+   "id": "fr-bece-030",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Routine",
+   "prompt": "'Les devoirs' means",
+   "options": [
+    "lessons only",
+    "exams",
+    "homework",
+    "holidays"
+   ],
+   "answer_index": 2,
+   "explanation": "Devoirs is homework."
+  }
+ ]
+}

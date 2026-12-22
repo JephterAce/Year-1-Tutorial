@@ -101,7 +101,7 @@ def _remember_identity(student_id, display_name=None, class_level=None):
         row = _mem["names"].setdefault(str(student_id), {})
         if display_name:
             row["display_name"] = display_name
-        if class_level in ("SS1", "SS2", "SS3"):
+        if class_level in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
             row["class_level"] = class_level
 
 

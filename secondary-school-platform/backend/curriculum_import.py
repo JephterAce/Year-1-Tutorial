@@ -9,7 +9,7 @@ from urllib.parse import urlparse
 TARGET_VERSION = "nerdc_ssec_2025"
 DRAFT_VERSION = "ai_drafted_unofficial_draft"
 AI_DRAFTED_LABEL = "AI-drafted, unofficial, not NERDC-authorised"
-CLASSES = {"SS1", "SS2", "SS3"}
+CLASSES = {"JSS1","JSS2","JSS3","SS1", "SS2", "SS3"}
 SUBJECTS = {
     "english-language", "general-mathematics", "further-mathematics",
     "biology", "chemistry", "physics",
@@ -52,7 +52,7 @@ def validate_curriculum_row(row, *, for_publication=False):
             errors.append(f"{field} is required")
 
     if row.get("class_level") and row["class_level"] not in CLASSES:
-        errors.append("class_level must be SS1, SS2 or SS3")
+        errors.append("class_level must be JSS1-JSS3 or SS1-SS3")
     if row.get("subject_slug") and row["subject_slug"] not in SUBJECTS:
         errors.append("subject_slug is outside the approved six-subject product scope")
     if row.get("source_kind") == "ai_drafted_unofficial":

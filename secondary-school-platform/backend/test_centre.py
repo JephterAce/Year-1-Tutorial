@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-EXAM_YEARS = {"JAMB": list(range(1978, 2027)), "WAEC": list(range(1952, 2027))}
+EXAM_YEARS = {"JAMB": list(range(1978, 2027)), "WAEC": list(range(1952, 2027)), "BECE": list(range(1990, 2027))}
 SUBJECTS = [
     ("english-language", "English Language"),
     ("general-mathematics", "General Mathematics"),
@@ -33,6 +33,19 @@ SUBJECTS = [
     ("chemistry", "Chemistry"),
     ("physics", "Physics"),
 ]
+SS_EXTRA_SUBJECTS = [('literature-in-english', 'Literature in English'), ('government', 'Government'), ('christian-religious-studies', 'Christian Religious Studies'), ('islamic-religious-studies', 'Islamic Religious Studies'), ('history', 'History'), ('geography', 'Geography'), ('economics', 'Economics'), ('commerce', 'Commerce'), ('financial-accounting', 'Financial Accounting'), ('marketing', 'Marketing'), ('ss-civic-education', 'Civic Education'), ('computer-studies', 'Computer Studies'), ('data-processing', 'Data Processing'), ('ss-agricultural-science', 'Agricultural Science'), ('food-and-nutrition', 'Food and Nutrition'), ('technical-drawing', 'Technical Drawing'), ('visual-art', 'Visual Art'), ('music', 'Music'), ('ss-french', 'French'), ('yoruba-language', 'Yoruba Language'), ('ss-physical-health-education', 'Physical and Health Education')]
+SUBJECTS = SUBJECTS + SS_EXTRA_SUBJECTS
+JSS_SUBJECTS = [
+    ("english-studies", "English Studies"), ("mathematics", "Mathematics"),
+    ("basic-science", "Basic Science"), ("basic-technology", "Basic Technology"),
+    ("social-studies", "Social Studies"), ("civic-education", "Civic Education"),
+    ("computer-studies-ict", "Computer Studies/ICT"),
+    ("agricultural-science", "Agricultural Science"),
+    ("home-economics", "Home Economics"), ("business-studies", "Business Studies"),
+] + [('jss-christian-religious-studies', 'Christian Religious Studies'), ('jss-islamic-religious-studies', 'Islamic Religious Studies'), ('jss-french', 'French'), ('jss-yoruba-language', 'Yoruba Language'), ('cultural-creative-arts', 'Cultural and Creative Arts'), ('jss-physical-health-education', 'Physical and Health Education'), ('security-education', 'Security Education')]
+ALL_SUBJECTS = SUBJECTS + JSS_SUBJECTS
+EXAM_SUBJECTS = {"JAMB": SUBJECTS, "WAEC": SUBJECTS, "BECE": JSS_SUBJECTS}
+CLASSES = ("JSS1","JSS2","JSS3","SS1","SS2","SS3")
 RULES = [
     "Stay on this test screen until you submit. If you leave the screen "
     "(switch app/tab, minimise, or exit full screen) you will get a warning "
@@ -48,7 +61,7 @@ RULES = [
     "When time finishes your answers are marked automatically and your score "
     "is displayed.",
 ]
-LABEL = "Original practice questions in exam style — not JAMB/WAEC past questions."
+LABEL = "Original practice questions in exam style — not JAMB/WAEC/BECE past questions."
 
 
 class TestCentreError(Exception):
@@ -157,7 +170,7 @@ def catalogue():
                      q.get("year_style") for q in qs
                      if q.get("exam") == exam and q.get("subject_slug") == slug
                      and q.get("year_style")})}
-                for slug, name in SUBJECTS],
+                for slug, name in EXAM_SUBJECTS.get(exam, SUBJECTS)],
         }
     mq = module_questions()
     return {"label": LABEL, "exams": exams,
@@ -165,8 +178,8 @@ def catalogue():
                 {"subject_slug": slug, "subject": name,
                  "classes": {c: sum(1 for q in mq if q["subject_slug"] == slug
                                      and q["class_level"] == c)
-                             for c in ("SS1", "SS2", "SS3")}}
-                for slug, name in SUBJECTS],
+                             for c in CLASSES}}
+                for slug, name in ALL_SUBJECTS],
             "rules": RULES,
             "timing": "40 minutes for 60 questions, pro-rated by question count."}
 
@@ -258,8 +271,8 @@ def start_attempt(student_id, kind, exam=None, subject_slug=None,
     if kind not in ("exam", "module"):
         raise TestCentreError("Unknown test type.")
     if kind == "exam" and exam not in EXAM_YEARS:
-        raise TestCentreError("Choose JAMB TEST or WAEC TEST.")
-    if subject_slug not in dict(SUBJECTS):
+        raise TestCentreError("Choose JAMB, WAEC or BECE TEST.")
+    if subject_slug not in dict(ALL_SUBJECTS):
         raise TestCentreError("Choose a subject.")
     try:
         count = int(question_count)

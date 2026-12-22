@@ -13,8 +13,7 @@ from pathlib import Path
 LABEL = "AI-drafted, unofficial, not NERDC-authorised"
 DATA_DIR = Path(__file__).resolve().parent / "ai_drafted_lessons"
 _LOCK_KEY = "think-tank-staging-lesson-loader"
-SUBJECT_SLUGS = ["english-language", "general-mathematics",
-                 "further-mathematics", "biology", "chemistry", "physics"]
+SUBJECT_SLUGS = sorted(p.stem for p in DATA_DIR.glob("*.json"))
 
 
 def load_lesson_files():

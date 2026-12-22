@@ -13,8 +13,8 @@ BASE = "https://example.test"
 class TopicPageTests(unittest.TestCase):
     def test_218_unique_topics(self):
         label, topics = scaling_public.load_topics()
-        self.assertEqual(len(topics), 218)
-        self.assertEqual(len({t["path"] for t in topics}), 218)
+        self.assertEqual(len(topics), 1190)
+        self.assertEqual(len({t["path"] for t in topics}), 1190)
         self.assertIn("AI-drafted, unofficial, not NERDC-authorised", label)
 
     def test_topic_page_teaser_label_cta_and_share(self):
@@ -37,7 +37,7 @@ class TopicPageTests(unittest.TestCase):
 
     def test_sitemap_and_robots(self):
         sitemap = scaling_public.render_sitemap(BASE)
-        self.assertEqual(sitemap.count("<url>"), 218 + 4)
+        self.assertEqual(sitemap.count("<url>"), 1190 + 4)
         self.assertIn(BASE + "/topics/ss1/", sitemap)
         robots = scaling_public.render_robots(BASE)
         self.assertIn("Disallow: /admin", robots)
@@ -138,7 +138,7 @@ class ScalingRouteTests(unittest.TestCase):
         self.assertIn(b"Sitemap:", robots.data)
         sitemap = self.client.get("/sitemap.xml")
         self.assertEqual(sitemap.status_code, 200)
-        self.assertEqual(sitemap.data.count(b"<url>"), 222)
+        self.assertEqual(sitemap.data.count(b"<url>"), 1194)
         index = self.client.get("/topics")
         self.assertEqual(index.status_code, 200)
         _, topics = scaling_public.load_topics()

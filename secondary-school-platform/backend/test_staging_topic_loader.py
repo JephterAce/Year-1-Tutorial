@@ -8,8 +8,8 @@ from staging_topic_loader import (LABEL, expected_counts, load_groups,
                                   load_ai_drafted_topics)
 
 ROOT = Path(__file__).resolve().parent
-SUBJECTS = ["english-language", "general-mathematics", "further-mathematics",
-            "biology", "chemistry", "physics"]
+import test_centre
+SUBJECTS = [s for s,_ in test_centre.ALL_SUBJECTS]
 
 
 class FakeConn:
@@ -64,22 +64,22 @@ class FakeConn:
 class StagingTopicLoaderTests(unittest.TestCase):
     def test_data_covers_18_groups(self):
         counts = expected_counts()
-        self.assertEqual(counts["groups"], 18)
+        self.assertEqual(counts["groups"], 132)
         self.assertGreater(counts["topics"], 200)
         combos = {(g["subject_slug"], g["class_level"]) for g in load_groups()}
-        self.assertEqual(len(combos), 18)
+        self.assertEqual(len(combos), 132)
 
     def test_load_all_then_idempotent(self):
         conn = FakeConn()
         first = load_ai_drafted_topics(conn, "admin-1")
         expected = expected_counts()["topics"]
-        self.assertEqual(first["sources_created"], 18)
+        self.assertEqual(first["sources_created"], 132)
         self.assertEqual(first["topics_created"], expected)
         self.assertEqual(first["topics_skipped"], 0)
         self.assertEqual(first["label"], LABEL)
         second = load_ai_drafted_topics(conn, "admin-1")
         self.assertEqual(second["sources_created"], 0)
-        self.assertEqual(second["sources_existing"], 18)
+        self.assertEqual(second["sources_existing"], 132)
         self.assertEqual(second["topics_created"], 0)
         self.assertEqual(second["topics_skipped"], expected)
         self.assertTrue(any("audit_events" in s for s, _ in conn.executed))

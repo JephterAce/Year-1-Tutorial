@@ -111,8 +111,8 @@ def register_student(email, username, display_name, class_level, password,
     display_name = " ".join(str(display_name or "").split())
     if not 2 <= len(display_name) <= 80:
         raise ValueError("Display name must be between 2 and 80 characters.")
-    if class_level not in ("SS1", "SS2", "SS3"):
-        raise ValueError("Choose SS1, SS2 or SS3.")
+    if class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
+        raise ValueError("Choose JSS1-JSS3 or SS1-SS3.")
     password_hash = hash_password(password)
 
     age_band = None

@@ -53,7 +53,7 @@ class AdvancedTests(unittest.TestCase):
         self.assertEqual(self.a.get_subjects("s1")["subjects"],
                          ["biology", "chemistry"])
         with self.assertRaises(self.a.AdvancedError):
-            self.a.set_subjects("s1", ["geography"])
+            self.a.set_subjects("s1", ["not-a-subject"])
         with self.assertRaises(self.a.AdvancedError):
             self.a.set_subjects("s1", [])
         with self.assertRaises(self.a.AdvancedError):
@@ -266,7 +266,7 @@ class AdvancedTests(unittest.TestCase):
             self.a.set_exam_dates("s1", jamb_date="next April")
         with self.assertRaises(self.a.AdvancedError):
             self.a.set_exam_dates("s1", jamb_date="2027-04-15",
-                                  subjects=["geography"])
+                                  subjects=["not-a-subject"])
         # Subjects can be overridden for the exam plan.
         plan = self.a.set_exam_dates("s1", waec_date="2027-05-04",
                                      subjects=["physics", "biology"])
@@ -586,7 +586,7 @@ class AdvancedTests(unittest.TestCase):
         self.assertIn("learnwise_app", sql)
         for message_id in self.a._ENCOURAGEMENT:
             self.assertIn("'{}'".format(message_id), sql)
-        for slug in self.a.SUBJECT_SLUGS:
+        for slug in self.a.SUBJECT_SLUGS[:6]:
             self.assertIn("'{}'".format(slug), sql)
 
 

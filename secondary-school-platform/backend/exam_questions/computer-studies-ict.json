@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Computer Studies/ICT",
+  "subject_slug": "computer-studies-ict",
+  "questions": [
+    {
+      "id": "ict-bece-001",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Introduction to Computers and Their History",
+      "prompt": "Data becomes information after it is",
+      "options": [
+        "processed",
+        "printed",
+        "deleted",
+        "stored only"
+      ],
+      "answer_index": 0,
+      "explanation": "Processing makes data meaningful."
+    },
+    {
+      "id": "ict-bece-002",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Types and Classification of Computers",
+      "prompt": "A computer controlling a washing machine is best described as",
+      "options": [
+        "supercomputer",
+        "special-purpose",
+        "mainframe",
+        "general-purpose only"
+      ],
+      "answer_index": 1,
+      "explanation": "Built for one task."
+    },
+    {
+      "id": "ict-bece-003",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Computer Hardware: Input and Output Devices",
+      "prompt": "Which device converts paper documents into digital images?",
+      "options": [
+        "Printer",
+        "Speaker",
+        "Scanner",
+        "Projector"
+      ],
+      "answer_index": 2,
+      "explanation": "Scanner inputs images."
+    },
+    {
+      "id": "ict-bece-004",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "The System Unit, CPU and Memory",
+      "prompt": "Temporary memory lost when power goes off is",
+      "options": [
+        "ROM",
+        "SSD",
+        "DVD",
+        "RAM"
+      ],
+      "answer_index": 3,
+      "explanation": "RAM is volatile."
+    },
+    {
+      "id": "ict-bece-005",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Computer Software and Its Types",
+      "prompt": "Which of these is application software?",
+      "options": [
+        "Spreadsheet",
+        "Operating system",
+        "Device driver",
+        "Antivirus utility"
+      ],
+      "answer_index": 0,
+      "explanation": "Spreadsheet performs user task."
+    },
+    {
+      "id": "ict-bece-006",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Operating Systems and the Graphical User Interface",
+      "prompt": "Icons, windows and menus are features of",
+      "options": [
+        "CPU",
+        "GUI",
+        "ROM",
+        "LAN"
+      ],
+      "answer_index": 1,
+      "explanation": "Graphical interface elements."
+    },
+    {
+      "id": "ict-bece-007",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Keyboard and Mouse Skills",
+      "prompt": "Right-clicking a mouse usually",
+      "options": [
+        "shuts down computer",
+        "prints document",
+        "opens shortcut menu",
+        "deletes file"
+      ],
+      "answer_index": 2,
+      "explanation": "Context menu appears."
+    },
+    {
+      "id": "ict-bece-008",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Files, Folders and Storage Organisation",
+      "prompt": "The extension .mp3 usually indicates",
+      "options": [
+        "image",
+        "document",
+        "spreadsheet",
+        "audio file"
+      ],
+      "answer_index": 3,
+      "explanation": "MP3 is audio."
+    },
+    {
+      "id": "ict-bece-009",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Introduction to Word Processing",
+      "prompt": "Print preview is used to",
+      "options": [
+        "check layout before printing",
+        "scan document",
+        "increase RAM",
+        "connect internet"
+      ],
+      "answer_index": 0,
+      "explanation": "Prevents wasted paper."
+    },
+    {
+      "id": "ict-bece-010",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Computer Room Safety and Ethics",
+      "prompt": "Leaving a shared computer account open risks",
+      "options": [
+        "faster typing",
+        "privacy breach",
+        "more storage",
+        "better graphics"
+      ],
+      "answer_index": 1,
+      "explanation": "Others may access files."
+    },
+    {
+      "id": "ict-bece-011",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Storage Devices and Media",
+      "prompt": "Which storage device has no spinning disk and is generally faster?",
+      "options": [
+        "HDD",
+        "CD-ROM",
+        "SSD",
+        "Floppy disk"
+      ],
+      "answer_index": 2,
+      "explanation": "Flash-based SSD."
+    },
+    {
+      "id": "ict-bece-012",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Data Representation and the Binary System",
+      "prompt": "Binary number 1101 equals decimal",
+      "options": [
+        "11",
+        "9",
+        "15",
+        "13"
+      ],
+      "answer_index": 3,
+      "explanation": "8+4+1=13."
+    },
+    {
+      "id": "ict-bece-013",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "The Internet and the World Wide Web",
+      "prompt": "A browser is used to",
+      "options": [
+        "access web pages",
+        "repair hardware",
+        "store electricity",
+        "print only"
+      ],
+      "answer_index": 0,
+      "explanation": "It displays websites."
+    },
+    {
+      "id": "ict-bece-014",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Electronic Mail and Online Communication",
+      "prompt": "Bcc in email means recipients are",
+      "options": [
+        "all visible",
+        "hidden from one another",
+        "deleted",
+        "attached"
+      ],
+      "answer_index": 1,
+      "explanation": "Blind carbon copy."
+    },
+    {
+      "id": "ict-bece-015",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Search Engines and Online Research",
+      "prompt": "Quotation marks in a search query help find",
+      "options": [
+        "passwords",
+        "images only",
+        "exact phrase",
+        "emails"
+      ],
+      "answer_index": 2,
+      "explanation": "Exact matching."
+    },
+    {
+      "id": "ict-bece-016",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Introduction to Spreadsheets",
+      "prompt": "In a spreadsheet, B3 refers to",
+      "options": [
+        "row B, column 3",
+        "sheet 3",
+        "formula 3",
+        "column B, row 3"
+      ],
+      "answer_index": 3,
+      "explanation": "Cell address."
+    },
+    {
+      "id": "ict-bece-017",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Presentation Software",
+      "prompt": "Good presentation slides should contain",
+      "options": [
+        "short main points",
+        "full essays",
+        "tiny text",
+        "many animations"
+      ],
+      "answer_index": 0,
+      "explanation": "Readable support for speaker."
+    },
+    {
+      "id": "ict-bece-018",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Computer Viruses and Security",
+      "prompt": "Ransomware is malware that",
+      "options": [
+        "speeds computer",
+        "locks files and demands payment",
+        "cleans disk",
+        "updates software"
+      ],
+      "answer_index": 1,
+      "explanation": "Extortion by encryption."
+    },
+    {
+      "id": "ict-bece-019",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Computer Networks: LAN and WAN",
+      "prompt": "Computers in a school laboratory sharing a printer form a",
+      "options": [
+        "WAN",
+        "MAN only",
+        "LAN",
+        "internet"
+      ],
+      "answer_index": 2,
+      "explanation": "Local area network."
+    },
+    {
+      "id": "ict-bece-020",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Algorithms and Flowcharts",
+      "prompt": "A diamond symbol in a flowchart represents",
+      "options": [
+        "process",
+        "input",
+        "start",
+        "decision"
+      ],
+      "answer_index": 3,
+      "explanation": "Question/branch point."
+    },
+    {
+      "id": "ict-bece-021",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Advanced Word Processing",
+      "prompt": "Mail merge is most useful for",
+      "options": [
+        "personalised letters to many people",
+        "drawing charts",
+        "editing photos",
+        "programming"
+      ],
+      "answer_index": 0,
+      "explanation": "Template plus data list."
+    },
+    {
+      "id": "ict-bece-022",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Spreadsheet Formulas, Functions and Charts",
+      "prompt": "Formula =IF(A2>=50,\"Pass\",\"Fail\") displays Pass when A2 is",
+      "options": [
+        "below 50",
+        "50 or more",
+        "blank",
+        "text only"
+      ],
+      "answer_index": 1,
+      "explanation": "Condition tested."
+    },
+    {
+      "id": "ict-bece-023",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Database Concepts",
+      "prompt": "A primary key in a database must be",
+      "options": [
+        "repeated",
+        "blank",
+        "unique",
+        "long"
+      ],
+      "answer_index": 2,
+      "explanation": "Identifies each record."
+    },
+    {
+      "id": "ict-bece-024",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Introduction to HTML and Web Pages",
+      "prompt": "Which HTML tag creates a hyperlink?",
+      "options": [
+        "<p>",
+        "<h1>",
+        "<img>",
+        "<a>"
+      ],
+      "answer_index": 3,
+      "explanation": "Anchor tag links."
+    },
+    {
+      "id": "ict-bece-025",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Programming Concepts with Scratch and Python",
+      "prompt": "A loop in programming is used to",
+      "options": [
+        "repeat instructions",
+        "store text",
+        "display image",
+        "end program"
+      ],
+      "answer_index": 0,
+      "explanation": "Repetition structure."
+    },
+    {
+      "id": "ict-bece-026",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Social Media and Digital Citizenship",
+      "prompt": "A digital footprint is created by",
+      "options": [
+        "printed homework",
+        "posts, likes and searches",
+        "offline thoughts",
+        "shoes"
+      ],
+      "answer_index": 1,
+      "explanation": "Online activity trail."
+    },
+    {
+      "id": "ict-bece-027",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "E-Commerce and Online Safety",
+      "prompt": "A too-good-to-be-true online offer from unknown seller is likely",
+      "options": [
+        "safe bargain",
+        "bank guarantee",
+        "fraud warning",
+        "consumer right"
+      ],
+      "answer_index": 2,
+      "explanation": "Scam indicator."
+    },
+    {
+      "id": "ict-bece-028",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Emerging Technologies: AI, Robotics and IoT",
+      "prompt": "Soil-moisture sensors sending data to a phone illustrate",
+      "options": [
+        "word processing",
+        "database",
+        "spreadsheet",
+        "Internet of Things"
+      ],
+      "answer_index": 3,
+      "explanation": "Connected devices."
+    },
+    {
+      "id": "ict-bece-029",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Computer Careers and Entrepreneurship",
+      "prompt": "A portfolio helps an ICT job seeker by",
+      "options": [
+        "showing practical work",
+        "hiding skills",
+        "replacing honesty",
+        "avoiding learning"
+      ],
+      "answer_index": 0,
+      "explanation": "Evidence of ability."
+    },
+    {
+      "id": "ict-bece-030",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Computer Troubleshooting and Maintenance",
+      "prompt": "First step in troubleshooting is to",
+      "options": [
+        "replace CPU",
+        "identify the problem",
+        "delete files",
+        "open system unit"
+      ],
+      "answer_index": 1,
+      "explanation": "Diagnosis before action."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ from search_bank import search_bank, _index
 class SearchBankTests(unittest.TestCase):
     def test_index_covers_all_topics(self):
         topics = [i for i in _index() if i["kind"] == "topic"]
-        self.assertEqual(len(topics), 218)
+        self.assertEqual(len(topics), 1190)
 
     def test_exact_first_and_related(self):
         result = search_bank("Summary")

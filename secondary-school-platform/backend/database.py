@@ -168,7 +168,7 @@ def list_published_topics(class_level=None, subject_slug=None, term_number=None,
         "csr.verification_status = 'approved'",
     ]
     params = []
-    if class_level in ("SS1", "SS2", "SS3"):
+    if class_level in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
         clauses.append("t.class_level = %s")
         params.append(class_level)
     if subject_slug:

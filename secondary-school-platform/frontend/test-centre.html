@@ -58,6 +58,16 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 <h2>Your progress</h2><div id="history" class="muted">Loading…</div>
 </section>
 
+<section class="card" id="studyCard">
+<h2>⏱️ 30-Minute Deep Study Session</h2>
+<p class="muted">Basic → Advanced → Pro. Timed plan, deep teaching, worked solutions, drills and exam traps for one topic in exactly 30 minutes.</p>
+<div class="grid">
+<div><label for="tier">Tier</label><select id="tier"><option value="basic">Basic — learn it properly</option><option value="advanced">Advanced — master and apply</option><option value="pro">Pro — exam-day speed</option></select></div>
+<div><label for="studyTopic">Topic (optional)</label><input id="studyTopic" placeholder="e.g. Photosynthesis"></div>
+</div>
+<p><button class="btn" id="studyStart">Start 30-minute session</button> <strong class="timer" id="studyTimer"></strong></p>
+<div id="studyBody" aria-live="polite"></div>
+</section>
 <section id="test" class="card hidden noselect">
 <div class="row"><strong id="testName"></strong><span class="timer" id="timer"></span></div>
 <p class="warn hidden" id="warning" role="alert"></p>
@@ -306,5 +316,29 @@ document.addEventListener("contextmenu",e=>{if(active)e.preventDefault()});
  document.addEventListener(n,e=>{if(active)e.preventDefault()}));
 document.addEventListener("keydown",e=>{if(active&&(e.ctrlKey||e.metaKey)&&
  ["c","x","v","a","p","s"].includes(e.key.toLowerCase()))e.preventDefault()});
+let studyInt=null;
+$("studyStart").onclick=async()=>{try{
+ const q=new URLSearchParams({exam:kind==="module"?"JAMB":kind,subject_slug:$("subject").value,tier:$("tier").value,topic:$("studyTopic").value});
+ const d=await api("/api/v1/exam-resources?"+q,{method:"GET"});
+ const body=$("studyBody");body.replaceChildren();
+ const h=document.createElement("h3");h.textContent=d.exam_label+" · "+d.subject+" · "+d.topic+" · "+d.tier_label+" ("+d.total_minutes+" min)";body.append(h);
+ const add=(t,txt)=>{const e=document.createElement(t);e.textContent=txt;body.append(e);return e};
+ add("p",d.tier_focus+" "+d.label);
+ add("h4","Timed plan");const ol=document.createElement("ol");
+ d.phases.forEach(ph=>{const li=document.createElement("li");li.textContent="Minute "+ph.starts_at_minute+"–"+(ph.starts_at_minute+ph.minutes)+": "+ph.phase+" — "+ph.instruction;ol.append(li)});body.append(ol);
+ add("h4","Deep teaching");add("p",d.teaching.intro||"");
+ d.teaching.sections.forEach(sec=>{add("strong",sec.heading);add("p",sec.body)});
+ add("h4","Key terms");d.teaching.key_terms.forEach(kt=>add("p",kt.term+": "+kt.definition));
+ add("h4","Worked solutions");d.worked_solutions.forEach(w=>{add("p",w.problem||w.title||"");(w.steps||[]).forEach(st=>add("p","• "+st));if(w.answer)add("p","Answer: "+w.answer)});
+ add("h4","Timed drill ("+d.drills.length+" questions)");
+ d.drills.forEach((qq,i)=>{add("p",(i+1)+". "+qq.prompt);qq.options.forEach((o,j)=>add("p","   "+"ABCD"[j]+". "+o));
+  const det=document.createElement("details");const sum=document.createElement("summary");sum.textContent="Show answer";det.append(sum);
+  const ap=document.createElement("p");ap.textContent="Correct: "+"ABCD"[qq.answer_index]+" — "+(qq.explanation||"");det.append(ap);body.append(det)});
+ add("h4","Exam traps");d.traps.forEach(t=>add("p","⚠️ "+t));
+ add("h4","Recap");d.recap_questions.forEach(t=>add("p","• "+t));add("p",d.next_session);
+ let left=30*60;clearInterval(studyInt);
+ const tickS=()=>{$("studyTimer").textContent=Math.floor(left/60)+":"+String(left%60).padStart(2,"0");if(left--<=0)clearInterval(studyInt)};
+ tickS();studyInt=setInterval(tickS,1000);
+}catch(e){$("studyBody").textContent=e.status===402?"🎟️ This exam pass is required for study sessions. Buy it above.":e.message}};
 load();loadBundle();showBundle();
 </script></body></html>

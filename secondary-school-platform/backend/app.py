@@ -2187,6 +2187,35 @@ def test_centre_catalogue():
     return jsonify(catalogue()), 200
 
 
+@app.get("/api/v1/exam-resources")
+def exam_resources_catalogue():
+    from exam_resources import catalogue, session, topics_for
+    exam = request.args.get("exam")
+    if not exam:
+        return jsonify(catalogue()), 200
+    student_id = _test_student()
+    if not student_id:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    subject = request.args.get("subject_slug") or "biology"
+    if request.args.get("topics"):
+        return jsonify({"topics": topics_for(subject)}), 200
+    from test_centre import EXAMS as _EXAMS
+    meta = _EXAMS.get(exam.upper())
+    if meta and os.environ.get("DATABASE_URL"):
+        from advanced import has_service
+        if not has_service(student_id, meta["service_code"]):
+            return jsonify({"error": "bundle_required",
+                            "message": meta["label"] + " resources need its weekly pass.",
+                            "price_kobo": meta["price_kobo"],
+                            "service_code": meta["service_code"]}), 402
+    try:
+        return jsonify(session(exam, subject,
+                               request.args.get("tier", "basic"),
+                               request.args.get("topic"))), 200
+    except ValueError as exc:
+        return jsonify({"error": "exam_resources_error", "message": str(exc)}), 400
+
+
 @app.get("/api/v1/modules")
 def course_modules():
     from test_centre import modules

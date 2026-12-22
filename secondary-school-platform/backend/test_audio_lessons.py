@@ -277,6 +277,19 @@ class AudioScriptTests(unittest.TestCase):
         self.assertLess(text.index("Level three"),
                         text.index("questions and answers"))
 
+    def test_scripts_are_deep_long_and_diverse(self):
+        from audio_scripts import load_scripts
+        scripts = load_scripts()
+        normal = [x for x in scripts if x["audio_style"] == "normal"]
+        podcast = [x for x in scripts if x["audio_style"] == "podcast"]
+        self.assertGreaterEqual(min(x["words"] for x in normal), 1300)
+        self.assertGreaterEqual(min(x["words"] for x in podcast), 1850)
+        for record in (normal[0], podcast[0]):
+            text = record["script_text"].lower()
+            for phrase in ("exam", "trap", "recap questions", "memory hook"):
+                self.assertIn(phrase, text)
+        self.assertEqual(len({x["script_sha256"] for x in scripts}), 2380)
+
     def test_batch_script_selects_and_builds_tts_commands(self):
         import argparse
         import generate_audio_batch as batch

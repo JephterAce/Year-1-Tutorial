@@ -47,12 +47,12 @@ def parse_verified_paystack_event(raw_body, signature, secret):
         raise PaystackWebhookError("Invalid payment reference")
     if isinstance(amount, bool) or not isinstance(amount, int) or amount <= 0:
         raise PaystackWebhookError("Invalid payment amount")
-    if currency != "NGN" or status != "success":
+    if currency not in {"NGN","GHS","SLE","SLL","LRD","GMD"} or status != "success":
         raise PaystackWebhookError("Payment currency or status is not accepted")
     # Return only the minimal fields required for a subsequent server-side lookup.
     return {
         "event": "charge.success",
         "reference": reference.strip(),
         "amount_kobo": amount,
-        "currency": "NGN",
+        "currency": data.get("currency"),
     }

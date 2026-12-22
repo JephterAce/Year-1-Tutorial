@@ -43,6 +43,29 @@ label{display:block;margin:12px 0 4px;font-weight:600}
 .notice{background:#fff8e9;border:1px solid #f4e4c1;color:#76551d;border-radius:10px;padding:12px;font-size:13px;margin:14px 0}
 .toggle{display:flex;gap:10px;align-items:center;font-weight:700;cursor:pointer}
 .toggle input{width:22px;height:22px}
+.checks{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.checks label{display:flex;gap:7px;align-items:center;background:#eef3fb;border:1px solid #dbe5f3;border-radius:99px;padding:9px 13px;margin:0;cursor:pointer;font-weight:600}
+.checks input{width:19px;height:19px}
+input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radius:9px;width:100%}
+.person{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border:1px solid #e3e9f2;border-radius:14px;padding:13px;margin:10px 0}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#3b2a6d,#174ea6);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex:0 0 auto}
+.person .grow{flex:1;min-width:160px}.person h3{margin:0;font-size:16px}
+.chip{display:inline-block;background:#eef3fb;border-radius:99px;padding:2px 9px;margin:2px 3px 2px 0;font-size:12px;font-weight:700}
+.bundle{background:linear-gradient(115deg,#fff8e9,#fff1d6);border:1px solid #f4d98c}
+.price{font-size:30px;font-weight:900}
+.plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:14px 0}
+.plan{background:#fff;border:1px solid #e3e9f2;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.plan.best{border:2px solid #f4c66a;background:#fffaf0}
+.plan h3{margin:0;font-size:17px}.plan p{margin:0;color:#42506a;font-size:14px}
+.plan .price{font-size:24px}.plan .btn{margin-top:auto}
+.plan .btn.secondary{margin-top:0}
+.countryrow{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+.countryrow>div{min-width:240px;flex:1;max-width:360px}
+.paynote{font-weight:700}.flame{white-space:nowrap}
+.champs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:12px 0}
+.champ{border:1px solid #f4d98c;background:#fffaf0;border-radius:14px;padding:14px}
+.champ b{display:block}.pass{color:#137a4a;font-weight:800}.fail{color:#b3261e;font-weight:800}
+.planlist{margin:8px 0;padding-left:20px}.planlist li{margin:6px 0}
 @media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.hero h1{font-size:24px}.card{padding:17px}}
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
 <body>
@@ -68,16 +91,57 @@ label{display:block;margin:12px 0 4px;font-weight:600}
 <div id="countdownBody" aria-live="polite"><p class="muted">Loading countdown…</p></div>
 </section>
 
+<section class="card bundle"><h2>🎟️ Plans &amp; pricing</h2>
+<p>Each service is <strong>₦2,000/week</strong> in Nigeria: <strong>Study Partners</strong>, <strong>Exam Plan</strong>, <strong>JAMB TEST</strong> and <strong>WAEC TEST</strong>.
+Or get <strong>All-Access</strong> — all four services for <strong>₦4,000/week</strong> (the price of two).
+Course modules and module after-tests stay <span class="free" style="background:#137a4a;color:#fff;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:900">FREE</span> — no pass needed.</p>
+<div class="countryrow"><div><label for="country">Your country (prices in your local currency)</label>
+<select id="country">
+<option value="NG">Nigeria (NG) — NGN 2,000 / service</option>
+<option value="GH">Ghana (GH) — GHS 20 / service</option>
+<option value="SL">Sierra Leone (SL) — SLE 4 / service</option>
+<option value="LR">Liberia (LR) — LRD 240 / service</option>
+<option value="GM">The Gambia (GM) — GMD 100 / service</option>
+</select></div>
+<p class="muted" id="countryNote" style="margin:0"></p></div>
+<div id="bundleBody" aria-live="polite"><p class="muted">Loading your plan status…</p></div>
+<div class="plans" id="planCards"></div>
+<p id="bundleMsg" aria-live="polite"></p>
+</section>
+
+<section class="card"><h2>🗓️ My Exam Plan</h2>
+<p class="muted">Set your exam dates and subjects. We turn them into a simple daily plan: practice, tutelage focus and reminders.</p>
+<p class="paynote" id="examPlanPrice"></p>
+<div class="grid">
+<div><label for="jambDate">JAMB exam date</label><input type="date" id="jambDate"></div>
+<div><label for="waecDate">WAEC exam date</label><input type="date" id="waecDate"></div>
+</div>
+<label>My exam subjects</label>
+<div class="checks" id="examSubjects"></div>
+<p><button class="btn" id="examPlanSave">Save my exam plan</button></p>
+<p id="examPlanMsg" aria-live="polite"></p>
+<div id="examPlanBody" aria-live="polite"><p class="muted">Loading your exam plan…</p></div>
+</section>
+
+<section class="card"><h2>🤝 Study Partners</h2>
+<p class="muted">Find students studying the same subjects, cheer each other on and keep your streaks alive together. Encouragement uses safe preset messages only — no free-text chat.</p>
+<p class="paynote" id="partnerPrice"></p>
+<label>Subjects I want a partner for</label>
+<div class="checks" id="partnerSubjects"></div>
+<p><button class="btn" id="partnerSubjectsSave">Save my subjects</button></p>
+<p id="partnerMsg" aria-live="polite"></p>
+<h3>🔎 Discover partners</h3><div id="partnerDiscover" aria-live="polite"><p class="muted">Loading…</p></div>
+<h3>📩 Partner requests</h3><div id="partnerRequests" aria-live="polite"><p class="muted">Loading…</p></div>
+<h3>👥 My partners</h3><div id="partnerList" aria-live="polite"><p class="muted">Loading…</p></div>
+</section>
+
 <section class="card"><h2>🎖️ Your badges</h2>
 <div class="badges" id="badgeGrid"><p class="muted">Loading badges…</p></div>
 </section>
 
-<section class="card"><h2>🏅 Leaderboard</h2>
-<div class="tabs" role="tablist" aria-label="Leaderboard scope">
-<button data-scope="overall" aria-selected="true">Overall</button>
-<button data-scope="weekly" aria-selected="false">This week</button>
-<button data-scope="class" aria-selected="false">My class</button>
-</div>
+<section class="card"><h2>🌍 Global Leaderboard</h2>
+<p class="muted">Every Think Tank student, ranked by XP. 🔥 is the day streak, ✅ pass % and ❌ fail % come from tests taken.</p>
+<div id="championsBody" aria-live="polite"></div>
 <div id="leaderboardBody" aria-live="polite"><p class="muted">Loading leaderboard…</p></div>
 </section>
 
@@ -125,7 +189,7 @@ async function api(path,body,method){
  if(m!=="GET"){headers["Content-Type"]="application/json";headers["X-CSRF-Token"]=cookie("learnwise_csrf")}
  const r=await fetch(path,{method:m,credentials:"same-origin",headers,body:body===undefined?undefined:JSON.stringify(body)});
  const d=await r.json().catch(()=>({}));
- if(!r.ok){const e=new Error(d.message||d.error||"Request failed");e.status=r.status;throw e}
+ if(!r.ok){const e=new Error(d.message||d.error||"Request failed");e.status=r.status;e.code=d.error||d.code||"";throw e}
  return d;
 }
 function pick(obj,names){if(!obj||typeof obj!=="object")return undefined;for(const n of names){if(obj[n]!==undefined&&obj[n]!==null)return obj[n]}return undefined}
@@ -213,71 +277,138 @@ function renderBadges(list){
 }
 
 /* ---------- Countdown + predicted score ---------- */
+let examPlanData=null;
+function daysUntil(dateRaw){
+ if(!dateRaw)return undefined;
+ const t=new Date(String(dateRaw).slice(0,10)+"T00:00:00").getTime();
+ if(isNaN(t))return undefined;
+ const today=new Date();today.setHours(0,0,0,0);
+ return Math.round((t-today.getTime())/86400000);
+}
+function fmtDate(dateRaw){
+ const dt=new Date(String(dateRaw).slice(0,10)+"T00:00:00");
+ return isNaN(dt.getTime())?String(dateRaw):dt.toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+}
+function countdownLine(label,dateRaw){
+ const days=daysUntil(dateRaw);
+ const p=el("p");
+ p.append(el("strong",label));
+ if(days===undefined)p.append(document.createTextNode(" — date not set yet"));
+ else if(days>0)p.append(document.createTextNode(" — "+days+" day"+(days===1?"":"s")+" to go ⏳ ("+fmtDate(dateRaw)+")"));
+ else if(days===0)p.append(document.createTextNode(" — today! You have got this 💪"));
+ else p.append(document.createTextNode(" — "+fmtDate(dateRaw)+" has passed. Set your next date in My Exam Plan below."));
+ return p;
+}
 async function loadCountdown(){
  const body=$("countdownBody");
- try{
-  const d=await api("/api/v1/gamification/summary");
-  const c=pick(d,["countdown","exam"])||d;
-  body.replaceChildren();
-  const exam=pick(c,["exam_name","exam","name","title"])||"Your exam";
-  const dateRaw=pick(c,["exam_date","date","target_date","starts_at"]);
-  let days=pick(c,["days_left","days_remaining","days","days_until"]);
-  if(days===undefined&&dateRaw){
-   const t=new Date(dateRaw).getTime();
-   if(!isNaN(t))days=Math.max(0,Math.ceil((t-Date.now())/86400000));
-  }
-  const head=el("p");head.append(el("strong",exam));
-  if(days!==undefined)head.append(document.createTextNode(" — "+days+" day"+(Number(days)===1?"":"s")+" to go ⏳"));
-  body.append(head);
-  if(dateRaw){
-   const dt=new Date(dateRaw);
-   if(!isNaN(dt.getTime()))body.append(el("p","Exam date: "+dt.toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"}),"muted"));
-  }
-  const note=pick(c,["message","note","tip"]);
-  if(note)body.append(el("p",note,"muted"));
-  let predicted=pick(c,["predicted_score","prediction","predicted_percentage","predicted"]);
-  if(predicted===undefined&&meData)predicted=pick(meData,["predicted_score","prediction","predicted_percentage"]);
-  if(predicted!==undefined&&predicted!==null&&!isNaN(Number(predicted))){
-   const raw=Number(predicted);
-   const outOf=Number(pick(c,["predicted_out_of","max_score","total"])||(raw>100?400:100));
-   const pct=Math.max(0,Math.min(100,Math.round(100*raw/outOf)));
-   body.append(el("p","🎯 Predicted score: "+raw+" / "+outOf+" ("+pct+"%) — based on your practice so far. Keep going to push it up!"));
-   const meter=el("div",undefined,"meter");meter.setAttribute("role","progressbar");
-   meter.setAttribute("aria-label","Predicted score");meter.setAttribute("aria-valuenow",pct);
-   const bar=el("i");bar.style.width=pct+"%";meter.append(bar);body.append(meter);
-  }else{
-   body.append(el("p","Take a test in the Test Centre and we will predict your score here 🎯","muted"));
-  }
- }catch(e){
-  if(e.status===401||e.status===403)showSignin();
-  body.replaceChildren(el("p",friendlyError(e,"Countdown is not available yet."),"muted"));
+ let summary=null;
+ try{summary=await api("/api/v1/gamification/summary")}catch(e){if(e.status===401||e.status===403)showSignin()}
+ if(!examPlanData){try{examPlanData=await api("/api/v1/advanced/exam-plan")}catch(e){}}
+ body.replaceChildren();
+ const plan=examPlanData||{};
+ const jamb=pick(plan,["jamb_date","jambDate"]);
+ const waec=pick(plan,["waec_date","waecDate"]);
+ if(jamb||waec){
+  if(jamb)body.append(countdownLine("JAMB",jamb));
+  if(waec)body.append(countdownLine("WAEC",waec));
+ }else{
+  /* fall back to any countdown object on the summary (never render the object itself) */
+  const c=summary&&typeof pick(summary,["countdown","exam"])==="object"?pick(summary,["countdown","exam"]):null;
+  const dateRaw=c?pick(c,["exam_date","date","target_date","starts_at"]):undefined;
+  const name=c?pick(c,["exam_name","name","title"]):undefined;
+  if(dateRaw)body.append(countdownLine(typeof name==="string"?name:"Your exam",dateRaw));
+  else body.append(el("p","Set your JAMB / WAEC dates in 🗓️ My Exam Plan below and your countdown will appear here ⏳","muted"));
+ }
+ const src=(summary&&typeof pick(summary,["countdown","exam"])==="object")?pick(summary,["countdown","exam"]):(meData||{});
+ let predicted=pick(src,["predicted_score","prediction","predicted_percentage","predicted"]);
+ if(predicted===undefined&&meData)predicted=pick(meData,["predicted_score","prediction","predicted_percentage"]);
+ if(predicted!==undefined&&predicted!==null&&!isNaN(Number(predicted))){
+  const raw=Number(predicted);
+  const outOf=Number(pick(src,["predicted_out_of","max_score","total"])||(raw>100?400:100));
+  const pct=Math.max(0,Math.min(100,Math.round(100*raw/outOf)));
+  body.append(el("p","🎯 Predicted score: "+raw+" / "+outOf+" ("+pct+"%) — based on your practice so far. Keep going to push it up!"));
+  const meter=el("div",undefined,"meter");meter.setAttribute("role","progressbar");
+  meter.setAttribute("aria-label","Predicted score");meter.setAttribute("aria-valuenow",pct);
+  const bar=el("i");bar.style.width=pct+"%";meter.append(bar);body.append(meter);
+ }else{
+  body.append(el("p","Take a test in the Test Centre and we will predict your score here 🎯","muted"));
  }
 }
 
-/* ---------- Leaderboard ---------- */
-async function loadLeaderboard(scope){
+/* ---------- Global leaderboard ---------- */
+function flames(streak){
+ const n=Number(streak)||0;
+ if(n<=0)return "—";
+ return "🔥".repeat(Math.min(5,1+Math.floor(n/7)))+" "+n;
+}
+function pctText(v){return v===undefined||v===null||isNaN(Number(v))?"—":Math.round(Number(v))+"%"}
+function champName(c){
+ if(typeof c==="string")return c;
+ return String(pick(c,["display_name","name","username","student_name"])||"Student");
+}
+function renderChampions(d){
+ const wrap=$("championsBody");wrap.replaceChildren();
+ const weekly=asArray(d,["weekly_champions","weeklyChampions"]);
+ const subjects=asArray(d,["subject_champions","subjectChampions"]);
+ if(weekly.length){
+  wrap.append(el("h3","🏆 Weekly champions"));
+  const grid=el("div",undefined,"champs");
+  weekly.forEach((c,i)=>{
+   const box=el("div",undefined,"champ");
+   const medal=i===0?"🥇":i===1?"🥈":i===2?"🥉":"🏅";
+   box.append(el("b",medal+" "+champName(c)));
+   const xp=typeof c==="object"?pick(c,["xp","total_xp","points","weekly_xp"]):undefined;
+   const streak=typeof c==="object"?pick(c,["streak","streak_days"]):undefined;
+   box.append(el("span",(xp!==undefined?Number(xp).toLocaleString()+" XP":"")+(streak!==undefined?" · "+flames(streak)+" day streak":""),"muted"));
+   grid.append(box);
+  });
+  wrap.append(grid);
+ }
+ if(subjects.length){
+  wrap.append(el("h3","👑 Subject kings & queens"));
+  const grid=el("div",undefined,"champs");
+  subjects.forEach(c=>{
+   const box=el("div",undefined,"champ");
+   const subject=typeof c==="object"?pick(c,["subject","subject_name"]):undefined;
+   const title=typeof c==="object"?pick(c,["title","crown"]):undefined;
+   box.append(el("b","👑 "+(subject?subject+" — ":"")+champName(c)));
+   const xp=typeof c==="object"?pick(c,["xp","total_xp","points","score"]):undefined;
+   box.append(el("span",String(title||"Top of the subject")+(xp!==undefined?" · "+Number(xp).toLocaleString()+" XP":""),"muted"));
+   grid.append(box);
+  });
+  wrap.append(grid);
+ }
+}
+async function loadLeaderboard(){
  const body=$("leaderboardBody");
  body.replaceChildren(el("p","Loading leaderboard…","muted"));
  try{
-  const d=await api("/api/v1/gamification/leaderboard?scope="+encodeURIComponent(scope));
-  const rows=asArray(d,["leaderboard","entries","results","students","rows"]);
+  const d=await api("/api/v1/advanced/leaderboard");
+  renderChampions(d);
+  const rows=asArray(d,["entries","leaderboard","results","students","rows"]);
   body.replaceChildren();
   if(!rows.length){body.append(el("p","No scores yet — be the first on the board! 🚀","muted"));return}
   const table=el("table");
   const thead=el("thead");const hr=el("tr");
-  ["#","Student","Level","XP"].forEach(h=>hr.append(el("th",h)));
+  ["#","Student","⭐ XP","🔥 Streak","✅ Pass %","❌ Fail %"].forEach(h=>hr.append(el("th",h)));
   thead.append(hr);table.append(thead);
   const tbody=el("tbody");
   rows.slice(0,50).forEach((row,i)=>{
    const tr=el("tr");
-   if(pick(row,["is_me","is_current_user","me"]))tr.className="me";
-   const rank=pick(row,["rank","position"])||(i+1);
-   const medal=rank===1?"🥇":rank===2?"🥈":rank===3?"🥉":String(rank);
-   tr.append(el("td",medal));
-   tr.append(el("td",String(pick(row,["display_name","name","username","student_name"])||"Student")+(tr.className==="me"?" (you)":"")));
-   tr.append(el("td",String(pick(row,["level","current_level"])??"—")));
+   const isYou=pick(row,["is_you","is_me","is_current_user","me"]);
+   if(isYou)tr.className="me";
+   const rank=Number(pick(row,["rank","position"])||(i+1));
+   tr.append(el("td",rank===1?"🥇":rank===2?"🥈":rank===3?"🥉":String(rank)));
+   const who=el("td");
+   const initials=pick(row,["initials"]);
+   if(initials)who.append(el("span",String(initials),"chip"));
+   who.append(document.createTextNode(String(pick(row,["display_name","name","username","student_name"])||"Student")+(isYou?" (you)":"")));
+   tr.append(who);
    const xp=pick(row,["xp","total_xp","points","score"]);
    tr.append(el("td",xp===undefined?"—":Number(xp).toLocaleString()));
+   tr.append(el("td",flames(pick(row,["streak","streak_days","current_streak"])),"flame"));
+   tr.append(el("td",pctText(pick(row,["pass_percent","pass_percentage","pass_rate"])),"pass"));
+   tr.append(el("td",pctText(pick(row,["failure_rate","fail_percent","failure_percent"])),"fail"));
    tbody.append(tr);
   });
   table.append(tbody);body.append(table);
@@ -286,10 +417,6 @@ async function loadLeaderboard(scope){
   body.replaceChildren(el("p",friendlyError(e,"Leaderboard is not available yet."),"muted"));
  }
 }
-document.querySelectorAll(".tabs button[data-scope]").forEach(b=>b.onclick=()=>{
- document.querySelectorAll(".tabs button[data-scope]").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));
- loadLeaderboard(b.dataset.scope);
-});
 
 /* ---------- Daily challenge ---------- */
 let dailyQuestions=[];
@@ -370,7 +497,7 @@ $("dailySubmit").onclick=async()=>{
   $("dailyMsg").textContent=pick(result,["message"])||"🎉 Done! Your streak is safe for today.";
   $("dailySubmit").classList.add("hidden");
   document.querySelectorAll('#dailyBody input').forEach(i=>i.disabled=true);
-  loadMe();loadLeaderboard(document.querySelector('.tabs button[aria-selected="true"]').dataset.scope);
+  loadMe();loadLeaderboard();
  }catch(e){
   $("dailyMsg").textContent=friendlyError(e,"Could not submit — please try again.");
  }finally{$("dailySubmit").disabled=false}
@@ -497,10 +624,354 @@ function renderLessonCards(){
 }
 $("memeToggle").addEventListener("change",renderLessonCards);
 
+/* ---------- Shared subjects ---------- */
+const SUBJECTS=["English","General Mathematics","Further Mathematics","Biology","Chemistry","Physics"];
+function subjectChecks(wrapId,selected){
+ const wrap=$(wrapId);wrap.replaceChildren();
+ const chosen=new Set(selected||[]);
+ SUBJECTS.forEach(sub=>{
+  const label=el("label");
+  const box=document.createElement("input");
+  box.type="checkbox";box.value=sub;box.checked=chosen.has(sub);
+  label.append(box,document.createTextNode(sub));
+  wrap.append(label);
+ });
+}
+function checkedSubjects(wrapId){
+ return Array.from(document.querySelectorAll("#"+wrapId+" input:checked")).map(i=>i.value);
+}
+function initialsOf(person){
+ const given=pick(person,["initials"]);
+ if(given)return String(given).slice(0,3).toUpperCase();
+ const name=String(pick(person,["display_name","name","username","student_name"])||"S");
+ return name.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase();
+}
+function personCard(person){
+ const card=el("div",undefined,"person");
+ card.append(el("span",initialsOf(person),"avatar"));
+ const grow=el("div",undefined,"grow");
+ grow.append(el("h3",String(pick(person,["display_name","name","username","student_name"])||"Student")));
+ const meta=[];
+ const cls=pick(person,["class_level","class","level_name"]);
+ if(cls)meta.push(String(cls));
+ const streak=pick(person,["streak","streak_days"]);
+ if(streak!==undefined)meta.push(flames(streak)+" day streak");
+ const xp=pick(person,["xp","total_xp"]);
+ if(xp!==undefined)meta.push(Number(xp).toLocaleString()+" XP");
+ if(meta.length)grow.append(el("div",meta.join(" · "),"muted"));
+ const subs=asArray(person,["subjects","shared_subjects","common_subjects"]);
+ if(subs.length){
+  const row=el("div");
+  subs.forEach(sub=>row.append(el("span",String(typeof sub==="object"?(pick(sub,["name","subject"])||"") :sub),"chip")));
+  grow.append(row);
+ }
+ card.append(grow);
+ return {card:card,grow:grow};
+}
+
+/* ---------- Plans & pricing (per-service + All-Access) ---------- */
+const COUNTRIES={
+ NG:{label:"Nigeria",currency:"NGN",symbol:"\u20A6",perService:2000},
+ GH:{label:"Ghana",currency:"GHS",symbol:"GH\u20B5",perService:20},
+ SL:{label:"Sierra Leone",currency:"SLE",symbol:"Le ",perService:4},
+ LR:{label:"Liberia",currency:"LRD",symbol:"L$",perService:240},
+ GM:{label:"The Gambia",currency:"GMD",symbol:"D",perService:100}
+};
+const SERVICES=[
+ {code:"study_partners",icon:"🤝",name:"Study Partners",desc:"Find partners studying your subjects and cheer each other on."},
+ {code:"exam_plan",icon:"🗓️",name:"Exam Plan",desc:"Exam countdown, predicted score and a simple daily study plan."},
+ {code:"jamb_test",icon:"📝",name:"JAMB TEST",desc:"Timed JAMB-style practice tests in the Test Centre."},
+ {code:"waec_test",icon:"📘",name:"WAEC TEST",desc:"Timed WAEC-style practice tests in the Test Centre."},
+ {code:"all_access",icon:"🎟️",name:"All-Access",desc:"All four services together — Study Partners, Exam Plan, JAMB TEST and WAEC TEST — for the price of two.",best:true}
+];
+let bundleStatus=null;
+function selectedCountry(){
+ const v=$("country").value;
+ return COUNTRIES[v]?v:"NG";
+}
+function priceText(multiplier){
+ const c=COUNTRIES[selectedCountry()];
+ return c.symbol+(c.perService*multiplier).toLocaleString();
+}
+function serviceEntry(code){
+ const services=bundleStatus&&bundleStatus.services;
+ if(services&&typeof services==="object"&&services[code]!==undefined){
+  const entry=services[code];
+  return typeof entry==="object"&&entry!==null?entry:{active:!!entry};
+ }
+ return null;
+}
+function serviceState(code){
+ /* {active, viaAllAccess, expiresAt, credits, known} from status.services{} (+ legacy bundle) */
+ const entry=serviceEntry(code);
+ const allEntry=code==="all_access"?entry:serviceEntry("all_access");
+ const legacyActive=!!(bundleStatus&&bundleStatus.active);
+ const allActive=!!(allEntry&&allEntry.active)||legacyActive;
+ const ownActive=!!(entry&&entry.active)||(code==="all_access"&&legacyActive);
+ const creditsRaw=(entry&&pick(entry,["free_week_credits","credits"]))??
+  (bundleStatus&&pick(bundleStatus,["free_week_credits","credits"]));
+ return {
+  active:ownActive||allActive,
+  viaAllAccess:!ownActive&&allActive,
+  expiresAt:(entry&&pick(entry,["expires_at","expiry","ends_at"]))||
+   (allEntry&&pick(allEntry,["expires_at","expiry","ends_at"]))||
+   (legacyActive&&bundleStatus?pick(bundleStatus,["expires_at","expiry","ends_at"]):undefined),
+  credits:creditsRaw===undefined||creditsRaw===null?0:Number(creditsRaw)||0,
+  known:!!bundleStatus
+ };
+}
+function renderPlans(){
+ const c=COUNTRIES[selectedCountry()];
+ $("countryNote").textContent="In "+c.label+": "+priceText(1)+"/week per service ("+c.currency+" "+
+  c.perService.toLocaleString()+"), All-Access "+priceText(2)+"/week ("+c.currency+" "+
+  (c.perService*2).toLocaleString()+"). Module after-tests are FREE.";
+ const wrap=$("planCards");wrap.replaceChildren();
+ SERVICES.forEach(svc=>{
+  const state=serviceState(svc.code);
+  const card=el("article",undefined,"plan"+(svc.best?" best":""));
+  card.append(el("h3",svc.icon+" "+svc.name+(svc.best?" ⭐ Best value":"")));
+  card.append(el("p",svc.desc));
+  const priceEl=el("p");
+  priceEl.append(el("span",priceText(svc.best?2:1),"price"),document.createTextNode(" / week"));
+  card.append(priceEl);
+  if(state.active){
+   card.append(el("p","✅ Active"+(state.viaAllAccess?" via All-Access":"")+
+    (state.expiresAt?" until "+new Date(state.expiresAt).toLocaleString():"")+"."));
+  }else if(state.known){
+   card.append(el("p","🔒 Not active yet."));
+  }
+  if(state.known)card.append(el("p","🎁 Free-week credits: "+state.credits,"muted"));
+  const buy=el("button",(state.active?"Buy another week — ":"Buy ")+
+   (state.active?"":svc.name+" — ")+priceText(svc.best?2:1)+"/week","btn");
+  buy.onclick=()=>checkoutService(svc,buy);
+  const redeem=el("button",state.known&&state.credits>0
+   ?"Redeem a free week ("+state.credits+" left)"
+   :"Redeem a free week"+(state.known?" (none yet)":""),"btn secondary");
+  redeem.disabled=state.known&&state.credits<=0;
+  redeem.onclick=()=>redeemService(svc,redeem);
+  card.append(buy,redeem);
+  wrap.append(card);
+ });
+ const free=el("article",undefined,"plan");
+ free.append(el("h3","📚 Module after-tests"));
+ free.append(el("p","Test yourself after every course module lesson."));
+ const freePrice=el("p");freePrice.append(el("span","FREE","price"));
+ free.append(freePrice,el("p","✅ Always free — no pass needed."));
+ const freeLink=el("a","Go to Test Centre →");freeLink.href="/test-centre.html";
+ free.append(freeLink);
+ wrap.append(free);
+ /* price/status notes on the feature cards below */
+ [["examPlanPrice","exam_plan","Exam Plan"],["partnerPrice","study_partners","Study Partners"]]
+ .forEach(([id,code,name])=>{
+  const state=serviceState(code);
+  $(id).textContent=state.active
+   ?"✅ "+name+" is active"+(state.viaAllAccess?" via All-Access":"")+
+    (state.expiresAt?" until "+new Date(state.expiresAt).toLocaleString():"")+"."
+   :"🎟️ "+name+" is "+priceText(1)+"/week, or get All-Access (all four services) for "+
+    priceText(2)+"/week — see Plans & pricing above. Module after-tests stay FREE.";
+ });
+}
+async function loadBundle(){
+ try{
+  bundleStatus=await api("/api/v1/advanced/bundle/status");
+  $("bundleBody").replaceChildren(el("p",
+   "Pick one service, or All-Access for everything. Buying again while active adds another week.","muted"));
+ }catch(e){
+  bundleStatus=null;
+  if(e.status===401||e.status===403)showSignin();
+  $("bundleBody").replaceChildren(el("p",
+   friendlyError(e,"Plan status is not available yet — prices below still apply."),"muted"));
+ }
+ renderPlans();
+}
+async function checkoutService(svc,button){
+ button.disabled=true;$("bundleMsg").textContent="Opening secure checkout for "+svc.name+"…";
+ try{
+  const d=await api("/api/v1/advanced/bundle/checkout",
+   {service_code:svc.code,country:selectedCountry()});
+  const url=pick(d,["authorization_url","url","checkout_url"]);
+  if(url&&/^https?:\/\//.test(String(url))){location.href=String(url);return}
+  $("bundleMsg").textContent="Checkout did not return a payment link — please try again.";
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("bundleMsg").textContent=friendlyError(e,"Could not start checkout — please try again.");
+ }finally{button.disabled=false}
+}
+async function redeemService(svc,button){
+ button.disabled=true;$("bundleMsg").textContent="Redeeming your free week of "+svc.name+"…";
+ try{
+  await api("/api/v1/advanced/bundle/redeem",{service_code:svc.code});
+  $("bundleMsg").textContent="🎉 Free week redeemed! "+svc.name+" is unlocked.";
+  await loadBundle();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("bundleMsg").textContent=friendlyError(e,"Could not redeem — you may have no free-week credit left.");
+  loadBundle();
+ }
+}
+try{
+ const savedCountry=localStorage.getItem("thinktank_country");
+ if(savedCountry&&COUNTRIES[savedCountry])$("country").value=savedCountry;
+}catch(e){}
+$("country").addEventListener("change",()=>{
+ try{localStorage.setItem("thinktank_country",selectedCountry())}catch(e){}
+ renderPlans();
+});
+
+/* ---------- My Exam Plan ---------- */
+function renderExamPlan(){
+ const body=$("examPlanBody");body.replaceChildren();
+ const plan=examPlanData||{};
+ const jamb=pick(plan,["jamb_date","jambDate"]),waec=pick(plan,["waec_date","waecDate"]);
+ const subjects=asArray(plan,["subjects"]);
+ if(!jamb&&!waec&&!subjects.length){
+  body.append(el("p","No plan yet — add your dates and subjects above, then tap Save. 📝","muted"));return;
+ }
+ if(jamb)body.append(countdownLine("JAMB",jamb));
+ if(waec)body.append(countdownLine("WAEC",waec));
+ const upcoming=[daysUntil(jamb),daysUntil(waec)].filter(d=>d!==undefined&&d>=0);
+ const nearest=upcoming.length?Math.min.apply(null,upcoming):undefined;
+ const perDay=nearest===undefined?20:nearest<=14?60:nearest<=45?40:nearest<=90?30:20;
+ const focus=subjects.length?subjects[new Date().getDate()%subjects.length]:null;
+ const list=el("ul",undefined,"planlist");
+ list.append(el("li","⚡ Daily practice: "+perDay+" questions a day"+(nearest!==undefined?" ("+nearest+" days to your nearest exam)":"")+" — mix JAMB/WAEC TEST with the free daily challenge."));
+ list.append(el("li","🎓 Tutelage focus today: "+(focus?focus+" — revise one module lesson, then do its free module after-test.":"pick your subjects above and we will rotate a focus subject for you each day.")));
+ list.append(el("li","🔔 Reminders: check this plan and your countdown every morning; protect your 🔥 streak with the daily challenge, and ask a study partner to cheer you on."));
+ if(subjects.length)list.append(el("li","📚 Your subjects: "+subjects.join(", ")));
+ body.append(list);
+}
+async function loadExamPlan(){
+ try{
+  examPlanData=await api("/api/v1/advanced/exam-plan");
+  const jamb=pick(examPlanData,["jamb_date","jambDate"]),waec=pick(examPlanData,["waec_date","waecDate"]);
+  if(jamb)$("jambDate").value=String(jamb).slice(0,10);
+  if(waec)$("waecDate").value=String(waec).slice(0,10);
+  subjectChecks("examSubjects",asArray(examPlanData,["subjects"]));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  subjectChecks("examSubjects",[]);
+  $("examPlanMsg").textContent=friendlyError(e,"");
+ }
+ renderExamPlan();
+}
+$("examPlanSave").onclick=async()=>{
+ const subjects=checkedSubjects("examSubjects");
+ if(!$("jambDate").value&&!$("waecDate").value){$("examPlanMsg").textContent="Add at least one exam date first.";return}
+ if(!subjects.length){$("examPlanMsg").textContent="Tick at least one subject first.";return}
+ $("examPlanSave").disabled=true;$("examPlanMsg").textContent="Saving your plan…";
+ try{
+  const saved=await api("/api/v1/advanced/exam-plan",{
+   jamb_date:$("jambDate").value||null,
+   waec_date:$("waecDate").value||null,
+   subjects:subjects
+  },"PUT");
+  examPlanData=(saved&&typeof saved==="object"&&(saved.jamb_date||saved.waec_date||saved.subjects))?saved
+   :{jamb_date:$("jambDate").value||null,waec_date:$("waecDate").value||null,subjects:subjects};
+  $("examPlanMsg").textContent="✅ Exam plan saved. Your countdown and daily plan are updated.";
+  renderExamPlan();loadCountdown();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("examPlanMsg").textContent=friendlyError(e,"Could not save your plan — please try again.");
+ }finally{$("examPlanSave").disabled=false}
+};
+
+/* ---------- Study Partners ---------- */
+const ENCOURAGEMENTS=[
+ {id:"keep_going",label:"💪 Keep going!"},
+ {id:"great_work",label:"🌟 You can do it!"},
+ {id:"well_done",label:"🔥 Great streak!"},
+ {id:"study_today",label:"📚 Let's study today!"}
+];
+function partnerIdOf(person){
+ return pick(person,["id","request_id","partner_id","student_id","user_id"]);
+}
+async function partnerAction(button,path,body,okMsg){
+ button.disabled=true;
+ try{
+  await api(path,body||{});
+  $("partnerMsg").textContent=okMsg;
+  await loadPartners();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("partnerMsg").textContent=friendlyError(e,"That did not work — please try again.");
+  button.disabled=false;
+ }
+}
+function renderPeople(wrapId,people,emptyText,actions){
+ const wrap=$(wrapId);wrap.replaceChildren();
+ if(!people.length){wrap.append(el("p",emptyText,"muted"));return}
+ people.forEach(person=>{
+  const built=personCard(person);
+  actions(person,built.card);
+  wrap.append(built.card);
+ });
+}
+async function loadPartners(){
+ try{
+  const d=await api("/api/v1/advanced/partners");
+  const mySubjects=asArray(d,["my_subjects","subjects"]);
+  if(mySubjects.length)subjectChecks("partnerSubjects",mySubjects);
+  renderPeople("partnerDiscover",asArray(d,["discover","suggestions","available"]),
+   "No new partners to discover yet. Save your subjects above so we can match you. 🔎",
+   (person,card)=>{
+    const btn=el("button","Send partner request","btn");
+    btn.onclick=()=>partnerAction(btn,"/api/v1/advanced/partners/request",
+     {student_id:pick(person,["student_id","id","user_id"])},
+     "📩 Request sent to "+String(pick(person,["display_name","name"])||"your new partner")+"!");
+    card.append(btn);
+   });
+  renderPeople("partnerRequests",asArray(d,["requests","incoming_requests","pending_requests"]),
+   "No partner requests waiting for you. 📭",
+   (person,card)=>{
+    const id=partnerIdOf(person);
+    const accept=el("button","Accept ✅","btn");
+    accept.onclick=()=>partnerAction(accept,"/api/v1/advanced/partners/"+encodeURIComponent(id)+"/accept",{},"🎉 Partner added! Cheer each other on below.");
+    const decline=el("button","Decline","btn secondary");
+    decline.onclick=()=>partnerAction(decline,"/api/v1/advanced/partners/"+encodeURIComponent(id)+"/decline",{},"Request declined.");
+    card.append(accept,decline);
+   });
+  renderPeople("partnerList",asArray(d,["partners","my_partners"]),
+   "No partners yet — send a request above and study together. 🤝",
+   (person,card)=>{
+    const id=partnerIdOf(person);
+    const row=el("div",undefined,"row");
+    ENCOURAGEMENTS.forEach(msg=>{
+     const btn=el("button",msg.label,"btn secondary");
+     btn.onclick=()=>partnerAction(btn,"/api/v1/advanced/partners/"+encodeURIComponent(id)+"/encourage",
+      {message_id:msg.id},"💌 Encouragement sent!");
+     row.append(btn);
+    });
+    card.append(row);
+   });
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  const text=friendlyError(e,"Study Partners are not available yet.");
+  ["partnerDiscover","partnerRequests","partnerList"].forEach(id=>$(id).replaceChildren(el("p",text,"muted")));
+ }
+}
+$("partnerSubjectsSave").onclick=async()=>{
+ const subjects=checkedSubjects("partnerSubjects");
+ if(!subjects.length){$("partnerMsg").textContent="Tick at least one subject first.";return}
+ $("partnerSubjectsSave").disabled=true;$("partnerMsg").textContent="Saving your subjects…";
+ try{
+  await api("/api/v1/advanced/subjects",{subjects:subjects},"PUT");
+  $("partnerMsg").textContent="✅ Subjects saved — here are students studying the same subjects.";
+  await loadPartners();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("partnerMsg").textContent=friendlyError(e,"Could not save your subjects — please try again.");
+ }finally{$("partnerSubjectsSave").disabled=false}
+};
+
 /* ---------- Boot: each section loads independently ---------- */
 renderLessonCards();
+subjectChecks("examSubjects",[]);
+subjectChecks("partnerSubjects",[]);
 loadMe().then(loadCountdown);
-loadLeaderboard("overall");
+loadBundle();
+loadExamPlan().then(loadCountdown);
+loadPartners();
+loadLeaderboard();
 loadDaily();
 loadReferral();
 </script></body></html>

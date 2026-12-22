@@ -1,4 +1,5 @@
 """Server-priced Paystack checkout initialisation; never accepts a client-supplied amount."""
+import inspect
 import json
 import logging
 import os
@@ -8,7 +9,26 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 from uuid import uuid4
 
-from database import connection
+from database import (
+    BUNDLE_ALL_ACCESS_SERVICE_CODE,
+    BUNDLE_SERVICE_CODES,
+    WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO,
+    WEEKLY_BUNDLE_AMOUNT_KOBO,
+    WEEKLY_BUNDLE_DURATION_DAYS,
+    WEEKLY_BUNDLE_PRODUCT_CODE,
+    connection,
+    table_columns,
+)
+
+__all__ = [
+    "PaymentOrderError",
+    "WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO",
+    "WEEKLY_BUNDLE_AMOUNT_KOBO",
+    "WEEKLY_BUNDLE_DURATION_DAYS",
+    "WEEKLY_BUNDLE_PRODUCT_CODE",
+    "create_bundle_checkout",
+    "create_topic_checkout",
+]
 
 
 class PaymentOrderError(ValueError):
@@ -35,14 +55,17 @@ def _provider_failure_detail(exc):
     return detail
 
 
-def _initialise_with_paystack(email, reference, amount_kobo, callback_url, secret, opener=urlopen):
+def _initialise_with_paystack(email, reference, amount_kobo, callback_url, secret,
+                              opener=urlopen, currency="NGN", metadata=None):
+    """amount_kobo is the amount in minor units of `currency` (kobo for NGN)."""
     payload = {
         "email": email,
         "amount": amount_kobo,
-        "currency": "NGN",
+        "currency": currency,
         "reference": reference,
         "callback_url": callback_url,
-        "metadata": {"platform": "learnwise", "order_reference": reference},
+        "metadata": {"platform": "learnwise", "order_reference": reference,
+                     **(metadata or {})},
     }
     request = Request(
         "https://api.paystack.co/transaction/initialize",
@@ -68,22 +91,50 @@ def _initialise_with_paystack(email, reference, amount_kobo, callback_url, secre
     return {"authorization_url": data["authorization_url"], "access_code": data.get("access_code")}
 
 
-def create_topic_checkout(student_id, topic_id, opener=urlopen):
+def _checkout_config():
+    """Return (secret, base_url), failing closed when misconfigured.
+
+    Staging must only ever use a Paystack test secret: a non-sk_test_ secret
+    in APP_ENV=staging is refused before any order row or provider call, so
+    staging can never take a real payment.
+    """
     secret = os.environ.get("PAYSTACK_SECRET_KEY", "").strip()
     base_url = os.environ.get("PUBLIC_APP_URL", "").strip().rstrip("/")
     if not secret or not base_url.startswith("https://"):
         raise PaymentOrderError("checkout_not_configured", "Secure checkout is not configured.", 503)
+    if os.environ.get("APP_ENV", "").strip().lower() == "staging" and not secret.startswith("sk_test_"):
+        raise PaymentOrderError(
+            "staging_test_key_required",
+            "Staging checkout requires a Paystack test key.", 503)
+    return secret, base_url
+
+
+def _require_eligible_student(conn, student_id):
+    student = conn.execute(
+        """SELECT email FROM students
+           WHERE id=%s AND account_status='active' AND email_verified_at IS NOT NULL AND is_synthetic_qa=false
+           FOR SHARE""", (student_id,)
+    ).fetchone()
+    if not student:
+        raise PaymentOrderError("account_not_ready", "Verify your account before purchasing.", 403)
+    return student
+
+
+def _mark_order_failed(reference):
+    with connection() as conn:
+        conn.execute(
+            """UPDATE payment_transactions SET status='failed'
+               WHERE provider_reference=%s AND status='initialized'""", (reference,)
+        )
+
+
+def create_topic_checkout(student_id, topic_id, opener=urlopen):
+    secret, base_url = _checkout_config()
     if not re.fullmatch(r"[0-9a-fA-F-]{36}", str(topic_id)):
         raise PaymentOrderError("invalid_topic", "Choose a valid lesson.", 400)
     reference = "lw_" + uuid4().hex
     with connection() as conn:
-        student = conn.execute(
-            """SELECT email FROM students
-               WHERE id=%s AND account_status='active' AND email_verified_at IS NOT NULL AND is_synthetic_qa=false
-               FOR SHARE""", (student_id,)
-        ).fetchone()
-        if not student:
-            raise PaymentOrderError("account_not_ready", "Verify your account before purchasing.", 403)
+        student = _require_eligible_student(conn, student_id)
         topic = conn.execute(
             """SELECT t.id,t.title,t.price_kobo,t.currency,c.source_kind,v.version_code
                FROM topics t
@@ -118,11 +169,264 @@ def create_topic_checkout(student_id, topic_id, opener=urlopen):
         checkout = _initialise_with_paystack(email, reference, amount, base_url + "/payment-return",
                                              secret, opener=opener)
     except Exception:
-        with connection() as conn:
-            conn.execute(
-                """UPDATE payment_transactions SET status='failed'
-                   WHERE provider_reference=%s AND status='initialized'""", (reference,)
-            )
+        _mark_order_failed(reference)
         raise
     return {"reference": reference, "amount_kobo": amount, "currency": "NGN",
             "topic_title": topic["title"], **checkout}
+
+
+def _normalise_service_code(service_code):
+    code = str(service_code or "").strip().lower() \
+        .replace("-", "_").replace(" ", "_")
+    if not code or code == "bundle":
+        code = BUNDLE_ALL_ACCESS_SERVICE_CODE
+    if code not in BUNDLE_SERVICE_CODES:
+        raise PaymentOrderError(
+            "invalid_service",
+            "Choose a valid service: " + ", ".join(BUNDLE_SERVICE_CODES) + ".",
+            400)
+    return code
+
+
+def _normalise_country(country):
+    """2-letter code upper-cased; a country name is passed through for
+    advanced.price_for() to resolve (it returns the resolved code)."""
+    value = str(country or "").strip()
+    if not value:
+        return "NG"
+    if re.fullmatch(r"[A-Za-z]{2}", value):
+        return value.upper()
+    if re.fullmatch(r"[A-Za-z][A-Za-z .'-]{1,60}", value):
+        return value
+    raise PaymentOrderError("invalid_country", "Choose a valid country.", 400)
+
+
+def _advanced_price_for():
+    """advanced.price_for if that module/function is available, else None.
+
+    Imported lazily: advanced pulls in gamification/test_centre, and
+    checkout must keep working (NGN pricing) if it is unavailable.
+    """
+    try:
+        import advanced
+    except Exception:
+        return None
+    price_for = getattr(advanced, "price_for", None)
+    return price_for if callable(price_for) else None
+
+
+def _call_price_for(price_for, service_code, country):
+    """Call price_for with its own parameter names/order.
+
+    Current advanced.price_for(country, service=..., service_code=...)
+    takes country first; inspecting the signature keeps this correct if
+    the order/names change instead of silently pricing the wrong thing.
+    """
+    try:
+        params = inspect.signature(price_for).parameters
+    except (TypeError, ValueError):
+        params = {}
+    names = [name for name, param in params.items()
+             if param.kind in (param.POSITIONAL_ONLY,
+                               param.POSITIONAL_OR_KEYWORD,
+                               param.KEYWORD_ONLY)]
+    values = {"service_code": service_code, "service": service_code,
+              "country": country, "country_code": country}
+    kwargs = {name: values[name] for name in names if name in values}
+    if kwargs:
+        return price_for(**kwargs)
+    if any(param.kind == param.VAR_KEYWORD for param in params.values()):
+        return price_for(country=country, service_code=service_code)
+    return price_for(country, service_code)
+
+
+def _parse_price(result, service_code, country):
+    """price_for result -> (amount_minor, currency, service_code, country).
+
+    Accepts the current dict shape ({minor_units/amount_minor, currency,
+    service_code, country, amount=major units}) plus tuple/object/int
+    shapes. Minor units are always preferred over `amount`, which
+    advanced.price_for reports in major units.
+    """
+    if result is None:
+        return None
+    amount = currency = None
+    if isinstance(result, dict):
+        for key in ("amount_minor", "minor_units", "amount_kobo",
+                    "price_minor", "price_kobo"):
+            if result.get(key) is not None:
+                amount = result[key]
+                break
+        if amount is None and result.get("amount_major") is not None:
+            amount = round(float(result["amount_major"]) * 100)
+        currency = result.get("currency") or result.get("currency_code")
+        service_code = _normalise_service_code(
+            result.get("service_code") or result.get("service")
+            or service_code)
+        if result.get("country"):
+            country = _normalise_country(result["country"])
+    elif isinstance(result, (list, tuple)) and len(result) == 2:
+        first, second = result
+        if isinstance(first, str) and not isinstance(second, str):
+            currency, amount = first, second
+        else:
+            amount, currency = first, second
+    elif isinstance(result, int) and not isinstance(result, bool):
+        amount = result
+    else:
+        for attr in ("amount_minor", "minor_units", "amount_kobo"):
+            if getattr(result, attr, None) is not None:
+                amount = getattr(result, attr)
+                break
+        currency = getattr(result, "currency", None)
+    if isinstance(amount, float) and amount.is_integer():
+        amount = int(amount)
+    currency = str(currency or "").strip().upper()
+    if isinstance(amount, bool) or not isinstance(amount, int) \
+            or amount <= 0 or not re.fullmatch(r"[A-Z]{3}", currency):
+        raise PaymentOrderError(
+            "invalid_price", "This bundle has invalid payment settings.", 503)
+    return amount, currency, service_code, country
+
+
+def _bundle_price(service_code, country):
+    """(amount_minor, currency, service_code, country) for a weekly bundle.
+
+    advanced.price_for() prices other currencies in minor units when it
+    is available. NGN is always the fixed server price (per-service
+    200000 kobo, all_access 400000 kobo), including the no-price_for
+    fallback and price_for's unknown-country NGN fallback.
+    """
+    ngn_amount = WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO \
+        if service_code == BUNDLE_ALL_ACCESS_SERVICE_CODE \
+        else WEEKLY_BUNDLE_AMOUNT_KOBO
+    price_for = _advanced_price_for()
+    if price_for is None:
+        return ngn_amount, "NGN", service_code, \
+            country if len(country) == 2 else "NG"
+    try:
+        parsed = _parse_price(
+            _call_price_for(price_for, service_code, country),
+            service_code, country)
+    except PaymentOrderError:
+        raise
+    except Exception as exc:
+        # advanced.AdvancedError carries an HTTP-ish status; an unknown
+        # service/country is the caller's fault, anything else is ours.
+        if getattr(exc, "status", None) in (400, 404) \
+                or isinstance(exc, (ValueError, KeyError)):
+            raise PaymentOrderError(
+                "invalid_service", "Choose a valid service and country.",
+                400) from exc
+        logging.getLogger(__name__).error(
+            "advanced.price_for failed: %s", type(exc).__name__)
+        raise PaymentOrderError(
+            "price_unavailable", "Checkout is temporarily unavailable.",
+            503) from exc
+    if parsed is None:
+        if country in ("NG", "Nigeria", "nigeria"):
+            return ngn_amount, "NGN", service_code, "NG"
+        raise PaymentOrderError(
+            "unsupported_country",
+            "This bundle is not available in your country yet.", 400)
+    amount, currency, service_code, country = parsed
+    if currency == "NGN":
+        amount = ngn_amount
+    return amount, currency, service_code, country
+
+
+def _insert_bundle_order(conn, student_id, reference, amount, currency,
+                         service_code, country):
+    """Insert the weekly_bundle order row, tolerant of 029's progress.
+
+    product_code/currency are base columns. service_code/country (or
+    country_code) are stored when those columns exist; the terms are
+    also encoded in provider_payload when present so fulfilment can
+    recover the service even before the columns land. Column names come
+    from this fixed whitelist, never from the schema query result.
+    """
+    columns = table_columns(conn, "payment_transactions")[
+        "payment_transactions"]
+    insert_columns = ["student_id", "topic_id", "product_code", "provider",
+                      "provider_reference", "amount_kobo", "currency",
+                      "status"]
+    values = ["%s", "NULL", "%s", "'paystack'", "%s", "%s", "%s",
+              "'initialized'"]
+    params = [student_id, WEEKLY_BUNDLE_PRODUCT_CODE, reference, amount,
+              currency]
+    if "service_code" in columns:
+        insert_columns.append("service_code")
+        values.append("%s")
+        params.append(service_code)
+    for country_column in ("country", "country_code"):
+        if country_column in columns:
+            insert_columns.append(country_column)
+            values.append("%s")
+            params.append(country)
+    if "provider_payload" in columns:
+        terms = {"product_code": WEEKLY_BUNDLE_PRODUCT_CODE,
+                 "service_code": service_code, "country": country,
+                 "currency": currency, "amount_minor": amount}
+        try:
+            from psycopg.types.json import Jsonb
+            terms = Jsonb(terms)
+        except Exception:
+            terms = json.dumps(terms)
+        insert_columns.append("provider_payload")
+        values.append("%s")
+        params.append(terms)
+    conn.execute(
+        "INSERT INTO payment_transactions (%s) VALUES (%s)"
+        % (", ".join(insert_columns), ", ".join(values)),
+        tuple(params),
+    )
+
+
+def create_bundle_checkout(student_id, service_code="all_access",
+                           country="NG", opener=urlopen):
+    """Initialise a weekly-bundle checkout for an eligible student.
+
+    service_code is one service (study_partners, exam_plan, jamb_test,
+    waec_test) or 'all_access' (the default); no client-supplied amount
+    is accepted. NGN pricing is fixed server-side: per-service 200000
+    kobo (₦2,000), all_access 400000 kobo (₦4,000). Other currencies
+    come from advanced.price_for() in minor units when available, else
+    NGN pricing is used. The order row carries
+    product_code='weekly_bundle', topic_id NULL, and the
+    service_code/country/currency (columns when they exist, plus
+    provider_payload). Access is only granted later by
+    database.fulfil_verified_payment() after Paystack verification,
+    which grants bundle_entitlements for the stored service_code;
+    buying again stacks a further 7 days there. The staging sk_test_
+    guard in _checkout_config() runs before any pricing, DB or
+    provider work.
+    """
+    secret, base_url = _checkout_config()
+    service_code = _normalise_service_code(service_code)
+    country = _normalise_country(country)
+    amount, currency, service_code, country = _bundle_price(
+        service_code, country)
+    reference = "lw_" + uuid4().hex
+    with connection() as conn:
+        student = _require_eligible_student(conn, student_id)
+        _insert_bundle_order(conn, student_id, reference, amount, currency,
+                             service_code, country)
+        email = student["email"]
+    try:
+        checkout = _initialise_with_paystack(
+            email, reference, amount, base_url + "/payment-return", secret,
+            opener=opener, currency=currency,
+            metadata={"product_code": WEEKLY_BUNDLE_PRODUCT_CODE,
+                      "service_code": service_code, "country": country})
+    except Exception:
+        _mark_order_failed(reference)
+        raise
+    product_title = "Weekly bundle (7 days)" \
+        if service_code == BUNDLE_ALL_ACCESS_SERVICE_CODE \
+        else "Weekly bundle - %s (7 days)" % service_code
+    return {"reference": reference, "amount_kobo": amount,
+            "amount_minor": amount, "currency": currency,
+            "product_code": WEEKLY_BUNDLE_PRODUCT_CODE,
+            "service_code": service_code, "country": country,
+            "topic_id": None, "product_title": product_title,
+            **checkout}

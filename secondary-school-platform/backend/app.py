@@ -468,6 +468,17 @@ def start_assessment_attempt(attempt_id):
     if not student:
         return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
     data = request.get_json(silent=True) or {}
+    if data.get("kind") == "exam":
+        from advanced import has_service
+        service = "jamb_test" if str(data.get("exam")).upper() == "JAMB" else "waec_test"
+        try:
+            if not has_service(student_id, service):
+                return jsonify({"error": "bundle_required",
+                                "message": "JAMB/WAEC exam practice is part of the \u20a62,000/week bundle. Module after-tests stay free.",
+                                "price_kobo": 200000, "service_code": service}), 402
+        except Exception:
+            app.logger.exception("Bundle check failed")
+            return jsonify({"error": "bundle_unavailable"}), 503
     try:
         return jsonify(start_attempt(student["student_id"], attempt_id,
                                      data.get("accepted"), data.get("policy_version"))), 200
@@ -2125,6 +2136,121 @@ def gamification_referral_claim():
     return _game(lambda sid, name, cls: claim_referral(
         sid, data.get("code"), name, cls))
 
+# --- Advanced: study partners, exam plan, weekly bundle, global board ---
+def _advanced(call, status=200, paid=False):
+    from advanced import AdvancedError, has_service
+    who = _game_student()
+    if not who:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    sid, name, cls = who
+    try:
+        if paid and not has_service(sid, paid if isinstance(paid, str) else "all_access"):
+            return jsonify({"error": "bundle_required",
+                            "message": "This advanced feature is part of the \u20a62,000/week bundle.",
+                            "price_kobo": 200000}), 402
+        return jsonify(call(sid, name, cls)), status
+    except AdvancedError as exc:
+        return jsonify({"error": "advanced_error", "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Advanced request failed")
+        return jsonify({"error": "advanced_unavailable"}), 503
+
+
+@app.get("/api/v1/advanced/bundle/status")
+def advanced_bundle_status():
+    from advanced import bundle_status
+    return _advanced(lambda sid, n, c: bundle_status(sid))
+
+
+@app.post("/api/v1/advanced/bundle/checkout")
+def advanced_bundle_checkout():
+    if not _feature_enabled("PAYMENTS_ENABLED"):
+        return jsonify({"error": "payments_disabled"}), 503
+    from payment_orders import create_bundle_checkout, PaymentOrderError
+    who = _game_student()
+    if not who:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        data = request.get_json(silent=True) or {}
+        return jsonify(create_bundle_checkout(who[0], data.get("service_code") or "all_access", data.get("country") or "NG")), 201
+    except PaymentOrderError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Bundle checkout failed")
+        return jsonify({"error": "checkout_unavailable"}), 503
+
+
+@app.post("/api/v1/advanced/bundle/redeem")
+def advanced_bundle_redeem():
+    from advanced import redeem_free_week
+    data = request.get_json(silent=True) or {}
+    return _advanced(lambda sid, n, c: redeem_free_week(sid, service_code=data.get("service_code") or "all_access"))
+
+
+@app.put("/api/v1/advanced/subjects")
+def advanced_subjects():
+    from advanced import set_subjects
+    data = request.get_json(silent=True) or {}
+    return _advanced(lambda sid, n, c: set_subjects(sid, data.get("subjects")), paid="study_partners")
+
+
+@app.get("/api/v1/advanced/partners")
+def advanced_partners():
+    from advanced import discover, list_partners, list_requests, get_subjects, partner_leaderboard
+    def call(sid, n, c):
+        return {"discover": discover(sid, n, c).get("items", []),
+                "partners": list_partners(sid).get("items", []),
+                "requests": list_requests(sid),
+                "my_subjects": get_subjects(sid).get("subjects", []),
+                "partner_leaderboard": partner_leaderboard(sid)}
+    return _advanced(call, paid="study_partners")
+
+
+@app.post("/api/v1/advanced/partners/request")
+def advanced_partner_request():
+    from advanced import request_partner
+    data = request.get_json(silent=True) or {}
+    return _advanced(lambda sid, n, c: request_partner(sid, data.get("student_id")), 201, paid="study_partners")
+
+
+@app.post("/api/v1/advanced/partners/<partner_id>/accept")
+def advanced_partner_accept(partner_id):
+    from advanced import accept_partner
+    return _advanced(lambda sid, n, c: accept_partner(sid, partner_id), paid="study_partners")
+
+
+@app.post("/api/v1/advanced/partners/<partner_id>/decline")
+def advanced_partner_decline(partner_id):
+    from advanced import decline_partner
+    return _advanced(lambda sid, n, c: decline_partner(sid, partner_id), paid="study_partners")
+
+
+@app.post("/api/v1/advanced/partners/<partner_id>/encourage")
+def advanced_partner_encourage(partner_id):
+    from advanced import send_encouragement
+    data = request.get_json(silent=True) or {}
+    return _advanced(lambda sid, n, c: send_encouragement(
+        sid, partner_id, data.get("message_id")), 201, paid="study_partners")
+
+
+@app.put("/api/v1/advanced/exam-plan")
+def advanced_exam_plan_put():
+    from advanced import set_exam_dates
+    data = request.get_json(silent=True) or {}
+    return _advanced(lambda sid, n, c: set_exam_dates(
+        sid, data.get("jamb_date"), data.get("waec_date"), data.get("subjects")), paid="exam_plan")
+
+
+@app.get("/api/v1/advanced/exam-plan")
+def advanced_exam_plan_get():
+    from advanced import get_plan
+    return _advanced(lambda sid, n, c: get_plan(sid), paid="exam_plan")
+
+
+@app.get("/api/v1/advanced/leaderboard")
+def advanced_leaderboard():
+    from advanced import global_leaderboard
+    return _advanced(lambda sid, n, c: global_leaderboard(sid))
 
 
 if __name__ == "__main__":

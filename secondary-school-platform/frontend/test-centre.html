@@ -12,6 +12,12 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 .muted{color:#65738a;font-size:13px}.hidden{display:none}.warn{background:#fff3df;color:#8a3d00;padding:12px;border-radius:10px;font-weight:700}
 .choice{display:block;border:1px solid #dfe4ec;border-radius:10px;padding:12px;margin:8px 0}.choice input{width:auto;margin-right:10px}
 .timer{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.bundle{background:#fff8e9;border:1px solid #f4d98c;color:#5c4300;padding:14px;border-radius:12px;margin:14px 0}
+.bundle.active{background:#e5f7ef;border-color:#9fd8bb;color:#14532d}
+.bundle .price{font-size:22px;font-weight:900}
+.free{display:inline-block;background:#137a4a;color:#fff;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:900;vertical-align:middle}
+.bundle select{width:auto;min-width:230px}
+.bundle label{display:inline-block;margin:0 8px 0 0}
 .noselect{user-select:none;-webkit-user-select:none}.score{font-size:34px;font-weight:800}
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
 <body><header><b>Think Tank</b><div>Test Centre · <a href="/fun.html" style="color:#6ee7bd">🎮 Fun Zone</a> · <a href="/index.html" style="color:#cfe0ff">Home</a></div></header><main>
@@ -21,8 +27,24 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 <div class="tabs" role="tablist">
 <button data-kind="JAMB" aria-selected="true">JAMB TEST</button>
 <button data-kind="WAEC" aria-selected="false">WAEC TEST</button>
-<button data-kind="module" aria-selected="false">Module after-test</button>
+<button data-kind="module" aria-selected="false">Module after-test · FREE</button>
 </div>
+<div class="bundle" id="bundleBanner" aria-live="polite">
+<p style="margin:0 0 8px"><strong id="bundleTitle">🎟️ Pass required</strong></p>
+<p style="margin:0 0 10px" id="bundleText">JAMB TEST and WAEC TEST are <span class="price">₦2,000/week</span> each in Nigeria, or get <strong>All-Access</strong> (Study Partners, Exam Plan, JAMB TEST and WAEC TEST) for <span class="price">₦4,000/week</span>. Course modules and module after-tests are <span class="free">FREE</span>.</p>
+<p style="margin:0 0 10px"><label for="country">Your country</label><select id="country">
+<option value="NG">Nigeria (NG) — NGN 2,000 / service</option>
+<option value="GH">Ghana (GH) — GHS 20 / service</option>
+<option value="SL">Sierra Leone (SL) — SLE 4 / service</option>
+<option value="LR">Liberia (LR) — LRD 240 / service</option>
+<option value="GM">The Gambia (GM) — GMD 100 / service</option>
+</select></p>
+<p class="row" style="justify-content:flex-start;margin:0"><button class="btn" id="bundleBuy">Buy JAMB TEST — ₦2,000/week</button>
+<button class="btn" id="bundleBuyAll">Buy All-Access — ₦4,000/week</button>
+<button class="btn secondary" id="bundleRedeem">Redeem a free week</button></p>
+<p class="muted" id="bundleMsg" aria-live="polite" style="margin:8px 0 0"></p>
+</div>
+<div class="bundle active hidden" id="freeNote"><p style="margin:0"><span class="free">FREE</span> Module after-tests are free — no bundle needed. 🎉</p></div>
 <div class="grid">
 <div><label for="subject">Subject</label><select id="subject"></select></div>
 <div id="yearWrap"><label for="year">Year</label><select id="year"></select>
@@ -61,15 +83,132 @@ function memePrefix(){return $("memeToggle").checked?"😂 No cap: ":""}
 $("memeToggle").addEventListener("change",()=>document.querySelectorAll("[data-explanation]").forEach(n=>{n.textContent=" · "+memePrefix()+(n.dataset.explanation||"")}));
 let kind="JAMB",catalogue=null,attempt=null,questions=[],answers={},index=0,deadline=0,timer=null,active=false,lastViolation=0;
 function cookie(n){const v=document.cookie.split("; ").find(x=>x.startsWith(n+"="));return v?decodeURIComponent(v.slice(n.length+1)):""}
-async function api(path,options={}){const r=await fetch(path,{credentials:"same-origin",...options,headers:{"Content-Type":"application/json","X-CSRF-Token":cookie("learnwise_csrf"),...(options.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.message||d.error||"Request failed");return d}
+async function api(path,options={}){const r=await fetch(path,{credentials:"same-origin",...options,headers:{"Content-Type":"application/json","X-CSRF-Token":cookie("learnwise_csrf"),...(options.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok){const e=Error(d.message||d.error||"Request failed");e.status=r.status;e.code=d.error||d.code||"";throw e}return d}
 function minutes(n){return Math.max(1,Math.ceil(n*40/60))}
 function timing(){$("timing").textContent="Time allowed: "+minutes(Number($("count").value||0))+" minutes (40 minutes for 60 questions, pro-rated)."}
 $("count").addEventListener("input",timing);
+let bundleStatus=null;
+const COUNTRIES={
+ NG:{label:"Nigeria",currency:"NGN",symbol:"\u20A6",perService:2000},
+ GH:{label:"Ghana",currency:"GHS",symbol:"GH\u20B5",perService:20},
+ SL:{label:"Sierra Leone",currency:"SLE",symbol:"Le ",perService:4},
+ LR:{label:"Liberia",currency:"LRD",symbol:"L$",perService:240},
+ GM:{label:"The Gambia",currency:"GMD",symbol:"D",perService:100}
+};
+function selectedCountry(){const v=$("country").value;return COUNTRIES[v]?v:"NG"}
+function priceText(multiplier){
+ const c=COUNTRIES[selectedCountry()];
+ return c.symbol+(c.perService*multiplier).toLocaleString();
+}
+function serviceCode(){return kind==="WAEC"?"waec_test":"jamb_test"}
+function serviceEntry(code){
+ const services=bundleStatus&&bundleStatus.services;
+ if(services&&typeof services==="object"&&services[code]!==undefined){
+  const entry=services[code];
+  return typeof entry==="object"&&entry!==null?entry:{active:!!entry};
+ }
+ return null;
+}
+function serviceState(code){
+ const entry=serviceEntry(code);
+ const allEntry=code==="all_access"?entry:serviceEntry("all_access");
+ const legacyActive=!!(bundleStatus&&bundleStatus.active);
+ const allActive=!!(allEntry&&allEntry.active)||legacyActive;
+ const ownActive=!!(entry&&entry.active)||(code==="all_access"&&legacyActive);
+ const creditsRaw=(entry&&pickCredits(entry))??
+  (bundleStatus&&pickCredits(bundleStatus));
+ return {
+  active:ownActive||allActive,
+  viaAllAccess:!ownActive&&allActive,
+  expiresAt:(entry&&(entry.expires_at||entry.expiry||entry.ends_at))||
+   (allEntry&&(allEntry.expires_at||allEntry.expiry||allEntry.ends_at))||
+   (legacyActive&&bundleStatus?bundleStatus.expires_at:undefined),
+  credits:creditsRaw===undefined||creditsRaw===null?0:Number(creditsRaw)||0,
+  known:!!bundleStatus
+ };
+}
+function pickCredits(obj){
+ if(obj.free_week_credits!==undefined&&obj.free_week_credits!==null)return obj.free_week_credits;
+ if(obj.credits!==undefined&&obj.credits!==null)return obj.credits;
+ return undefined;
+}
+function showBundle(){
+ const exam=kind!=="module";
+ $("bundleBanner").classList.toggle("hidden",!exam);
+ $("freeNote").classList.toggle("hidden",exam);
+ if(!exam)return;
+ const state=serviceState(serviceCode());
+ const allState=serviceState("all_access");
+ const c=COUNTRIES[selectedCountry()];
+ if(state.active){
+  $("bundleBanner").classList.add("active");
+  $("bundleTitle").textContent="✅ "+kind+" TEST active"+(state.viaAllAccess?" via All-Access":"");
+  $("bundleText").textContent="Your "+kind+" TEST pass is active"+
+   (state.expiresAt?" until "+new Date(state.expiresAt).toLocaleString():"")+
+   " — good luck! 🍀 Buying again adds another week. Module after-tests stay FREE.";
+ }else{
+  $("bundleBanner").classList.remove("active");
+  $("bundleTitle").textContent="🎟️ "+kind+" TEST pass required";
+  $("bundleText").textContent=kind+" TEST is "+priceText(1)+"/week in "+c.label+
+   " ("+c.currency+" "+c.perService.toLocaleString()+"). Or get All-Access — Study Partners, "+
+   "Exam Plan, JAMB TEST and WAEC TEST — for "+priceText(2)+"/week ("+c.currency+" "+
+   (c.perService*2).toLocaleString()+"). Course modules and module after-tests are FREE."+
+   (state.credits>0?" You have "+state.credits+" free-week credit"+(state.credits===1?"":"s")+" to redeem. 🎁":"");
+ }
+ $("bundleBuy").textContent="Buy "+kind+" TEST — "+priceText(1)+"/week";
+ $("bundleBuyAll").textContent="Buy All-Access — "+priceText(2)+"/week";
+ $("bundleBuyAll").disabled=allState.active&&!state.viaAllAccess;
+ $("bundleRedeem").disabled=state.known&&state.credits<=0;
+ $("bundleRedeem").textContent=state.credits>0
+  ?"Redeem a free week of "+kind+" TEST ("+state.credits+" left)"
+  :"Redeem a free week"+(state.known?" (none yet)":"");
+}
+async function loadBundle(){
+ try{bundleStatus=await api("/api/v1/advanced/bundle/status",{method:"GET"})}
+ catch(e){bundleStatus=null;
+  if(e.status===401||e.status===403)$("bundleMsg").textContent="Sign in first, then buy or redeem your pass.";}
+ showBundle();
+}
+async function checkoutService(code,button){
+ button.disabled=true;$("bundleMsg").textContent="Opening secure checkout…";
+ try{
+  const d=await api("/api/v1/advanced/bundle/checkout",
+   {method:"POST",body:JSON.stringify({service_code:code,country:selectedCountry()})});
+  const url=d.authorization_url||d.url||d.checkout_url;
+  if(url&&/^https?:\/\//.test(String(url))){location.href=String(url);return}
+  $("bundleMsg").textContent="Checkout did not return a payment link — please try again.";
+ }catch(e){
+  $("bundleMsg").textContent=(e.status===401||e.status===403)?"Sign in first, then buy your pass.":"Could not start checkout — please try again.";
+ }finally{button.disabled=false;showBundle()}
+}
+$("bundleBuy").onclick=()=>checkoutService(serviceCode(),$("bundleBuy"));
+$("bundleBuyAll").onclick=()=>checkoutService("all_access",$("bundleBuyAll"));
+$("bundleRedeem").onclick=async()=>{
+ $("bundleRedeem").disabled=true;$("bundleMsg").textContent="Redeeming your free week…";
+ try{
+  await api("/api/v1/advanced/bundle/redeem",
+   {method:"POST",body:JSON.stringify({service_code:serviceCode()})});
+  $("bundleMsg").textContent="🎉 Free week redeemed! "+kind+" TEST is unlocked.";
+  await loadBundle();
+ }catch(e){
+  $("bundleMsg").textContent=(e.status===401||e.status===403)?"Sign in first, then redeem your free week.":"Could not redeem — you may have no free-week credit left.";
+  loadBundle();
+ }
+};
+try{
+ const savedCountry=localStorage.getItem("thinktank_country");
+ if(savedCountry&&COUNTRIES[savedCountry])$("country").value=savedCountry;
+}catch(e){}
+$("country").addEventListener("change",()=>{
+ try{localStorage.setItem("thinktank_country",selectedCountry())}catch(e){}
+ showBundle();
+});
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
  kind=b.dataset.kind;
  document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));
  $("yearWrap").classList.toggle("hidden",kind==="module");
  $("classWrap").classList.toggle("hidden",kind!=="module");
+ showBundle();
  fillYears();});
 function fillYears(){if(!catalogue||kind==="module")return;const years=catalogue.exams[kind].years;
  $("year").replaceChildren(...years.slice().reverse().map(y=>{const o=document.createElement("option");o.value=y;o.textContent=y;return o}));}
@@ -101,7 +240,12 @@ $("start").onclick=async()=>{try{
  $("setup").classList.add("hidden");$("result").classList.add("hidden");$("test").classList.remove("hidden");
  render();tick();timer=setInterval(tick,500);
  try{await document.documentElement.requestFullscreen()}catch(e){}
-}catch(e){$("msg").textContent=e.message+" (You may need to sign in at /account first.)"}};
+}catch(e){
+ if(e.status===402||e.code==="bundle_required"){
+  $("msg").textContent="🎟️ This exam test needs a "+kind+" TEST pass ("+priceText(1)+"/week) or All-Access ("+priceText(2)+"/week). Buy one or redeem a free week above — module after-tests stay FREE.";
+  loadBundle();
+  $("bundleBanner").scrollIntoView({behavior:"smooth",block:"center"});
+ }else $("msg").textContent=e.message+" (You may need to sign in at /account first.)"}};
 function render(){const q=questions[index],area=$("questionArea");area.replaceChildren();
  const head=document.createElement("p");head.className="muted";
  head.textContent="Question "+(index+1)+" of "+questions.length+(q.topic?" · "+q.topic:"");area.append(head);
@@ -156,5 +300,5 @@ document.addEventListener("contextmenu",e=>{if(active)e.preventDefault()});
  document.addEventListener(n,e=>{if(active)e.preventDefault()}));
 document.addEventListener("keydown",e=>{if(active&&(e.ctrlKey||e.metaKey)&&
  ["c","x","v","a","p","s"].includes(e.key.toLowerCase()))e.preventDefault()});
-load();
+load();loadBundle();showBundle();
 </script></body></html>

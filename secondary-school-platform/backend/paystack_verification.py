@@ -49,12 +49,12 @@ def verify_paystack_transaction(reference, expected_amount_kobo, secret=None, op
     amount = data.get("amount")
     if isinstance(amount, bool) or not isinstance(amount, int) or amount != expected_amount_kobo:
         raise PaystackVerificationError("Transaction amount mismatch")
-    if data.get("currency") != "NGN":
+    if data.get("currency") not in {"NGN","GHS","SLE","SLL","LRD","GMD"}:
         raise PaystackVerificationError("Transaction currency is not supported")
     return {
         "reference": reference.strip(),
         "amount_kobo": amount,
-        "currency": "NGN",
+        "currency": data.get("currency"),
         "status": "success",
         "paid_at": data.get("paid_at"),
     }

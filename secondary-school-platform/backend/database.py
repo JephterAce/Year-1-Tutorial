@@ -9,6 +9,21 @@ from contextlib import contextmanager
 import psycopg
 from psycopg.rows import dict_row
 
+# Server-side weekly-bundle terms. The amount is never client-supplied;
+# payment_orders re-exports these constants for checkout initialisation.
+# NGN pricing: one service is ₦2,000/week, all-access is ₦4,000/week.
+# Other currencies are priced in minor units by advanced.price_for() at
+# checkout time and stored on the payment row; fulfilment below only
+# checks the verified amount/currency against that stored row.
+WEEKLY_BUNDLE_PRODUCT_CODE = "weekly_bundle"
+WEEKLY_BUNDLE_AMOUNT_KOBO = 200000  # ₦2,000, per service
+WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO = 400000  # ₦4,000, all access
+WEEKLY_BUNDLE_DURATION_DAYS = 7
+BUNDLE_ALL_ACCESS_SERVICE_CODE = "all_access"
+# Mirrors advanced.SERVICES / the 029 bundle_entitlements CHECK constraint.
+BUNDLE_SERVICE_CODES = ("study_partners", "exam_plan", "jamb_test",
+                        "waec_test", BUNDLE_ALL_ACCESS_SERVICE_CODE)
+
 
 def database_url():
     return os.environ.get("DATABASE_URL")
@@ -21,6 +36,112 @@ def connection():
         raise RuntimeError("DATABASE_URL is not configured")
     with psycopg.connect(url, row_factory=dict_row, connect_timeout=5) as conn:
         yield conn
+
+
+def table_columns(conn, *tables):
+    """{table: {column, ...}} from information_schema (public schema).
+
+    Lets payment code stay tolerant while migration 029 adds the
+    service_code/country columns: callers only reference optional columns
+    that actually exist, using a fixed whitelist of column names (never
+    names taken from the query result). An unreadable/empty result means
+    "no optional columns known", i.e. the pre-029 base schema.
+    """
+    found = {table: set() for table in tables}
+    if not tables:
+        return found
+    placeholders = ",".join(["%s"] * len(tables))
+    try:
+        cursor = conn.execute(
+            "SELECT table_name, column_name FROM information_schema.columns "
+            "WHERE table_schema='public' AND table_name IN (%s)" % placeholders,
+            tuple(tables),
+        )
+        rows = cursor.fetchall() if hasattr(cursor, "fetchall") else []
+    except Exception:
+        return found
+    for row in rows or []:
+        try:
+            table, column = row["table_name"], row["column_name"]
+        except Exception:
+            continue
+        if table in found and column:
+            found[table].add(str(column))
+    return found
+
+
+def _normalise_service_code(value):
+    """Stored service_code -> clean code or None (legacy/unknown rows)."""
+    if value is None:
+        return None
+    code = str(value).strip().lower().replace("-", "_").replace(" ", "_")
+    if code == "bundle":
+        code = BUNDLE_ALL_ACCESS_SERVICE_CODE
+    return code or None
+
+
+def _payment_service_and_country(payment):
+    """(service_code, country) for a payment row.
+
+    Falls back to the checkout terms payment_orders encodes in
+    provider_payload when the service_code/country columns do not exist
+    yet, so a per-service purchase is not silently upgraded.
+    """
+    service_code = _normalise_service_code(payment.get("service_code"))
+    country = payment.get("country")
+    country = str(country).strip().upper() if country else None
+    payload = payment.get("provider_payload")
+    if isinstance(payload, dict):
+        if service_code is None:
+            service_code = _normalise_service_code(payload.get("service_code"))
+        if not country and payload.get("country"):
+            country = str(payload["country"]).strip().upper() or None
+    return service_code, country
+
+
+def _validate_bundle_terms(payment):
+    """Check a weekly-bundle row's terms; return its service_code.
+
+    NGN amounts are fixed server-side (per-service ₦2,000, all-access
+    ₦4,000). Rows with no stored service_code are legacy/pre-column
+    orders and may carry either amount. Non-NGN rows were priced in
+    minor units by advanced.price_for() at checkout, so here any
+    positive amount is accepted provided the verified transaction
+    matches the stored row (checked by the caller).
+    """
+    if payment["topic_id"] is not None:
+        raise ValueError("Weekly-bundle order has invalid payment terms")
+    service_code, _country = _payment_service_and_country(payment)
+    if service_code is not None and service_code not in BUNDLE_SERVICE_CODES:
+        raise ValueError("Weekly-bundle order has invalid payment terms")
+    if payment["currency"] == "NGN":
+        if service_code == BUNDLE_ALL_ACCESS_SERVICE_CODE:
+            expected = {WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO}
+        elif service_code:
+            expected = {WEEKLY_BUNDLE_AMOUNT_KOBO}
+        else:
+            expected = {WEEKLY_BUNDLE_AMOUNT_KOBO,
+                        WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO}
+        if payment["amount_kobo"] not in expected:
+            raise ValueError("Weekly-bundle order has invalid payment terms")
+    elif not isinstance(payment["amount_kobo"], int) \
+            or isinstance(payment["amount_kobo"], bool) \
+            or payment["amount_kobo"] <= 0:
+        raise ValueError("Weekly-bundle order has invalid payment terms")
+    return service_code
+
+
+def _payment_select_expressions(columns):
+    """SELECT expressions for optional payment columns (whitelisted)."""
+    service = "p.service_code" if "service_code" in columns else "NULL"
+    if "country" in columns:
+        country = "p.country"
+    elif "country_code" in columns:
+        country = "p.country_code"
+    else:
+        country = "NULL"
+    payload = "p.provider_payload" if "provider_payload" in columns else "NULL"
+    return service, country, payload
 
 
 def database_ready():
@@ -85,47 +206,68 @@ def fulfil_verified_payment(reference, verified_transaction):
 
     if not isinstance(verified_transaction, dict):
         raise ValueError("A verified transaction is required")
+    verified_currency = verified_transaction.get("currency")
     if (
         verified_transaction.get("reference") != reference
         or verified_transaction.get("status") != "success"
-        or verified_transaction.get("currency") != "NGN"
+        or not isinstance(verified_currency, str)
+        or len(verified_currency.strip()) != 3
+        or not verified_currency.strip().isalpha()
         or isinstance(verified_transaction.get("amount_kobo"), bool)
         or not isinstance(verified_transaction.get("amount_kobo"), int)
         or verified_transaction["amount_kobo"] <= 0
     ):
         raise ValueError("Verified transaction does not match the expected payment")
+    verified_currency = verified_currency.strip().upper()
 
     dedupe_key = "paystack:owner-alert:" + hashlib.sha256(reference.encode("utf-8")).hexdigest()
     event_id = "paystack:charge.success:" + hashlib.sha256(reference.encode("utf-8")).hexdigest()
     minimal_event = {
         "reference": reference,
         "amount": verified_transaction["amount_kobo"],
-        "currency": "NGN",
+        "currency": verified_currency,
         "status": "success",
     }
 
+    service_code = None
     with connection() as conn:
+        columns = table_columns(conn, "payment_transactions",
+                                "bundle_entitlements")
+        service_expr, country_expr, payload_expr = _payment_select_expressions(
+            columns["payment_transactions"])
+        # LEFT JOIN: weekly-bundle orders have topic_id NULL and no topic row.
+        # Optional service_code/country are selected only when 029 has
+        # added them; otherwise NULL and provider_payload is the fallback.
         payment = conn.execute(
             """
-            SELECT p.id, p.student_id, p.topic_id, p.provider_reference,
-                   p.amount_kobo, p.currency, p.status, t.title
+            SELECT p.id, p.student_id, p.topic_id, p.product_code,
+                   p.provider_reference, p.amount_kobo, p.currency, p.status,
+                   %s AS service_code, %s AS country,
+                   %s AS provider_payload, t.title
             FROM payment_transactions p
-            JOIN topics t ON t.id = p.topic_id
-            WHERE p.provider = 'paystack' AND p.provider_reference = %s
+            LEFT JOIN topics t ON t.id = p.topic_id
+            WHERE p.provider = 'paystack' AND p.provider_reference = %%s
             FOR UPDATE OF p
-            """,
+            """ % (service_expr, country_expr, payload_expr),
             (reference,),
         ).fetchone()
         if not payment:
             raise ValueError("No pending Learnwise order matches this payment reference")
+        payment = dict(payment)
+        payment["currency"] = str(payment.get("currency") or "").strip().upper()
         if (
             payment["amount_kobo"] != verified_transaction["amount_kobo"]
-            or payment["currency"] != "NGN"
+            or payment["currency"] != verified_currency
             or payment["provider_reference"] != verified_transaction["reference"]
         ):
             raise ValueError("Verified transaction does not match the Learnwise order")
         if payment["status"] not in ("initialized", "pending", "successful"):
             raise ValueError("Learnwise order is not eligible for fulfilment")
+        is_bundle = payment.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE
+        if is_bundle:
+            service_code = _validate_bundle_terms(payment)
+        elif payment["topic_id"] is None:
+            raise ValueError("Learnwise order has no product to fulfil")
 
         conn.execute(
             """
@@ -144,20 +286,87 @@ def fulfil_verified_payment(reference, verified_transaction):
                 """,
                 (Jsonb(minimal_event), payment["id"]),
             )
-        conn.execute(
-            """
-            INSERT INTO entitlements(student_id,topic_id,payment_id,grant_reason)
-            VALUES (%s,%s,%s,'purchase')
-            ON CONFLICT (student_id,topic_id,payment_id) DO NOTHING
-            """,
-            (payment["student_id"], payment["topic_id"], payment["id"]),
-        )
+        if is_bundle:
+            # Serialise stacking per student so two different bundle payments
+            # fulfilled concurrently cannot both start from the same expiry.
+            # (Replay of this same payment is already serialised by the
+            # FOR UPDATE lock on the payment row above.)
+            conn.execute(
+                "SELECT id FROM students WHERE id=%s FOR UPDATE",
+                (payment["student_id"],),
+            ).fetchone()
+            # Stacking: start at the latest unexpired expiry for this
+            # service (or all-access, which already covers it; legacy rows
+            # with service_code NULL count as all-access), otherwise now.
+            # source_ref is the payment id, unique in bundle_entitlements, so
+            # a webhook replay inserts nothing and does not extend access.
+            # Bare ON CONFLICT DO NOTHING matches a unique constraint on
+            # either (source_ref) or (source, source_ref).
+            # service_code/id columns are only referenced when they exist
+            # (029 adds service_code; id has no default there, so supply
+            # gen_random_uuid() when the column is present).
+            grant_service = service_code or BUNDLE_ALL_ACCESS_SERVICE_CODE
+            entitlement_columns = columns["bundle_entitlements"]
+            insert_columns, select_values, params = [], [], []
+            if "id" in entitlement_columns:
+                insert_columns.append("id")
+                select_values.append("gen_random_uuid()")
+            insert_columns += ["student_id", "source", "source_ref"]
+            select_values += ["%s", "'paystack'", "%s"]
+            params += [payment["student_id"], str(payment["id"])]
+            if "service_code" in entitlement_columns:
+                insert_columns.append("service_code")
+                select_values.append("%s")
+                params.append(grant_service)
+            insert_columns += ["starts_at", "expires_at"]
+            select_values += ["bundle_window.starts_at",
+                              "bundle_window.starts_at + interval '7 days'"]
+            stacking_filter, stacking_params = "", []
+            if "service_code" in entitlement_columns:
+                stacking_filter = (
+                    "AND COALESCE(service_code, 'all_access') "
+                    "IN (%s, 'all_access')")
+                stacking_params = [grant_service]
+            conn.execute(
+                """
+                INSERT INTO bundle_entitlements (%s)
+                SELECT %s
+                FROM (
+                    SELECT GREATEST(
+                               now(),
+                               COALESCE(
+                                   (SELECT MAX(expires_at)
+                                      FROM bundle_entitlements
+                                     WHERE student_id = %%s
+                                       AND expires_at > now()
+                                       %s),
+                                   now())
+                           ) AS starts_at
+                ) AS bundle_window
+                ON CONFLICT DO NOTHING
+                """ % (", ".join(insert_columns), ", ".join(select_values),
+                       stacking_filter),
+                tuple(params + [payment["student_id"]] + stacking_params),
+            )
+            product_label = "Weekly bundle (7 days)" \
+                if grant_service == BUNDLE_ALL_ACCESS_SERVICE_CODE \
+                else "Weekly bundle - %s (7 days)" % grant_service
+        else:
+            conn.execute(
+                """
+                INSERT INTO entitlements(student_id,topic_id,payment_id,grant_reason)
+                VALUES (%s,%s,%s,'purchase')
+                ON CONFLICT (student_id,topic_id,payment_id) DO NOTHING
+                """,
+                (payment["student_id"], payment["topic_id"], payment["id"]),
+            )
+            product_label = payment["title"]
         email_payload = {
             "reference": reference,
             "amount_major": verified_transaction["amount_kobo"] / 100,
-            "currency": "NGN",
+            "currency": verified_currency,
             "paid_at": verified_transaction.get("paid_at") or "Paystack-confirmed; timestamp unavailable",
-            "product": payment["title"],
+            "product": product_label,
         }
         conn.execute(
             """
@@ -168,22 +377,46 @@ def fulfil_verified_payment(reference, verified_transaction):
             """,
             (payment["id"], dedupe_key, Jsonb(email_payload)),
         )
-    return {"status": "successful", "reference": reference, "notification": "queued"}
+    return {"status": "successful", "reference": reference, "notification": "queued",
+            "product_code": payment.get("product_code"),
+            "service_code": service_code, "currency": verified_currency}
 
 
 def get_pending_paystack_order(reference):
-    """Return the expected amount for a server-created Learnwise payment reference."""
+    """Return the expected amount for a server-created Learnwise payment reference.
+
+    Works for topic orders and weekly-bundle orders (topic_id NULL); no join
+    to topics is involved.
+    """
     with connection() as conn:
+        columns = table_columns(conn, "payment_transactions")
+        service_expr, country_expr, payload_expr = _payment_select_expressions(
+            columns["payment_transactions"])
+        # _payment_select_expressions uses the p. alias; alias the table.
         row = conn.execute(
             """
-            SELECT provider_reference, amount_kobo, currency, status
-            FROM payment_transactions
-            WHERE provider='paystack' AND provider_reference=%s
-            """,
+            SELECT p.provider_reference, p.amount_kobo, p.currency, p.status,
+                   p.product_code, p.topic_id,
+                   %s AS service_code, %s AS country,
+                   %s AS provider_payload
+            FROM payment_transactions p
+            WHERE p.provider='paystack' AND p.provider_reference=%%s
+            """ % (service_expr, country_expr, payload_expr),
             (reference,),
         ).fetchone()
     if not row or row["status"] not in ("initialized", "pending", "successful"):
         raise ValueError("No eligible Learnwise order matches this payment reference")
-    if row["currency"] != "NGN" or row["amount_kobo"] <= 0:
+    row = dict(row)
+    row["currency"] = str(row.get("currency") or "").strip().upper()
+    if len(row["currency"]) != 3 or not row["currency"].isalpha() \
+            or isinstance(row["amount_kobo"], bool) \
+            or not isinstance(row["amount_kobo"], int) \
+            or row["amount_kobo"] <= 0:
         raise ValueError("Learnwise order has invalid payment terms")
-    return {"reference": row["provider_reference"], "amount_kobo": row["amount_kobo"]}
+    service_code, country = _payment_service_and_country(row)
+    if row.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE:
+        service_code = _validate_bundle_terms(row)
+    return {"reference": row["provider_reference"], "amount_kobo": row["amount_kobo"],
+            "amount_minor": row["amount_kobo"], "currency": row["currency"],
+            "product_code": row.get("product_code"), "topic_id": row["topic_id"],
+            "service_code": service_code, "country": country}

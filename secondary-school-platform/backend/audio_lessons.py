@@ -264,7 +264,7 @@ def list_audio_slots(style=None, class_level=None, status=None, limit=200):
     if style:
         clauses.append("audio_style=%s")
         params.append(normalise_audio_style(style, default=None))
-    if class_level in ("SS1", "SS2", "SS3"):
+    if class_level in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
         clauses.append("class_level=%s")
         params.append(class_level)
     if status in ("pending", "uploaded_pending_review", "ready"):

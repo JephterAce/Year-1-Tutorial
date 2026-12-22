@@ -5,7 +5,7 @@ import unittest
 import psycopg
 
 from database import database_ready, list_published_topics
-from rehearse_migrations import rehearse
+from rehearse_migrations import migration_files, rehearse
 
 
 class PostgreSQLSchemaIntegrationTests(unittest.TestCase):
@@ -24,9 +24,10 @@ class PostgreSQLSchemaIntegrationTests(unittest.TestCase):
             rows = conn.execute(
                 "SELECT version FROM learnwise_schema_migrations ORDER BY version"
             ).fetchall()
-            self.assertEqual(len(rows), 22)
+            files = migration_files()
+            self.assertEqual(len(rows), len(files) + 1)
             self.assertEqual(rows[0][0], "000_DATABASE_SCHEMA.sql")
-            self.assertEqual(rows[-1][0], "022_synthetic_qa_source_kind.sql")
+            self.assertEqual(rows[-1][0], files[-1].name)
 
 
     def test_ai_quota_and_lesson_content_tables_exist(self):

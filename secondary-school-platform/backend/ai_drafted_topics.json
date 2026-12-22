@@ -1,0 +1,458 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "generated_from": "free-curriculum-topics-ss1-ss3.md (2026-12-22)",
+ "groups": [
+  {
+   "subject": "English Language",
+   "subject_slug": "english-language",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/english-studies-scheme-of-work-for-ss1-ss2-ss3-in-nigeria/",
+    "https://lessonplan.com.ng/english-studies-scheme-of-work-jss1-ss3/",
+    "https://edudelight.com/english-scheme-of-work-lagos-state-jss1-ss3-all-terms/",
+    "https://lessonnotes.ng/subject/english/"
+   ],
+   "topics": [
+    "Comprehension (main ideas, context meanings)",
+    "Summary",
+    "Parts of speech",
+    "Noun number/gender",
+    "Phrases/clauses",
+    "Phrasal verbs",
+    "Idioms",
+    "Vocabulary themes (home, family, agriculture, library, entertainment, advertising)",
+    "Oral English (monophthongs, diphthongs, consonants, stress)",
+    "Narrative/descriptive/expository essays",
+    "Formal/informal letters",
+    "Debate/speech",
+    "Literature terms and set texts"
+   ]
+  },
+  {
+   "subject": "English Language",
+   "subject_slug": "english-language",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/english-studies-scheme-of-work-for-ss1-ss2-ss3-in-nigeria/",
+    "https://lessonplan.com.ng/english-studies-scheme-of-work-jss1-ss3/",
+    "https://edudelight.com/english-scheme-of-work-lagos-state-jss1-ss3-all-terms/",
+    "https://lessonnotes.ng/subject/english/"
+   ],
+   "topics": [
+    "Nominalisation",
+    "Noun/pronoun/adverb phrases",
+    "Concord",
+    "Direct/indirect speech",
+    "Active/passive",
+    "Summary and comprehension (inference, main points)",
+    "Argumentative/expository essays",
+    "Report writing",
+    "Vocabulary themes (body/health, building, colour/smell/taste)",
+    "Consonant clusters",
+    "Word/emphatic stress",
+    "Intonation",
+    "Literary analysis"
+   ]
+  },
+  {
+   "subject": "English Language",
+   "subject_slug": "english-language",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/english-studies-scheme-of-work-for-ss1-ss2-ss3-in-nigeria/",
+    "https://lessonplan.com.ng/english-studies-scheme-of-work-jss1-ss3/",
+    "https://edudelight.com/english-scheme-of-work-lagos-state-jss1-ss3-all-terms/",
+    "https://lessonnotes.ng/subject/english/"
+   ],
+   "topics": [
+    "Revision",
+    "Reading for inference",
+    "Clauses and complex sentences",
+    "Spelling (British/American)",
+    "Commonly misspelt words",
+    "Advanced comprehension/summary",
+    "Essay/letter/speech exam formats",
+    "Oral English revision",
+    "Mock/WAEC-NECO preparation"
+   ]
+  },
+  {
+   "subject": "General Mathematics",
+   "subject_slug": "general-mathematics",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/ss-mathematics-scheme-of-work/",
+    "https://www.lessonnote.com.ng/2025/05/comprehensive-mathematics-scheme-of.html",
+    "https://lessonnotes.ng/subject/mathematics/",
+    "https://waecsyllabus.com/wassce-topics/"
+   ],
+   "topics": [
+    "Number bases",
+    "Modular arithmetic",
+    "Indices",
+    "Logarithms",
+    "Sets",
+    "Simple equations",
+    "Variation",
+    "Quadratic equations/graphs",
+    "Logical reasoning",
+    "Constructions/locus",
+    "Proofs/riders",
+    "Trigonometric ratios/graphs",
+    "Mensuration (arcs/sectors)",
+    "Statistics intro"
+   ]
+  },
+  {
+   "subject": "General Mathematics",
+   "subject_slug": "general-mathematics",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/ss-mathematics-scheme-of-work/",
+    "https://www.lessonnote.com.ng/2025/05/comprehensive-mathematics-scheme-of.html",
+    "https://lessonnotes.ng/subject/mathematics/",
+    "https://waecsyllabus.com/wassce-topics/"
+   ],
+   "topics": [
+    "Logarithms (numbers <1)",
+    "Approximation/accuracy",
+    "Sequences/series",
+    "Quadratic/simultaneous equations",
+    "Graphical solutions",
+    "Straight-line/coordinate geometry",
+    "Circle theorems",
+    "Mensuration (cones/spheres)",
+    "Trigonometry (sine/cosine rules)",
+    "Statistics",
+    "Probability intro"
+   ]
+  },
+  {
+   "subject": "General Mathematics",
+   "subject_slug": "general-mathematics",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/ss-mathematics-scheme-of-work/",
+    "https://www.lessonnote.com.ng/2025/05/comprehensive-mathematics-scheme-of.html",
+    "https://lessonnotes.ng/subject/mathematics/",
+    "https://waecsyllabus.com/wassce-topics/"
+   ],
+   "topics": [
+    "Logic",
+    "Surds",
+    "Matrices/determinants",
+    "Linear/quadratic equations",
+    "Surface area/volume of sphere",
+    "Longitude/latitude",
+    "Binary operations",
+    "Financial mathematics",
+    "Coordinate geometry",
+    "Differentiation",
+    "Integration/kinematics",
+    "Revision/mock"
+   ]
+  },
+  {
+   "subject": "Further Mathematics",
+   "subject_slug": "further-mathematics",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/further-mathematics-scheme-of-work/",
+    "https://lessonnotes.ng/subject/further-mathematics/",
+    "https://acadora.netlify.app/subjects/further-mathematics.html"
+   ],
+   "topics": [
+    "Sets",
+    "Indices/logarithms",
+    "Surds",
+    "Linear inequalities",
+    "Sequences/series",
+    "Binary operations",
+    "Functions (inverse/composite)",
+    "Polynomials",
+    "Coordinate geometry (straight line)",
+    "Trigonometry (special/compound angles)",
+    "Logical reasoning",
+    "Flow charts/calculating devices",
+    "Vectors in 2D"
+   ]
+  },
+  {
+   "subject": "Further Mathematics",
+   "subject_slug": "further-mathematics",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/further-mathematics-scheme-of-work/",
+    "https://lessonnotes.ng/subject/further-mathematics/",
+    "https://acadora.netlify.app/subjects/further-mathematics.html"
+   ],
+   "topics": [
+    "Quadratic equations (sum/product of roots)",
+    "Tangents/normals",
+    "Polynomials",
+    "Trigonometric functions/graphs",
+    "Circle geometry",
+    "Probability",
+    "Permutation/combination",
+    "Binomial expansion",
+    "Differentiation",
+    "Integration",
+    "Mechanics (work/energy/power, projectiles)",
+    "Operational research intro"
+   ]
+  },
+  {
+   "subject": "Further Mathematics",
+   "subject_slug": "further-mathematics",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/further-mathematics-scheme-of-work/",
+    "https://lessonnotes.ng/subject/further-mathematics/",
+    "https://acadora.netlify.app/subjects/further-mathematics.html"
+   ],
+   "topics": [
+    "Matrices",
+    "Partial fractions",
+    "Correlation/regression",
+    "Variance",
+    "Integration applications",
+    "Conic sections",
+    "Statics",
+    "Game theory",
+    "Differential equations intro",
+    "Mechanics",
+    "Revision/mock"
+   ]
+  },
+  {
+   "subject": "Biology",
+   "subject_slug": "biology",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/biology-scheme-of-work/",
+    "https://edudelight.com/biology-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://lessonnotes.ng/subject/biology/",
+    "https://ebisclass.com.ng/biology-learning-pathway/"
+   ],
+   "topics": [
+    "Introduction/branches/careers",
+    "Characteristics of living things",
+    "Classification (kingdoms)",
+    "Organisation of life",
+    "Cell structure",
+    "Cell and environment (diffusion/osmosis)",
+    "Nutrition in plants/animals",
+    "Transport in plants/animals",
+    "Tissues/supporting systems",
+    "Basic ecology",
+    "Growth/irritability/movement"
+   ]
+  },
+  {
+   "subject": "Biology",
+   "subject_slug": "biology",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/biology-scheme-of-work/",
+    "https://edudelight.com/biology-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://lessonnotes.ng/subject/biology/",
+    "https://ebisclass.com.ng/biology-learning-pathway/"
+   ],
+   "topics": [
+    "Reproduction (asexual/sexual, plants/animals, reproductive health)",
+    "Growth/germination",
+    "Respiration",
+    "Excretion",
+    "Digestion",
+    "Transport",
+    "Flowering plants/fruits",
+    "Habitats/ecology",
+    "Population studies"
+   ]
+  },
+  {
+   "subject": "Biology",
+   "subject_slug": "biology",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/biology-scheme-of-work/",
+    "https://edudelight.com/biology-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://lessonnotes.ng/subject/biology/",
+    "https://ebisclass.com.ng/biology-learning-pathway/"
+   ],
+   "topics": [
+    "Regulation of internal environment/homeostasis",
+    "Endocrine glands",
+    "Nervous system/eye",
+    "Genetics/heredity",
+    "Chromosomes/genes",
+    "Sex determination/linked traits",
+    "Variation",
+    "Evolution/adaptation",
+    "Reproductive behaviour",
+    "Practical drawing/specimens",
+    "Revision"
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "subject_slug": "chemistry",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/chemistry-scheme-of-work/",
+    "https://lessonplan.com.ng/chemistry-scheme-of-work-ss1-ss3/",
+    "https://edudelight.com/chemistry-scheme-of-work-jss1-jss3-napps/",
+    "https://lessonnotes.ng/subject/chemistry/",
+    "https://ebisclass.com.ng/chemistry-learning-pathway/"
+   ],
+   "topics": [
+    "Introduction/branches",
+    "Chemical industries",
+    "Laboratory apparatus/safety",
+    "Nature/particulate matter",
+    "Separation techniques",
+    "Elements/symbols/valency",
+    "Compounds/mixtures",
+    "Atomic structure",
+    "Periodic table intro",
+    "Chemical combination/bonding",
+    "Acids/bases/salts",
+    "Quantitative/qualitative analysis intro",
+    "Mole concept/stoichiometry",
+    "Carbon/organic intro",
+    "Alkanes/alkenes/alkynes",
+    "Air/water"
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "subject_slug": "chemistry",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/chemistry-scheme-of-work/",
+    "https://lessonplan.com.ng/chemistry-scheme-of-work-ss1-ss3/",
+    "https://edudelight.com/chemistry-scheme-of-work-jss1-jss3-napps/",
+    "https://lessonnotes.ng/subject/chemistry/",
+    "https://ebisclass.com.ng/chemistry-learning-pathway/"
+   ],
+   "topics": [
+    "Periodic table/families",
+    "Oxidation-reduction",
+    "Electrolysis/Faraday laws",
+    "Environmental chemistry",
+    "Gas laws",
+    "Energetics",
+    "Rates/equilibrium",
+    "Non-metals (sulphur compounds etc.)",
+    "Solubility",
+    "Saponification/detergents",
+    "Organic families"
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "subject_slug": "chemistry",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/chemistry-scheme-of-work/",
+    "https://lessonplan.com.ng/chemistry-scheme-of-work-ss1-ss3/",
+    "https://edudelight.com/chemistry-scheme-of-work-jss1-jss3-napps/",
+    "https://lessonnotes.ng/subject/chemistry/",
+    "https://ebisclass.com.ng/chemistry-learning-pathway/"
+   ],
+   "topics": [
+    "Alkanoic acids",
+    "Alkanoates/esters",
+    "Food chemistry",
+    "Fats/oils/soaps",
+    "Drugs",
+    "Industrial chemistry (petroleum, cement, soap, paint)",
+    "Metals/alloys",
+    "Polymers",
+    "Nuclear chemistry",
+    "Qualitative/volumetric analysis",
+    "Practical techniques",
+    "Revision/mock"
+   ]
+  },
+  {
+   "subject": "Physics",
+   "subject_slug": "physics",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://edudelight.com/physics-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://www.lessonnote.com.ng/2023/01/Physics-note.html",
+    "https://lessonnotes.ng/subject/physics/",
+    "https://ebisclass.com.ng/physics-learning-pathway/"
+   ],
+   "topics": [
+    "Introduction/branches/careers",
+    "Physical quantities/units/measurement",
+    "Motion",
+    "Scalars/vectors",
+    "Force",
+    "Circular motion",
+    "Work/energy/power",
+    "Heat/temperature/change of state",
+    "Fields intro (gravitational/electric)",
+    "Particulate nature of matter",
+    "Fluids/surface tension",
+    "Electricity intro"
+   ]
+  },
+  {
+   "subject": "Physics",
+   "subject_slug": "physics",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://edudelight.com/physics-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://www.lessonnote.com.ng/2023/01/Physics-note.html",
+    "https://lessonnotes.ng/subject/physics/",
+    "https://ebisclass.com.ng/physics-learning-pathway/"
+   ],
+   "topics": [
+    "Position/displacement",
+    "Vectors",
+    "Equations of motion",
+    "Projectiles",
+    "Newton's laws/momentum",
+    "Equilibrium",
+    "Simple harmonic motion",
+    "Mechanical energy/machines",
+    "Heat measurement/gas laws",
+    "Waves",
+    "Sound",
+    "Light/lenses/human eye"
+   ]
+  },
+  {
+   "subject": "Physics",
+   "subject_slug": "physics",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://edudelight.com/physics-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://www.lessonnote.com.ng/2023/01/Physics-note.html",
+    "https://lessonnotes.ng/subject/physics/",
+    "https://ebisclass.com.ng/physics-learning-pathway/"
+   ],
+   "topics": [
+    "Electromagnetic waves/spectrum",
+    "Dispersion",
+    "Gravitational field/escape velocity",
+    "Electric fields/capacitors",
+    "Magnetism",
+    "Electromagnetic induction",
+    "Generators/transformers/power transmission",
+    "AC circuits",
+    "Atomic models",
+    "Radioactivity",
+    "Quantum effects/photoelectric",
+    "Semiconductors/electronics",
+    "Lasers/fibre optics",
+    "Rockets/satellites (Nigerian satellites)",
+    "Dams/power",
+    "Revision/mock"
+   ]
+  }
+ ]
+}

@@ -187,6 +187,7 @@ def register():
                 result["guardian_email"], result["guardian_token"],
                 result["student"].get("display_name"),
                 result["student"].get("class_level"),
+                code=result.get("guardian_code"),
             )
         return jsonify({"message": "If the details are eligible, a verification email will be sent."}), 202
     except (ValueError, IdentityError) as exc:
@@ -255,6 +256,47 @@ def guardian_consent():
                     "account_status": result["account_status"]}), 200
 
 
+@app.post("/api/v1/auth/guardian-consent/code")
+def guardian_consent_code():
+    """Grant/deny with guardian email + 8-char code when the link fails."""
+    if not _guardian_consent_enabled():
+        return jsonify({"error": "not_found", "message": "The requested resource was not found."}), 404
+    from identity_service import guardian_consent_decision_by_code, IdentityError
+    from identity_email import send_guardian_decision_notice
+    data = request.get_json(silent=True) or {}
+    granted = data.get("granted")
+    if not isinstance(granted, bool):
+        return jsonify({"error": "decision_required"}), 400
+    if granted and data.get("declaration_accepted") is not True:
+        return jsonify({"error": "declaration_required"}), 400
+    notice_version = data.get("notice_version")
+    if notice_version is not None and (
+            not isinstance(notice_version, str) or len(notice_version) > 50):
+        return jsonify({"error": "invalid_notice_version"}), 400
+    try:
+        result = guardian_consent_decision_by_code(
+            data.get("guardian_email"), data.get("code"), granted,
+            notice_version=notice_version,
+            metadata={"declaration_accepted": data.get("declaration_accepted") is True},
+        )
+    except IdentityError as exc:
+        return jsonify({"error": "invalid_or_expired_code", "message": str(exc)}), 400
+    except Exception:
+        app.logger.exception("Guardian consent code decision failed")
+        return jsonify({"error": "guardian_consent_unavailable"}), 503
+    if result.get("guardian_email"):
+        try:
+            send_guardian_decision_notice(
+                result["guardian_email"], result["granted"],
+                withdraw_token=result.get("withdraw_token"),
+                display_name=result.get("display_name"),
+            )
+        except Exception:
+            app.logger.exception("Guardian decision notice failed")
+    return jsonify({"granted": result["granted"],
+                    "account_status": result["account_status"]}), 200
+
+
 @app.post("/api/v1/auth/guardian-consent/resend")
 def guardian_consent_resend():
     if not _guardian_consent_enabled():
@@ -268,6 +310,7 @@ def guardian_consent_resend():
             send_guardian_invite(
                 result["guardian_email"], result["guardian_token"],
                 result.get("display_name"), result.get("class_level"),
+                code=result.get("guardian_code"),
             )
     except Exception:
         app.logger.exception("Guardian invite resend failed")

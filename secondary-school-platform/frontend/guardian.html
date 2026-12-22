@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta name="learnwise-api-base" content=""><title>Think Tank · Parent/guardian approval</title>
 <style>
-*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.6 system-ui,sans-serif}.wrap{width:100%;max-width:760px;margin:40px auto;padding:20px}.brand{font-size:24px;font-weight:800;color:#172746;margin-bottom:20px}.card{background:white;border:1px solid #e3e9f2;border-radius:16px;padding:22px;margin-bottom:18px;min-width:0;max-width:100%;overflow-wrap:break-word}h1{font-size:28px}h2{font-size:18px;margin:18px 0 8px}input,select,textarea,button{max-width:100%;min-width:0}button{font:inherit;padding:12px 18px;border:0;border-radius:9px;background:#172746;color:white;font-weight:700;cursor:pointer;min-height:44px;white-space:normal;overflow-wrap:break-word}button.secondary{background:#eaf0ff;color:#324eb8}button:disabled{opacity:.55;cursor:not-allowed}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;min-width:0}.actions button{flex:1 1 0;min-width:0}.consent{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin-top:14px;min-width:0;overflow-wrap:break-word}.consent input{margin-top:4px;width:auto;flex:0 0 auto}a{overflow-wrap:anywhere}.msg{min-height:24px;color:#43516a;overflow-wrap:break-word}.muted{color:#65738a;font-size:13px;overflow-wrap:break-word}@media(max-width:700px){.wrap{margin:10px auto;padding:14px}.card{padding:16px}.actions{flex-direction:column}.actions button{width:100%}}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.6 system-ui,sans-serif}.wrap{width:100%;max-width:760px;margin:40px auto;padding:20px}.brand{font-size:24px;font-weight:800;color:#172746;margin-bottom:20px}.card{background:white;border:1px solid #e3e9f2;border-radius:16px;padding:22px;margin-bottom:18px;min-width:0;max-width:100%;overflow-wrap:break-word}h1{font-size:28px}h2{font-size:18px;margin:18px 0 8px}input,select,textarea,button{max-width:100%;min-width:0}label.field{display:block;margin-top:12px;font-weight:600}label.field input{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #c9d4e6;border-radius:9px;font:inherit}button{font:inherit;padding:12px 18px;border:0;border-radius:9px;background:#172746;color:white;font-weight:700;cursor:pointer;min-height:44px;white-space:normal;overflow-wrap:break-word}button.secondary{background:#eaf0ff;color:#324eb8}button:disabled{opacity:.55;cursor:not-allowed}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;min-width:0}.actions button{flex:1 1 0;min-width:0}.consent{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin-top:14px;min-width:0;overflow-wrap:break-word}.consent input{margin-top:4px;width:auto;flex:0 0 auto}a{overflow-wrap:anywhere}.msg{min-height:24px;color:#43516a;overflow-wrap:break-word}.muted{color:#65738a;font-size:13px;overflow-wrap:break-word}@media(max-width:700px){.wrap{margin:10px auto;padding:14px}.card{padding:16px}.actions{flex-direction:column}.actions button{width:100%}}
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head><body><main class="wrap">
 <div class="brand">Think Tank</div>
 <h1>Parent/guardian approval</h1>
@@ -35,6 +35,11 @@
 <section class="card" id="decisionCard">
 <h2 id="decisionTitle">Your decision</h2>
 <p id="decisionIntro">Please read the notice above, then choose. Denying is final for this invitation; your child can ask again with a new registration.</p>
+<div id="codeFields" hidden>
+<p class="muted">No link? Enter the guardian email address and the 8-character approval code from the email we sent you.</p>
+<label class="field">Guardian email<input id="guardianEmail" type="email" autocomplete="email" inputmode="email"></label>
+<label class="field">Approval code<input id="guardianCode" type="text" autocomplete="one-time-code" autocapitalize="characters" maxlength="12" placeholder="e.g. ABCD2345"></label>
+</div>
 <label class="consent" id="declarationRow"><input id="declaration" type="checkbox"> I confirm that I am the parent or legal guardian of the student named in the email, I have read this notice, and I understand I can withdraw this consent at any time by emailing emmanuelbjephter@gmail.com.</label>
 <div class="actions" id="consentActions">
 <button id="grantButton" type="button">I approve — activate after email verification</button>
@@ -56,7 +61,8 @@ const action=params.get('action')||'consent';
 if(token){history.replaceState({},'',location.pathname)}
 async function api(path,body){const r=await fetch(apiBase+path,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});let d={};try{d=await r.json()}catch{}if(!r.ok)throw Error(d.message||d.error||'Request failed.');return d}
 function msg(s){document.getElementById('guardianMsg').textContent=s}
-function setBusy(busy){['grantButton','denyButton','withdrawButton'].forEach(id=>{document.getElementById(id).disabled=busy||!token})}
+const codeMode=!token&&action!=='withdraw';
+function setBusy(busy){['grantButton','denyButton'].forEach(id=>{document.getElementById(id).disabled=busy||(!token&&!codeMode)});document.getElementById('withdrawButton').disabled=busy||!token}
 if(action==='withdraw'){
  document.getElementById('decisionTitle').textContent='Withdraw consent';
  document.getElementById('decisionIntro').textContent='Withdrawing consent locks your child\u2019s Think Tank account and signs it out. Learning records are then handled under the retention schedule in the privacy notice. You can email emmanuelbjephter@gmail.com if you change your mind or want the data deleted.';
@@ -64,13 +70,13 @@ if(action==='withdraw'){
  document.getElementById('consentActions').hidden=true;
  document.getElementById('withdrawActions').hidden=false;
 }
-if(!token){msg('This page needs the personal link from the email we sent you. Please open that link, or contact emmanuelbjephter@gmail.com.');setBusy(true)}
+if(codeMode){document.getElementById('codeFields').hidden=false;msg('Enter your guardian email and approval code from the email, then choose below.')}else if(!token){msg('This page needs the personal link from the email we sent you. Please open that link, or contact emmanuelbjephter@gmail.com.');setBusy(true)}
 async function decide(granted){
  if(granted&&!document.getElementById('declaration').checked){msg('Please tick the declaration box first, confirming you are the parent or legal guardian.');return}
  setBusy(true);msg(granted?'Recording your approval\u2026':'Recording your decision\u2026');
- try{await api('/api/v1/auth/guardian-consent',{token:token,granted:granted,notice_version:NOTICE_VERSION});
+ try{if(codeMode){const em=document.getElementById('guardianEmail').value.trim();const cd=document.getElementById('guardianCode').value.trim();if(!em||!cd){msg('Please enter your guardian email and the approval code from the email.');setBusy(false);return}await api('/api/v1/auth/guardian-consent/code',{guardian_email:em,code:cd,granted:granted,declaration_accepted:document.getElementById('declaration').checked,notice_version:NOTICE_VERSION})}else{await api('/api/v1/auth/guardian-consent',{token:token,granted:granted,declaration_accepted:document.getElementById('declaration').checked,notice_version:NOTICE_VERSION})}
   msg(granted?'Thank you. Your approval is recorded. The account will activate once your child has also verified their email address.':'Thank you. Your decision is recorded and the account will not be activated. The pending account will be deleted.');
- }catch(x){msg('We could not record your decision: '+x.message+' The link may have expired or already been used. Contact emmanuelbjephter@gmail.com for help.');setBusy(false)}
+ }catch(x){msg('We could not record your decision: '+x.message+' The link or code may have expired or already been used. Contact emmanuelbjephter@gmail.com for help.');setBusy(false)}
 }
 document.getElementById('grantButton').addEventListener('click',()=>decide(true));
 document.getElementById('denyButton').addEventListener('click',()=>decide(false));

@@ -66,6 +66,8 @@ def _send(recipient, subject, body):
     if not recipient or parseaddr(recipient)[1] != recipient:
         raise RuntimeError("Email recipient is invalid")
     api_key = _required("BREVO_API_KEY")
+    # Brevo API has no per-message click/open tracking switch (account-level
+    # only), so guardian mail also carries a short plain URL + code.
     payload = {
         "sender": _sender(),
         "to": [{"email": recipient}],
@@ -155,7 +157,7 @@ def _guardian_link(token, action):
     return f"{base}/guardian.html?{urlencode({'action': action, 'token': token})}"
 
 
-def send_guardian_invite(email, token, display_name=None, class_level=None):
+def send_guardian_invite(email, token, display_name=None, class_level=None, code=None):
     """Invite a parent/guardian to grant or deny consent for a 13-17 student."""
     who = "A student"
     if display_name:
@@ -163,6 +165,15 @@ def send_guardian_invite(email, token, display_name=None, class_level=None):
         if class_level:
             who += f" ({str(class_level).strip()[:10]})"
     url = _guardian_link(token, "consent")
+    base = _required("PUBLIC_APP_URL").rstrip("/")
+    code_block = ""
+    if code:
+        code_block = (
+            "\nIf the link does not open, go to this page:\n\n"
+            f"{base}/guardian.html\n\n"
+            "Enter this guardian email address and this approval code:\n\n"
+            f"{code}\n"
+        )
     return _send(
         email,
         "Think Tank: parent/guardian approval needed",
@@ -171,11 +182,12 @@ def send_guardian_invite(email, token, display_name=None, class_level=None):
         "account will not be activated until a parent or legal guardian "
         "approves.\n\n"
         "Please review what Think Tank collects and why, then grant or deny "
-        f"consent using this one-time link (expires in 7 days):\n\n{url}\n\n"
+        f"consent using this one-time link (expires in 7 days):\n\n{url}\n"
+        f"{code_block}\n"
         "If you deny consent, or do nothing, the account stays locked and "
         "the pending details are deleted after 14 days.\n\n"
         "Questions: emmanuelbjephter@gmail.com\n\n"
-        "If you did not expect this email, ignore it. Do not share this link.",
+        "If you did not expect this email, ignore it. Do not share this link or code.",
     )
 
 

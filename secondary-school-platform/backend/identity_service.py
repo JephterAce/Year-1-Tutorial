@@ -13,7 +13,9 @@ from psycopg.types.json import Jsonb
 
 from identity_policy import (
     AGE_BAND_13_17, AGE_BAND_18_PLUS, AGE_BAND_UNDER_13,
-    age_band_for, create_one_time_token, hash_password, hash_session_id,
+    age_band_for, create_guardian_code, create_one_time_token,
+    hash_guardian_code, hash_password, hash_session_id,
+    normalise_guardian_code,
     needs_manual_age_review, normalise_email, parse_birth_year_month,
     validate_username, verify_password,
 )
@@ -145,9 +147,12 @@ def register_student(email, username, display_name, class_level, password,
         else "not_assessed"
     )
     raw_token, token_hash = create_one_time_token()
-    guardian_raw_token = guardian_token_hash = None
+    guardian_raw_token = guardian_token_hash = guardian_code = None
+    guardian_code_hash = None
     if is_minor:
         guardian_raw_token, guardian_token_hash = create_one_time_token()
+        guardian_code = create_guardian_code()
+        guardian_code_hash = hash_guardian_code(clean_guardian_email, guardian_code)
     with connection() as conn:
         _rate_limit("register", email, limit=5)
         _enforce_pilot_cap(conn)
@@ -186,9 +191,9 @@ def register_student(email, username, display_name, class_level, password,
         )
         if is_minor:
             conn.execute(
-                """INSERT INTO identity_tokens(student_id,purpose,token_hash,expires_at)
-                   VALUES (%s,'guardian_consent',%s,now() + interval '7 days')""",
-                (student["id"], guardian_token_hash),
+                """INSERT INTO identity_tokens(student_id,purpose,token_hash,code_hash,expires_at)
+                   VALUES (%s,'guardian_consent',%s,%s,now() + interval '7 days')""",
+                (student["id"], guardian_token_hash, guardian_code_hash),
             )
         conn.execute(
             """INSERT INTO student_consent_records(student_id,consent_type,policy_version,granted,metadata)
@@ -208,6 +213,7 @@ def register_student(email, username, display_name, class_level, password,
         "student": dict(student),
         "verification_token": raw_token,
         "guardian_token": guardian_raw_token,
+        "guardian_code": guardian_code,
         "guardian_email": clean_guardian_email,
         "age_band": age_band,
         "account_status": account_status,
@@ -552,6 +558,15 @@ def guardian_consent_decision(raw_token, granted, notice_version=None,
     """
     if not _valid_raw_token(raw_token) or not isinstance(granted, bool):
         raise IdentityError("This guardian consent link is invalid or has expired.")
+    return _guardian_decision_by_token_hash(
+        _digest(raw_token), granted, notice_version=notice_version,
+        metadata=metadata)
+
+
+def _guardian_decision_by_token_hash(token_hash, granted, notice_version=None,
+                                     metadata=None):
+    if not isinstance(granted, bool):
+        raise IdentityError("This guardian consent link is invalid or has expired.")
     version = notice_version or _guardian_notice_version()
     withdraw_raw = withdraw_hash = None
     if granted:
@@ -566,7 +581,7 @@ def guardian_consent_decision(raw_token, granted, notice_version=None,
                  AND s.is_synthetic_qa=false
                  AND s.account_status='pending_guardian'
                  AND s.guardian_consent_status='pending'
-               FOR UPDATE OF t,s""", (_digest(raw_token),),
+               FOR UPDATE OF t,s""", (token_hash,),
         ).fetchone()
         if not token:
             raise IdentityError("This guardian consent link is invalid or has expired.")
@@ -584,13 +599,13 @@ def guardian_consent_decision(raw_token, granted, notice_version=None,
             conn.execute(
                 """UPDATE students SET guardian_consent_status='granted',
                           guardian_consent_at=now(),
-                          guardian_consent_method='email_link_declaration',
+                          guardian_consent_method=%s,
                           guardian_notice_version=%s,
                           account_status=CASE WHEN email_verified_at IS NOT NULL
                                               THEN 'active' ELSE 'pending' END,
                           updated_at=now()
                    WHERE id=%s AND account_status='pending_guardian'""",
-                (version, token["student_id"]),
+                (evidence.get("method", "email_link_declaration"), version, token["student_id"]),
             )
             conn.execute(
                 """INSERT INTO identity_tokens(student_id,purpose,token_hash,expires_at)
@@ -625,6 +640,47 @@ def guardian_consent_decision(raw_token, granted, notice_version=None,
         "class_level": token["class_level"],
         "withdraw_token": withdraw_raw,
     }
+
+
+def guardian_consent_decision_by_code(guardian_email, code, granted,
+                                      notice_version=None, metadata=None):
+    """Grant/deny using guardian email + 8-char code (link alternative).
+
+    Rate-limited per guardian mailbox; every failure is the same generic
+    error so pending accounts/codes cannot be probed. Consumes the same
+    one-time token row as the link flow, so link and code cannot both be used.
+    """
+    generic = "That email and code do not match a pending approval, or the code has expired."
+    if not isinstance(granted, bool):
+        raise IdentityError(generic)
+    try:
+        email = normalise_email(guardian_email)
+    except ValueError:
+        email = "invalid"
+    clean_code = normalise_guardian_code(code)
+    with connection() as conn:
+        _rate_limit("guardian_code", email, limit=5)
+    if email == "invalid" or clean_code is None:
+        raise IdentityError(generic)
+    with connection() as conn:
+        row = conn.execute(
+            """SELECT t.token_hash FROM identity_tokens t
+               JOIN students s ON s.id=t.student_id
+               WHERE t.code_hash=%s AND t.purpose='guardian_consent'
+                 AND t.consumed_at IS NULL AND t.expires_at > now()
+                 AND lower(s.guardian_email)=%s
+                 AND s.is_synthetic_qa=false
+                 AND s.account_status='pending_guardian'
+                 AND s.guardian_consent_status='pending'""",
+            (hash_guardian_code(email, clean_code), email),
+        ).fetchone()
+    if not row:
+        raise IdentityError(generic)
+    # token_hash is the stored digest; decision() digests its input, so pass
+    # through a lookup by digest instead: temporarily reuse by monkey-free path
+    return _guardian_decision_by_token_hash(
+        row["token_hash"], granted, notice_version=notice_version,
+        metadata={**(metadata or {}), "method": "email_code_declaration"})
 
 
 def _apply_guardian_withdrawal(conn, student_id, version, evidence):
@@ -732,14 +788,17 @@ def resend_guardian_invite(student_email):
                  AND consumed_at IS NULL""", (student["id"],),
         )
         raw_token, token_hash = create_one_time_token()
+        code = create_guardian_code()
         conn.execute(
-            """INSERT INTO identity_tokens(student_id,purpose,token_hash,expires_at)
-               VALUES (%s,'guardian_consent',%s,now() + interval '7 days')""",
-            (student["id"], token_hash),
+            """INSERT INTO identity_tokens(student_id,purpose,token_hash,code_hash,expires_at)
+               VALUES (%s,'guardian_consent',%s,%s,now() + interval '7 days')""",
+            (student["id"], token_hash,
+             hash_guardian_code(student["guardian_email"], code)),
         )
     return {
         "guardian_email": student["guardian_email"],
         "guardian_token": raw_token,
+        "guardian_code": code,
         "display_name": student["display_name"],
         "class_level": student["class_level"],
     }

@@ -433,7 +433,7 @@ class GuardianRouteTests(unittest.TestCase):
         self.assertNotIn("secret-guardian", body)
         self.assertNotIn("secret-verify", body)
         send_guardian.assert_called_once_with(
-            "parent@example.com", "secret-guardian", "Learner One", "SS1")
+            "parent@example.com", "secret-guardian", "Learner One", "SS1", code=None)
 
 
 class GuardianEmailTests(unittest.TestCase):
@@ -498,6 +498,110 @@ class GuardianMigrationTests(unittest.TestCase):
                 "students_guardian_email_lookup_idx"):
             self.assertIn(needle, sql)
         self.assertNotIn("date_of_birth", sql)
+
+
+
+class GuardianCodeTests(unittest.TestCase):
+    def test_code_shape_and_normalisation(self):
+        from identity_policy import (create_guardian_code, hash_guardian_code,
+                                     normalise_guardian_code)
+        code = create_guardian_code()
+        self.assertEqual(len(code), 8)
+        self.assertEqual(normalise_guardian_code(code.lower()), code)
+        self.assertEqual(normalise_guardian_code(code[:4] + "-" + code[4:]), code)
+        for bad in ("SHORT", "OOOOOOOO", "", None, 12345678):
+            self.assertIsNone(normalise_guardian_code(bad))
+        # Hash is bound to the guardian mailbox.
+        self.assertNotEqual(hash_guardian_code("a@example.com", code),
+                            hash_guardian_code("b@example.com", code))
+
+    def test_register_minor_stores_code_hash_not_raw_code(self):
+        conn = patched_db(self, register_handler())
+        result = RegisterGuardianTests().register(
+            birth_year_month=birth_years_ago(15), guardian_name="Parent One",
+            guardian_relationship="Mother", guardian_email="parent@example.com")
+        self.assertEqual(len(result["guardian_code"]), 8)
+        inserts = conn.sql_containing("code_hash")
+        self.assertTrue(inserts)
+        self.assertNotIn(result["guardian_code"], str(inserts[0][1]))
+
+    def test_code_decision_grants_and_consumes_token(self):
+        def handler(sql, params):
+            if "t.code_hash" in sql:
+                return FakeCursor({"token_hash": "h" * 64})
+            if "FROM identity_tokens" in sql:
+                return FakeCursor({
+                    "id": "t1", "student_id": "s1",
+                    "email_verified_at": datetime.now(timezone.utc),
+                    "guardian_email": "parent@example.com",
+                    "display_name": "Learner One", "class_level": "SS1"})
+            return FakeCursor()
+        conn = patched_db(self, handler)
+        result = identity_service.guardian_consent_decision_by_code(
+            "Parent@Example.com", "abcd2345", True)
+        self.assertTrue(result["granted"])
+        self.assertEqual(result["account_status"], "active")
+        sql = " ".join(s for s, _ in conn.calls)
+        self.assertIn("consumed_at=now()", sql)
+        consent = conn.sql_containing("student_consent_records")[0]
+        self.assertIn("email_code_declaration", str(consent[1]))
+
+    def test_code_decision_generic_error_and_rate_limited(self):
+        patched_db(self, lambda sql, params: FakeCursor())
+        with self.assertRaises(IdentityError) as caught:
+            identity_service.guardian_consent_decision_by_code(
+                "parent@example.com", "abcd2345", True)
+        self.assertIn("do not match", str(caught.exception))
+        with self.assertRaises(IdentityError):
+            identity_service.guardian_consent_decision_by_code(
+                "not-an-email", "bad", True)
+
+    def test_resend_issues_fresh_code(self):
+        def handler(sql, params):
+            if "FROM students" in sql:
+                return FakeCursor({
+                    "id": "s1", "guardian_email": "parent@example.com",
+                    "display_name": "Learner One", "class_level": "SS1"})
+            return FakeCursor()
+        patched_db(self, handler)
+        result = identity_service.resend_guardian_invite("learner@example.com")
+        self.assertEqual(len(result["guardian_code"]), 8)
+
+    def test_invite_email_contains_code_and_short_plain_url(self):
+        with patch.dict(os.environ, {"PUBLIC_APP_URL": "https://example.test"}), \
+                patch.object(identity_email, "_send", return_value="id") as send:
+            identity_email.send_guardian_invite(
+                "parent@example.com", "tok123", "Learner One", "SS1",
+                code="ABCD2345")
+        body = send.call_args.args[2]
+        self.assertIn("\nhttps://example.test/guardian.html\n", body)
+        self.assertIn("\nABCD2345\n", body)
+        self.assertIn("guardian.html?action=consent&token=", body)
+
+    def test_code_route_dark_and_declaration_required(self):
+        from app import app
+        client = app.test_client()
+        with patch.dict(os.environ, {"GUARDIAN_CONSENT_ENABLED": ""}):
+            self.assertEqual(client.post(
+                "/api/v1/auth/guardian-consent/code", json={}).status_code, 404)
+        with patch.dict(os.environ, {"GUARDIAN_CONSENT_ENABLED": "true"}):
+            resp = client.post("/api/v1/auth/guardian-consent/code", json={
+                "guardian_email": "parent@example.com", "code": "ABCD2345",
+                "granted": True})
+            self.assertEqual(resp.status_code, 400)
+            self.assertEqual(resp.get_json()["error"], "declaration_required")
+
+    def test_guardian_page_code_form_and_declaration_sent(self):
+        html = (ROOT.parent / "frontend" / "guardian.html").read_text()
+        for needle in ("guardianEmail", "guardianCode", "codeFields",
+                       "/api/v1/auth/guardian-consent/code",
+                       "declaration_accepted"):
+            self.assertIn(needle, html)
+
+    def test_migration_025_shape(self):
+        sql = (ROOT / "migrations" / "025_guardian_approval_code.sql").read_text()
+        self.assertIn("code_hash", sql)
+        self.assertIn("IF NOT EXISTS", sql)
 
 
 if __name__ == "__main__":

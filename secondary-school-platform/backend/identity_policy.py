@@ -58,6 +58,29 @@ def create_one_time_token():
     return raw_token, digest
 
 
+GUARDIAN_CODE_ALPHABET = "ABCDEFGHJKMNPQRSTUVWXYZ23456789"  # no 0/O/1/I/L
+
+
+def create_guardian_code():
+    """8-char approval code for guardians whose email link will not open."""
+    return "".join(secrets.choice(GUARDIAN_CODE_ALPHABET) for _ in range(8))
+
+
+def normalise_guardian_code(value):
+    if not isinstance(value, str):
+        return None
+    code = "".join(value.split()).replace("-", "").upper()
+    if len(code) != 8 or any(ch not in GUARDIAN_CODE_ALPHABET for ch in code):
+        return None
+    return code
+
+
+def hash_guardian_code(guardian_email, code):
+    """Digest bound to the guardian mailbox; raw code is never stored."""
+    return hashlib.sha256(
+        f"{guardian_email.strip().lower()}:{code}".encode("utf-8")).hexdigest()
+
+
 def hash_session_id(session_id):
     if not isinstance(session_id, str) or not session_id:
         raise ValueError("Session identifier is required.")

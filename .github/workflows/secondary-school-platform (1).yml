@@ -105,7 +105,8 @@ jobs:
           createdb -h localhost -U postgres thinktank_restore_rehearsal
           bash ../ops/backup_restore_rehearsal.sh
           restored_migrations=$(psql "$RESTORE_DATABASE_URL" -v ON_ERROR_STOP=1 -Atc "SELECT count(*) FROM learnwise_schema_migrations")
-          test "$restored_migrations" = "22"
+          expected_migrations=$(( $(ls migrations/[0-9][0-9][0-9]_*.sql | wc -l) + 1 ))
+          test "$restored_migrations" = "$expected_migrations"
       - name: Run PostgreSQL schema integration tests
         env:
           DATABASE_URL: postgresql://postgres:postgres@localhost:5432/learnwise_rehearsal

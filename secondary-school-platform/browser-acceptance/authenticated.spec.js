@@ -74,8 +74,8 @@ test("authenticated administrator creates, reviews and publishes a draft assessm
   await expect(page.getByText(/Question added\./)).toBeVisible();
   await expect(page.getByText(/Which particle carries a negative electric charge/)).toBeVisible();
 
-  page.on("dialog", dialog => dialog.accept());
   await page.getByRole("button", { name: "Publish assessment" }).click();
+  await page.getByRole("button", { name: "Confirm publish (cannot be edited)" }).click();
   await expect(page.getByText(/Published successfully/)).toBeVisible();
   await expect(page.locator("#questionForm textarea[name='prompt']")).toBeDisabled();
   await expect(page.locator("#publish")).toBeDisabled();

@@ -12,8 +12,10 @@ from datetime import datetime, timedelta, timezone
 from psycopg.types.json import Jsonb
 
 from identity_policy import (
-    create_one_time_token, hash_password, hash_session_id,
-    normalise_email, validate_username, verify_password,
+    AGE_BAND_13_17, AGE_BAND_18_PLUS, AGE_BAND_UNDER_13,
+    age_band_for, create_one_time_token, hash_password, hash_session_id,
+    needs_manual_age_review, normalise_email, parse_birth_year_month,
+    validate_username, verify_password,
 )
 from database import connection
 
@@ -22,6 +24,13 @@ SESSION_TTL = timedelta(hours=12)
 VERIFY_TTL = timedelta(hours=24)
 RESET_TTL = timedelta(minutes=30)
 RATE_WINDOW = timedelta(minutes=15)
+GUARDIAN_CONSENT_TTL = timedelta(days=7)
+GUARDIAN_WITHDRAW_TTL = timedelta(days=365)
+PENDING_GUARDIAN_RETENTION = timedelta(days=14)
+# Pilot cap: at most 199 real (non-synthetic) student accounts until the
+# NDPC position is checked (plan sections 5-6). Closed/anonymised accounts
+# no longer count; synthetic QA identities never count.
+PILOT_STUDENT_CAP = 199
 
 
 class IdentityError(Exception):
@@ -64,7 +73,37 @@ def _rate_limit(action, subject, limit=8):
         raise IdentityError("Please wait before trying again.")
 
 
-def register_student(email, username, display_name, class_level, password):
+def _guardian_notice_version():
+    return os.environ.get("GUARDIAN_NOTICE_VERSION", "draft-1")
+
+
+def _enforce_pilot_cap(conn):
+    """Reject registration once 199 real students exist (generic message).
+
+    An advisory transaction lock serialises concurrent registrations so the
+    cap cannot be raced past. Synthetic QA and closed accounts do not count.
+    """
+    conn.execute("SELECT pg_advisory_xact_lock(hashtext('think_tank_pilot_cap'))")
+    row = conn.execute(
+        """SELECT count(*) AS total FROM students
+           WHERE is_synthetic_qa=false AND account_status <> 'closed'"""
+    ).fetchone()
+    if row["total"] >= PILOT_STUDENT_CAP:
+        raise IdentityError(
+            "Registration is not available right now. Please try again later.")
+
+
+def register_student(email, username, display_name, class_level, password,
+                     birth_year_month=None, guardian_name=None,
+                     guardian_relationship=None, guardian_email=None):
+    """Register a student, applying the age screen when birth month is given.
+
+    18+ follows the existing email-verification flow. 13-17 accounts are
+    created as pending_guardian and cannot activate until a guardian grants
+    consent through the emailed one-time link. Under-13 is not registered in
+    the pilot. Without birth_year_month the legacy flow is unchanged (the
+    registration route requires it once GUARDIAN_CONSENT_ENABLED is on).
+    """
     email = normalise_email(email)
     username = validate_username(username)
     display_name = " ".join(str(display_name or "").split())
@@ -73,17 +112,68 @@ def register_student(email, username, display_name, class_level, password):
     if class_level not in ("SS1", "SS2", "SS3"):
         raise ValueError("Choose SS1, SS2 or SS3.")
     password_hash = hash_password(password)
+
+    age_band = None
+    manual_age_review = False
+    clean_guardian_name = clean_relationship = clean_guardian_email = None
+    if birth_year_month is not None:
+        parse_birth_year_month(birth_year_month)
+        age_band = age_band_for(birth_year_month)
+        if age_band == AGE_BAND_UNDER_13:
+            raise ValueError(
+                "Think Tank is for SS1-SS3 students aged 13 or over.")
+        manual_age_review = needs_manual_age_review(birth_year_month)
+        if age_band == AGE_BAND_13_17:
+            clean_guardian_name = " ".join(str(guardian_name or "").split())
+            if not 2 <= len(clean_guardian_name) <= 80:
+                raise ValueError("Parent/guardian name is required.")
+            clean_relationship = " ".join(str(guardian_relationship or "").split())
+            if not 2 <= len(clean_relationship) <= 50:
+                raise ValueError("Parent/guardian relationship is required.")
+            clean_guardian_email = normalise_email(guardian_email)
+            if clean_guardian_email == email:
+                raise ValueError(
+                    "Parent/guardian email must be different from the student email.")
+        # For 18+ any guardian fields supplied are ignored, not stored
+        # (data minimisation).
+
+    is_minor = age_band == AGE_BAND_13_17
+    account_status = "pending_guardian" if is_minor else "pending"
+    guardian_status = (
+        "pending" if is_minor
+        else "not_required" if age_band == AGE_BAND_18_PLUS
+        else "not_assessed"
+    )
     raw_token, token_hash = create_one_time_token()
+    guardian_raw_token = guardian_token_hash = None
+    if is_minor:
+        guardian_raw_token, guardian_token_hash = create_one_time_token()
     with connection() as conn:
         _rate_limit("register", email, limit=5)
+        _enforce_pilot_cap(conn)
         try:
-            student = conn.execute(
-                """INSERT INTO students(email,username,display_name,class_level,password_hash,
-                       account_status,profile_visibility,marketing_opt_in)
-                   VALUES (%s,%s,%s,%s,%s,'pending','private',false)
-                   RETURNING id,email,username,display_name,class_level""",
-                (email, username, display_name, class_level, password_hash),
-            ).fetchone()
+            if birth_year_month is None:
+                student = conn.execute(
+                    """INSERT INTO students(email,username,display_name,class_level,password_hash,
+                           account_status,profile_visibility,marketing_opt_in)
+                       VALUES (%s,%s,%s,%s,%s,'pending','private',false)
+                       RETURNING id,email,username,display_name,class_level""",
+                    (email, username, display_name, class_level, password_hash),
+                ).fetchone()
+            else:
+                student = conn.execute(
+                    """INSERT INTO students(email,username,display_name,class_level,password_hash,
+                           account_status,profile_visibility,marketing_opt_in,
+                           birth_year_month,age_band,guardian_name,guardian_relationship,
+                           guardian_email,guardian_consent_status,guardian_notice_version)
+                       VALUES (%s,%s,%s,%s,%s,%s,'private',false,%s,%s,%s,%s,%s,%s,%s)
+                       RETURNING id,email,username,display_name,class_level""",
+                    (email, username, display_name, class_level, password_hash,
+                     account_status, birth_year_month, age_band,
+                     clean_guardian_name, clean_relationship,
+                     clean_guardian_email, guardian_status,
+                     _guardian_notice_version() if is_minor else None),
+                ).fetchone()
         except Exception as exc:
             # Do not leak which identifier already exists.
             if getattr(exc, "sqlstate", None) == "23505":
@@ -94,14 +184,34 @@ def register_student(email, username, display_name, class_level, password):
                VALUES (%s,'verify_email',%s,now() + interval '24 hours')""",
             (student["id"], token_hash),
         )
+        if is_minor:
+            conn.execute(
+                """INSERT INTO identity_tokens(student_id,purpose,token_hash,expires_at)
+                   VALUES (%s,'guardian_consent',%s,now() + interval '7 days')""",
+                (student["id"], guardian_token_hash),
+            )
         conn.execute(
-            """INSERT INTO student_consent_records(student_id,consent_type,policy_version,granted)
-               VALUES (%s,'privacy_notice',%s,true),(%s,'terms_of_service',%s,true)""",
+            """INSERT INTO student_consent_records(student_id,consent_type,policy_version,granted,metadata)
+               VALUES (%s,'privacy_notice',%s,true,%s),(%s,'terms_of_service',%s,true,'{}'::jsonb)""",
             (student["id"], os.environ.get("PRIVACY_NOTICE_VERSION", "draft-1"),
+             Jsonb({"age_band": age_band, "manual_age_review": manual_age_review}),
              student["id"], os.environ.get("TERMS_VERSION", "draft-1")),
         )
-    return {"student": dict(student), "verification_token": raw_token}
-
+        if is_minor:
+            conn.execute(
+                """INSERT INTO student_consent_records(student_id,consent_type,policy_version,granted,metadata)
+                   VALUES (%s,'guardian_consent',%s,false,%s)""",
+                (student["id"], _guardian_notice_version(),
+                 Jsonb({"event": "invited", "method": "email_link_declaration"})),
+            )
+    return {
+        "student": dict(student),
+        "verification_token": raw_token,
+        "guardian_token": guardian_raw_token,
+        "guardian_email": clean_guardian_email,
+        "age_band": age_band,
+        "account_status": account_status,
+    }
 
 def verify_student_email(raw_token):
     if not isinstance(raw_token, str) or not 32 <= len(raw_token) <= 200:
@@ -122,9 +232,19 @@ def verify_student_email(raw_token):
         if not token:
             raise IdentityError("This verification link is invalid or has expired.")
         conn.execute("UPDATE identity_tokens SET consumed_at=now() WHERE id=%s", (token["id"],))
+        # A minor awaiting guardian consent stays locked in pending_guardian:
+        # verifying the student's own email never activates them. Activation
+        # happens only when guardian_consent_status is granted/not_required
+        # (or legacy not_assessed / synthetic QA, which have no guardian step).
         conn.execute(
-            """UPDATE students SET email_verified_at=now(),account_status='active',updated_at=now()
-               WHERE id=%s AND account_status='pending'""", (token["student_id"],)
+            """UPDATE students SET email_verified_at=now(),
+                      account_status=CASE
+                        WHEN guardian_consent_status='pending' THEN 'pending_guardian'
+                        WHEN account_status='pending' THEN 'active'
+                        ELSE account_status END,
+                      updated_at=now()
+               WHERE id=%s AND account_status IN ('pending','pending_guardian')""",
+            (token["student_id"],),
         )
     return True
 
@@ -137,7 +257,7 @@ def login_student(email, password):
     with connection() as conn:
         _rate_limit("login", email, limit=8)
         student = conn.execute(
-            """SELECT id,password_hash,account_status FROM students
+            """SELECT id,password_hash,account_status,guardian_consent_status FROM students
                WHERE lower(email)=%s
                  AND (is_synthetic_qa=false OR synthetic_qa_expires_at > now())""", (email,)
         ).fetchone()
@@ -148,6 +268,10 @@ def login_student(email, password):
         if not verify_password(student["password_hash"], password):
             raise IdentityError("Email or password is incorrect.")
         if student["account_status"] != "active":
+            raise IdentityError("Email or password is incorrect.")
+        # Defence in depth: even if account_status were wrong, a minor whose
+        # guardian consent is pending/denied/withdrawn can never log in.
+        if student.get("guardian_consent_status") in ("pending", "denied", "withdrawn"):
             raise IdentityError("Email or password is incorrect.")
         session_id = secrets.token_urlsafe(32)
         csrf_token = secrets.token_urlsafe(32)
@@ -175,6 +299,7 @@ def authenticate_session(session_id):
                FROM student_sessions ss JOIN students s ON s.id=ss.student_id
                WHERE ss.session_id_hash=%s AND ss.revoked_at IS NULL
                  AND ss.expires_at > now() AND s.account_status='active'
+                 AND s.guardian_consent_status NOT IN ('pending','denied','withdrawn')
                  AND s.email_verified_at IS NOT NULL
                  AND (s.is_synthetic_qa=false OR s.synthetic_qa_expires_at > now())""",
             (hash_session_id(session_id),),
@@ -389,6 +514,276 @@ def expire_synthetic_qa_students():
             """UPDATE students SET account_status='closed',email=NULL,email_verified_at=NULL,
                       updated_at=now()
                WHERE id=ANY(%s) AND is_synthetic_qa=true""",
+            (ids,),
+        )
+    return len(ids)
+
+
+# --- Guardian consent (13-17) ------------------------------------------------
+# Email-link + declaration baseline: this proves control of the guardian
+# mailbox, not real-world parenthood (residual risk, plan section 6).
+
+def _valid_raw_token(raw_token):
+    return isinstance(raw_token, str) and 32 <= len(raw_token) <= 200
+
+
+def _minimised_metadata(metadata):
+    """Keep only bounded, non-identifying decision metadata for evidence."""
+    clean = {}
+    if isinstance(metadata, dict):
+        for key in ("method", "declaration_accepted", "marketing_opt_in",
+                    "actor", "reason"):
+            value = metadata.get(key)
+            if isinstance(value, bool):
+                clean[key] = value
+            elif isinstance(value, str) and value.strip():
+                clean[key] = value.strip()[:200]
+    return clean
+
+
+def guardian_consent_decision(raw_token, granted, notice_version=None,
+                              metadata=None):
+    """Consume a guardian_consent token and record grant/deny evidence.
+
+    Grant activates the account only if the student's email is already
+    verified; otherwise it returns to pending until verification. Deny locks
+    the account (suspended) and revokes any sessions/tokens. On grant a
+    guardian_withdraw token is issued so consent can be withdrawn later.
+    """
+    if not _valid_raw_token(raw_token) or not isinstance(granted, bool):
+        raise IdentityError("This guardian consent link is invalid or has expired.")
+    version = notice_version or _guardian_notice_version()
+    withdraw_raw = withdraw_hash = None
+    if granted:
+        withdraw_raw, withdraw_hash = create_one_time_token()
+    with connection() as conn:
+        token = conn.execute(
+            """SELECT t.id,t.student_id,s.email_verified_at,s.guardian_email,
+                      s.display_name,s.class_level
+               FROM identity_tokens t JOIN students s ON s.id=t.student_id
+               WHERE t.token_hash=%s AND t.purpose='guardian_consent'
+                 AND t.consumed_at IS NULL AND t.expires_at > now()
+                 AND s.is_synthetic_qa=false
+                 AND s.account_status='pending_guardian'
+                 AND s.guardian_consent_status='pending'
+               FOR UPDATE OF t,s""", (_digest(raw_token),),
+        ).fetchone()
+        if not token:
+            raise IdentityError("This guardian consent link is invalid or has expired.")
+        conn.execute("UPDATE identity_tokens SET consumed_at=now() WHERE id=%s",
+                     (token["id"],))
+        evidence = _minimised_metadata(metadata)
+        evidence.setdefault("method", "email_link_declaration")
+        evidence["event"] = "granted" if granted else "denied"
+        conn.execute(
+            """INSERT INTO student_consent_records(student_id,consent_type,policy_version,granted,metadata)
+               VALUES (%s,'guardian_consent',%s,%s,%s)""",
+            (token["student_id"], version, granted, Jsonb(evidence)),
+        )
+        if granted:
+            conn.execute(
+                """UPDATE students SET guardian_consent_status='granted',
+                          guardian_consent_at=now(),
+                          guardian_consent_method='email_link_declaration',
+                          guardian_notice_version=%s,
+                          account_status=CASE WHEN email_verified_at IS NOT NULL
+                                              THEN 'active' ELSE 'pending' END,
+                          updated_at=now()
+                   WHERE id=%s AND account_status='pending_guardian'""",
+                (version, token["student_id"]),
+            )
+            conn.execute(
+                """INSERT INTO identity_tokens(student_id,purpose,token_hash,expires_at)
+                   VALUES (%s,'guardian_withdraw',%s,now() + interval '365 days')""",
+                (token["student_id"], withdraw_hash),
+            )
+            status = "active" if token["email_verified_at"] else "pending"
+        else:
+            conn.execute(
+                """UPDATE students SET guardian_consent_status='denied',
+                          guardian_notice_version=%s,account_status='suspended',
+                          updated_at=now()
+                   WHERE id=%s AND account_status='pending_guardian'""",
+                (version, token["student_id"]),
+            )
+            conn.execute(
+                """UPDATE student_sessions SET revoked_at=now()
+                   WHERE student_id=%s AND revoked_at IS NULL""",
+                (token["student_id"],),
+            )
+            conn.execute(
+                """UPDATE identity_tokens SET consumed_at=now()
+                   WHERE student_id=%s AND consumed_at IS NULL""",
+                (token["student_id"],),
+            )
+            status = "suspended"
+    return {
+        "granted": granted,
+        "account_status": status,
+        "guardian_email": token["guardian_email"],
+        "display_name": token["display_name"],
+        "class_level": token["class_level"],
+        "withdraw_token": withdraw_raw,
+    }
+
+
+def _apply_guardian_withdrawal(conn, student_id, version, evidence):
+    conn.execute(
+        """INSERT INTO student_consent_records(student_id,consent_type,policy_version,granted,withdrawn_at,metadata)
+           VALUES (%s,'guardian_consent',%s,false,now(),%s)""",
+        (student_id, version, Jsonb(evidence)),
+    )
+    conn.execute(
+        """UPDATE students SET guardian_consent_status='withdrawn',
+                  account_status='suspended',updated_at=now()
+           WHERE id=%s AND is_synthetic_qa=false
+             AND guardian_consent_status IN ('pending','granted')""",
+        (student_id,),
+    )
+    conn.execute(
+        """UPDATE student_sessions SET revoked_at=now()
+           WHERE student_id=%s AND revoked_at IS NULL""", (student_id,))
+    conn.execute(
+        """UPDATE identity_tokens SET consumed_at=now()
+           WHERE student_id=%s AND consumed_at IS NULL""", (student_id,))
+
+
+def withdraw_guardian_consent(raw_token, metadata=None):
+    """Withdraw consent via the guardian_withdraw link; locks the account."""
+    if not _valid_raw_token(raw_token):
+        raise IdentityError("This guardian consent link is invalid or has expired.")
+    with connection() as conn:
+        token = conn.execute(
+            """SELECT t.id,t.student_id,s.guardian_email,s.guardian_notice_version,
+                      s.display_name,s.class_level
+               FROM identity_tokens t JOIN students s ON s.id=t.student_id
+               WHERE t.token_hash=%s AND t.purpose='guardian_withdraw'
+                 AND t.consumed_at IS NULL AND t.expires_at > now()
+                 AND s.is_synthetic_qa=false
+                 AND s.guardian_consent_status='granted'
+               FOR UPDATE OF t,s""", (_digest(raw_token),),
+        ).fetchone()
+        if not token:
+            raise IdentityError("This guardian consent link is invalid or has expired.")
+        conn.execute("UPDATE identity_tokens SET consumed_at=now() WHERE id=%s",
+                     (token["id"],))
+        evidence = _minimised_metadata(metadata)
+        evidence.setdefault("method", "email_link_declaration")
+        evidence["event"] = "withdrawn"
+        _apply_guardian_withdrawal(
+            conn, token["student_id"],
+            token["guardian_notice_version"] or _guardian_notice_version(),
+            evidence)
+    return {
+        "withdrawn": True,
+        "account_status": "suspended",
+        "guardian_email": token["guardian_email"],
+        "display_name": token["display_name"],
+        "class_level": token["class_level"],
+    }
+
+
+def withdraw_guardian_consent_by_admin(student_id, reason):
+    """Admin-recorded withdrawal/lock (e.g. safeguarding request by phone)."""
+    reason = " ".join(str(reason or "").split())[:200]
+    if not reason:
+        raise ValueError("A reason is required.")
+    with connection() as conn:
+        student = conn.execute(
+            """SELECT id,guardian_notice_version FROM students
+               WHERE id=%s AND is_synthetic_qa=false
+                 AND guardian_consent_status IN ('pending','granted')
+               FOR UPDATE""", (student_id,),
+        ).fetchone()
+        if not student:
+            raise IdentityError("Guardian consent record was not found.")
+        _apply_guardian_withdrawal(
+            conn, student_id,
+            student["guardian_notice_version"] or _guardian_notice_version(),
+            {"event": "withdrawn", "actor": "admin", "reason": reason})
+    return True
+
+
+def resend_guardian_invite(student_email):
+    """Issue a fresh guardian invite for a pending_guardian account.
+
+    Returns delivery details or None; callers must respond generically so
+    account existence is not revealed. Rate-limited per student email.
+    """
+    try:
+        email = normalise_email(student_email)
+    except ValueError:
+        email = "invalid"
+    with connection() as conn:
+        _rate_limit("guardian_resend", email, limit=3)
+        student = conn.execute(
+            """SELECT id,guardian_email,display_name,class_level FROM students
+               WHERE lower(email)=%s AND is_synthetic_qa=false
+                 AND account_status='pending_guardian'
+                 AND guardian_consent_status='pending'
+                 AND guardian_email IS NOT NULL
+               FOR UPDATE""", (email,),
+        ).fetchone()
+        if not student:
+            return None
+        conn.execute(
+            """UPDATE identity_tokens SET consumed_at=now()
+               WHERE student_id=%s AND purpose='guardian_consent'
+                 AND consumed_at IS NULL""", (student["id"],),
+        )
+        raw_token, token_hash = create_one_time_token()
+        conn.execute(
+            """INSERT INTO identity_tokens(student_id,purpose,token_hash,expires_at)
+               VALUES (%s,'guardian_consent',%s,now() + interval '7 days')""",
+            (student["id"], token_hash),
+        )
+    return {
+        "guardian_email": student["guardian_email"],
+        "guardian_token": raw_token,
+        "display_name": student["display_name"],
+        "class_level": student["class_level"],
+    }
+
+
+def expire_pending_guardian():
+    """Anonymise stale pending-guardian and denied/withdrawn accounts.
+
+    Pending-guardian accounts older than 14 days, and denied/withdrawn
+    accounts locked for more than 14 days, are anonymised (identifiers and
+    guardian details cleared, credentials revoked). Consent evidence rows are
+    retained against the now-anonymous student id. Returns the count.
+    """
+    with connection() as conn:
+        rows = conn.execute(
+            """SELECT id FROM students
+               WHERE is_synthetic_qa=false AND (
+                 (account_status='pending_guardian'
+                    AND created_at < now() - interval '14 days')
+                 OR (guardian_consent_status IN ('denied','withdrawn')
+                    AND account_status='suspended'
+                    AND updated_at < now() - interval '14 days')
+               )
+               FOR UPDATE"""
+        ).fetchall()
+        ids = [row["id"] for row in rows]
+        if not ids:
+            return 0
+        conn.execute(
+            "UPDATE student_sessions SET revoked_at=now() WHERE student_id=ANY(%s) AND revoked_at IS NULL",
+            (ids,),
+        )
+        conn.execute(
+            "UPDATE identity_tokens SET consumed_at=now() WHERE student_id=ANY(%s) AND consumed_at IS NULL",
+            (ids,),
+        )
+        conn.execute(
+            """UPDATE students SET account_status='closed',email=NULL,username=NULL,
+                      display_name='Former student',password_hash=NULL,
+                      email_verified_at=NULL,bio=NULL,profile_photo_key=NULL,
+                      birth_year_month=NULL,age_band=NULL,guardian_name=NULL,
+                      guardian_relationship=NULL,guardian_email=NULL,
+                      updated_at=now()
+               WHERE id=ANY(%s) AND is_synthetic_qa=false""",
             (ids,),
         )
     return len(ids)

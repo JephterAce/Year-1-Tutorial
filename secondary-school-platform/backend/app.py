@@ -133,6 +133,16 @@ def _feature_enabled(name):
         return value.strip().lower() in {"1", "true", "yes", "on"}
     return os.environ.get("APP_ENV", "development").strip().lower() not in {"staging", "production"}
 
+
+def _guardian_consent_enabled():
+    """Guardian flow ships dark: explicit opt-in only, in every environment.
+
+    Unlike _feature_enabled there is no development default, so the flow can
+    never turn itself on. Registration keeps its own separate gate.
+    """
+    return os.environ.get("GUARDIAN_CONSENT_ENABLED", "").strip().lower() in {
+        "1", "true", "yes", "on"}
+
 @app.errorhandler(500)
 def internal_error(_error):
     return jsonify({"error": "internal_error", "message": "An unexpected error occurred."}), 500
@@ -144,16 +154,40 @@ def register():
     if not _feature_enabled("STUDENT_REGISTRATION_ENABLED"):
         return jsonify({"error":"registration_temporarily_disabled"}),503
     from identity_service import register_student, IdentityError
-    from identity_email import send_identity_link
+    from identity_email import send_identity_link, send_guardian_invite
     data = request.get_json(silent=True) or {}
     if data.get("accept_terms") is not True or data.get("accept_privacy") is not True:
         return jsonify({"error": "consent_required"}), 400
+    if _guardian_consent_enabled() and not data.get("birth_year_month"):
+        # Age screen is mandatory once the guardian flow is enabled; without
+        # it a minor could bypass guardian consent entirely.
+        return jsonify({"error": "birth_year_month_required"}), 400
+    if not _guardian_consent_enabled() and data.get("birth_year_month"):
+        # Guardian flow is dark: do not create a minor account that cannot
+        # complete consent (the service also fails closed to pending_guardian).
+        from identity_policy import age_band_for
+        try:
+            band = age_band_for(data.get("birth_year_month"))
+        except ValueError:
+            band = None
+        if band == "13_17":
+            return jsonify({"error": "registration_temporarily_disabled"}), 503
     try:
         result = register_student(
             data.get("email"), data.get("username"), data.get("display_name"),
             data.get("class_level"), data.get("password"),
+            birth_year_month=data.get("birth_year_month"),
+            guardian_name=data.get("guardian_name"),
+            guardian_relationship=data.get("guardian_relationship"),
+            guardian_email=data.get("guardian_email"),
         )
         send_identity_link(result["student"]["email"], result["verification_token"], "verify")
+        if result.get("guardian_token") and result.get("guardian_email"):
+            send_guardian_invite(
+                result["guardian_email"], result["guardian_token"],
+                result["student"].get("display_name"),
+                result["student"].get("class_level"),
+            )
         return jsonify({"message": "If the details are eligible, a verification email will be sent."}), 202
     except (ValueError, IdentityError) as exc:
         return jsonify({"error": "registration_unavailable", "message": str(exc)}), 400
@@ -174,6 +208,95 @@ def verify_email():
     except Exception:
         app.logger.exception("Email verification failed")
         return jsonify({"error": "verification_unavailable"}), 503
+
+
+@app.post("/api/v1/auth/guardian-consent")
+def guardian_consent():
+    """Guardian grant/deny decision via one-time emailed token; no session."""
+    if not _guardian_consent_enabled():
+        return jsonify({"error": "not_found", "message": "The requested resource was not found."}), 404
+    from identity_service import guardian_consent_decision, IdentityError
+    from identity_email import send_guardian_decision_notice
+    data = request.get_json(silent=True) or {}
+    granted = data.get("granted")
+    if not isinstance(granted, bool):
+        return jsonify({"error": "decision_required"}), 400
+    if granted and data.get("declaration_accepted") is not True:
+        return jsonify({"error": "declaration_required"}), 400
+    notice_version = data.get("notice_version")
+    if notice_version is not None and (
+            not isinstance(notice_version, str) or len(notice_version) > 50):
+        return jsonify({"error": "invalid_notice_version"}), 400
+    try:
+        result = guardian_consent_decision(
+            data.get("token"), granted, notice_version=notice_version,
+            metadata={
+                "declaration_accepted": data.get("declaration_accepted") is True,
+                # Recorded as evidence only; marketing stays off for minors.
+                "marketing_opt_in": data.get("marketing_opt_in") is True,
+            },
+        )
+    except IdentityError:
+        return jsonify({"error": "invalid_or_expired_link"}), 400
+    except Exception:
+        app.logger.exception("Guardian consent decision failed")
+        return jsonify({"error": "guardian_consent_unavailable"}), 503
+    if result.get("guardian_email"):
+        try:
+            send_guardian_decision_notice(
+                result["guardian_email"], result["granted"],
+                withdraw_token=result.get("withdraw_token"),
+                display_name=result.get("display_name"),
+            )
+        except Exception:
+            # Decision is already recorded; a notice failure must not undo it.
+            app.logger.exception("Guardian decision notice failed")
+    return jsonify({"granted": result["granted"],
+                    "account_status": result["account_status"]}), 200
+
+
+@app.post("/api/v1/auth/guardian-consent/resend")
+def guardian_consent_resend():
+    if not _guardian_consent_enabled():
+        return jsonify({"error": "not_found", "message": "The requested resource was not found."}), 404
+    from identity_service import resend_guardian_invite
+    from identity_email import send_guardian_invite
+    data = request.get_json(silent=True) or {}
+    try:
+        result = resend_guardian_invite(data.get("email"))
+        if result:
+            send_guardian_invite(
+                result["guardian_email"], result["guardian_token"],
+                result.get("display_name"), result.get("class_level"),
+            )
+    except Exception:
+        app.logger.exception("Guardian invite resend failed")
+    # Generic response whether or not a pending account exists.
+    return jsonify({"message": "If a pending guardian approval exists, a new invite will be sent."}), 202
+
+
+@app.post("/api/v1/auth/guardian-consent/withdraw")
+def guardian_consent_withdraw():
+    if not _guardian_consent_enabled():
+        return jsonify({"error": "not_found", "message": "The requested resource was not found."}), 404
+    from identity_service import withdraw_guardian_consent, IdentityError
+    from identity_email import send_guardian_withdrawn_notice
+    data = request.get_json(silent=True) or {}
+    try:
+        result = withdraw_guardian_consent(data.get("token"))
+    except IdentityError:
+        return jsonify({"error": "invalid_or_expired_link"}), 400
+    except Exception:
+        app.logger.exception("Guardian consent withdrawal failed")
+        return jsonify({"error": "guardian_consent_unavailable"}), 503
+    if result.get("guardian_email"):
+        try:
+            send_guardian_withdrawn_notice(
+                result["guardian_email"], display_name=result.get("display_name"))
+        except Exception:
+            app.logger.exception("Guardian withdrawn notice failed")
+    return jsonify({"withdrawn": True,
+                    "account_status": result["account_status"]}), 200
 
 
 @app.post("/api/v1/auth/login")
@@ -888,6 +1011,67 @@ def expire_staging_qa_identities():
     except Exception:
         app.logger.exception("Synthetic QA expiry cleanup failed")
         return jsonify({"error": "qa_identity_cleanup_unavailable"}), 503
+
+
+@app.get("/api/v1/admin/guardian-consents")
+def list_pending_guardian_consents():
+    if not _guardian_consent_enabled():
+        return jsonify({"error": "not_found"}), 404
+    session = _current_admin()
+    if not session:
+        return jsonify({"error": "unauthenticated"}), 401
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    from database import connection
+    try:
+        with connection() as conn:
+            rows = conn.execute(
+                """SELECT s.display_name,s.class_level,s.guardian_email,
+                          s.guardian_consent_status,s.created_at,
+                          (SELECT max(t.expires_at) FROM identity_tokens t
+                           WHERE t.student_id=s.id AND t.purpose='guardian_consent'
+                             AND t.consumed_at IS NULL) AS invite_expires_at
+                   FROM students s
+                   WHERE s.account_status='pending_guardian'
+                     AND s.is_synthetic_qa=false
+                   ORDER BY s.created_at DESC LIMIT 199"""
+            ).fetchall()
+        items = [{k: (v.isoformat() if hasattr(v, "isoformat") else v)
+                  for k, v in dict(r).items()} for r in rows]
+        return jsonify({"items": items}), 200
+    except Exception:
+        app.logger.exception("Pending guardian list failed")
+        return jsonify({"error": "guardian_list_unavailable"}), 503
+
+
+@app.post("/api/v1/admin/guardian-consent/expire")
+def expire_pending_guardian_accounts():
+    """Anonymise stale pending-guardian/denied/withdrawn accounts (14 days)."""
+    if not _guardian_consent_enabled():
+        return jsonify({"error": "not_found", "message": "The requested resource was not found."}), 404
+    session = _current_admin(require_csrf=True)
+    if not session:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return jsonify({"error": "forbidden"}), 403
+    from identity_service import expire_pending_guardian
+    from admin_auth import record_admin_audit
+    try:
+        count = expire_pending_guardian()
+        record_admin_audit(
+            session["admin_id"], "guardian_pending_expiry_cleanup",
+            "student", "expired_batch", {"closed_count": count},
+        )
+        return jsonify({"closed_count": count}), 200
+    except Exception:
+        app.logger.exception("Guardian pending expiry cleanup failed")
+        return jsonify({"error": "guardian_cleanup_unavailable"}), 503
 
 
 @app.post("/api/v1/admin/diagnostics/smtp")

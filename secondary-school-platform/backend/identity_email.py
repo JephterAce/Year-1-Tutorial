@@ -146,3 +146,74 @@ def send_synthetic_qa_invite(email, token, temporary_password):
         "This synthetic account has no guardian-consent status and is blocked from learner records, "
         "assessments, payments, exports and private learning content."
     )
+
+
+def _guardian_link(token, action):
+    base = _required("PUBLIC_APP_URL").rstrip("/")
+    if not base.startswith("https://"):
+        raise RuntimeError("PUBLIC_APP_URL must use HTTPS")
+    return f"{base}/guardian.html?{urlencode({'action': action, 'token': token})}"
+
+
+def send_guardian_invite(email, token, display_name=None, class_level=None):
+    """Invite a parent/guardian to grant or deny consent for a 13-17 student."""
+    who = "A student"
+    if display_name:
+        who = str(display_name).strip()[:80]
+        if class_level:
+            who += f" ({str(class_level).strip()[:10]})"
+    url = _guardian_link(token, "consent")
+    return _send(
+        email,
+        "Think Tank: parent/guardian approval needed",
+        f"Hello,\n\n{who} has asked to join Think Tank, a learning platform "
+        "for Nigerian SS1-SS3 students. Because the student is under 18, the "
+        "account will not be activated until a parent or legal guardian "
+        "approves.\n\n"
+        "Please review what Think Tank collects and why, then grant or deny "
+        f"consent using this one-time link (expires in 7 days):\n\n{url}\n\n"
+        "If you deny consent, or do nothing, the account stays locked and "
+        "the pending details are deleted after 14 days.\n\n"
+        "Questions: emmanuelbjephter@gmail.com\n\n"
+        "If you did not expect this email, ignore it. Do not share this link.",
+    )
+
+
+def send_guardian_decision_notice(email, granted, withdraw_token=None,
+                                  display_name=None):
+    """Confirm a guardian grant/deny decision to the guardian mailbox."""
+    who = str(display_name).strip()[:80] if display_name else "the student"
+    if granted:
+        body = (
+            f"Hello,\n\nThank you. You have granted consent for {who} to use "
+            "Think Tank. The account activates once the student's own email "
+            "address is verified.\n\n"
+        )
+        if withdraw_token:
+            url = _guardian_link(withdraw_token, "withdraw")
+            body += (
+                "You can withdraw this consent at any time using this link "
+                f"(withdrawing locks the account):\n\n{url}\n\n"
+            )
+        body += "Questions: emmanuelbjephter@gmail.com"
+        return _send(email, "Think Tank: guardian consent granted", body)
+    return _send(
+        email,
+        "Think Tank: guardian consent denied",
+        f"Hello,\n\nYou have denied consent for {who} to use Think Tank. "
+        "The account is locked and will not be activated. Pending details "
+        "are deleted after 14 days.\n\n"
+        "If this was a mistake, contact emmanuelbjephter@gmail.com.",
+    )
+
+
+def send_guardian_withdrawn_notice(email, display_name=None):
+    """Confirm consent withdrawal to the guardian mailbox."""
+    who = str(display_name).strip()[:80] if display_name else "the student"
+    return _send(
+        email,
+        "Think Tank: guardian consent withdrawn",
+        f"Hello,\n\nConsent for {who} to use Think Tank has been withdrawn "
+        "and the account is now locked.\n\n"
+        "Questions: emmanuelbjephter@gmail.com",
+    )

@@ -7,6 +7,8 @@ them only after the corresponding service and migrations are implemented.
 import hashlib
 import re
 import secrets
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 from werkzeug.security import check_password_hash, generate_password_hash
 
@@ -60,3 +62,64 @@ def hash_session_id(session_id):
     if not isinstance(session_id, str) or not session_id:
         raise ValueError("Session identifier is required.")
     return hashlib.sha256(session_id.encode("utf-8")).hexdigest()
+
+
+# --- Age screen (Gate 2 guardian consent) -----------------------------------
+# Only birth month/year is collected (data minimisation); no full date of
+# birth. Bands are computed server-side against the Africa/Lagos date. The
+# birthday day within the birth month is unknown, so the boundary is
+# conservative: a student is treated as reaching 13/18 only from the month
+# after their birthday month. That can require guardian consent for a few
+# extra weeks, which is the safe direction for a child-safety control.
+BIRTH_YEAR_MONTH_PATTERN = re.compile(r"^(\d{4})-(0[1-9]|1[0-2])$")
+AGE_BAND_UNDER_13 = "under_13"
+AGE_BAND_13_17 = "13_17"
+AGE_BAND_18_PLUS = "18_plus"
+# Older than this in an SS1-SS3 class is implausible enough to flag for manual
+# review, but it is not a hard block (plan section 3).
+MANUAL_AGE_REVIEW_YEARS = 25
+
+
+def parse_birth_year_month(value):
+    """Validate a 'YYYY-MM' birth month/year; return (year, month)."""
+    if not isinstance(value, str):
+        raise ValueError("Birth month and year are required (YYYY-MM).")
+    match = BIRTH_YEAR_MONTH_PATTERN.fullmatch(value.strip())
+    if not match:
+        raise ValueError("Birth month and year must use YYYY-MM format.")
+    year, month = int(match.group(1)), int(match.group(2))
+    if year < 1900:
+        raise ValueError("Birth month and year are not plausible.")
+    return year, month
+
+
+def _lagos_today(today=None):
+    if today is not None:
+        return today
+    return datetime.now(ZoneInfo("Africa/Lagos")).date()
+
+
+def age_years_for(birth_year_month, today=None):
+    """Conservative completed years from birth month/year (see note above)."""
+    year, month = parse_birth_year_month(birth_year_month)
+    today = _lagos_today(today)
+    months = (today.year - year) * 12 + (today.month - month)
+    if months < 0:
+        raise ValueError("Birth month and year cannot be in the future.")
+    # Birthday day is unknown: do not credit the birthday month itself.
+    return max(months - 1, 0) // 12
+
+
+def age_band_for(birth_year_month, today=None):
+    """Return 'under_13', '13_17' or '18_plus' for a birth month/year."""
+    years = age_years_for(birth_year_month, today=today)
+    if years < 13:
+        return AGE_BAND_UNDER_13
+    if years < 18:
+        return AGE_BAND_13_17
+    return AGE_BAND_18_PLUS
+
+
+def needs_manual_age_review(birth_year_month, today=None):
+    """True when the stated age is implausible for SS classes (>25)."""
+    return age_years_for(birth_year_month, today=today) > MANUAL_AGE_REVIEW_YEARS

@@ -9,17 +9,28 @@ class ProfileError(ValueError):
         self.code, self.status = code, status
 
 
+def _present(row):
+    result = {key: (str(value) if key == "id" else value)
+              for key, value in row.items()}
+    # Minors (guardian consent granted) have no public bio/photo in the pilot:
+    # never surface them even if legacy data exists.
+    if result.pop("guardian_consent_status", None) == "granted":
+        result["bio"] = None
+        result["profile_photo_key"] = None
+    return result
+
+
 def get_profile(student_id):
     with connection() as conn:
         row = conn.execute(
             """SELECT id,email,display_name,username,class_level,bio,
-                      profile_visibility,profile_photo_key,created_at
+                      profile_visibility,profile_photo_key,created_at,
+                      guardian_consent_status
                FROM students WHERE id=%s AND is_synthetic_qa=false""", (student_id,)
         ).fetchone()
     if not row:
         raise ProfileError("not_found", "Student profile not found.", 404)
-    return {key: (str(value) if key == "id" else value)
-            for key, value in row.items()}
+    return _present(row)
 
 
 def update_profile(student_id, changes):
@@ -47,6 +58,17 @@ def update_profile(student_id, changes):
             raise ProfileError("invalid_bio", "Bio must be 240 characters or fewer.")
         values["bio"] = value.strip() if isinstance(value, str) else None
     with connection() as conn:
+        if values.get("bio"):
+            # Bio (and photo, which has no update route) are disabled for
+            # minors in the pilot; clearing a bio remains allowed.
+            owner = conn.execute(
+                "SELECT guardian_consent_status FROM students WHERE id=%s AND is_synthetic_qa=false",
+                (student_id,),
+            ).fetchone()
+            if owner and owner["guardian_consent_status"] == "granted":
+                raise ProfileError(
+                    "minor_profile_restricted",
+                    "Bio is not available for students under 18.", 403)
         if "username" in values and values["username"]:
             duplicate = conn.execute(
                 "SELECT 1 FROM students WHERE lower(username)=lower(%s) AND id<>%s",
@@ -59,9 +81,8 @@ def update_profile(student_id, changes):
         row = conn.execute(
             f"""UPDATE students SET {assignments},updated_at=now()
                 WHERE id=%s AND is_synthetic_qa=false RETURNING id,email,display_name,username,class_level,bio,
-                profile_visibility,profile_photo_key,created_at""", params
+                profile_visibility,profile_photo_key,created_at,guardian_consent_status""", params
         ).fetchone()
         if not row:
             raise ProfileError("not_found", "Student profile not found.", 404)
-    return {key: (str(value) if key == "id" else value)
-            for key, value in row.items()}
+    return _present(row)

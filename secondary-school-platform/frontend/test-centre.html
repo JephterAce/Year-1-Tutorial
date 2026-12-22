@@ -14,7 +14,7 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 .timer{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
 .noselect{user-select:none;-webkit-user-select:none}.score{font-size:34px;font-weight:800}
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
-<body><header><b>Think Tank</b><div>Test Centre</div></header><main>
+<body><header><b>Think Tank</b><div>Test Centre · <a href="/fun.html" style="color:#6ee7bd">🎮 Fun Zone</a> · <a href="/index.html" style="color:#cfe0ff">Home</a></div></header><main>
 <section id="setup" class="card">
 <h1>JAMB TEST &amp; WAEC TEST</h1>
 <p class="muted" id="label">Original practice questions in exam style — not JAMB/WAEC past questions. Sign in first if asked.</p>
@@ -51,12 +51,14 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 
 <section id="result" class="card hidden">
 <h2>Your result</h2><p class="score" id="score"></p><p id="resultMsg"></p>
-<div id="review"></div>
+<p><label style="display:flex;gap:10px;align-items:center;font-weight:700;cursor:pointer"><input type="checkbox" id="memeToggle" style="width:22px;height:22px"> 😂 Meme mode — explain it like a meme</label></p><div id="review"></div>
 <p><button class="btn" onclick="location.reload()">Back to Test Centre</button></p>
 </section>
 </main>
 <script>
 const $=id=>document.getElementById(id);
+function memePrefix(){return $("memeToggle").checked?"😂 No cap: ":""}
+$("memeToggle").addEventListener("change",()=>document.querySelectorAll("[data-explanation]").forEach(n=>{n.textContent=" · "+memePrefix()+(n.dataset.explanation||"")}));
 let kind="JAMB",catalogue=null,attempt=null,questions=[],answers={},index=0,deadline=0,timer=null,active=false,lastViolation=0;
 function cookie(n){const v=document.cookie.split("; ").find(x=>x.startsWith(n+"="));return v?decodeURIComponent(v.slice(n.length+1)):""}
 async function api(path,options={}){const r=await fetch(path,{credentials:"same-origin",...options,headers:{"Content-Type":"application/json","X-CSRF-Token":cookie("learnwise_csrf"),...(options.headers||{})}});const d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.message||d.error||"Request failed");return d}
@@ -135,8 +137,10 @@ function showResult(r){active=false;clearInterval(timer);
   d.className="card";const h=document.createElement("strong");
   h.textContent=(item.correct?"✓ ":"✗ ")+item.prompt;d.append(h);
   const p=document.createElement("p");
-  p.textContent="Your answer: "+(item.your_answer??"—")+" · Correct answer: "+item.correct_answer+
-   (item.explanation?" · "+item.explanation:"");d.append(p);return d}));}
+  p.textContent="Your answer: "+(item.your_answer??"—")+" · Correct answer: "+item.correct_answer;
+  if(item.explanation){const s=document.createElement("span");s.dataset.explanation=item.explanation;
+   s.textContent=" · "+memePrefix()+item.explanation;p.append(s)}
+  d.append(p);return d}));}
 async function violation(event){if(!active)return;
  const now=Date.now();if(now-lastViolation<1500)return;lastViolation=now;
  try{const r=await api("/api/v1/test-centre/attempts/"+attempt+"/violation",

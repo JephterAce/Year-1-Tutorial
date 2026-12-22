@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Think Tank Fun Zone — XP, Badges &amp; Battles</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(115deg,#142342,#3b2a6d);color:#fff;padding:18px 5vw}
+header b{font-size:22px}header nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+header nav a{color:#cfe0ff;font-weight:700;text-decoration:none}header nav a[aria-current]{color:#6ee7bd}
+main{max-width:1000px;margin:24px auto;padding:0 16px 40px}
+.card{background:#fff;border:1px solid #e3e9f2;border-radius:16px;padding:22px;margin:16px 0}
+.muted{color:#65738a;font-size:13px}.hidden{display:none!important}
+.hero{background:linear-gradient(115deg,#142342,#243f6c);color:#fff;border:0}
+.hero h1{margin:0 0 6px;font-size:28px}.hero p{color:#c6d2e6;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stat{background:#ffffff14;border:1px solid #ffffff2b;border-radius:14px;padding:14px}
+.stat small{color:#b9c8e6}.stat strong{display:block;font-size:26px;line-height:1.2}
+.meter{height:12px;border-radius:99px;background:#e8edf5;overflow:hidden;margin:8px 0}
+.hero .meter{background:#ffffff2b}.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#6ee7bd,#f4c66a);border-radius:99px;transition:width .6s}
+.btn{background:#172746;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;min-height:44px}
+.btn.secondary{background:#e8edf5;color:#172033}.btn:disabled{opacity:.45;cursor:not-allowed}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.tabs button{background:#e8edf5;color:#172033;border:0;border-radius:99px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.tabs button[aria-selected="true"]{background:#172746;color:#fff}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.badge{border:1px solid #e3e9f2;border-radius:14px;padding:14px;text-align:center}
+.badge .ico{font-size:32px;display:block}.badge b{display:block;margin:6px 0 2px}
+.badge small{color:#65738a}.badge.locked{opacity:.45;filter:grayscale(1)}
+table{width:100%;border-collapse:collapse}th,td{padding:10px 8px;border-bottom:1px solid #e8edf5;text-align:left}
+tr.me{background:#e5f7ef;font-weight:700}
+.choice{display:block;border:1px solid #dfe4ec;border-radius:10px;padding:12px;margin:8px 0;cursor:pointer}
+.choice input{width:auto;margin-right:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.lesson{border:1px solid #e3e9f2;border-radius:14px;padding:16px}
+.lesson .ico{font-size:26px}.lesson h3{margin:8px 0 4px;font-size:16px}.lesson p{margin:0 0 10px;color:#42506a}
+.lesson a{color:#174ea6;font-weight:700}
+input[type=text]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radius:9px;width:100%;text-transform:uppercase}
+select{font:inherit;padding:11px;border:1px solid #dce3ed;border-radius:9px;width:100%}
+label{display:block;margin:12px 0 4px;font-weight:600}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bigcode{font-size:30px;font-weight:900;letter-spacing:3px}
+.score{font-size:30px;font-weight:800}
+.notice{background:#fff8e9;border:1px solid #f4e4c1;color:#76551d;border-radius:10px;padding:12px;font-size:13px;margin:14px 0}
+.toggle{display:flex;gap:10px;align-items:center;font-weight:700;cursor:pointer}
+.toggle input{width:22px;height:22px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.hero h1{font-size:24px}.card{padding:17px}}
+</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
+<body>
+<header><b>Think Tank</b><div>Fun Zone 🎮</div>
+<nav><a href="/index.html">Home</a><a href="/modules.html">Course modules</a><a href="/test-centre.html">JAMB / WAEC TEST</a><a href="/fun.html" aria-current="page">Fun Zone</a><a href="/account.html">Account</a></nav>
+</header>
+<main>
+<section class="card hero">
+<h1 id="heroTitle">Your Fun Zone</h1>
+<p id="heroMsg">Earn XP, keep your streak alive, beat the daily challenge and challenge a friend to a 1v1 battle.</p>
+<div class="stats">
+<div class="stat"><small>⭐ XP</small><strong id="statXp">—</strong><span id="statXpSub">Loading…</span></div>
+<div class="stat"><small>🏆 Level</small><strong id="statLevel">—</strong><span id="statLevelName"></span></div>
+<div class="stat"><small>🔥 Day streak</small><strong id="statStreak">—</strong><span id="statStreakSub">Come back daily!</span></div>
+<div class="stat"><small>🎖️ Badges</small><strong id="statBadges">—</strong><span>earned so far</span></div>
+</div>
+<p style="margin:16px 0 0"><span id="levelProgressLabel">Progress to next level</span></p>
+<div class="meter" role="progressbar" aria-label="Progress to next level" id="levelMeter"><i id="levelBar"></i></div>
+<p class="hidden" id="signinNote" style="color:#ffe1a8">Sign in to save your XP, streak and badges. <a href="/account.html" style="color:#6ee7bd;font-weight:800">Sign in / Register →</a></p>
+</section>
+
+<section class="card"><h2>⏳ Exam countdown &amp; predicted score</h2>
+<div id="countdownBody" aria-live="polite"><p class="muted">Loading countdown…</p></div>
+</section>
+
+<section class="card"><h2>🎖️ Your badges</h2>
+<div class="badges" id="badgeGrid"><p class="muted">Loading badges…</p></div>
+</section>
+
+<section class="card"><h2>🏅 Leaderboard</h2>
+<div class="tabs" role="tablist" aria-label="Leaderboard scope">
+<button data-scope="overall" aria-selected="true">Overall</button>
+<button data-scope="weekly" aria-selected="false">This week</button>
+<button data-scope="class" aria-selected="false">My class</button>
+</div>
+<div id="leaderboardBody" aria-live="polite"><p class="muted">Loading leaderboard…</p></div>
+</section>
+
+<section class="card"><h2>⚡ Daily challenge</h2>
+<p class="muted" id="dailyMeta">A few quick questions. Finish today to protect your streak 🔥</p>
+<div id="dailyBody" aria-live="polite"><p class="muted">Loading today's challenge…</p></div>
+<p class="score hidden" id="dailyScore"></p>
+<p id="dailyMsg" aria-live="polite"></p>
+<button class="btn hidden" id="dailySubmit">Submit answers</button>
+</section>
+
+<section class="card"><h2>⚔️ 1v1 battle</h2>
+<p class="muted">Create a battle and share the code with a friend, or join theirs. Same questions, fastest correct answers win bragging rights.</p>
+<div class="grid">
+<div><h3>Create a battle</h3>
+<label for="battleSubject">Subject (optional)</label>
+<select id="battleSubject"><option value="">Any subject</option><option>English</option><option>General Mathematics</option><option>Further Mathematics</option><option>Biology</option><option>Chemistry</option><option>Physics</option></select>
+<p><button class="btn" id="battleCreate">Create battle</button></p>
+<div id="battleCreated" aria-live="polite"></div></div>
+<div><h3>Join a battle</h3>
+<label for="battleCode">Battle code</label>
+<input type="text" id="battleCode" maxlength="12" autocomplete="off" placeholder="e.g. AB3K9Q">
+<p><button class="btn" id="battleJoin">Join battle</button></p>
+<div id="battleJoined" aria-live="polite"></div></div>
+</div>
+</section>
+
+<section class="card"><h2>📚 3-minute lesson cards</h2>
+<p class="muted">Short revision cards. Read one, then test yourself in the Test Centre.</p>
+<p><label class="toggle"><input type="checkbox" id="memeToggle"> 😂 Meme mode — explain it like a meme</label></p>
+<div class="lessons" id="lessonCards"></div>
+</section>
+
+<section class="card"><h2>🎁 Invite a friend</h2>
+<p class="muted">Share your referral code. When a friend joins and starts learning, you both earn bonus XP.</p>
+<div id="referralBody" aria-live="polite"><p class="muted">Loading your referral code…</p></div>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function cookie(n){const v=document.cookie.split("; ").find(x=>x.startsWith(n+"="));return v?decodeURIComponent(v.slice(n.length+1)):""}
+async function api(path,body,method){
+ const m=method||(body===undefined?"GET":"POST");
+ const headers={"Accept":"application/json"};
+ if(m!=="GET"){headers["Content-Type"]="application/json";headers["X-CSRF-Token"]=cookie("learnwise_csrf")}
+ const r=await fetch(path,{method:m,credentials:"same-origin",headers,body:body===undefined?undefined:JSON.stringify(body)});
+ const d=await r.json().catch(()=>({}));
+ if(!r.ok){const e=new Error(d.message||d.error||"Request failed");e.status=r.status;throw e}
+ return d;
+}
+function pick(obj,names){if(!obj||typeof obj!=="object")return undefined;for(const n of names){if(obj[n]!==undefined&&obj[n]!==null)return obj[n]}return undefined}
+function asArray(d,names){if(Array.isArray(d))return d;for(const n of names){if(d&&Array.isArray(d[n]))return d[n]}return []}
+function el(tag,text,className){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n}
+function friendlyError(e,fallback){
+ if(e&&e.status===401||e&&e.status===403)return "Sign in first, then come back here.";
+ return fallback||"This is not available yet — please try again soon.";
+}
+function showSignin(){$("signinNote").classList.remove("hidden")}
+
+/* ---------- XP / level / streak / badges ---------- */
+const DEFAULT_BADGES=[
+ {icon:"🌱",name:"First Steps",description:"Complete your first lesson"},
+ {icon:"🔥",name:"On Fire",description:"Keep a 3-day streak"},
+ {icon:"⚡",name:"Daily Hero",description:"Finish a daily challenge"},
+ {icon:"⚔️",name:"Battle Ready",description:"Play your first 1v1 battle"},
+ {icon:"🎯",name:"Sharp Shooter",description:"Score 80% or more in a test"},
+ {icon:"🏆",name:"Champion",description:"Reach the top of the leaderboard"},
+ {icon:"📚",name:"Bookworm",description:"Complete 10 lessons"},
+ {icon:"👑",name:"Think Tank Royalty",description:"Reach level 10"}
+];
+let meData=null;
+async function loadMe(){
+ try{
+  const d=await api("/api/v1/gamification/summary");
+  const me=pick(d,["me","profile","user","stats"])||d;
+  meData=me;
+  const xp=Number(pick(me,["xp","total_xp","points"])||0);
+  const level=pick(me,["level","current_level"])||1;
+  const streak=pick(me,["streak","streak_days","current_streak","day_streak"])||0;
+  const name=pick(me,["display_name","name","username"]);
+  if(name)$("heroTitle").textContent="Hi "+name+"! 👋";
+  $("statXp").textContent=xp.toLocaleString();
+  $("statLevel").textContent=level;
+  $("statLevelName").textContent=pick(me,["level_name","title","rank_name"])||"";
+  $("statStreak").textContent=streak;
+  const best=pick(me,["best_streak","longest_streak"]);
+  if(best!==undefined)$("statStreakSub").textContent="Best streak: "+best+" days";
+  /* progress to next level: prefer explicit fields, else xp within a 500-XP level band */
+  let pct=pick(me,["level_progress_percent","progress_percent","level_progress"]);
+  const nextAt=Number(pick(me,["next_level_xp","xp_for_next_level","next_level_at"])||0);
+  const levelStart=Number(pick(me,["level_start_xp","current_level_xp"])||0);
+  if(pct===undefined&&nextAt>levelStart)pct=Math.round(100*(xp-levelStart)/(nextAt-levelStart));
+  if(pct===undefined)pct=Math.round(100*((xp%500)/500));
+  pct=Math.max(0,Math.min(100,Number(pct)||0));
+  $("levelBar").style.width=pct+"%";
+  $("levelMeter").setAttribute("aria-valuenow",pct);
+  $("levelProgressLabel").textContent=nextAt>xp
+    ? (nextAt-xp).toLocaleString()+" XP to level "+(Number(level)+1)
+    : pct+"% of the way to level "+(Number(level)+1);
+  renderBadges(asArray(me,["badges","earned_badges","achievements"]));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("statXp").textContent="0";$("statLevel").textContent="1";$("statStreak").textContent="0";
+  $("statXpSub").textContent=friendlyError(e);
+  $("levelProgressLabel").textContent="Sign in and start learning to earn XP.";
+  renderBadges([]);
+ }
+}
+function renderBadges(list){
+ const grid=$("badgeGrid");grid.replaceChildren();
+ const earnedNames=new Set();
+ const earned=[];
+ (list||[]).forEach(b=>{
+  if(typeof b==="string"){earnedNames.add(b.toLowerCase());earned.push({name:b,earned:true});return}
+  const name=pick(b,["name","title","badge_name","code"])||"Badge";
+  const isEarned=pick(b,["earned","unlocked","achieved","is_earned"]);
+  if(isEarned===false)return; /* catalogue entry, handled below */
+  earnedNames.add(String(name).toLowerCase());
+  earned.push({icon:pick(b,["icon","emoji"]),name:name,description:pick(b,["description","desc","detail"])||"",earned:true});
+ });
+ const catalogue=(list||[]).filter(b=>b&&typeof b==="object"&&pick(b,["earned","unlocked","achieved","is_earned"])===false)
+  .map(b=>({icon:pick(b,["icon","emoji"]),name:pick(b,["name","title","badge_name","code"])||"Badge",description:pick(b,["description","desc","detail"])||"",earned:false}));
+ const locked=catalogue.length?catalogue:DEFAULT_BADGES.filter(b=>!earnedNames.has(b.name.toLowerCase()))
+  .map(b=>({icon:b.icon,name:b.name,description:b.description,earned:false}));
+ const all=earned.concat(locked);
+ $("statBadges").textContent=earned.length;
+ if(!all.length){grid.append(el("p","No badges yet — finish a lesson to earn your first one 🌱","muted"));return}
+ all.forEach(b=>{
+  const card=el("div",undefined,"badge"+(b.earned?"":" locked"));
+  card.append(el("span",b.icon||"🎖️","ico"),el("b",b.name),el("small",b.earned?(b.description||"Earned 🎉"):(b.description||"Locked")));
+  grid.append(card);
+ });
+}
+
+/* ---------- Countdown + predicted score ---------- */
+async function loadCountdown(){
+ const body=$("countdownBody");
+ try{
+  const d=await api("/api/v1/gamification/summary");
+  const c=pick(d,["countdown","exam"])||d;
+  body.replaceChildren();
+  const exam=pick(c,["exam_name","exam","name","title"])||"Your exam";
+  const dateRaw=pick(c,["exam_date","date","target_date","starts_at"]);
+  let days=pick(c,["days_left","days_remaining","days","days_until"]);
+  if(days===undefined&&dateRaw){
+   const t=new Date(dateRaw).getTime();
+   if(!isNaN(t))days=Math.max(0,Math.ceil((t-Date.now())/86400000));
+  }
+  const head=el("p");head.append(el("strong",exam));
+  if(days!==undefined)head.append(document.createTextNode(" — "+days+" day"+(Number(days)===1?"":"s")+" to go ⏳"));
+  body.append(head);
+  if(dateRaw){
+   const dt=new Date(dateRaw);
+   if(!isNaN(dt.getTime()))body.append(el("p","Exam date: "+dt.toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"}),"muted"));
+  }
+  const note=pick(c,["message","note","tip"]);
+  if(note)body.append(el("p",note,"muted"));
+  let predicted=pick(c,["predicted_score","prediction","predicted_percentage","predicted"]);
+  if(predicted===undefined&&meData)predicted=pick(meData,["predicted_score","prediction","predicted_percentage"]);
+  if(predicted!==undefined&&predicted!==null&&!isNaN(Number(predicted))){
+   const raw=Number(predicted);
+   const outOf=Number(pick(c,["predicted_out_of","max_score","total"])||(raw>100?400:100));
+   const pct=Math.max(0,Math.min(100,Math.round(100*raw/outOf)));
+   body.append(el("p","🎯 Predicted score: "+raw+" / "+outOf+" ("+pct+"%) — based on your practice so far. Keep going to push it up!"));
+   const meter=el("div",undefined,"meter");meter.setAttribute("role","progressbar");
+   meter.setAttribute("aria-label","Predicted score");meter.setAttribute("aria-valuenow",pct);
+   const bar=el("i");bar.style.width=pct+"%";meter.append(bar);body.append(meter);
+  }else{
+   body.append(el("p","Take a test in the Test Centre and we will predict your score here 🎯","muted"));
+  }
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  body.replaceChildren(el("p",friendlyError(e,"Countdown is not available yet."),"muted"));
+ }
+}
+
+/* ---------- Leaderboard ---------- */
+async function loadLeaderboard(scope){
+ const body=$("leaderboardBody");
+ body.replaceChildren(el("p","Loading leaderboard…","muted"));
+ try{
+  const d=await api("/api/v1/gamification/leaderboard?scope="+encodeURIComponent(scope));
+  const rows=asArray(d,["leaderboard","entries","results","students","rows"]);
+  body.replaceChildren();
+  if(!rows.length){body.append(el("p","No scores yet — be the first on the board! 🚀","muted"));return}
+  const table=el("table");
+  const thead=el("thead");const hr=el("tr");
+  ["#","Student","Level","XP"].forEach(h=>hr.append(el("th",h)));
+  thead.append(hr);table.append(thead);
+  const tbody=el("tbody");
+  rows.slice(0,50).forEach((row,i)=>{
+   const tr=el("tr");
+   if(pick(row,["is_me","is_current_user","me"]))tr.className="me";
+   const rank=pick(row,["rank","position"])||(i+1);
+   const medal=rank===1?"🥇":rank===2?"🥈":rank===3?"🥉":String(rank);
+   tr.append(el("td",medal));
+   tr.append(el("td",String(pick(row,["display_name","name","username","student_name"])||"Student")+(tr.className==="me"?" (you)":"")));
+   tr.append(el("td",String(pick(row,["level","current_level"])??"—")));
+   const xp=pick(row,["xp","total_xp","points","score"]);
+   tr.append(el("td",xp===undefined?"—":Number(xp).toLocaleString()));
+   tbody.append(tr);
+  });
+  table.append(tbody);body.append(table);
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  body.replaceChildren(el("p",friendlyError(e,"Leaderboard is not available yet."),"muted"));
+ }
+}
+document.querySelectorAll(".tabs button[data-scope]").forEach(b=>b.onclick=()=>{
+ document.querySelectorAll(".tabs button[data-scope]").forEach(x=>x.setAttribute("aria-selected",x===b?"true":"false"));
+ loadLeaderboard(b.dataset.scope);
+});
+
+/* ---------- Daily challenge ---------- */
+let dailyQuestions=[];
+async function loadDaily(){
+ const body=$("dailyBody");
+ try{
+  const d=await api("/api/v1/gamification/daily-challenge");
+  const challenge=pick(d,["challenge","daily"])||d;
+  dailyQuestions=asArray(challenge,["questions","items"]);
+  if(!dailyQuestions.length&&pick(challenge,["prompt","question","text"]))dailyQuestions=[challenge];
+  const done=pick(challenge,["completed","already_completed","done","submitted"]);
+  const prevScore=pick(challenge,["score","your_score","result"]);
+  const dateRaw=pick(challenge,["date","challenge_date"]);
+  if(dateRaw)$("dailyMeta").textContent="Today's challenge · "+dateRaw+" · Finish to protect your streak 🔥";
+  body.replaceChildren();
+  if(done){
+   body.append(el("p","✅ You already finished today's challenge. Come back tomorrow for a new one!"));
+   if(prevScore!==undefined&&prevScore!==null)showDailyScore(prevScore,challenge);
+   return;
+  }
+  if(!dailyQuestions.length){body.append(el("p","No challenge today — check back tomorrow 🌤️","muted"));return}
+  dailyQuestions.forEach((q,qi)=>{
+   const box=el("fieldset");box.style.cssText="border:1px solid #e2e8f0;border-radius:10px;padding:13px;margin:12px 0";
+   const prompt=pick(q,["prompt","question","text","title"])||("Question "+(qi+1));
+   const subject=pick(q,["subject","topic"]);
+   box.append(el("legend",(qi+1)+". "+prompt+(subject?" ("+subject+")":"")));
+   const options=asArray(q,["options","choices","answers"]);
+   if(options.length){
+    options.forEach((opt,oi)=>{
+     const label=el("label",undefined,"choice");
+     const radio=document.createElement("input");
+     radio.type="radio";radio.name="daily-q-"+qi;
+     radio.value=String(pick(opt,["id","value","key"])??oi);
+     radio.dataset.label=String(pick(opt,["text","label","value"])??opt);
+     label.append(radio,document.createTextNode(String(pick(opt,["text","label"])??opt)));
+     box.append(label);
+    });
+   }else{
+    const input=document.createElement("input");
+    input.type="text";input.name="daily-q-"+qi;input.placeholder="Your answer";input.style.textTransform="none";
+    box.append(input);
+   }
+   body.append(box);
+  });
+  $("dailySubmit").classList.remove("hidden");
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  body.replaceChildren(el("p",friendlyError(e,"Today's challenge is not available yet."),"muted"));
+ }
+}
+function showDailyScore(score,source){
+ const total=pick(source||{},["total","total_questions"])||dailyQuestions.length;
+ const pct=pick(source||{},["percentage","percent"]);
+ let text="⚡ Score: "+score+(total?" / "+total:"")+(pct!==undefined&&pct!==null?" ("+pct+"%)":"");
+ const xp=pick(source||{},["xp_earned","xp"]);
+ if(xp)text+=" · +"+xp+" XP ⭐";
+ $("dailyScore").textContent=text;
+ $("dailyScore").classList.remove("hidden");
+}
+$("dailySubmit").onclick=async()=>{
+ const answers={},answerList=[];
+ for(let qi=0;qi<dailyQuestions.length;qi++){
+  const q=dailyQuestions[qi];
+  const qid=String(pick(q,["id","question_id"])??qi);
+  const checked=document.querySelector('input[name="daily-q-'+qi+'"]:checked');
+  const textInput=document.querySelector('input[type="text"][name="daily-q-'+qi+'"]');
+  const value=checked?checked.value:(textInput?textInput.value.trim():"");
+  if(!value){$("dailyMsg").textContent="Please answer question "+(qi+1)+" first.";return}
+  answers[qid]=value;
+  answerList.push({question_id:qid,answer:value,option_id:value});
+ }
+ $("dailySubmit").disabled=true;$("dailyMsg").textContent="Submitting…";
+ try{
+  const d=await api("/api/v1/gamification/daily-challenge/submit",{answers:answers,answer_list:answerList});
+  const result=pick(d,["result","challenge"])||d;
+  const score=pick(result,["score","correct","correct_count","your_score"]);
+  if(score!==undefined)showDailyScore(score,result);
+  $("dailyMsg").textContent=pick(result,["message"])||"🎉 Done! Your streak is safe for today.";
+  $("dailySubmit").classList.add("hidden");
+  document.querySelectorAll('#dailyBody input').forEach(i=>i.disabled=true);
+  loadMe();loadLeaderboard(document.querySelector('.tabs button[aria-selected="true"]').dataset.scope);
+ }catch(e){
+  $("dailyMsg").textContent=friendlyError(e,"Could not submit — please try again.");
+ }finally{$("dailySubmit").disabled=false}
+};
+
+/* ---------- 1v1 battles ---------- */
+function battleSummary(d){
+ const b=pick(d,["battle","match"])||d;
+ return {
+  code:pick(b,["code","battle_code","join_code","room_code"]),
+  status:pick(b,["status","state"]),
+  opponent:pick(b,["opponent_name","opponent","challenger_name","host_name"]),
+  subject:pick(b,["subject"]),
+  questions:asArray(b,["questions","items"]).length||pick(b,["question_count","total_questions"]),
+  message:pick(b,["message"])
+ };
+}
+$("battleCreate").onclick=async()=>{
+ const out=$("battleCreated");out.replaceChildren(el("p","Creating your battle…","muted"));
+ $("battleCreate").disabled=true;
+ try{
+  const subject=$("battleSubject").value;
+  const d=await api("/api/v1/gamification/battles",subject?{subject:subject}:{});
+  const s=battleSummary(d);out.replaceChildren();
+  if(s.code){
+   out.append(el("p","Share this code with your friend:","muted"));
+   const codeEl=el("p",String(s.code),"bigcode");out.append(codeEl);
+   const copy=el("button","Copy code","btn secondary");
+   copy.onclick=()=>copyText(String(s.code),copy);
+   out.append(copy);
+  }
+  out.append(el("p",s.message||("⚔️ Battle created"+(s.subject?" · "+s.subject:"")+(s.questions?" · "+s.questions+" questions":"")+". Waiting for your friend to join…")));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  out.replaceChildren(el("p",friendlyError(e,"Could not create a battle yet — please try again."),"muted"));
+ }finally{$("battleCreate").disabled=false}
+};
+$("battleJoin").onclick=async()=>{
+ const out=$("battleJoined");
+ const code=$("battleCode").value.trim().toUpperCase();
+ if(!code){out.replaceChildren(el("p","Enter the battle code your friend gave you.","muted"));return}
+ out.replaceChildren(el("p","Joining battle "+code+"…","muted"));
+ $("battleJoin").disabled=true;
+ try{
+  const d=await api("/api/v1/gamification/battles/join",{code:code});
+  const s=battleSummary(d);out.replaceChildren();
+  out.append(el("p",s.message||("⚔️ You are in!"+(s.opponent?" Your opponent: "+s.opponent+".":"")+(s.subject?" Subject: "+s.subject+".":"")+(s.questions?" "+s.questions+" questions.":"")+" Good luck! 🍀")));
+  if(s.status)out.append(el("p","Status: "+String(s.status).replaceAll("_"," "),"muted"));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  out.replaceChildren(el("p",friendlyError(e,"Could not join — check the code and try again."),"muted"));
+ }finally{$("battleJoin").disabled=false}
+};
+
+/* ---------- Referral ---------- */
+async function loadReferral(){
+ const body=$("referralBody");
+ try{
+  const d=await api("/api/v1/gamification/summary");
+  const r=pick(d,["referral"])||d;
+  const code=pick(r,["code","referral_code","invite_code"]);
+  const link=pick(r,["link","referral_link","url","invite_link"])||(code?location.origin+"/account.html?ref="+encodeURIComponent(code):null);
+  const count=pick(r,["referrals","referral_count","friends_joined","count","invited"]);
+  body.replaceChildren();
+  if(!code&&!link){body.append(el("p","Your referral code is not ready yet.","muted"));return}
+  if(code)body.append(el("p",String(code),"bigcode"));
+  if(link){
+   const row=el("div",undefined,"row");
+   const input=document.createElement("input");
+   input.type="text";input.readOnly=true;input.value=link;input.style.textTransform="none";
+   input.setAttribute("aria-label","Your referral link");
+   const copy=el("button","Copy invite link","btn");
+   copy.onclick=()=>copyText(link,copy,input);
+   row.append(input,copy);body.append(row);
+  }else if(code){
+   const copy=el("button","Copy code","btn");
+   copy.onclick=()=>copyText(String(code),copy);
+   body.append(copy);
+  }
+  if(count!==undefined)body.append(el("p","👥 Friends joined with your code: "+count,"muted"));
+  const reward=pick(r,["reward","reward_xp","bonus_xp"]);
+  if(reward)body.append(el("p","🎁 Reward: "+reward+" XP per friend who joins.","muted"));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  body.replaceChildren(el("p",friendlyError(e,"Referral code is not available yet."),"muted"));
+ }
+}
+async function copyText(text,button,input){
+ try{
+  if(navigator.clipboard&&navigator.clipboard.writeText)await navigator.clipboard.writeText(text);
+  else if(input){input.select();document.execCommand("copy")}
+  else throw new Error("copy unavailable");
+  const old=button.textContent;button.textContent="Copied ✅";
+  setTimeout(()=>button.textContent=old,2000);
+ }catch(e){
+  if(input){input.focus();input.select()}
+  button.textContent="Press and hold to copy";
+ }
+}
+
+/* ---------- Short lesson cards + meme mode ---------- */
+const MEME_PREFIXES=["😂 No cap: ","🤣 Plot twist: ","😎 Big-brain move: ","🔥 Exam hall cheat-code (the legal kind): ","🧠 Your brain right now: "];
+const LESSON_CARDS=[
+ {icon:"📖",subject:"English",title:"Subject–verb agreement in 30 seconds",body:"A singular subject takes a singular verb: “The list of items is long” — the verb follows “list”, not “items”. Find the real subject first, then pick the verb."},
+ {icon:"➗",subject:"General Mathematics",title:"Percentages without tears",body:"To find 15% of 200, find 10% (20) then 5% (10) and add: 30. Break any percentage into 10% chunks and the question gets easy."},
+ {icon:"📐",subject:"Further Mathematics",title:"What a derivative really is",body:"A derivative is just speed for curves: how fast y changes when x moves a little. dy/dx of x² is 2x — at x=3 the curve climbs at speed 6."},
+ {icon:"🌿",subject:"Biology",title:"Photosynthesis, one line",body:"Plants turn sunlight + water + carbon dioxide into glucose + oxygen. The oxygen you breathe is the plant's leftover — thank a leaf today."},
+ {icon:"🧪",subject:"Chemistry",title:"Acids vs bases, pH scale",body:"pH below 7 = acid, exactly 7 = neutral, above 7 = base. Each step is 10× stronger, so pH 3 is 100× more acidic than pH 5."},
+ {icon:"🚀",subject:"Physics",title:"Newton's second law",body:"F = ma: force equals mass times acceleration. Push a light trolley and a heavy one with the same force — the light one speeds up faster."}
+];
+function renderLessonCards(){
+ const wrap=$("lessonCards");wrap.replaceChildren();
+ const meme=$("memeToggle").checked;
+ LESSON_CARDS.forEach((card,i)=>{
+  const box=el("article",undefined,"lesson");
+  box.append(el("span",card.icon,"ico"));
+  box.append(el("h3",card.subject+": "+card.title));
+  box.append(el("p",(meme?MEME_PREFIXES[i%MEME_PREFIXES.length]:"")+card.body));
+  const a=el("a","Revise "+card.subject+" →");a.href="/modules.html";
+  const test=el("a","Test yourself");test.href="/test-centre.html";test.style.marginLeft="14px";
+  box.append(a,test);
+  wrap.append(box);
+ });
+}
+$("memeToggle").addEventListener("change",renderLessonCards);
+
+/* ---------- Boot: each section loads independently ---------- */
+renderLessonCards();
+loadMe().then(loadCountdown);
+loadLeaderboard("overall");
+loadDaily();
+loadReferral();
+</script></body></html>

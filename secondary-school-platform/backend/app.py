@@ -13,7 +13,8 @@ from flask import Flask, jsonify, request, send_from_directory, Response, stream
 
 app = Flask(__name__)
 app.config["JSON_SORT_KEYS"] = False
-app.config["MAX_CONTENT_LENGTH"] = 256 * 1024
+# 512 KB profile-photo cap (profile_photo.py) plus multipart overhead.
+app.config["MAX_CONTENT_LENGTH"] = 640 * 1024
 
 
 def _secure_cookie():
@@ -776,6 +777,94 @@ def edit_student_profile():
     except Exception:
         app.logger.exception("Student profile update failed")
         return jsonify({"error": "profile_update_unavailable"}), 503
+
+
+@app.get("/api/v1/student/profile/avatar")
+def read_student_avatar():
+    from profile_photo import get_image_state, ProfilePhotoError
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "unauthenticated"}), 401
+    try:
+        return jsonify(get_image_state(student["student_id"])), 200
+    except ProfilePhotoError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Student avatar read failed")
+        return jsonify({"error": "profile_image_unavailable"}), 503
+
+
+@app.put("/api/v1/student/profile/avatar")
+def choose_student_avatar():
+    from profile_photo import set_avatar, ProfilePhotoError
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(set_avatar(student["student_id"], data.get("avatar_id"))), 200
+    except ProfilePhotoError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Student avatar update failed")
+        return jsonify({"error": "profile_image_unavailable"}), 503
+
+
+@app.post("/api/v1/student/profile/photo")
+def upload_student_photo():
+    from profile_photo import save_photo, ProfilePhotoError, MAX_PHOTO_BYTES
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    upload = request.files.get("photo")
+    if upload is None:
+        return jsonify({"error": "photo_required",
+                        "message": "Choose a photo to upload."}), 400
+    try:
+        # Read at most cap+1 so an oversize file is rejected, not buffered whole.
+        return jsonify(save_photo(student["student_id"],
+                                  upload.stream.read(MAX_PHOTO_BYTES + 1))), 200
+    except ProfilePhotoError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Student photo upload failed")
+        return jsonify({"error": "profile_image_unavailable"}), 503
+
+
+@app.get("/api/v1/student/profile/photo")
+def read_student_photo():
+    """Serve the signed-in student's own photo only; never another student's."""
+    from profile_photo import get_photo, ProfilePhotoError
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "unauthenticated"}), 401
+    try:
+        raw, mime = get_photo(student["student_id"])
+    except ProfilePhotoError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Student photo read failed")
+        return jsonify({"error": "profile_image_unavailable"}), 503
+    response = Response(raw, content_type=mime)
+    response.headers["Cache-Control"] = "private, no-store"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["Content-Disposition"] = "inline"
+    return response
+
+
+@app.delete("/api/v1/student/profile/photo")
+def remove_student_photo():
+    from profile_photo import delete_photo, ProfilePhotoError
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        return jsonify(delete_photo(student["student_id"])), 200
+    except ProfilePhotoError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Student photo delete failed")
+        return jsonify({"error": "profile_image_unavailable"}), 503
 
 
 @app.get("/api/v1/assessments")
@@ -1796,6 +1885,11 @@ def guardian_consent_page():
     return send_from_directory(_FRONTEND_DIR, "guardian.html")
 
 
+@app.get("/fun")
+def fun_page():
+    return send_from_directory(_FRONTEND_DIR, "fun.html")
+
+
 @app.get("/index.html")
 def student_home_alias():
     return send_from_directory(_FRONTEND_DIR, "index.html")
@@ -1825,6 +1919,10 @@ def modules_alias():
 @app.get("/guardian.html")
 def guardian_consent_alias():
     return send_from_directory(_FRONTEND_DIR, "guardian.html")
+
+@app.get("/fun.html")
+def fun_alias():
+    return send_from_directory(_FRONTEND_DIR, "fun.html")
 
 @app.get("/learnwise-ui.css")
 def student_stylesheet():
@@ -1911,6 +2009,122 @@ def admin_reviews_page():
     response.headers["X-Robots-Tag"] = "noindex, nofollow"
     response.headers["Cache-Control"] = "no-store"
     return response
+
+
+
+# --- Gamification: XP/streaks/badges/leaderboard/daily/battles/referrals --
+def _game_student():
+    """(student_id, display_name, class_level); signed-in + CSRF when a
+    database is configured, guest demo student otherwise (test-centre
+    pattern)."""
+    if os.environ.get("DATABASE_URL"):
+        student = _current_student(require_csrf=True)
+        if not student:
+            return None
+        return (student["student_id"], student.get("display_name"),
+                student.get("class_level"))
+    return ("demo-student", "Demo Student", "SS1")
+
+
+def _game(call, status=200):
+    from gamification import GamificationError
+    who = _game_student()
+    if not who:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        return jsonify(call(*who)), status
+    except GamificationError as exc:
+        return jsonify({"error": "gamification_error",
+                        "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Gamification request failed")
+        return jsonify({"error": "gamification_unavailable"}), 503
+
+
+@app.get("/api/v1/gamification/summary")
+def gamification_summary():
+    from gamification import summary
+    return _game(lambda sid, name, cls: summary(sid, name, cls))
+
+
+@app.post("/api/v1/gamification/activity")
+def gamification_activity():
+    from gamification import record_daily_activity
+    return _game(lambda sid, name, cls: record_daily_activity(sid))
+
+
+@app.post("/api/v1/gamification/leaderboard-visibility")
+def gamification_visibility():
+    from gamification import set_leaderboard_opt_in
+    data = request.get_json(silent=True) or {}
+    return _game(lambda sid, name, cls: set_leaderboard_opt_in(
+        sid, data.get("opt_in") is True))
+
+
+@app.get("/api/v1/gamification/leaderboard")
+def gamification_leaderboard():
+    from gamification import leaderboard
+    scope = request.args.get("scope", "overall")
+    return _game(lambda sid, name, cls: leaderboard(sid, scope, 50, name, cls))
+
+
+@app.get("/api/v1/gamification/daily-challenge")
+def gamification_daily():
+    from gamification import get_daily_challenge
+    return _game(lambda sid, name, cls: get_daily_challenge(sid, name, cls))
+
+
+@app.post("/api/v1/gamification/daily-challenge/submit")
+def gamification_daily_submit():
+    from gamification import submit_daily_challenge
+    data = request.get_json(silent=True) or {}
+    return _game(lambda sid, name, cls: submit_daily_challenge(
+        sid, data.get("answers")))
+
+
+@app.post("/api/v1/gamification/battles")
+def gamification_battle_create():
+    from gamification import create_battle
+    data = request.get_json(silent=True) or {}
+    return _game(lambda sid, name, cls: create_battle(
+        sid, data.get("exam"), data.get("subject_slug"), name, cls), 201)
+
+
+@app.post("/api/v1/gamification/battles/join")
+def gamification_battle_join():
+    from gamification import join_battle
+    data = request.get_json(silent=True) or {}
+    return _game(lambda sid, name, cls: join_battle(
+        sid, data.get("code"), name, cls))
+
+
+@app.get("/api/v1/gamification/battles")
+def gamification_battle_list():
+    from gamification import list_battles
+    return _game(lambda sid, name, cls: list_battles(sid))
+
+
+@app.get("/api/v1/gamification/battles/<battle_id>")
+def gamification_battle_get(battle_id):
+    from gamification import get_battle
+    return _game(lambda sid, name, cls: get_battle(sid, battle_id))
+
+
+@app.post("/api/v1/gamification/battles/<battle_id>/submit")
+def gamification_battle_submit(battle_id):
+    from gamification import submit_battle
+    data = request.get_json(silent=True) or {}
+    return _game(lambda sid, name, cls: submit_battle(
+        sid, battle_id, data.get("answers")))
+
+
+@app.post("/api/v1/gamification/referral/claim")
+def gamification_referral_claim():
+    from gamification import claim_referral
+    data = request.get_json(silent=True) or {}
+    return _game(lambda sid, name, cls: claim_referral(
+        sid, data.get("code"), name, cls))
+
 
 
 if __name__ == "__main__":

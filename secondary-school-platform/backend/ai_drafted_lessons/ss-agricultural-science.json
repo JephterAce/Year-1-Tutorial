@@ -1,0 +1,2335 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Agricultural Science",
+ "subject_slug": "ss-agricultural-science",
+ "lessons": [
+  {
+   "class_level": "SS1",
+   "title": "Meaning, branches and importance of agriculture",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Agriculture is the science and practice of producing crops and livestock for food, income and raw materials, from a backyard garden in Ibadan to large farms in the north.",
+    "learning_objectives": [
+     "Explain the main ideas in meaning, branches and importance of agriculture using correct subject vocabulary.",
+     "Apply meaning, branches and importance of agriculture to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on meaning, branches and importance of agriculture with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "What agriculture covers",
+      "body": "Agriculture includes crop production, animal husbandry, fisheries, forestry and agricultural engineering. It is both a science, because it uses tested knowledge of soil, plants and animals, and a business, because the farmer must cover costs and earn a profit. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Importance to Nigeria",
+      "body": "Agriculture provides food, employment, foreign exchange from exports such as cocoa and sesame, and raw materials for industries making flour, textiles, soap and animal feed. It also supplies markets in towns and supports transporters, processors and traders. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Problems and careers",
+      "body": "Nigerian agriculture faces poor storage, low mechanisation, pests, uncertain rainfall and weak rural roads. Careers include agronomist, veterinary officer, extension worker, farm manager, fisheries officer, soil scientist and agricultural economist. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Agriculture",
+      "definition": "Production of crops and livestock for food, income and raw materials."
+     },
+     {
+      "term": "Agronomy",
+      "definition": "Science of crop production and soil management."
+     },
+     {
+      "term": "Subsistence farming",
+      "definition": "Farming mainly to feed the farmer's household."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer grows cassava only to feed his family and sells a little surplus. Name the farming type and one way to make it more commercial.",
+      "steps": [
+       "Identify the main purpose: household feeding, so it is mainly subsistence.",
+       "Commercial farming produces mainly for sale and profit.",
+       "Improve records, inputs, storage and market links to sell more surplus."
+      ],
+      "answer": "Mainly subsistence farming; better inputs, records, storage and marketing would make it more commercial."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a raw material supplied by agriculture to industry?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cotton lint"
+      },
+      {
+       "id": "b",
+       "text": "Crude oil"
+      },
+      {
+       "id": "c",
+       "text": "Cement"
+      },
+      {
+       "id": "d",
+       "text": "Iron ore"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Cotton lint from cotton plants feeds textile mills."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Agriculture provides employment only on farms.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It also employs processors, transporters, traders, extension workers and input sellers."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A class harvests 9 baskets of maize from each of 7 plots. How many baskets in total?",
+     "answer_key": {
+      "value": 63
+     },
+     "explanation": "9 x 7 = 63 baskets."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Land tenure and land use in Nigeria",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Land is the farmer's basic resource, and who may use it, for how long, and for what purpose affects investment in trees, irrigation and soil improvement.",
+    "learning_objectives": [
+     "Explain the main ideas in land tenure and land use in nigeria using correct subject vocabulary.",
+     "Apply land tenure and land use in nigeria to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on land tenure and land use in nigeria with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types of tenure",
+      "body": "Communal tenure vests land in a family or community; individual tenure gives one person control; leasehold allows use for an agreed period and rent; government tenure reserves land for public purposes. Each system has rules on transfer and inheritance. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Effects on farming",
+      "body": "Insecure tenure discourages long-term investment such as planting cocoa or building irrigation, because the farmer may lose the land. Fragmentation, where holdings are split into small scattered plots, wastes time and makes mechanisation difficult. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Land use and conservation",
+      "body": "Land may be used for cropping, grazing, forestry, settlement or industry. Good planning protects fertile soil and water sources, prevents conflict between herders and crop farmers, and reserves erosion-prone slopes for trees or grass. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Land tenure",
+      "definition": "System of rights governing ownership and use of land."
+     },
+     {
+      "term": "Fragmentation",
+      "definition": "Division of a farm into small scattered plots."
+     },
+     {
+      "term": "Leasehold",
+      "definition": "Right to use land for a period in return for rent."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer refuses to plant oil palm on borrowed family land. Give the likely reason and a remedy.",
+      "steps": [
+       "Oil palm is a long-term tree crop.",
+       "Insecure tenure means he may lose the land before harvest.",
+       "A written long lease or family agreement would give security."
+      ],
+      "answer": "Insecure tenure; a written long-term agreement would encourage investment."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which tenure system vests land in a family or community?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Communal tenure"
+      },
+      {
+       "id": "b",
+       "text": "Government tenure"
+      },
+      {
+       "id": "c",
+       "text": "Freehold sale"
+      },
+      {
+       "id": "d",
+       "text": "Leasehold"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Communal tenure is controlled by the family or community."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Land fragmentation makes mechanisation easier.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Small scattered plots hinder machine use and waste travelling time."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A farm is split into 5 plots of 3 hectares each. What is the total area in hectares?",
+     "answer_key": {
+      "value": 15
+     },
+     "explanation": "5 x 3 = 15 hectares."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Soil formation, types and properties",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Soil is the weathered surface layer that supports plant growth, supplying water, air, nutrients and anchorage to roots.",
+    "learning_objectives": [
+     "Explain the main ideas in soil formation, types and properties using correct subject vocabulary.",
+     "Apply soil formation, types and properties to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on soil formation, types and properties with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Formation of soil",
+      "body": "Soil forms by weathering of parent rock through heat, water, roots and organisms, mixed with decaying organic matter called humus. Climate, relief, organisms, parent material and time together determine the soil that develops in a place. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Soil types and texture",
+      "body": "Sandy soil drains fast and warms quickly but holds few nutrients; clay soil holds water and nutrients but may waterlog and crack; loam, a balanced mixture, suits most crops. Texture is judged by the proportions of sand, silt and clay. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Soil profile and properties",
+      "body": "A soil profile shows horizons: topsoil rich in humus, subsoil where minerals accumulate, and weathered parent material below. Colour, structure, pH and water-holding capacity guide crop choice and fertiliser decisions. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Weathering",
+      "definition": "Breaking down of rocks by physical, chemical or biological action."
+     },
+     {
+      "term": "Loam",
+      "definition": "Soil with balanced sand, silt and clay, good for most crops."
+     },
+     {
+      "term": "Humus",
+      "definition": "Dark decayed organic matter that improves soil fertility."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A school garden soil feels gritty, drains in minutes and maize wilts quickly. Identify the soil and one improvement.",
+      "steps": [
+       "Gritty feel and fast drainage indicate sandy soil.",
+       "Sandy soil holds little water or nutrients.",
+       "Add compost or manure to improve water and nutrient retention."
+      ],
+      "answer": "Sandy soil; add organic manure or compost."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which soil is generally best for most crops?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Heavy clay"
+      },
+      {
+       "id": "b",
+       "text": "Gravel"
+      },
+      {
+       "id": "c",
+       "text": "Pure sand"
+      },
+      {
+       "id": "d",
+       "text": "Loam"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Loam balances drainage, aeration and nutrient holding."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Topsoil is usually richer in humus than subsoil.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Plant and animal remains decay mainly near the surface."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A soil sample contains 40 g sand, 35 g silt and 25 g clay. What is its total mass in grams?",
+     "answer_key": {
+      "value": 100
+     },
+     "explanation": "40 + 35 + 25 = 100 g."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Soil fertility, manures and fertilisers",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Fertile soil supplies nutrients in the right amounts; farmers maintain fertility with organic manures, inorganic fertilisers, rotation and legumes.",
+    "learning_objectives": [
+     "Explain the main ideas in soil fertility, manures and fertilisers using correct subject vocabulary.",
+     "Apply soil fertility, manures and fertilisers to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on soil fertility, manures and fertilisers with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Plant nutrients",
+      "body": "Plants need large amounts of nitrogen, phosphorus and potassium, and smaller amounts of calcium, magnesium, sulphur and trace elements. Nitrogen promotes leafy growth, phosphorus roots and flowering, and potassium disease resistance and quality. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Organic manures",
+      "body": "Farmyard manure, compost, poultry droppings and green manure add nutrients slowly and improve soil structure and water holding. They are bulky and variable, so large quantities may be needed and weed seeds must be killed by proper composting. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Inorganic fertilisers",
+      "body": "Fertilisers such as NPK 15-15-15 and urea are concentrated, quick-acting and easy to transport, but costly and harmful if over-applied. Apply the right type, rate, time and placement, and keep fertiliser away from seed to avoid scorching. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Fertility",
+      "definition": "Ability of soil to supply nutrients for plant growth."
+     },
+     {
+      "term": "Green manure",
+      "definition": "Crop grown and ploughed in to enrich soil."
+     },
+     {
+      "term": "NPK",
+      "definition": "Fertiliser containing nitrogen, phosphorus and potassium."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Maize leaves are pale yellow and stunted on poor soil. Which nutrient is likely lacking and how can it be supplied?",
+      "steps": [
+       "Pale, stunted growth suggests nitrogen deficiency.",
+       "Nitrogen drives leafy green growth.",
+       "Apply urea or poultry manure at the recommended rate."
+      ],
+      "answer": "Nitrogen; apply urea or well-rotted poultry manure."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which nutrient mainly promotes leafy growth?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Calcium"
+      },
+      {
+       "id": "b",
+       "text": "Phosphorus"
+      },
+      {
+       "id": "c",
+       "text": "Potassium"
+      },
+      {
+       "id": "d",
+       "text": "Nitrogen"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Nitrogen is central to chlorophyll and leaf growth."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Organic manure improves soil structure as well as adding nutrients.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Humus binds particles and improves water holding."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A farmer applies 4 bags of fertiliser per hectare on 6 hectares. How many bags are needed?",
+     "answer_key": {
+      "value": 24
+     },
+     "explanation": "4 x 6 = 24 bags."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Farm tools, implements and machinery",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "The right tool, used safely and maintained well, makes farm work faster, neater and less tiring, from a cutlass to a tractor.",
+    "learning_objectives": [
+     "Explain the main ideas in farm tools, implements and machinery using correct subject vocabulary.",
+     "Apply farm tools, implements and machinery to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on farm tools, implements and machinery with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Simple hand tools",
+      "body": "Cutlasses clear bush, hoes make ridges and weed, rakes level beds, watering cans irrigate nurseries, and secateurs prune. Choose tools with sound handles, keep edges sharp, and store them dry to prevent rust and accidents. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Animal-drawn and motorised equipment",
+      "body": "Ox-drawn ploughs and carts help where tractors are scarce. Tractors power ploughs, harrows, planters, sprayers and harvesters, covering large areas quickly but needing fuel, spare parts, trained operators and suitable field sizes. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Maintenance and safety",
+      "body": "Clean, oil and repair tools after use; check tractor oil, water, tyres and brakes before work. Wear protective clothing, guard moving parts, never carry passengers on implements, and switch off engines before clearing blockages. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Implement",
+      "definition": "Tool or machine used for a farm operation."
+     },
+     {
+      "term": "Harrow",
+      "definition": "Implement that breaks clods and levels ploughed soil."
+     },
+     {
+      "term": "Maintenance",
+      "definition": "Care that keeps tools and machines working safely."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A tractor ploughs slowly and overheats. State two checks before continuing work.",
+      "steps": [
+       "Stop the engine and allow cooling.",
+       "Check radiator water and engine oil levels.",
+       "Inspect for blocked radiator or loose fan belt."
+      ],
+      "answer": "Check coolant and oil, and clear any radiator blockage before restarting."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which implement breaks clods after ploughing?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Planter"
+      },
+      {
+       "id": "b",
+       "text": "Harrow"
+      },
+      {
+       "id": "c",
+       "text": "Sprayer"
+      },
+      {
+       "id": "d",
+       "text": "Harvester"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "A harrow breaks clods and levels the seedbed."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tools should be stored wet so they stay ready for use.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Wet storage causes rust; clean and dry tools before storing."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A planter sows 8 rows at a time and makes 12 passes. How many rows are sown?",
+     "answer_key": {
+      "value": 96
+     },
+     "explanation": "8 x 12 = 96 rows."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Simple farm structures and storage",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Farm structures protect crops, animals, tools and workers; good design keeps produce dry, secure and safe from pests.",
+    "learning_objectives": [
+     "Explain the main ideas in simple farm structures and storage using correct subject vocabulary.",
+     "Apply simple farm structures and storage to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on simple farm structures and storage with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Crop storage structures",
+      "body": "Barns, cribs, silos and rhombus stores keep grains and tubers dry and ventilated. Raised floors, tight roofs, mesh against rodents and regular inspection reduce losses to mould, weevils and rats after harvest. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Animal housing",
+      "body": "Poultry houses, pig pens, cattle kraals and fish ponds must give shade, ventilation, dry bedding, clean water and room to move. Sloping floors ease cleaning, and isolation pens separate sick animals from the healthy flock or herd. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Fences, roads and water structures",
+      "body": "Fences control livestock and protect crops; farm roads allow inputs and produce to move in all seasons. Wells, boreholes, tanks and dams store water, but must be fenced and kept clean to avoid contamination and drowning. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Silo",
+      "definition": "Tall airtight store for grain or silage."
+     },
+     {
+      "term": "Crib",
+      "definition": "Ventilated store, often for maize cobs."
+     },
+     {
+      "term": "Kraal",
+      "definition": "Enclosure where cattle are kept."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Stored maize is mouldy and full of weevils. Give two storage improvements.",
+      "steps": [
+       "Dry maize properly before storage to stop mould.",
+       "Use a ventilated crib or airtight container against weevils.",
+       "Inspect and remove infested cobs regularly."
+      ],
+      "answer": "Dry grain well and store in a ventilated or airtight, rodent-proof store."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which structure is best for airtight grain storage?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Silo"
+      },
+      {
+       "id": "b",
+       "text": "Kraal"
+      },
+      {
+       "id": "c",
+       "text": "Greenhouse"
+      },
+      {
+       "id": "d",
+       "text": "Open barn"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "A silo stores grain with limited air, reducing insect damage."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Ventilation helps keep stored produce dry.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Moving air removes moist air that encourages mould."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A crib holds 15 bags on each of 8 shelves. How many bags does it hold?",
+     "answer_key": {
+      "value": 120
+     },
+     "explanation": "15 x 8 = 120 bags."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Classification and importance of crops",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Grouping crops by use, life span or botanical family helps farmers plan rotation, pest control and marketing.",
+    "learning_objectives": [
+     "Explain the main ideas in classification and importance of crops using correct subject vocabulary.",
+     "Apply classification and importance of crops to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on classification and importance of crops with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Classification by use",
+      "body": "Cereals such as maize and rice supply energy; legumes such as beans and groundnut supply protein; root and tuber crops include yam and cassava; vegetables, fruits, fibres like cotton, and stimulants like cocoa and coffee serve other needs. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Life span and season",
+      "body": "Annuals complete their life in one season, biennials in two years, and perennials such as oil palm live many years. Rainy-season crops depend on rainfall, while dry-season crops need irrigation or residual soil moisture. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Botanical families",
+      "body": "Related crops share pests and diseases, so rotation should move between families: for example maize (grass family) followed by beans (legume family). Knowing families also helps choose herbicides and predict nutrient needs. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cereal",
+      "definition": "Grass grown for edible grains, e.g. maize."
+     },
+     {
+      "term": "Legume",
+      "definition": "Pod-bearing plant, often fixing nitrogen, e.g. beans."
+     },
+     {
+      "term": "Perennial",
+      "definition": "Plant living for more than two years."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Classify cocoa, yam and beans by use and life span.",
+      "steps": [
+       "Cocoa: stimulant/beverage crop, perennial tree.",
+       "Yam: root/tuber crop, annual in cultivation.",
+       "Beans: legume, annual."
+      ],
+      "answer": "Cocoa perennial stimulant; yam annual tuber; beans annual legume."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which crop is a legume?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cassava"
+      },
+      {
+       "id": "b",
+       "text": "Oil palm"
+      },
+      {
+       "id": "c",
+       "text": "Maize"
+      },
+      {
+       "id": "d",
+       "text": "Groundnut"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Groundnut bears pods and fixes nitrogen."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Oil palm is an annual crop.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Oil palm is a perennial tree crop."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A farmer rotates crops on 4 fields for 3 years, one crop per field each year. How many field-crop plantings is that?",
+     "answer_key": {
+      "value": 12
+     },
+     "explanation": "4 fields x 3 years = 12 plantings."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Crop production practices: land preparation to harvesting",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Successful cropping follows a sequence: prepare land, choose good seed, plant at the right time and spacing, tend the crop, and harvest carefully.",
+    "learning_objectives": [
+     "Explain the main ideas in crop production practices: land preparation to harvesting using correct subject vocabulary.",
+     "Apply crop production practices: land preparation to harvesting to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on crop production practices: land preparation to harvesting with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Land preparation and planting",
+      "body": "Clear, plough or ridge, and level the land before rains. Use healthy, treated seed of an adapted variety, plant at correct depth and spacing at the onset of rains, and thin seedlings to avoid overcrowding. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Cultural practices",
+      "body": "Weeding, mulching, fertiliser application, staking yam and tomato, pruning and earthing-up keep crops healthy. Mulch conserves moisture and suppresses weeds, while timely weeding prevents competition for light, water and nutrients. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Harvesting and processing",
+      "body": "Harvest at maturity: maize when husks dry, cassava before roots become woody. Handle produce gently, dry grains to safe moisture, sort and grade, and process or store promptly to reduce post-harvest losses. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mulching",
+      "definition": "Covering soil with material to conserve moisture and suppress weeds."
+     },
+     {
+      "term": "Thinning",
+      "definition": "Removing excess seedlings to give spacing."
+     },
+     {
+      "term": "Spacing",
+      "definition": "Distance between plants or rows."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Tomato seedlings are crowded and pale. State two corrective practices.",
+      "steps": [
+       "Thin or transplant to correct spacing.",
+       "Apply balanced fertiliser and water.",
+       "Stake plants as they grow."
+      ],
+      "answer": "Thin to proper spacing and feed/water; stake later."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Mulching mainly helps to",
+     "options": [
+      {
+       "id": "a",
+       "text": "attract pests"
+      },
+      {
+       "id": "b",
+       "text": "increase weeds"
+      },
+      {
+       "id": "c",
+       "text": "conserve soil moisture"
+      },
+      {
+       "id": "d",
+       "text": "harden soil"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Mulch shades soil, reducing evaporation and weeds."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Planting before any rain with dry soil is always best.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Seed needs moisture to germinate; plant at onset of rains."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Rows are 5 m long with plants every 1 m including both ends. How many plants per row?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "5 intervals + 1 = 6 plants."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Weeds and weed control",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Weeds compete with crops for light, water and nutrients and harbour pests, so timely control protects yield.",
+    "learning_objectives": [
+     "Explain the main ideas in weeds and weed control using correct subject vocabulary.",
+     "Apply weeds and weed control to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on weeds and weed control with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types and effects of weeds",
+      "body": "Annual weeds like goat weed complete life quickly; perennial weeds like spear grass regrow from underground parts. Weeds reduce yield, contaminate harvest, block irrigation channels and may poison livestock. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Cultural and mechanical control",
+      "body": "Hoeing, hand pulling, mulching, crop rotation, cover crops and correct spacing suppress weeds without chemicals. Control weeds before they seed, and clean tools and seed to avoid spreading weed seeds. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Chemical control",
+      "body": "Herbicides may be selective, killing weeds but not the crop, or non-selective, killing all green plants. Read labels, wear protection, calibrate sprayers, avoid drift onto crops and water, and store chemicals locked away from food and children. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Weed",
+      "definition": "Plant growing where it is not wanted."
+     },
+     {
+      "term": "Herbicide",
+      "definition": "Chemical used to kill weeds."
+     },
+     {
+      "term": "Selective herbicide",
+      "definition": "Kills some plants but not the crop."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Spear grass keeps regrowing after hoeing a maize farm. Explain and suggest control.",
+      "steps": [
+       "Spear grass is perennial with underground rhizomes.",
+       "Hoeing cuts tops but rhizomes regrow.",
+       "Dig out rhizomes, use cover crop or suitable herbicide safely."
+      ],
+      "answer": "Perennial rhizomes regrow; remove them or use integrated control."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a perennial weed?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Goat weed"
+      },
+      {
+       "id": "b",
+       "text": "Spear grass"
+      },
+      {
+       "id": "c",
+       "text": "Amaranthus"
+      },
+      {
+       "id": "d",
+       "text": "Cleome"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Spear grass persists through underground parts."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Non-selective herbicide kills only weeds and never crops.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It kills most green plants it touches, including crops."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A worker weeds 3 rows per hour for 7 hours. How many rows are weeded?",
+     "answer_key": {
+      "value": 21
+     },
+     "explanation": "3 x 7 = 21 rows."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Pests and diseases of crops",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Insects, rodents, fungi, bacteria and viruses can destroy a harvest; integrated pest management combines methods to keep damage below economic levels.",
+    "learning_objectives": [
+     "Explain the main ideas in pests and diseases of crops using correct subject vocabulary.",
+     "Apply pests and diseases of crops to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on pests and diseases of crops with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Major crop pests",
+      "body": "Stem borers attack maize, weevils damage stored grain, aphids suck sap and spread viruses, and rodents eat roots and grain. Identify the pest correctly before choosing control, because methods differ. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Crop diseases",
+      "body": "Cassava mosaic is viral, cocoa black pod is fungal, and bacterial wilt affects tomato and pepper. Symptoms include spots, wilting, rotting and distorted growth; sanitation and resistant varieties prevent many diseases. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Integrated pest management",
+      "body": "Combine resistant varieties, rotation, sanitation, traps, biological control with natural enemies, and pesticides only when necessary. This reduces cost, resistance and harm to pollinators, people and water. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pest",
+      "definition": "Organism that damages crops or livestock."
+     },
+     {
+      "term": "Pathogen",
+      "definition": "Organism causing disease."
+     },
+     {
+      "term": "Biological control",
+      "definition": "Using natural enemies to control pests."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cassava leaves are mottled and distorted. Name the likely disease and two controls.",
+      "steps": [
+       "Mottled distorted leaves suggest cassava mosaic disease.",
+       "Plant resistant, disease-free cuttings.",
+       "Remove infected plants and control whitefly vectors."
+      ],
+      "answer": "Cassava mosaic; use resistant clean cuttings and rogue infected plants."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Black pod disease of cocoa is caused by a",
+     "options": [
+      {
+       "id": "a",
+       "text": "fungus"
+      },
+      {
+       "id": "b",
+       "text": "bacterium"
+      },
+      {
+       "id": "c",
+       "text": "nematode"
+      },
+      {
+       "id": "d",
+       "text": "virus"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Black pod is a fungal disease of cocoa pods."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Spraying pesticide on a fixed calendar is always best.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "IPM sprays only when pest levels justify it."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "If 12 of 60 sampled plants are diseased, what percentage is diseased?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "12/60 x 100 = 20 percent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Livestock classification, breeds and systems",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Cattle, sheep, goats, pigs and poultry supply meat, milk, eggs, hides and income; breed and system must suit feed, climate and market.",
+    "learning_objectives": [
+     "Explain the main ideas in livestock classification, breeds and systems using correct subject vocabulary.",
+     "Apply livestock classification, breeds and systems to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on livestock classification, breeds and systems with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types and breeds",
+      "body": "White Fulani and Sokoto Gudali cattle suit northern grazing; West African Dwarf goats and sheep resist trypanosomiasis in the humid south. Exotic breeds yield more but need better feed, housing and health care. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Production systems",
+      "body": "Extensive systems use large land with low inputs; intensive systems confine animals with controlled feeding; semi-intensive combines grazing with supplementary feed and housing. Poultry may be deep-litter, battery-cage or free-range. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Choosing livestock enterprise",
+      "body": "Consider capital, feed supply, water, labour, disease risk, market and experience. Start small, keep records, and expand only when feed and housing can support more animals without overcrowding. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Breed",
+      "definition": "Group of animals with common inherited characteristics."
+     },
+     {
+      "term": "Intensive system",
+      "definition": "High-input, confined production with controlled feeding."
+     },
+     {
+      "term": "Deep litter",
+      "definition": "Poultry kept on absorbent bedding on the floor."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A southern farmer wants goats where tsetse flies are common. Recommend a breed and reason.",
+      "steps": [
+       "Tsetse transmit trypanosomiasis.",
+       "West African Dwarf goats are relatively tolerant.",
+       "Provide housing, feed and veterinary care still."
+      ],
+      "answer": "West African Dwarf goat, for tolerance in humid tsetse areas."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which system confines animals with controlled feeding?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Nomadic"
+      },
+      {
+       "id": "b",
+       "text": "Free-range only"
+      },
+      {
+       "id": "c",
+       "text": "Extensive"
+      },
+      {
+       "id": "d",
+       "text": "Intensive"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Intensive production controls feed and housing closely."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Exotic breeds always perform best under poor feeding.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "High-yielding breeds need good feed and health care."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A poultry house holds 25 birds per pen in 14 pens. How many birds in total?",
+     "answer_key": {
+      "value": 350
+     },
+     "explanation": "25 x 14 = 350 birds."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Animal nutrition and feeds",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Balanced feeding supplies energy, protein, minerals, vitamins and water for growth, reproduction, milk and eggs.",
+    "learning_objectives": [
+     "Explain the main ideas in animal nutrition and feeds using correct subject vocabulary.",
+     "Apply animal nutrition and feeds to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on animal nutrition and feeds with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Feed nutrients",
+      "body": "Energy feeds include maize and cassava; protein feeds include soybean, groundnut cake and fish meal. Roughages such as hay and silage supply fibre for ruminants, while minerals like calcium build bone and eggshell. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ruminant and non-ruminant digestion",
+      "body": "Cattle, sheep and goats ferment roughage in the rumen with microbes, using fibrous feeds humans cannot digest. Pigs and poultry have simple stomachs and need concentrated, easily digested rations. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ration formulation and feeding",
+      "body": "Formulate rations by age and purpose: growers, layers, pregnant and lactating animals differ. Feed clean water always, avoid mouldy feed, introduce new feeds gradually, and measure feed conversion to control cost. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ration",
+      "definition": "Feed given to an animal in 24 hours."
+     },
+     {
+      "term": "Roughage",
+      "definition": "Fibrous feed such as hay or grass."
+     },
+     {
+      "term": "Rumen",
+      "definition": "First stomach compartment where microbes ferment feed."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Layers produce thin-shelled eggs. Which nutrient may be lacking and what feed supplies it?",
+      "steps": [
+       "Thin shells suggest calcium deficiency.",
+       "Calcium forms eggshell.",
+       "Provide limestone or oyster shell grit."
+      ],
+      "answer": "Calcium; supply limestone/oyster shell."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which animal is a ruminant?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rabbit"
+      },
+      {
+       "id": "b",
+       "text": "Pig"
+      },
+      {
+       "id": "c",
+       "text": "Chicken"
+      },
+      {
+       "id": "d",
+       "text": "Goat"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Goats ferment roughage in a multi-compartment stomach."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Mouldy feed is safe if animals are hungry.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Mould toxins can poison livestock; discard mouldy feed."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A cow eats 8 kg feed daily. How many kg in 9 days?",
+     "answer_key": {
+      "value": 72
+     },
+     "explanation": "8 x 9 = 72 kg."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Animal health, diseases and parasites",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Healthy animals grow and reproduce well; prevention through hygiene, vaccination and parasite control is cheaper than treatment.",
+    "learning_objectives": [
+     "Explain the main ideas in animal health, diseases and parasites using correct subject vocabulary.",
+     "Apply animal health, diseases and parasites to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on animal health, diseases and parasites with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Signs of health and disease",
+      "body": "Healthy animals are alert, eat well and have smooth coats; sick animals isolate themselves, lose appetite, and may have fever, diarrhoea, cough or wounds. Isolate sick animals and call a veterinary officer early. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Major diseases",
+      "body": "Newcastle disease devastates poultry, foot-and-mouth disease affects cloven-hoofed animals, and anthrax can kill suddenly. Vaccination, quarantine of new stock, clean housing and proper carcass disposal prevent spread. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Parasites and control",
+      "body": "Ticks, lice and mange mites live externally; worms and coccidia internally. Deworm regularly, dip or spray against ticks, rotate grazing, keep litter dry, and observe drug withdrawal periods before selling meat or milk. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Vaccination",
+      "definition": "Giving vaccine to build immunity against disease."
+     },
+     {
+      "term": "Quarantine",
+      "definition": "Isolating animals to prevent disease spread."
+     },
+     {
+      "term": "Parasite",
+      "definition": "Organism living on or in a host, harming it."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Many chickens die suddenly with twisted necks. Name likely disease and immediate steps.",
+      "steps": [
+       "Sudden deaths and nervous signs suggest Newcastle disease.",
+       "Isolate flock, stop movements, dispose carcasses safely.",
+       "Call veterinary officer; vaccinate healthy birds as advised."
+      ],
+      "answer": "Likely Newcastle disease; isolate, dispose safely, seek veterinary help."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which disease mainly devastates poultry?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Anthrax"
+      },
+      {
+       "id": "b",
+       "text": "Newcastle disease"
+      },
+      {
+       "id": "c",
+       "text": "Foot-and-mouth"
+      },
+      {
+       "id": "d",
+       "text": "Mastitis"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Newcastle disease is a major viral poultry disease."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: New animals should mix immediately with the herd.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Quarantine new stock first to detect disease."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "If 18 of 90 birds are sick, what percentage is sick?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "18/90 x 100 = 20 percent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Pasture, forage and rangeland management",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good pasture feeds grazing animals cheaply and protects soil; overgrazing destroys grass cover and invites erosion.",
+    "learning_objectives": [
+     "Explain the main ideas in pasture, forage and rangeland management using correct subject vocabulary.",
+     "Apply pasture, forage and rangeland management to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on pasture, forage and rangeland management with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Pasture plants",
+      "body": "Grasses such as Guinea grass and elephant grass supply bulk; legumes such as Centrosema and Stylosanthes add protein and nitrogen. A grass-legume mixture gives balanced feed and better soil cover. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Establishing and managing pasture",
+      "body": "Prepare land, sow at rains, control weeds, and graze rotationally so grass recovers. Cut excess growth as hay or silage for dry season, and apply manure or fertiliser to maintain vigour. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Rangeland problems",
+      "body": "Overstocking, bush burning, drought and invasion by unpalatable shrubs degrade rangeland. Destock in drought, reseed bare areas, provide water points spread out, and agree grazing rules to prevent conflict. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pasture",
+      "definition": "Land with grass or legumes for grazing."
+     },
+     {
+      "term": "Hay",
+      "definition": "Grass cut and dried for feed."
+     },
+     {
+      "term": "Silage",
+      "definition": "Fermented green forage stored airtight."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A pasture is bare and cattle lose weight in dry season. Suggest two remedies.",
+      "steps": [
+       "Overgrazing has removed cover.",
+       "Rest and rotationally graze paddocks.",
+       "Make hay/silage in rainy season and supplement feed."
+      ],
+      "answer": "Rest/rotate grazing and conserve hay or silage for dry season."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which pasture plant is a legume?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Elephant grass"
+      },
+      {
+       "id": "b",
+       "text": "Centrosema"
+      },
+      {
+       "id": "c",
+       "text": "Spear grass"
+      },
+      {
+       "id": "d",
+       "text": "Guinea grass"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Centrosema is a pasture legume."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Continuous grazing on one paddock improves grass recovery.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Rest periods are needed for regrowth."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A ranch has 6 paddocks of 12 hectares each. Total area in hectares?",
+     "answer_key": {
+      "value": 72
+     },
+     "explanation": "6 x 12 = 72 hectares."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Irrigation, drainage and water management",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Water control allows dry-season cropping and prevents waterlogging, but poor irrigation wastes water and can salinise soil.",
+    "learning_objectives": [
+     "Explain the main ideas in irrigation, drainage and water management using correct subject vocabulary.",
+     "Apply irrigation, drainage and water management to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on irrigation, drainage and water management with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Irrigation methods",
+      "body": "Surface irrigation floods furrows or basins; sprinkler sprays water like rain; drip delivers water slowly to roots, saving water but costing more. Choice depends on crop, soil, slope, water supply and capital. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Drainage",
+      "body": "Open ditches and subsurface drains remove excess water from clay soils and lowlands, improving aeration and root growth. Drainage water must be disposed safely without flooding neighbours or eroding channels. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Water conservation",
+      "body": "Mulching, timely irrigation, levelling fields, repairing leaks and planting drought-tolerant varieties save water. Avoid over-irrigation, which leaches nutrients and raises water tables. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Irrigation",
+      "definition": "Artificial supply of water to crops."
+     },
+     {
+      "term": "Drainage",
+      "definition": "Removal of excess water from soil."
+     },
+     {
+      "term": "Drip irrigation",
+      "definition": "Slow delivery of water to plant roots."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A dry-season tomato farmer has little water. Recommend an irrigation method and reason.",
+      "steps": [
+       "Water is scarce, so efficiency matters.",
+       "Drip irrigation delivers water to roots with little loss.",
+       "Mulch also conserves moisture."
+      ],
+      "answer": "Drip irrigation, for high water-use efficiency."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which method saves most water?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Drip"
+      },
+      {
+       "id": "b",
+       "text": "Basin"
+      },
+      {
+       "id": "c",
+       "text": "Flood"
+      },
+      {
+       "id": "d",
+       "text": "Furrow"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Drip applies water directly to roots."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Waterlogged soil has plenty of air for roots.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Water fills pores, excluding air and harming roots."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A drip line waters 40 plants and there are 9 lines. How many plants are watered?",
+     "answer_key": {
+      "value": 360
+     },
+     "explanation": "40 x 9 = 360 plants."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Farm records, accounts and budgeting",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Records turn farming from guesswork into business: they show costs, income, profit and which enterprise pays.",
+    "learning_objectives": [
+     "Explain the main ideas in farm records, accounts and budgeting using correct subject vocabulary.",
+     "Apply farm records, accounts and budgeting to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on farm records, accounts and budgeting with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types of records",
+      "body": "Production records track planting dates, inputs and yields; livestock records track births, deaths, feeding and treatment; financial records track sales, purchases and wages. Keep them daily in a notebook or phone spreadsheet. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Farm accounts",
+      "body": "Profit equals total revenue minus total cost, including family labour and depreciation where possible. An inventory lists assets and liabilities; a balance sheet shows the farm's financial position at a date. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Budgeting",
+      "body": "A farm budget estimates expected income and expenses before the season, helping choose enterprises and arrange loans. Compare actual results with the budget and investigate large differences. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Revenue",
+      "definition": "Money received from sales."
+     },
+     {
+      "term": "Depreciation",
+      "definition": "Fall in value of an asset over time."
+     },
+     {
+      "term": "Budget",
+      "definition": "Plan of expected income and expenditure."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Revenue is 500,000 naira and costs are 380,000 naira. Calculate profit and interpret.",
+      "steps": [
+       "Profit = revenue - cost.",
+       "500,000 - 380,000 = 120,000.",
+       "Positive profit, but check unpaid family labour and depreciation."
+      ],
+      "answer": "Profit is 120,000 naira before unpaid costs."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Profit is calculated as",
+     "options": [
+      {
+       "id": "a",
+       "text": "cost divided by revenue"
+      },
+      {
+       "id": "b",
+       "text": "cost minus revenue"
+      },
+      {
+       "id": "c",
+       "text": "revenue minus cost"
+      },
+      {
+       "id": "d",
+       "text": "revenue plus cost"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Profit = total revenue - total cost."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Farm records are needed only when applying for loans.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Records guide daily decisions and enterprise choice."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Sales are 75,000 naira and costs 48,000 naira. Profit in naira?",
+     "answer_key": {
+      "value": 27000
+     },
+     "explanation": "75,000 - 48,000 = 27,000 naira."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Agricultural economics: demand, supply and price",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Prices guide what farmers produce; demand and supply explain why tomato prices fall at harvest glut and rise in scarcity.",
+    "learning_objectives": [
+     "Explain the main ideas in agricultural economics: demand, supply and price using correct subject vocabulary.",
+     "Apply agricultural economics: demand, supply and price to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on agricultural economics: demand, supply and price with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Demand and supply",
+      "body": "Demand is quantity buyers will buy at a price; supply is quantity sellers offer. Higher price usually reduces demand but encourages supply, other things equal. Income, taste, season and input costs shift these relationships. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Price determination",
+      "body": "Price settles where demand equals supply. Perishable produce must sell quickly, so gluts crash prices; storage, processing and staggered planting smooth supply and improve farmer income. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Factors of production",
+      "body": "Land, labour, capital and management combine to produce output. Diminishing returns set in when adding more of one input, such as fertiliser, to fixed land gives smaller extra yield each time. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Demand",
+      "definition": "Quantity buyers are willing and able to buy at a price."
+     },
+     {
+      "term": "Supply",
+      "definition": "Quantity sellers offer for sale at a price."
+     },
+     {
+      "term": "Diminishing returns",
+      "definition": "Extra output falls as one input increases on fixed others."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Tomato price falls sharply during harvest glut. Explain using demand and supply.",
+      "steps": [
+       "Harvest increases supply greatly.",
+       "Demand rises little in short term.",
+       "Price falls to clear perishable stock."
+      ],
+      "answer": "Supply exceeds demand, so price falls."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "When supply rises and demand is constant, price usually",
+     "options": [
+      {
+       "id": "a",
+       "text": "rises"
+      },
+      {
+       "id": "b",
+       "text": "falls"
+      },
+      {
+       "id": "c",
+       "text": "stays same"
+      },
+      {
+       "id": "d",
+       "text": "doubles"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "More supply relative to demand lowers price."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Higher price always increases quantity demanded.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Quantity demanded usually falls as price rises."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A farmer sells 30 crates at 4,000 naira each. Revenue in naira?",
+     "answer_key": {
+      "value": 120000
+     },
+     "explanation": "30 x 4,000 = 120,000 naira."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Agricultural marketing and cooperatives",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good marketing moves produce from farm to consumer at fair prices; cooperatives give small farmers bargaining power.",
+    "learning_objectives": [
+     "Explain the main ideas in agricultural marketing and cooperatives using correct subject vocabulary.",
+     "Apply agricultural marketing and cooperatives to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on agricultural marketing and cooperatives with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Marketing functions",
+      "body": "Assembly, grading, packaging, storage, transport, processing and selling add value and place produce where needed. Poor roads, many middlemen and lack of price information reduce the farmer's share. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Cooperative societies",
+      "body": "Farmers pool produce, buy inputs in bulk, obtain credit and negotiate prices through cooperatives. Members elect leaders, keep audited records and share benefits according to patronage and rules. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Market information and grading",
+      "body": "Knowing prices in different markets prevents distress sales. Grading by size and quality earns premium prices and reduces disputes; standard weights and measures protect both buyer and seller. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cooperative",
+      "definition": "Member-owned society for mutual economic benefit."
+     },
+     {
+      "term": "Grading",
+      "definition": "Sorting produce by quality or size."
+     },
+     {
+      "term": "Middleman",
+      "definition": "Trader between farmer and consumer."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Small cocoa farmers get low prices individually. How can a cooperative help?",
+      "steps": [
+       "Pool produce for bulk sale.",
+       "Negotiate with buyers and buy inputs cheaply.",
+       "Access credit and market information."
+      ],
+      "answer": "Bulk marketing, bargaining power, cheaper inputs and credit."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A cooperative mainly helps farmers by",
+     "options": [
+      {
+       "id": "a",
+       "text": "pooling resources"
+      },
+      {
+       "id": "b",
+       "text": "raising taxes"
+      },
+      {
+       "id": "c",
+       "text": "stopping farming"
+      },
+      {
+       "id": "d",
+       "text": "banning sales"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Cooperatives pool produce, purchases and bargaining power."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Grading produce can earn higher prices.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Uniform quality attracts premium buyers."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A cooperative sells 200 bags and shares 1,000,000 naira equally among 25 members. Each gets how many naira?",
+     "answer_key": {
+      "value": 40000
+     },
+     "explanation": "1,000,000 / 25 = 40,000 naira."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Agricultural extension and rural development",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Extension workers carry research findings to farmers and farmers' problems back to researchers, using demonstrations and group methods.",
+    "learning_objectives": [
+     "Explain the main ideas in agricultural extension and rural development using correct subject vocabulary.",
+     "Apply agricultural extension and rural development to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on agricultural extension and rural development with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Extension methods",
+      "body": "Individual farm visits, group meetings, result demonstrations, radio, phone messages and field days spread innovations. Method demonstrations show how, while result demonstrations prove benefits on a farmer's own field. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Adoption of innovations",
+      "body": "Farmers adopt new practices when they see relative advantage, can try them small-scale, and afford inputs. Respect local knowledge, involve women and youth, and follow up after training. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Rural development",
+      "body": "Roads, water, electricity, schools, health centres and credit support farming and reduce rural-urban migration. Integrated development links agriculture with processing and small industries in rural towns. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Extension",
+      "definition": "Advisory service linking research and farmers."
+     },
+     {
+      "term": "Demonstration",
+      "definition": "Practical showing of a method or result."
+     },
+     {
+      "term": "Innovation",
+      "definition": "New practice or technology adopted by users."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Farmers reject a new maize variety they have never seen. What extension approach helps?",
+      "steps": [
+       "Establish a result demonstration on a local farm.",
+       "Compare yield and cost with local variety.",
+       "Allow small trial packs and follow-up visits."
+      ],
+      "answer": "Local result demonstration with trial and follow-up."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A result demonstration mainly shows",
+     "options": [
+      {
+       "id": "a",
+       "text": "market prices"
+      },
+      {
+       "id": "b",
+       "text": "weather"
+      },
+      {
+       "id": "c",
+       "text": "how to talk"
+      },
+      {
+       "id": "d",
+       "text": "benefits of a practice"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It proves results under farmer conditions."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Extension is only about giving orders to farmers.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It is two-way education and problem solving."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "An agent visits 4 villages weekly for 12 weeks. How many visits?",
+     "answer_key": {
+      "value": 48
+     },
+     "explanation": "4 x 12 = 48 visits."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Farm mechanisation and appropriate technology",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Mechanisation raises output per worker but must suit farm size, terrain, fuel and repair services; appropriate technology is affordable and maintainable locally.",
+    "learning_objectives": [
+     "Explain the main ideas in farm mechanisation and appropriate technology using correct subject vocabulary.",
+     "Apply farm mechanisation and appropriate technology to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on farm mechanisation and appropriate technology with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Levels of mechanisation",
+      "body": "Hand tools, animal traction and engine power form levels. Nigeria's small farms often need two-wheel tractors, planters, threshers and processing machines rather than large combine harvesters. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Benefits and problems",
+      "body": "Machines save time, improve timeliness and reduce drudgery, especially for women in processing. Problems include high cost, breakdowns, lack of spare parts, soil compaction and displacement of labour. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Hiring and maintenance",
+      "body": "Hiring services and cooperatives spread machine costs among farmers. Train operators, keep service records, stock common spares, and choose machines with local mechanics and parts. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mechanisation",
+      "definition": "Use of machines to do farm work."
+     },
+     {
+      "term": "Appropriate technology",
+      "definition": "Technology suited to local resources and skills."
+     },
+     {
+      "term": "Thresher",
+      "definition": "Machine separating grain from heads or pods."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A women's group spends hours pounding grain. Suggest appropriate mechanisation.",
+      "steps": [
+       "Identify drudgery in processing.",
+       "A small motorised mill/thresher suits group use.",
+       "Arrange fees, maintenance and trained operator."
+      ],
+      "answer": "A small shared mill or thresher with maintenance plan."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Appropriate technology should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "largest available"
+      },
+      {
+       "id": "b",
+       "text": "imported always"
+      },
+      {
+       "id": "c",
+       "text": "locally maintainable"
+      },
+      {
+       "id": "d",
+       "text": "most expensive"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It must fit local skills, parts and budgets."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Mechanisation has no disadvantages.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Cost, breakdowns and labour displacement can occur."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A thresher processes 250 kg per hour for 6 hours. How many kg?",
+     "answer_key": {
+      "value": 1500
+     },
+     "explanation": "250 x 6 = 1,500 kg."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Fisheries and aquaculture",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Fish supplies protein and income; capture fisheries harvest wild stocks while aquaculture rears fish in ponds, cages and tanks.",
+    "learning_objectives": [
+     "Explain the main ideas in fisheries and aquaculture using correct subject vocabulary.",
+     "Apply fisheries and aquaculture to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on fisheries and aquaculture with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types of fisheries",
+      "body": "Artisanal fishers use canoes and nets in rivers and coastal waters; industrial vessels fish offshore. Overfishing, pollution and destructive gears such as fine nets deplete stocks and catch juveniles. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Pond fish farming",
+      "body": "Site ponds near clean water, stock healthy fingerlings of catfish or tilapia at correct density, feed balanced diets, and monitor water quality. Aeration, liming and partial harvesting maintain growth. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Fish preservation and marketing",
+      "body": "Fish spoils quickly; smoking, drying, salting, freezing and icing extend shelf life. Hygienic handling, clean containers and cold chain preserve quality and price. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Aquaculture",
+      "definition": "Rearing aquatic organisms under controlled conditions."
+     },
+     {
+      "term": "Fingerling",
+      "definition": "Young fish used for stocking."
+     },
+     {
+      "term": "Overfishing",
+      "definition": "Harvesting fish faster than stocks replace themselves."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Pond catfish gasp at the surface at dawn. Likely cause and remedy?",
+      "steps": [
+       "Low dissolved oxygen, worst at dawn.",
+       "Reduce feeding/stocking, exchange water or aerate.",
+       "Check over-fertilisation causing algal bloom."
+      ],
+      "answer": "Low oxygen; aerate/exchange water and reduce inputs."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which fish is commonly reared in Nigerian ponds?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Catfish"
+      },
+      {
+       "id": "b",
+       "text": "Shark"
+      },
+      {
+       "id": "c",
+       "text": "Tuna"
+      },
+      {
+       "id": "d",
+       "text": "Cod"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "African catfish is hardy and widely farmed."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Fine-mesh nets that catch juveniles protect fish stocks.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Catching juveniles prevents breeding and depletes stocks."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A pond stocked with 500 fingerlings loses 10 percent. How many remain?",
+     "answer_key": {
+      "value": 450
+     },
+     "explanation": "10 percent of 500 is 50; 500-50=450."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Forestry, wildlife and environmental conservation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Forests supply timber, fuel, medicine and habitat, protect soil and water, and store carbon; sustainable use balances harvest with regeneration.",
+    "learning_objectives": [
+     "Explain the main ideas in forestry, wildlife and environmental conservation using correct subject vocabulary.",
+     "Apply forestry, wildlife and environmental conservation to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on forestry, wildlife and environmental conservation with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Importance of forests",
+      "body": "Forests prevent erosion, regulate rainfall and streams, shelter wildlife, and provide timber, fruits, honey and medicinal plants. Mangroves protect coasts and breed fish; savanna woodlands supply fuelwood and grazing. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Deforestation and effects",
+      "body": "Logging, bush burning, farming and fuelwood collection destroy forests, causing erosion, flooding, desertification, loss of species and climate change. Replanting, agroforestry and efficient stoves reduce pressure. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Wildlife conservation",
+      "body": "Game reserves and national parks protect animals such as elephants and gorillas for tourism, research and heritage. Anti-poaching laws, community benefits and habitat corridors keep wildlife viable. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Afforestation",
+      "definition": "Planting trees where none grew before."
+     },
+     {
+      "term": "Agroforestry",
+      "definition": "Growing trees with crops or livestock."
+     },
+     {
+      "term": "Desertification",
+      "definition": "Land becoming desert-like through degradation."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A hillside is cleared and gullies form after rain. Explain and suggest remedy.",
+      "steps": [
+       "Tree removal exposed soil to rain impact and runoff.",
+       "Erosion formed gullies.",
+       "Replant trees/grass, terrace and stop burning."
+      ],
+      "answer": "Deforestation caused erosion; reforest and protect slopes."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Agroforestry means",
+     "options": [
+      {
+       "id": "a",
+       "text": "trees with crops/livestock"
+      },
+      {
+       "id": "b",
+       "text": "burning bush"
+      },
+      {
+       "id": "c",
+       "text": "mining forest"
+      },
+      {
+       "id": "d",
+       "text": "clearing all trees"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Agroforestry integrates trees with farming."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Mangroves help protect coastlines.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Mangrove roots reduce wave energy and erosion."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Students plant 8 rows of 25 seedlings. How many seedlings?",
+     "answer_key": {
+      "value": 200
+     },
+     "explanation": "8 x 25 = 200 seedlings."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Climate change, erosion and sustainable farming",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Changing rainfall, heat and floods threaten Nigerian farms; sustainable practices build soil, save water and cut emissions.",
+    "learning_objectives": [
+     "Explain the main ideas in climate change, erosion and sustainable farming using correct subject vocabulary.",
+     "Apply climate change, erosion and sustainable farming to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on climate change, erosion and sustainable farming with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Climate effects on agriculture",
+      "body": "Erratic rains delay planting, drought reduces yields in the north, and flooding destroys southern farms and roads. Pests and diseases also spread into new areas as temperatures rise. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Soil and water conservation",
+      "body": "Contour ridging, terracing, cover crops, mulching, minimum tillage and tree planting reduce erosion and retain moisture. Rainwater harvesting and small dams store water for dry spells. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Adaptation and mitigation",
+      "body": "Early-maturing and drought-tolerant varieties, weather forecasts, crop insurance and diversification help adaptation. Reducing bush burning, using manure efficiently and planting trees mitigate climate change. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Erosion",
+      "definition": "Wearing away of soil by water or wind."
+     },
+     {
+      "term": "Adaptation",
+      "definition": "Adjusting practices to cope with climate change."
+     },
+     {
+      "term": "Cover crop",
+      "definition": "Crop grown to protect soil surface."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Rains now start late and end early in a village. Suggest two adaptations.",
+      "steps": [
+       "Plant early-maturing varieties at first effective rain.",
+       "Mulch and harvest rainwater to conserve moisture.",
+       "Diversify crops and use forecasts."
+      ],
+      "answer": "Early-maturing varieties plus moisture conservation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which practice reduces soil erosion on slopes?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Overgrazing"
+      },
+      {
+       "id": "b",
+       "text": "Clean weeding"
+      },
+      {
+       "id": "c",
+       "text": "Bush burning"
+      },
+      {
+       "id": "d",
+       "text": "Contour ridging"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Contour ridges slow runoff across slopes."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Bush burning improves long-term soil fertility.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It destroys organic matter and organisms, worsening fertility."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Rainfall falls from 900 mm to 720 mm. Percentage decrease?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "180/900 x 100 = 20 percent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Farm planning, budgeting and agricultural policies",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A farm plan allocates land, labour and capital among enterprises; government policies on credit, inputs and research shape farm success.",
+    "learning_objectives": [
+     "Explain the main ideas in farm planning, budgeting and agricultural policies using correct subject vocabulary.",
+     "Apply farm planning, budgeting and agricultural policies to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on farm planning, budgeting and agricultural policies with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Farm planning",
+      "body": "List resources, choose enterprises suited to soil, market and skills, draw a farm layout, and schedule operations. Diversification spreads risk, while specialisation may raise efficiency where markets are assured. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Sources of farm finance",
+      "body": "Savings, cooperatives, bank loans, government schemes and family support fund farming. Borrow only for profitable plans, keep records, and repay on time to maintain creditworthiness. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Government policies and programmes",
+      "body": "Policies support research institutes, extension, fertiliser supply, irrigation dams, rural roads and price stabilisation. Farmers should use official information and avoid diverted inputs meant for genuine producers. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Diversification",
+      "definition": "Engaging in several enterprises to spread risk."
+     },
+     {
+      "term": "Credit",
+      "definition": "Borrowed money or inputs to be repaid."
+     },
+     {
+      "term": "Subsidy",
+      "definition": "Government support reducing cost to farmers."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer depends only on rain-fed maize and fails in drought years. Advise a plan change.",
+      "steps": [
+       "Single enterprise concentrates risk.",
+       "Add livestock, vegetables with irrigation or tree crops.",
+       "Budget and keep records for each enterprise."
+      ],
+      "answer": "Diversify enterprises and budget by enterprise."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Diversification mainly helps to",
+     "options": [
+      {
+       "id": "a",
+       "text": "raise taxes"
+      },
+      {
+       "id": "b",
+       "text": "increase risk"
+      },
+      {
+       "id": "c",
+       "text": "spread risk"
+      },
+      {
+       "id": "d",
+       "text": "avoid records"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Several enterprises spread income risk."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Loans should be taken without a repayment plan.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Borrowing needs a profitable plan and repayment schedule."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A plan allocates 40 percent of 50 hectares to maize. How many hectares?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "0.40 x 50 = 20 hectares."
+    }
+   ]
+  }
+ ]
+}

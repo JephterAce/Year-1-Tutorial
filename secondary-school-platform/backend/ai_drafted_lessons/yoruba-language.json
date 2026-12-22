@@ -1,0 +1,2335 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Yoruba Language",
+ "subject_slug": "yoruba-language",
+ "lessons": [
+  {
+   "class_level": "SS1",
+   "title": "Èdè Yorùbá: ìfihàn àti àmì ohùn (tones and introduction)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá is a tonal language of south-western Nigeria; tone marks change meaning, so careful listening and marking matter from the start.",
+    "learning_objectives": [
+     "Explain the main ideas in èdè yorùbá: ìfihàn àti àmì ohùn (tones and introduction) using correct subject vocabulary.",
+     "Apply èdè yorùbá: ìfihàn àti àmì ohùn (tones and introduction) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on èdè yorùbá: ìfihàn àti àmì ohùn (tones and introduction) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Àmì ohùn mẹ́ta",
+      "body": "Yorùbá has three tones: high (á), mid (unmarked a) and low (à). Ọ̀rọ̀ bíi 'bá' (meet), 'ba' and 'bà' differ by tone; context and marks prevent confusion in writing. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ìtàn kúkúrú",
+      "body": "Yorùbá speakers live mainly in south-western Nigeria and parts of Benin/Togo, with dialects such as Èkó, Ìbàdàn, Ìjẹ̀bú, Èkìtì and Òǹdó. Standard written Yorùbá unites dialects for school and media. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Ìdí kíkọ́ èdè",
+      "body": "Learning Yorùbá preserves culture, proverbs, songs and identity, aids communication with elders, and supports careers in teaching, media, translation and culture. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Àmì ohùn",
+      "definition": "Tone mark showing pitch of a syllable."
+     },
+     {
+      "term": "Èdè abínibí",
+      "definition": "Indigenous/mother-tongue language."
+     },
+     {
+      "term": "Àṣà",
+      "definition": "Culture/custom."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Mark tones in 'oko' meaning farm vs husband context.",
+      "steps": [
+       "Tone and context distinguish meanings.",
+       "Òkò/ọkọ variations need marks.",
+       "Always write tone marks in school work."
+      ],
+      "answer": "Tone marks and context distinguish meanings."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Yorùbá has how many main tones?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Two"
+      },
+      {
+       "id": "b",
+       "text": "Three"
+      },
+      {
+       "id": "c",
+       "text": "Four"
+      },
+      {
+       "id": "d",
+       "text": "Five"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "High, mid and low tones."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tone marks are optional decoration in written Yorùbá.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "They distinguish meaning and aid pronunciation."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Tones high, mid, low count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three tones."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Alfabẹ́ẹ̀tì àti ìró Yorùbá (alphabet and sounds)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá alphabet uses Latin letters with special characters ẹ, ọ, ṣ and digraphs gb, kp; each letter represents a consistent sound.",
+    "learning_objectives": [
+     "Explain the main ideas in alfabẹ́ẹ̀tì àti ìró yorùbá (alphabet and sounds) using correct subject vocabulary.",
+     "Apply alfabẹ́ẹ̀tì àti ìró yorùbá (alphabet and sounds) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on alfabẹ́ẹ̀tì àti ìró yorùbá (alphabet and sounds) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Lẹ́tà pàtàkì",
+      "body": "Ẹ (open e), ọ (open o), ṣ (sh sound) differ from e, o, s. Gb is one sound as in gbogbo; kp appears in some dialects/names. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Fáwẹ́lì àti kọ́nsónántì",
+      "body": "Oral vowels a, e, ẹ, i, o, ọ, u; nasal vowels an, ẹn, in, on, ọ̀n, un. Syllables are mainly open: consonant + vowel, e.g. bà-bá. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Ìkọ̀wé tó tọ́",
+      "body": "Write underdots for ẹ/ọ/ṣ, tone marks, and correct word division. Read aloud slowly, listening for tone and vowel quality. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Fáwẹ́lì",
+      "definition": "Vowel sound/letter."
+     },
+     {
+      "term": "Kọ́nsónántì",
+      "definition": "Consonant sound/letter."
+     },
+     {
+      "term": "Ṣ",
+      "definition": "Letter pronounced like English sh."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Pronounce ṣ in 'ṣé' vs s in 'sé'.",
+      "steps": [
+       "Ṣ sounds like sh.",
+       "S sounds like s.",
+       "Underdot changes sound."
+      ],
+      "answer": "Ṣ = sh sound, distinct from s."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Letter ẹ represents",
+     "options": [
+      {
+       "id": "a",
+       "text": "sh"
+      },
+      {
+       "id": "b",
+       "text": "ng"
+      },
+      {
+       "id": "c",
+       "text": "silent e"
+      },
+      {
+       "id": "d",
+       "text": "open e"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Ẹ is open-mid vowel."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Gb in Yorùbá is two separate syllables.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Gb is a single consonant sound."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Oral vowels a e ẹ i o ọ u count?",
+     "answer_key": {
+      "value": 7
+     },
+     "explanation": "Seven oral vowels."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Ẹ̀yà ọ̀rọ̀: orúkọ, ọ̀rọ̀-ìṣe, àpèjúwe (parts of speech)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Identifying nouns, verbs, adjectives/pronouns helps build correct Yorùbá sentences and analyse texts.",
+    "learning_objectives": [
+     "Explain the main ideas in ẹ̀yà ọ̀rọ̀: orúkọ, ọ̀rọ̀-ìṣe, àpèjúwe (parts of speech) using correct subject vocabulary.",
+     "Apply ẹ̀yà ọ̀rọ̀: orúkọ, ọ̀rọ̀-ìṣe, àpèjúwe (parts of speech) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ẹ̀yà ọ̀rọ̀: orúkọ, ọ̀rọ̀-ìṣe, àpèjúwe (parts of speech) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Orúkọ (nouns)",
+      "body": "Names of persons, places, things: ilé (house), ìwé (book), ọmọ (child), ìlú (town). Nouns can be subject/object and take qualifiers. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Ọ̀rọ̀-ìṣe (verbs)",
+      "body": "Action words: lọ (go), wá (come), jẹ (eat), kà (read/count), sùn (sleep). Verbs combine with aspect markers for time/completion. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Àpèjúwe àti arọ́pọ̀ orúkọ",
+      "body": "Qualifiers describe: ńlá (big), kékeré (small), dára (good). Pronouns: èmi (I), ìwọ (you), òun (he/she), àwa (we), ẹ̀yin (you plural), àwọn (they). In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Orúkọ",
+      "definition": "Noun/name."
+     },
+     {
+      "term": "Ọ̀rọ̀-ìṣe",
+      "definition": "Verb/action word."
+     },
+     {
+      "term": "Arọ́pọ̀ orúkọ",
+      "definition": "Pronoun."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Identify noun and verb: Ọmọ náà ń kà ìwé.",
+      "steps": [
+       "Ọmọ/ìwé nouns.",
+       "Kà verb read.",
+       "Náà demonstrative."
+      ],
+      "answer": "Nouns ọmọ, ìwé; verb kà."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Ìwé» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "child"
+      },
+      {
+       "id": "b",
+       "text": "town"
+      },
+      {
+       "id": "c",
+       "text": "book"
+      },
+      {
+       "id": "d",
+       "text": "house"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Ìwé is book."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «Èmi» means you (singular).",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Èmi means I/me."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Pronouns èmi, ìwọ, òun, àwa, ẹ̀yin, àwọn count?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "Six pronouns."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Ìkíni àti ìfihàn ara (greetings and self-introduction)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Greetings show respect in Yorùbá culture, varying by time, age and occasion; self-introduction states name, origin and occupation.",
+    "learning_objectives": [
+     "Explain the main ideas in ìkíni àti ìfihàn ara (greetings and self-introduction) using correct subject vocabulary.",
+     "Apply ìkíni àti ìfihàn ara (greetings and self-introduction) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìkíni àti ìfihàn ara (greetings and self-introduction) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìkíni ojúmọ́",
+      "body": "Ẹ kú àárọ̀ (good morning), ẹ kú ọ̀sán (afternoon), ẹ kú ìrọ̀lẹ́ (evening), ó dàbọ̀ (goodbye). Ẹ (plural/respectful) addresses elders. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ìfihàn ara",
+      "body": "Orúkọ mi ni... (my name is), mo wá láti... (I come from), mo jẹ́ akẹ́kọ̀ọ́ (I am a student), ọmọ ọdún mẹ́ẹ̀ẹ́dógún ni mí (I am fifteen). In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Àṣà ìkíni",
+      "body": "Greet elders first, prostrate/kneel where customary, ask after family/health: Báwo ni ilé? Ṣé àlàáfíà ni? Respect opens conversation. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ẹ kú àárọ̀",
+      "definition": "Good morning (respectful)."
+     },
+     {
+      "term": "Orúkọ mi ni",
+      "definition": "My name is..."
+     },
+     {
+      "term": "Báwo ni?",
+      "definition": "How are you?"
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Introduce yourself respectfully to an elder.",
+      "steps": [
+       "Ẹ kú àárọ̀, bàbá/màmá.",
+       "Orúkọ mi ni Túnjí, mo wá láti Ìbàdàn.",
+       "Mo jẹ́ akẹ́kọ̀ọ́."
+      ],
+      "answer": "Greet, name, origin, occupation respectfully."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Ẹ kú ìrọ̀lẹ́» is greeting for",
+     "options": [
+      {
+       "id": "a",
+       "text": "farewell"
+      },
+      {
+       "id": "b",
+       "text": "evening"
+      },
+      {
+       "id": "c",
+       "text": "morning"
+      },
+      {
+       "id": "d",
+       "text": "midnight only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ìrọ̀lẹ́ is evening."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Using ẹ shows respect to elders.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Plural form used respectfully."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Greetings morning, afternoon, evening count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three time greetings."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Ìdílé, ilé àti àyíká (family, home and environment)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Family and home vocabulary describes relationships, household items and responsibilities in Yorùbá compounds.",
+    "learning_objectives": [
+     "Explain the main ideas in ìdílé, ilé àti àyíká (family, home and environment) using correct subject vocabulary.",
+     "Apply ìdílé, ilé àti àyíká (family, home and environment) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìdílé, ilé àti àyíká (family, home and environment) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ẹbí àti ìdílé",
+      "body": "Bàbá (father), ìyá (mother), ọmọ (child), ẹ̀gbọ́n (elder sibling), àbúrò (younger sibling), ọkọ (husband), aya (wife), bàbá ńlá (grandfather). In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ilé àti ohun èlò",
+      "body": "Ilé (house), yàrá (room), ìdáná (kitchen), àgbàlá (compound), ìbùsùn (bed), àga (chair), tábìlì (table). A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Ojúṣe nílé",
+      "body": "Children sweep, fetch water, wash plates, respect elders and help younger ones. Extended family supports ceremonies, childcare and welfare. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ẹ̀gbọ́n",
+      "definition": "Elder sibling."
+     },
+     {
+      "term": "Àbúrò",
+      "definition": "Younger sibling."
+     },
+     {
+      "term": "Àgbàlá",
+      "definition": "Compound/courtyard."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Distinguish ẹ̀gbọ́n and àbúrò.",
+      "steps": [
+       "Ẹ̀gbọ́n older sibling.",
+       "Àbúrò younger sibling.",
+       "Age order matters in address."
+      ],
+      "answer": "Elder vs younger sibling."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Ìyá» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "mother"
+      },
+      {
+       "id": "b",
+       "text": "father"
+      },
+      {
+       "id": "c",
+       "text": "wife"
+      },
+      {
+       "id": "d",
+       "text": "child"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Ìyá is mother."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Extended family is important in Yorùbá society.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Kin support ceremonies/welfare."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Family words bàbá, ìyá, ọmọ, ẹ̀gbọ́n, àbúrò count?",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "Five words."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Oúnjẹ, ọjà àti ìṣòwò (food, market and trading)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Food and market language covers meals, ingredients, buying/selling, quantities and polite bargaining.",
+    "learning_objectives": [
+     "Explain the main ideas in oúnjẹ, ọjà àti ìṣòwò (food, market and trading) using correct subject vocabulary.",
+     "Apply oúnjẹ, ọjà àti ìṣòwò (food, market and trading) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on oúnjẹ, ọjà àti ìṣòwò (food, market and trading) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Oúnjẹ Yorùbá",
+      "body": "Àmàlà, ewédú, gbẹ̀gìrì, ẹ̀bà, ìyán, ọbẹ̀, ẹran, ẹja, ìrẹsì, àkàrà, mọ́í-mọ́í. Mo fẹ́ jẹun: I want to eat. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Ní ọjà",
+      "body": "Ẹló ni? (how much?), ó wọ́n jù (too expensive), dín owó kù (reduce price), mo fẹ́ ra... (I want to buy). Greet seller first. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Ìwọ̀n àti owó",
+      "body": "Kọ́bọ̀/naira, ìwọ̀n, àpò, ìgo. Count money carefully, agree price before packing, thank seller: Ẹ ṣé. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ẹló ni?",
+      "definition": "How much is it?"
+     },
+     {
+      "term": "Mo fẹ́ ra",
+      "definition": "I want to buy."
+     },
+     {
+      "term": "Ó wọ́n jù",
+      "definition": "It is too expensive."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Bargain politely for tomatoes.",
+      "steps": [
+       "Ẹ kú ọjà, màmá.",
+       "Ẹló ni tòmátì yìí? Ó wọ́n jù, ẹ dín owó kù.",
+       "Ẹ ṣé."
+      ],
+      "answer": "Greet, ask price, request reduction, thank."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Mo fẹ́ jẹun» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "I want to sleep"
+      },
+      {
+       "id": "b",
+       "text": "I am going"
+      },
+      {
+       "id": "c",
+       "text": "I bought it"
+      },
+      {
+       "id": "d",
+       "text": "I want to eat"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Jẹun means eat."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Greeting seller before bargaining is polite.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Respect precedes business."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Foods àmàlà, ẹ̀bà, ìyán, àkàrà count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four foods."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Àṣà ìbílẹ̀: aṣọ, ìlù àti eré (clothing, drums, entertainment)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Traditional clothing, drums, dance and festivals express Yorùbá identity, status and celebration.",
+    "learning_objectives": [
+     "Explain the main ideas in àṣà ìbílẹ̀: aṣọ, ìlù àti eré (clothing, drums, entertainment) using correct subject vocabulary.",
+     "Apply àṣà ìbílẹ̀: aṣọ, ìlù àti eré (clothing, drums, entertainment) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on àṣà ìbílẹ̀: aṣọ, ìlù àti eré (clothing, drums, entertainment) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Aṣọ ìbílẹ̀",
+      "body": "Aṣọ òkè, àdìrẹ, bùbá, ṣòkòtò, ìró, gèlè, fìlà. Colours/patterns signal occasion, status, family or festival. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Ìlù àti ijó",
+      "body": "Dùndún talking drum, bàtá, gángan, ṣẹ̀kẹ̀rẹ̀ accompany ijó dance, oríkì praise and ceremonies. Drummers communicate proverbs. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Eré àti ayẹyẹ",
+      "body": "Eré ìdárayá, ìtàn, àlọ́, orin, ọdún festivals unite community, teach values and honour heritage. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Aṣọ òkè",
+      "definition": "Prestigious woven Yorùbá cloth."
+     },
+     {
+      "term": "Dùndún",
+      "definition": "Talking drum."
+     },
+     {
+      "term": "Oríkì",
+      "definition": "Praise poetry/chant."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why wear aṣọ òkè at wedding?",
+      "steps": [
+       "Prestige and cultural identity.",
+       "Celebration clothing.",
+       "Family colours show unity."
+      ],
+      "answer": "Identity, prestige, celebration."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Dùndún is known as",
+     "options": [
+      {
+       "id": "a",
+       "text": "guitar"
+      },
+      {
+       "id": "b",
+       "text": "piano"
+      },
+      {
+       "id": "c",
+       "text": "talking drum"
+      },
+      {
+       "id": "d",
+       "text": "flute"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Dùndún imitates speech tones."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Gèlè is women's head tie.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Gèlè wraps head stylishly."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Clothing bùbá, ṣòkòtò, ìró, gèlè, fìlà count?",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "Five items."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Àlọ́ àti ìtàn àròsọ (folktales and oral narratives)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Folktales entertain and teach morals, with call-and-response opening, animal characters and proverb endings.",
+    "learning_objectives": [
+     "Explain the main ideas in àlọ́ àti ìtàn àròsọ (folktales and oral narratives) using correct subject vocabulary.",
+     "Apply àlọ́ àti ìtàn àròsọ (folktales and oral narratives) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on àlọ́ àti ìtàn àròsọ (folktales and oral narratives) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìbẹ̀rẹ̀ àlọ́",
+      "body": "Àlọ́ o! Àlọ̀! Narrator and audience interact; songs, repetition and suspense hold attention, especially children at night. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ẹ̀dá inú àlọ́",
+      "body": "Ìjàpá tortoise clever/tricky, ẹkùn leopard, àjàǹàkú elephant, ọ̀bọ monkey. Characters embody greed, wisdom, kindness, pride. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ẹ̀kọ́ inú àlọ́",
+      "body": "Tales end with moral/proverb: honesty, patience, obedience, consequences of greed. Retell in sequence with expression. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Àlọ́",
+      "definition": "Folktale/story."
+     },
+     {
+      "term": "Ìjàpá",
+      "definition": "Tortoise (folktale character)."
+     },
+     {
+      "term": "Ẹ̀kọ́",
+      "definition": "Lesson/moral."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Tortoise deceives others and is punished. Moral?",
+      "steps": [
+       "Greed/deceit brings consequences.",
+       "Wisdom without honesty fails.",
+       "State proverb ending."
+      ],
+      "answer": "Dishonesty/greed is punished."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ìjàpá in folktales is",
+     "options": [
+      {
+       "id": "a",
+       "text": "monkey"
+      },
+      {
+       "id": "b",
+       "text": "tortoise"
+      },
+      {
+       "id": "c",
+       "text": "leopard"
+      },
+      {
+       "id": "d",
+       "text": "elephant"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ìjàpá tortoise."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Àlọ́ often begins with call and response.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Àlọ́ o! Àlọ̀!"
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Characters ìjàpá, ẹkùn, àjàǹàkú, ọ̀bọ count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four characters."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Gbólóhùn Yorùbá (sentence structure)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá sentences follow subject-verb-object order, with qualifiers and adverbials arranged for clear meaning.",
+    "learning_objectives": [
+     "Explain the main ideas in gbólóhùn yorùbá (sentence structure) using correct subject vocabulary.",
+     "Apply gbólóhùn yorùbá (sentence structure) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on gbólóhùn yorùbá (sentence structure) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ètò gbólóhùn",
+      "body": "Olùkọ́ kọ ìwé (teacher wrote book): subject-verb-object. Negation with kò/ò: mi ò lọ (I did not go). Questions with ṣé...? In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Gbólóhùn oríṣiríṣi",
+      "body": "Declarative, interrogative, imperative, exclamatory sentences. Ẹ wá! (come!), Ṣé o ti jẹun? (have you eaten?). A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Àfikún àti àpèjúwe",
+      "body": "Adjectives follow nouns often: ilé ńlá (big house), ọmọ kékeré. Adverbials of time/place: lónìí, nílé, lọ́jà. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Gbólóhùn",
+      "definition": "Sentence."
+     },
+     {
+      "term": "Olùkọ́",
+      "definition": "Teacher."
+     },
+     {
+      "term": "Ṣé...?",
+      "definition": "Question marker: is it that...?"
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Form sentence: Child ate food.",
+      "steps": [
+       "Ọmọ = child subject.",
+       "Jẹ = ate verb.",
+       "Oúnjẹ = food object: Ọmọ jẹ oúnjẹ."
+      ],
+      "answer": "Ọmọ jẹ oúnjẹ."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Yorùbá basic word order is",
+     "options": [
+      {
+       "id": "a",
+       "text": "SVO"
+      },
+      {
+       "id": "b",
+       "text": "OVS"
+      },
+      {
+       "id": "c",
+       "text": "VSO"
+      },
+      {
+       "id": "d",
+       "text": "OSV"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Subject-verb-object."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Adjectives often follow nouns in Yorùbá.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Ilé ńlá big house."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Sentence types declarative, interrogative, imperative, exclamatory count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four types."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Àfihàn ìgbà: ń, ti, máa, yóò (tense/aspect markers)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá verbs do not conjugate like English; aspect markers show ongoing, completed, habitual and future actions.",
+    "learning_objectives": [
+     "Explain the main ideas in àfihàn ìgbà: ń, ti, máa, yóò (tense/aspect markers) using correct subject vocabulary.",
+     "Apply àfihàn ìgbà: ń, ti, máa, yóò (tense/aspect markers) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on àfihàn ìgbà: ń, ti, máa, yóò (tense/aspect markers) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ń àti ti",
+      "body": "Mo ń kà ìwé (I am reading, ongoing). Mo ti kà ìwé (I have read, completed). Context and time words clarify. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Máa àti yóò",
+      "body": "Mo máa ń lọ sí ilé-ìwé (habitually go). Mo yóò lọ lọ́la (I will go tomorrow). Máa also future in some contexts. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Ìkọ̀sílẹ̀",
+      "body": "Kò/ò negates: mi ò ti lọ (I have not gone), kò ní lọ (will not go). Tone and placement matter. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ń",
+      "definition": "Ongoing/progressive marker."
+     },
+     {
+      "term": "Ti",
+      "definition": "Completed/perfect marker."
+     },
+     {
+      "term": "Yóò",
+      "definition": "Future marker: will."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Translate: I have eaten.",
+      "steps": [
+       "Ti marks completion.",
+       "Mo ti jẹun.",
+       "Jẹun eat."
+      ],
+      "answer": "Mo ti jẹun."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Marker for ongoing action is",
+     "options": [
+      {
+       "id": "a",
+       "text": "ti"
+      },
+      {
+       "id": "b",
+       "text": "yóò"
+      },
+      {
+       "id": "c",
+       "text": "kò"
+      },
+      {
+       "id": "d",
+       "text": "ń"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Ń progressive."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Yorùbá verbs change endings for person like French.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Aspect markers and pronouns show meaning."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Markers ń, ti, máa, yóò count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four markers."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Òwe Yorùbá (proverbs)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Proverbs are wisdom of elders, used in speech, essays and conflict resolution to teach, warn and persuade concisely.",
+    "learning_objectives": [
+     "Explain the main ideas in òwe yorùbá (proverbs) using correct subject vocabulary.",
+     "Apply òwe yorùbá (proverbs) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on òwe yorùbá (proverbs) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìtumọ̀ òwe",
+      "body": "Òwe lẹṣin ọ̀rọ̀: proverb is horse of speech. Examples: Bí a bá ń lọ, bí a bá ń bọ̀...; ìwà lẹwà (character is beauty). Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Lílò òwe",
+      "body": "Use proverbs appropriately to situation, explain meaning, avoid overuse. In essays, introduce, quote, explain, link to topic. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Kíkọ́ òwe",
+      "body": "Learn from elders, songs, literature; record literal meaning, figurative lesson and suitable context. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Òwe",
+      "definition": "Proverb."
+     },
+     {
+      "term": "Ìwà lẹwà",
+      "definition": "Character is beauty."
+     },
+     {
+      "term": "Ọgbọ́n",
+      "definition": "Wisdom."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Use ìwà lẹwà in essay on good behaviour.",
+      "steps": [
+       "Quote proverb.",
+       "Explain character beautifies person.",
+       "Link to school conduct."
+      ],
+      "answer": "Quote, explain, apply."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Ìwà lẹwà» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "clothes are beauty"
+      },
+      {
+       "id": "b",
+       "text": "age is beauty"
+      },
+      {
+       "id": "c",
+       "text": "character is beauty"
+      },
+      {
+       "id": "d",
+       "text": "wealth is beauty"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Ìwà character."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Proverbs should be used without understanding meaning.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Use appropriately with explanation."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Proverb uses teach, warn, persuade count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three uses."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Àròkọ Yorùbá (essay writing)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá essays need planning, paragraphs, correct orthography/tone marks, proverbs and clear conclusion.",
+    "learning_objectives": [
+     "Explain the main ideas in àròkọ yorùbá (essay writing) using correct subject vocabulary.",
+     "Apply àròkọ yorùbá (essay writing) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on àròkọ yorùbá (essay writing) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìrú àròkọ",
+      "body": "Narrative ìtàn, descriptive àpèjúwe, argumentative àríyànjiyàn, letter lẹ́tà, speech ọ̀rọ̀. Understand prompt and audience. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ètò àròkọ",
+      "body": "Ìfihàn introduction, ara body paragraphs with topic sentences, ìparí conclusion. Connectors: ní àkọ́kọ́, lẹ́yìn náà, ṣùgbọ́n, nítorí náà, ní ìparí. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Èdè àti àmì",
+      "body": "Correct tone marks, underdots, punctuation, varied sentences, suitable proverbs. Proofread aloud. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Àròkọ",
+      "definition": "Essay/composition."
+     },
+     {
+      "term": "Ìfihàn",
+      "definition": "Introduction."
+     },
+     {
+      "term": "Nítorí náà",
+      "definition": "Therefore."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan essay on importance of education.",
+      "steps": [
+       "Introduction define education.",
+       "Body: knowledge, jobs, character with proverb.",
+       "Conclusion restate."
+      ],
+      "answer": "Introduction, body points, conclusion."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Essay conclusion in Yorùbá is",
+     "options": [
+      {
+       "id": "a",
+       "text": "àkọlé"
+      },
+      {
+       "id": "b",
+       "text": "ìparí"
+      },
+      {
+       "id": "c",
+       "text": "ìfihàn"
+      },
+      {
+       "id": "d",
+       "text": "ara"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ìparí conclusion."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tone marks matter in essay marking.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Orthography assessed."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Connectors ní àkọ́kọ́, lẹ́yìn náà, ṣùgbọ́n, nítorí náà count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four connectors."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Ewì Yorùbá (poetry: oríkì, ijálá, ẹ̀sà)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá poetry includes oríkì praise, ijálá hunters' chant, ẹ̀sà masquerade poetry, rárà and modern written poems.",
+    "learning_objectives": [
+     "Explain the main ideas in ewì yorùbá (poetry: oríkì, ijálá, ẹ̀sà) using correct subject vocabulary.",
+     "Apply ewì yorùbá (poetry: oríkì, ijálá, ẹ̀sà) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ewì yorùbá (poetry: oríkì, ijálá, ẹ̀sà) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Oríkì",
+      "body": "Praise poetry recites lineage, achievements, qualities of person/town/deity, preserving history and identity with epithets and repetition. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ijálá àti ẹ̀sà",
+      "body": "Ijálá hunters chant about animals, forest, courage; ẹ̀sà egúngún poetry honours ancestors. Performance, rhythm and voice matter. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Àyẹ̀wò ewì",
+      "body": "Theme, imagery àwòrán, repetition, tone, diction, structure. Quote lines as evidence in analysis. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ewì",
+      "definition": "Poetry/poem."
+     },
+     {
+      "term": "Oríkì",
+      "definition": "Praise poetry."
+     },
+     {
+      "term": "Ijálá",
+      "definition": "Hunters' chant poetry."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Oríkì of a town preserves what?",
+      "steps": [
+       "History and identity.",
+       "Lineage and achievements.",
+       "Praise epithets."
+      ],
+      "answer": "History, identity, achievements."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ijálá is associated with",
+     "options": [
+      {
+       "id": "a",
+       "text": "hunters"
+      },
+      {
+       "id": "b",
+       "text": "farmers only"
+      },
+      {
+       "id": "c",
+       "text": "traders"
+      },
+      {
+       "id": "d",
+       "text": "fishermen only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Hunters' chant."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Repetition is common in Yorùbá oral poetry.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "It aids memory/rhythm."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Poetry types oríkì, ijálá, ẹ̀sà, rárà count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four types."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Eré oníṣe (drama and theatre)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá drama from travelling theatre to modern stage/film entertains, educates and criticises society.",
+    "learning_objectives": [
+     "Explain the main ideas in eré oníṣe (drama and theatre) using correct subject vocabulary.",
+     "Apply eré oníṣe (drama and theatre) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on eré oníṣe (drama and theatre) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìtàn eré",
+      "body": "Alarinjó travelling theatre, Hubert Ogunde, Duro Ladipo, Moses Olaiya (Bàbá Sàlá) pioneered Yorùbá theatre with music, dance, satire. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Ẹ̀yà eré",
+      "body": "Dialogue ọ̀rọ̀, characters ẹ̀dá ìtàn, plot ìtàn, conflict ìjà, theme kókó, stage ìtàgé, costume aṣọ eré. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Àyẹ̀wò eré",
+      "body": "Analyse character, theme, language, humour, social message; perform scenes with expression and respect for culture. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Eré oníṣe",
+      "definition": "Drama/play."
+     },
+     {
+      "term": "Ìtàgé",
+      "definition": "Stage."
+     },
+     {
+      "term": "Kókó ọ̀rọ̀",
+      "definition": "Theme/main message."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Satirical play criticises corruption. Function?",
+      "steps": [
+       "Entertain and educate.",
+       "Expose social vice.",
+       "Provoke reform."
+      ],
+      "answer": "Entertainment with social criticism."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Hubert Ogunde pioneered",
+     "options": [
+      {
+       "id": "a",
+       "text": "Nok art"
+      },
+      {
+       "id": "b",
+       "text": "highlife only"
+      },
+      {
+       "id": "c",
+       "text": "cinema only"
+      },
+      {
+       "id": "d",
+       "text": "Yorùbá travelling theatre"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Ogunde theatre pioneer."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Drama uses dialogue and action.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Characters speak/act."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Drama elements dialogue, character, plot, theme count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four elements."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Ìgbéyàwó, ìsọmọlórúkọ àti ayẹyẹ (marriage, naming, celebrations)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Marriage introduction, naming ceremony and festivals show family unity, prayers, gifts, music and cultural values.",
+    "learning_objectives": [
+     "Explain the main ideas in ìgbéyàwó, ìsọmọlórúkọ àti ayẹyẹ (marriage, naming, celebrations) using correct subject vocabulary.",
+     "Apply ìgbéyàwó, ìsọmọlórúkọ àti ayẹyẹ (marriage, naming, celebrations) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìgbéyàwó, ìsọmọlórúkọ àti ayẹyẹ (marriage, naming, celebrations) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìmọ̀lẹ̀/ìdáná",
+      "body": "Introduction and engagement: families meet, bride list, prayers, proverbs, gifts, alága ìdúró spokesperson. Consent and respect essential. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Ìsọmọlórúkọ",
+      "body": "Naming on seventh/eighth day traditionally: prayers, symbolic items honey, salt, water, kolanut, names with meaning and family history. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ayẹyẹ mìíràn",
+      "body": "Ìkómojáde, ìṣílé, ọdún festivals, funerals ìsìnkú celebrate life, honour elders/ancestors, strengthen kinship. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ìsọmọlórúkọ",
+      "definition": "Naming ceremony."
+     },
+     {
+      "term": "Alága ìdúró",
+      "definition": "Master of ceremony/spokesperson at engagement."
+     },
+     {
+      "term": "Orúkọ",
+      "definition": "Name."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why symbolic items at naming?",
+      "steps": [
+       "Prayers for sweet, meaningful life.",
+       "Honey sweetness, salt value, water life.",
+       "Cultural blessing."
+      ],
+      "answer": "Symbolic prayers/blessings."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Alága ìdúró role is",
+     "options": [
+      {
+       "id": "a",
+       "text": "cook"
+      },
+      {
+       "id": "b",
+       "text": "priest only"
+      },
+      {
+       "id": "c",
+       "text": "spokesperson/MC at engagement"
+      },
+      {
+       "id": "d",
+       "text": "drummer"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Engagement spokesperson."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Yorùbá names often carry meanings/history.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Names encode circumstances/hopes."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Ceremonies marriage, naming, housewarming, festival count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four ceremonies."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Ìsìn ìbílẹ̀ àti ọdún (traditional religion and festivals)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Traditional Yorùbá religion honours Olódùmarè supreme being and òrìṣà, ancestors, with festivals, divination and moral values.",
+    "learning_objectives": [
+     "Explain the main ideas in ìsìn ìbílẹ̀ àti ọdún (traditional religion and festivals) using correct subject vocabulary.",
+     "Apply ìsìn ìbílẹ̀ àti ọdún (traditional religion and festivals) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìsìn ìbílẹ̀ àti ọdún (traditional religion and festivals) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìgbàgbọ́",
+      "body": "Olódùmarè creator, òrìṣà such as Ògún, Ṣàngó, Ọ̀ṣun, Ifá divination, egúngún ancestors. Respect beliefs different from one's own. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ọdún",
+      "body": "Osun-Osogbo, Ojúde Ọba, Eyo, Sango festivals bring prayer, dance, costume, tourism and community identity. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ìwà àti àṣà",
+      "body": "Respect elders, honesty, hospitality, communal responsibility. Study academically and respectfully, avoid mockery. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Olódùmarè",
+      "definition": "Supreme being/creator in Yorùbá belief."
+     },
+     {
+      "term": "Òrìṣà",
+      "definition": "Deity/divinity in Yorùbá religion."
+     },
+     {
+      "term": "Egúngún",
+      "definition": "Ancestral masquerade/festival."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Osun-Osogbo festival honours whom?",
+      "steps": [
+       "Ọ̀ṣun river goddess.",
+       "Prayers, procession, culture.",
+       "Tourism and identity."
+      ],
+      "answer": "Ọ̀ṣun."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Olódùmarè is",
+     "options": [
+      {
+       "id": "a",
+       "text": "town"
+      },
+      {
+       "id": "b",
+       "text": "supreme creator"
+      },
+      {
+       "id": "c",
+       "text": "drum"
+      },
+      {
+       "id": "d",
+       "text": "festival food"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Supreme being."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Students should respect others' beliefs when studying religion.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Academic respect required."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Òrìṣà listed Ògún, Ṣàngó, Ọ̀ṣun count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three òrìṣà."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Ìtumọ̀-èdè: Yorùbá sí Gẹ̀ẹ́sì (translation)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Translation conveys meaning, tone and culture between Yorùbá and English, not word-for-word substitution.",
+    "learning_objectives": [
+     "Explain the main ideas in ìtumọ̀-èdè: yorùbá sí gẹ̀ẹ́sì (translation) using correct subject vocabulary.",
+     "Apply ìtumọ̀-èdè: yorùbá sí gẹ̀ẹ́sì (translation) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìtumọ̀-èdè: yorùbá sí gẹ̀ẹ́sì (translation) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìlànà ìtumọ̀",
+      "body": "Read whole text, identify context, translate meaning, check grammar/tone, preserve proverbs with explanation where needed. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ọ̀rọ̀ àṣà",
+      "body": "Culture-bound words oríkì, àṣọ òkè, ẹ̀gbọ́n need explanation or equivalent. Names/titles retain original with gloss. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Àṣìṣe tó wọ́pọ̀",
+      "body": "Literal translation, wrong tone meaning, false friends, omitting respect markers. Proofread both versions aloud. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ìtumọ̀",
+      "definition": "Translation/meaning."
+     },
+     {
+      "term": "Àṣà ọ̀rọ̀",
+      "definition": "Culture-bound expression."
+     },
+     {
+      "term": "Ìtumọ̀ tààrà",
+      "definition": "Literal translation."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Translate ìwà lẹwà with cultural sense.",
+      "steps": [
+       "Literal character is beauty.",
+       "Meaning good character beautifies person.",
+       "Add explanation in essay."
+      ],
+      "answer": "Good character is true beauty."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Translation should convey",
+     "options": [
+      {
+       "id": "a",
+       "text": "meaning and context"
+      },
+      {
+       "id": "b",
+       "text": "words only"
+      },
+      {
+       "id": "c",
+       "text": "tone only"
+      },
+      {
+       "id": "d",
+       "text": "length only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Meaning in context."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Proverbs may need explanation in translation.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Cultural meaning not literal."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Translation steps read, translate, check count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three steps."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Ìjíròrò àti ìfọ̀rọ̀wánilẹ́nuwò (debate and interview)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Debate and interview develop fluent argument, listening, polite disagreement and evidence in Yorùbá.",
+    "learning_objectives": [
+     "Explain the main ideas in ìjíròrò àti ìfọ̀rọ̀wánilẹ́nuwò (debate and interview) using correct subject vocabulary.",
+     "Apply ìjíròrò àti ìfọ̀rọ̀wánilẹ́nuwò (debate and interview) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìjíròrò àti ìfọ̀rọ̀wánilẹ́nuwò (debate and interview) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìjíròrò",
+      "body": "Proposition/opposition, points, evidence, rebuttal, conclusion. Connectors: ní èrò mi, ṣùgbọ́n, fún àpẹẹrẹ, ní ìparí. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Ìfọ̀rọ̀wánilẹ́nuwò",
+      "body": "Prepare questions, greet respectfully, listen, follow up, record accurately, thank interviewee. Open questions invite detail. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Èdè ọ̀wọ̀",
+      "body": "Disagree with ideas not persons, use proverbs appropriately, maintain eye contact and clear pronunciation. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ìjíròrò",
+      "definition": "Debate/discussion."
+     },
+     {
+      "term": "Ní èrò mi",
+      "definition": "In my opinion."
+     },
+     {
+      "term": "Fún àpẹẹrẹ",
+      "definition": "For example."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Debate point with example connector?",
+      "steps": [
+       "Ní èrò mi...",
+       "Fún àpẹẹrẹ...",
+       "Ní ìparí..."
+      ],
+      "answer": "Fún àpẹẹrẹ introduces example."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Ní èrò mi» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "for example"
+      },
+      {
+       "id": "b",
+       "text": "in conclusion"
+      },
+      {
+       "id": "c",
+       "text": "however"
+      },
+      {
+       "id": "d",
+       "text": "in my opinion"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Opinion phrase."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Debate attacks opponent personally.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Attack ideas respectfully."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Connectors opinion, example, conclusion count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three connectors."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Lẹ́tà àti ìròyìn (letter and report writing)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Formal/informal letters and reports in Yorùbá follow layout, respectful address, clear paragraphs and accurate information.",
+    "learning_objectives": [
+     "Explain the main ideas in lẹ́tà àti ìròyìn (letter and report writing) using correct subject vocabulary.",
+     "Apply lẹ́tà àti ìròyìn (letter and report writing) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on lẹ́tà àti ìròyìn (letter and report writing) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Lẹ́tà àìṣeéṣe/formal",
+      "body": "Address, date, salutation, title, body, closing, signature. Formal to principal/official uses respectful language and clear request. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Lẹ́tà sí ọ̀rẹ́",
+      "body": "Informal letter to friend/family: greetings, news, questions, warm closing. Tone relaxed but correct orthography. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ìròyìn",
+      "body": "Report who, what, where, when, why; headline, facts in order, conclusion. Newspaper ìwé ìròyìn language concise. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Lẹ́tà",
+      "definition": "Letter."
+     },
+     {
+      "term": "Ìròyìn",
+      "definition": "Report/news."
+     },
+     {
+      "term": "Àkọlé",
+      "definition": "Heading/title."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Formal letter to principal needs which opening?",
+      "steps": [
+       "Respectful salutation and title.",
+       "State purpose clearly.",
+       "Polite closing/signature."
+      ],
+      "answer": "Respectful salutation, title, clear purpose."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Informal letter is to",
+     "options": [
+      {
+       "id": "a",
+       "text": "governor"
+      },
+      {
+       "id": "b",
+       "text": "company"
+      },
+      {
+       "id": "c",
+       "text": "friend/family"
+      },
+      {
+       "id": "d",
+       "text": "principal"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Personal recipient."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Reports should state facts accurately.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Who/what/where/when."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Report questions who, what, where, when, why count?",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "Five questions."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Ònkọ̀wé Yorùbá (Yorùbá authors and literature)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá written literature by authors such as D.O. Fagunwa, Adebayo Faleti, Oladejo Okediji preserves language and explores society.",
+    "learning_objectives": [
+     "Explain the main ideas in ònkọ̀wé yorùbá (yorùbá authors and literature) using correct subject vocabulary.",
+     "Apply ònkọ̀wé yorùbá (yorùbá authors and literature) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ònkọ̀wé yorùbá (yorùbá authors and literature) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "D.O. Fagunwa",
+      "body": "Ògbójú Ọdẹ Nínú Igbó Irúnmalẹ̀ blends folklore, adventure, morality, rich Yorùbá diction and supernatural forest world. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Modern authors",
+      "body": "Faleti poetry/drama, Okediji novels, Akinwumi Isola plays/films address history, politics, family, language preservation. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Kíkà ìwé",
+      "body": "Read set texts, note characters, themes, language devices, cultural context; quote evidence in answers. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ònkọ̀wé",
+      "definition": "Author/writer."
+     },
+     {
+      "term": "Ìwé ìtàn",
+      "definition": "Novel/story book."
+     },
+     {
+      "term": "Kókó",
+      "definition": "Theme."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Fagunwa's forest novel blends which elements?",
+      "steps": [
+       "Folklore and adventure.",
+       "Morality and rich diction.",
+       "Supernatural world."
+      ],
+      "answer": "Folklore, adventure, morality."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "D.O. Fagunwa wrote in",
+     "options": [
+      {
+       "id": "a",
+       "text": "Latin"
+      },
+      {
+       "id": "b",
+       "text": "Yorùbá"
+      },
+      {
+       "id": "c",
+       "text": "French"
+      },
+      {
+       "id": "d",
+       "text": "Arabic only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Yorùbá novelist."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Set texts require evidence quotations in analysis.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Quote to support points."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Authors Fagunwa, Faleti, Okediji, Isola count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four authors."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Ìtàn Yorùbá (Yorùbá history and kingdoms)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá history includes Ilé-Ifẹ̀ origins, Ọ̀yọ́ Empire, city-states, wars, colonial period and modern states.",
+    "learning_objectives": [
+     "Explain the main ideas in ìtàn yorùbá (yorùbá history and kingdoms) using correct subject vocabulary.",
+     "Apply ìtàn yorùbá (yorùbá history and kingdoms) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìtàn yorùbá (yorùbá history and kingdoms) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ilé-Ifẹ̀ àti orírun",
+      "body": "Ilé-Ifẹ̀ spiritual/cultural centre, Odùduwà traditions, naturalistic art, kingship institutions spread to other towns. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ọ̀yọ́ àti ìlú mìíràn",
+      "body": "Old Ọ̀yọ́ Empire cavalry/trade, Ìbàdàn military republic, Èkó/Lagos port, Abẹ́òkúta, Ìjẹ̀bú kingdoms with distinct histories. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Ìgbà òde-òní",
+      "body": "Colonial rule, independence, states creation, education/media, diaspora. History sources oral, archaeology, written records need critical use. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ilé-Ifẹ̀",
+      "definition": "Ancient Yorùbá cultural/spiritual centre."
+     },
+     {
+      "term": "Ọ̀yọ́",
+      "definition": "Historic Yorùbá empire/kingdom."
+     },
+     {
+      "term": "Odùduwà",
+      "definition": "Ancestral figure in Yorùbá origin traditions."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why Ilé-Ifẹ̀ important?",
+      "steps": [
+       "Cultural/spiritual centre.",
+       "Origin traditions, art, kingship.",
+       "Heritage tourism."
+      ],
+      "answer": "Origin, art and kingship centre."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Old Ọ̀yọ́ was known for",
+     "options": [
+      {
+       "id": "a",
+       "text": "cavalry and trade"
+      },
+      {
+       "id": "b",
+       "text": "oil wells"
+      },
+      {
+       "id": "c",
+       "text": "railways originally"
+      },
+      {
+       "id": "d",
+       "text": "snow"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Cavalry/trade empire."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Oral history is a source for Yorùbá history.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "With archaeology/written records."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Towns Ifẹ̀, Ọ̀yọ́, Ìbàdàn, Èkó count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four towns."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Èdè Yorùbá ní àwùjọ òde-òní (Yorùbá in modern society)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Yorùbá thrives in media, music, film, social media and education, but needs deliberate preservation among youth.",
+    "learning_objectives": [
+     "Explain the main ideas in èdè yorùbá ní àwùjọ òde-òní (yorùbá in modern society) using correct subject vocabulary.",
+     "Apply èdè yorùbá ní àwùjọ òde-òní (yorùbá in modern society) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on èdè yorùbá ní àwùjọ òde-òní (yorùbá in modern society) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìròyìn àti eré",
+      "body": "Yorùbá radio/TV, newspapers, Nollywood Yorùbá films, music and comedy reach millions, creating jobs and visibility. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Ìmọ̀ ẹ̀rọ",
+      "body": "Social media, apps, keyboards with tone marks/underdots, online dictionaries, podcasts help learning; correct orthography online matters. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Ìdàgbàsókè èdè",
+      "body": "Parents speak to children, schools teach, authors publish, government supports indigenous language education and terminology development. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ìwé ìròyìn",
+      "definition": "Newspaper."
+     },
+     {
+      "term": "Ìmọ̀ ẹ̀rọ",
+      "definition": "Technology."
+     },
+     {
+      "term": "Ìdàgbàsókè",
+      "definition": "Development/growth."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Youth speak English only at home. Preservation advice?",
+      "steps": [
+       "Parents use Yorùbá daily.",
+       "Stories, songs, proverbs, media.",
+       "School/community classes."
+      ],
+      "answer": "Daily home use and cultural exposure."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which medium helps preserve Yorùbá among youth?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Silence at home"
+      },
+      {
+       "id": "b",
+       "text": "Banning books"
+      },
+      {
+       "id": "c",
+       "text": "English only"
+      },
+      {
+       "id": "d",
+       "text": "Yorùbá films and music"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Films/music spread language and culture."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tone-mark keyboards help correct digital Yorùbá.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Orthography easier online."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Media radio, TV, newspaper, film count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four media."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Ìṣàyẹ̀wò lítírésọ̀ (literary analysis)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Analysing prose, poetry and drama requires theme, character, setting, language, structure and personal response with evidence.",
+    "learning_objectives": [
+     "Explain the main ideas in ìṣàyẹ̀wò lítírésọ̀ (literary analysis) using correct subject vocabulary.",
+     "Apply ìṣàyẹ̀wò lítírésọ̀ (literary analysis) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìṣàyẹ̀wò lítírésọ̀ (literary analysis) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìtàn àti ẹ̀dá",
+      "body": "Plot sequence, character traits/motivation, setting place/time, conflict and resolution in prose/drama. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Èdè àti àwòrán",
+      "body": "Metaphor àfihàn, simile ìfiwéra, personification, repetition, proverbs, imagery create effect; explain, don't just identify. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ìdáhùn ìdánwò",
+      "body": "Answer question directly, paragraphs with point-evidence-explanation, conclusion. Manage time, quote accurately. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Àfihàn",
+      "definition": "Metaphor."
+     },
+     {
+      "term": "Ìfiwéra",
+      "definition": "Simile/comparison."
+     },
+     {
+      "term": "Ẹ̀dá ìtàn",
+      "definition": "Character in story/drama."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Identify device: Ìwà rẹ̀ dàbí òdòdó.",
+      "steps": [
+       "Dàbí = like, simile.",
+       "Compares character to flower.",
+       "Effect beauty/fragility."
+      ],
+      "answer": "Simile (ìfiwéra)."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Metaphor in Yorùbá analysis is",
+     "options": [
+      {
+       "id": "a",
+       "text": "òwe"
+      },
+      {
+       "id": "b",
+       "text": "àlọ́"
+      },
+      {
+       "id": "c",
+       "text": "àfihàn"
+      },
+      {
+       "id": "d",
+       "text": "ìfiwéra"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Àfihàn metaphor."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Literary answers need evidence quotations.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Support points with text."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Analysis elements theme, character, setting, language count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four elements."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Ìmúrasílẹ̀ fún ìdánwò Yorùbá (examination preparation)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "WAEC Yorùbá success needs orthography, comprehension, essay, literature, oral fluency and timed practice.",
+    "learning_objectives": [
+     "Explain the main ideas in ìmúrasílẹ̀ fún ìdánwò yorùbá (examination preparation) using correct subject vocabulary.",
+     "Apply ìmúrasílẹ̀ fún ìdánwò yorùbá (examination preparation) to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on ìmúrasílẹ̀ fún ìdánwò yorùbá (examination preparation) with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ìmọ̀ èdè",
+      "body": "Revise tones, alphabet, parts of speech, aspect markers, proverbs, vocabulary themes, translation strategies. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Lítírésọ̀ àti àròkọ",
+      "body": "Know set texts characters/themes, plan essays/letters, practise comprehension answers in own words. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Ìdánwò àfarawé",
+      "body": "Timed past questions, mark scheme awareness, proofread tone marks, oral practice with teacher/peers, rest before exam. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ìdánwò",
+      "definition": "Examination/test."
+     },
+     {
+      "term": "Àfarawé",
+      "definition": "Mock/practice examination."
+     },
+     {
+      "term": "Ìmúrasílẹ̀",
+      "definition": "Preparation."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Final week revision plan?",
+      "steps": [
+       "Timed past papers.",
+       "Review errors, proverbs, set texts.",
+       "Oral practice and rest."
+      ],
+      "answer": "Practice, review, oral, rest."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "WAEC Yorùbá writing rewards mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "no punctuation"
+      },
+      {
+       "id": "b",
+       "text": "correct tone marks and orthography"
+      },
+      {
+       "id": "c",
+       "text": "long words only"
+      },
+      {
+       "id": "d",
+       "text": "English mixing"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Correct tone marks/orthography rewarded."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Cramming night before is best preparation.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Spaced practice better."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Revision areas language, literature, essay, oral count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four areas."
+    }
+   ]
+  }
+ ]
+}

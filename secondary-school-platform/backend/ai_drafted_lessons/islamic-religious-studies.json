@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Islamic Religious Studies",
+  "subject_slug": "islamic-religious-studies",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "The Qur'an: revelation, compilation and authority",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Muslims believe the Qur'an is the final revelation from Allah to Prophet Muhammad, preserved as guidance for worship, morality and society.",
+        "learning_objectives": [
+          "Explain revelation.",
+          "Describe compilation and preservation.",
+          "Apply ideas from the qur'an: revelation, compilation and authority to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Revelation",
+            "body": "Muslims believe Angel Jibril brought revelation to Muhammad in Cave Hira beginning in 610 CE, continuing over about twenty-three years in Makkah and Madinah. The first revealed word is associated with reading and knowledge. Revelation addressed worship, justice, family, charity and relations with other communities, forming a complete guidance for believers."
+          },
+          {
+            "heading": "Compilation and preservation",
+            "body": "Companions memorised verses and wrote them on available materials. After the Prophet's death, Abu Bakr commissioned compilation, and Uthman standardised copies sent to provinces to prevent dispute. Memorisation by huffaz in Nigeria and worldwide, alongside printed copies, preserves recitation. Students should handle the mushaf respectfully and learn correct pronunciation."
+          },
+          {
+            "heading": "Authority and guidance",
+            "body": "The Qur'an is the primary source of Islam, interpreted with the Prophet's Sunnah. It teaches Tawhid, prayer, charity, honesty, mercy and justice, and calls readers to reflect on nature and history. Translations help understanding, but Arabic recitation remains central in prayer. Interpretation requires knowledge, context and qualified scholarship."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Qur'an",
+            "definition": "Final revelation from Allah to Prophet Muhammad."
+          },
+          {
+            "term": "Wahy",
+            "definition": "Revelation from Allah."
+          },
+          {
+            "term": "Mushaf",
+            "definition": "Written copy of the Qur'an."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student wants the primary source for a ruling. Which source comes first?",
+            "steps": [
+              "Qur'an is primary",
+              "Sunnah explains it",
+              "State order"
+            ],
+            "answer": "The Qur'an first, explained by the Sunnah."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Revelation began in Cave",
+          "options": [
+            {
+              "id": "a",
+              "text": "Thawr"
+            },
+            {
+              "id": "b",
+              "text": "Uhud"
+            },
+            {
+              "id": "c",
+              "text": "Badr"
+            },
+            {
+              "id": "d",
+              "text": "Hira"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Cave Hira near Makkah."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Uthman standardised copies of the Qur'an.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "He sent standard copies to provinces."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Revelation lasted about 23 years. If a class studies 1 year of it each week, how many weeks are needed?",
+          "answer_key": {
+            "value": 23
+          },
+          "explanation": "One week per year gives 23 weeks."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Hadith and Sunnah of the Prophet",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The Sunnah shows how Prophet Muhammad lived the Qur'an, and Hadith reports preserve his sayings, actions and approvals for Muslim guidance.",
+        "learning_objectives": [
+          "Explain meaning of hadith and sunnah.",
+          "Describe collection and authenticity.",
+          "Apply ideas from hadith and sunnah of the prophet to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning of Hadith and Sunnah",
+            "body": "Hadith is a report of the Prophet's saying, action or approval, with a chain of narrators called isnad and text called matn. Sunnah is his exemplary way of life. Together they explain Qur'anic commands: the Qur'an orders prayer, and the Prophet's practice shows its movements, times and congregational etiquette."
+          },
+          {
+            "heading": "Collection and authenticity",
+            "body": "Scholars travelled to verify narrators' memory and character, classifying reports as sahih, hasan or da'if. Famous collections include Sahih al-Bukhari and Sahih Muslim. Careful authentication protects Islam from fabricated sayings. Nigerian students should check sources before sharing religious messages on social media, especially claims promising rewards or threatening punishment."
+          },
+          {
+            "heading": "Role in Muslim life",
+            "body": "Sunnah guides worship, family conduct, trade honesty, neighbourliness, mercy to animals and leadership. The Prophet's character, described as excellent example, teaches patience under insult and fairness to opponents. Following Sunnah is not imitation of culture alone; it is obedience to Allah through the Messenger's teaching and example."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Hadith",
+            "definition": "Report of Prophet's saying, action or approval."
+          },
+          {
+            "term": "Sunnah",
+            "definition": "Prophet Muhammad's exemplary way of life."
+          },
+          {
+            "term": "Isnad",
+            "definition": "Chain of narrators of a hadith."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A viral message attributes a saying to the Prophet without source. What should a student do?",
+            "steps": [
+              "Check chain and collection",
+              "Ask qualified teacher",
+              "Avoid sharing unverified report"
+            ],
+            "answer": "Verify its source and authenticity before sharing."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The chain of narrators in hadith is called",
+          "options": [
+            {
+              "id": "a",
+              "text": "qiyas"
+            },
+            {
+              "id": "b",
+              "text": "matn"
+            },
+            {
+              "id": "c",
+              "text": "isnad"
+            },
+            {
+              "id": "d",
+              "text": "ijma"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Isnad is the chain."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Sahih means authentic in hadith classification.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Sahih reports are sound."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student memorises 2 hadith each week for 12 weeks. How many hadith are memorised?",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "2 x 12 = 24 hadith."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Tawhid and the pillars of Islam",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Islam rests on Tawhid, the absolute oneness of Allah, expressed through five pillars that shape a Muslim's worship and character.",
+        "learning_objectives": [
+          "Explain tawhid.",
+          "Describe the five pillars.",
+          "Apply ideas from tawhid and the pillars of islam to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Tawhid",
+            "body": "Tawhid means Allah is one, without partner, creator and sustainer of all. Muslims reject associating partners with Allah, called shirk. Belief in Allah's names and attributes produces gratitude, humility and accountability. In Nigeria's diverse society, Tawhid also teaches that no tribe, wealth or ruler deserves worship or absolute obedience against Allah."
+          },
+          {
+            "heading": "The five pillars",
+            "body": "The pillars are Shahadah, declaration of faith; Salah, five daily prayers; Zakat, obligatory charity; Sawm, fasting Ramadan; and Hajj, pilgrimage to Makkah for those able. They connect belief to action: prayer disciplines time, zakat purifies wealth, fasting trains self-control and Hajj unites Muslims across race and nationality."
+          },
+          {
+            "heading": "Faith and practice",
+            "body": "Islam also includes belief in angels, revealed books, prophets, Day of Judgement and divine decree. Practice without sincerity becomes show, while claimed faith without action is incomplete. Students should build habits gradually: prayer on time, truthful speech, kindness to parents and charity from allowance, seeking knowledge with humility."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Tawhid",
+            "definition": "Absolute oneness of Allah."
+          },
+          {
+            "term": "Shirk",
+            "definition": "Associating partners with Allah."
+          },
+          {
+            "term": "Shahadah",
+            "definition": "Declaration of faith in Allah and His Messenger."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A Muslim gives zakat and prays daily. Which pillars are practised?",
+            "steps": [
+              "Prayer is Salah",
+              "Charity is Zakat",
+              "Name both"
+            ],
+            "answer": "Salah and Zakat."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The first pillar of Islam is",
+          "options": [
+            {
+              "id": "a",
+              "text": "Hajj"
+            },
+            {
+              "id": "b",
+              "text": "Shahadah"
+            },
+            {
+              "id": "c",
+              "text": "Zakat"
+            },
+            {
+              "id": "d",
+              "text": "Sawm"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Shahadah is first."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Tawhid means Allah is one without partner.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It is absolute oneness."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "There are 5 pillars. A class studies 1 pillar each day. How many days are needed?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "Five pillars take 5 days."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Salah: prayer, purity and congregation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Salah five times daily connects Muslims to Allah, structures the day and gathers communities in mosques from villages to cities.",
+        "learning_objectives": [
+          "Explain importance and times.",
+          "Describe purity and preparation.",
+          "Apply ideas from salah: prayer, purity and congregation to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Importance and times",
+            "body": "Salah is obligatory for adult Muslims at Fajr, Dhuhr, Asr, Maghrib and Isha. Prayer reminds believers of Allah amid school, farming and trade, prevents indecency and evil, and builds discipline. Missing prayer carelessly is serious; travellers and the sick have concessions showing Islam's mercy and practicality."
+          },
+          {
+            "heading": "Purity and preparation",
+            "body": "Wudu, ablution, washes hands, mouth, nose, face, arms, head and feet before prayer. Ghusl is full washing after major impurity, and tayammum uses clean earth when water is unavailable or harmful. Clean clothes and place, facing qiblah toward Makkah, and intention prepare body and heart for standing before Allah."
+          },
+          {
+            "heading": "Congregation and Friday prayer",
+            "body": "Praying in congregation earns greater reward and strengthens unity; the imam leads and rows stand shoulder to shoulder, rich and poor equal. Friday Jumu'ah includes sermon reminding community of duties. Mosque etiquette includes greeting, silence during khutbah, cleanliness and consideration for neighbours, including traffic and noise management."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Salah",
+            "definition": "Obligatory ritual prayer."
+          },
+          {
+            "term": "Wudu",
+            "definition": "Ablution before prayer."
+          },
+          {
+            "term": "Qiblah",
+            "definition": "Direction of Makkah faced in prayer."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Water is unavailable on a journey and prayer time comes. What purification is used?",
+            "steps": [
+              "Water unavailable",
+              "Clean earth permitted",
+              "Name it"
+            ],
+            "answer": "Tayammum."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Muslims pray obligatory prayers how many times daily?",
+          "options": [
+            {
+              "id": "a",
+              "text": "5"
+            },
+            {
+              "id": "b",
+              "text": "7"
+            },
+            {
+              "id": "c",
+              "text": "2"
+            },
+            {
+              "id": "d",
+              "text": "3"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Five daily prayers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Congregational prayer strengthens unity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Rows unite rich and poor."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Five prayers daily for 7 days make how many prayers?",
+          "answer_key": {
+            "value": 35
+          },
+          "explanation": "5 x 7 = 35 prayers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Zakat, charity and care for the poor",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Zakat purifies wealth by giving the poor a rightful share, while voluntary charity softens hearts and strengthens Nigerian communities.",
+        "learning_objectives": [
+          "Explain meaning and obligation.",
+          "Describe recipients and wisdom.",
+          "Apply ideas from zakat, charity and care for the poor to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and obligation",
+            "body": "Zakat is obligatory charity on qualifying wealth held for a lunar year above nisab threshold, commonly two and a half percent of money and trade goods. It is worship, not favour: the poor have a right in the wealth of the rich. Accurate calculation and trustworthy distribution protect dignity."
+          },
+          {
+            "heading": "Recipients and wisdom",
+            "body": "Qur'an lists recipients including the poor, needy, zakat administrators, those whose hearts are reconciled, freeing captives, debtors, in Allah's cause and stranded travellers. Zakat reduces envy, circulates wealth, funds welfare and teaches gratitude. In Nigeria, transparent zakat boards and community lists help reach widows, orphans and displaced persons."
+          },
+          {
+            "heading": "Sadaqah and social responsibility",
+            "body": "Sadaqah is voluntary charity: money, food, helping a neighbour, removing harm from road, even a smile. Waqf endowments fund mosques, schools and water projects across generations. Students can give small amounts regularly, volunteer tutoring and avoid wasteful display, learning that generosity is character, not only wealth."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Zakat",
+            "definition": "Obligatory charity on qualifying wealth."
+          },
+          {
+            "term": "Nisab",
+            "definition": "Minimum wealth threshold for zakat."
+          },
+          {
+            "term": "Sadaqah",
+            "definition": "Voluntary charity."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A trader's qualifying wealth is 400000 naira. At 2.5 percent, what zakat is due?",
+            "steps": [
+              "2.5 percent is one fortieth",
+              "Divide 400000 by 40",
+              "State amount"
+            ],
+            "answer": "10000 naira."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Zakat is best described as",
+          "options": [
+            {
+              "id": "a",
+              "text": "obligatory charity"
+            },
+            {
+              "id": "b",
+              "text": "a tax for roads only"
+            },
+            {
+              "id": "c",
+              "text": "pilgrimage"
+            },
+            {
+              "id": "d",
+              "text": "voluntary gift only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "It is obligatory on qualifying wealth."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Sadaqah can include removing harm from a road.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Charity includes beneficial actions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Zakat at 2.5 percent on 200000 naira is how many naira?",
+          "answer_key": {
+            "value": 5000
+          },
+          "explanation": "200000 x 0.025 = 5000 naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Sawm: fasting in Ramadan",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Fasting Ramadan trains self-control, gratitude and empathy for the hungry, while nights of prayer and charity renew Muslim communities.",
+        "learning_objectives": [
+          "Explain meaning and obligation.",
+          "Describe spiritual and social benefits.",
+          "Apply ideas from sawm: fasting in ramadan to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and obligation",
+            "body": "Sawm is fasting from dawn to sunset during Ramadan, abstaining from food, drink and marital relations, and avoiding sinful speech and conduct. Healthy adult Muslims fast; the sick, travellers, pregnant or breastfeeding women and others with valid excuses make up days or feed poor people according to rules."
+          },
+          {
+            "heading": "Spiritual and social benefits",
+            "body": "Fasting teaches taqwa, God-consciousness, patience and empathy for those who hunger daily. Families share iftar, mosques host taraweeh prayers, and charity increases. In Nigerian heat, students should plan sleep, hydration at night and study, while schools respect fasting pupils and avoid forcing participation in strenuous activities without care."
+          },
+          {
+            "heading": "Laylatul Qadr and Eid",
+            "body": "The last ten nights include Laylatul Qadr, better than a thousand months, when Muslims increase prayer, Qur'an reading and charity. Ramadan ends with Eid al-Fitr, congregational prayer, Zakat al-Fitr for the poor and visiting relatives. Celebration should include gratitude and inclusion, not waste, debt or neglect of neighbours."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Sawm",
+            "definition": "Fasting, especially in Ramadan."
+          },
+          {
+            "term": "Taqwa",
+            "definition": "God-consciousness and piety."
+          },
+          {
+            "term": "Iftar",
+            "definition": "Meal breaking the fast at sunset."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A sick student cannot fast safely. What does Islam permit?",
+            "steps": [
+              "Illness is valid excuse",
+              "Make up or feed poor by rules",
+              "State concession"
+            ],
+            "answer": "Postpone fasting and make up days, or feed the poor where applicable."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Fasting in Ramadan lasts from",
+          "options": [
+            {
+              "id": "a",
+              "text": "midnight to noon"
+            },
+            {
+              "id": "b",
+              "text": "sunrise to midnight"
+            },
+            {
+              "id": "c",
+              "text": "noon to dawn"
+            },
+            {
+              "id": "d",
+              "text": "dawn to sunset"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Dawn to sunset."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Laylatul Qadr is in the last ten nights of Ramadan.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It is sought in odd nights."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Ramadan has 30 days in a year. A student reads 1 juz daily. How many juz are read?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "1 x 30 = 30 juz."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Life of Prophet Muhammad in Makkah",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Prophet Muhammad's Makkan years show honesty, patience under persecution and a call to worship Allah alone and care for the vulnerable.",
+        "learning_objectives": [
+          "Explain early life and character.",
+          "Describe call and opposition.",
+          "Apply ideas from life of prophet muhammad in makkah to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Early life and character",
+            "body": "Muhammad was born in Makkah around 570 CE, orphaned early and raised by grandfather and uncle Abu Talib. He worked as shepherd and trader, known as al-Amin, the trustworthy. He married Khadijah, who supported him. His honesty before prophethood made his message credible, teaching students that character precedes influence."
+          },
+          {
+            "heading": "Call and opposition",
+            "body": "At forty he received revelation and called people to Tawhid, prayer, charity and abandoning idols and injustice. Quraysh leaders opposed him, fearing loss of status and idol economy. Early Muslims, including Bilal and Sumayyah, suffered persecution. The Prophet responded with patience, migration of some followers to Abyssinia and steadfast preaching."
+          },
+          {
+            "heading": "Lessons from Makkah",
+            "body": "Makkan lessons include sincerity, courage, care for orphans and poor, rejection of tribal pride and trust in Allah during boycott and grief, including deaths of Khadijah and Abu Talib. Students facing mockery for faith or honesty learn patience without revenge, seeking lawful protection and supportive community."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Al-Amin",
+            "definition": "The trustworthy, title of Muhammad before prophethood."
+          },
+          {
+            "term": "Persecution",
+            "definition": "Oppression for beliefs or identity."
+          },
+          {
+            "term": "Abyssinia",
+            "definition": "Kingdom where early Muslims sought refuge."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student is mocked for refusing to cheat. Which Makkan lesson applies?",
+            "steps": [
+              "Mockery for obedience",
+              "Patience without revenge",
+              "Name lesson"
+            ],
+            "answer": "Patience and steadfastness under opposition."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Prophet Muhammad was known as al-Amin, meaning",
+          "options": [
+            {
+              "id": "a",
+              "text": "the poet"
+            },
+            {
+              "id": "b",
+              "text": "the king"
+            },
+            {
+              "id": "c",
+              "text": "the trustworthy"
+            },
+            {
+              "id": "d",
+              "text": "the wealthy"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "The trustworthy."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Khadijah supported the Prophet after first revelation.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "She believed and comforted him."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Muhammad received revelation at age 40 and died at 63. How many years of prophethood is that?",
+          "answer_key": {
+            "value": 23
+          },
+          "explanation": "63 - 40 = 23 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Hijrah and the Madinan community",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The Hijrah to Madinah founded a community where worship, brotherhood, treaties and justice bound diverse groups into one society.",
+        "learning_objectives": [
+          "Explain the hijrah.",
+          "Describe charter of madinah.",
+          "Apply ideas from hijrah and the madinan community to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "The Hijrah",
+            "body": "In 622 CE Muhammad and Abu Bakr migrated to Madinah after plots against his life, marking year one of Islamic calendar. Madinan Muslims, Ansar, welcomed Muhajirun emigrants, sharing homes and wealth. Brotherhood across tribe and origin remains a model for Nigerian unity beyond ethnic suspicion and competition."
+          },
+          {
+            "heading": "Charter of Madinah",
+            "body": "The Prophet established a charter recognising Muslims and Jewish tribes as a community with rights, duties and mutual defence, while each retained religion. It provided arbitration and protection from injustice. The charter shows covenant, pluralism and rule of law in early Islam, though later conflicts arose from breaches and war conditions."
+          },
+          {
+            "heading": "Building society",
+            "body": "In Madinah, mosque, market rules, zakat, fasting, family law and defence were organised. The Prophet consulted companions, forgave enemies at conquest of Makkah and emphasised mercy. Battles such as Badr, Uhud and the Trench were defensive contexts in Muslim understanding. Students learn leadership combining worship, planning, consultation and compassion."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Hijrah",
+            "definition": "Migration of Prophet and Muslims to Madinah."
+          },
+          {
+            "term": "Ansar",
+            "definition": "Madinah helpers who welcomed emigrants."
+          },
+          {
+            "term": "Muhajirun",
+            "definition": "Emigrants from Makkah to Madinah."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "New students from another state are welcomed and helped settle. Which Madinan value is shown?",
+            "steps": [
+              "Welcome of newcomers",
+              "Sharing support",
+              "Name value"
+            ],
+            "answer": "Brotherhood of Ansar toward Muhajirun."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Hijrah occurred in",
+          "options": [
+            {
+              "id": "a",
+              "text": "610 CE"
+            },
+            {
+              "id": "b",
+              "text": "622 CE"
+            },
+            {
+              "id": "c",
+              "text": "632 CE"
+            },
+            {
+              "id": "d",
+              "text": "570 CE"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "622 CE."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The Madinan charter recognised rights of different religious groups.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It bound tribes in mutual duties."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Islamic calendar begins in 622 CE. How many years later is 2022?",
+          "answer_key": {
+            "value": 1400
+          },
+          "explanation": "2022 - 622 = 1400 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "The rightly guided caliphs",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "After the Prophet's death, Abu Bakr, Umar, Uthman and Ali led the community through expansion, administration and painful internal conflict.",
+        "learning_objectives": [
+          "Explain abu bakr and umar.",
+          "Describe uthman and ali.",
+          "Apply ideas from the rightly guided caliphs to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Abu Bakr and Umar",
+            "body": "Abu Bakr, first caliph, preserved unity, compiled Qur'an and sent expeditions. Umar ibn al-Khattab organised administration, courts, stipends, calendar and provinces, and conquered large territories while emphasising justice and accountability of governors. Their simplicity and consultation offer models against corruption and extravagance in public office."
+          },
+          {
+            "heading": "Uthman and Ali",
+            "body": "Uthman standardised Qur'an copies and expanded naval power, but grievances over appointments and wealth led to rebellion and his assassination. Ali faced civil conflicts at Jamal and Siffin, arbitration and Khawarij extremism, and was assassinated. These tragedies warn against rumour, injustice and violence in settling political disputes."
+          },
+          {
+            "heading": "Lessons in leadership",
+            "body": "Rightly guided caliphs combined piety, consultation, justice and accountability, though they were human and faced crises. Muslims respect companions while studying history honestly. Nigerian leaders should learn transparent treasury management, listening to complaints and protecting life. Students should avoid sectarian abuse when discussing early disagreements."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Caliph",
+            "definition": "Successor leader of Muslim community after Prophet."
+          },
+          {
+            "term": "Shura",
+            "definition": "Consultation in decision-making."
+          },
+          {
+            "term": "Fitnah",
+            "definition": "Trial, discord or civil strife."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A governor accounts publicly for funds and listens to complaints. Which caliphal lesson is followed?",
+            "steps": [
+              "Accountability of rulers",
+              "Consultation and justice",
+              "Name lesson"
+            ],
+            "answer": "Umar's accountability and consultation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The first caliph was",
+          "options": [
+            {
+              "id": "a",
+              "text": "Umar"
+            },
+            {
+              "id": "b",
+              "text": "Abu Bakr"
+            },
+            {
+              "id": "c",
+              "text": "Ali"
+            },
+            {
+              "id": "d",
+              "text": "Uthman"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Abu Bakr was first."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Uthman standardised Qur'an copies.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "He sent standard copies to provinces."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "There were 4 rightly guided caliphs. A class studies 3 lessons on each. How many lessons?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "4 x 3 = 12 lessons."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Umayyad and Abbasid contributions to civilisation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Muslim empires after the caliphs built cities, translated knowledge and advanced science, medicine, mathematics and administration.",
+        "learning_objectives": [
+          "Explain umayyad expansion.",
+          "Describe abbasid golden age.",
+          "Apply ideas from umayyad and abbasid contributions to civilisation to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Umayyad expansion",
+            "body": "The Umayyads ruled from Damascus, expanded across North Africa into Spain and eastward, organised coinage, postal systems and Arabic administration. The Dome of the Rock and Great Mosque of Cordoba show architectural achievement. Political succession became dynastic, raising questions of justice and consultation that students should examine critically."
+          },
+          {
+            "heading": "Abbasid golden age",
+            "body": "Abbasids founded Baghdad, patronised translation from Greek, Persian and Indian works, and supported scholars in algebra, astronomy, optics, medicine and geography. Al-Khwarizmi's work underlies algebra and algorithms; hospitals and libraries served public. Knowledge was preserved and extended, later influencing Europe through Spain and Sicily."
+          },
+          {
+            "heading": "Lessons for Nigeria",
+            "body": "Civilisation grew through patronage of learning, libraries, translation, trade and tolerance of scholars. Nigerian universities and Islamic schools can revive research culture, fund libraries, teach sciences with ethics and preserve manuscripts in Timbuktu, Kano and Sokoto traditions. Pride in heritage should inspire present excellence, not mere nostalgia."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Dynasty",
+            "definition": "Rule by members of same family."
+          },
+          {
+            "term": "Algebra",
+            "definition": "Branch of mathematics developed notably by al-Khwarizmi."
+          },
+          {
+            "term": "Manuscript",
+            "definition": "Handwritten document or book."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A state funds libraries and translation of science books. Which Abbasid lesson is applied?",
+            "steps": [
+              "Patronage of learning",
+              "Translation spreads knowledge",
+              "Name lesson"
+            ],
+            "answer": "Investment in scholarship and libraries."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Baghdad was capital of the",
+          "options": [
+            {
+              "id": "a",
+              "text": "Abbasids"
+            },
+            {
+              "id": "b",
+              "text": "Fatimids only"
+            },
+            {
+              "id": "c",
+              "text": "Ottomans"
+            },
+            {
+              "id": "d",
+              "text": "Umayyads"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Abbasid capital."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Al-Khwarizmi contributed to algebra.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "His work gave algebra its name."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A library adds 250 books each year for 8 years. How many books are added?",
+          "answer_key": {
+            "value": 2000
+          },
+          "explanation": "250 x 8 = 2000 books."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Islam in West Africa and Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Islam reached West Africa through trade, scholarship and migration, shaping cities, law, education and culture across northern and southern Nigeria.",
+        "learning_objectives": [
+          "Explain spread through trade and scholarship.",
+          "Describe islam in nigerian regions.",
+          "Apply ideas from islam in west africa and nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Spread through trade and scholarship",
+            "body": "Muslim traders crossed Sahara linking North Africa with Ghana, Mali, Songhai, Hausa states and Kanem-Bornu. Rulers and scholars adopted Islam, building mosques, schools and courts. Timbuktu became centre of learning. Islam spread often peacefully through commerce and teaching, though political expansion also occurred in some periods."
+          },
+          {
+            "heading": "Islam in Nigerian regions",
+            "body": "In Hausaland and Borno, Islam influenced law, dress, architecture and scholarship. Yoruba Muslims developed through trade and migration, with mosques in Lagos, Ibadan and Ilorin, while Igbo Muslim communities exist especially in places like Afikpo and Nsukka. Nigerian Islam is diverse, including Qadiriyya, Tijaniyya and reform movements."
+          },
+          {
+            "heading": "Contributions and challenges",
+            "body": "Muslims contributed to education, trade, calligraphy, architecture and moral reform. Challenges include poverty, extremist misinterpretation, political manipulation of religion and conflict with neighbours. Sound scholarship, interfaith respect and economic empowerment help Nigerian Muslims serve society and refute violence done in Islam's name."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Trans-Saharan trade",
+            "definition": "Trade across Sahara linking North and West Africa."
+          },
+          {
+            "term": "Scholarship",
+            "definition": "Learning and teaching in religious and other sciences."
+          },
+          {
+            "term": "Sufi order",
+            "definition": "Spiritual brotherhood such as Qadiriyya or Tijaniyya."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Traders bring books and teachers to a Hausa city, and a mosque school opens. How is Islam spreading?",
+            "steps": [
+              "Trade contact",
+              "Scholarship and teaching",
+              "Name means"
+            ],
+            "answer": "Through commerce and education."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Timbuktu was famous for",
+          "options": [
+            {
+              "id": "a",
+              "text": "oil refining"
+            },
+            {
+              "id": "b",
+              "text": "shipbuilding"
+            },
+            {
+              "id": "c",
+              "text": "printing presses"
+            },
+            {
+              "id": "d",
+              "text": "Islamic scholarship"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Scholarship and manuscripts."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Islam in Nigeria is present in north and south.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Communities exist across regions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A manuscript library preserves 1200 manuscripts and adds 300. How many are there?",
+          "answer_key": {
+            "value": 1500
+          },
+          "explanation": "1200 + 300 = 1500 manuscripts."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Shariah: sources, objectives and application",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Shariah is Allah's guidance for worship and conduct, derived from Qur'an and Sunnah and aimed at protecting religion, life, intellect, family and wealth.",
+        "learning_objectives": [
+          "Explain sources of shariah.",
+          "Describe objectives of shariah.",
+          "Apply ideas from shariah: sources, objectives and application to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Sources of Shariah",
+            "body": "Primary sources are Qur'an and Sunnah. Scholars also use ijma, consensus, and qiyas, analogical reasoning, with other methods differing by school. Fiqh is human understanding of Shariah, so qualified scholars may differ on details. Students should distinguish divine guidance from fallible interpretations and respect legitimate scholarly differences."
+          },
+          {
+            "heading": "Objectives of Shariah",
+            "body": "Maqasid al-Shariah are objectives protecting religion, life, intellect, lineage or family, and property, with justice and mercy. Laws against murder, theft, intoxicants and fraud serve these protections. A ruling that destroys life or justice through misapplication must be re-examined by qualified scholars in light of objectives and evidence."
+          },
+          {
+            "heading": "Shariah in Nigeria",
+            "body": "Northern states apply Shariah in personal and some criminal matters within Nigerian constitution, while Muslims elsewhere use Islamic personal law and arbitration. Application must respect constitutional rights, due process and non-Muslims' freedom. Public debate should be informed and peaceful, avoiding stereotypes that reduce Shariah to punishments alone."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Shariah",
+            "definition": "Allah's guidance for Muslim worship and conduct."
+          },
+          {
+            "term": "Fiqh",
+            "definition": "Human jurisprudence understanding Shariah."
+          },
+          {
+            "term": "Maqasid",
+            "definition": "Objectives of Shariah protecting essential interests."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A law against fraud protects property and trust. Which objective is served?",
+            "steps": [
+              "Fraud harms wealth",
+              "Protection of property",
+              "Name objective"
+            ],
+            "answer": "Protection of property, and justice in trade."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Primary sources of Shariah are Qur'an and",
+          "options": [
+            {
+              "id": "a",
+              "text": "dreams"
+            },
+            {
+              "id": "b",
+              "text": "politics"
+            },
+            {
+              "id": "c",
+              "text": "Sunnah"
+            },
+            {
+              "id": "d",
+              "text": "custom only"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Qur'an and Sunnah."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fiqh is human understanding of Shariah.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Scholars interpret sources."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Maqasid commonly list 5 protections. A class adds justice as discussion point. How many points are discussed?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "5 + 1 = 6 points."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Family, marriage and inheritance in Islam",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Islam treats marriage as a solemn contract and mercy, family as trust, and inheritance shares as fixed rights protecting women and dependants.",
+        "learning_objectives": [
+          "Explain marriage contract and rights.",
+          "Describe children and parents.",
+          "Apply ideas from family, marriage and inheritance in islam to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Marriage contract and rights",
+            "body": "Marriage requires offer, acceptance, witnesses and mahr given to bride, with consent of parties according to schools. Spouses owe kindness, fidelity, maintenance and privacy. The Qur'an describes mates as garments and marriage signs of tranquillity, love and mercy. Forced marriage, abuse and neglect contradict Islamic ethics and Nigerian law."
+          },
+          {
+            "heading": "Children and parents",
+            "body": "Parents must nurture, educate and treat children fairly, including daughters. Children owe respect, care in old age and prayer for parents. Orphans' property must be protected, and adoption in Nigerian legal sense differs from kafalah sponsorship in Islam, which cares for child while preserving lineage. Family disputes should seek mediation and justice."
+          },
+          {
+            "heading": "Inheritance",
+            "body": "Qur'an specifies shares for spouse, children, parents and others, ending pre-Islamic exclusion of women and children. Debts and bequests within limits are settled before distribution. Written wills, honest executors and court guidance prevent family conflict. Denying daughters or widows their shares for custom is injustice Muslims must correct."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Mahr",
+            "definition": "Gift from groom to bride in marriage contract."
+          },
+          {
+            "term": "Kafalah",
+            "definition": "Sponsorship and care of a child preserving lineage."
+          },
+          {
+            "term": "Inheritance",
+            "definition": "Distribution of deceased person's estate to heirs."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A widow is denied her Qur'anic share by relatives. What should happen?",
+            "steps": [
+              "Share is fixed right",
+              "Custom cannot cancel it",
+              "State action"
+            ],
+            "answer": "Restore her share through mediation or court."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Mahr is given to the",
+          "options": [
+            {
+              "id": "a",
+              "text": "imam"
+            },
+            {
+              "id": "b",
+              "text": "witnesses"
+            },
+            {
+              "id": "c",
+              "text": "bride"
+            },
+            {
+              "id": "d",
+              "text": "groom's father"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Mahr belongs to bride."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Islamic inheritance gives shares to women.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Qur'an specifies female shares."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An estate of 800000 naira gives one eighth to a widow. How much is that?",
+          "answer_key": {
+            "value": 100000
+          },
+          "explanation": "800000 divided by 8 = 100000 naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Islamic economics: trade, riba and social justice",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Islamic economics encourages honest trade, risk-sharing and charity while prohibiting riba, gambling and exploitation that harm society.",
+        "learning_objectives": [
+          "Explain trade and lawful earning.",
+          "Describe riba and finance.",
+          "Apply ideas from islamic economics: trade, riba and social justice to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Trade and lawful earning",
+            "body": "Islam permits trade and profit through real goods, services and risk, requiring honesty in weights, quality and contracts. The Prophet praised trustworthy merchants. Hoarding necessities, fraud, bribery and selling harmful goods are condemned. Nigerian Muslim traders should keep records, pay workers fairly and honour agreements even when prices change."
+          },
+          {
+            "heading": "Riba and finance",
+            "body": "Riba, usury or interest, is prohibited because it exploits need and separates profit from risk. Islamic finance uses profit-sharing, cost-plus sale, leasing and partnership contracts, supervised for Shariah compliance. Students should understand basic differences and avoid exploitative loans, while seeking qualified advice for modern banking and investment questions."
+          },
+          {
+            "heading": "Zakat, waqf and justice",
+            "body": "Zakat, sadaqah and waqf redistribute wealth and fund public goods. Islamic economics aims at circulation of wealth, employment and dignity, not concentration among few. Cooperatives, skills training and transparent endowments can reduce poverty in Nigerian communities. Economic worship includes refusing stolen wealth and paying debts promptly."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Riba",
+            "definition": "Prohibited usury or interest."
+          },
+          {
+            "term": "Waqf",
+            "definition": "Endowment for charitable or public benefit."
+          },
+          {
+            "term": "Contract",
+            "definition": "Binding agreement between parties."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A lender doubles a desperate borrower's debt with interest. Which prohibition applies?",
+            "steps": [
+              "Interest exploits need",
+              "Riba forbidden",
+              "Name it"
+            ],
+            "answer": "Prohibition of riba."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Islam permits profit through",
+          "options": [
+            {
+              "id": "a",
+              "text": "bribery"
+            },
+            {
+              "id": "b",
+              "text": "honest trade"
+            },
+            {
+              "id": "c",
+              "text": "fraud"
+            },
+            {
+              "id": "d",
+              "text": "hoarding"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Honest trade is permitted."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Waqf can fund schools and water projects.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Endowments serve public benefit."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A cooperative shares 900000 naira profit among 30 members equally. How much does each get?",
+          "answer_key": {
+            "value": 30000
+          },
+          "explanation": "900000 divided by 30 = 30000 naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Sokoto Caliphate and Usman dan Fodio",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Shehu Usman dan Fodio's reform movement created the Sokoto Caliphate, emphasising scholarship, justice and revival of Islamic practice.",
+        "learning_objectives": [
+          "Explain background and reform.",
+          "Describe administration and scholarship.",
+          "Apply ideas from sokoto caliphate and usman dan fodio to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Background and reform",
+            "body": "By eighteenth century Hausa states faced corruption, unjust taxes and syncretic practices. Usman dan Fodio, scholar and teacher, preached reform, wrote books and gathered community. Conflict with Gobir rulers led to hijrah to Gudu in 1804 and jihad, resulting in Sokoto Caliphate uniting many emirates under Islamic law."
+          },
+          {
+            "heading": "Administration and scholarship",
+            "body": "Sokoto administration used emirs, judges, tax officials and councils, with Arabic and Hausa scholarship flourishing. Nana Asma'u, dan Fodio's daughter, wrote poetry and educated women through travelling teachers. Libraries and manuscripts preserve history, law and medicine. Justice and learning, not conquest alone, explain caliphate's endurance."
+          },
+          {
+            "heading": "Legacy and lessons",
+            "body": "The caliphate shaped northern Nigerian institutions until British conquest in 1903, after which indirect rule retained emirs. Legacy includes scholarship, women's education and administrative unity, alongside debates over war, slavery and succession. Students should study sources critically, honour reform ideals and reject extremists who misuse jihad terminology for violence."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Jihad",
+            "definition": "Striving in Allah's cause, including reform and defence in context."
+          },
+          {
+            "term": "Emirate",
+            "definition": "Territory ruled by an emir."
+          },
+          {
+            "term": "Reform",
+            "definition": "Correction of corruption and religious practice."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Nana Asma'u educates women through poetry and teachers. What legacy is shown?",
+            "steps": [
+              "Women's scholarship",
+              "Poetry as teaching",
+              "Name legacy"
+            ],
+            "answer": "Female education in Sokoto tradition."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Usman dan Fodio's hijrah to Gudu was in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1804"
+            },
+            {
+              "id": "b",
+              "text": "1903"
+            },
+            {
+              "id": "c",
+              "text": "1960"
+            },
+            {
+              "id": "d",
+              "text": "622"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "1804."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Sokoto Caliphate valued scholarship.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Books and schools flourished."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1804 to 1903 is how many years?",
+          "answer_key": {
+            "value": 99
+          },
+          "explanation": "1903 - 1804 = 99 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Islamic education and scholarship",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Seeking knowledge is a religious duty in Islam, from Qur'anic schools in Nigerian neighbourhoods to universities and manuscript libraries.",
+        "learning_objectives": [
+          "Explain importance of knowledge.",
+          "Describe institutions and methods.",
+          "Apply ideas from islamic education and scholarship to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Importance of knowledge",
+            "body": "The Qur'an commands reading and praises those with knowledge; the Prophet taught seeking knowledge is obligatory. Knowledge includes revelation, language, mathematics, medicine, agriculture and technology used for benefit. Ignorance enables manipulation by extremists and corrupt leaders. Students should respect teachers, verify information and apply learning ethically."
+          },
+          {
+            "heading": "Institutions and methods",
+            "body": "Mosque schools, madrasahs, Qur'anic memorisation circles, libraries and universities transmitted learning. Memorisation, commentary, debate and travel for hadith formed scholars. In Nigeria, Islamiyya schools combine Qur'an, Arabic and modern subjects, though funding and teacher training need improvement. Girls' education is supported by examples of Aisha and Nana Asma'u."
+          },
+          {
+            "heading": "Knowledge and character",
+            "body": "True scholarship produces humility, honesty and service, not arrogance or sectarian insult. Scholars must admit limits, cite sources and avoid issuing fatwas beyond competence. Students can build libraries, digitise manuscripts with permission, mentor younger pupils and combine Islamic studies with science for community development."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Ilm",
+            "definition": "Knowledge."
+          },
+          {
+            "term": "Madrasah",
+            "definition": "School for Islamic and other learning."
+          },
+          {
+            "term": "Fatwa",
+            "definition": "Scholarly legal opinion."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student verifies a religious claim before sharing. Which scholarly virtue is shown?",
+            "steps": [
+              "Source checked",
+              "Ignorance avoided",
+              "Name virtue"
+            ],
+            "answer": "Verification and intellectual honesty."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Seeking knowledge in Islam is",
+          "options": [
+            {
+              "id": "a",
+              "text": "only for men"
+            },
+            {
+              "id": "b",
+              "text": "only for Arabs"
+            },
+            {
+              "id": "c",
+              "text": "forbidden"
+            },
+            {
+              "id": "d",
+              "text": "obligatory"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "It is a duty for Muslims."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Aisha was a scholar who taught companions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "She narrated hadith and taught."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A school library has 45 shelves with 40 books each. How many books are there?",
+          "answer_key": {
+            "value": 1800
+          },
+          "explanation": "45 x 40 = 1800 books."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Islam and contemporary social issues",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Muslims apply Qur'an and Sunnah to drugs, corruption, technology, health and unemployment, seeking mercy and justice in modern Nigeria.",
+        "learning_objectives": [
+          "Explain drugs, crime and youth.",
+          "Describe corruption and governance.",
+          "Apply ideas from islam and contemporary social issues to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Drugs, crime and youth",
+            "body": "Islam prohibits intoxicants and harm to body and society. Drug abuse, cultism, internet fraud and kidnapping destroy families and violate sanctity of life and property. Prevention needs parenting, school counselling, treatment, employment and mosque youth programmes. Punishment alone without rehabilitation and opportunity may not heal addiction or poverty."
+          },
+          {
+            "heading": "Corruption and governance",
+            "body": "Trust, amanah, requires leaders and citizens to guard public funds. Bribery, embezzlement and nepotism are betrayals. Muslim officials should declare assets honestly, refuse kickbacks and serve all citizens fairly. Communities should honour integrity, support whistleblowers lawfully and teach children that stolen wealth cannot be purified by donations."
+          },
+          {
+            "heading": "Technology and health",
+            "body": "Phones and artificial intelligence can spread knowledge, business and Qur'an learning, but also pornography, scams and misinformation. Muslims should verify news, protect privacy and use technology for benefit. Seeking medical treatment, vaccination and mental health care aligns with preserving life; prayer accompanies responsible action and expert advice."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Amanah",
+            "definition": "Trust and responsibility."
+          },
+          {
+            "term": "Intoxicant",
+            "definition": "Substance impairing intellect, prohibited in Islam."
+          },
+          {
+            "term": "Rehabilitation",
+            "definition": "Treatment and support restoring health and conduct."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A Muslim official refuses bribe and protects public funds. Which value is practised?",
+            "steps": [
+              "Public funds are trust",
+              "Bribe refused",
+              "Name value"
+            ],
+            "answer": "Amanah, trustworthiness."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Islam prohibits intoxicants because they",
+          "options": [
+            {
+              "id": "a",
+              "text": "are expensive"
+            },
+            {
+              "id": "b",
+              "text": "taste bitter"
+            },
+            {
+              "id": "c",
+              "text": "come from abroad"
+            },
+            {
+              "id": "d",
+              "text": "harm intellect and society"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "They harm intellect and society."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Seeking medical treatment is compatible with trust in Allah.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Means are taken with prayer."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A youth programme counsels 18 students weekly for 10 weeks. How many counselling slots is that?",
+          "answer_key": {
+            "value": 180
+          },
+          "explanation": "18 x 10 = 180 slots."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Religious tolerance and interfaith relations",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Islam teaches justice and kindness to peaceful non-Muslims, and Nigerian Muslims share nationhood with Christians and others.",
+        "learning_objectives": [
+          "Explain qur'anic principles.",
+          "Describe prophetic and historical examples.",
+          "Apply ideas from religious tolerance and interfaith relations to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Qur'anic principles",
+            "body": "Qur'an states no compulsion in religion and commands justice even toward those disliked. Muslims may eat and marry among People of the Book under rules, and must honour treaties. The Prophet protected delegations and neighbours. Tolerance does not mean abandoning belief; it means refusing coercion, mockery and violence."
+          },
+          {
+            "heading": "Prophetic and historical examples",
+            "body": "The Charter of Madinah protected Jewish tribes, and Umar's assurance to Jerusalem protected churches. Muslim scholars debated and traded with Christians and Jews in Baghdad, Cordoba and West African cities. History also has conflicts, requiring honest study. Examples of protection guide Nigerian interfaith conduct today."
+          },
+          {
+            "heading": "Building peace in Nigeria",
+            "body": "Joint relief, dialogue, school respect, early mediation and condemnation of attacks by one's own group build trust. Muslims should verify rumours, protect churches and neighbours during tension, and cooperate on water, health and security. Political leaders who exploit religion for votes should be rejected by faithful citizens."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Tolerance",
+            "definition": "Respecting others' rights despite disagreement."
+          },
+          {
+            "term": "No compulsion",
+            "definition": "Qur'anic principle against forced religion."
+          },
+          {
+            "term": "Interfaith dialogue",
+            "definition": "Respectful discussion between religious communities."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Muslim youths protect a church during unrest. Which principle is practised?",
+            "steps": [
+              "Neighbours protected",
+              "Violence rejected",
+              "Name principle"
+            ],
+            "answer": "Justice, tolerance and neighbour protection."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Qur'an teaches no compulsion in",
+          "options": [
+            {
+              "id": "a",
+              "text": "trade"
+            },
+            {
+              "id": "b",
+              "text": "travel"
+            },
+            {
+              "id": "c",
+              "text": "religion"
+            },
+            {
+              "id": "d",
+              "text": "taxation"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "No compulsion in religion."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Tolerance requires abandoning Islamic belief.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It requires justice and respect while holding belief."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An interfaith clean-up has 35 Muslims and 35 Christians. How many volunteers in total?",
+          "answer_key": {
+            "value": 70
+          },
+          "explanation": "35 + 35 = 70 volunteers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Islamic political system and shura",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Islamic governance rests on justice, consultation, accountability and rule of law, whether in classical caliphate or modern Nigerian democracy.",
+        "learning_objectives": [
+          "Explain principles of governance.",
+          "Describe shura and accountability.",
+          "Apply ideas from islamic political system and shura to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Principles of governance",
+            "body": "Authority is trust from Allah and people, exercised with justice, mercy and competence. Rulers must protect life, religion, property and rights, consult knowledgeable people and accept correction. Obedience to leaders is conditional on not commanding sin. Corruption and tyranny violate Islamic principles even if rulers use religious slogans."
+          },
+          {
+            "heading": "Shura and accountability",
+            "body": "Shura, consultation, appears in Qur'an and Prophet's practice before battles and decisions. Classical scholars debated its binding nature; modern Muslims apply it through elections, parliaments, councils and public accountability. Independent courts, free advice and transparent budgets help prevent abuse. Consultation must include affected communities, including women and youth."
+          },
+          {
+            "heading": "Muslims in Nigerian democracy",
+            "body": "Nigerian Muslims participate as voters, legislators, judges and executives under constitution. They should vote for competence and integrity, reject vote buying and ethnic incitement, and defend rights of minorities. Islamic values can enrich public ethics without imposing religion on others or turning mosques into partisan campaign machines."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Shura",
+            "definition": "Consultation in decision-making."
+          },
+          {
+            "term": "Justice",
+            "definition": "Giving each person their right fairly."
+          },
+          {
+            "term": "Accountability",
+            "definition": "Answerability of leaders for actions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A council consults farmers, women and youth before a water project. Which principle is applied?",
+            "steps": [
+              "Affected people consulted",
+              "Decision shared",
+              "Name principle"
+            ],
+            "answer": "Shura."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Obedience to rulers in Islam is conditional on",
+          "options": [
+            {
+              "id": "a",
+              "text": "age"
+            },
+            {
+              "id": "b",
+              "text": "not commanding sin"
+            },
+            {
+              "id": "c",
+              "text": "wealth"
+            },
+            {
+              "id": "d",
+              "text": "tribe"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "No obedience in disobedience to Allah."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Shura can be applied through modern representative institutions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Consultation can take institutional forms."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A council has 24 members and meets 6 times a year. How many member-meetings is that?",
+          "answer_key": {
+            "value": 144
+          },
+          "explanation": "24 x 6 = 144."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Women in Islam: rights, education and leadership",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Islam affirmed women's dignity, property, education and spiritual equality, though customs sometimes deny rights that revelation grants.",
+        "learning_objectives": [
+          "Explain rights and dignity.",
+          "Describe education and scholarship.",
+          "Apply ideas from women in islam: rights, education and leadership to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Rights and dignity",
+            "body": "Qur'an addresses believing men and women as allies, rewards righteous deeds equally and grants women mahr, inheritance, property and consent in marriage. Mothers are honoured, daughters educated and widows protected. Abuse, forced marriage and denial of inheritance are cultural injustices, not Islamic commands, and must be challenged lawfully."
+          },
+          {
+            "heading": "Education and scholarship",
+            "body": "Aisha taught companions, Nana Asma'u educated women, and female scholars transmitted hadith across centuries. Seeking knowledge is obligatory for Muslim women and men. Nigerian girls should complete schooling, learn sciences and Islamic studies, and be protected from early marriage pressures that harm health and education."
+          },
+          {
+            "heading": "Work and leadership",
+            "body": "Women worked in trade, medicine, teaching and public advice in early Islam; Khadijah was a merchant. Modern Muslim women serve as doctors, judges, teachers, entrepreneurs and legislators. Debates on specific offices require scholarship and context, but competence, modesty and justice should guide participation without harassment or exclusion."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Consent",
+            "definition": "Free agreement, required in marriage."
+          },
+          {
+            "term": "Dignity",
+            "definition": "Inherent worth of every person."
+          },
+          {
+            "term": "Scholarship",
+            "definition": "Learning and teaching knowledge."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A girl completes school and becomes a doctor serving her community. Which Islamic value is fulfilled?",
+            "steps": [
+              "Knowledge sought",
+              "Community served",
+              "Name value"
+            ],
+            "answer": "Obligation of seeking knowledge and service."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Aisha is remembered as a",
+          "options": [
+            {
+              "id": "a",
+              "text": "scholar and teacher"
+            },
+            {
+              "id": "b",
+              "text": "queen of Egypt"
+            },
+            {
+              "id": "c",
+              "text": "poet only"
+            },
+            {
+              "id": "d",
+              "text": "merchant only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Scholar and narrator of hadith."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Women have inheritance rights in Islam.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Qur'an specifies shares."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A girls' school enrols 60 students in each of 6 classes. How many students are enrolled?",
+          "answer_key": {
+            "value": 360
+          },
+          "explanation": "60 x 6 = 360 students."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Environment and social justice in Islam",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Humans are khalifah, stewards on earth, commanded to avoid waste, plant trees, protect water and establish justice for the vulnerable.",
+        "learning_objectives": [
+          "Explain stewardship of creation.",
+          "Describe social justice.",
+          "Apply ideas from environment and social justice in islam to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Stewardship of creation",
+            "body": "Qur'an calls humans stewards and forbids corruption on earth after its reform. The Prophet encouraged planting trees, conserving water even at a river, and kindness to animals. Desertification in northern Nigeria, flooding and oil pollution demand tree planting, waste management, clean energy and accountability from companies and government."
+          },
+          {
+            "heading": "Social justice",
+            "body": "Islam commands justice, feeding poor, freeing captives, fair wages and protecting orphans. Zakat and waqf institutionalise redistribution. Racism and tribal arrogance contradict human equality from Adam. Nigerian Muslims should defend minorities, workers and displaced persons, and ensure relief reaches needy without political or sectarian discrimination."
+          },
+          {
+            "heading": "Practical action",
+            "body": "Mosques and schools can run clean-up days, water conservation, recycling and food banks. Students can plant trees, avoid litter, report pollution and volunteer for flood relief. Environmental action is worship when done sincerely, linking prayer to responsibility for neighbours who suffer climate impacts first and worst."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Khalifah",
+            "definition": "Steward or vicegerent of Allah on earth."
+          },
+          {
+            "term": "Waste",
+            "definition": "Excessive use or destruction of resources."
+          },
+          {
+            "term": "Social justice",
+            "definition": "Fair distribution of rights, resources and protection."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Students plant trees and conserve water at mosque. Which role is fulfilled?",
+            "steps": [
+              "Creation cared for",
+              "Waste avoided",
+              "Name role"
+            ],
+            "answer": "Khalifah, stewardship of earth."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The Prophet encouraged planting",
+          "options": [
+            {
+              "id": "a",
+              "text": "trees"
+            },
+            {
+              "id": "b",
+              "text": "idols"
+            },
+            {
+              "id": "c",
+              "text": "walls only"
+            },
+            {
+              "id": "d",
+              "text": "crops for waste"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Planting trees is charity."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Islam forbids corruption on earth.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Qur'an condemns fasad, corruption."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A school plants 25 trees in each of 8 classes. How many trees are planted?",
+          "answer_key": {
+            "value": 200
+          },
+          "explanation": "25 x 8 = 200 trees."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Da'wah: calling to Islam with wisdom",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Da'wah invites people to Islam through knowledge, good character and respectful dialogue, never coercion, deception or violence.",
+        "learning_objectives": [
+          "Explain meaning and method.",
+          "Describe qualities of the caller.",
+          "Apply ideas from da'wah: calling to islam with wisdom to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and method",
+            "body": "Da'wah means calling or inviting to Allah. Qur'an commands inviting with wisdom and good instruction and arguing in best manner. The Prophet taught by example, answered questions and showed mercy to opponents. Nigerian da'wah through lectures, books, radio and social media must be accurate, sourced and free from insult."
+          },
+          {
+            "heading": "Qualities of the caller",
+            "body": "A da'iyah needs knowledge, sincerity, patience, humility and understanding of audience. Calling others while neglecting prayer, family or honesty destroys credibility. New Muslims need support, education and community, not abandonment after conversion. Questions and doubts should be answered patiently, referring complex matters to qualified scholars."
+          },
+          {
+            "heading": "Da'wah and coexistence",
+            "body": "Da'wah respects freedom: guidance is Allah's, and no compulsion is permitted. Muslims can explain Islam to neighbours, host open mosque days and cooperate in service while maintaining convictions. Extremist recruitment, hate speech and forced conversion betray da'wah. Good character in trade, school and traffic is powerful invitation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Da'wah",
+            "definition": "Inviting people to Islam with wisdom."
+          },
+          {
+            "term": "Wisdom",
+            "definition": "Sound judgement in speech and action."
+          },
+          {
+            "term": "Sincerity",
+            "definition": "Acting purely for Allah without show."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student explains Islam politely and accepts a friend's refusal. Which method is shown?",
+            "steps": [
+              "Invitation with wisdom",
+              "No compulsion",
+              "Name method"
+            ],
+            "answer": "Da'wah with good manners and respect."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Qur'an commands inviting to Allah with",
+          "options": [
+            {
+              "id": "a",
+              "text": "force"
+            },
+            {
+              "id": "b",
+              "text": "insult"
+            },
+            {
+              "id": "c",
+              "text": "deception"
+            },
+            {
+              "id": "d",
+              "text": "wisdom"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Wisdom and good instruction."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Da'wah permits forced conversion.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "No compulsion in religion."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A da'wah class meets 2 hours weekly for 15 weeks. How many hours is that?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "2 x 15 = 30 hours."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Islamic civilisation: science, arts and architecture",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Muslim civilisation joined faith with learning, producing advances in science, medicine, architecture, calligraphy and literature across continents.",
+        "learning_objectives": [
+          "Explain science and medicine.",
+          "Describe arts and architecture.",
+          "Apply ideas from islamic civilisation: science, arts and architecture to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Science and medicine",
+            "body": "Muslim scholars advanced algebra, astronomy, optics, chemistry, geography and medicine, building hospitals, observatories and libraries. Ibn al-Haytham studied optics, al-Razi wrote on medicine, and astronomers improved calendars and navigation. Knowledge was pursued as service to humanity and reflection on Allah's signs in creation."
+          },
+          {
+            "heading": "Arts and architecture",
+            "body": "Islamic art emphasises calligraphy, geometry, arabesque and architecture because depiction of prophets and idols is avoided in religious spaces. Mosques in Kano, Zaria and Ilorin, like Cordoba and Istanbul, combine prayer function with beauty. Literature, poetry and music traditions vary by culture and scholarly opinion, requiring respectful study."
+          },
+          {
+            "heading": "Preserving heritage",
+            "body": "Manuscripts, mosques and oral histories in Nigeria need preservation against fire, theft and neglect. Digitisation, museum education and craft training protect heritage while creating jobs. Students should value local Islamic architecture and scholarship alongside global examples, seeing civilisation as living responsibility rather than past glory alone."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Calligraphy",
+            "definition": "Art of beautiful writing, especially Arabic script."
+          },
+          {
+            "term": "Observatory",
+            "definition": "Place for studying stars and planets."
+          },
+          {
+            "term": "Heritage",
+            "definition": "Inherited culture, buildings, manuscripts and traditions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A library digitises Sokoto manuscripts for students. What is preserved?",
+            "steps": [
+              "Manuscripts protected",
+              "Access widened",
+              "Name aim"
+            ],
+            "answer": "Islamic scholarly heritage."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Ibn al-Haytham is associated with",
+          "options": [
+            {
+              "id": "a",
+              "text": "poetry"
+            },
+            {
+              "id": "b",
+              "text": "architecture only"
+            },
+            {
+              "id": "c",
+              "text": "optics"
+            },
+            {
+              "id": "d",
+              "text": "algebra only"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Optics and scientific method."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Calligraphy is central to Islamic art.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Arabic script is honoured artistically."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A museum displays 40 manuscripts in each of 5 rooms. How many manuscripts are displayed?",
+          "answer_key": {
+            "value": 200
+          },
+          "explanation": "40 x 5 = 200 manuscripts."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Muslim community development and leadership",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Strong Muslim communities combine worship with education, welfare, youth mentorship and accountable leadership serving wider Nigerian society.",
+        "learning_objectives": [
+          "Explain mosque and community.",
+          "Describe youth, welfare and empowerment.",
+          "Apply ideas from muslim community development and leadership to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Mosque and community",
+            "body": "Mosque is place of prayer, learning, mediation, charity distribution and community planning. Imams and committees should manage funds transparently, maintain facilities, include women and youth appropriately and cooperate with neighbours on security and sanitation. A mosque that ignores hungry neighbours or corrupt accounts weakens its witness."
+          },
+          {
+            "heading": "Youth, welfare and empowerment",
+            "body": "Community development includes scholarships, skills training, drug rehabilitation, marriage counselling, orphan care and support for widows and displaced persons. Zakat and waqf should be professionally administered with records. Mentoring youths into education and enterprise prevents recruitment by gangs and extremists who exploit unemployment and grievance."
+          },
+          {
+            "heading": "Leadership and accountability",
+            "body": "Leaders need knowledge, integrity, consultation and succession planning. Term limits, audits, constitutions and conflict resolution protect organisations from personality cults. Muslim leaders in Nigeria should speak against corruption and violence, defend justice for all and model service. Students can lead school societies transparently as training for future responsibility."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Community development",
+            "definition": "Improving welfare, education and capacity of a community."
+          },
+          {
+            "term": "Mentorship",
+            "definition": "Guidance of younger people by experienced persons."
+          },
+          {
+            "term": "Audit",
+            "definition": "Independent examination of accounts."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A mosque publishes audited zakat accounts and funds scholarships. Which qualities appear?",
+            "steps": [
+              "Funds transparent",
+              "Welfare and education supported",
+              "Name qualities"
+            ],
+            "answer": "Accountability and community development."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Mosque funds should be managed with",
+          "options": [
+            {
+              "id": "a",
+              "text": "no records"
+            },
+            {
+              "id": "b",
+              "text": "transparency"
+            },
+            {
+              "id": "c",
+              "text": "secrecy"
+            },
+            {
+              "id": "d",
+              "text": "personal use"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Transparency builds trust."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Youth mentorship can prevent extremist recruitment.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Support reduces grievance and idleness."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A scholarship fund supports 15 students yearly for 6 years. How many student-years are supported?",
+          "answer_key": {
+            "value": 90
+          },
+          "explanation": "15 x 6 = 90 student-years."
+        }
+      ]
+    }
+  ]
+}

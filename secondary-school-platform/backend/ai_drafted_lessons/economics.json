@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Economics",
+  "subject_slug": "economics",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Basic concepts: scarcity, choice and opportunity cost",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Every Nigerian family, school and government faces limited money, time and land but unlimited wants. Economics studies how people choose wisely when resources cannot satisfy every desire at once.",
+        "learning_objectives": [
+          "Define scarcity, choice, opportunity cost and scale of preference.",
+          "Explain why opportunity cost matters in household and government decisions.",
+          "Apply a scale of preference to a simple budget."
+        ],
+        "sections": [
+          {
+            "heading": "Scarcity and wants",
+            "body": "Scarcity means available resources are insufficient to meet all human wants, even in a wealthy oil-producing country like Nigeria. Wants are unlimited and keep changing: a student who gets a phone soon wants data, earphones and a better phone. Because land, labour, capital and time are limited, every society must decide what to produce, how to produce it and for whom."
+          },
+          {
+            "heading": "Choice and scale of preference",
+            "body": "Choice is selecting one option from alternatives, while a scale of preference ranks wants from most to least urgent. A family in Ibadan earning a modest salary may rank rent, food and school fees above a new television. Ranking helps them spend first on necessities and postpone luxuries until income rises or prices fall."
+          },
+          {
+            "heading": "Opportunity cost",
+            "body": "Opportunity cost is the next best alternative given up when a choice is made. If a farmer uses his only plot for yam instead of cassava, the cassava he could have grown is the opportunity cost. Governments also face it: money spent on a stadium cannot simultaneously build classrooms, so wise leaders compare benefits before committing scarce funds."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Scarcity",
+            "definition": "The insufficiency of resources relative to unlimited human wants."
+          },
+          {
+            "term": "Opportunity cost",
+            "definition": "The next best alternative forgone when a choice is made."
+          },
+          {
+            "term": "Scale of preference",
+            "definition": "A ranking of wants in order of importance."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Ada has ₦5,000 and ranks wants as: textbooks ₦3,000, shoes ₦2,500, outing ₦1,500. She buys textbooks first. What is her opportunity cost if she then cannot buy shoes?",
+            "steps": [
+              "List alternatives she gives up after buying textbooks.",
+              "Identify the next most preferred item, the shoes.",
+              "State that item, not its price alone, as the forgone alternative."
+            ],
+            "answer": "The opportunity cost is the shoes, the next best alternative she sacrificed."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A student spends her only free hour revising Economics instead of playing football. The opportunity cost is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "the football game forgone"
+            },
+            {
+              "id": "b",
+              "text": "the Economics revision"
+            },
+            {
+              "id": "c",
+              "text": "the free hour itself"
+            },
+            {
+              "id": "d",
+              "text": "her school fees"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Opportunity cost is the next best alternative given up, here the football game."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Scarcity exists only in poor countries.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Scarcity exists everywhere because wants are unlimited while resources are limited, even in rich countries."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A trader has ₦20,000. She spends ₦12,500 on stock and ₦4,500 on transport. How many naira remain?",
+          "answer_key": {
+            "value": 3000
+          },
+          "explanation": "₦20,000 − ₦12,500 − ₦4,500 = ₦3,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Economic systems",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Countries organise production differently: some rely mainly on markets, others on government plans, and most, including Nigeria, mix both. The system chosen affects prices, jobs, ownership and freedom of choice.",
+        "learning_objectives": [
+          "Distinguish capitalist, socialist and mixed economies.",
+          "Explain features of Nigeria's mixed economy.",
+          "Evaluate advantages and disadvantages of each system."
+        ],
+        "sections": [
+          {
+            "heading": "Capitalist or market economy",
+            "body": "In a capitalist economy, private individuals own most resources and prices are guided by demand and supply with little government interference. Competition can encourage efficiency, innovation and consumer choice, as seen among private telecom and banking firms in Nigeria. However, profit motives may neglect the poor, create monopolies and produce harmful goods if regulation is weak."
+          },
+          {
+            "heading": "Socialist or command economy",
+            "body": "In a socialist economy, the state owns major resources and plans what, how and for whom to produce. This can promote equality, free education and health care, and prevent wasteful duplication. Its weaknesses include bureaucracy, weak incentives for workers and managers, shortages from poor planning and limited consumer choice when officials decide output without market signals."
+          },
+          {
+            "heading": "Mixed economy",
+            "body": "A mixed economy combines private enterprise with government ownership and regulation, which describes Nigeria today. Private traders, farmers and companies operate freely, while government provides roads, public schools, security and rules through agencies. The challenge is balance: too much control discourages investment, while too little leaves exploitation, pollution and inequality unchecked."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Capitalism",
+            "definition": "An economic system based mainly on private ownership and market forces."
+          },
+          {
+            "term": "Socialism",
+            "definition": "A system where the state owns and plans major productive resources."
+          },
+          {
+            "term": "Mixed economy",
+            "definition": "A system combining private enterprise with government participation and regulation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Classify Nigeria's economy and justify your answer with two examples.",
+            "steps": [
+              "Note that private firms and markets operate widely.",
+              "Note that government owns some services and regulates business.",
+              "Conclude that the combination makes it a mixed economy."
+            ],
+            "answer": "Nigeria is a mixed economy: private banks and traders coexist with public schools, roads and regulation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In a purely capitalist economy, prices are mainly determined by.",
+          "options": [
+            {
+              "id": "a",
+              "text": "a central planning committee"
+            },
+            {
+              "id": "b",
+              "text": "demand and supply in the market"
+            },
+            {
+              "id": "c",
+              "text": "traditional rulers"
+            },
+            {
+              "id": "d",
+              "text": "foreign governments"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Market forces of demand and supply guide prices under capitalism."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nigeria operates a purely socialist economy.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Nigeria is a mixed economy with extensive private enterprise alongside government activity."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "In a town, 45 of 60 shops are privately owned. How many shops are not privately owned?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "60 − 45 = 15 shops."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Demand",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Why do more people buy garri when its price falls, and fewer when it rises? Demand explains buyers' behaviour and helps traders in Nigerian markets decide how much stock to carry.",
+        "learning_objectives": [
+          "Define demand and state the law of demand.",
+          "Distinguish movement along a demand curve from a shift of the curve.",
+          "Explain factors that change demand for a commodity."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and law of demand",
+            "body": "Demand is the quantity of a commodity consumers are willing and able to buy at a given price over a period. The law of demand states that, other things equal, quantity demanded rises when price falls and falls when price rises. A price cut on bread in a Lagos bakery usually attracts more buyers, while a sharp increase sends some to alternatives."
+          },
+          {
+            "heading": "Movement versus shift",
+            "body": "A change in the commodity's own price causes movement along the same demand curve, called extension or contraction of demand. A change in other factors, such as income, taste or price of substitutes, shifts the whole curve. If salaries rise, families may buy more chicken at every price, shifting demand rightwards; if chicken price alone falls, they move along the curve."
+          },
+          {
+            "heading": "Factors affecting demand",
+            "body": "Demand depends on price, consumer income, tastes, population size, expectations and prices of related goods. During festive periods in Nigeria, demand for rice, chicken and fabrics rises because of celebrations, not only price changes. Advertising, weather and government policy also matter: a ban on imported frozen chicken can raise demand for locally produced poultry."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Demand",
+            "definition": "Quantity consumers are willing and able to buy at a price in a period."
+          },
+          {
+            "term": "Law of demand",
+            "definition": "Quantity demanded varies inversely with price, other things equal."
+          },
+          {
+            "term": "Substitute",
+            "definition": "A good that can replace another, such as garri for rice."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Price of yam falls from ₦1,000 to ₦800 per tuber and quantity bought rises from 40 to 55. Is this a shift or movement?",
+            "steps": [
+              "Identify that only yam's own price changed.",
+              "Recall that own-price changes cause movement along the curve.",
+              "Describe it as an extension of demand."
+            ],
+            "answer": "It is a movement along the demand curve, an extension of demand from 40 to 55 tubers."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "When the price of a commodity falls, other things equal, quantity demanded normally.",
+          "options": [
+            {
+              "id": "a",
+              "text": "decreases"
+            },
+            {
+              "id": "b",
+              "text": "remains zero"
+            },
+            {
+              "id": "c",
+              "text": "increases"
+            },
+            {
+              "id": "d",
+              "text": "becomes unlimited"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "The law of demand predicts an inverse relationship between price and quantity demanded."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A rise in consumers' income shifts the demand curve for normal goods to the right.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Higher income lets consumers buy more at each price, shifting demand rightwards."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "At ₦500, 120 notebooks are demanded; at ₦400, 150 are demanded. By how many did quantity demanded increase?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "150 − 120 = 30 notebooks."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Supply",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Farmers decide how much maize to bring to market and manufacturers decide output based on price and costs. Supply explains sellers' behaviour and why shortages or gluts occur in Nigeria.",
+        "learning_objectives": [
+          "Define supply and state the law of supply.",
+          "Distinguish movement along a supply curve from a shift.",
+          "Explain factors affecting supply of agricultural and manufactured goods."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and law of supply",
+            "body": "Supply is the quantity of a commodity producers are willing and able to offer for sale at a given price over a period. The law of supply states that, other things equal, quantity supplied rises when price rises and falls when price falls. Higher tomato prices encourage farmers around Jos to harvest and transport more tomatoes to urban markets."
+          },
+          {
+            "heading": "Movement versus shift",
+            "body": "A change in the good's own price causes movement along the supply curve, called extension or contraction of supply. Changes in production costs, technology, weather or taxes shift the whole curve. Good rainfall shifts maize supply rightwards because more is available at every price, while expensive fertiliser shifts supply leftwards by raising costs."
+          },
+          {
+            "heading": "Factors affecting supply",
+            "body": "Supply is affected by price, cost of inputs, technology, weather, number of sellers, government taxes and subsidies, and expectations. In Nigeria, poor roads and high fuel prices raise transport costs and reduce food reaching cities. Subsidised fertiliser, improved seeds and storage facilities can increase supply and moderate food prices."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Supply",
+            "definition": "Quantity producers are willing and able to sell at a price in a period."
+          },
+          {
+            "term": "Law of supply",
+            "definition": "Quantity supplied varies directly with price, other things equal."
+          },
+          {
+            "term": "Subsidy",
+            "definition": "Government support that lowers producers' costs or prices to consumers."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Fertiliser becomes cheaper and farmers supply more rice at every price. What happens to the supply curve?",
+            "steps": [
+              "Note that input cost, not rice price alone, changed.",
+              "Lower costs make production more profitable at each price.",
+              "Conclude the curve shifts to the right."
+            ],
+            "answer": "The supply curve shifts rightwards, showing increased supply at every price."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Other things equal, a rise in the price of a commodity leads producers to supply.",
+          "options": [
+            {
+              "id": "a",
+              "text": "less of it"
+            },
+            {
+              "id": "b",
+              "text": "none of it"
+            },
+            {
+              "id": "c",
+              "text": "only imported substitutes"
+            },
+            {
+              "id": "d",
+              "text": "more of it"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Higher prices raise potential profit, encouraging greater quantity supplied."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Drought that destroys crops will shift the supply curve of the crop to the left.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Drought reduces output available at every price, shifting supply leftwards."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "At ₦2,000 farmers supply 80 baskets of pepper; at ₦2,500 they supply 105 baskets. What is the increase in quantity supplied?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "105 − 80 = 25 baskets."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Price determination and market equilibrium",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "In Mile 12 market or any Nigerian shop, prices settle where buyers' and sellers' plans meet. Equilibrium explains shortages, surpluses and why government price controls have side effects.",
+        "learning_objectives": [
+          "Explain equilibrium price and quantity using demand and supply.",
+          "Distinguish shortage from surplus and how price adjusts.",
+          "Evaluate maximum and minimum price legislation."
+        ],
+        "sections": [
+          {
+            "heading": "Equilibrium",
+            "body": "Equilibrium price is where quantity demanded equals quantity supplied, so neither buyers nor sellers have reason to change behaviour. Graphically it is where demand and supply curves intersect. At that price the market clears: traders sell the stock they brought and buyers obtain what they planned, as when garri price settles after harvest supplies arrive."
+          },
+          {
+            "heading": "Shortage and surplus",
+            "body": "If price is below equilibrium, quantity demanded exceeds quantity supplied and a shortage occurs; competition among buyers pushes price up. If price is above equilibrium, a surplus remains unsold and sellers cut prices to clear stock. During fuel scarcity in Nigeria, queues form because demand at the controlled price exceeds available supply."
+          },
+          {
+            "heading": "Price controls",
+            "body": "Government may fix maximum prices for essentials to protect consumers, but if set below equilibrium it creates shortages, queues and black markets. Minimum prices, such as guaranteed prices for farmers, can raise incomes but cause surpluses government must buy or store. Controls work best when supply is also increased or enforcement is effective."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Equilibrium price",
+            "definition": "Price at which quantity demanded equals quantity supplied."
+          },
+          {
+            "term": "Shortage",
+            "definition": "Excess demand when price is below equilibrium."
+          },
+          {
+            "term": "Surplus",
+            "definition": "Excess supply when price is above equilibrium."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "At ₦600, demand for beans is 200 measures and supply is 140 measures. Describe the market situation.",
+            "steps": [
+              "Compare quantity demanded with quantity supplied.",
+              "Demand exceeds supply by 60 measures.",
+              "Conclude there is a shortage putting upward pressure on price."
+            ],
+            "answer": "There is a shortage of 60 measures, so price tends to rise toward equilibrium."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "At equilibrium price, quantity demanded is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "equal to quantity supplied"
+            },
+            {
+              "id": "b",
+              "text": "greater than quantity supplied"
+            },
+            {
+              "id": "c",
+              "text": "less than quantity supplied"
+            },
+            {
+              "id": "d",
+              "text": "always zero"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Equilibrium occurs where demand and supply quantities match."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A maximum price fixed below equilibrium usually creates a shortage.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "At the low controlled price demand exceeds supply, producing shortages and queues."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "At a price, demand is 350 units and supply is 290 units. How large is the shortage?",
+          "answer_key": {
+            "value": 60
+          },
+          "explanation": "350 − 290 = 60 units."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Production and factors of production",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Everything Nigerians consume, from akara to electricity, must be produced by combining land, labour, capital and entrepreneurship. Understanding these factors explains income, jobs and productivity.",
+        "learning_objectives": [
+          "Identify the four factors of production and their rewards.",
+          "Distinguish types of production and stages of production.",
+          "Explain how productivity can be raised in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Factors and rewards",
+            "body": "Land includes natural resources such as farmland, crude oil and rivers, rewarded by rent. Labour is human effort, rewarded by wages or salaries. Capital comprises man-made aids like machines, tools and buildings, rewarded by interest. The entrepreneur organises the other factors, bears risk and receives profit, as a bakery owner in Enugu does daily."
+          },
+          {
+            "heading": "Types and stages of production",
+            "body": "Primary production extracts raw materials through farming, fishing and mining. Secondary production manufactures goods, such as refining crude oil or milling rice. Tertiary production provides services like transport, banking, teaching and trading. Nigeria needs stronger secondary production so raw cocoa, crude oil and cotton earn more value before export."
+          },
+          {
+            "heading": "Productivity",
+            "body": "Productivity measures output per unit of input, often per worker. It rises with better education, health, technology, reliable power, good roads and sound management. A farmer using improved cassava stems, fertiliser and a mechanical grater produces more per hectare than one relying only on hoes, raising income and food supply."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Capital",
+            "definition": "Man-made goods used to produce other goods and services."
+          },
+          {
+            "term": "Entrepreneur",
+            "definition": "The organiser who combines factors and bears business risk for profit."
+          },
+          {
+            "term": "Productivity",
+            "definition": "Output obtained per unit of input employed."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A tailor buys a sewing machine, rents a shop, hires an apprentice and risks her savings. Identify the factors.",
+            "steps": [
+              "Shop space represents land.",
+              "Apprentice effort is labour and machine is capital.",
+              "Tailor herself is the entrepreneur bearing risk."
+            ],
+            "answer": "Land is the shop space, labour the apprentice, capital the machine and entrepreneurship the tailor."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The reward for entrepreneurship is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "rent"
+            },
+            {
+              "id": "b",
+              "text": "profit"
+            },
+            {
+              "id": "c",
+              "text": "wages"
+            },
+            {
+              "id": "d",
+              "text": "interest"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Entrepreneurs earn profit for organising production and bearing risk."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Capital in economics means only money in a bank account.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Capital means man-made productive assets such as machines and buildings; money alone is not capital."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A factory with 20 workers produces 500 chairs weekly. How many chairs does each worker produce on average?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "500 ÷ 20 = 25 chairs per worker."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Division of labour and specialisation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "From a hospital where doctors, nurses and pharmacists each perform distinct tasks to a factory assembly line, division of labour raises output. It also creates dependence that must be managed.",
+        "learning_objectives": [
+          "Explain division of labour and specialisation.",
+          "State advantages and disadvantages of division of labour.",
+          "Distinguish occupational, regional and international specialisation."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning",
+            "body": "Division of labour means splitting a production process into separate tasks performed by different workers. Specialisation means concentrating on a particular task, product or occupation. In a Nigerian garment factory, one worker cuts cloth, another sews, another irons and another packs, instead of each person making a complete dress alone."
+          },
+          {
+            "heading": "Advantages",
+            "body": "Specialisation increases skill through repetition, saves time switching tasks, encourages invention of machines and raises output and quality. Workers become experts, training can focus on one task, and large-scale production lowers unit cost. A specialist welder in Aba's Ariaria market works faster and neater than an occasional general worker."
+          },
+          {
+            "heading": "Disadvantages and types",
+            "body": "Division of labour can cause monotony, boredom, loss of craftsmanship and unemployment if a specialised skill becomes obsolete. Workers also depend on others, so one strike can stop production. Specialisation may be occupational, regional, such as groundnuts associated with the north, or international, where countries export goods they produce efficiently."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Division of labour",
+            "definition": "Splitting production into tasks done by different workers."
+          },
+          {
+            "term": "Specialisation",
+            "definition": "Concentrating on a particular task, product or occupation."
+          },
+          {
+            "term": "Monotony",
+            "definition": "Boredom from repeating the same simple task."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain why a bakery that assigns mixing, baking and selling to different workers may produce more bread.",
+            "steps": [
+              "Each worker repeats one task and gains skill.",
+              "Time is saved by not switching tasks and equipment.",
+              "Output rises and quality becomes more consistent."
+            ],
+            "answer": "Specialisation raises skill and saves time, increasing bread output."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A major disadvantage of division of labour is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "higher productivity"
+            },
+            {
+              "id": "b",
+              "text": "greater skill"
+            },
+            {
+              "id": "c",
+              "text": "monotony and boredom"
+            },
+            {
+              "id": "d",
+              "text": "use of machinery"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Repetitive narrow tasks can bore workers and reduce job satisfaction."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Specialisation always eliminates unemployment.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Overspecialisation can cause unemployment when demand or technology changes."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A process split among 8 workers produces 240 shirts daily instead of 160. By how many shirts did output increase?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "240 − 160 = 80 shirts."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Consumer behaviour: utility and rational choice",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Consumers try to get maximum satisfaction from limited income, whether buying data, food or transport. Utility theory explains why the first plate of rice satisfies more than the third.",
+        "learning_objectives": [
+          "Define total and marginal utility and state the law of diminishing marginal utility.",
+          "Explain conditions for consumer equilibrium.",
+          "Apply rational choice to everyday spending in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Utility concepts",
+            "body": "Utility is the satisfaction obtained from consuming a good. Total utility is satisfaction from all units consumed, while marginal utility is extra satisfaction from one more unit. The law of diminishing marginal utility states that as consumption increases, each additional unit adds less satisfaction: the first sachet of water on a hot day in Kano satisfies far more than the fifth."
+          },
+          {
+            "heading": "Consumer equilibrium",
+            "body": "A rational consumer maximises satisfaction when the marginal utility per naira is equal for all goods bought. If suya gives more extra satisfaction per ₦100 than soft drink, the consumer shifts spending toward suya until balance is restored. Income limits choice, so equilibrium is the best affordable combination, not unlimited consumption."
+          },
+          {
+            "heading": "Rational and irrational behaviour",
+            "body": "Rational consumers compare prices, quality and needs before buying, while impulse buying, imitation and misleading advertising can waste income. In Nigeria, comparing prices across markets or online shops, avoiding status spending and planning for school fees reflect rational behaviour. However, habits, addiction and incomplete information often disturb ideal choices."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Utility",
+            "definition": "Satisfaction derived from consuming a good or service."
+          },
+          {
+            "term": "Marginal utility",
+            "definition": "Extra satisfaction from consuming one additional unit."
+          },
+          {
+            "term": "Consumer equilibrium",
+            "definition": "Position where a consumer maximises satisfaction from given income."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Total utility from 3 oranges is 30 utils and from 4 oranges is 36 utils. Find marginal utility of the fourth orange.",
+            "steps": [
+              "Marginal utility is change in total utility.",
+              "Subtract 30 from 36.",
+              "Result is 6 utils."
+            ],
+            "answer": "Marginal utility of the fourth orange is 6 utils."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "As a consumer eats more of the same food in one sitting, marginal utility usually.",
+          "options": [
+            {
+              "id": "a",
+              "text": "increases forever"
+            },
+            {
+              "id": "b",
+              "text": "stays exactly equal"
+            },
+            {
+              "id": "c",
+              "text": "becomes negative immediately"
+            },
+            {
+              "id": "d",
+              "text": "decreases"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Diminishing marginal utility means each extra unit adds less satisfaction."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A rational consumer tries to maximise satisfaction from limited income.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Rational choice means allocating income to obtain the greatest possible satisfaction."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Total utility rises from 45 to 58 utils when one more unit is consumed. What is marginal utility?",
+          "answer_key": {
+            "value": 13
+          },
+          "explanation": "58 − 45 = 13 utils."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Market structures",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A tomato seller faces many rivals, a telecom firm faces few, and a water corporation may face none. Market structure affects price, output, advertising and consumer welfare in Nigeria.",
+        "learning_objectives": [
+          "Distinguish perfect competition, monopoly, monopolistic competition and oligopoly.",
+          "Explain features and price behaviour in each structure.",
+          "Evaluate effects of monopoly and competition on consumers."
+        ],
+        "sections": [
+          {
+            "heading": "Perfect competition",
+            "body": "Perfect competition has many buyers and sellers of identical products, free entry and exit, and perfect information, so no firm controls price. Agricultural markets for maize or beans approach this model. Firms are price takers, normal profit is earned in the long run and resources are allocated efficiently, though real markets rarely meet all conditions."
+          },
+          {
+            "heading": "Monopoly",
+            "body": "A monopoly is a single seller of a product without close substitutes, protected by law, control of resources or large capital requirements. It can restrict output and charge high prices, reducing consumer welfare. State monopolies in water or electricity may ensure universal service, but without competition they can become inefficient and unresponsive."
+          },
+          {
+            "heading": "Monopolistic competition and oligopoly",
+            "body": "Monopolistic competition has many firms selling differentiated products, such as restaurants, salons and soap brands in Nigeria, competing through branding and advertising. Oligopoly has few large firms, like cement or telecom providers, whose decisions affect each other and may lead to price rigidity, collusion or intense non-price competition."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Perfect competition",
+            "definition": "Market with many sellers of identical products and free entry."
+          },
+          {
+            "term": "Monopoly",
+            "definition": "Market dominated by a single seller without close substitutes."
+          },
+          {
+            "term": "Oligopoly",
+            "definition": "Market dominated by a few large firms."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why can a sole electricity distributor charge more than a tomato seller in a crowded market?",
+            "steps": [
+              "Tomato seller faces many rivals selling similar goods.",
+              "Distributor has no close rival for connected customers.",
+              "Market power lets the monopolist influence price."
+            ],
+            "answer": "The distributor has monopoly power, while the tomato seller is a price taker."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In perfect competition, an individual firm is a price.",
+          "options": [
+            {
+              "id": "a",
+              "text": "taker"
+            },
+            {
+              "id": "b",
+              "text": "maker"
+            },
+            {
+              "id": "c",
+              "text": "fixer by law"
+            },
+            {
+              "id": "d",
+              "text": "negotiator with government"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "No single firm can influence the market price under perfect competition."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Oligopoly means a market with very many small sellers.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Oligopoly is dominated by a few large firms."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A market has 120 sellers; 35 leave. How many sellers remain?",
+          "answer_key": {
+            "value": 85
+          },
+          "explanation": "120 − 35 = 85 sellers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Costs and revenue of the firm",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A bakery owner must know whether extra loaves add more revenue than cost. Cost and revenue analysis guides output, pricing and survival of Nigerian businesses.",
+        "learning_objectives": [
+          "Distinguish fixed, variable, total, average and marginal cost.",
+          "Explain total, average and marginal revenue.",
+          "Determine profit-maximising output and break-even idea."
+        ],
+        "sections": [
+          {
+            "heading": "Costs of production",
+            "body": "Fixed costs, such as rent and insurance, do not change with output in the short run. Variable costs, such as flour, fuel and casual wages, rise as output increases. Total cost is fixed plus variable cost; average cost is total cost divided by output; marginal cost is extra cost of one more unit produced."
+          },
+          {
+            "heading": "Revenue",
+            "body": "Total revenue is price multiplied by quantity sold. Average revenue is revenue per unit, normally equal to price. Marginal revenue is extra revenue from selling one more unit. A pure-water producer selling 1,000 sachets at ₦20 each earns ₦20,000 total revenue, but discounts to sell more may reduce average revenue."
+          },
+          {
+            "heading": "Profit maximisation",
+            "body": "A firm maximises profit where marginal cost equals marginal revenue, provided price covers average variable cost in the short run. If extra output adds more revenue than cost, expanding raises profit; if it adds more cost than revenue, output should fall. Break-even occurs where total revenue equals total cost and only normal profit is earned."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Fixed cost",
+            "definition": "Cost that does not vary with output in the short run."
+          },
+          {
+            "term": "Marginal cost",
+            "definition": "Extra cost incurred in producing one additional unit."
+          },
+          {
+            "term": "Break-even point",
+            "definition": "Output where total revenue equals total cost."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A firm produces 100 units at total cost ₦50,000 and 101 units at ₦50,400. Find marginal cost.",
+            "steps": [
+              "Marginal cost is change in total cost.",
+              "Subtract ₦50,000 from ₦50,400.",
+              "Extra unit costs ₦400."
+            ],
+            "answer": "Marginal cost of the 101st unit is ₦400."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Rent of a shop is an example of.",
+          "options": [
+            {
+              "id": "a",
+              "text": "variable cost"
+            },
+            {
+              "id": "b",
+              "text": "fixed cost"
+            },
+            {
+              "id": "c",
+              "text": "marginal cost"
+            },
+            {
+              "id": "d",
+              "text": "average revenue"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Rent does not change with daily output in the short run."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Profit is maximised where marginal cost equals marginal revenue.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Beyond that point extra cost exceeds extra revenue and profit falls."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Total cost is ₦90,000 for 300 units. What is average cost in naira?",
+          "answer_key": {
+            "value": 300
+          },
+          "explanation": "₦90,000 ÷ 300 = ₦300 per unit."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Money and banking",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "From cowries to bank transfers and mobile money, money makes exchange easier. Nigerian banks and the Central Bank of Nigeria influence credit, payments and economic stability.",
+        "learning_objectives": [
+          "Explain functions and qualities of money.",
+          "Distinguish types of banks and their functions.",
+          "Explain roles of the Central Bank of Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Functions of money",
+            "body": "Money serves as medium of exchange, measure of value, store of value and standard for deferred payment. Good money is generally acceptable, portable, durable, divisible, homogeneous and relatively scarce. Without money, barter requires double coincidence of wants: a yam farmer wanting shoes must find a shoemaker who wants yam."
+          },
+          {
+            "heading": "Commercial and other banks",
+            "body": "Commercial banks accept deposits, grant loans and overdrafts, transfer funds, finance trade and provide cards and mobile banking. Development banks finance agriculture and industry, merchant banks serve large firms, and microfinance banks support small traders and artisans. Banks create credit but must keep reserves and manage risk to protect depositors."
+          },
+          {
+            "heading": "Central Bank of Nigeria",
+            "body": "The Central Bank of Nigeria issues currency, acts as banker to government and commercial banks, manages foreign reserves and regulates the banking system. Through monetary policy, such as adjusting interest rates and reserve requirements, it tries to control inflation, stabilise the naira and support growth. It also supervises banks to protect the payment system."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Money",
+            "definition": "Anything generally accepted as medium of exchange and measure of value."
+          },
+          {
+            "term": "Central bank",
+            "definition": "Apex bank that issues currency and regulates the banking system."
+          },
+          {
+            "term": "Overdraft",
+            "definition": "Facility allowing a customer to withdraw more than the account balance."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A trader deposits ₦200,000 and the bank must keep 20 percent as reserve. How much can it lend from this deposit?",
+            "steps": [
+              "Calculate reserve as 20 percent of ₦200,000, which is ₦40,000.",
+              "Subtract reserve from deposit.",
+              "Lendable amount is ₦160,000."
+            ],
+            "answer": "The bank can lend ₦160,000 after keeping ₦40,000 reserve."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which institution issues Nigeria's currency?",
+          "options": [
+            {
+              "id": "a",
+              "text": "commercial banks"
+            },
+            {
+              "id": "b",
+              "text": "microfinance banks"
+            },
+            {
+              "id": "c",
+              "text": "Central Bank of Nigeria"
+            },
+            {
+              "id": "d",
+              "text": "stock exchange"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Only the Central Bank of Nigeria issues legal tender currency."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Barter is efficient because it needs no double coincidence of wants.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Barter requires each party to want what the other offers, which is its major difficulty."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A deposit of ₦500,000 has a 10 percent reserve requirement. How many naira must be kept as reserve?",
+          "answer_key": {
+            "value": 50000
+          },
+          "explanation": "10 percent of ₦500,000 is ₦50,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Inflation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "When prices of food, transport and rent keep rising, money buys less and families struggle. Inflation has causes and effects that governments try to control without killing growth.",
+        "learning_objectives": [
+          "Define inflation and distinguish its types.",
+          "Explain causes of inflation in Nigeria.",
+          "Evaluate effects and measures to control inflation."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and types",
+            "body": "Inflation is a persistent rise in the general price level, reducing the purchasing power of money. Demand-pull inflation occurs when total demand exceeds supply; cost-push inflation arises from rising wages, fuel or import costs. Creeping inflation is slow, galloping inflation is rapid, and hyperinflation is extreme and destroys confidence in money."
+          },
+          {
+            "heading": "Causes in Nigeria",
+            "body": "Inflation in Nigeria is driven by high food and transport costs, exchange-rate depreciation raising import prices, insecurity reducing farm output, excess money supply and government deficits financed by borrowing. Poor infrastructure raises production costs, while seasonal shortages and speculation can push prices of staples sharply upward. In Nigerian schools and workplaces, applying causes in Nigeria carefully helps learners connect inflation to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Effects and control",
+            "body": "Inflation hurts fixed-income earners, savers and pensioners, discourages saving and long-term planning, and can trigger wage demands. Debtors may gain because they repay in cheaper money. Control measures include tighter monetary policy, increased food production, fiscal discipline, improved transport and power, and targeted subsidies rather than general price controls."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Inflation",
+            "definition": "Persistent rise in general price level reducing purchasing power."
+          },
+          {
+            "term": "Demand-pull inflation",
+            "definition": "Inflation caused by excess aggregate demand over supply."
+          },
+          {
+            "term": "Purchasing power",
+            "definition": "Quantity of goods and services money can buy."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A basket cost ₦10,000 last year and ₦11,500 this year. Calculate the inflation rate.",
+            "steps": [
+              "Find increase of ₦1,500.",
+              "Divide increase by original ₦10,000.",
+              "Multiply by 100 to get 15 percent."
+            ],
+            "answer": "Inflation rate is 15 percent."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Inflation reduces the.",
+          "options": [
+            {
+              "id": "a",
+              "text": "face value printed on notes"
+            },
+            {
+              "id": "b",
+              "text": "number of banks"
+            },
+            {
+              "id": "c",
+              "text": "quantity of land"
+            },
+            {
+              "id": "d",
+              "text": "purchasing power of money"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Rising prices mean each naira buys fewer goods and services."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fixed-income earners usually gain from high inflation.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Their incomes stay constant while prices rise, so real income falls."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Prices rise from an index of 200 to 230. What is the percentage increase?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "(230 − 200) ÷ 200 × 100 = 15 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Unemployment",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Many Nigerian graduates and school leavers search long for work while farms and factories complain of skill shortages. Unemployment wastes human resources and fuels poverty and crime.",
+        "learning_objectives": [
+          "Define unemployment and distinguish its types.",
+          "Explain causes of unemployment in Nigeria.",
+          "Suggest measures to reduce unemployment."
+        ],
+        "sections": [
+          {
+            "heading": "Types of unemployment",
+            "body": "Frictional unemployment occurs between jobs; structural unemployment arises when skills do not match available jobs; cyclical unemployment follows downturns in demand. Seasonal unemployment affects farm and construction workers in off-seasons, while disguised unemployment occurs where extra workers add little output, common in some family farms and offices. For everyday life in Nigeria, types of unemployment matters because sound decisions about unemployment affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Causes",
+            "body": "Causes include rapid population growth, poor quality or irrelevant education, rural-urban migration, low investment, unreliable power, weak infrastructure and decline of industries. In Nigeria, many youths seek white-collar jobs while technical and agricultural skills are undervalued. Corruption and inconsistent policies also discourage businesses that could create jobs. Teachers can deepen understanding of causes through discussion, local case examples and short exercises that require students to apply unemployment rather than merely memorise definitions."
+          },
+          {
+            "heading": "Solutions and effects",
+            "body": "Solutions include quality technical and vocational education, support for small businesses, agricultural modernisation, infrastructure investment, stable power and credit access. Entrepreneurship training and digital skills help youths create work. Unemployment reduces income and tax revenue, increases dependency and crime, and wastes years of schooling if not addressed. When answering WAEC-style questions on solutions and effects, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in unemployment."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Unemployment",
+            "definition": "Situation where people willing and able to work cannot find jobs."
+          },
+          {
+            "term": "Structural unemployment",
+            "definition": "Joblessness caused by mismatch between skills and available jobs."
+          },
+          {
+            "term": "Disguised unemployment",
+            "definition": "Excess workers whose removal would not reduce output."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A graduate trained only in typing cannot fill vacancies for solar technicians. What type of unemployment is this?",
+            "steps": [
+              "Jobs exist but skills do not match.",
+              "Mismatch is the key feature.",
+              "Classify it as structural unemployment."
+            ],
+            "answer": "It is structural unemployment caused by skill mismatch."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Unemployment between leaving one job and starting another is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "frictional"
+            },
+            {
+              "id": "b",
+              "text": "seasonal"
+            },
+            {
+              "id": "c",
+              "text": "disguised"
+            },
+            {
+              "id": "d",
+              "text": "cyclical"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Short job-search periods cause frictional unemployment."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Rural-urban migration can worsen urban unemployment.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "More job seekers compete for limited city jobs, raising urban unemployment."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Labour force is 2,000 people and 300 are unemployed. What is the unemployment rate in percent?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "300 ÷ 2,000 × 100 = 15 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "National income",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Gross domestic product tells how much Nigeria produces, but not how fairly income is shared or whether families feel better off. National income concepts help compare performance over time.",
+        "learning_objectives": [
+          "Define GDP, GNP and national income.",
+          "Explain methods of measuring national income.",
+          "State uses and limitations of national income statistics."
+        ],
+        "sections": [
+          {
+            "heading": "Key concepts",
+            "body": "Gross domestic product is the market value of final goods and services produced within a country in a year. Gross national product adjusts GDP for net income from abroad: earnings of Nigerians overseas minus earnings of foreigners in Nigeria. National income is net national product at factor cost, representing income earned by factors of production."
+          },
+          {
+            "heading": "Measurement methods",
+            "body": "The output method sums value added by each industry to avoid double counting. The income method sums wages, rent, interest and profit. The expenditure method sums consumption, investment, government spending and net exports. All three should give similar totals if data are accurate, which is difficult where informal trade is large."
+          },
+          {
+            "heading": "Uses and limitations",
+            "body": "National income data help government plan budgets, compare growth, assess living standards through per capita income and guide investment. Limitations include unrecorded informal activity, subsistence production, price changes, income inequality, environmental damage and unpaid household work. Nigeria's GDP may rise from oil while ordinary families see little improvement."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Gross domestic product",
+            "definition": "Market value of final goods and services produced within a country in a year."
+          },
+          {
+            "term": "Value added",
+            "definition": "Value of output minus cost of intermediate inputs."
+          },
+          {
+            "term": "Per capita income",
+            "definition": "National income divided by total population."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "GDP is ₦600 billion, income from abroad is ₦30 billion and income paid abroad is ₦50 billion. Find GNP.",
+            "steps": [
+              "Net income from abroad is ₦30bn minus ₦50bn, equal to minus ₦20bn.",
+              "Add net income to GDP.",
+              "GNP equals ₦580 billion."
+            ],
+            "answer": "GNP is ₦580 billion."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "To avoid double counting, the output method uses.",
+          "options": [
+            {
+              "id": "a",
+              "text": "gross sales at every stage"
+            },
+            {
+              "id": "b",
+              "text": "value added"
+            },
+            {
+              "id": "c",
+              "text": "only imported goods"
+            },
+            {
+              "id": "d",
+              "text": "tax revenue alone"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Value added counts only new value created at each stage."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: High GDP always means income is fairly distributed.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "GDP measures total output, not how income is shared among citizens."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "National income is ₦900 billion and population is 3 million in a model economy. What is per capita income in naira?",
+          "answer_key": {
+            "value": 300000
+          },
+          "explanation": "₦900 billion ÷ 3 million = ₦300,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Public finance and taxation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Government needs revenue for roads, schools and security, raised mainly through taxes, oil receipts and borrowing. How it taxes and spends affects equity, investment and growth.",
+        "learning_objectives": [
+          "Explain sources of government revenue and types of expenditure.",
+          "Distinguish direct and indirect taxes and principles of taxation.",
+          "Evaluate effects of taxation and public debt."
+        ],
+        "sections": [
+          {
+            "heading": "Revenue and expenditure",
+            "body": "Government revenue comes from taxes, crude oil sales, customs duties, fees, fines and borrowing. Recurrent expenditure pays salaries, overheads and debt interest, while capital expenditure builds roads, schools, hospitals and power projects. A budget deficit occurs when expenditure exceeds revenue; a surplus occurs when revenue exceeds expenditure. Students should note common misconceptions about revenue and expenditure, compare similar concepts carefully and practise explaining public finance and taxation with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Taxes and principles",
+            "body": "Direct taxes, such as personal income tax and company tax, are paid by those on whom they are imposed. Indirect taxes, such as VAT and customs duties, are collected through goods and services. Good taxation follows equity, certainty, convenience and economy: people should know what to pay, pay according to ability and collection should be cheap."
+          },
+          {
+            "heading": "Effects and debt",
+            "body": "Taxes can redistribute income, discourage harmful consumption and fund development, but excessive or multiple taxes discourage business and encourage evasion. Public debt can finance productive infrastructure, yet heavy borrowing raises interest payments and may crowd out private investment. Nigeria must widen the tax net fairly rather than overburdening few formal firms."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Direct tax",
+            "definition": "Tax paid directly by the person or firm on whom it is imposed."
+          },
+          {
+            "term": "Value added tax",
+            "definition": "Indirect tax charged on value added at each stage of production and distribution."
+          },
+          {
+            "term": "Budget deficit",
+            "definition": "Excess of government expenditure over revenue."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A worker earns ₦300,000 yearly and pays income tax at 10 percent. How much tax is paid?",
+            "steps": [
+              "Apply 10 percent to ₦300,000.",
+              "Calculate ₦30,000.",
+              "State tax payable."
+            ],
+            "answer": "Income tax payable is ₦30,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which of these is an indirect tax?",
+          "options": [
+            {
+              "id": "a",
+              "text": "personal income tax"
+            },
+            {
+              "id": "b",
+              "text": "company income tax"
+            },
+            {
+              "id": "c",
+              "text": "value added tax"
+            },
+            {
+              "id": "d",
+              "text": "capital gains tax"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "VAT is collected through prices of goods and services."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Capital expenditure is spending on salaries and stationery.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Salaries are recurrent expenditure; capital expenditure creates lasting assets."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Government revenue is ₦800 billion and expenditure is ₦950 billion. What is the deficit in billions of naira?",
+          "answer_key": {
+            "value": 150
+          },
+          "explanation": "₦950bn − ₦800bn = ₦150 billion deficit."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Agriculture and industrialisation in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Agriculture employs many Nigerians and feeds the nation, while industry adds value to raw materials. Linking farms to factories is central to jobs, exports and food security.",
+        "learning_objectives": [
+          "Explain importance and problems of agriculture in Nigeria.",
+          "Distinguish types of industries and location factors.",
+          "Suggest ways to promote agro-industrial development."
+        ],
+        "sections": [
+          {
+            "heading": "Importance and problems of agriculture",
+            "body": "Agriculture provides food, employment, raw materials for industries, export earnings and market for manufactured goods. Problems include small farm holdings, crude tools, poor roads and storage, inadequate credit, pests, climate change, insecurity and low use of irrigation and improved inputs. Post-harvest losses of tomatoes and grains waste farmers' income."
+          },
+          {
+            "heading": "Industry and location",
+            "body": "Extractive industries obtain raw materials, manufacturing transforms them, and construction builds infrastructure. Industry location depends on raw materials, power, labour, transport, market, water and government policy. Cement plants locate near limestone, while many factories cluster in Lagos and Ogun because of ports, markets and infrastructure despite congestion. Careful note-making on industry and location, with headings, examples and key terms, gives learners a reliable revision base for agriculture and industrialisation in Nigeria and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Promoting development",
+            "body": "Government and private investors should improve rural roads, power, irrigation, storage, research, credit and extension services. Agro-processing zones near farms can turn cassava into starch, tomatoes into paste and cocoa into chocolate, creating rural jobs. Stable policies, security and quality standards help Nigerian products compete locally and abroad."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Agro-processing",
+            "definition": "Transforming farm produce into higher-value products."
+          },
+          {
+            "term": "Industrialisation",
+            "definition": "Growth of manufacturing and mechanised production in an economy."
+          },
+          {
+            "term": "Post-harvest loss",
+            "definition": "Spoilage or damage of produce after harvesting."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why should a tomato paste factory locate near tomato farms in the north?",
+            "steps": [
+              "Tomatoes are bulky and perishable.",
+              "Locating near farms cuts transport cost and spoilage.",
+              "Fresh supply improves quality and continuity."
+            ],
+            "answer": "Nearness to farms reduces transport cost and post-harvest losses."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A major problem of Nigerian agriculture is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "excess irrigation everywhere"
+            },
+            {
+              "id": "b",
+              "text": "too much mechanisation"
+            },
+            {
+              "id": "c",
+              "text": "absence of farmland"
+            },
+            {
+              "id": "d",
+              "text": "poor storage and transport"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Poor storage and roads cause heavy post-harvest losses."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Industrialisation reduces dependence on raw material exports.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Processing adds value locally and diversifies export earnings."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A farmer harvests 400 baskets of tomatoes and loses 60 to spoilage. How many baskets remain for sale?",
+          "answer_key": {
+            "value": 340
+          },
+          "explanation": "400 − 60 = 340 baskets."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "International trade",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria exports crude oil and cocoa and imports machinery, medicines and some food. Trade allows specialisation but exposes the economy to world price shocks and foreign competition.",
+        "learning_objectives": [
+          "Explain reasons for international trade and comparative advantage.",
+          "Distinguish visible and invisible trade.",
+          "Evaluate advantages and disadvantages of trade for Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Basis of trade",
+            "body": "Countries trade because resources, climate, skills and technology differ. Absolute advantage means producing a good more efficiently than another country; comparative advantage means producing it at lower opportunity cost. Even if Nigeria is better at two goods, specialising where its advantage is greatest and trading can raise total output."
+          },
+          {
+            "heading": "Visible and invisible trade",
+            "body": "Visible trade is exchange of physical goods such as crude oil, cocoa, cars and machinery. Invisible trade covers services like shipping, insurance, tourism, banking and education abroad. Nigeria earns foreign exchange mainly from visible oil exports but spends heavily on invisible services and imports, affecting its external balance."
+          },
+          {
+            "heading": "Benefits and problems",
+            "body": "Trade widens consumer choice, lowers prices through competition, earns foreign exchange and encourages specialisation. Problems include dependence on imports, dumping of cheap foreign goods, loss of jobs in weak industries and vulnerability to oil price falls. Nigeria should diversify exports and improve quality rather than rely on protection alone."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Comparative advantage",
+            "definition": "Ability to produce a good at lower opportunity cost than another country."
+          },
+          {
+            "term": "Visible trade",
+            "definition": "International exchange of physical goods."
+          },
+          {
+            "term": "Dumping",
+            "definition": "Selling exports abroad below cost or home price to capture markets."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Country A gives up 2 units of cloth for 1 unit of rice; country B gives up 3 units of cloth. Who has comparative advantage in rice?",
+            "steps": [
+              "Compare opportunity costs of rice.",
+              "A sacrifices less cloth than B.",
+              "A has comparative advantage in rice."
+            ],
+            "answer": "Country A has comparative advantage in rice production."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Trade in shipping and insurance services is called.",
+          "options": [
+            {
+              "id": "a",
+              "text": "invisible trade"
+            },
+            {
+              "id": "b",
+              "text": "visible trade"
+            },
+            {
+              "id": "c",
+              "text": "barter trade"
+            },
+            {
+              "id": "d",
+              "text": "internal trade"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Services exchanged internationally form invisible trade."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: International trade eliminates the need for specialisation.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Trade encourages countries to specialise according to comparative advantage."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Exports are ₦900 billion and imports are ₦700 billion. What is the visible trade balance in billions of naira?",
+          "answer_key": {
+            "value": 200
+          },
+          "explanation": "₦900bn − ₦700bn = ₦200 billion surplus."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Balance of payments",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The balance of payments records Nigeria's transactions with the rest of the world. Persistent deficits drain foreign reserves and pressure the naira, while surpluses build buffers.",
+        "learning_objectives": [
+          "Define balance of payments and its main accounts.",
+          "Distinguish balance of trade from balance of payments.",
+          "Explain causes and correction of balance of payments deficit."
+        ],
+        "sections": [
+          {
+            "heading": "Components",
+            "body": "The balance of payments records all economic transactions between residents of a country and the rest of the world in a year. The current account covers visible trade, invisible services, income and transfers such as remittances. The capital and financial account records investment, loans and reserve changes. Overall, accounts balance through reserve movements."
+          },
+          {
+            "heading": "Trade balance versus payments balance",
+            "body": "Balance of trade considers only visible exports and imports. Balance of payments is broader, including services, income, remittances, foreign investment and loans. Nigeria may have a visible trade surplus from oil yet face payments pressure if imports of services, debt payments and capital outflows are large. Teachers can deepen understanding of trade balance versus payments balance through discussion, local case examples and short exercises that require students to apply balance of payments rather than merely memorise definitions."
+          },
+          {
+            "heading": "Deficit causes and correction",
+            "body": "Deficits arise from excessive imports, low export diversification, falling oil prices, capital flight and heavy debt servicing. Correction measures include export promotion, import substitution where efficient, exchange-rate adjustment, attracting foreign investment and prudent borrowing. Harsh import bans alone may raise prices and encourage smuggling without fixing production weaknesses."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Balance of payments",
+            "definition": "Record of all economic transactions between a country and the rest of the world."
+          },
+          {
+            "term": "Current account",
+            "definition": "Section recording trade in goods, services, income and transfers."
+          },
+          {
+            "term": "Foreign reserves",
+            "definition": "Foreign currency and assets held by the central bank for external payments."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Visible exports ₦500bn, visible imports ₦420bn, invisible receipts ₦60bn, invisible payments ₦110bn. Find current account balance ignoring transfers.",
+            "steps": [
+              "Visible balance is ₦80bn surplus.",
+              "Invisible balance is ₦50bn deficit.",
+              "Net current balance is ₦30bn surplus."
+            ],
+            "answer": "Current account surplus is ₦30 billion."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Remittances from Nigerians abroad are recorded in the.",
+          "options": [
+            {
+              "id": "a",
+              "text": "capital account only"
+            },
+            {
+              "id": "b",
+              "text": "current account"
+            },
+            {
+              "id": "c",
+              "text": "visible trade account"
+            },
+            {
+              "id": "d",
+              "text": "government budget"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Remittances are transfers in the current account."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Balance of trade includes services such as tourism.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Balance of trade covers only visible goods; services enter the wider balance of payments."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Exports total ₦650 billion and imports ₦720 billion. What is the deficit in billions of naira?",
+          "answer_key": {
+            "value": 70
+          },
+          "explanation": "₦720bn − ₦650bn = ₦70 billion deficit."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Exchange rates and foreign exchange",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The naira's value against the dollar affects prices of imported fuel, medicines, phones and school fees abroad. Exchange-rate policy must balance competitiveness, inflation and reserves.",
+        "learning_objectives": [
+          "Define exchange rate and distinguish appreciation from depreciation.",
+          "Explain factors affecting exchange rate.",
+          "Evaluate effects of depreciation on Nigeria's economy."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning",
+            "body": "Exchange rate is the price of one currency in terms of another, such as naira per US dollar. Appreciation means the naira buys more foreign currency; depreciation means it buys less. Under a floating system, demand and supply for foreign exchange determine the rate, though central banks may intervene to reduce volatility."
+          },
+          {
+            "heading": "Determinants",
+            "body": "Exchange rates respond to export earnings, import demand, foreign investment, remittances, interest rates, inflation, speculation and political stability. When oil prices fall, Nigeria earns fewer dollars while demand for imports remains, pressuring the naira downward. Higher domestic interest rates may attract foreign funds but can hurt local borrowers."
+          },
+          {
+            "heading": "Effects of depreciation",
+            "body": "Depreciation makes imports dearer, raising inflation for fuel, food and equipment, but makes Nigerian exports cheaper abroad and may encourage local production. Firms with dollar debts suffer, while exporters and recipients of remittances gain in naira terms. Benefits depend on whether Nigeria can expand non-oil exports and substitute imports efficiently."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Exchange rate",
+            "definition": "Price of one currency expressed in terms of another."
+          },
+          {
+            "term": "Depreciation",
+            "definition": "Fall in value of a currency relative to foreign currencies."
+          },
+          {
+            "term": "Foreign exchange",
+            "definition": "Foreign currencies used to settle international transactions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A machine costs 2,000 dollars. At ₦1,500 per dollar, what is its naira cost?",
+            "steps": [
+              "Multiply dollar price by exchange rate.",
+              "2,000 × ₦1,500.",
+              "Cost equals ₦3,000,000."
+            ],
+            "answer": "The machine costs ₦3,000,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "If the naira depreciates, imported goods generally become.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cheaper in naira"
+            },
+            {
+              "id": "b",
+              "text": "free"
+            },
+            {
+              "id": "c",
+              "text": "more expensive in naira"
+            },
+            {
+              "id": "d",
+              "text": "unaffected in price"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "More naira are needed to buy the same foreign currency amount."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Depreciation makes a country's exports cheaper to foreign buyers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Foreigners need less of their currency to buy goods priced in the depreciated currency."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "One dollar exchanges for ₦1,400. How many naira are needed to buy 50 dollars?",
+          "answer_key": {
+            "value": 70000
+          },
+          "explanation": "50 × ₦1,400 = ₦70,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Economic growth and development",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Growth means producing more; development means people live better, healthier and freer lives. Nigeria needs both, with growth that creates jobs and reduces poverty across regions.",
+        "learning_objectives": [
+          "Distinguish economic growth from economic development.",
+          "Explain indicators of development.",
+          "Identify obstacles to development in Nigeria and solutions."
+        ],
+        "sections": [
+          {
+            "heading": "Growth versus development",
+            "body": "Economic growth is increase in real national output or income over time. Economic development is broader: improved living standards, education, health, infrastructure, equality and freedom. Oil-led growth may raise GDP while unemployment and poverty remain high, so development requires that growth be inclusive and sustained. Careful note-making on growth versus development, with headings, examples and key terms, gives learners a reliable revision base for economic growth and development and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Indicators",
+            "body": "Development indicators include per capita income, literacy rate, life expectancy, infant mortality, access to clean water and electricity, and human development index. These reveal welfare better than GDP alone. A state with modest income but good schools, clinics and security may offer better life than a richer but unequal and unsafe area."
+          },
+          {
+            "heading": "Obstacles and solutions",
+            "body": "Obstacles include corruption, poor infrastructure, low human capital, insecurity, population pressure, weak institutions and dependence on oil. Solutions involve quality education, reliable power, diversification, transparent governance, support for small businesses and investment in health and agriculture. Consistent policies matter because investors and farmers plan for years ahead. When answering WAEC-style questions on obstacles and solutions, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in economic growth and development."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Economic growth",
+            "definition": "Increase in real output or income of an economy over time."
+          },
+          {
+            "term": "Economic development",
+            "definition": "Improvement in living standards, welfare and capabilities of people."
+          },
+          {
+            "term": "Human development index",
+            "definition": "Composite measure of health, education and income."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "GDP rises 6 percent but unemployment and poverty also rise. Has development necessarily occurred?",
+            "steps": [
+              "Growth is shown by rising GDP.",
+              "Development requires improved welfare and jobs.",
+              "Rising poverty suggests development is doubtful."
+            ],
+            "answer": "Growth occurred, but development has not necessarily occurred."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is the best indicator of development?",
+          "options": [
+            {
+              "id": "a",
+              "text": "oil output alone"
+            },
+            {
+              "id": "b",
+              "text": "number of imported cars"
+            },
+            {
+              "id": "c",
+              "text": "size of government debt"
+            },
+            {
+              "id": "d",
+              "text": "life expectancy and literacy"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Health and education indicators reflect people's welfare directly."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Economic growth and development mean exactly the same thing.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Growth is output increase; development includes welfare, health, education and equity."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Real GDP rises from ₦500 billion to ₦530 billion. What is the growth rate in percent?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "(530 − 500) ÷ 500 × 100 = 6 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Economic integration and ECOWAS",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "West African countries cooperate through ECOWAS to expand markets, ease movement and bargain together. Integration offers opportunities for Nigerian traders but demands policy coordination.",
+        "learning_objectives": [
+          "Define economic integration and its forms.",
+          "Explain aims and achievements of ECOWAS.",
+          "Evaluate problems facing regional integration in West Africa."
+        ],
+        "sections": [
+          {
+            "heading": "Forms of integration",
+            "body": "Economic integration removes barriers to trade and movement among member countries. Forms include free trade area, customs union with common external tariff, common market allowing free movement of labour and capital, and economic union with harmonised policies. Deeper integration increases market size but reduces national policy independence. Students should note common misconceptions about forms of integration, compare similar concepts carefully and practise explaining economic integration and ECOWAS with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "ECOWAS aims",
+            "body": "The Economic Community of West African States aims to promote trade, free movement of persons, regional infrastructure, peace and development among West African countries. Nigerian traders, transporters and manufacturers gain access to a larger market beyond Nigeria's borders, while cooperation helps fight cross-border crime and manage shared rivers and power pools."
+          },
+          {
+            "heading": "Problems",
+            "body": "Problems include similar primary products with little to trade, poor transport links, language differences, political instability, smuggling, weak implementation of agreements and fear that larger economies like Nigeria will dominate. Multiple currencies and inconsistent border procedures raise costs. Success requires infrastructure, trust and production diversification in member states."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Economic integration",
+            "definition": "Cooperation removing trade and movement barriers among countries."
+          },
+          {
+            "term": "Customs union",
+            "definition": "Free trade area with a common external tariff."
+          },
+          {
+            "term": "ECOWAS",
+            "definition": "Economic Community of West African States promoting regional cooperation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why does a customs union go beyond a free trade area?",
+            "steps": [
+              "Free trade area removes internal tariffs.",
+              "Customs union adds common external tariff.",
+              "Members apply same duties to non-members."
+            ],
+            "answer": "A customs union adds a common external tariff to internal free trade."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "ECOWAS mainly promotes cooperation among countries in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "West Africa"
+            },
+            {
+              "id": "b",
+              "text": "East Africa"
+            },
+            {
+              "id": "c",
+              "text": "Southern Africa"
+            },
+            {
+              "id": "d",
+              "text": "North Africa"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "ECOWAS is the West African regional community."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Free movement of labour is a feature of a common market.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Common markets allow labour and capital to move freely among members."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A regional bloc has 15 members and 4 suspend participation. How many remain active?",
+          "answer_key": {
+            "value": 11
+          },
+          "explanation": "15 − 4 = 11 members."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Petroleum and the Nigerian economy",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Crude oil has financed much of Nigeria's budget and foreign exchange since the 1970s, yet dependence brings volatility, environmental damage and neglect of other sectors.",
+        "learning_objectives": [
+          "Explain contributions of petroleum to Nigeria's economy.",
+          "Identify problems of oil dependence.",
+          "Suggest measures for diversification and better oil management."
+        ],
+        "sections": [
+          {
+            "heading": "Contributions",
+            "body": "Petroleum provides major government revenue, foreign exchange, employment in oil and allied industries, energy for transport and power, and raw materials for petrochemicals. Oil income funded roads, universities and states' allocations through federation account. Gas from oil fields can support electricity and fertiliser production if properly harnessed instead of flared."
+          },
+          {
+            "heading": "Problems of dependence",
+            "body": "Dependence exposes Nigeria to global oil price swings, causing budget crises when prices fall. Oil theft, pipeline vandalism, gas flaring and spills damage Niger Delta livelihoods and health. Easy oil revenue encouraged neglect of agriculture and manufacturing, corruption and a strong naira that hurt non-oil exporters, a pattern called Dutch disease."
+          },
+          {
+            "heading": "Diversification",
+            "body": "Nigeria should develop agriculture, manufacturing, solid minerals, tourism, technology and creative industries, while refining more crude locally and using gas for power and industry. Transparent management of oil savings, environmental clean-up and host-community development are essential. Diversification creates jobs and stabilises revenue when oil prices fall. For everyday life in Nigeria, diversification matters because sound decisions about petroleum and the Nigerian economy affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Crude oil",
+            "definition": "Unrefined petroleum extracted from underground deposits."
+          },
+          {
+            "term": "Gas flaring",
+            "definition": "Burning off natural gas produced with crude oil."
+          },
+          {
+            "term": "Diversification",
+            "definition": "Expanding an economy into varied sectors beyond a dominant one."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Oil revenue falls from ₦10 trillion to ₦6 trillion. By what percentage did it fall?",
+            "steps": [
+              "Fall is ₦4 trillion.",
+              "Divide by original ₦10 trillion.",
+              "Percentage fall is 40 percent."
+            ],
+            "answer": "Oil revenue fell by 40 percent."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A major danger of depending mainly on oil revenue is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "too much foreign exchange always"
+            },
+            {
+              "id": "b",
+              "text": "vulnerability to world price changes"
+            },
+            {
+              "id": "c",
+              "text": "absence of government revenue"
+            },
+            {
+              "id": "d",
+              "text": "elimination of imports"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Oil price falls sharply reduce government income and reserves."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Gas flaring harms the environment and wastes a useful resource.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Flaring pollutes air and wastes gas that could generate power or make fertiliser."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A budget of ₦20 trillion receives ₦9 trillion from oil. How many trillion naira come from other sources?",
+          "answer_key": {
+            "value": 11
+          },
+          "explanation": "₦20tn − ₦9tn = ₦11 trillion."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Poverty, income distribution and social welfare",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Despite large resources, many Nigerians cannot afford adequate food, health care or schooling. Reducing poverty requires growth, fair distribution and effective social protection.",
+        "learning_objectives": [
+          "Define poverty and explain its causes.",
+          "Explain income inequality and its effects.",
+          "Evaluate government measures against poverty."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and causes",
+            "body": "Poverty is inability to meet basic needs such as food, shelter, health and education. Absolute poverty means income below a minimum for survival; relative poverty means being far below average living standards. Causes include unemployment, low education, illness, large dependency, insecurity, corruption and unequal access to land and credit."
+          },
+          {
+            "heading": "Inequality effects",
+            "body": "Income inequality is uneven distribution of income and wealth. Moderate differences reward effort, but extreme inequality breeds resentment, crime, poor health and weak demand for local goods because the poor cannot buy much. In Nigeria, rural farmers and informal workers often lack services available in wealthy urban districts."
+          },
+          {
+            "heading": "Poverty reduction",
+            "body": "Measures include quality education, primary health care, rural roads and power, agricultural support, small-business credit, conditional cash transfers and school feeding. Programmes must be transparent, well targeted and linked to jobs, otherwise leakages waste funds. Social welfare improves human capital, which raises future productivity and tax revenue. Careful note-making on poverty reduction, with headings, examples and key terms, gives learners a reliable revision base for poverty, income distribution and social welfare and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Absolute poverty",
+            "definition": "Income insufficient to meet basic survival needs."
+          },
+          {
+            "term": "Income inequality",
+            "definition": "Uneven distribution of income among people or groups."
+          },
+          {
+            "term": "Social welfare",
+            "definition": "Public services and support improving citizens' wellbeing."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "In a survey of 500 households, 180 are below the poverty line. What percentage are poor?",
+            "steps": [
+              "Divide 180 by 500.",
+              "Multiply by 100.",
+              "Poverty rate is 36 percent."
+            ],
+            "answer": "36 percent of households are poor."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which measure most directly reduces poverty in the long run?",
+          "options": [
+            {
+              "id": "a",
+              "text": "printing more money without production"
+            },
+            {
+              "id": "b",
+              "text": "banning all imports"
+            },
+            {
+              "id": "c",
+              "text": "quality education and job creation"
+            },
+            {
+              "id": "d",
+              "text": "raising prices of food"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Education and jobs raise earning capacity sustainably."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Cash transfers alone permanently end poverty without jobs or services.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Transfers help survival but lasting escape needs skills, health and employment."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A town has 1,200 households; 450 receive support. How many households do not receive support?",
+          "answer_key": {
+            "value": 750
+          },
+          "explanation": "1,200 − 450 = 750 households."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Fiscal and monetary policy",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Government spending and taxation, together with central bank control of money and interest rates, steer the economy. Coordinated policies can fight inflation and unemployment without creating new crises.",
+        "learning_objectives": [
+          "Distinguish fiscal policy from monetary policy.",
+          "Explain tools used to fight inflation and recession.",
+          "Evaluate policy challenges in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Fiscal policy",
+            "body": "Fiscal policy is government use of taxation and public expenditure to influence the economy. Expansionary fiscal policy cuts taxes or raises spending to fight recession and unemployment. Contractionary policy raises taxes or reduces spending to curb inflation and deficits. In Nigeria, capital spending on roads and power can stimulate jobs if projects are well executed."
+          },
+          {
+            "heading": "Monetary policy",
+            "body": "Monetary policy is central bank control of money supply, interest rates and credit. Raising interest rates and reserve requirements reduces borrowing and inflation pressure; lowering them encourages credit and investment. The Central Bank of Nigeria also uses open market operations, buying or selling securities to inject or withdraw liquidity from banks."
+          },
+          {
+            "heading": "Coordination and challenges",
+            "body": "Fiscal and monetary policies should complement each other: heavy government borrowing can frustrate central bank efforts against inflation. Challenges include oil revenue volatility, informal economy, weak tax collection, insecurity and time lags before policies work. Policies must protect the poor while maintaining credibility with investors and citizens. A useful revision approach for coordination and challenges is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of fiscal and monetary policy."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Fiscal policy",
+            "definition": "Government use of taxation and expenditure to influence the economy."
+          },
+          {
+            "term": "Monetary policy",
+            "definition": "Central bank control of money supply, credit and interest rates."
+          },
+          {
+            "term": "Open market operations",
+            "definition": "Central bank buying or selling securities to control liquidity."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Inflation is high and government cuts wasteful spending while CBN raises interest rates. What policies are these?",
+            "steps": [
+              "Spending cut is contractionary fiscal policy.",
+              "Rate rise is contractionary monetary policy.",
+              "Both aim to reduce demand and inflation."
+            ],
+            "answer": "Both are contractionary policies against inflation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Raising the monetary policy rate generally tends to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "increase borrowing cheaply"
+            },
+            {
+              "id": "b",
+              "text": "abolish taxation"
+            },
+            {
+              "id": "c",
+              "text": "raise farm output directly"
+            },
+            {
+              "id": "d",
+              "text": "reduce borrowing and inflation pressure"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Higher rates make credit costlier and restrain demand."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fiscal policy is conducted by the central bank alone.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Fiscal policy is government taxation and spending; the central bank conducts monetary policy."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Interest rate rises from 18 percent to 24 percent. By how many percentage points did it rise?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "24 − 18 = 6 percentage points."
+        }
+      ]
+    }
+  ]
+}

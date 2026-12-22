@@ -119,7 +119,8 @@ def session(exam, subject_slug, tier="basic", topic=None):
         "class_level": lesson.get("class_level"), "topic": lesson["title"],
         "tier": tier, "tier_label": TIERS[tier]["label"],
         "tier_focus": TIERS[tier]["focus"], "total_minutes": clock,
-        "label": "AI-drafted, unofficial, not NERDC-authorised. Original practice — not past questions.",
+        "label": ("TEST DRILLER disclaimer: simulated preparation to help you prepare ahead. "
+                    "AI-drafted, unofficial, not NERDC-authorised. Original practice — not past questions."),
         "phases": phases,
         "teaching": {"intro": content.get("intro"),
                      "objectives": content.get("learning_objectives") or [],

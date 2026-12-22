@@ -1,4 +1,4 @@
-"""JAMB TEST / WAEC TEST centre + module after-tests.
+"""TEST DRILLER (simulated exam practice) + module after-tests.
 
 Questions are ORIGINAL practice questions written in exam style. They are not
 JAMB or WAEC past questions and are never labelled as such. Licensed past
@@ -84,7 +84,9 @@ RULES = [
     "When time finishes your answers are marked automatically and your score "
     "is displayed.",
 ]
-LABEL = "Original practice questions in exam style — not past questions of any examination body."
+LABEL = ("TEST DRILLER disclaimer: this is a simulated preparation system to help you "
+         "prepare ahead. Original practice questions in exam style — not past questions "
+         "of any examination body, and not exact past-question drafts.")
 
 
 class TestCentreError(Exception):

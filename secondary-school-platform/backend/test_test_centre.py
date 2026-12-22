@@ -21,11 +21,29 @@ class TestCentreTests(unittest.TestCase):
     def test_catalogue_years_and_label(self):
         data = self.client.get("/api/v1/test-centre").get_json()
         self.assertIn("not past questions of any examination body", data["label"])
+        self.assertIn("TEST DRILLER", data["label"])
+        self.assertIn("simulated", data["label"])
+        self.assertIn("prepare ahead", data["label"])
         self.assertEqual(data["exams"]["JAMB"]["years"][0], 1978)
         self.assertEqual(data["exams"]["JAMB"]["years"][-1], 2026)
         self.assertEqual(data["exams"]["WAEC"]["years"][0], 1952)
         self.assertEqual(len(data["exams"]["JAMB"]["subjects"]), 27)
         self.assertTrue(any("third time" in r for r in data["rules"]))
+
+    def test_test_driller_disclaimer_in_page(self):
+        html = self.client.get("/test-centre").get_data(as_text=True)
+        self.assertIn("TEST DRILLER", html)
+        self.assertIn("Disclaimer", html)
+        self.assertIn("simulated", html)
+        self.assertIn("NOT exact past questions", html)
+        self.assertIn("prepare ahead", html)
+        # disclaimer before the exam tabs and inside the section
+        self.assertLess(html.index("Disclaimer — TEST DRILLER"),
+                        html.index('id="examTabs"'))
+        self.assertIn('id="sectionDisclaimer"', html)
+        self.assertIn("JAMB TEST DRILLER", html)
+        # module after-test stays distinct/free
+        self.assertIn("Module after-test", html)
 
     def test_modules_218(self):
         data = self.client.get("/api/v1/modules").get_json()

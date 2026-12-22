@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<title>Think Tank Test Centre — JAMB TEST &amp; WAEC TEST</title>
+<title>Think Tank TEST DRILLER — Simulated Exam Practice (Not Past Questions)</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.5 system-ui,sans-serif}
 header{background:#101b35;color:#fff;padding:18px 5vw}header b{font-size:22px}
@@ -18,13 +18,20 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 .free{display:inline-block;background:#137a4a;color:#fff;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:900;vertical-align:middle}
 .bundle select{width:auto;min-width:230px}
 .bundle label{display:inline-block;margin:0 8px 0 0}
+.disclaimer{background:#fff3df;border:2px solid #f59e0b;color:#7c2d12;padding:14px 16px;border-radius:12px;margin:14px 0;font-weight:600}
+.disclaimer strong{display:block;font-size:16px;margin-bottom:4px}
 .noselect{user-select:none;-webkit-user-select:none}.score{font-size:34px;font-weight:800}
-</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Practise JAMB and WAEC-style questions for SS1–SS3 subjects on Think Tank, with timed tests and instant feedback."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank Test Centre — JAMB &amp; WAEC Practice"><meta property="og:description" content="Practise JAMB and WAEC-style questions for SS1–SS3 subjects on Think Tank, with timed tests and instant feedback."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank Test Centre — JAMB &amp; WAEC Practice"><meta name="twitter:description" content="Practise JAMB and WAEC-style questions for SS1–SS3 subjects on Think Tank, with timed tests and instant feedback."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg"><link rel="apple-touch-icon" href="/icons/icon.svg"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
-<body><header><b>Think Tank</b><div>Test Centre · <a href="/fun.html" style="color:#6ee7bd">🎮 Fun Zone</a> · <a href="/index.html" style="color:#cfe0ff">Home</a></div></header><main>
+</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="TEST DRILLER: simulated exam practice on Think Tank. Original questions in exam style — not exact past questions — to help you prepare ahead."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank TEST DRILLER — Simulated Exam Practice"><meta property="og:description" content="TEST DRILLER: simulated exam practice on Think Tank. Original questions in exam style — not exact past questions — to help you prepare ahead."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank TEST DRILLER — Simulated Exam Practice"><meta name="twitter:description" content="TEST DRILLER: simulated exam practice on Think Tank. Original questions in exam style — not exact past questions — to help you prepare ahead."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg"><link rel="apple-touch-icon" href="/icons/icon.svg"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
+<body><header><b>Think Tank</b><div>TEST DRILLER · <a href="/fun.html" style="color:#6ee7bd">🎮 Fun Zone</a> · <a href="/index.html" style="color:#cfe0ff">Home</a></div></header><main>
 <section id="setup" class="card">
-<h1>Exam Test Centre</h1><p class="muted">ALL examination practices ₦5,000/week each · Basic/Advanced/Pro 30-minute deep study included.</p>
-<p class="muted" id="label">Original practice questions in exam style — not JAMB/WAEC past questions. Sign in first if asked.</p>
+<h1>TEST DRILLER</h1><p class="muted">Simulated examination practice — ALL examination sections ₦5,000/week each · Basic/Advanced/Pro 30-minute deep study included.</p>
+<div class="disclaimer" role="note" aria-label="TEST DRILLER disclaimer"><strong>⚠️ Disclaimer — TEST DRILLER</strong>
+This is a <b>simulated</b> preparation system to help you prepare ahead. These are original practice questions in exam style — <b>NOT exact past questions</b> and not copied from JAMB, WAEC or any other examination body.</div>
+<p class="muted" id="label">TEST DRILLER disclaimer: simulated practice with original questions in exam style — not past questions of any examination body. Sign in first if asked.</p>
 <div class="tabs" role="tablist" id="examTabs"></div>
+<h2 id="sectionTitle">JAMB TEST DRILLER</h2>
+<div class="disclaimer" id="sectionDisclaimer" role="note"><strong>⚠️ Disclaimer — <span id="sectionDisclaimerName">JAMB TEST DRILLER</span></strong>
+<span id="sectionDisclaimerText">This is a simulated preparation system to help you prepare ahead. These are original practice questions in exam style — NOT exact past questions and not copied from any examination body.</span></div>
 <div class="bundle" id="bundleBanner" aria-live="polite">
 <p style="margin:0 0 8px"><strong id="bundleTitle">🎟️ Pass required</strong></p>
 <p style="margin:0 0 10px" id="bundleText">Every examination practice is <span class="price">₦5,000/week</span> each in Nigeria, with Basic/Advanced/Pro 30-minute deep study. Course modules and module after-tests are <span class="free">FREE</span>.</p>
@@ -35,7 +42,7 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 <option value="LR">Liberia (LR) — LRD 240 / service</option>
 <option value="GM">The Gambia (GM) — GMD 100 / service</option>
 </select></p>
-<p class="row" style="justify-content:flex-start;margin:0"><button class="btn" id="bundleBuy">Buy JAMB TEST — ₦5,000/week</button>
+<p class="row" style="justify-content:flex-start;margin:0"><button class="btn" id="bundleBuy">Buy JAMB TEST DRILLER — ₦5,000/week</button>
 <button class="btn" id="bundleBuyAll">Buy All-Access — ₦4,000/week</button>
 <button class="btn secondary" id="bundleRedeem">Redeem a free week</button></p>
 <p class="muted" id="bundleMsg" aria-live="polite" style="margin:8px 0 0"></p>
@@ -51,7 +58,7 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 <input id="count" type="number" min="1" max="200" value="20">
 <p class="muted" id="timing"></p></div>
 </div>
-<h2>Test rules — read before you start</h2><ol id="rules"></ol>
+<h2>TEST DRILLER rules — read before you start</h2><ol id="rules"></ol>
 <label><input type="checkbox" id="agree" style="width:auto"> I agree to these rules.</label>
 <p><button class="btn" id="start" disabled>Start test</button></p>
 <p class="muted" id="msg" aria-live="polite"></p>
@@ -59,7 +66,9 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 </section>
 
 <section class="card" id="studyCard">
-<h2>⏱️ 30-Minute Deep Study Session</h2>
+<h2>⏱️ TEST DRILLER — 30-Minute Deep Study Session</h2>
+<div class="disclaimer" role="note"><strong>⚠️ Disclaimer — TEST DRILLER study session</strong>
+Simulated preparation to help you prepare ahead: original practice in exam style — NOT exact past questions and not copied from any examination body.</div>
 <p class="muted">Basic → Advanced → Pro. Timed plan, deep teaching, worked solutions, drills and exam traps for one topic in exactly 30 minutes.</p>
 <div class="grid">
 <div><label for="tier">Tier</label><select id="tier"><option value="basic">Basic — learn it properly</option><option value="advanced">Advanced — master and apply</option><option value="pro">Pro — exam-day speed</option></select></div>
@@ -70,6 +79,7 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 </section>
 <section id="test" class="card hidden noselect">
 <div class="row"><strong id="testName"></strong><span class="timer" id="timer"></span></div>
+<p class="disclaimer" id="testDisclaimer" role="note" style="margin:10px 0">⚠️ <b>Disclaimer:</b> TEST DRILLER is a simulated preparation system — original practice questions in exam style, NOT exact past questions from any examination body.</p>
 <p class="warn hidden" id="warning" role="alert"></p>
 <div id="questionArea"></div>
 <div class="row"><button class="btn secondary" id="prev">Previous</button>
@@ -78,9 +88,9 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 </section>
 
 <section id="result" class="card hidden">
-<h2>Your result</h2><p class="score" id="score"></p><p id="resultMsg"></p>
+<h2 id="resultTitle">Your TEST DRILLER result</h2><p class="score" id="score"></p><p id="resultMsg"></p>
 <p><label style="display:flex;gap:10px;align-items:center;font-weight:700;cursor:pointer"><input type="checkbox" id="memeToggle" style="width:22px;height:22px"> 😂 Meme mode — explain it like a meme</label></p><div id="review"></div>
-<p><button class="btn" onclick="location.reload()">Back to Test Centre</button></p>
+<p><button class="btn" onclick="location.reload()">Back to TEST DRILLER</button></p>
 </section>
 </main>
 <script>
@@ -150,25 +160,25 @@ function showBundle(){
  const c=COUNTRIES[selectedCountry()];
  if(state.active){
   $("bundleBanner").classList.add("active");
-  $("bundleTitle").textContent="✅ "+kind+" TEST active"+(state.viaAllAccess?" via All-Access":"");
-  $("bundleText").textContent="Your "+kind+" TEST pass is active"+
+  $("bundleTitle").textContent="✅ "+kind+" TEST DRILLER active"+(state.viaAllAccess?" via All-Access":"");
+  $("bundleText").textContent="Your "+kind+" TEST DRILLER pass is active"+
    (state.expiresAt?" until "+new Date(state.expiresAt).toLocaleString():"")+
    " — good luck! 🍀 Buying again adds another week. Module after-tests stay FREE.";
  }else{
   $("bundleBanner").classList.remove("active");
-  $("bundleTitle").textContent="🎟️ "+kind+" TEST pass required";
-  $("bundleText").textContent=kind+" TEST is "+examPriceText()+"/week in "+c.label+
+  $("bundleTitle").textContent="🎟️ "+kind+" TEST DRILLER pass required";
+  $("bundleText").textContent=kind+" TEST DRILLER is "+examPriceText()+"/week in "+c.label+
    " ("+c.currency+" "+c.perService.toLocaleString()+"). Or get All-Access — Study Partners, "+
-   "Exam Plan, JAMB TEST and WAEC TEST — for "+priceText(2)+"/week ("+c.currency+" "+
+   "Exam Plan, JAMB TEST DRILLER and WAEC TEST DRILLER — for "+priceText(2)+"/week ("+c.currency+" "+
    (c.perService*2).toLocaleString()+"). Course modules and module after-tests are FREE."+
    (state.credits>0?" You have "+state.credits+" free-week credit"+(state.credits===1?"":"s")+" to redeem. 🎁":"");
  }
- $("bundleBuy").textContent="Buy "+examMeta().label+" TEST — "+examPriceText()+"/week";
+ $("bundleBuy").textContent="Buy "+examMeta().label+" TEST DRILLER — "+examPriceText()+"/week";
 $("bundleBuyAll").textContent="Buy All-Access — "+priceText(2)+"/week";
  $("bundleBuyAll").disabled=allState.active&&!state.viaAllAccess;
  $("bundleRedeem").disabled=state.known&&state.credits<=0;
  $("bundleRedeem").textContent=state.credits>0
-  ?"Redeem a free week of "+kind+" TEST ("+state.credits+" left)"
+  ?"Redeem a free week of "+kind+" TEST DRILLER ("+state.credits+" left)"
   :"Redeem a free week"+(state.known?" (none yet)":"");
 }
 async function loadBundle(){
@@ -196,7 +206,7 @@ $("bundleRedeem").onclick=async()=>{
  try{
   await api("/api/v1/advanced/bundle/redeem",
    {method:"POST",body:JSON.stringify({service_code:serviceCode()})});
-  $("bundleMsg").textContent="🎉 Free week redeemed! "+kind+" TEST is unlocked.";
+  $("bundleMsg").textContent="🎉 Free week redeemed! "+kind+" TEST DRILLER is unlocked.";
   await loadBundle();
  }catch(e){
   $("bundleMsg").textContent=(e.status===401||e.status===403)?"Sign in first, then redeem your free week.":"Could not redeem — you may have no free-week credit left.";
@@ -212,6 +222,13 @@ $("country").addEventListener("change",()=>{
  showBundle();
 });
 function selectKind(k){kind=k;
+ if(k==="module"){$("sectionTitle").textContent="Module after-test · FREE";
+  $("sectionDisclaimerName").textContent="Module after-test";
+  $("sectionDisclaimerText").textContent="Free module after-test (not an examination section): original practice questions to check what you just learnt — not past questions of any examination body.";}
+ else{const lbl=(catalogue&&catalogue.exams[k])?catalogue.exams[k].label:k;
+  $("sectionTitle").textContent=lbl+" TEST DRILLER";
+  $("sectionDisclaimerName").textContent=lbl+" TEST DRILLER";
+  $("sectionDisclaimerText").textContent="This is a simulated preparation system to help you prepare ahead. These are original practice questions in "+lbl+" exam style — NOT exact past questions and not copied from any examination body.";}
  document.querySelectorAll("#examTabs button").forEach(x=>x.setAttribute("aria-selected",x.dataset.kind===k?"true":"false"));
  $("yearWrap").classList.toggle("hidden",kind==="module");
  $("classWrap").classList.toggle("hidden",kind!=="module");
@@ -219,10 +236,10 @@ function selectKind(k){kind=k;
   $("subject").replaceChildren(...subjects.map(s=>{const o=document.createElement("option");o.value=s.subject_slug;o.textContent=s.subject+" ("+s.practice_questions+")";return o}));}
  showBundle();fillYears();}
 function buildTabs(){const tabs=$("examTabs");tabs.replaceChildren();
- const groups=[["national","🇳🇬 National exams"],["international","🌍 International exams"]];
+ const groups=[["national","🇳🇬 National exams — TEST DRILLER"],["international","🌍 International exams — TEST DRILLER"]];
  for(const [cat,label] of groups){const h=document.createElement("strong");h.textContent=label;h.style.width="100%";tabs.append(h);
   for(const code of Object.keys(catalogue.exams)){const m=catalogue.exams[code];if(m.category!==cat)continue;
-   const b=document.createElement("button");b.dataset.kind=code;b.textContent=m.label+" TEST · "+"₦5,000"+"/week";
+   const b=document.createElement("button");b.dataset.kind=code;b.textContent=m.label+" TEST DRILLER · "+"₦5,000"+"/week";
    b.setAttribute("aria-selected",code===kind?"true":"false");b.onclick=()=>selectKind(code);tabs.append(b);}}
  const h=document.createElement("strong");h.textContent="Free";h.style.width="100%";tabs.append(h);
  const b=document.createElement("button");b.dataset.kind="module";b.textContent="Module after-test · FREE";
@@ -238,7 +255,7 @@ async function load(){try{catalogue=await api("/api/v1/test-centre",{method:"GET
 async function loadHistory(){try{const d=await api("/api/v1/test-centre/history",{method:"GET"});
  if(!d.items.length){$("history").textContent="No tests yet. Your scores will show here.";return}
  $("history").replaceChildren(...d.items.map(i=>{const p=document.createElement("p");
-  p.textContent=(i.exam?i.exam+" TEST":"Module after-test")+" · "+i.subject_slug+" · "+
+  p.textContent=(i.exam?i.exam+" TEST DRILLER":"Module after-test")+" · "+i.subject_slug+" · "+
    (i.score===null||i.score===undefined?i.status:i.score+"/"+i.total+" ("+i.percentage+"%)")+
    " · "+new Date(i.started_at).toLocaleString();return p}));
 }catch(e){$("history").textContent="Sign in to see your progress."}}
@@ -252,13 +269,16 @@ $("start").onclick=async()=>{try{
  const d=await api("/api/v1/test-centre/attempts",{method:"POST",body:JSON.stringify(body)});
  attempt=d.attempt_id;questions=d.questions;answers=d.answers||{};deadline=Date.parse(d.deadline_at);
  index=0;active=true;
- $("testName").textContent=(kind==="module"?"Module after-test":kind+" TEST")+" · "+d.total+" questions · "+d.minutes_allowed+" minutes";
+ $("testDisclaimer").innerHTML=kind==="module"
+  ?"⚠️ <b>Disclaimer:</b> Module after-test — original practice questions, not past questions of any examination body."
+  :"⚠️ <b>Disclaimer — "+kind+" TEST DRILLER:</b> simulated preparation to help you prepare ahead. Original practice questions in exam style — NOT exact past questions and not copied from any examination body.";
+ $("testName").textContent=(kind==="module"?"Module after-test":kind+" TEST DRILLER")+" · "+d.total+" questions · "+d.minutes_allowed+" minutes";
  $("setup").classList.add("hidden");$("result").classList.add("hidden");$("test").classList.remove("hidden");
  render();tick();timer=setInterval(tick,500);
  try{await document.documentElement.requestFullscreen()}catch(e){}
 }catch(e){
  if(e.status===402||e.code==="bundle_required"){
-  $("msg").textContent="🎟️ This exam test needs a "+kind+" TEST pass ("+examPriceText()+"/week) or All-Access ("+priceText(2)+"/week). Buy one or redeem a free week above — module after-tests stay FREE.";
+  $("msg").textContent="🎟️ This TEST DRILLER section needs a "+kind+" TEST DRILLER pass ("+examPriceText()+"/week) or All-Access ("+priceText(2)+"/week). Buy one or redeem a free week above — module after-tests stay FREE.";
   loadBundle();
   $("bundleBanner").scrollIntoView({behavior:"smooth",block:"center"});
  }else $("msg").textContent=e.message+" (You may need to sign in at /account first.)"}};
@@ -291,6 +311,7 @@ $("submit").onclick=submit;
 function showResult(r){active=false;clearInterval(timer);
  if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});
  $("test").classList.add("hidden");$("setup").classList.add("hidden");$("result").classList.remove("hidden");
+ $("resultTitle").textContent=kind==="module"?"Your module after-test result":"Your "+kind+" TEST DRILLER result";
  $("score").textContent=r.score+" / "+r.total+"  ("+r.percentage+"%)";
  $("resultMsg").textContent=r.message||("Status: "+r.status.replaceAll("_"," "));
  $("review").replaceChildren(...(r.review||[]).map(item=>{const d=document.createElement("div");
@@ -321,7 +342,7 @@ $("studyStart").onclick=async()=>{try{
  const q=new URLSearchParams({exam:kind==="module"?"JAMB":kind,subject_slug:$("subject").value,tier:$("tier").value,topic:$("studyTopic").value});
  const d=await api("/api/v1/exam-resources?"+q,{method:"GET"});
  const body=$("studyBody");body.replaceChildren();
- const h=document.createElement("h3");h.textContent=d.exam_label+" · "+d.subject+" · "+d.topic+" · "+d.tier_label+" ("+d.total_minutes+" min)";body.append(h);
+ const h=document.createElement("h3");h.textContent=d.exam_label+" TEST DRILLER · "+d.subject+" · "+d.topic+" · "+d.tier_label+" ("+d.total_minutes+" min)";body.append(h);
  const add=(t,txt)=>{const e=document.createElement(t);e.textContent=txt;body.append(e);return e};
  add("p",d.tier_focus+" "+d.label);
  add("h4","Timed plan");const ol=document.createElement("ol");

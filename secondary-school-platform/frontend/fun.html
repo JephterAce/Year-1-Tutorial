@@ -70,7 +70,7 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Earn XP, badges and streaks, join quiz battles and invite friends to learn with you on Think Tank."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank Fun Zone — XP, Badges &amp; Battles"><meta property="og:description" content="Earn XP, badges and streaks, join quiz battles and invite friends to learn with you on Think Tank."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank Fun Zone — XP, Badges &amp; Battles"><meta name="twitter:description" content="Earn XP, badges and streaks, join quiz battles and invite friends to learn with you on Think Tank."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/svg+xml" href="/icons/icon.svg"><link rel="apple-touch-icon" href="/icons/icon.svg"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
 <body>
 <header><b>Think Tank</b><div>Fun Zone 🎮</div>
-<nav><a href="/index.html">Home</a><a href="/modules.html">Course modules</a><a href="/test-centre.html">JAMB / WAEC TEST</a><a href="/fun.html" aria-current="page">Fun Zone</a><a href="/account.html">Account</a></nav>
+<nav><a href="/index.html">Home</a><a href="/modules.html">Course modules</a><a href="/test-centre.html">TEST DRILLER</a><a href="/fun.html" aria-current="page">Fun Zone</a><a href="/account.html">Account</a></nav>
 </header>
 <main>
 <section class="card hero">
@@ -176,7 +176,7 @@ Course modules and module after-tests stay <span class="free" style="background:
 </section>
 
 <section class="card"><h2>📚 3-minute lesson cards</h2>
-<p class="muted">Short revision cards. Read one, then test yourself in the Test Centre.</p>
+<p class="muted">Short revision cards. Read one, then test yourself in TEST DRILLER.</p>
 <p><label class="toggle"><input type="checkbox" id="memeToggle"> 😂 Meme mode — explain it like a meme</label></p>
 <div class="lessons" id="lessonCards"></div>
 </section>
@@ -338,7 +338,7 @@ async function loadCountdown(){
   meter.setAttribute("aria-label","Predicted score");meter.setAttribute("aria-valuenow",pct);
   const bar=el("i");bar.style.width=pct+"%";meter.append(bar);body.append(meter);
  }else{
-  body.append(el("p","Take a test in the Test Centre and we will predict your score here 🎯","muted"));
+  body.append(el("p","Take a test in TEST DRILLER and we will predict your score here 🎯","muted"));
  }
 }
 
@@ -781,7 +781,7 @@ function renderPlans(){
  free.append(el("p","Test yourself after every course module lesson."));
  const freePrice=el("p");freePrice.append(el("span","FREE","price"));
  free.append(freePrice,el("p","✅ Always free — no pass needed."));
- const freeLink=el("a","Go to Test Centre →");freeLink.href="/test-centre.html";
+ const freeLink=el("a","Go to TEST DRILLER →");freeLink.href="/test-centre.html";
  free.append(freeLink);
  wrap.append(free);
  /* price/status notes on the feature cards below */

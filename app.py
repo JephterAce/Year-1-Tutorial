@@ -5,7 +5,7 @@ Admin: stats, members, expiring, find, grant, revoke, broadcast, export, backup.
 Safety: signature-checked webhooks, double verification, duplicate protection,
 self-healing reconcile, abandoned-checkout nudges, optional gatekeeper.
 """
-import os, io, csv, html, hmac, hashlib, json, sqlite3, threading, time, uuid, traceback
+import os, io, csv, html, hmac, hashlib, json, re, sqlite3, threading, time, uuid, traceback
 from collections import deque
 from datetime import datetime, timedelta, timezone
 
@@ -36,6 +36,16 @@ if SUPPORT.startswith("t.me/"):
     SUPPORT = "https://" + SUPPORT
 SUPPORT_URL = ("https://t.me/" + SUPPORT[1:]) if SUPPORT.startswith("@") else (SUPPORT if SUPPORT.startswith("http") else "")
 GATEKEEPER = os.environ.get("GATEKEEPER", "off").strip().lower() == "on"
+# Spam protection for the 4 level groups (links / vulgar words / flooding).
+SPAM_PROTECTION = os.environ.get("SPAM_PROTECTION", "on").strip().lower() in ("on", "true", "1", "yes")
+FLOOD_LIMIT = int(os.environ.get("FLOOD_LIMIT", "5"))          # >5 messages ...
+FLOOD_WINDOW = int(os.environ.get("FLOOD_WINDOW", "10"))       # ... within 10 seconds
+REPEAT_LIMIT = int(os.environ.get("REPEAT_LIMIT", "3"))        # same text 3x ...
+REPEAT_WINDOW = int(os.environ.get("REPEAT_WINDOW", "60"))     # ... within 60 seconds
+STRIKES_PER_MUTE = int(os.environ.get("STRIKES_PER_MUTE", "3"))
+MUTE_HOURS_FIRST = int(os.environ.get("MUTE_HOURS_FIRST", "1"))
+MUTE_HOURS_REPEAT = int(os.environ.get("MUTE_HOURS_REPEAT", "24"))
+WARN_THROTTLE = int(os.environ.get("WARN_THROTTLE", "20"))     # seconds between warnings per user
 SUMMARY_HOUR = int(os.environ.get("SUMMARY_HOUR", "8"))
 DB_PATH = os.environ.get("DB_PATH", "/data/subs.db")
 AMOUNT_KOBO = PRICE_NAIRA * 100
@@ -113,6 +123,7 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS emails (tg_id INTEGER PRIMARY KEY, email TEXT)",
     "CREATE TABLE IF NOT EXISTS users (tg_id INTEGER PRIMARY KEY, first_name TEXT, username TEXT, joined TEXT, blocked INTEGER DEFAULT 0)",
     "CREATE TABLE IF NOT EXISTS payments (ref TEXT PRIMARY KEY, tg_id INTEGER, email TEXT, amount INTEGER, channel TEXT, paid_at TEXT, level INTEGER DEFAULT 1)",
+    "CREATE TABLE IF NOT EXISTS strikes (tg_id INTEGER, chat_id INTEGER, strikes INTEGER DEFAULT 0, mutes INTEGER DEFAULT 0, last_violation TEXT, muted_until INTEGER DEFAULT 0, PRIMARY KEY (tg_id, chat_id))",
 ):
     db(_ddl)
 
@@ -847,12 +858,168 @@ def admin_command(uid, cmd, rest, arg_text):
         send_document(uid, f"backup_{today().isoformat()}.db", backup_bytes(), "Database backup - keep it safe and private")
 
 
+
+# ============================ Spam protection ============================
+# Level GROUPS only (never channels/private chats). Admins exempt.
+# The bot is a group admin, so Telegram delivers all group messages to it
+# (privacy mode does not hide messages from admins).
+_LINK_RE = re.compile(
+    r"(https?://|www\.|\bt\.me/|\btelegram\.(me|dog)/|\b(bit\.ly|tinyurl\.com|goo\.gl|"
+    r"cutt\.ly|rb\.gy|shorturl\.at|is\.gd|v\.gd|ow\.ly|buff\.ly|rebrand\.ly|bl\.ink)/|"
+    r"\b[a-z0-9][a-z0-9-]*\.(com|net|org|io|co|ng|me|ly|xyz|site|online|info|biz|app|link|"
+    r"club|top|vip|live|stream|download|click|ru|su|tk|ml|ga|cf|gq|pw|cc|to|tv|fm|gg|gl|sh|"
+    r"be|in|us|uk|de|fr|es|it|nl|br|cn|jp|kr|au|ca|za|gh|ke)\b)", re.I)
+_EMAIL_RE = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
+
+# Vulgar/insult words: English + Nigerian pidgin. Matched as whole tokens
+# only, so class/pass/assessment/Scunthorpe-style words never trigger.
+_BAD_WORDS = {
+    "fuck", "fucking", "fucker", "fuckers", "motherfucker", "shit", "bullshit",
+    "bitch", "bitches", "bastard", "bastards", "asshole", "assholes", "dick",
+    "pussy", "cunt", "whore", "slut", "nigger", "nigga", "niggas", "wanker",
+    "idiot", "idiots", "stupid", "fool", "fools", "moron", "imbecile",
+    "dumbass", "retard",
+    # Nigerian pidgin / local insults
+    "mumu", "ode", "olodo", "werey", "ashawo", "olosho", "toto", "preek",
+    "yansh", "oloshi", "alakori", "oloriburuku", "madman",
+}
+_BAD_PHRASES = ("craze man", "mad man", "useless fellow", "useless person",
+                "stupid fellow", "stupid person", "foolish fellow",
+                "thunder fire you", "god punish you")
+
+
+def _collapse(word):
+    return re.sub(r"(.)\1+", r"\1", word)
+
+
+_BAD_COLLAPSED = {_collapse(w) for w in _BAD_WORDS}
+
+
+def contains_link(text, entities=None):
+    for e in entities or []:
+        if e.get("type") in ("url", "text_link"):
+            return True
+    cleaned = _EMAIL_RE.sub(" ", text or "")  # sharing an email is not a link
+    return bool(_LINK_RE.search(cleaned))
+
+
+def contains_bad_word(text):
+    t = (text or "").lower()
+    t = t.translate(str.maketrans({"0": "o", "1": "i", "3": "e", "4": "a",
+                                   "5": "s", "@": "a", "$": "s"}))
+    if any(phrase in t for phrase in _BAD_PHRASES):
+        return True
+    for tok in re.findall(r"[a-z]+", t):
+        if tok in _BAD_WORDS or _collapse(tok) in _BAD_COLLAPSED:
+            return True
+    return False
+
+
+_flood = {}        # (chat_id, uid) -> deque[(ts, normalised_text)]
+_last_warn = {}    # (chat_id, uid) -> ts
+
+
+def _flood_reason(chat_id, uid, text, ts):
+    """Record this message; return 'flood'/'repeat'/None."""
+    key = (chat_id, uid)
+    hist = _flood.setdefault(key, deque())
+    norm = " ".join((text or "").lower().split())
+    while hist and ts - hist[0][0] > max(FLOOD_WINDOW, REPEAT_WINDOW):
+        hist.popleft()
+    hist.append((ts, norm))
+    recent = [t for t, _ in hist if ts - t <= FLOOD_WINDOW]
+    if len(recent) > FLOOD_LIMIT:
+        hist.clear()
+        return "flood"
+    if norm and sum(1 for t, x in hist if x == norm and ts - t <= REPEAT_WINDOW) >= REPEAT_LIMIT:
+        _flood[key] = deque((t, x) for t, x in hist if x != norm)
+        return "repeat"
+    return None
+
+
+_RULES = {
+    "link": "no links in this group",
+    "badword": "no vulgar or insulting words",
+    "flood": "no flooding — slow down",
+    "repeat": "no repeating the same message",
+}
+
+
+def _add_strike(chat_id, uid, ts):
+    """Increment strikes; mute at the threshold. Returns (strikes, mute_hours).
+    Strikes reset after a mute; a repeat mute lasts longer (1h -> 24h)."""
+    db("INSERT INTO strikes (tg_id, chat_id, strikes, mutes, last_violation) VALUES (?,?,0,0,?) "
+       "ON CONFLICT(tg_id, chat_id) DO UPDATE SET last_violation=excluded.last_violation",
+       (uid, chat_id, now().isoformat()))
+    db("UPDATE strikes SET strikes=strikes+1 WHERE tg_id=? AND chat_id=?", (uid, chat_id))
+    row = db("SELECT strikes, mutes FROM strikes WHERE tg_id=? AND chat_id=?", (uid, chat_id), "one")
+    strikes, mutes = row["strikes"], row["mutes"]
+    if strikes < STRIKES_PER_MUTE:
+        return strikes, 0
+    hours = MUTE_HOURS_REPEAT if mutes >= 1 else MUTE_HOURS_FIRST
+    until = int(ts + hours * 3600)
+    tg("restrictChatMember", chat_id=chat_id, user_id=uid, until_date=until,
+       permissions={"can_send_messages": False, "can_send_audios": False,
+                    "can_send_documents": False, "can_send_photos": False,
+                    "can_send_videos": False, "can_send_video_notes": False,
+                    "can_send_voice_notes": False, "can_send_polls": False,
+                    "can_send_other_messages": False,
+                    "can_add_web_page_previews": False})
+    db("UPDATE strikes SET strikes=0, mutes=mutes+1, muted_until=? WHERE tg_id=? AND chat_id=?",
+       (until, uid, chat_id))
+    return 0, hours
+
+
+def spam_check(msg):
+    """True if the message was removed as spam. Groups only, admins exempt."""
+    if not SPAM_PROTECTION:
+        return False
+    chat = msg.get("chat") or {}
+    chat_id = chat.get("id")
+    group_ids = {int(pkg["group_id"]) for pkg in PACKAGES.values() if str(pkg["group_id"]).strip("-").isdigit()}
+    if chat.get("type") not in ("group", "supergroup") or chat_id not in group_ids:
+        return False
+    frm = msg.get("from") or {}
+    uid = frm.get("id")
+    if not uid or frm.get("is_bot") or uid in ADMIN_IDS:
+        return False
+    text = msg.get("text") or msg.get("caption") or ""
+    entities = msg.get("entities") or msg.get("caption_entities") or []
+    ts = float(msg.get("date") or time.time())
+    reason = None
+    if contains_link(text, entities):
+        reason = "link"
+    elif contains_bad_word(text):
+        reason = "badword"
+    flood = _flood_reason(chat_id, uid, text, ts)  # count every message
+    reason = reason or flood
+    if not reason:
+        return False
+    if msg.get("message_id"):
+        tg("deleteMessage", chat_id=chat_id, message_id=msg["message_id"])
+    strikes, mute_hours = _add_strike(chat_id, uid, ts)
+    name = esc(frm.get("first_name") or "Student")
+    mention = f'<a href="tg://user?id={uid}">{name}</a>'
+    if mute_hours:
+        send(chat_id, f"\u26d4 {mention} muted for {mute_hours}h: {_RULES[reason]}. "
+                      f"Please keep this group for PSB study discussion only.")
+        alert_admins(f"\U0001F507 Muted {name} (<code>{uid}</code>) in group <code>{chat_id}</code> "
+                     f"for {mute_hours}h ({reason}).")
+        _last_warn[(chat_id, uid)] = ts
+    elif ts - _last_warn.get((chat_id, uid), 0) >= WARN_THROTTLE:
+        _last_warn[(chat_id, uid)] = ts
+        send(chat_id, f"\u26a0\ufe0f {mention}, message removed: {_RULES[reason]}. "
+                      f"Strike {strikes}/{STRIKES_PER_MUTE} — {STRIKES_PER_MUTE} strikes = mute.")
+    return True
+
+
 # ============================ Telegram webhook ============================
 _seen = deque(maxlen=1000)
 
 
 def on_message(msg):
     if msg.get("chat", {}).get("type") != "private":
+        spam_check(msg)  # level groups only; no-op elsewhere
         return
     frm = msg.get("from") or {}
     uid = frm.get("id")
@@ -977,6 +1144,8 @@ def telegram_webhook():
     try:
         if "message" in upd:
             on_message(upd["message"])
+        elif "edited_message" in upd:
+            spam_check(upd["edited_message"])  # no editing a link in afterwards
         elif "callback_query" in upd:
             on_callback(upd["callback_query"])
         elif "chat_member" in upd:
@@ -1104,7 +1273,7 @@ def setup():
                                         "instant access to that level's tutorial group and materials channel. Tap Start to begin.")[:500])
     if PUBLIC_URL:
         tg("setWebhook", url=f"{PUBLIC_URL}/telegram", secret_token=TG_SECRET,
-           allowed_updates=["message", "callback_query", "chat_member"])
+           allowed_updates=["message", "edited_message", "callback_query", "chat_member"])
     threading.Thread(target=scheduler, daemon=True).start()
 
 

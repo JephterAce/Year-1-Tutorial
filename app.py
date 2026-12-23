@@ -1223,10 +1223,36 @@ def daily_job():
             send_document(a, f"weekly_backup_{t.isoformat()}.db", data, "Weekly backup - keep it safe and private")
 
 
+GROUP_RULES = ("\U0001F4DC <b>GROUP RULES — PSB Tutorials</b>\n"
+ "1. No links of any kind.\n2. No vulgar/insultive words or arguments.\n"
+ "3. Max 3 messages per 10 seconds; no repeating same message.\n"
+ "4. Text only, keep discussion on PSB topics.\n"
+ "Bot deletes offences and warns each time: Strike 1/3, 2/3, then mute 1 hour; repeat = mute 24 hours. No excuses.")
+
+def rules_job():
+    last = db("SELECT v FROM meta WHERE k='rules_last'", (), "one")
+    if last:
+        try:
+            if (now() - datetime.fromisoformat(last["v"])).days < 3:
+                return
+        except Exception:
+            pass
+    for pkg in PACKAGES.values():
+        if pkg["group_id"]:
+            r = tg("sendMessage", chat_id=pkg["group_id"], text=GROUP_RULES, parse_mode="HTML")
+            try:
+                mid = r["result"]["message_id"]
+                tg("pinChatMessage", chat_id=pkg["group_id"], message_id=mid, disable_notification=True)
+            except Exception:
+                pass
+    db("INSERT INTO meta (k,v) VALUES ('rules_last',?) ON CONFLICT(k) DO UPDATE SET v=?", (now().isoformat(),)*2)
+
+
 def scheduler():
     while True:
         try:
             reconcile_and_nudge()
+            rules_job()
         except Exception:
             err_alert("reconcile")
         try:

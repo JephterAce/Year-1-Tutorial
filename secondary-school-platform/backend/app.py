@@ -1810,25 +1810,52 @@ def get_student_topic(topic_id):
                        ORDER BY a.asset_type,a.version DESC""",
                     (topic_id, student["student_id"]),
                 ).fetchall()
-            videos = []
-            if owned_styles and table_columns(conn, "topic_video_slots")["topic_video_slots"]:
-                from video_lessons import public_video
+            # Video recommendations by duration band (Short/Medium/Long).
+            # Normal unlocks Short; Podcast unlocks all three. Locked bands
+            # are shown as a preview (title/channel/duration, no embed) so
+            # the upsell is clear before payment. Curated bundled links are
+            # the base; admin DB slots override per band.
+            from video_lessons import (BAND_ORDER, curated_recommendations,
+                                       public_video, unlocked_bands)
+            band_rows = curated_recommendations(
+                topic["subject_slug"], topic["class_level"], topic["title"])
+            slot_cols = table_columns(conn, "topic_video_slots")["topic_video_slots"]
+            if slot_cols:
+                extra = [c for c in ("band", "channel_name", "duration_seconds")
+                         if c in slot_cols]
                 vrows = conn.execute(
-                    """SELECT audio_style,slot_index,provider,title,embed_url,
-                              poster_url,status FROM topic_video_slots
-                       WHERE status='ready' AND audio_style = ANY(%s)
+                    f"""SELECT audio_style,slot_index,provider,title,embed_url,
+                              poster_url,status{''.join(',' + c for c in extra)}
+                       FROM topic_video_slots
+                       WHERE status='ready'
                          AND (topic_id=%s OR (subject_slug=%s AND class_level=%s
                               AND topic_title=%s))
-                       ORDER BY audio_style,slot_index""",
-                    (owned_styles, topic_id, topic["subject_slug"],
+                       ORDER BY slot_index""",
+                    (topic_id, topic["subject_slug"],
                      topic["class_level"], topic["title"])).fetchall()
-                videos = [public_video(dict(r)) for r in vrows]
+                for r in vrows:
+                    row = dict(r)
+                    band = row.get("band") or {1: "short", 2: "medium",
+                                               3: "long"}.get(row["slot_index"])
+                    if band:
+                        row["band"] = band
+                        band_rows[band] = row
+            unlocked = set(unlocked_bands(owned_styles))
+            videos = [public_video(band_rows[b], locked=b not in unlocked)
+                      for b in BAND_ORDER if b in band_rows]
         result = {key: (str(value) if key == "id" else value)
                   for key, value in topic.items()}
         result["has_access"] = bool(entitlement)
         result["owned_audio_styles"] = owned_styles
         result["audio_options"] = audio_options(owned_styles, availability)
         result["videos"] = videos
+        result["video_bands"] = [
+            {"band": "short", "label": "Short", "range": "≤8 min",
+             "unlocked_by": "Normal or Podcast"},
+            {"band": "medium", "label": "Medium", "range": "9–25 min",
+             "unlocked_by": "Podcast"},
+            {"band": "long", "label": "Long", "range": "26+ min",
+             "unlocked_by": "Podcast"}]
         result["assets"] = [
             {"id": str(a["id"]), "asset_type": a["asset_type"],
              "duration_seconds": a["duration_seconds"], "mime_type": a["mime_type"]}

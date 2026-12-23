@@ -189,7 +189,14 @@ class FrontendChoiceCardTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         lesson = (root / "frontend" / "lesson.html").read_text()
         for phrase in ("Choose your audio before you pay", "audio_style",
-                       "Audio pending", "₦1,000", "₦2,000"):
+                       "Audio pending", "₦1,000", "₦2,000",
+                       "Lesson notes",
+                       "AI-drafted, unofficial, not NERDC-authorised",
+                       "Video recommendations", "Short ≤8 min",
+                       "Medium 9–25 min", "Long 26+ min",
+                       "Normal (₦1,000) unlocks Short",
+                       "Podcast (₦2,000) unlocks Short + Medium + Long",
+                       "basic → advanced → pro", "exam traps"):
             self.assertIn(phrase, lesson)
         modules = (root / "frontend" / "modules.html").read_text()
         self.assertIn("Normal audio — ₦1,000 per topic", modules)

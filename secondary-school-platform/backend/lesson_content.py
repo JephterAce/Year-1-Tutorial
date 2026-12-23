@@ -41,10 +41,27 @@ def get_lesson_content(student_id, topic_id):
                ORDER BY sort_order,id""",
             (topic_id, row["id"]),
         ).fetchall()
+    content = row["content_json"] if isinstance(row["content_json"], dict) else {}
+    if not content.get("summary"):
+        # Recap derived from the notes themselves (no new claims).
+        terms = [t.get("term") for t in content.get("key_terms", [])
+                 if isinstance(t, dict) and t.get("term")]
+        objectives = [o for o in content.get("learning_objectives", [])
+                      if isinstance(o, str)]
+        recap = []
+        if objectives:
+            recap.append("You should now be able to: " +
+                         "; ".join(o.rstrip(".") for o in objectives) + ".")
+        if terms:
+            recap.append("Key terms to remember: " + ", ".join(terms) + ".")
+        if recap:
+            content = dict(content, summary=" ".join(recap))
     return {
         "content_id": str(row["id"]),
         "version": row["version"],
-        "content": row["content_json"],
+        "label": content.get("label") or
+                 "AI-drafted, unofficial, not NERDC-authorised",
+        "content": content,
         "practice": [{
             "id": str(q["id"]), "type": q["question_type"], "prompt": q["prompt"],
             "options": q["options"], "points": str(q["points"]),

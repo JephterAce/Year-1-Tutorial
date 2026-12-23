@@ -1,14 +1,85 @@
-"""Video teaching aids: external embeds only (free-plan safe).
+"""Video recommendations: external embeds only (free-plan safe).
 
-Normal audio includes 1 explanatory video per topic; Podcast includes
-2-3. Video files are NEVER hosted in Render/Neon/repo: the admin pastes
-a YouTube (unlisted) or Vimeo link per slot and students get a lazy,
-poster-first embed (data-light: poster only until tapped).
+Per topic, neatly grouped Subject > Class > Topic, three duration bands
+(like the PSB Telegram project): Short (<=8 min), Medium (9-25 min),
+Long (26+ min). Normal purchase unlocks Short; Podcast purchase unlocks
+Short + Medium + Long. Video files are NEVER hosted in Render/Neon/repo:
+curated YouTube/Vimeo links only, lazy poster-first embed (data-light:
+poster only until tapped). Curated links live in
+video_recommendations.json (verified title/channel/duration, honest
+gaps) and admin DB slots (topic_video_slots) override them per band.
 """
 import re
 from urllib.parse import parse_qs, urlparse
 
-VIDEO_SLOTS = {"normal": 1, "podcast": 3}  # podcast: up to 3, min target 2
+VIDEO_SLOTS = {"normal": 1, "podcast": 3}  # legacy slot limits
+# Duration bands (seconds): Short <=8m, Medium 9-25m, Long 26m+.
+VIDEO_BANDS = {
+    "short": {"label": "Short", "range_label": "≤8 min", "slot_index": 1,
+              "min_seconds": 0, "max_seconds": 8 * 60},
+    "medium": {"label": "Medium", "range_label": "9–25 min", "slot_index": 2,
+               "min_seconds": 9 * 60, "max_seconds": 25 * 60 + 59},
+    "long": {"label": "Long", "range_label": "26+ min", "slot_index": 3,
+             "min_seconds": 26 * 60, "max_seconds": None},
+}
+BAND_ORDER = ("short", "medium", "long")
+SLOT_TO_BAND = {v["slot_index"]: k for k, v in VIDEO_BANDS.items()}
+# Upsell gate: Normal -> Short only; Podcast -> all three bands.
+STYLE_UNLOCKED_BANDS = {"normal": ("short",),
+                        "podcast": ("short", "medium", "long")}
+
+
+def band_for_duration(duration_seconds):
+    """Band key for a verified duration, or None if unknown/invalid."""
+    try:
+        seconds = int(duration_seconds)
+    except (TypeError, ValueError):
+        return None
+    if seconds <= 0:
+        return None
+    if seconds <= VIDEO_BANDS["short"]["max_seconds"]:
+        return "short"
+    if seconds < VIDEO_BANDS["long"]["min_seconds"]:
+        return "medium"
+    return "long"
+
+
+def unlocked_bands(owned_styles):
+    bands = []
+    for style in owned_styles or ():
+        for band in STYLE_UNLOCKED_BANDS.get(style, ()):
+            if band not in bands:
+                bands.append(band)
+    return [b for b in BAND_ORDER if b in bands]
+
+
+def duration_label(duration_seconds):
+    try:
+        seconds = int(duration_seconds)
+    except (TypeError, ValueError):
+        return None
+    if seconds <= 0:
+        return None
+    minutes, secs = divmod(seconds, 60)
+    return f"{minutes}:{secs:02d}"
+
+
+def validate_band(band, duration_seconds=None):
+    band = str(band or "").strip().lower()
+    if band not in VIDEO_BANDS:
+        raise VideoLessonError(
+            "invalid_video_band",
+            "Choose a video band: Short (≤8 min), Medium (9–25 min) "
+            "or Long (26+ min).")
+    if duration_seconds is not None:
+        actual = band_for_duration(duration_seconds)
+        if actual is not None and actual != band:
+            raise VideoLessonError(
+                "video_band_duration_mismatch",
+                f"That video is {duration_label(duration_seconds)} long, "
+                f"which is the {VIDEO_BANDS[actual]['label']} band, "
+                f"not {VIDEO_BANDS[band]['label']}.")
+    return band
 _YT_ID = re.compile(r"^[A-Za-z0-9_-]{6,20}$")
 _VIMEO_ID = re.compile(r"^\d{6,12}$")
 
@@ -79,11 +150,65 @@ def validate_slot(style, slot_index):
     return index
 
 
-def public_video(row):
-    return {"audio_style": row["audio_style"], "slot_index": row["slot_index"],
-            "provider": row["provider"], "title": row.get("title") or
-            f"Video {row['slot_index']}", "embed_url": row["embed_url"],
-            "poster_url": row.get("poster_url"), "status": row["status"]}
+def public_video(row, locked=False):
+    band = row.get("band") or SLOT_TO_BAND.get(row.get("slot_index"))
+    meta = VIDEO_BANDS.get(band, {})
+    out = {"audio_style": row.get("audio_style"),
+           "slot_index": row.get("slot_index"),
+           "band": band, "band_label": meta.get("label"),
+           "band_range": meta.get("range_label"),
+           "provider": row.get("provider"),
+           "title": row.get("title") or "Recommended video",
+           "channel_name": row.get("channel_name"),
+           "duration_seconds": row.get("duration_seconds"),
+           "duration_label": duration_label(row.get("duration_seconds")),
+           "poster_url": row.get("poster_url"),
+           "status": row.get("status", "ready"), "locked": locked}
+    if not locked:
+        out["embed_url"] = row.get("embed_url")
+    return out
+
+
+def curated_recommendations(subject_slug, class_level, topic_title):
+    """Verified curated links for one topic from the bundled JSON.
+
+    Returns {band: row} only for bands actually filled (honest gaps:
+    missing bands are absent, never invented). Cached after first read.
+    """
+    import json
+    from pathlib import Path
+    global _CURATED_CACHE
+    try:
+        cache = _CURATED_CACHE
+    except NameError:
+        cache = _CURATED_CACHE = {}
+        path = Path(__file__).resolve().parent / "video_recommendations.json"
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            data = {}
+        for entry in data.get("topics", []):
+            key = (entry.get("subject_slug"), entry.get("class_level"),
+                   entry.get("topic_title"))
+            cache[key] = entry.get("videos", {})
+    videos = cache.get((subject_slug, class_level, topic_title), {})
+    rows = {}
+    for band in BAND_ORDER:
+        video = videos.get(band)
+        if not video or not video.get("video_id"):
+            continue
+        rows[band] = {
+            "audio_style": "podcast",
+            "slot_index": VIDEO_BANDS[band]["slot_index"], "band": band,
+            "provider": "youtube", "video_id": video["video_id"],
+            "title": video.get("title"), "channel_name": video.get("channel"),
+            "duration_seconds": video.get("duration_seconds"),
+            "embed_url": ("https://www.youtube-nocookie.com/embed/"
+                          f"{video['video_id']}?rel=0&modestbranding=1"
+                          "&iv_load_policy=3"),
+            "poster_url": f"https://i.ytimg.com/vi/{video['video_id']}/hqdefault.jpg",
+            "status": "ready"}
+    return rows
 
 
 def build_podcast_notes(record):

@@ -2,8 +2,10 @@ import unittest
 from pathlib import Path
 
 from audio_lessons import AUDIO_PRODUCTS, audio_options
-from video_lessons import (VideoLessonError, build_podcast_notes,
-                           parse_video_url, validate_slot)
+from video_lessons import (VideoLessonError, band_for_duration,
+                           build_podcast_notes, parse_video_url,
+                           public_video, unlocked_bands, validate_band,
+                           validate_slot)
 
 
 class VideoLessonsTest(unittest.TestCase):
@@ -38,8 +40,10 @@ class VideoLessonsTest(unittest.TestCase):
         self.assertEqual(options["podcast"]["video_count"], 3)
         joined = " ".join(options["podcast"]["advantages"] +
                           options["podcast"]["includes"]).lower()
-        for perk in ("two", "basic", "q&a", "2-3", "transcript",
-                     "mnemonic", "exam trap", "chapter", "offline", "badge"):
+        for perk in ("two hosts", "basic", "advanced", "pro", "q&a",
+                     "short", "medium", "long", "lesson notes",
+                     "transcript", "memory tricks", "exam trap",
+                     "chapter", "badge"):
             self.assertIn(perk, joined)
         self.assertEqual(AUDIO_PRODUCTS["podcast"]["price_naira"], 2000)
 
@@ -55,6 +59,43 @@ class VideoLessonsTest(unittest.TestCase):
         self.assertTrue(any("?" in t for t in notes["exam_traps"]))
         self.assertIn("FULL TRANSCRIPT", notes["notes"])
         self.assertIn("unofficial", notes["notes"])
+
+    def test_duration_bands_and_unlock_gate(self):
+        self.assertEqual(band_for_duration(480), "short")
+        self.assertEqual(band_for_duration(540), "medium")
+        self.assertEqual(band_for_duration(1500), "medium")
+        self.assertEqual(band_for_duration(1560), "long")
+        self.assertIsNone(band_for_duration(None))
+        self.assertEqual(unlocked_bands(["normal"]), ["short"])
+        self.assertEqual(unlocked_bands(["podcast"]),
+                         ["short", "medium", "long"])
+        self.assertEqual(unlocked_bands([]), [])
+        self.assertEqual(validate_band("medium", 900), "medium")
+        with self.assertRaises(VideoLessonError):
+            validate_band("short", 3600)
+        with self.assertRaises(VideoLessonError):
+            validate_band("tiny")
+
+    def test_public_video_locked_hides_embed(self):
+        row = {"audio_style": "podcast", "slot_index": 2, "band": "medium",
+               "provider": "youtube", "title": "Cells explained",
+               "channel_name": "Teacher TV", "duration_seconds": 754,
+               "embed_url": "https://www.youtube-nocookie.com/embed/x",
+               "poster_url": None, "status": "ready"}
+        locked = public_video(row, locked=True)
+        self.assertNotIn("embed_url", locked)
+        self.assertEqual(locked["band_label"], "Medium")
+        self.assertEqual(locked["duration_label"], "12:34")
+        self.assertEqual(locked["channel_name"], "Teacher TV")
+        self.assertIn("embed_url", public_video(row))
+
+    def test_migration_038_bands_external_only(self):
+        sql = (Path(__file__).parent / "migrations" /
+               "038_video_recommendation_bands.sql").read_text()
+        for needle in ("band", "channel_name", "duration_seconds",
+                       "'JSS1'", "'short'", "'medium'", "'long'"):
+            self.assertIn(needle, sql)
+        self.assertNotIn("bytea", sql.lower())
 
     def test_migration_external_only(self):
         sql = (Path(__file__).parent / "migrations" /

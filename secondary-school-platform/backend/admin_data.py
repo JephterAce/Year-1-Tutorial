@@ -1034,7 +1034,8 @@ def list_video_slots_view():
         with connection() as conn:
             rows = conn.execute(
                 """SELECT subject_slug,class_level,topic_title,audio_style,
-                          slot_index,provider,video_id,title,status,updated_at
+                          slot_index,provider,video_id,title,status,updated_at,
+                          band,channel_name,duration_seconds
                    FROM topic_video_slots
                    ORDER BY subject_slug,class_level,topic_title,audio_style,slot_index
                    LIMIT 500""").fetchall()
@@ -1042,8 +1043,12 @@ def list_video_slots_view():
         return jsonify({"items": [dict(r, updated_at=r["updated_at"].isoformat()
                     if r["updated_at"] else None) for r in rows],
                 "slots_per_topic": {"normal": 1, "podcast": 3},
-                "note": "Paste YouTube unlisted or Vimeo links. No video files "
-                        "are hosted on Think Tank (free-plan safe)."}), 200
+                "bands": {"short": "Short ≤8 min (Normal or Podcast)",
+                          "medium": "Medium 9–25 min (Podcast)",
+                          "long": "Long 26+ min (Podcast)"},
+                "note": "Paste YouTube or Vimeo links with band, channel and "
+                        "duration. No video files are hosted on Think Tank "
+                        "(free-plan safe)."}), 200
     except Exception:
         return jsonify({"error": "admin_video_slots_unavailable",
                         "message": "Apply migration 034 first."}), 503
@@ -1054,7 +1059,8 @@ def set_video_slot():
     """Admin sets/replaces one topic video link (Normal 1, Podcast 1-3)."""
     from admin_auth import validate_admin_csrf
     from audio_lessons import normalise_audio_style, AudioLessonError
-    from video_lessons import parse_video_url, validate_slot, VideoLessonError
+    from video_lessons import (VIDEO_BANDS, parse_video_url, validate_band,
+                               validate_slot, VideoLessonError)
     session = _session()
     if not session: return jsonify({"error": "unauthenticated"}), 401
     if not validate_admin_csrf(session, request.headers.get("X-CSRF-Token", "")):
@@ -1065,8 +1071,17 @@ def set_video_slot():
         return jsonify({"error": "forbidden"}), 403
     data = request.get_json(silent=True) or {}
     try:
-        style = normalise_audio_style(data.get("audio_style"), default=None)
-        index = validate_slot(style, data.get("slot_index", 1))
+        duration = data.get("duration_seconds")
+        duration = int(duration) if duration not in (None, "") else None
+        if data.get("band"):
+            band = validate_band(data.get("band"), duration)
+            style = "normal" if band == "short" and data.get("audio_style") == "normal" else "podcast"
+            index = VIDEO_BANDS[band]["slot_index"]
+        else:
+            style = normalise_audio_style(data.get("audio_style"), default=None)
+            index = validate_slot(style, data.get("slot_index", 1))
+            band = {1: "short", 2: "medium", 3: "long"}[index]
+            validate_band(band, duration)
         video = parse_video_url(data.get("url"))
     except (AudioLessonError, VideoLessonError) as exc:
         return jsonify({"error": exc.code, "message": str(exc)}), exc.status
@@ -1074,6 +1089,7 @@ def set_video_slot():
     class_level = str(data.get("class_level") or "").strip()
     topic_title = str(data.get("topic_title") or "").strip()[:200]
     title = str(data.get("title") or "").strip()[:160] or None
+    channel_name = str(data.get("channel_name") or "").strip()[:120] or None
     if not subject_slug or class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3") or not topic_title:
         return jsonify({"error": "invalid_topic",
                         "message": "subject_slug, class_level (SS1-SS3) and topic_title are required."}), 400
@@ -1087,22 +1103,25 @@ def set_video_slot():
                 """INSERT INTO topic_video_slots
                      (subject_slug,class_level,topic_title,topic_id,audio_style,
                       slot_index,provider,video_id,embed_url,poster_url,title,
-                      status,updated_by)
-                   VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,'ready',%s)
+                      band,channel_name,duration_seconds,status,updated_by)
+                   VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,'ready',%s)
                    ON CONFLICT (subject_slug,class_level,topic_title,audio_style,slot_index)
                    DO UPDATE SET topic_id=EXCLUDED.topic_id, provider=EXCLUDED.provider,
                      video_id=EXCLUDED.video_id, embed_url=EXCLUDED.embed_url,
                      poster_url=EXCLUDED.poster_url, title=EXCLUDED.title,
+                     band=EXCLUDED.band, channel_name=EXCLUDED.channel_name,
+                     duration_seconds=EXCLUDED.duration_seconds,
                      status='ready', updated_by=EXCLUDED.updated_by, updated_at=now()
-                   RETURNING id,audio_style,slot_index,provider,status""",
+                   RETURNING id,audio_style,slot_index,provider,status,band""",
                 (subject_slug, class_level, topic_title,
                  topic["id"] if topic else None, style, index, video["provider"],
                  video["video_id"], video["embed_url"], video["poster_url"],
-                 title, session["admin_id"])).fetchone()
+                 title, band, channel_name, duration,
+                 session["admin_id"])).fetchone()
             _audit(conn, session, "admin.video_slot.set", "topic_video_slot", 1)
         return jsonify({"slot": {"id": str(row["id"]), "audio_style": row["audio_style"],
                         "slot_index": row["slot_index"], "provider": row["provider"],
-                        "status": row["status"]}}), 200
+                        "band": row["band"], "status": row["status"]}}), 200
     except Exception:
         return jsonify({"error": "admin_video_slot_unavailable",
                         "message": "Apply migration 034 first."}), 503

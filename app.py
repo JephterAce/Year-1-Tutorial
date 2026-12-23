@@ -314,8 +314,8 @@ def invite_links(level=1):
     pkg = package(level)
     out, errs = [], []
     pairs = ((f"Join the Fun Zone group", pkg["group_id"]),) if pkg["level"] == FUNZONE_LEVEL else \
-        ((f"\U0001F465 Join the Year {pkg['level']} group", pkg["group_id"]),
-         (f"\U0001F4DA Join the Year {pkg['level']} materials channel", pkg["channel_id"]))
+        ((f"Join the Year {pkg['level']} group", pkg["group_id"]),
+         (f"Join the Year {pkg['level']} materials channel", pkg["channel_id"]))
     for text, chat in pairs:
         if not chat:
             continue
@@ -347,12 +347,12 @@ def send_access(uid, headline, level=1):
     links, errs = invite_links(level)
     if links:
         markup = {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]}
-        return send(uid, headline + "\n\nTap below to join. Each link works <b>once</b> and expires in 24 hours. "
-                                    "Lost it? Tap \U0001F517 My links.", markup)
+        return send(uid, headline + "\n\nTap below and come inside. Each link works <b>once</b> and expires in 24 hours. "
+                                    "Lost it? No wahala, tap <b>My links</b>.", markup)
     alert_admins(f"\u26a0\ufe0f Could not create {package(level)['name']} join links for {label(uid)} (<code>{uid}</code>): "
                  f"{esc('; '.join(errs) or 'no chat configured')}. Check the bot is an admin in the group and "
                  "channel with the 'Invite users' permission.")
-    return send(uid, headline + "\n\nI could not create your join links just now. The admin has been alerted "
+    return send(uid, headline + "\n\nYour join links did not open just now, but do not worry. The admin has been alerted "
                                 "and will add you shortly.")
 
 
@@ -448,7 +448,7 @@ def process_payment(ref):
     channel = d.get("channel") or "n/a"
     db("INSERT OR IGNORE INTO payments (ref,tg_id,email,amount,channel,paid_at,level) VALUES (?,?,?,?,?,?,?)",
        (ref, uid, email, paid_price, channel, now().isoformat(), pkg["level"]))
-    send_access(uid, f"Payment confirmed. Welcome aboard.\n\nPackage: <b>{pkg['name']}</b>\n"
+    send_access(uid, f"You are in, my friend. Payment confirmed, and your seat is secured.\n\nPackage: <b>{pkg['name']}</b>\n"
                      f"Amount: {naira(paid_price)}\n"
                      f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>", level=pkg["level"])
     reward_referral(uid, pkg["level"])
@@ -496,11 +496,11 @@ def check_payments(uid):
 
 
 # ============================ Student screens ============================
-PAY_BTN = "\U0001F4B3 Pay / Renew"
-STATUS_BTN = "\U0001F4C5 My status"
-LINKS_BTN = "\U0001F517 My links"
-HELP_BTN = "❓ Help"
-CONTACT_BTN = "\U0001F4AC Contact me"
+PAY_BTN = "Pay / Renew"
+STATUS_BTN = "My status"
+LINKS_BTN = "My links"
+HELP_BTN = "Help"
+CONTACT_BTN = "Contact me"
 FUN_BTN = "Fun Zone"
 MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
@@ -510,7 +510,7 @@ awaiting_email = {}  # uid -> (level, plan)
 def renew_markup(level=1):
     return {"inline_keyboard": [[{"text": f"Renew {package(level)['name']}",
                                   "callback_data": f"pay:{package(level)['level']}:monthly"}]]
-            + ([[{"text": "\U0001F4AC Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])}
+            + ([[{"text": "Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])}
 
 
 RENEW_MARKUP = renew_markup(1)
@@ -524,7 +524,7 @@ def level_keyboard():
 
 
 def choose_level(uid):
-    send(uid, "Choose your level \U0001F447 Each level has its own tutorial group and materials channel.",
+    send(uid, "No more scattered notes, no more guessing what to read. Choose your level below; each level has its own tutorial group and materials channel, arranged for you.",
          level_keyboard())
 
 
@@ -537,21 +537,21 @@ def do_start(uid, frm):
     extra = ""
     act = active_subs(uid)
     if act:
-        extra = "\n\n✅ Active: " + ", ".join(
+        extra = "\n\nYou are already active: " + ", ".join(
             f"<b>Year {level_of(r)}</b> until <b>{fdate(parse_date(r['expiry']))}</b>" for r in act)
     prices = ", ".join(f"Year {lvl} {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days" for lvl in (1, 2, 3, 4))
-    send(uid, f"Welcome to PSB Tutorials, {esc(frm.get('first_name') or 'friend')}, where serious students study with advantage.\n\n"
-              "    1. Audio lessons and notes for your level — learn anywhere, anytime.\n"
-              "    2. Video aids for every topic — see it, understand it, remember it.\n"
-              "    3. Free daily quiz, leaderboard and study partner — consistency made easy.\n\n"
-              f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester.\n\n"
+    send(uid, f"Welcome home, {esc(frm.get('first_name') or 'friend')}. If PSB has ever made you stare at your notes and ask, where do I even start, you are in the right place.\n\n"
+              "    1. Audio lessons and notes for your level — learn in the bus, in your room, anywhere.\n"
+              "    2. Video aids for every topic — see it clearly, understand it deeply, remember it in the exam hall.\n"
+              "    3. Free daily quiz, leaderboard and study partner — small daily wins, no more last-minute panic.\n\n"
+              f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester of {DAYS_SEMESTER} days.\n\n"
               + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, MAIN_KEYBOARD)
     choose_level(uid)
 
 
 def ask_email(uid, level=1, plan="monthly"):
     awaiting_email[uid] = (package(level)["level"], plan)
-    send(uid, f"Please type the email address for your {package(level)['name']} payment receipt.",
+    send(uid, f"Almost there. Type the email address for your {package(level)['name']} payment receipt, so your proof of payment reaches you safely.",
          MAIN_KEYBOARD)
 
 
@@ -563,7 +563,7 @@ def do_pay(uid, email=None, level=None, plan="monthly"):
     email = (email or get_email(uid) or "").strip().lower()
     if not valid_email(email):
         if email:
-            send(uid, "That does not look like a valid email.")
+            send(uid, "Hmm, that email does not look complete. Check it well, my friend, so your receipt does not go to the wrong place.")
         ask_email(uid, pkg["level"], plan)
         return
     save_email(uid, email)
@@ -571,46 +571,46 @@ def do_pay(uid, email=None, level=None, plan="monthly"):
     note = ""
     row = get_sub(uid, pkg["level"])
     if row and not row["removed"] and parse_date(row["expiry"]) >= today():
-        note = (f"You are active for Year {pkg['level']} until <b>{fdate(parse_date(row['expiry']))}</b>. "
-                f"Renewing now <b>adds {pkg['days']} days on top</b> - you lose nothing.\n\n")
+        note = (f"Good news: you are active for Year {pkg['level']} until <b>{fdate(parse_date(row['expiry']))}</b>. "
+                f"Renewing now <b>adds {pkg['days']} days on top</b>, so you lose nothing.\n\n")
     price, days = plan_terms(pkg["level"], plan)
     url = start_payment(uid, email, level=pkg["level"], plan=plan)
     if not url:
-        send(uid, "Sorry, I could not create a payment link right now. Please try again in a minute.", MAIN_KEYBOARD)
+        send(uid, "Sorry, my friend, the payment link did not open just now. Give it one minute and try again; your place is still here.", MAIN_KEYBOARD)
         return
-    send(uid, note + f"Tap below to pay <b>{naira(price)}</b> for <b>{pkg['name']}</b> "
+    send(uid, note + f"One tap and you are inside. Pay <b>{naira(price)}</b> for <b>{pkg['name']}</b> "
                      f"({days} days). Card, bank transfer and USSD all work.\n"
-                     f"\U0001F4E7 Receipt email: {esc(email)}\n\nAfter paying, your Year {pkg['level']} join links "
-                     "arrive here automatically. If they do not show up within a few minutes, tap <b>I have paid</b>.",
-         {"inline_keyboard": [[{"text": f"\U0001F4B3 Pay {naira(price)} now", "url": url}],
-                              [{"text": "✅ I have paid - check now", "callback_data": "check"}],
-                              [{"text": "✏️ Change email", "callback_data": f"email:{pkg['level']}"}]]
-                             + ([[{"text": "\U0001F4AC Need help? Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])})
+                     f"Receipt email: {esc(email)}\n\nAfter paying, your join links "
+                     "arrive here automatically. If they do not show up within a few minutes, tap <b>I have paid</b> and I will check for you.",
+         {"inline_keyboard": [[{"text": f"Pay {naira(price)} now", "url": url}],
+                              [{"text": "I have paid - check now", "callback_data": "check"}],
+                              [{"text": "Change email", "callback_data": f"email:{pkg['level']}"}]]
+                             + ([[{"text": "Need help? Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])})
 
 
 def do_check(uid):
     if check_payments(uid):
         return
-    send(uid, "I do not see a confirmed payment yet. ⏳ Bank transfers can take a few minutes. "
-              "Try again shortly, and if it still does not show, contact support with your payment receipt.",
+    send(uid, "I have checked, my friend, and I do not see a confirmed payment yet. Bank transfers sometimes take a few minutes to land. "
+              "Try again shortly, and if it still does not show, message support with your receipt; we will sort it out together.",
          support_markup())
 
 
 def support_markup():
     if SUPPORT_URL:
-        return {"inline_keyboard": [[{"text": "\U0001F4AC Message me on Telegram", "url": SUPPORT_URL}]]}
+        return {"inline_keyboard": [[{"text": "Message me on Telegram", "url": SUPPORT_URL}]]}
     return MAIN_KEYBOARD
 
 
 def do_contact(uid):
-    send(uid, "\U0001F4AC <b>Need help or have a question?</b>\n\nTap the button below to message me directly on "
-              "Telegram. If it is about a payment, please include your receipt or reference.", support_markup())
+    send(uid, "<b>Talk to me, I dey hear you.</b>\n\nWhatever is worrying you, tap below and message me directly on "
+              "Telegram. If it is about a payment, include your receipt or reference so I can help you faster.", support_markup())
 
 
 def do_status(uid):
     rows = [r for r in get_subs(uid) if not r["removed"]]
     if not rows:
-        send(uid, "You do not have an active subscription yet. Tap <b>Pay</b> to get started \U0001F680", MAIN_KEYBOARD)
+        send(uid, "You have not started yet, and that is okay. Your first step is simple: tap <b>Pay</b>, choose your level, and let us begin together.", MAIN_KEYBOARD)
         return
     blocks, renew_level = [], None
     for row in rows:
@@ -618,18 +618,18 @@ def do_status(uid):
         exp = parse_date(row["expiry"])
         d = (exp - today()).days
         if d >= 0:
-            text = (f"<b>{package(lvl)['name']}</b>\n✅ Active\nExpires: <b>{fdate(exp)}</b>\n"
+            text = (f"<b>{package(lvl)['name']}</b>\nActive and running\nExpires: <b>{fdate(exp)}</b>\n"
                     f"Days left: <b>{d}</b>\n{bar(d, lvl)}")
             if d <= REMIND_DAYS:
-                text += "\n⏳ Renew early and the days add on top."
+                text += "\nRenew early, my friend, and the new days add on top. No waste."
                 renew_level = lvl
         else:
             left = GRACE_DAYS + d + 1
-            text = (f"<b>{package(lvl)['name']}</b>\n⚠️ Expired {-d} day(s) ago ({fdate(exp)})\n"
-                    f"Access ends in <b>{left} day(s)</b>. Renew now to stay in.")
+            text = (f"<b>{package(lvl)['name']}</b>\nExpired {-d} day(s) ago ({fdate(exp)})\n"
+                    f"Access ends in <b>{left} day(s)</b>. Renew now and keep your momentum; do not let a small gap scatter your reading.")
             renew_level = lvl
         blocks.append(text)
-    send(uid, "\U0001F4C5 <b>Your subscriptions</b>\n\n" + "\n\n".join(blocks),
+    send(uid, "<b>Your subscriptions, at a glance</b>\n\n" + "\n\n".join(blocks),
          renew_markup(renew_level) if renew_level else MAIN_KEYBOARD)
 
 
@@ -640,39 +640,39 @@ def do_links(uid):
             lvl = level_of(row)
             links, errs = invite_links(lvl)
             if links:
-                send(uid, f"Here are your fresh one-time <b>Year {lvl}</b> join links (valid 24 hours):",
+                send(uid, f"Here you go, my friend: fresh one-time <b>Year {lvl}</b> join links, valid 24 hours. Tap and come inside:",
                      {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]})
             else:
                 alert_admins(f"⚠️ Could not create Year {lvl} links for {label(uid)}: {esc('; '.join(errs))}")
-                send(uid, f"I could not create your Year {lvl} links right now. The admin has been alerted.",
+                send(uid, f"Sorry, your Year {lvl} links did not open just now. I have alerted the admin; please hold on small, help is coming.",
                      MAIN_KEYBOARD)
     elif any(not r["removed"] for r in get_subs(uid)):
-        send(uid, "Your subscription has expired. Renew to get new links.", RENEW_MARKUP)
+        send(uid, "Your subscription has expired, but your journey does not have to stop here. Renew and your new links will open.", RENEW_MARKUP)
     else:
-        send(uid, "You need an active subscription first. Tap <b>Pay</b> to subscribe.", MAIN_KEYBOARD)
+        send(uid, "You need an active subscription first, my friend. Tap <b>Pay</b> and let us get you inside.", MAIN_KEYBOARD)
 
 
 def do_receipts(uid):
     rows = db("SELECT * FROM payments WHERE tg_id=? ORDER BY paid_at DESC LIMIT 10", (uid,), "all")
     if not rows:
-        send(uid, "No payments found yet.", MAIN_KEYBOARD)
+        send(uid, "No payments here yet. When you make your first one, your receipt will live here for easy reference.", MAIN_KEYBOARD)
         return
     lines = [f"• Year {level_of(r)}: {naira(r['amount'])} on {fdate(datetime.fromisoformat(r['paid_at']).date())} "
              f"(<code>{esc(r['ref'])}</code>)" for r in rows]
-    send(uid, "\U0001F9FE <b>Your last payments</b>\n\n" + "\n".join(lines), MAIN_KEYBOARD)
+    send(uid, "<b>Your last payments</b>\n\n" + "\n".join(lines), MAIN_KEYBOARD)
 
 
 def do_help(uid):
     prices = "\n".join(f"• Year {lvl}: {naira(PACKAGES[lvl]['price'])} / {PACKAGES[lvl]['days']} days"
                         for lvl in (1, 2, 3, 4))
-    send(uid, "❓ <b>Help</b>\n\n<b>Packages</b>\n" + prices + "\nEach level has its own group and materials channel; "
+    send(uid, "<b>Let me clear the road for you</b>\n\n<b>Packages</b>\n" + prices + "\nEach level has its own group and materials channel, so you read only what concerns you; "
               "you may hold several levels at once.\n\n"
               "<b>How do I pay?</b> Tap Pay, choose your level, type your email, and use the button. "
-              "Card, bank transfer and USSD work.\n\n"
-              "<b>I paid but got no links.</b> Tap “I have paid” under the payment message, or wait a few minutes.\n\n"
-              "<b>My link expired.</b> Tap \U0001F517 My links for fresh ones.\n\n"
-              "<b>Can I renew early?</b> Yes. Days are added on top of that level's remaining days.\n\n"
-              "<b>Reminders:</b> I message you before each level ends and for a few days after."
+              "Card, bank transfer and USSD all work; choose the one your pocket understands.\n\n"
+              "<b>I paid but got no links.</b> Do not panic. Tap I have paid under the payment message, or wait a few minutes for the bank to confirm.\n\n"
+              "<b>My link expired.</b> No wahala. Tap My links for fresh ones.\n\n"
+              "<b>Can I renew early?</b> Yes, and you lose nothing. Days are added on top of that level's remaining days.\n\n"
+              "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
 
@@ -863,11 +863,11 @@ def admin_command(uid, cmd, rest, arg_text):
             days = int(rest[1]) if len(rest) > 1 and rest[1].lstrip("-").isdigit() else PLAN_DAYS
             level = parse_level_token(rest[2], 1) if len(rest) > 2 else 1
             exp = grant(target, days, level=level)
-            ok = send_access(target, f"\U0001F381 <b>Access granted - PSB Year {level}</b>\n"
-                                     f"You now have access until <b>{fdate(exp)}</b>.", level=level)
+            ok = send_access(target, f"Good news, my friend. <b>Access granted - PSB Year {level}</b>\n"
+                                     f"Welcome inside. You now have access until <b>{fdate(exp)}</b>.", level=level)
             send(uid, f"Done \u2705 <code>{target}</code> Year {level} is active until {fdate(exp)}."
                  + ("" if ok else "\n\u26a0\ufe0f I could not message them - they must open the bot and tap Start first. "
-                                  "Then ask them to tap \U0001F517 My links."))
+                                  "Then ask them to tap My links."))
         except Exception:
             send(uid, "Use: /grant TELEGRAM_ID 30 [level]  (level 1-4, default 1)")
     elif cmd == "/revoke":
@@ -1044,27 +1044,27 @@ def spam_check(msg):
     name = esc(frm.get("first_name") or "Student")
     mention = f'<a href="tg://user?id={uid}">{name}</a>'
     if mute_hours:
-        send(chat_id, f"\u26d4 {mention} muted for {mute_hours}h: {_RULES[reason]}. "
-                      f"Please keep this group for PSB study discussion only.")
+        send(chat_id, f"{mention}, you are muted for {mute_hours}h: {_RULES[reason]}. "
+                      f"We love everybody here, but this house is for PSB study only. Come back calmer, we go still welcome you.")
         alert_admins(f"\U0001F507 Muted {name} (<code>{uid}</code>) in group <code>{chat_id}</code> "
                      f"for {mute_hours}h ({reason}).")
         _last_warn[(chat_id, uid)] = ts
     elif ts - _last_warn.get((chat_id, uid), 0) >= WARN_THROTTLE:
         _last_warn[(chat_id, uid)] = ts
-        send(chat_id, f"\u26a0\ufe0f {mention}, message removed: {_RULES[reason]}. "
-                      f"Strike {strikes}/{STRIKES_PER_MUTE} — {STRIKES_PER_MUTE} strikes = mute.")
+        send(chat_id, f"{mention}, my friend, that message has been removed: {_RULES[reason]}. "
+                      f"Strike {strikes}/{STRIKES_PER_MUTE}. {STRIKES_PER_MUTE} strikes means a mute, so let us keep this place clean for everybody.")
     return True
 
 
 # ============================ Fun Zone ============================
 UNMUTE_NOTICE = ("Good news travels fast here. Make sure it reaches you.\n"
-    "Tap the group name at the top, tap Notifications, choose Unmute. That is all. "
-    "Quiz results, new materials and exam alerts will reach you first.")
-FUNZONE_UPSELL = ("Reading alone is slow. Drilling is where marks are won.\n"
-    "Your course mates are already testing themselves daily, battling flashcards and asking the AI Tutor at midnight. Every day outside Fun Zone is a day they pull ahead.\n"
-    "Fun Zone Pass is \u20a63,000 monthly. Join them today.")
-BIRTHDAY_ASK = ("One more thing, and it is about you.\n\n"
-    "We honour our students on their big day. Send us your birthday date and one fine photo of "
+    "Kindly turn on notifications: tap the group name at the top, tap Notifications, choose Unmute. That is all. "
+    "Quiz results, new materials and exam alerts will reach you first, and we would love you to catch every one.")
+FUNZONE_UPSELL = ("Reading alone fit tire person, and cramming the night before exam na real pain. Drilling is where marks are won.\n"
+    "Your course mates are already testing themselves daily, battling flashcards and asking the AI Tutor at midnight when one topic refuses to enter. Every day outside Fun Zone is a day they pull ahead small small.\n"
+    "Fun Zone Pass is \u20a63,000 monthly. Join them today, and study like somebody who means business.")
+BIRTHDAY_ASK = ("One more thing, and this one is about you personally.\n\n"
+    "We honour our students on their big day, because you are not just a number here. Send us your birthday date and one fine photo of "
     "yourself, and on that day the whole PSB family will celebrate you in the group. "
     "Your photo is used only for your birthday shoutout.\n\nTap /birthday to add yours.")
 FREE_PERKS = [
@@ -1095,7 +1095,7 @@ PAID_PERKS = [
  ("Internship and CV Clinic", "present yourself professionally for SIWES and jobs."),
 ]
 def perks_text():
-    lines = ["PSB FUN ZONE", "", "Free for every subscriber:"]
+    lines = ["PSB FUN ZONE", "Study is easier when it is not lonely. Look at what is waiting for you:", "", "Free for every subscriber:"]
     lines += [f"    {i}. {n} — {b}" for i, (n, b) in enumerate(FREE_PERKS, 1)]
     lines += ["", f"Fun Zone Pass — {naira(PRICE_FUNZONE)} monthly:"]
     lines += [f"    {i}. {n} — {b}" for i, (n, b) in enumerate(PAID_PERKS, 1)]
@@ -1124,15 +1124,15 @@ def reward_referral(referee, level):
         return False
     db("UPDATE referrals SET rewarded=1 WHERE referee=?", (referee,))
     exp = grant(r["referrer"], 7, level=level)
-    send(r["referrer"], f"Good news travels fast. Your friend joined PSB, so <b>7 days free</b> "
+    send(r["referrer"], f"Good news travels fast, and this one is yours. Your friend joined PSB, so <b>7 days free</b> "
                         f"have been added to your Year {level} subscription, now until <b>{fdate(exp)}</b>. "
-                        "Keep sharing and keep earning.")
+                        "Thank you for bringing your person along. Keep sharing and keep earning.")
     return True
 
 def do_refer(uid):
     link = f"https://t.me/{BOT_USERNAME}?start=ref_{uid}" if BOT_USERNAME else f"/start ref_{uid}"
-    send(uid, "Share your personal link below. When a friend joins through it and pays, "
-              f"<b>7 days free</b> are added to your subscription automatically.\n\n{esc(link)}")
+    send(uid, "No be only you suppose enjoy this thing. Share your personal link below with a course mate who is struggling. When a friend joins through it and pays, "
+              f"<b>7 days free</b> are added to your subscription automatically. You help your friend, and your own days grow.\n\n{esc(link)}")
 
 # ---- question bank / notes ----
 _QBANK = None
@@ -1169,8 +1169,8 @@ def add_score(uid, pts, quiz=False, battle=False):
 def leaderboard_text(limit=10):
     rows = db("SELECT * FROM scores ORDER BY points DESC LIMIT ?", (limit,), "all")
     if not rows:
-        return "The leaderboard is waiting for its first champion. Play the daily quiz and claim your place."
-    return "PSB Leaderboard\n\n" + "\n".join(
+        return "The leaderboard is waiting for its first champion. Play the daily quiz, my friend, and claim your place before your course mates do."
+    return "PSB Leaderboard — see who is putting in the work\n\n" + "\n".join(
         f"    {i}. {label(r['tg_id'])} — {r['points']} points"
         for i, r in enumerate(rows, 1))
 
@@ -1182,12 +1182,12 @@ def start_drill(uid, kind="cbt", n=10, course=None):
     qs = pick_questions(n, course)
     _sessions[uid] = {"kind": kind, "qs": qs, "idx": 0, "score": 0, "started": time.time()}
     title = {"cbt": "CBT Test Driller", "mock": "Mock Exam", "viva": "Viva Drill"}.get(kind, "Drill")
-    send(uid, f"{title} begins. {len(qs)} questions. Answer each in your own words, one message per question.")
+    send(uid, f"{title} begins. {len(qs)} questions, no fear. Answer each in your own words, one message per question. This is where confidence is built.")
     _ask(uid)
 def _free_quiz(uid):
     qs = pick_questions(5)
     _sessions[uid] = {"kind": "quiz", "qs": qs, "idx": 0, "score": 0, "started": time.time()}
-    send(uid, "Daily Plant Quiz begins. Five questions, leaderboard points on the line.")
+    send(uid, "Daily Plant Quiz begins. Five questions, leaderboard points on the line. Small small, na so mastery dey build.")
     _ask(uid)
 def _ask(uid):
     s = _sessions.get(uid)
@@ -1196,8 +1196,8 @@ def _ask(uid):
     if s["idx"] >= len(s["qs"]):
         mins = max(1, round((time.time() - s["started"]) / 60))
         add_score(uid, s["score"] * 10, quiz=True)
-        send(uid, f"Finished. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
-                  "Consistency beats cramming. Come back tomorrow and beat this score.")
+        send(uid, f"Finished, well done for showing up. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
+                  "Consistency beats cramming every time. Come back tomorrow and beat this score.")
         _sessions.pop(uid, None); return
     q = s["qs"][s["idx"]]
     send(uid, f"Question {s['idx']+1}/{len(s['qs'])} ({esc(q.get('course','PSB'))})\n\n{esc(q['question'])}")
@@ -1213,9 +1213,9 @@ def drill_answer(uid, text):
     ok = _answer_matches(text, q.get("answer", ""))
     if ok:
         s["score"] += 1
-        send(uid, "Correct. Well done.")
+        send(uid, "Correct. Na so, well done.")
     else:
-        send(uid, f"Not quite. Marking scheme: {esc(q.get('answer',''))}")
+        send(uid, f"Not quite, but no shame here; this is how we learn. Marking scheme: {esc(q.get('answer',''))}")
     s["idx"] += 1
     _ask(uid)
     return True
@@ -1229,20 +1229,20 @@ def battle_create(uid, size=2):
     code = uuid.uuid4().hex[:6].upper()
     _battles[code] = {"host": uid, "size": size, "players": [uid], "qs": pick_questions(10),
                       "idx": 0, "scores": {uid: 0}, "answered": set(), "started": False}
-    send(uid, f"Battle created for {size} players. Share this code with your course mates: <b>{code}</b>\n"
-              "They tap /battle and enter the code. The battle starts when the room is full.")
+    send(uid, f"Battle room ready for {size} players. Share this code with your course mates: <b>{code}</b>\n"
+              "They tap /battle and enter the code. When the room is full, we begin. Make nobody hide.")
     return code
 def battle_join(uid, code):
     b = _battles.get((code or "").strip().upper())
     if not b:
-        send(uid, "That battle code was not found. Check it and try again."); return False
+        send(uid, "That battle code was not found, my friend. Check it well and try again."); return False
     if uid in b["players"]:
-        send(uid, "You are already in this battle."); return True
+        send(uid, "You are already inside this battle. Relax, your seat is kept."); return True
     if len(b["players"]) >= b["size"]:
-        send(uid, "This battle room is full. Create your own with /battle."); return False
+        send(uid, "This battle room is full. No wahala, create your own with /battle and invite your people."); return False
     b["players"].append(uid); b["scores"][uid] = 0
     for p in b["players"]:
-        send(p, f"{esc(first_name(uid))} joined the battle ({len(b['players'])}/{b['size']}).")
+        send(p, f"{esc(first_name(uid))} don enter the battle ({len(b['players'])}/{b['size']}).")
     if len(b["players"]) == b["size"]:
         b["started"] = True; _battle_ask(code.strip().upper())
     return True
@@ -1252,7 +1252,7 @@ def _battle_ask(code):
         ranked = sorted(b["scores"].items(), key=lambda kv: -kv[1])
         for uid, pts in ranked:
             add_score(uid, pts * 10, battle=(uid == ranked[0][0]))
-        text = "Battle finished.\n\n" + "\n".join(
+        text = "Battle finished. Respect to everybody who showed up.\n\n" + "\n".join(
             f"    {i}. {label(u)} — {pts}/{len(b['qs'])}" for i, (u, pts) in enumerate(ranked, 1))
         for p in b["players"]:
             send(p, text)
@@ -1260,7 +1260,7 @@ def _battle_ask(code):
     q = b["qs"][b["idx"]]
     for p in b["players"]:
         send(p, f"Battle question {b['idx']+1}/{len(b['qs'])}\n\n{esc(q['question'])}\n\n"
-                "Fastest correct answer wins the point.")
+                "Fastest correct answer wins the point. No dulling.")
 def battle_answer(uid, text):
     for code, b in list(_battles.items()):
         if b["started"] and uid in b["players"] and uid not in b["answered"]:
@@ -1269,11 +1269,11 @@ def battle_answer(uid, text):
             if _answer_matches(text, q.get("answer", "")):
                 b["scores"][uid] += 1
                 for p in b["players"]:
-                    send(p, f"{esc(first_name(uid))} takes the point. Answer: {esc(q.get('answer',''))}")
+                    send(p, f"{esc(first_name(uid))} takes the point. Sharp. Answer: {esc(q.get('answer',''))}")
                 b["idx"] += 1; _battle_ask(code)
             elif len(b["answered"]) == len(b["players"]):
                 for p in b["players"]:
-                    send(p, f"No correct answer. Marking scheme: {esc(q.get('answer',''))}")
+                    send(p, f"No correct answer this time; we learn and move. Marking scheme: {esc(q.get('answer',''))}")
                 b["idx"] += 1; _battle_ask(code)
             return True
     return False
@@ -1282,24 +1282,24 @@ def battle_answer(uid, text):
 def do_partner(uid):
     act = [r for r in active_subs(uid) if level_of(r) in (1, 2, 3, 4)]
     if not act:
-        send(uid, "Study Partner pairing opens after you subscribe to a level. Choose your level with /pay.")
+        send(uid, "Study Partner pairing opens after you subscribe to a level, so we pair you with your true course mates. Choose your level with /pay.")
         return
     level = level_of(act[0])
     mine = db("SELECT * FROM partners WHERE tg_id=?", (uid,), "one")
     if mine and mine["partner"]:
-        send(uid, f"Your study partner is {label(mine['partner'])}. Message them, agree a weekly revision time, and hold each other accountable.")
+        send(uid, f"Your study partner is {label(mine['partner'])}. Message them warmly, agree a weekly revision time, and hold each other accountable. Two heads, one goal.")
         return
     other = db("SELECT * FROM partners WHERE waiting=1 AND level=? AND tg_id!=?", (level, uid), "one")
     if other:
         db("INSERT INTO partners (tg_id,level,partner,waiting) VALUES (?,?,?,0) ON CONFLICT(tg_id) DO UPDATE SET partner=?,waiting=0",
            (uid, level, other["tg_id"], other["tg_id"]))
         db("UPDATE partners SET partner=?, waiting=0 WHERE tg_id=?", (uid, other["tg_id"]))
-        send(uid, f"You have a study partner: {label(other['tg_id'])}. Agree a weekly revision time and hold each other accountable.")
-        send(other["tg_id"], f"You have a study partner: {label(uid)}. Agree a weekly revision time and hold each other accountable.")
+        send(uid, f"Good news, you have a study partner: {label(other['tg_id'])}. Say hello, agree a weekly revision time, and hold each other accountable.")
+        send(other["tg_id"], f"Good news, you have a study partner: {label(uid)}. Say hello, agree a weekly revision time, and hold each other accountable.")
     else:
         db("INSERT INTO partners (tg_id,level,partner,waiting) VALUES (?,?,NULL,1) ON CONFLICT(tg_id) DO UPDATE SET level=?,waiting=1",
            (uid, level, level))
-        send(uid, "You are on the pairing list. The moment a Year %d course mate joins, I will introduce you." % level)
+        send(uid, "You are on the pairing list, my friend. The moment a Year %d course mate joins, I will introduce you. You will not revise alone for long." % level)
 
 # ---- birthday ----
 _awaiting = {}  # uid -> state string
@@ -1309,15 +1309,15 @@ def do_birthday(uid):
 def birthday_date(uid, text):
     m = re.match(r"^\s*(\d{1,2})[/\-](\d{1,2})\s*$", text)
     if not m or not (1 <= int(m.group(1)) <= 31 and 1 <= int(m.group(2)) <= 12):
-        send(uid, "Please type it as DD/MM, for example 14/02."); return
+        send(uid, "Almost there. Please type it as DD/MM, for example 14/02, so we celebrate you on the right day."); return
     db("INSERT INTO birthdays (tg_id,month,day) VALUES (?,?,?) ON CONFLICT(tg_id) DO UPDATE SET month=?,day=?",
        (uid, int(m.group(2)), int(m.group(1)), int(m.group(2)), int(m.group(1))))
     _awaiting[uid] = "birthday_photo"
-    send(uid, "Beautiful. Now send one fine photo of yourself for your birthday shoutout.")
+    send(uid, "Beautiful. Now send one fine photo of yourself, the one wey you like well well, for your birthday shoutout.")
 def birthday_photo(uid, file_id):
     db("UPDATE birthdays SET photo_file_id=? WHERE tg_id=?", (file_id, uid))
     _awaiting.pop(uid, None)
-    send(uid, "Saved with honour. On your big day, the whole PSB family will celebrate you.")
+    send(uid, "Saved with honour. On your big day, the whole PSB family will celebrate you like the star you are.")
 
 # ---- AI Tutor (Gemini, grounded in notes) ----
 def notes_search(query, limit=3):
@@ -1336,16 +1336,16 @@ def ai_tutor(uid, question):
     row = db("SELECT count FROM ai_usage WHERE tg_id=? AND day=?", (uid, day), "one")
     used = row["count"] if row else 0
     if used >= AI_DAILY_LIMIT:
-        send(uid, f"You have used today's {AI_DAILY_LIMIT} AI Tutor questions. Rest, revise, and return tomorrow with sharper questions.")
+        send(uid, f"You don use today's {AI_DAILY_LIMIT} AI Tutor questions well. Rest small, revise what you learnt, and return tomorrow with sharper questions.")
         return
     hits = notes_search(question)
     context = "\n\n".join(f"[{h.get('course','')} {h.get('title','')}] {h.get('text','')[:600]}" for h in hits)
     if not GEMINI_API_KEY:
         if hits:
-            send(uid, "From your PSB course material:\n\n" + context[:3000] +
+            send(uid, "I searched your PSB course material for you. Here is what I found:\n\n" + context[:3000] +
                       "\n\nAI Tutor full answers open once the tutor is switched on.")
         else:
-            send(uid, "I could not find that in your PSB material yet. Try naming the course or topic.")
+            send(uid, "I searched well, but I could not find that in your PSB material yet. Try naming the course or topic, and I will dig again.")
         return
     db("INSERT INTO ai_usage (tg_id,day,count) VALUES (?,?,1) ON CONFLICT(tg_id,day) DO UPDATE SET count=count+1",
        (uid, day))
@@ -1360,7 +1360,7 @@ def ai_tutor(uid, question):
             json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=30).json()
         text = r["candidates"][0]["content"]["parts"][0]["text"]
     except Exception:
-        send(uid, "The AI Tutor is resting for a moment. Please try again shortly."); return
+        send(uid, "The AI Tutor is resting for a moment, my friend. Please try again shortly."); return
     send(uid, esc(text)[:3800])
 
 # ---- certificate / study plan / offline / templates ----
@@ -1389,24 +1389,24 @@ def do_certificate(uid):
     row = db("SELECT points FROM scores WHERE tg_id=?", (uid,), "one")
     send_document(uid, "PSB_Certificate.pdf",
                   certificate_pdf(first_name(uid), row["points"] if row else 0),
-                  "Your PSB certificate. Keep earning it.")
+                  "Your PSB certificate, proof that your consistency is showing. Keep earning it.")
 def do_studyplan(uid):
     if not has_funzone(uid):
         funzone_upsell(uid); return
     act = active_subs(uid)
     lvl = level_of(act[0]) if act else 1
-    send(uid, f"Your personal study plan, Year {lvl}:\n\n"
+    send(uid, f"Your personal study plan, Year {lvl}. No more waking up and wondering what to read:\n\n"
               "    1. Monday to Friday — one audio lesson and its notes daily.\n"
               "    2. Daily — five quiz questions before you sleep.\n"
               "    3. Wednesday — one CBT drill, timed.\n"
               "    4. Saturday — mock exam or flashcard battle with your study partner.\n"
               "    5. Sunday — rest, then review your weekly checklist.\n\n"
-              "Small daily wins beat last-minute panic.")
+              "Small daily wins beat last-minute panic, every single time.")
 TEMPLATES = {
- "/templates": "Practical Report Template\n\n    1. Title and date\n    2. Aim\n    3. Apparatus and materials\n    4. Procedure\n    5. Observations and results table\n    6. Calculations\n    7. Discussion\n    8. Conclusion\n    9. Precautions\n\nWrite it clean, label every table, and state units always.",
- "/checklist": "Weekly Revision Checklist\n\n    1. Five audio lessons heard\n    2. Notes read for each lesson\n    3. Daily quiz attempted five times\n    4. One CBT drill completed\n    5. Weak topics listed and revisited\n    6. Study partner session held",
- "/topicmap": "Course Topic Map\n\nStart with foundations, then build:\n    1. Introductory topics in your materials channel index\n    2. Core theory topics\n    3. Practical topics linked to each theory\n    4. Past-question style drills in Fun Zone\n\nFollow the pinned semester index in your channel, in order.",
- "/cv": "Internship and CV Clinic\n\n    1. One page, clean and honest\n    2. Education and relevant PSB skills first\n    3. SIWES experience with duties, not just titles\n    4. Laboratory and field techniques you can defend\n    5. Referees who know your work\n\nFun Zone members: send your draft in the Fun Zone group for guidance.",
+ "/templates": "Practical Report Template — write it like a scientist, not like somebody guessing\n\n    1. Title and date\n    2. Aim\n    3. Apparatus and materials\n    4. Procedure\n    5. Observations and results table\n    6. Calculations\n    7. Discussion\n    8. Conclusion\n    9. Precautions\n\nWrite it clean, label every table, and state units always.",
+ "/checklist": "Weekly Revision Checklist — tick them off and watch your confidence grow\n\n    1. Five audio lessons heard\n    2. Notes read for each lesson\n    3. Daily quiz attempted five times\n    4. One CBT drill completed\n    5. Weak topics listed and revisited\n    6. Study partner session held",
+ "/topicmap": "Course Topic Map\n\nNo more jumping from topic to topic. Start with foundations, then build:\n    1. Introductory topics in your materials channel index\n    2. Core theory topics\n    3. Practical topics linked to each theory\n    4. Past-question style drills in Fun Zone\n\nFollow the pinned semester index in your channel, in order.",
+ "/cv": "Internship and CV Clinic — present yourself like the professional you are becoming\n\n    1. One page, clean and honest\n    2. Education and relevant PSB skills first\n    3. SIWES experience with duties, not just titles\n    4. Laboratory and field techniques you can defend\n    5. Referees who know your work\n\nFun Zone members: send your draft in the Fun Zone group for guidance.",
 }
 PLANTS = ["Hibiscus rosa-sinensis", "Azadirachta indica (neem)", "Moringa oleifera",
           "Carica papaya (pawpaw)", "Manihot esculenta (cassava)", "Zea mays (maize)",
@@ -1420,9 +1420,9 @@ def daily_funzone_posts():
     """Daily quiz/plant/tip to level groups; birthday shoutouts; weekly perks/unmute; reminders."""
     t = today()
     qs = pick_questions(5)
-    quiz = "Daily Plant Quiz\n\n" + "\n".join(
+    quiz = "Daily Plant Quiz — five questions, five chances to grow\n\n" + "\n".join(
         f"    {i}. {esc(q['question'])}" for i, q in enumerate(qs, 1)) + \
-        "\n\nAnswer in the bot with /quiz and earn leaderboard points."
+        "\n\nAnswer in the bot with /quiz and earn leaderboard points. Your course mates are already trying; no let them leave you behind."
     plant = PLANTS[t.timetuple().tm_yday % len(PLANTS)]
     tip = TIPS[t.timetuple().tm_yday % len(TIPS)]
     for lvl in (1, 2, 3, 4):
@@ -1430,12 +1430,12 @@ def daily_funzone_posts():
         if gid:
             send(gid, quiz)
             if t.weekday() == 0:
-                send(gid, f"Plant of the Week: {plant}. Identify its family, economic uses and one "
+                send(gid, f"Plant of the Week: {plant}. Look around you, this plant may be closer than you think. Identify its family, economic uses and one "
                           "adaptation. Best answer earns leaderboard points.")
-            send(gid, f"Exam tip of the day: {tip}")
+            send(gid, f"Small tip, big difference. Exam tip of the day: {tip}")
     for r in db("SELECT * FROM birthdays WHERE month=? AND day=?", (t.month, t.day), "all"):
         text = (f"Today we honour {label(r['tg_id'])} on their big day. "
-                "Join us in celebrating them. Happy birthday from the whole PSB family.")
+                "Join us in celebrating them with love. Happy birthday from the whole PSB family; we are proud of you.")
         for lvl in (1, 2, 3, 4, FUNZONE_LEVEL):
             gid = PACKAGES[lvl]["group_id"]
             if gid:
@@ -1523,7 +1523,7 @@ def on_message(msg):
         elif rest:
             battle_join(uid, rest[0])
         else:
-            send(uid, "Flashcard Battles: choose your room size, then share the code.\n\n"
+            send(uid, "Flashcard Battles: reading alone is good, but testing yourself against your course mates shows you where you truly stand. Choose your room size, then share the code.\n\n"
                       "    1. /battle 2 — two players\n    2. /battle 3 — three players\n"
                       "    3. /battle 4 — four players\n    4. /battle 5 — five players\n\n"
                       "Joining a friend? Type /battle CODE.")
@@ -1536,20 +1536,20 @@ def on_message(msg):
             ai_tutor(uid, arg_text)
         else:
             _awaiting[uid] = "tutor"
-            send(uid, "Ask the AI Tutor your PSB question. Name the course or topic for the sharpest answer.")
+            send(uid, "That topic wey dey worry you, bring am come. Ask the AI Tutor your PSB question; name the course or topic for the sharpest answer.")
     elif cmd == "/certificate":
         do_certificate(uid)
     elif cmd == "/studyplan":
         do_studyplan(uid)
     elif cmd == "/offline":
         if has_funzone(uid):
-            send(uid, "Your offline monthly pack is prepared from your level materials channel. "
+            send(uid, "Data no suppose stop your reading. Your offline monthly pack is prepared from your level materials channel. "
                       "Download the notes and audio albums there once, then study anywhere and save your data.")
         else:
             funzone_upsell(uid)
     elif cmd in TEMPLATES:
         send(uid, TEMPLATES[cmd])
-    elif cmd == "/pay" or text == PAY_BTN or text.startswith("\U0001F4B3 Pay"):
+    elif cmd == "/pay" or text in (PAY_BTN, "\U0001F4B3 Pay / Renew") or text.startswith("\U0001F4B3 Pay"):
         # /pay [level] [email]  e.g. /pay, /pay 2, /pay 2 name@gmail.com, /pay name@gmail.com (Year 1)
         level, email = None, None
         for tok in rest:
@@ -1560,19 +1560,19 @@ def on_message(msg):
         do_pay(uid, email, level=level)
     elif cmd == "/email":
         ask_email(uid, parse_level_token(rest[0], 1) if rest else 1)
-    elif cmd == "/status" or text == STATUS_BTN:
+    elif cmd == "/status" or text in (STATUS_BTN, "\U0001F4C5 My status"):
         do_status(uid)
-    elif cmd == "/links" or text == LINKS_BTN:
+    elif cmd == "/links" or text in (LINKS_BTN, "\U0001F517 My links"):
         do_links(uid)
     elif cmd == "/receipts":
         do_receipts(uid)
-    elif cmd == "/help" or text == HELP_BTN:
+    elif cmd == "/help" or text in (HELP_BTN, "❓ Help"):
         do_help(uid)
-    elif cmd == "/contact" or text == CONTACT_BTN:
+    elif cmd == "/contact" or text in (CONTACT_BTN, "\U0001F4AC Contact me"):
         do_contact(uid)
     elif cmd == "/cancel":
         awaiting_email.pop(uid, None)
-        send(uid, "Cancelled.", MAIN_KEYBOARD)
+        send(uid, "Cancelled, no wahala. Whenever you are ready, I dey here.", MAIN_KEYBOARD)
     elif uid in ADMIN_IDS and cmd in ADMIN_CMDS:
         admin_command(uid, cmd, rest, arg_text)
     elif _awaiting.get(uid) == "birthday_date":
@@ -1590,9 +1590,9 @@ def on_message(msg):
                 awaiting_email.get(uid), tuple) else (awaiting_email.get(uid, 1), "monthly")
             do_pay(uid, email, level=lvl, plan=plan)
         else:
-            send(uid, "That does not look like an email. Please type it again, e.g. name@gmail.com (or /cancel).")
+            send(uid, "That does not look like an email, my friend. Please type it again, e.g. name@gmail.com (or /cancel).")
     else:
-        send(uid, "I did not catch that. Please use the buttons below \U0001F447", MAIN_KEYBOARD)
+        send(uid, "I did not catch that one, my friend. Please use the buttons below and I will guide you.", MAIN_KEYBOARD)
 
 
 def on_callback(cq):
@@ -1604,10 +1604,10 @@ def on_callback(cq):
         do_pay(uid)
     elif data.startswith("level:"):
         lvl = parse_level_token(data.split(":", 1)[1], 1)
-        send(uid, f"Year {lvl}, excellent choice. How would you like to begin?\n\n"
-                  f"    1. Monthly — {naira(PACKAGES[lvl]['price'])} for 30 days.\n"
+        send(uid, f"Year {lvl}, excellent choice. You don take the first step; now choose how you wan begin:\n\n"
+                  f"    1. Monthly — {naira(PACKAGES[lvl]['price'])} for 30 days, steady and flexible.\n"
                   f"    2. Semester bundle — {naira(PRICE_SEMESTER)} for {DAYS_SEMESTER} days, "
-                  "five months covered and money saved.",
+                  "a full semester of 4 months covered, and you save money compared with paying monthly.",
              {"inline_keyboard": [[{"text": f"Monthly {naira(PACKAGES[lvl]['price'])}",
                                      "callback_data": f"pay:{lvl}:monthly"}],
                                   [{"text": f"Semester {naira(PRICE_SEMESTER)}",
@@ -1623,7 +1623,7 @@ def on_callback(cq):
     elif data == "funzone:perks":
         send(uid, perks_text())
     elif data == "funzone:later":
-        send(uid, "No pressure. Fun Zone will be here when you are ready, and your free perks are already yours.")
+        send(uid, "No pressure at all, my friend. Fun Zone will be here when you are ready, and your free perks are already yours to enjoy.")
     elif data == "check":
         do_check(uid)
     elif data == "email" or data.startswith("email:"):
@@ -1667,7 +1667,7 @@ def on_chat_member(cm):
     if GATEKEEPER:
         remove_from(chat_id, uid)
         alert_admins(f"\U0001F6AB Removed {who}: joined {chat_name} without an active {package(level)['name']} subscription.")
-        send(uid, f"You need an active {package(level)['name']} subscription to join. Open me and tap <b>Pay</b> to subscribe.")
+        send(uid, f"You need an active {package(level)['name']} subscription to join, my friend. Open me and tap <b>Pay</b>, and we will get you inside properly.")
     else:
         alert_admins(f"\U0001F440 {who} joined {chat_name} without an active {package(level)['name']} subscription.\n"
                      f"Remove with /revoke {uid} {level}, or set GATEKEEPER=on to auto-remove.")
@@ -1721,10 +1721,10 @@ def reconcile_and_nudge():
             later = db("SELECT 1 FROM refs WHERE tg_id=? AND level=? AND processed=1 AND created>?",
                        (r["tg_id"], lvl, r["created"]), "one")
             if not later:
-                send(r["tg_id"], f"Hey \U0001F44B I noticed you started a Year {lvl} payment but it did not go through. "
-                                 "Need a hand? You can try again below.",
-                     {"inline_keyboard": [[{"text": "\U0001F504 Try again", "callback_data": f"pay:{lvl}"}]]
-                                          + ([[{"text": "\U0001F4AC Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])})
+                send(r["tg_id"], f"My friend, I noticed you started a Year {lvl} payment but it did not go through. "
+                                 "E fit be network, e fit be bank wahala; no let am stop you. Need a hand? Try again below.",
+                     {"inline_keyboard": [[{"text": "Try again", "callback_data": f"pay:{lvl}"}]]
+                                          + ([[{"text": "Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])})
 
 
 def daily_job():
@@ -1740,18 +1740,18 @@ def daily_job():
             db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (uid, lvl))
             removed_today.append(f"{uid} (Y{lvl})")
             send(uid, f"Hi {name}, your Year {lvl} subscription ended and you were removed from the "
-                      f"Year {lvl} group and channel. Renew any time to come back \U0001F499", renew_markup(lvl))
+                      f"Year {lvl} group and channel. We miss you already; renew any time and come back home.", renew_markup(lvl))
         elif d <= REMIND_DAYS and row["last_reminded"] != t.isoformat():
             if d > 1:
-                text = f"\u23f0 Hi {name}! Your Year {lvl} subscription ends in <b>{d} days</b> ({fdate(parse_date(row['expiry']))})."
+                text = f"Hi {name}, gentle reminder from your padi: your Year {lvl} subscription ends in <b>{d} days</b> ({fdate(parse_date(row['expiry']))})."
             elif d == 1:
-                text = f"\u23f0 Hi {name}! Your Year {lvl} subscription ends <b>tomorrow</b>."
+                text = f"Hi {name}, your Year {lvl} subscription ends <b>tomorrow</b>. No let access cut for middle of reading."
             elif d == 0:
-                text = f"\u23f0 Hi {name}! Your Year {lvl} subscription ends <b>today</b>."
+                text = f"Hi {name}, your Year {lvl} subscription ends <b>today</b>. Renew now and keep your flow."
             else:
-                text = (f"\u26a0\ufe0f Hi {name}, your Year {lvl} subscription expired {-d} day(s) ago. "
-                        f"You will be removed in <b>{GRACE_DAYS + d + 1} day(s)</b>.")
-            send(uid, text + f"\nRenew now - the {package(lvl)['days']} days add on top of what you have left.",
+                text = (f"Hi {name}, your Year {lvl} subscription expired {-d} day(s) ago. "
+                        f"You will be removed in <b>{GRACE_DAYS + d + 1} day(s)</b>, but e never too late to renew and stay with your people.")
+            send(uid, text + f"\nRenew now and relax: the {package(lvl)['days']} days add on top of what you have left, nothing is wasted.",
                  renew_markup(lvl))
             db("UPDATE subs SET last_reminded=? WHERE tg_id=? AND level=?", (t.isoformat(), uid, lvl))
     try:
@@ -1768,11 +1768,13 @@ def daily_job():
             send_document(a, f"weekly_backup_{t.isoformat()}.db", data, "Weekly backup - keep it safe and private")
 
 
-GROUP_RULES = ("\U0001F4DC <b>GROUP RULES — PSB Tutorials</b>\n"
- "1. No links of any kind.\n2. No vulgar/insultive words or arguments.\n"
- "3. Max 3 messages per 10 seconds; no repeating same message.\n"
- "4. Text only, keep discussion on PSB topics.\n"
- "Bot deletes offences and warns each time: Strike 1/3, 2/3, then mute 1 hour; repeat = mute 24 hours. No excuses.")
+GROUP_RULES = ("<b>GROUP RULES — PSB Tutorials</b>\n"
+ "Welcome home, family. To keep this house sweet for everybody:\n"
+ "    1. No links of any kind.\n"
+ "    2. No vulgar or insulting words, and no arguments. We correct with love here.\n"
+ "    3. Maximum 3 messages per 10 seconds; no repeating the same message.\n"
+ "    4. Text only, and keep discussion on PSB topics.\n"
+ "The bot deletes offences and warns each time: Strike 1/3, 2/3, then mute 1 hour; repeat = mute 24 hours. No excuses, but plenty of love.")
 
 def rules_job():
     last = db("SELECT v FROM meta WHERE k='rules_last'", (), "one")
@@ -1848,9 +1850,8 @@ def setup():
             {"command": "export", "description": "Members spreadsheet"},
             {"command": "backup", "description": "Download database"},
             {"command": "start", "description": "Student view"}])
-    tg("setMyShortDescription", short_description=f"{BUSINESS}: subscribe and get instant access."[:120])
-    tg("setMyDescription", description=(f"Welcome to {BUSINESS}! PSB Years 1-4 tutorials. Subscribe per level to get "
-                                        "instant access to that level's tutorial group and materials channel. Tap Start to begin.")[:500])
+    tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])
+    tg("setMyDescription", description=(f"Welcome home to {BUSINESS}. If PSB notes have ever scattered your head, start here: audio lessons, notes, video aids and a family that understands. Subscribe per level for instant access to that level's group and materials channel. Tap Start to begin.")[:500])
     if PUBLIC_URL:
         tg("setWebhook", url=f"{PUBLIC_URL}/telegram", secret_token=TG_SECRET,
            allowed_updates=["message", "edited_message", "callback_query", "chat_member"])

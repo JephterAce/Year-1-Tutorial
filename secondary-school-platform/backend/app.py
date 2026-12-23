@@ -57,15 +57,15 @@ def catalogue():
     search = request.args.get("q", "").strip()[:100] or None
 
     if class_level and class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
-        return jsonify({"error": "invalid_class", "message": "Class must be JSS1-JSS3 or SS1-SS3."}), 400
+        return jsonify({"error": "invalid_class", "message": "Choose your class, your padi: JSS1-JSS3 or SS1-SS3, so we show you the right topics."}), 400
     term_number = None
     if term_raw:
         try:
             term_number = int(term_raw)
         except ValueError:
-            return jsonify({"error": "invalid_term", "message": "Term must be 1, 2 or 3."}), 400
+            return jsonify({"error": "invalid_term", "message": "Choose Term 1, 2 or 3 - no wahala, just pick the one you are in now."}), 400
         if term_number not in (1, 2, 3):
-            return jsonify({"error": "invalid_term", "message": "Term must be 1, 2 or 3."}), 400
+            return jsonify({"error": "invalid_term", "message": "Choose Term 1, 2 or 3 - no wahala, just pick the one you are in now."}), 400
 
     if not os.environ.get("DATABASE_URL"):
         items = DEMO_CATALOGUE
@@ -86,7 +86,7 @@ def catalogue():
         return jsonify({"items": [serialise_topic(row) for row in rows], "is_demo": False})
     except Exception:
         app.logger.exception("Catalogue query failed")
-        return jsonify({"error": "catalogue_unavailable", "message": "The catalogue is temporarily unavailable."}), 503
+        return jsonify({"error": "catalogue_unavailable", "message": "Our topic list is resting small - please try again in a moment, your padi."}), 503
 
 
 @app.post("/api/v1/webhooks/paystack")
@@ -217,7 +217,7 @@ def register():
                 result["student"].get("class_level"),
                 code=result.get("guardian_code"),
             )
-        return jsonify({"message": "If the details are eligible, a verification email will be sent."}), 202
+        return jsonify({"message": "Welcome to Think Tank, your padi! If the details are eligible, a verification email will be sent - check your inbox (and spam folder) to confirm your account."}), 202
     except (ValueError, IdentityError) as exc:
         return jsonify({"error": "registration_unavailable", "message": str(exc)}), 400
     except Exception:
@@ -343,7 +343,7 @@ def guardian_consent_resend():
     except Exception:
         app.logger.exception("Guardian invite resend failed")
     # Generic response whether or not a pending account exists.
-    return jsonify({"message": "If a pending guardian approval exists, a new invite will be sent."}), 202
+    return jsonify({"message": "If a pending guardian approval exists, a new invite will be sent to your parent or guardian. No wahala - ask them to check their email."}), 202
 
 
 @app.post("/api/v1/auth/guardian-consent/withdraw")
@@ -451,10 +451,10 @@ def password_reset_request():
                 ).fetchone()
             if row:
                 send_identity_link(row["email"], token, "reset")
-        return jsonify({"message": "If an eligible account exists, reset instructions will be sent."}), 202
+        return jsonify({"message": "No wahala - if an eligible account exists, reset instructions will be sent to your email so you can get back to learning."}), 202
     except Exception:
         app.logger.exception("Password reset request could not be processed")
-        return jsonify({"message": "If an eligible account exists, reset instructions will be sent."}), 202
+        return jsonify({"message": "No wahala - if an eligible account exists, reset instructions will be sent to your email so you can get back to learning."}), 202
 
 
 @app.post("/api/v1/auth/password-reset/complete")
@@ -509,7 +509,7 @@ def start_assessment_attempt(attempt_id):
         try:
             if not has_service(student_id, service):
                 return jsonify({"error": "bundle_required",
-                                "message": "This exam practice needs its own weekly pass. Module after-tests stay free.",
+                                "message": "This is TEST DRILLER, your padi - where you practise under real exam pressure before the real day, so fear will not catch you. This exam needs its own weekly pass: \u20a65,000/week for this exam. What you get: 1. Timed exam-style practice - feel the clock now, not for the first time in the hall. 2. Original practice questions in exam style - not past questions of any examination body. 3. Scores and review after every test - see exactly what to fix, small small. Module after-tests stay free.",
                                 "price_kobo": _exam.get("price_kobo", 200000), "service_code": service}), 402
         except Exception:
             app.logger.exception("Bundle check failed")
@@ -866,7 +866,7 @@ def upload_student_photo():
     upload = request.files.get("photo")
     if upload is None:
         return jsonify({"error": "photo_required",
-                        "message": "Choose a photo to upload."}), 400
+                        "message": "Choose a photo to upload, so your study partners can recognise you."}), 400
     try:
         # Read at most cap+1 so an oversize file is rejected, not buffered whole.
         return jsonify(save_photo(student["student_id"],
@@ -1686,8 +1686,13 @@ def request_topic_audio(topic_id, audio_style):
             if not entitled:
                 return jsonify({
                     "error": "audio_not_entitled",
-                    "message": f"Buy {AUDIO_PRODUCTS[style]['title'].lower()} "
-                               "for this topic first."}), 403
+                    "message": f"This topic is still locked, your padi - unlock "
+                               f"{AUDIO_PRODUCTS[style]['title'].lower()} for it first. "
+                               "Normal audio is \u20a61,000 (one clear voice + Short "
+                               "video); Podcast audio is \u20a62,000 (two hosts + "
+                               "Short, Medium and Long videos, notes and transcript). "
+                               "Stream on Think Tank only - learn on your phone, "
+                               "any time, even when class was rushed."}), 403
             ready = conn.execute(
                 f"""SELECT a.id FROM lesson_assets a
                     JOIN topics t ON t.id=a.topic_id
@@ -1732,9 +1737,9 @@ def request_topic_audio(topic_id, audio_style):
             return jsonify({
                 "status": "queued" if queued else "pending",
                 "audio_status": "pending", "audio_style": style,
-                "message": "Audio pending: your chosen audio is in the "
-                           "generation queue and will appear here as soon "
-                           "as it is ready."}), 202
+                "message": "Your audio is being prepared, your padi - no wahala. "
+                           "It is in the generation queue and will appear here "
+                           "as soon as it is ready; you will not pay again."}), 202
     except Exception:
         app.logger.exception("Audio generation request failed")
         return jsonify({"error": "audio_request_unavailable"}), 503
@@ -1894,7 +1899,7 @@ def podcast_transcript(topic_id):
                 (student["student_id"], topic_id)).fetchone()
             if not entitled:
                 return jsonify({"error": "podcast_not_entitled",
-                                "message": "Transcript and notes come with Podcast audio (NGN 2,000)."}), 403
+                                "message": "Transcript and study notes come with Podcast audio (\u20a62,000 for this topic), your padi: 1. Read the full transcript on site - revise quietly and save data. 2. Study notes with memory tricks and exam traps - the key points, without replaying everything. 3. Two hosts, basic to pro, plus Short + Medium + Long videos. Stream/read on Think Tank only - no downloads."}), 403
         from audio_scripts import find_script
         from video_lessons import build_podcast_notes
         record = find_script(topic["subject_slug"], topic["class_level"],
@@ -1905,7 +1910,7 @@ def podcast_transcript(topic_id):
         notes = build_podcast_notes(record)
         if request.args.get("download"):
             return jsonify({"error": "download_not_available",
-                            "message": "Audio, video and notes stream on Think Tank only and cannot be downloaded."}), 403
+                            "message": "Audio, video and notes stream on Think Tank only and cannot be downloaded - that is how your paid lesson stays safe in your account, your padi."}), 403
         return jsonify({"topic_title": topic["title"], **notes}), 200
     except Exception:
         app.logger.exception("Podcast transcript failed")
@@ -2232,7 +2237,7 @@ def exam_resources_catalogue():
         from advanced import has_service
         if not has_service(student_id, meta["service_code"]):
             return jsonify({"error": "bundle_required",
-                            "message": meta["label"] + " resources need its weekly pass.",
+                            "message": meta["label"] + " study resources need this exam's weekly pass (\u20a65,000/week for this exam), your padi. Inside: 1. A focused 30-minute study session - core teaching, worked solutions and timed drills. 2. Basic, Advanced and Pro tiers - start where you are, climb small small. 3. Exam traps and memory hooks - so the questions examiners use to catch students will not catch you. TEST DRILLER is simulated preparation with original practice questions in exam style - not past questions of any examination body.",
                             "price_kobo": meta["price_kobo"],
                             "service_code": meta["service_code"]}), 402
     try:
@@ -2262,7 +2267,7 @@ def start_test_centre_attempt():
         _exam = _EXAMS.get(str(data.get("exam")).upper())
         if _exam and not has_service(student_id, _exam["service_code"]):
             return jsonify({"error": "bundle_required",
-                            "message": _exam["label"] + " TEST needs its own weekly pass.",
+                            "message": _exam["label"] + " TEST needs its own weekly pass (\u20a65,000/week for this exam), your padi. Inside: 1. Timed practice under exam rules - train your speed before the real day. 2. Original practice questions in exam style - not past questions of any examination body. 3. Instant score and review - know your weak topics and fix them small small, instead of cramming blindly.",
                             "price_kobo": _exam["price_kobo"],
                             "service_code": _exam["service_code"]}), 402
     try:
@@ -2625,7 +2630,7 @@ def _advanced(call, status=200, paid=False):
     try:
         if paid and not has_service(sid, paid if isinstance(paid, str) else "all_access"):
             return jsonify({"error": "bundle_required",
-                            "message": "This advanced feature is part of the \u20a62,000/week bundle.",
+                            "message": "This is a weekly service, your padi - \u20a62,000/week for one service, or All-Access at \u20a64,000/week for both. What you get: 1. Study Partners - find a study padi in your class, set weekly goals and encourage each other, so you never read alone and give up. 2. Exam Plan - a countdown to your JAMB/WAEC date with daily practice picked for you, so revision happens small small, not by cramming the night before. All-Access covers Study Partners + Exam Plan together.",
                             "price_kobo": 200000}), 402
         return jsonify(call(sid, name, cls)), status
     except AdvancedError as exc:

@@ -128,14 +128,14 @@ PASS_MARK_PERCENT = 50
 # Preset encouragement only. Clients send a message_id; free text is
 # rejected, so students can never send each other arbitrary content.
 ENCOURAGEMENT_MESSAGES = [
-    {"id": "keep_going", "text": "Keep going - you've got this!"},
-    {"id": "great_work", "text": "Great work, keep it up!"},
-    {"id": "study_today", "text": "Have you studied today? Let's keep our streak!"},
-    {"id": "practice_time", "text": "Time for some practice questions!"},
-    {"id": "proud_of_you", "text": "I'm proud of your progress!"},
-    {"id": "dont_give_up", "text": "Don't give up - one topic at a time."},
-    {"id": "exam_ready", "text": "We are getting exam-ready together!"},
-    {"id": "well_done", "text": "Well done on today's effort!"},
+    {"id": "keep_going", "text": "Keep going, your padi - small small, you go reach there. I believe in you!"},
+    {"id": "great_work", "text": "Great work! See as you dey improve - keep it up, no stopping now."},
+    {"id": "study_today", "text": "Have you studied today? Even 10 minutes counts - let us protect our streak together."},
+    {"id": "practice_time", "text": "Practice time, my padi! A few questions now will save us from exam-day fear later."},
+    {"id": "proud_of_you", "text": "I am proud of your progress - your hard work is showing, well done!"},
+    {"id": "dont_give_up", "text": "No give up o - one topic at a time, small small, we go conquer am."},
+    {"id": "exam_ready", "text": "WAEC/JAMB no go fear us - we are getting exam-ready together, step by step!"},
+    {"id": "well_done", "text": "Well done on today's effort! Rest well - tomorrow we continue."},
 ]
 _ENCOURAGEMENT = {m["id"]: m["text"] for m in ENCOURAGEMENT_MESSAGES}
 
@@ -200,7 +200,7 @@ def _require_student(student_id, display_name=None, class_level=None):
 
 def _validate_subjects(subjects):
     if isinstance(subjects, str) or not isinstance(subjects, (list, tuple)):
-        raise AdvancedError("Choose your subjects from the list.")
+        raise AdvancedError("Pick your subjects from the list, so we can find study partners who are fighting the same battles as you.")
     cleaned = []
     for slug in subjects:
         slug = str(slug or "").strip()
@@ -211,7 +211,7 @@ def _validate_subjects(subjects):
         if slug not in cleaned:
             cleaned.append(slug)
     if not cleaned:
-        raise AdvancedError("Choose at least one subject.")
+        raise AdvancedError("Choose at least one subject - even one is a good start, your padi.")
     # Keep catalogue order so output is stable.
     return [s for s in SUBJECT_SLUGS if s in cleaned]
 
@@ -481,12 +481,15 @@ def discover(student_id, display_name=None, class_level=None, limit=50):
     mine = subjects.get(sid, [])
     if not my_class:
         raise AdvancedError(
-            "Your class level is not set, so partner discovery is "
-            "unavailable.")
+            "Tell us your class level first, so we can match you with "
+            "study partners in your own class - no wahala, it takes a second.")
     if not mine:
         return {"items": [], "class_level": my_class, "your_subjects": [],
-                "message": "Choose your subjects first so we can find "
-                           "study partners who share them."}
+                "message": "Reading alone can be hard, especially when a topic "
+                           "was rushed in class. Choose your subjects first, "
+                           "and we will find you a study padi who shares them - "
+                           "someone to revise with, keep streaks with, and "
+                           "encourage on the days motivation is low."}
     relationships = {}
     for row in _all_requests(sid):
         relationships[_other_id(row, sid)] = row["status"]
@@ -513,8 +516,8 @@ def discover(student_id, display_name=None, class_level=None, limit=50):
     limit = max(1, min(int(limit or 50), 100))
     return {"items": items[:limit], "class_level": my_class,
             "your_subjects": mine,
-            "privacy_note": "Students show as initials unless they opt in "
-                            "to showing their display name."}
+            "privacy_note": "Your privacy is safe: students show as initials "
+                            "only, unless they choose to show their display name."}
 
 
 def request_partner(student_id, partner_id, display_name=None,
@@ -524,20 +527,21 @@ def request_partner(student_id, partner_id, display_name=None,
     sid = _require_student(student_id, display_name, class_level)
     other = str(partner_id or "")
     if not other or other == sid:
-        raise AdvancedError("Choose another student to partner with.")
+        raise AdvancedError("Choose a fellow student to be your study padi - you cannot partner with yourself.")
     if other not in _identities():
-        raise AdvancedError("Student not found.", 404)
+        raise AdvancedError("We could not find that student. Check and try another study padi.", 404)
     existing = _pair_row(sid, other)
     if existing:
         if existing["status"] == "accepted":
-            raise AdvancedError("You are already study partners.", 409)
+            raise AdvancedError("Good news - you two are already study partners. Go and revise together!", 409)
         if existing["status"] == "pending":
             if existing["requester_id"] == sid:
                 raise AdvancedError(
-                    "You already sent this student a request.", 409)
+                    "You already sent this student a request - give them small "
+                    "time to reply, your padi.", 409)
             raise AdvancedError(
-                "This student already sent you a request - accept it "
-                "instead.", 409)
+                "This student already sent you a request - accept it and "
+                "start studying together instead.", 409)
         existing.update(requester_id=sid, addressee_id=other,
                         status="pending", responded_at=None)
         _save_request(existing)
@@ -550,7 +554,7 @@ def request_partner(student_id, partner_id, display_name=None,
             "created_at": _now(), "responded_at": None})
     return {"request_id": row["id"], "partner_id": other,
             "status": "pending",
-            "message": "Study partner request sent."}
+            "message": "Request sent! Once they accept, you will have a study padi to revise with, share streaks with, and encourage before exams."}
 
 
 send_partner_request = request_partner
@@ -572,11 +576,11 @@ def accept_partner(student_id, request_or_partner_id, display_name=None,
     row = _resolve_request(sid, request_or_partner_id)
     if not row or row["status"] != "pending" \
             or row["addressee_id"] != sid:
-        raise AdvancedError("No pending request from that student.", 404)
+        raise AdvancedError("No pending request from that student - maybe they already replied. Check your partners list.", 404)
     row.update(status="accepted", responded_at=_now())
     _save_request(row)
     return {"request_id": row["id"], "partner_id": row["requester_id"],
-            "status": "accepted", "message": "You are now study partners!"}
+            "status": "accepted", "message": "You now have a study padi! Set a small weekly goal together and keep each other going - no more reading alone and giving up."}
 
 
 def decline_partner(student_id, request_or_partner_id, display_name=None,
@@ -585,11 +589,11 @@ def decline_partner(student_id, request_or_partner_id, display_name=None,
     row = _resolve_request(sid, request_or_partner_id)
     if not row or row["status"] != "pending" \
             or row["addressee_id"] != sid:
-        raise AdvancedError("No pending request from that student.", 404)
+        raise AdvancedError("No pending request from that student - maybe they already replied. Check your partners list.", 404)
     row.update(status="declined", responded_at=_now())
     _save_request(row)
     return {"request_id": row["id"], "partner_id": row["requester_id"],
-            "status": "declined", "message": "Request declined."}
+            "status": "declined", "message": "Request declined. No wahala - there are other study partners waiting for you."}
 
 
 def remove_partner(student_id, partner_or_request_id, display_name=None,
@@ -598,11 +602,11 @@ def remove_partner(student_id, partner_or_request_id, display_name=None,
     sid = _require_student(student_id, display_name, class_level)
     row = _resolve_request(sid, partner_or_request_id)
     if not row or row["status"] != "accepted":
-        raise AdvancedError("That student is not your study partner.", 404)
+        raise AdvancedError("That student is not your study partner yet - send them a request first.", 404)
     row.update(status="removed", responded_at=_now())
     _save_request(row)
     return {"request_id": row["id"], "partner_id": _other_id(row, sid),
-            "status": "removed", "message": "Study partner removed."}
+            "status": "removed", "message": "Study partner removed. You can find a new study padi any time."}
 
 
 def list_requests(student_id, display_name=None, class_level=None):
@@ -631,12 +635,12 @@ def set_shared_goal(student_id, partner_id, weekly_tests_target,
     try:
         target = int(weekly_tests_target)
     except (TypeError, ValueError):
-        raise AdvancedError("Choose a weekly tests target between 1 and 21.")
+        raise AdvancedError("Choose a weekly tests target between 1 and 21 - small small is fine; consistency beats cramming.")
     if isinstance(weekly_tests_target, bool) or not 1 <= target <= 21:
-        raise AdvancedError("Choose a weekly tests target between 1 and 21.")
+        raise AdvancedError("Choose a weekly tests target between 1 and 21 - small small is fine; consistency beats cramming.")
     row = _pair_row(sid, str(partner_id or ""))
     if not row or row["status"] != "accepted":
-        raise AdvancedError("That student is not your study partner.", 404)
+        raise AdvancedError("That student is not your study partner yet - send them a request first.", 404)
     row["weekly_tests_target"] = target
     _save_request(row)
     return {"partner_id": _other_id(row, sid),
@@ -697,11 +701,11 @@ def send_encouragement(student_id, partner_id, message_id,
     sid = _require_student(student_id, display_name, class_level)
     if message_id not in _ENCOURAGEMENT:
         raise AdvancedError(
-            "Choose one of the preset encouragement messages: "
-            + ", ".join(_ENCOURAGEMENT))
+            "Pick one of the ready-made encouragement messages for your "
+            "study padi: " + ", ".join(_ENCOURAGEMENT))
     row = _pair_row(sid, str(partner_id or ""))
     if not row or row["status"] != "accepted":
-        raise AdvancedError("That student is not your study partner.", 404)
+        raise AdvancedError("That student is not your study partner yet - send them a request first.", 404)
     other = _other_id(row, sid)
     message = {"id": str(uuid.uuid4()), "request_id": row["id"],
                "sender_id": sid, "recipient_id": other,
@@ -798,8 +802,8 @@ def partner_leaderboard(student_id, display_name=None, class_level=None):
         entry["rank"] = i
     return {"entries": entries,
             "your_rank": next(e["rank"] for e in entries if e["is_you"]),
-            "privacy_note": "Students show as initials unless they opt in "
-                            "to showing their display name."}
+            "privacy_note": "Your privacy is safe: students show as initials "
+                            "only, unless they choose to show their display name."}
 
 
 # --- exam plan -------------------------------------------------------------------
@@ -825,7 +829,7 @@ def set_exam_dates(student_id, jamb_date=None, waec_date=None, subjects=None,
     jamb = _parse_exam_date(jamb_date, "JAMB")
     waec = _parse_exam_date(waec_date, "WAEC")
     if jamb is None and waec is None:
-        raise AdvancedError("Enter your JAMB date, your WAEC date, or both.")
+        raise AdvancedError("Enter your JAMB date, your WAEC date, or both - once we know your exam day, we will count down with you and plan your revision small small, no last-minute cramming.")
     if subjects is not None:
         cleaned = _validate_subjects(subjects)
     else:
@@ -988,7 +992,7 @@ def get_plan(student_id, on=None, display_name=None, class_level=None):
                 countdowns.append({
                     "exam": exam, "date": target.isoformat(),
                     "days_remaining": (target - day).days,
-                    "label": "Your {} exam date".format(exam),
+                    "label": "Your {} exam date - we are counting down with you".format(exam),
                     "source": "student"})
     else:
         configured = False
@@ -1014,35 +1018,37 @@ def get_plan(student_id, on=None, display_name=None, class_level=None):
     } for t in topics]
     tasks.append({
         "type": "daily_practice",
-        "title": "Finish today's {}-question practice set".format(
+        "title": "Today's {}-question practice set - small small, finish it".format(
             practice["count"]),
         "question_count": practice["count"],
         "exam": practice["exam"], "label": LABEL})
     if nearest and nearest["days_remaining"] <= 30:
         tasks.append({
             "type": "mock_test",
-            "title": "Take a full timed {} TEST this week".format(
+            "title": "Take one full timed {} TEST this week - feel the real exam pressure now, not on the day".format(
                 nearest["exam"]),
             "exam": nearest["exam"]})
     reminders = []
     if not configured:
         reminders.append({
             "id": "set_exam_dates", "type": "setup",
-            "title": "Set your exam dates",
+            "title": "Set your exam dates, your padi",
             "message": "Add your JAMB/WAEC dates so your plan counts down "
-                       "to your real exams.",
+                       "to your real exams and spreads your revision out - "
+                       "no more fear, no more cramming everything the "
+                       "night before.",
             "due_date": day.isoformat()})
     for c in countdowns:
         days = c["days_remaining"]
         if days < 0:
             message = "Your {} date has passed - update it if you are " \
-                      "writing again.".format(c["exam"])
+                      "writing again. No wahala, we go plan am together.".format(c["exam"])
         elif days == 0:
-            message = "Your {} exam is today. Good luck!".format(c["exam"])
+            message = "Your {} exam is today. Breathe, your padi - you have prepared for this. Go and make yourself and your parents proud. Good luck!".format(c["exam"])
         elif days == 1:
-            message = "Your {} exam is tomorrow!".format(c["exam"])
+            message = "Your {} exam is tomorrow! Light revision today, sleep early, and trust your preparation.".format(c["exam"])
         else:
-            message = "{} days to your {} exam.".format(days, c["exam"])
+            message = "{} days to your {} exam - small small, one topic at a time, and you will be ready.".format(days, c["exam"])
         reminders.append({
             "id": "countdown_" + c["exam"].lower(), "type": "countdown",
             "exam": c["exam"], "days_remaining": days,
@@ -1050,14 +1056,16 @@ def get_plan(student_id, on=None, display_name=None, class_level=None):
             "message": message, "due_date": c["date"]})
     reminders.append({
         "id": "daily_practice", "type": "daily_practice",
-        "title": "Today's practice is ready",
-        "message": "{} questions picked for you today.".format(
+        "title": "Today's practice is ready, your padi",
+        "message": "{} questions picked for you today - finish them and "
+                   "today is a win, even if NEPA or data tried to spoil "
+                   "your plans.".format(
             practice["count"]),
         "due_date": day.isoformat()})
     if topics:
         reminders.append({
             "id": "topic_of_day", "type": "study_topic",
-            "title": "Topic of the day",
+            "title": "Topic of the day - one topic, well understood",
             "message": "{} ({})".format(topics[0]["topic"],
                                         topics[0]["subject"]),
             "due_date": day.isoformat()})
@@ -1067,9 +1075,10 @@ def get_plan(student_id, on=None, display_name=None, class_level=None):
             "id": "final_week", "type": "exam_week",
             "exam": nearest["exam"],
             "days_remaining": nearest["days_remaining"],
-            "title": "Final week before {}".format(nearest["exam"]),
-            "message": "Light revision, past-style practice and rest - "
-                       "you have prepared for this.",
+            "title": "Final week before {} - you are almost there".format(nearest["exam"]),
+            "message": "Light revision, exam-style practice and proper rest - "
+                       "no cramming all night. You have prepared for this, "
+                       "your padi.",
             "due_date": nearest["date"]})
     return {
         "configured": configured,
@@ -1437,14 +1446,14 @@ def redeem_free_week(student_id, now=None, display_name=None,
                    RETURNING free_week_credits""", (sid,)).fetchone()
         if not updated:
             raise AdvancedError(
-                "You have no free-week credits to redeem.", 409)
+                "You have no free-week credits yet, your padi. Invite a friend with your referral code and you both earn one - or unlock this week for \u20a62,000/service, or All-Access (Study Partners + Exam Plan) for \u20a64,000/week.", 409)
         remaining = int(updated["free_week_credits"])
     else:
         with gamification._lock:
             profile = gamification._mem["profiles"].get(sid)
             if not profile or profile.get("free_week_credits", 0) <= 0:
                 raise AdvancedError(
-                    "You have no free-week credits to redeem.", 409)
+                    "You have no free-week credits yet, your padi. Invite a friend with your referral code and you both earn one - or unlock this week for \u20a62,000/service, or All-Access (Study Partners + Exam Plan) for \u20a64,000/week.", 409)
             profile["free_week_credits"] -= 1
             remaining = profile["free_week_credits"]
     try:
@@ -1464,8 +1473,8 @@ def redeem_free_week(student_id, now=None, display_name=None,
         raise
     result.update(redeemed=True, free_week_credits=remaining,
                   service_code=code,
-                  message="Free week redeemed: 7 days of {} access "
-                          "added.".format(SERVICES[code]["label"]))
+                  message="Free week redeemed - enjoy! 7 days of {} access "
+                          "added. Use it well, small small every day.".format(SERVICES[code]["label"]))
     return result
 
 
@@ -1562,6 +1571,6 @@ def global_leaderboard(student_id, limit=50, display_name=None,
         # entries; we never infer a student's gender).
         "subject_kings_queens": subject_champions,
         "pass_mark_percent": PASS_MARK_PERCENT,
-        "privacy_note": "Students show as initials unless they opt in "
-                        "to showing their display name.",
+        "privacy_note": "Your privacy is safe: students show as initials "
+                        "only, unless they choose to show their display name.",
     }

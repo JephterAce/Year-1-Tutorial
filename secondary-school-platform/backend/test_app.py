@@ -65,7 +65,7 @@ class StudentUiContractTests(unittest.TestCase):
     def test_student_dashboard_shows_exact_six_subjects(self):
         frontend = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
         html = frontend.read_text(encoding="utf-8")
-        self.assertIn('<small>Subjects available</small><strong id="dashSubjects">—</strong>', html)
+        self.assertIn('<small>Subjects waiting for you</small><strong id="dashSubjects">—</strong>', html)
         self.assertIn("dashSubjects').textContent=(data.subjects||[]).filter(x=>x.published_lessons>0).length", html)
         for subject in (
             "English Language",
@@ -84,7 +84,7 @@ class StudentUiContractTests(unittest.TestCase):
         self.assertIn("title.textContent=topic.title", html)
         self.assertIn("summary.textContent=topic.summary", html)
         self.assertIn("button.addEventListener('click'", html)
-        self.assertIn("Class mapping pending", html)
+        self.assertIn("Class mapping is still pending", html)
 
     def test_student_profile_and_assessment_experience_is_present(self):
         frontend = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
@@ -95,7 +95,7 @@ class StudentUiContractTests(unittest.TestCase):
         for field in ("profileName", "profileUsername", "profileEmail", "profileClass", "profileBio", "profilePhoto", "profileVisibility"):
             self.assertIn(f'id="{field}"', html)
         self.assertIn("Private profile by default", html)
-        self.assertIn("Save profile", html)
+        self.assertIn("Save my profile", html)
         self.assertIn("loadStudentProfile()", html)
         self.assertIn("automatically by the server", html)
         self.assertIn("separate permission", html)
@@ -114,7 +114,7 @@ class StudentUiContractTests(unittest.TestCase):
     def test_student_catalogue_does_not_invent_class_or_term_mapping(self):
         frontend = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
         html = frontend.read_text(encoding="utf-8")
-        self.assertIn("Class mapping pending", html)
+        self.assertIn("Class mapping is still pending", html)
         self.assertIn("Term allocation pending", html)
         self.assertIn('<option value="Term allocation pending">Term allocation pending</option>', html)
         self.assertNotIn("<option>First term</option>", html)

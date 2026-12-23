@@ -49,14 +49,14 @@
     return url.toString();
   }
   function shareText() {
-    return document.title + " — learn on Think Tank: " + shareUrl();
+    return document.title + " — my padi, come learn with me on Think Tank, small small we go reach there: " + shareUrl();
   }
   function whatsappHref() {
     return "https://wa.me/?text=" + encodeURIComponent(shareText());
   }
   function telegramHref() {
     return "https://t.me/share/url?url=" + encodeURIComponent(shareUrl()) +
-      "&text=" + encodeURIComponent(document.title + " — learn on Think Tank");
+      "&text=" + encodeURIComponent(document.title + " — my padi, come learn with me on Think Tank");
   }
   function refreshShareLinks() {
     document.querySelectorAll("[data-share-network]").forEach(function (a) {
@@ -72,7 +72,7 @@
     var btn = document.getElementById("ttDataLightToggle");
     if (btn) {
       btn.setAttribute("aria-pressed", on ? "true" : "false");
-      btn.textContent = on ? "Data-light: on" : "Data-light: off";
+      btn.textContent = on ? "Save my data: on" : "Save my data: off";
     }
     if (on) {
       document.querySelectorAll("img").forEach(function (img) {
@@ -96,34 +96,34 @@
     var bar = document.createElement("div");
     bar.className = "tt-scaling-bar";
     bar.setAttribute("role", "region");
-    bar.setAttribute("aria-label", "Share and data-saving options");
+    bar.setAttribute("aria-label", "Share with your padi, and data-saving options");
 
     var toggle = document.createElement("button");
     toggle.type = "button";
     toggle.id = "ttDataLightToggle";
-    toggle.title = "Reduce images and animations to save data";
+    toggle.title = "Reduce images and animations to save your data — because data money no be small thing";
     toggle.addEventListener("click", function () {
       applyDataLight(!document.documentElement.classList.contains("data-light"), true);
     });
 
     var wa = document.createElement("a");
-    wa.className = "tt-share-wa"; wa.textContent = "WhatsApp";
+    wa.className = "tt-share-wa"; wa.textContent = "Share on WhatsApp";
     wa.target = "_blank"; wa.rel = "noopener";
     wa.setAttribute("data-share-network", "whatsapp");
-    wa.setAttribute("aria-label", "Share this page on WhatsApp");
+    wa.setAttribute("aria-label", "Share this page with your padi on WhatsApp");
 
     var tg = document.createElement("a");
-    tg.className = "tt-share-tg"; tg.textContent = "Telegram";
+    tg.className = "tt-share-tg"; tg.textContent = "Share on Telegram";
     tg.target = "_blank"; tg.rel = "noopener";
     tg.setAttribute("data-share-network", "telegram");
-    tg.setAttribute("aria-label", "Share this page on Telegram");
+    tg.setAttribute("aria-label", "Share this page with your padi on Telegram");
 
     var copy = document.createElement("button");
-    copy.type = "button"; copy.textContent = "Copy link";
+    copy.type = "button"; copy.textContent = "Copy link for my padi";
     copy.addEventListener("click", function () {
       var done = function () {
-        copy.textContent = "Copied!";
-        setTimeout(function () { copy.textContent = "Copy link"; }, 2000);
+        copy.textContent = "Copied — go share am";
+        setTimeout(function () { copy.textContent = "Copy link for my padi"; }, 2000);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(shareUrl()).then(done, done);

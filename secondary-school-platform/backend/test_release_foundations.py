@@ -90,8 +90,8 @@ class StudentAssessmentHistoryUiTests(unittest.TestCase):
   source=page.read_text(encoding="utf-8")
   self.assertIn("item.score+' / '+item.maximum_score",source)
   self.assertIn("item.submitted_at||item.started_at",source)
-  self.assertIn("Human review requested",source)
-  self.assertIn("Assessment attempts",source)
+  self.assertIn("A human is reviewing this",source)
+  self.assertIn("Your practice attempts, scores and feedback",source)
 
 
 class StudentSavedLessonsUiTests(unittest.TestCase):

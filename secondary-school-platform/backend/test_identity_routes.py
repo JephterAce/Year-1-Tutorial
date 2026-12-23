@@ -85,7 +85,7 @@ class StudentIdentityRouteTests(unittest.TestCase):
                 "email": "unknown@example.com"
             })
         self.assertEqual(response.status_code, 202)
-        self.assertIn("If an eligible account exists", response.get_json()["message"])
+        self.assertIn("if an eligible account exists", response.get_json()["message"])
 
 
 if __name__ == "__main__":

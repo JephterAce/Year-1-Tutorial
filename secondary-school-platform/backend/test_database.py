@@ -129,7 +129,7 @@ class BundleFulfilmentTests(unittest.TestCase):
         outbox = [(s, p) for s, p in calls
                   if s.startswith("INSERT INTO payment_notification_outbox")]
         self.assertEqual(len(outbox), 1)
-        self.assertEqual(outbox[0][1][2].obj["product"], "Weekly bundle (7 days)")
+        self.assertEqual(outbox[0][1][2].obj["product"], "Think Tank All-Access weekly pass (7 days): Study Partners + Exam Plan")
 
     def test_bundle_replay_is_idempotent(self):
         # Second fulfilment of an already-successful payment re-runs the same
@@ -155,7 +155,7 @@ class BundleFulfilmentTests(unittest.TestCase):
         outbox = [(s, p) for s, p in calls
                   if s.startswith("INSERT INTO payment_notification_outbox")]
         self.assertEqual(outbox[0][1][2].obj["product"],
-                         "Weekly bundle - jamb_test (7 days)")
+                         "Think Tank weekly pass - jamb_test (7 days)")
 
     def test_non_ngn_bundle_fulfils_at_stored_minor_units(self):
         payment = bundle_payment(service_code="exam_plan", country="GH",

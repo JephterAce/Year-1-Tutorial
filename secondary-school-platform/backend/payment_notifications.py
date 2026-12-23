@@ -42,7 +42,7 @@ def build_payment_alert(payment):
     if not reference or len(reference) > 120:
         raise ValueError("A valid payment reference is required")
     if currency != "NGN":
-        raise ValueError("Learnwise currently accepts NGN payments only")
+        raise ValueError("Think Tank currently accepts NGN payments only")
     if not paid_at or len(paid_at) > 80:
         raise ValueError("A payment timestamp is required")
     try:
@@ -53,15 +53,15 @@ def build_payment_alert(payment):
         raise ValueError("A valid payment amount is required")
 
     safe_product = " ".join(product.split())[:100] or "Student onboarding"
-    subject = f"Learnwise payment successful — {reference}"
+    subject = f"Think Tank payment successful - {reference}"
     body = (
-        "A successful Learnwise payment has been confirmed by the payment service.\n\n"
+        "Good news: a successful Think Tank payment has been confirmed by the payment service.\n\n"
         f"Product: {safe_product}\n"
         f"Amount: {currency} {amount:,.2f}\n"
         f"Payment reference: {reference}\n"
         f"Paid at: {paid_at}\n\n"
-        "This is an administrative notification. Check the Paystack dashboard "
-        "for the authoritative transaction record.\n"
+        "This is an administrative notification for the owner. Check the "
+        "Paystack dashboard for the authoritative transaction record.\n"
     )
     return subject, body
 

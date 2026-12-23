@@ -70,9 +70,9 @@ def _rate_limit(action, subject, limit=8):
         (action, key, limit),
     ).fetchone()
     if row["blocked_until"] and row["blocked_until"] > datetime.now(timezone.utc):
-        raise IdentityError("Please wait before trying again.")
+        raise IdentityError("Please wait small before trying again, your padi - this protects your account.")
     if row["attempts"] > limit:
-        raise IdentityError("Please wait before trying again.")
+        raise IdentityError("Please wait small before trying again, your padi - this protects your account.")
 
 
 def _guardian_notice_version():
@@ -112,7 +112,7 @@ def register_student(email, username, display_name, class_level, password,
     if not 2 <= len(display_name) <= 80:
         raise ValueError("Display name must be between 2 and 80 characters.")
     if class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
-        raise ValueError("Choose JSS1-JSS3 or SS1-SS3.")
+        raise ValueError("Choose your class, your padi: JSS1-JSS3 or SS1-SS3, so we show you the right topics.")
     password_hash = hash_password(password)
 
     age_band = None
@@ -182,7 +182,7 @@ def register_student(email, username, display_name, class_level, password,
         except Exception as exc:
             # Do not leak which identifier already exists.
             if getattr(exc, "sqlstate", None) == "23505":
-                raise IdentityError("We could not create that account. Check your details or sign in.") from None
+                raise IdentityError("We could not create that account - check your details small, or sign in if you already have one. No wahala, your padi.") from None
             raise
         conn.execute(
             """INSERT INTO identity_tokens(student_id,purpose,token_hash,expires_at)
@@ -221,7 +221,7 @@ def register_student(email, username, display_name, class_level, password,
 
 def verify_student_email(raw_token):
     if not isinstance(raw_token, str) or not 32 <= len(raw_token) <= 200:
-        raise IdentityError("This verification link is invalid or has expired.")
+        raise IdentityError("This verification link is invalid or has expired - request a fresh one and we will get you learning, your padi.")
     token_hash = _digest(raw_token)
     with connection() as conn:
         token = conn.execute(
@@ -236,7 +236,7 @@ def verify_student_email(raw_token):
                FOR UPDATE OF t,s""", (token_hash,)
         ).fetchone()
         if not token:
-            raise IdentityError("This verification link is invalid or has expired.")
+            raise IdentityError("This verification link is invalid or has expired - request a fresh one and we will get you learning, your padi.")
         conn.execute("UPDATE identity_tokens SET consumed_at=now() WHERE id=%s", (token["id"],))
         # A minor awaiting guardian consent stays locked in pending_guardian:
         # verifying the student's own email never activates them. Activation
@@ -270,15 +270,15 @@ def login_student(email, password):
         # Constant-work fallback reduces account-enumeration timing differences.
         if not student:
             verify_password("scrypt:32768:8:1$invalid$invalid", password or "")
-            raise IdentityError("Email or password is incorrect.")
+            raise IdentityError("Email or password is incorrect - check them small and try again, your padi.")
         if not verify_password(student["password_hash"], password):
-            raise IdentityError("Email or password is incorrect.")
+            raise IdentityError("Email or password is incorrect - check them small and try again, your padi.")
         if student["account_status"] != "active":
-            raise IdentityError("Email or password is incorrect.")
+            raise IdentityError("Email or password is incorrect - check them small and try again, your padi.")
         # Defence in depth: even if account_status were wrong, a minor whose
         # guardian consent is pending/denied/withdrawn can never log in.
         if student.get("guardian_consent_status") in ("pending", "denied", "withdrawn"):
-            raise IdentityError("Email or password is incorrect.")
+            raise IdentityError("Email or password is incorrect - check them small and try again, your padi.")
         session_id = secrets.token_urlsafe(32)
         csrf_token = secrets.token_urlsafe(32)
         conn.execute(
@@ -364,7 +364,7 @@ def request_password_reset(email):
 def reset_student_password(raw_token, new_password):
     password_hash = hash_password(new_password)
     if not isinstance(raw_token, str) or not 32 <= len(raw_token) <= 200:
-        raise IdentityError("This reset link is invalid or has expired.")
+        raise IdentityError("This reset link is invalid or has expired - request a fresh one, no wahala.")
     with connection() as conn:
         token = conn.execute(
             """SELECT id,student_id FROM identity_tokens
@@ -373,7 +373,7 @@ def reset_student_password(raw_token, new_password):
             (_digest(raw_token),),
         ).fetchone()
         if not token:
-            raise IdentityError("This reset link is invalid or has expired.")
+            raise IdentityError("This reset link is invalid or has expired - request a fresh one, no wahala.")
         conn.execute("UPDATE identity_tokens SET consumed_at=now() WHERE id=%s", (token["id"],))
         conn.execute("UPDATE students SET password_hash=%s,updated_at=now() WHERE id=%s",
                      (password_hash, token["student_id"]))

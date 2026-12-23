@@ -267,17 +267,21 @@ def weak_topic_coach(student_id, class_level=None):
                 "accuracy": accuracy,
                 "url": f"/lesson.html?topic={row['id']}",
                 "advice": (f"You got {correct} of {attempts} practice questions "
-                           "right here. Re-read the lesson, then retry the practice."),
+                           "right here - no shame, your padi, this is exactly "
+                           "what practice is for. Re-read the lesson small "
+                           "small, then retry and watch your score climb."),
             })
     weak_topics.sort(key=lambda t: (t["accuracy"], -t["attempts"]))
     has_history = bool(practice or subject_rows)
     if not has_history:
-        message = ("Take a lesson practice or a test first — your coach will "
-                   "spot weak topics from your real results.")
+        message = ("Take a lesson practice or a test first, your padi - your "
+                   "coach will spot your weak topics from your real results, "
+                   "so you fix the right things instead of guessing and "
+                   "cramming everything.")
     elif weak_topics or weak_subjects:
-        message = "Here is where a little focused practice will help most."
+        message = "Here is where a little focused practice will help most. Small small, one weak topic at a time - that is how WAEC and JAMB scores climb."
     else:
-        message = "Strong work — no weak topics spotted in your recent results."
+        message = "Strong work, your padi - no weak topics spotted in your recent results. Keep your streak alive and your parents will see the difference."
     return {
         "has_history": has_history, "message": message,
         "weak_topics": weak_topics[:5], "weak_subjects": weak_subjects,

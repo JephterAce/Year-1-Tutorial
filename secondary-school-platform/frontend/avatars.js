@@ -6,9 +6,9 @@
   "use strict";
 
   var GROUPS = [
-    { id: "him", label: "For Him" },
-    { id: "her", label: "For Her" },
-    { id: "everyone", label: "For Everyone" }
+    { id: "him", label: "For Him — pick your champion" },
+    { id: "her", label: "For Her — pick your queen" },
+    { id: "everyone", label: "For Everyone — na your choice" }
   ];
 
   /* face:1 entries are people built from skin/hair/cloth + an original
@@ -161,7 +161,7 @@
     var a = typeof avatar === "string" ? byId(avatar) : avatar;
     if (!a) return "";
     return '<svg viewBox="0 0 64 64" role="img" aria-label="' + a.label +
-      ' avatar"><rect width="64" height="64" fill="' + a.bg + '"/>' +
+      ' avatar, chosen with pride"><rect width="64" height="64" fill="' + a.bg + '"/>' +
       (a.face ? person(a) : "") + a.art + "</svg>";
   }
 
@@ -172,7 +172,7 @@
     container.replaceChildren();
     var note = document.createElement("p");
     note.className = "tt-avatar-note";
-    note.textContent = "Anyone can choose any avatar — pick the one that feels like you.";
+    note.textContent = "Anyone can choose any avatar, no wahala — pick the one that feels like you, the one your padi will recognise on the leaderboard.";
     container.append(note);
     GROUPS.forEach(function (group) {
       var heading = document.createElement("h4");
@@ -182,14 +182,14 @@
       var grid = document.createElement("div");
       grid.className = "tt-avatar-grid";
       grid.setAttribute("role", "group");
-      grid.setAttribute("aria-label", group.label + " avatars");
+      grid.setAttribute("aria-label", group.label + " — avatars to choose from");
       AVATARS.filter(function (a) { return a.group === group.id; })
         .forEach(function (a) {
           var button = document.createElement("button");
           button.type = "button";
           button.className = "tt-avatar-choice";
           button.title = a.label;
-          button.setAttribute("aria-label", "Choose " + a.label + " avatar");
+          button.setAttribute("aria-label", "Choose " + a.label + " as your avatar");
           button.setAttribute("aria-pressed", String(a.id === selectedId));
           var art = document.createElement("span");
           art.className = "tt-avatar-art";

@@ -14,12 +14,12 @@ import test_centre
 
 BASE = Path(__file__).resolve().parent
 TIERS = {
-    "basic": {"label": "Basic", "drills": 8, "pace": "Learn it properly",
-              "focus": "Core concepts, one worked solution at a time, gentle timed drill."},
-    "advanced": {"label": "Advanced", "drills": 12, "pace": "Master and apply",
-                 "focus": "Deeper application, mixed questions, traps and misconceptions."},
+    "basic": {"label": "Basic", "drills": 8, "pace": "Learn it properly, small small",
+              "focus": "Start here if this topic confused you in class: core concepts in plain language, one worked solution at a time, then a gentle timed drill. No shame, your padi - everybody starts somewhere."},
+    "advanced": {"label": "Advanced", "drills": 12, "pace": "Master it and apply it",
+                 "focus": "You know the basics - now go deeper: mixed questions, the traps examiners set, and the misconceptions that cost students marks in WAEC and JAMB."},
     "pro": {"label": "Pro", "drills": 15, "pace": "Exam-day speed",
-            "focus": "Speed drills, hardest mix, error log and exam technique."},
+            "focus": "For when the exam is close: speed drills, the hardest mix, an error log, and exam technique - so you finish on time and make your parents proud."},
 }
 # (phase, minutes, instruction) per tier; each sums to 30.
 _PLANS = {
@@ -78,13 +78,13 @@ def _find(subject_slug, topic):
 def session(exam, subject_slug, tier="basic", topic=None):
     exam = str(exam or "JAMB").upper()
     if exam not in test_centre.EXAMS:
-        raise ValueError("Choose an exam section.")
+        raise ValueError("Choose your exam section first, your padi - JAMB, WAEC or another exam you are preparing for.")
     tier = str(tier or "basic").lower()
     if tier not in TIERS:
-        raise ValueError("Choose Basic, Advanced or Pro.")
+        raise ValueError("Choose your level: Basic to learn it properly, Advanced to master it, or Pro for exam-day speed.")
     lesson = _find(subject_slug, topic)
     if not lesson:
-        raise ValueError("No study material for that subject yet.")
+        raise ValueError("No study material for that subject yet - no wahala, try another subject for now and check back soon.")
     content = lesson.get("content") or {}
     # Drills: exam questions for this exam+subject first, then module pool.
     drills = [q for q in test_centre.exam_questions()
@@ -102,9 +102,9 @@ def session(exam, subject_slug, tier="basic", topic=None):
         "Confusing " + kt["term"] + " with a similar term — examiners test the exact definition: " + kt["definition"]
         for kt in key_terms[:3]]
     traps += [
-        "Reading the question too fast and missing NOT/EXCEPT wording.",
-        "Choosing the first familiar-looking option before checking all four.",
-        "Spending over 2 minutes on one question — mark, move, return."]
+        "Reading the question too fast and missing NOT/EXCEPT wording - slow down small, your padi; examiners love that trap.",
+        "Choosing the first familiar-looking option before checking all four - that is how cramming catches people; check every option first.",
+        "Spending over 2 minutes on one question - mark it, move on, and return if time remains. One hard question must not spoil your whole paper."]
     phases, clock = [], 0
     for name, minutes, instruction in _PLANS[tier]:
         phases.append({"phase": name, "minutes": minutes,
@@ -134,8 +134,8 @@ def session(exam, subject_slug, tier="basic", topic=None):
         "traps": traps,
         "recap_questions": [
             "Define " + kt["term"] + " in your own words." for kt in key_terms[:3]
-        ] + ["What was your biggest error in the drill, and what will you do differently in the exam hall?"],
-        "next_session": "Repeat this topic at the next tier within 48 hours, then again after one week (spaced repetition).",
+        ] + ["What was your biggest error in this drill, and what will you do differently in the exam hall? Be honest, your padi - that is how you improve."],
+        "next_session": "Well done, your padi! Repeat this topic at the next tier within 48 hours, then again after one week. Small small, spaced out like this, is how it stays in your head - far better than cramming everything the night before.",
     }
 
 

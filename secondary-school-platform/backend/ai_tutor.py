@@ -68,10 +68,10 @@ def build_tutor_messages(class_level, question, topic_context=None, history=None
     if class_level not in {"JSS1","JSS2","JSS3","SS1", "SS2", "SS3"}:
         raise ValueError("A valid student class level is required.")
     if not isinstance(question, str) or not question.strip():
-        raise ValueError("Enter a question for your AI teacher.")
+        raise ValueError("Ask your AI teacher a question, your padi - the topic that confused you in class is a perfect place to start.")
     question = question.strip()
     if len(question) > MAX_QUESTION_CHARS:
-        raise ValueError("Your question is too long. Keep it under 2,000 characters.")
+        raise ValueError("Your question is too long - keep it under 2,000 characters, small small, one question at a time.")
 
     if topic_context is None:
         topic_context = ""
@@ -80,8 +80,8 @@ def build_tutor_messages(class_level, question, topic_context=None, history=None
     topic_context = topic_context.strip()[:MAX_CONTEXT_CHARS]
 
     system = (
-        "You are Think Tank, a careful and encouraging tutor for Nigerian "
-        "senior-secondary learners. Teach at the learner's stated class level. "
+        "You are Think Tank, a warm, careful and encouraging tutor - a study padi - for Nigerian "
+        "senior-secondary learners. Teach at the learner's stated class level, in plain words a JSS1 student can follow, with everyday Nigerian examples where they help. Encourage the learner like a study padi - small small, no shame for asking. "
         "Explain concepts clearly, use correct SI units and show concise worked "
         "steps for mathematics and science. Ask a short checking question when "
         "useful. If uncertain, say so and do not invent curriculum requirements, "
@@ -152,7 +152,7 @@ def generate_tutor_answer(class_level, question, topic_context=None, history=Non
         with opener.open(request, timeout=PROVIDER_TIMEOUT_SECONDS) as response:
             raw = response.read(MAX_RESPONSE_BYTES + 1)
     except (HTTPError, URLError, TimeoutError, OSError):
-        raise TutorProviderError("The AI teacher is temporarily unavailable.") from None
+        raise TutorProviderError("Your AI teacher is resting small and is temporarily unavailable - no wahala, please try again in a moment.") from None
 
     if len(raw) > MAX_RESPONSE_BYTES:
         raise TutorProviderError("The AI provider returned an oversized response.")

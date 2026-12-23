@@ -158,7 +158,7 @@ def public_video(row, locked=False):
            "band": band, "band_label": meta.get("label"),
            "band_range": meta.get("range_label"),
            "provider": row.get("provider"),
-           "title": row.get("title") or "Recommended video",
+           "title": row.get("title") or "Recommended teaching video - watch the idea explained",
            "channel_name": row.get("channel_name"),
            "duration_seconds": row.get("duration_seconds"),
            "duration_label": duration_label(row.get("duration_seconds")),
@@ -237,13 +237,13 @@ def build_podcast_notes(record):
     mnemonic = "".join(w[0].upper() for w in
                        " ".join(signposts).split() if w[:1].isalpha())[:10]
     notes = "\n".join([
-        f"Think Tank Podcast notes - {record.get('topic_title','Topic')}",
+        f"Think Tank Podcast notes - {record.get('topic_title','Topic')} (revise small small, your padi)",
         f"{record.get('class_level','')} {record.get('subject','')}",
         "AI-drafted, unofficial, not NERDC-authorised. Teacher review required.",
         "", "CHAPTERS"] +
         [f"{c['at_seconds']//60:02d}:{c['at_seconds']%60:02d} {c['label']}"
          for c in chapters] +
-        ["", "MEMORY TRICK", mnemonic or "Say the chapter titles in order.",
+        ["", "MEMORY TRICK", mnemonic or "Say the chapter titles in order, out loud, until they stick.",
          "", "EXAM TRAPS / Q&A"] + traps +
         ["", "FULL TRANSCRIPT", script])
     return {"transcript": script, "notes": notes, "chapters": chapters,

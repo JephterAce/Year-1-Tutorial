@@ -109,13 +109,13 @@ def send_identity_link(email, token, purpose):
     if not base.startswith("https://"):
         raise RuntimeError("PUBLIC_APP_URL must use HTTPS")
     if purpose == "verify":
-        action, subject, intro = "verify", "Verify your Think Tank email", "Verify your email address"
+        action, subject, intro = "verify", "Welcome to Think Tank, your padi - verify your email", "Welcome to Think Tank! One small step and your learning journey begins: verify your email address"
     elif purpose == "reset":
-        action, subject, intro = "reset", "Reset your Think Tank password", "Reset your password"
+        action, subject, intro = "reset", "Reset your Think Tank password - no wahala", "No wahala, your padi - reset your password"
     else:
         raise ValueError("Unsupported identity email purpose")
     url = f"{base}/account.html?{urlencode({'action': action, 'token': token})}"
-    _send(email, subject, f"{intro} using this one-time link:\n\n{url}\n\nIf you did not request this, ignore this email. Do not share this link.")
+    _send(email, subject, f"Hello, your padi,\n\n{intro} using this one-time link:\n\n{url}\n\nInside Think Tank you will find: 1. Clear audio lessons - Normal \u20a61,000/topic or Podcast \u20a62,000/topic, streamed on site. 2. TEST DRILLER exam practice - train under real timing before WAEC/JAMB day. 3. Study partners and an exam plan - small small every day, no cramming.\n\nIf you did not request this, ignore this email. Do not share this link with anybody.")
 
 
 def send_admin_diagnostic(email):
@@ -176,9 +176,12 @@ def send_guardian_invite(email, token, display_name=None, class_level=None, code
         )
     return _send(
         email,
-        "Think Tank: parent/guardian approval needed",
+        "Think Tank: parent/guardian approval needed for your child",
         f"Hello,\n\n{who} has asked to join Think Tank, a learning platform "
-        "for Nigerian SS1-SS3 students. Because the student is under 18, the "
+        "built for Nigerian secondary school students - clear audio lessons, "
+        "exam practice under real timing, study partners and a daily exam "
+        "plan, so revision happens small small instead of cramming the night "
+        "before WAEC or JAMB. Because the student is under 18, the "
         "account will not be activated until a parent or legal guardian "
         "approves.\n\n"
         "Please review what Think Tank collects and why, then grant or deny "
@@ -197,9 +200,10 @@ def send_guardian_decision_notice(email, granted, withdraw_token=None,
     who = str(display_name).strip()[:80] if display_name else "the student"
     if granted:
         body = (
-            f"Hello,\n\nThank you. You have granted consent for {who} to use "
-            "Think Tank. The account activates once the student's own email "
-            "address is verified.\n\n"
+            f"Hello,\n\nThank you for supporting your child\'s learning. You have granted consent for {who} to use "
+            "Think Tank. The account activates once the student\'s own email "
+            "address is verified - then the small-small daily revision can "
+            "begin.\n\n"
         )
         if withdraw_token:
             url = _guardian_link(withdraw_token, "withdraw")
@@ -208,11 +212,11 @@ def send_guardian_decision_notice(email, granted, withdraw_token=None,
                 f"(withdrawing locks the account):\n\n{url}\n\n"
             )
         body += "Questions: emmanuelbjephter@gmail.com"
-        return _send(email, "Think Tank: guardian consent granted", body)
+        return _send(email, "Think Tank: guardian consent granted - thank you", body)
     return _send(
         email,
         "Think Tank: guardian consent denied",
-        f"Hello,\n\nYou have denied consent for {who} to use Think Tank. "
+        f"Hello,\n\nYou have denied consent for {who} to use Think Tank. We respect your decision. "
         "The account is locked and will not be activated. Pending details "
         "are deleted after 14 days.\n\n"
         "If this was a mistake, contact emmanuelbjephter@gmail.com.",
@@ -225,7 +229,7 @@ def send_guardian_withdrawn_notice(email, display_name=None):
     return _send(
         email,
         "Think Tank: guardian consent withdrawn",
-        f"Hello,\n\nConsent for {who} to use Think Tank has been withdrawn "
+        f"Hello,\n\nConsent for {who} to use Think Tank has been withdrawn, as requested, "
         "and the account is now locked.\n\n"
         "Questions: emmanuelbjephter@gmail.com",
     )

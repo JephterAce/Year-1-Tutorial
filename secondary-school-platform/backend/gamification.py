@@ -108,7 +108,7 @@ def _remember_identity(student_id, display_name=None, class_level=None):
 def ensure_profile(student_id, display_name=None, class_level=None):
     """Create the student's gamification profile (+referral code) if absent."""
     if not student_id:
-        raise GamificationError("Sign in first.", 401)
+        raise GamificationError("Sign in first, your padi, so we can save your XP, streaks and badges.", 401)
     _remember_identity(student_id, display_name, class_level)
     if _db():
         with _conn() as conn:
@@ -180,9 +180,9 @@ def set_leaderboard_opt_in(student_id, opt_in):
         with _lock:
             _mem["profiles"][str(student_id)]["leaderboard_opt_in"] = bool(opt_in)
     return {"leaderboard_opt_in": bool(opt_in),
-            "message": ("Your display name now shows on leaderboards."
+            "message": ("Your display name now shows on leaderboards - let them see who is climbing, your padi!"
                         if opt_in else
-                        "You now appear on leaderboards as initials only.")}
+                        "You now appear on leaderboards as initials only. Your privacy, your choice - no wahala.")}
 
 
 # --- XP ledger + daily activity --------------------------------------------
@@ -440,27 +440,27 @@ def badges(student_id, xp=None, attempts=None, streak_info=None):
     star = any(n >= 3 and tot and sc / tot >= 0.8
                for sc, tot, n in subjects.values())
     defs = [
-        ("first_test", "First Steps", "Finish your first test",
+        ("first_test", "First Steps", "Finish your first test - every champion started with one",
          len(attempts), 1),
-        ("perfect_score", "Perfect Score", "Score 100% in a test", perfect, 1),
-        ("tests_10", "Test Regular", "Finish 10 tests", len(attempts), 10),
-        ("tests_50", "Test Machine", "Finish 50 tests", len(attempts), 50),
+        ("perfect_score", "Perfect Score", "Score 100% in a test - clean sheet, well done!", perfect, 1),
+        ("tests_10", "Test Regular", "Finish 10 tests - small small, you are building a habit", len(attempts), 10),
+        ("tests_50", "Test Machine", "Finish 50 tests - exam fear has nothing on you now", len(attempts), 50),
         ("subject_star", "Subject Star",
-         "Average 80%+ over 3+ tests in one subject", 1 if star else 0, 1),
-        ("streak_3", "On Fire", "3-day study streak",
+         "Average 80%+ over 3+ tests in one subject - that subject is becoming your strength", 1 if star else 0, 1),
+        ("streak_3", "On Fire", "3-day study streak - consistency beats cramming",
          streak_info["longest_streak"], 3),
-        ("streak_7", "Week Warrior", "7-day study streak",
+        ("streak_7", "Week Warrior", "7-day study streak - one full week of showing up",
          streak_info["longest_streak"], 7),
-        ("streak_30", "Unstoppable", "30-day study streak",
+        ("streak_30", "Unstoppable", "30-day study streak - your parents will be proud of this discipline",
          streak_info["longest_streak"], 30),
-        ("xp_500", "Rising Star", "Earn 500 XP", xp, 500),
-        ("xp_2000", "XP Hunter", "Earn 2,000 XP", xp, 2000),
-        ("xp_5000", "XP Legend", "Earn 5,000 XP", xp, 5000),
-        ("daily_first", "Daily Challenger", "Finish a daily challenge",
+        ("xp_500", "Rising Star", "Earn 500 XP - you are on your way up", xp, 500),
+        ("xp_2000", "XP Hunter", "Earn 2,000 XP - keep hunting, your padi", xp, 2000),
+        ("xp_5000", "XP Legend", "Earn 5,000 XP - legend status, earned not given", xp, 5000),
+        ("daily_first", "Daily Challenger", "Finish a daily challenge - today is already a win",
          daily, 1),
-        ("daily_7", "Daily Devotee", "Finish 7 daily challenges", daily, 7),
-        ("battle_first_win", "Battle Winner", "Win a 1v1 battle", wins, 1),
-        ("battle_5_wins", "Battle Champion", "Win 5 battles", wins, 5),
+        ("daily_7", "Daily Devotee", "Finish 7 daily challenges - one week of daily effort", daily, 7),
+        ("battle_first_win", "Battle Winner", "Win a 1v1 battle - first victory, sweet feeling!", wins, 1),
+        ("battle_5_wins", "Battle Champion", "Win 5 battles - champion level, keep going", wins, 5),
     ]
     return [{"id": i, "name": n, "description": d, "progress": min(p, t),
              "target": t, "earned": p >= t} for i, n, d, p, t in defs]
@@ -483,8 +483,10 @@ def predicted_scores(student_id, attempts=None):
         if not rows:
             out[exam] = {"exam": exam, "predicted": None,
                          "basis_attempts": 0,
-                         "message": "Take a {} TEST to see a predicted "
-                                    "score.".format(exam)}
+                         "message": "Take a {} TEST, your padi, and we will "
+                                    "show you a predicted score - so you know "
+                                    "where you stand and what to fix before "
+                                    "the real day.".format(exam)}
             continue
         # Recency-weighted average percentage (latest attempt weighs most).
         num = den = 0.0
@@ -497,8 +499,9 @@ def predicted_scores(student_id, attempts=None):
                  "average_percentage": round(pct, 1),
                  "confidence": ("high" if len(rows) >= 8 else
                                 "medium" if len(rows) >= 3 else "low"),
-                 "note": "Estimate from your practice tests only - not a "
-                         "guarantee."}
+                 "note": "This is an estimate from your practice tests only - "
+                         "not a guarantee. The more you practise, the clearer "
+                         "the picture; your effort is what moves the score."}
         if exam == "JAMB":
             entry["predicted"] = round(pct * 4)
             entry["predicted_out_of"] = 400
@@ -527,7 +530,7 @@ def countdowns(on=None):
         if env:
             try:
                 target, source = date.fromisoformat(env), "configured"
-                label = "{} exam date".format(exam)
+                label = "{} exam date - we are counting down with you".format(exam)
             except ValueError:
                 target, source, label = None, None, None
         elif exam in configured:
@@ -541,8 +544,8 @@ def countdowns(on=None):
             if target < day:
                 target = date(day.year + 1, month, dom)
             source = "estimated_default"
-            label = ("Estimated {} season - official date to be confirmed"
-                     .format(exam))
+            label = ("Estimated {} season - official date to be confirmed; "
+                     "start preparing small small now".format(exam))
         out.append({"exam": exam, "date": target.isoformat(),
                     "days_remaining": (target - day).days,
                     "label": label, "source": source})
@@ -553,7 +556,7 @@ def countdowns(on=None):
 def leaderboard(student_id, scope="overall", limit=50,
                 display_name=None, class_level=None):
     if scope not in ("overall", "class"):
-        raise GamificationError("Choose overall or class leaderboard.")
+        raise GamificationError("Choose the overall leaderboard or your class leaderboard, your padi.")
     ensure_profile(student_id, display_name, class_level)
     sync_attempt_xp()
     limit = max(1, min(int(limit or 50), 100))
@@ -592,8 +595,8 @@ def leaderboard(student_id, scope="overall", limit=50,
     if scope == "class":
         if not my_class:
             raise GamificationError(
-                "Your class level is not set, so the class leaderboard "
-                "is unavailable.")
+                "Tell us your class level first, so we can show your class "
+                "leaderboard - see where you stand among your mates.")
         rows = [r for r in rows if r.get("class_level") == my_class]
     rows = [r for r in rows if int(r["xp"]) > 0
             or str(r["student_id"]) == str(student_id)]
@@ -616,8 +619,8 @@ def leaderboard(student_id, scope="overall", limit=50,
             "is_you": is_you})
     return {"scope": scope, "class_level": my_class if scope == "class" else None,
             "entries": entries, "your_rank": your_rank,
-            "privacy_note": "Students show as initials unless they opt in "
-                            "to showing their display name."}
+            "privacy_note": "Your privacy is safe: students show as initials "
+                            "only, unless they choose to show their display name."}
 
 
 # --- questions / marking helpers ---------------------------------------------
@@ -690,8 +693,10 @@ def get_daily_challenge(student_id, display_name=None, class_level=None):
     if attempt["status"] == "submitted":
         result.update(score=attempt["score"],
                       xp_awarded=attempt["xp_awarded"],
-                      message="You have finished today's challenge. "
-                              "Come back tomorrow for a new one.")
+                      message="You have finished today's challenge - well done, "
+                              "your padi! Rest small and come back tomorrow "
+                              "for a new one. Small small every day is how "
+                              "champions are made.")
     return result
 
 
@@ -871,15 +876,16 @@ def create_battle(student_id, exam=None, subject_slug=None,
     import test_centre
     ensure_profile(student_id, display_name, class_level)
     if exam is not None and exam not in ("JAMB", "WAEC"):
-        raise GamificationError("Choose JAMB, WAEC, or any exam.")
+        raise GamificationError("Choose JAMB, WAEC, or any exam for your battle, your padi.")
     if subject_slug is not None and subject_slug not in dict(test_centre.SUBJECTS):
-        raise GamificationError("Choose a subject, or any subject.")
+        raise GamificationError("Choose a subject for the battle, or any subject if you are feeling brave.")
     pool = [q for q in test_centre.exam_questions()
             if (not exam or q.get("exam") == exam)
             and (not subject_slug or q.get("subject_slug") == subject_slug)]
     if len(pool) < BATTLE_QUESTIONS:
         raise GamificationError(
-            "Not enough practice questions for that battle yet.", 404)
+            "Not enough practice questions for that battle yet - no wahala, "
+            "try another subject or exam.", 404)
     chosen = random.Random(secrets.token_hex(8)).sample(pool, BATTLE_QUESTIONS)
     for _ in range(5):
         battle = {"id": str(uuid.uuid4()), "code": _new_code(),
@@ -909,16 +915,16 @@ def join_battle(student_id, code, display_name=None, class_level=None):
     ensure_profile(student_id, display_name, class_level)
     battle = _fetch_battle(code=str(code or "").strip().upper())
     if not battle:
-        raise GamificationError("Battle code not found.", 404)
+        raise GamificationError("That battle code did not work - check it with your friend and try again.", 404)
     battle = _check_battle_live(battle)
     if str(battle["creator_id"]) == str(student_id):
         return _battle_public(battle, student_id)
     if battle.get("opponent_id"):
         if str(battle["opponent_id"]) == str(student_id):
             return _battle_public(battle, student_id)
-        raise GamificationError("This battle already has two players.", 409)
+        raise GamificationError("This battle already has two players - start your own and invite a friend instead.", 409)
     if battle["status"] != "waiting":
-        raise GamificationError("This battle has expired.", 410)
+        raise GamificationError("This battle has expired - no wahala, start a fresh one and challenge your friend again.", 410)
     battle["opponent_id"] = student_id
     battle["status"] = "active"
     _save_battle(battle)
@@ -929,7 +935,7 @@ def get_battle(student_id, battle_id):
     battle = _fetch_battle(battle_id=battle_id)
     if not battle or str(student_id) not in (
             str(battle["creator_id"]), str(battle.get("opponent_id"))):
-        raise GamificationError("Battle not found.", 404)
+        raise GamificationError("We could not find that battle - check the code or start a new challenge.", 404)
     return _battle_public(_check_battle_live(battle), student_id)
 
 
@@ -965,17 +971,18 @@ def submit_battle(student_id, battle_id, answers):
     battle = _fetch_battle(battle_id=battle_id)
     if not battle or str(student_id) not in (
             str(battle["creator_id"]), str(battle.get("opponent_id"))):
-        raise GamificationError("Battle not found.", 404)
+        raise GamificationError("We could not find that battle - check the code or start a new challenge.", 404)
     battle = _check_battle_live(battle)
     if battle["status"] == "expired":
-        raise GamificationError("This battle has expired.", 410)
+        raise GamificationError("This battle has expired - no wahala, start a fresh one and challenge your friend again.", 410)
     if battle["status"] == "waiting":
         raise GamificationError(
-            "Waiting for your friend to join with the battle code first.", 409)
+            "Your friend has not joined yet - send them the battle code and "
+            "give them small time, your padi.", 409)
     is_creator = str(battle["creator_id"]) == str(student_id)
     side = "creator" if is_creator else "opponent"
     if battle.get(side + "_answers") is not None:
-        raise GamificationError("You have already submitted this battle.", 409)
+        raise GamificationError("You have already submitted this battle - relax, your answers are safe. Wait for your friend's result.", 409)
     answers = answers if isinstance(answers, dict) else {}
     score, review = _mark(battle["question_ids"], answers)
     battle[side + "_answers"] = answers
@@ -1016,20 +1023,20 @@ def claim_referral(student_id, code, display_name=None, class_level=None):
     ensure_profile(student_id, display_name, class_level)
     code = str(code or "").strip().upper()
     if not code:
-        raise GamificationError("Enter a referral code.")
+        raise GamificationError("Enter your friend's referral code, so you both earn a free-week credit.")
     me = _get_profile_row(student_id)
     if me.get("referral_claimed_at") is not None:
         raise GamificationError(
-            "You have already claimed a referral code.", 409)
+            "You have already claimed a referral code, your padi - now share your own code so your friends can earn too.", 409)
     if code == (me.get("referral_code") or "").upper():
-        raise GamificationError("You cannot use your own referral code.")
+        raise GamificationError("That is your own referral code - share it with a friend instead, and you both earn.")
     if _db():
         with _conn() as conn:
             referrer = conn.execute(
                 "SELECT student_id FROM gamification_profiles "
                 "WHERE upper(referral_code)=%s", (code,)).fetchone()
             if not referrer:
-                raise GamificationError("Referral code not found.", 404)
+                raise GamificationError("That referral code did not work - check it with your friend and try again.", 404)
             updated = conn.execute(
                 """UPDATE gamification_profiles
                    SET referred_by=%s, referral_claimed_at=now(),
@@ -1040,7 +1047,7 @@ def claim_referral(student_id, code, display_name=None, class_level=None):
                 (referrer["student_id"], student_id)).fetchone()
             if not updated:
                 raise GamificationError(
-                    "You have already claimed a referral code.", 409)
+                    "You have already claimed a referral code, your padi - now share your own code so your friends can earn too.", 409)
             conn.execute(
                 """UPDATE gamification_profiles
                    SET free_week_credits=free_week_credits+1, updated_at=now()
@@ -1051,19 +1058,22 @@ def claim_referral(student_id, code, display_name=None, class_level=None):
             referrer = next((p for p in _mem["profiles"].values()
                              if p["referral_code"].upper() == code), None)
             if not referrer:
-                raise GamificationError("Referral code not found.", 404)
+                raise GamificationError("That referral code did not work - check it with your friend and try again.", 404)
             mine = _mem["profiles"][str(student_id)]
             if mine.get("referral_claimed_at") is not None:
                 raise GamificationError(
-                    "You have already claimed a referral code.", 409)
+                    "You have already claimed a referral code, your padi - now share your own code so your friends can earn too.", 409)
             mine.update(referred_by=referrer["student_id"],
                         referral_claimed_at=datetime.now(timezone.utc))
             mine["free_week_credits"] += 1
             referrer["free_week_credits"] += 1
             credits = mine["free_week_credits"]
     return {"claimed": True, "free_week_credits": credits,
-            "message": "Referral claimed: you and your friend each earned "
-                       "1 free-week credit."}
+            "message": "Referral claimed - well done, your padi! You and your "
+                       "friend each earned 1 free-week credit. Redeem it for "
+                       "7 days of a weekly service (\u20a62,000/week value) or "
+                       "All-Access (\u20a64,000/week value), and keep learning "
+                       "together."}
 
 
 # --- summary -------------------------------------------------------------------

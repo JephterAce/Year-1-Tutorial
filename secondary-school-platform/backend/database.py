@@ -371,9 +371,9 @@ def fulfil_verified_payment(reference, verified_transaction):
                        stacking_filter),
                 tuple(params + [payment["student_id"]] + stacking_params),
             )
-            product_label = "Weekly bundle (7 days)" \
+            product_label = "Think Tank All-Access weekly pass (7 days): Study Partners + Exam Plan" \
                 if grant_service == BUNDLE_ALL_ACCESS_SERVICE_CODE \
-                else "Weekly bundle - %s (7 days)" % grant_service
+                else "Think Tank weekly pass - %s (7 days)" % grant_service
         else:
             if "audio_style" in columns["entitlements"]:
                 conn.execute(

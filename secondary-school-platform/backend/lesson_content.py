@@ -17,7 +17,7 @@ def _require_entitlement(conn, student_id, topic_id):
         (student_id, topic_id),
     ).fetchone()
     if not row:
-        raise LessonContentError("entitlement_required", "Unlock this lesson to access its notes and practice.", 402)
+        raise LessonContentError("entitlement_required", "Unlock this lesson, your padi, to open its notes and practice: Normal audio is \u20a61,000 for this topic (one clear voice + Short video), Podcast is \u20a62,000 (two hosts + Short, Medium and Long videos, transcript and notes). Stream on Think Tank only.", 402)
 
 
 def get_lesson_content(student_id, topic_id):
@@ -33,7 +33,7 @@ def get_lesson_content(student_id, topic_id):
             (topic_id,),
         ).fetchone()
         if not row:
-            raise LessonContentError("lesson_content_unavailable", "Reviewed lesson notes are not available yet.", 404)
+            raise LessonContentError("lesson_content_unavailable", "Reviewed lesson notes for this topic are not ready yet - no wahala, check back soon, your padi.", 404)
         questions = conn.execute(
             """SELECT id,question_type,prompt,options,points,sort_order
                FROM lesson_practice_questions
@@ -50,10 +50,10 @@ def get_lesson_content(student_id, topic_id):
                       if isinstance(o, str)]
         recap = []
         if objectives:
-            recap.append("You should now be able to: " +
+            recap.append("Well done, your padi - you should now be able to: " +
                          "; ".join(o.rstrip(".") for o in objectives) + ".")
         if terms:
-            recap.append("Key terms to remember: " + ", ".join(terms) + ".")
+            recap.append("Key terms to remember for your test: " + ", ".join(terms) + ". Say them out loud small small until they stick.")
         if recap:
             content = dict(content, summary=" ".join(recap))
     return {
@@ -71,9 +71,9 @@ def get_lesson_content(student_id, topic_id):
 
 def check_practice_answer(student_id, topic_id, question_id, answer):
     if not isinstance(answer, (str, int, float, bool)):
-        raise LessonContentError("invalid_answer", "Enter a valid answer.")
+        raise LessonContentError("invalid_answer", "Enter an answer first, your padi - even a try helps you learn.")
     if isinstance(answer, str) and len(answer) > 100:
-        raise LessonContentError("invalid_answer", "Your answer is too long.")
+        raise LessonContentError("invalid_answer", "Your answer is too long - keep it short and clear, like in the exam hall.")
     with connection() as conn:
         _require_entitlement(conn, student_id, topic_id)
         row = conn.execute(
@@ -87,11 +87,11 @@ def check_practice_answer(student_id, topic_id, question_id, answer):
             (question_id, topic_id),
         ).fetchone()
         if not row:
-            raise LessonContentError("practice_unavailable", "This practice question is unavailable.", 404)
+            raise LessonContentError("practice_unavailable", "This practice question is not available right now - try the next one, your padi.", 404)
     expected = row["answer_key"].get("value") if isinstance(row["answer_key"], dict) else row["answer_key"]
     if row["question_type"] == "numeric":
         if isinstance(answer, bool) or not isinstance(answer, (int, float, str)):
-            raise LessonContentError("invalid_answer", "Enter a numeric answer.")
+            raise LessonContentError("invalid_answer", "Enter a number as your answer, your padi.")
         try:
             submitted_number, expected_number = Decimal(str(answer)), Decimal(str(expected))
             correct = submitted_number.is_finite() and expected_number.is_finite() and submitted_number == expected_number
@@ -121,7 +121,7 @@ def mark_topic_complete(student_id, topic_id):
             (topic_id,),
         ).fetchone()
         if not content:
-            raise LessonContentError("lesson_content_unavailable", "Reviewed lesson notes are not available yet.", 404)
+            raise LessonContentError("lesson_content_unavailable", "Reviewed lesson notes for this topic are not ready yet - no wahala, check back soon, your padi.", 404)
         conn.execute(
             """INSERT INTO student_topic_progress
                  (student_id,topic_id,lesson_content_id,last_accessed_at,completed_at)

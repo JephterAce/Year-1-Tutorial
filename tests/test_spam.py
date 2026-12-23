@@ -139,10 +139,10 @@ class SpamTest(unittest.TestCase):
             self.assertFalse(app.spam_check(self.msg("https://example.com")))
 
     # --- flood / repeat ---
-    def test_flood_sixth_message_in_10s_deleted(self):
-        for i in range(5):
+    def test_flood_fourth_message_in_10s_deleted(self):
+        for i in range(3):
             self.assertFalse(app.spam_check(self.msg(f"question {i}", ts=self.now + i)))
-        self.assertTrue(app.spam_check(self.msg("question 5", ts=self.now + 5)))
+        self.assertTrue(app.spam_check(self.msg("question 3", ts=self.now + 3)))
         self.assertIn("flooding", self.sent[-1][1])
 
     def test_slow_messages_not_flood(self):

@@ -1031,11 +1031,15 @@ def list_video_slots_view():
         session, error = _denied("audio.review")
         if error: return error
     try:
+        from database import table_columns
         with connection() as conn:
+            cols = table_columns(conn, "topic_video_slots")["topic_video_slots"]
+            extra = [c for c in ("band", "channel_name", "duration_seconds")
+                     if c in cols]
             rows = conn.execute(
-                """SELECT subject_slug,class_level,topic_title,audio_style,
-                          slot_index,provider,video_id,title,status,updated_at,
-                          band,channel_name,duration_seconds
+                f"""SELECT subject_slug,class_level,topic_title,audio_style,
+                          slot_index,provider,video_id,title,status,updated_at
+                          {''.join(',' + c for c in extra)}
                    FROM topic_video_slots
                    ORDER BY subject_slug,class_level,topic_title,audio_style,slot_index
                    LIMIT 500""").fetchall()
@@ -1051,7 +1055,7 @@ def list_video_slots_view():
                         "(free-plan safe)."}), 200
     except Exception:
         return jsonify({"error": "admin_video_slots_unavailable",
-                        "message": "Apply migration 034 first."}), 503
+                        "message": "Apply migrations 034 and 038 first."}), 503
 
 
 @admin_data.put("/api/v1/admin/video-slots")
@@ -1124,4 +1128,4 @@ def set_video_slot():
                         "band": row["band"], "status": row["status"]}}), 200
     except Exception:
         return jsonify({"error": "admin_video_slot_unavailable",
-                        "message": "Apply migration 034 first."}), 503
+                        "message": "Apply migrations 034 and 038 first."}), 503

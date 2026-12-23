@@ -5,7 +5,7 @@ Admin: stats, members, expiring, find, grant, revoke, broadcast, export, backup.
 Safety: signature-checked webhooks, double verification, duplicate protection,
 self-healing reconcile, abandoned-checkout nudges, optional gatekeeper.
 """
-import os, io, csv, html, hmac, hashlib, json, re, sqlite3, threading, time, uuid, traceback
+import os, io, csv, html, hmac, hashlib, json, re, sqlite3, threading, time, uuid, traceback, random
 from collections import deque
 from datetime import datetime, timedelta, timezone
 
@@ -74,6 +74,18 @@ def _pkg(level):
 
 
 PACKAGES = {level: _pkg(level) for level in (1, 2, 3, 4)}
+# Fun Zone is package level 5 internally (own group, no channel).
+FUNZONE_LEVEL = 5
+PRICE_FUNZONE = _env_int("PRICE_FUNZONE", 3000)
+DAYS_FUNZONE = _env_int("DAYS_FUNZONE", 30)
+PRICE_SEMESTER = _env_int("PRICE_SEMESTER", 15000)
+DAYS_SEMESTER = _env_int("DAYS_SEMESTER", 120)
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").strip()
+AI_DAILY_LIMIT = _env_int("AI_DAILY_LIMIT", 20)
+PACKAGES[FUNZONE_LEVEL] = {"level": 5, "name": "Fun Zone",
+    "group_id": os.environ.get("GROUP_ID_FUNZONE", "").strip(), "channel_id": "",
+    "price": PRICE_FUNZONE, "days": DAYS_FUNZONE, "amount_kobo": PRICE_FUNZONE * 100}
 
 
 def package(level):
@@ -124,6 +136,12 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS users (tg_id INTEGER PRIMARY KEY, first_name TEXT, username TEXT, joined TEXT, blocked INTEGER DEFAULT 0)",
     "CREATE TABLE IF NOT EXISTS payments (ref TEXT PRIMARY KEY, tg_id INTEGER, email TEXT, amount INTEGER, channel TEXT, paid_at TEXT, level INTEGER DEFAULT 1)",
     "CREATE TABLE IF NOT EXISTS strikes (tg_id INTEGER, chat_id INTEGER, strikes INTEGER DEFAULT 0, mutes INTEGER DEFAULT 0, last_violation TEXT, muted_until INTEGER DEFAULT 0, PRIMARY KEY (tg_id, chat_id))",
+    "CREATE TABLE IF NOT EXISTS scores (tg_id INTEGER PRIMARY KEY, points INTEGER DEFAULT 0, quizzes INTEGER DEFAULT 0, battles_won INTEGER DEFAULT 0)",
+    "CREATE TABLE IF NOT EXISTS birthdays (tg_id INTEGER PRIMARY KEY, month INTEGER, day INTEGER, photo_file_id TEXT)",
+    "CREATE TABLE IF NOT EXISTS referrals (referee INTEGER PRIMARY KEY, referrer INTEGER, rewarded INTEGER DEFAULT 0, created TEXT)",
+    "CREATE TABLE IF NOT EXISTS partners (tg_id INTEGER PRIMARY KEY, level INTEGER, partner INTEGER, waiting INTEGER DEFAULT 1)",
+    "CREATE TABLE IF NOT EXISTS ai_usage (tg_id INTEGER, day TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, day))",
+    "CREATE TABLE IF NOT EXISTS funzone_reminders (tg_id INTEGER PRIMARY KEY, joined TEXT, last_sent TEXT, stage INTEGER DEFAULT 0)",
 ):
     db(_ddl)
 
@@ -156,7 +174,10 @@ def _migrate_db():
     for table, col, ddl in (
             ("refs", "nudged", "ALTER TABLE refs ADD COLUMN nudged INTEGER DEFAULT 0"),
             ("refs", "level", "ALTER TABLE refs ADD COLUMN level INTEGER DEFAULT 1"),
-            ("payments", "level", "ALTER TABLE payments ADD COLUMN level INTEGER DEFAULT 1")):
+            ("payments", "level", "ALTER TABLE payments ADD COLUMN level INTEGER DEFAULT 1"),
+            ("refs", "amount_kobo", "ALTER TABLE refs ADD COLUMN amount_kobo INTEGER"),
+            ("refs", "days", "ALTER TABLE refs ADD COLUMN days INTEGER"),
+            ("refs", "plan", "ALTER TABLE refs ADD COLUMN plan TEXT DEFAULT 'monthly'")):
         if col not in _columns(table):
             try:
                 db(ddl)
@@ -292,8 +313,10 @@ def get_subs(uid):
 def invite_links(level=1):
     pkg = package(level)
     out, errs = [], []
-    for text, chat in ((f"\U0001F465 Join the Year {pkg['level']} group", pkg["group_id"]),
-                       (f"\U0001F4DA Join the Year {pkg['level']} materials channel", pkg["channel_id"])):
+    pairs = ((f"Join the Fun Zone group", pkg["group_id"]),) if pkg["level"] == FUNZONE_LEVEL else \
+        ((f"\U0001F465 Join the Year {pkg['level']} group", pkg["group_id"]),
+         (f"\U0001F4DA Join the Year {pkg['level']} materials channel", pkg["channel_id"]))
+    for text, chat in pairs:
         if not chat:
             continue
         r = tg("createChatInviteLink", chat_id=int(chat), member_limit=1, expire_date=int(time.time()) + 86400)
@@ -326,7 +349,7 @@ def send_access(uid, headline, level=1):
         markup = {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]}
         return send(uid, headline + "\n\nTap below to join. Each link works <b>once</b> and expires in 24 hours. "
                                     "Lost it? Tap \U0001F517 My links.", markup)
-    alert_admins(f"\u26a0\ufe0f Could not create Year {package(level)['level']} join links for {label(uid)} (<code>{uid}</code>): "
+    alert_admins(f"\u26a0\ufe0f Could not create {package(level)['name']} join links for {label(uid)} (<code>{uid}</code>): "
                  f"{esc('; '.join(errs) or 'no chat configured')}. Check the bot is an admin in the group and "
                  "channel with the 'Invite users' permission.")
     return send(uid, headline + "\n\nI could not create your join links just now. The admin has been alerted "
@@ -350,11 +373,19 @@ def ps_headers():
     return {"Authorization": f"Bearer {PAYSTACK_SECRET}"}
 
 
-def start_payment(tg_id, email, level=1):
+def plan_terms(level, plan="monthly"):
     pkg = package(level)
+    if plan == "semester" and pkg["level"] in (1, 2, 3, 4):
+        return PRICE_SEMESTER, DAYS_SEMESTER
+    return pkg["price"], pkg["days"]
+
+
+def start_payment(tg_id, email, level=1, plan="monthly"):
+    pkg = package(level)
+    price, days = plan_terms(level, plan)
     ref = f"sub_y{pkg['level']}_" + uuid.uuid4().hex[:16]
-    body = {"email": email, "amount": pkg["amount_kobo"], "currency": "NGN", "reference": ref,
-            "metadata": {"telegram_id": tg_id, "level": pkg["level"],
+    body = {"email": email, "amount": price * 100, "currency": "NGN", "reference": ref,
+            "metadata": {"telegram_id": tg_id, "level": pkg["level"], "plan": plan,
                          "package": f"psb_year_{pkg['level']}"}}
     if BOT_USERNAME:
         body["callback_url"] = f"https://t.me/{BOT_USERNAME}"
@@ -366,8 +397,8 @@ def start_payment(tg_id, email, level=1):
     if not r.get("status"):
         print("initialize failed", r)
         return None
-    db("INSERT INTO refs (ref,tg_id,email,created,level) VALUES (?,?,?,?,?)",
-       (ref, tg_id, email, now().isoformat(), pkg["level"]))
+    db("INSERT INTO refs (ref,tg_id,email,created,level,amount_kobo,days,plan) VALUES (?,?,?,?,?,?,?,?)",
+       (ref, tg_id, email, now().isoformat(), pkg["level"], price * 100, days, plan))
     return r["data"]["authorization_url"]
 
 
@@ -401,23 +432,31 @@ def process_payment(ref):
             (meta_tg is not None and int(meta_tg) != int(row["tg_id"])):
         alert_admins(f"\U0001F6A8 <b>Payment metadata mismatch - access NOT granted</b>\nRef: <code>{esc(ref)}</code>")
         return "mismatch"
-    if d.get("amount") != pkg["amount_kobo"] or d.get("currency") != "NGN":
+    expected_kobo = row["amount_kobo"] or pkg["amount_kobo"]
+    paid_days = row["days"] or pkg["days"]
+    paid_price = expected_kobo // 100
+    if d.get("amount") != expected_kobo or d.get("currency") != "NGN":
         alert_admins(f"\U0001F6A8 <b>Payment mismatch - access NOT granted</b>\nRef: <code>{esc(ref)}</code>\n"
                      f"Paid: {esc(d.get('amount'))} {esc(d.get('currency'))} "
-                     f"(expected {pkg['amount_kobo']} NGN for Year {pkg['level']})\n"
+                     f"(expected {expected_kobo} NGN for {pkg['name']})\n"
                      f"Student: {label(row['tg_id'])} (<code>{row['tg_id']}</code>)")
         return "mismatch"
     if db("UPDATE refs SET processed=1 WHERE ref=? AND processed=0", (ref,)) != 1:
         return "duplicate"
     uid, email = row["tg_id"], row["email"]
-    exp = grant(uid, pkg["days"], email, level=pkg["level"])
+    exp = grant(uid, paid_days, email, level=pkg["level"])
     channel = d.get("channel") or "n/a"
     db("INSERT OR IGNORE INTO payments (ref,tg_id,email,amount,channel,paid_at,level) VALUES (?,?,?,?,?,?,?)",
-       (ref, uid, email, pkg["price"], channel, now().isoformat(), pkg["level"]))
-    send_access(uid, f"\u2705 <b>Payment confirmed - thank you!</b>\n\nPackage: <b>PSB Year {pkg['level']}</b>\n"
-                     f"Amount: {naira(pkg['price'])}\n"
+       (ref, uid, email, paid_price, channel, now().isoformat(), pkg["level"]))
+    send_access(uid, f"Payment confirmed. Welcome aboard.\n\nPackage: <b>{pkg['name']}</b>\n"
+                     f"Amount: {naira(paid_price)}\n"
                      f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>", level=pkg["level"])
-    alert_admins(f"\U0001F4B0 <b>Payment received</b>: {naira(pkg['price'])} (Year {pkg['level']})\n"
+    reward_referral(uid, pkg["level"])
+    if pkg["level"] != FUNZONE_LEVEL:
+        send(uid, UNMUTE_NOTICE)
+        send(uid, BIRTHDAY_ASK)
+        funzone_upsell(uid)
+    alert_admins(f"\U0001F4B0 <b>Payment received</b>: {naira(paid_price)} ({pkg['name']})\n"
                  f"Student: {label(uid)} (<code>{uid}</code>)\n"
                  f"Email: {esc(email)}\nVia: {esc(channel)}\nActive until: {fdate(exp)}")
     return "ok"
@@ -462,14 +501,15 @@ STATUS_BTN = "\U0001F4C5 My status"
 LINKS_BTN = "\U0001F517 My links"
 HELP_BTN = "❓ Help"
 CONTACT_BTN = "\U0001F4AC Contact me"
-MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": HELP_BTN}, {"text": CONTACT_BTN}]],
+FUN_BTN = "Fun Zone"
+MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
-awaiting_email = {}  # uid -> level
+awaiting_email = {}  # uid -> (level, plan)
 
 
 def renew_markup(level=1):
-    return {"inline_keyboard": [[{"text": f"\U0001F504 Renew Year {package(level)['level']}",
-                                  "callback_data": f"pay:{package(level)['level']}"}]]
+    return {"inline_keyboard": [[{"text": f"Renew {package(level)['name']}",
+                                  "callback_data": f"pay:{package(level)['level']}:monthly"}]]
             + ([[{"text": "\U0001F4AC Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])}
 
 
@@ -477,8 +517,10 @@ RENEW_MARKUP = renew_markup(1)
 
 
 def level_keyboard():
-    return {"inline_keyboard": [[{"text": f"PSB Year {lvl} - {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days",
-                                  "callback_data": f"level:{lvl}"}] for lvl in (1, 2, 3, 4)]}
+    rows = [[{"text": f"PSB Year {lvl} - {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days",
+              "callback_data": f"level:{lvl}"}] for lvl in (1, 2, 3, 4)]
+    rows.append([{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month", "callback_data": "funzone:pay"}])
+    return {"inline_keyboard": rows}
 
 
 def choose_level(uid):
@@ -498,22 +540,22 @@ def do_start(uid, frm):
         extra = "\n\n✅ Active: " + ", ".join(
             f"<b>Year {level_of(r)}</b> until <b>{fdate(parse_date(r['expiry']))}</b>" for r in act)
     prices = ", ".join(f"Year {lvl} {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days" for lvl in (1, 2, 3, 4))
-    send(uid, f"Hi {esc(frm.get('first_name') or 'there')}! \U0001F44B Welcome to <b>{esc(BUSINESS)}</b>.\n\n"
-              f"PSB tutorials for <b>Years 1-4</b> ({prices}). Each level gives access to that level's "
-              "tutorial group and materials channel. You may hold more than one level.\n\n"
-              "<b>How it works</b>\n1️⃣ Choose your level below and type your email\n"
-              "2️⃣ Pay by card, bank transfer or USSD\n3️⃣ Your join links arrive here automatically"
-              "\n\nQuestions? Tap \U0001F4AC <b>Contact me</b> any time." + extra, MAIN_KEYBOARD)
+    send(uid, f"Welcome to PSB Tutorials, {esc(frm.get('first_name') or 'friend')}, where serious students study with advantage.\n\n"
+              "    1. Audio lessons and notes for your level — learn anywhere, anytime.\n"
+              "    2. Video aids for every topic — see it, understand it, remember it.\n"
+              "    3. Free daily quiz, leaderboard and study partner — consistency made easy.\n\n"
+              f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester.\n\n"
+              + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, MAIN_KEYBOARD)
     choose_level(uid)
 
 
-def ask_email(uid, level=1):
-    awaiting_email[uid] = package(level)["level"]
-    send(uid, f"\U0001F4E7 Please type the email address for your Year {package(level)['level']} payment receipt.",
+def ask_email(uid, level=1, plan="monthly"):
+    awaiting_email[uid] = (package(level)["level"], plan)
+    send(uid, f"Please type the email address for your {package(level)['name']} payment receipt.",
          MAIN_KEYBOARD)
 
 
-def do_pay(uid, email=None, level=None):
+def do_pay(uid, email=None, level=None, plan="monthly"):
     if level is None:
         choose_level(uid)
         return
@@ -522,7 +564,7 @@ def do_pay(uid, email=None, level=None):
     if not valid_email(email):
         if email:
             send(uid, "That does not look like a valid email.")
-        ask_email(uid, pkg["level"])
+        ask_email(uid, pkg["level"], plan)
         return
     save_email(uid, email)
     awaiting_email.pop(uid, None)
@@ -531,15 +573,16 @@ def do_pay(uid, email=None, level=None):
     if row and not row["removed"] and parse_date(row["expiry"]) >= today():
         note = (f"You are active for Year {pkg['level']} until <b>{fdate(parse_date(row['expiry']))}</b>. "
                 f"Renewing now <b>adds {pkg['days']} days on top</b> - you lose nothing.\n\n")
-    url = start_payment(uid, email, level=pkg["level"])
+    price, days = plan_terms(pkg["level"], plan)
+    url = start_payment(uid, email, level=pkg["level"], plan=plan)
     if not url:
         send(uid, "Sorry, I could not create a payment link right now. Please try again in a minute.", MAIN_KEYBOARD)
         return
-    send(uid, note + f"Tap below to pay <b>{naira(pkg['price'])}</b> for <b>PSB Year {pkg['level']}</b> "
-                     f"({pkg['days']} days). Card, bank transfer and USSD all work.\n"
+    send(uid, note + f"Tap below to pay <b>{naira(price)}</b> for <b>{pkg['name']}</b> "
+                     f"({days} days). Card, bank transfer and USSD all work.\n"
                      f"\U0001F4E7 Receipt email: {esc(email)}\n\nAfter paying, your Year {pkg['level']} join links "
                      "arrive here automatically. If they do not show up within a few minutes, tap <b>I have paid</b>.",
-         {"inline_keyboard": [[{"text": f"\U0001F4B3 Pay {naira(pkg['price'])} now", "url": url}],
+         {"inline_keyboard": [[{"text": f"\U0001F4B3 Pay {naira(price)} now", "url": url}],
                               [{"text": "✅ I have paid - check now", "callback_data": "check"}],
                               [{"text": "✏️ Change email", "callback_data": f"email:{pkg['level']}"}]]
                              + ([[{"text": "\U0001F4AC Need help? Message me", "url": SUPPORT_URL}]] if SUPPORT_URL else [])})
@@ -575,14 +618,14 @@ def do_status(uid):
         exp = parse_date(row["expiry"])
         d = (exp - today()).days
         if d >= 0:
-            text = (f"<b>PSB Year {lvl}</b>\n✅ Active\nExpires: <b>{fdate(exp)}</b>\n"
+            text = (f"<b>{package(lvl)['name']}</b>\n✅ Active\nExpires: <b>{fdate(exp)}</b>\n"
                     f"Days left: <b>{d}</b>\n{bar(d, lvl)}")
             if d <= REMIND_DAYS:
                 text += "\n⏳ Renew early and the days add on top."
                 renew_level = lvl
         else:
             left = GRACE_DAYS + d + 1
-            text = (f"<b>PSB Year {lvl}</b>\n⚠️ Expired {-d} day(s) ago ({fdate(exp)})\n"
+            text = (f"<b>{package(lvl)['name']}</b>\n⚠️ Expired {-d} day(s) ago ({fdate(exp)})\n"
                     f"Access ends in <b>{left} day(s)</b>. Renew now to stay in.")
             renew_level = lvl
         blocks.append(text)
@@ -650,7 +693,7 @@ def stats_text():
     t = today()
     subs = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0", (), "all")
     active = soon = grace = unreachable = 0
-    per_level = {lvl: 0 for lvl in (1, 2, 3, 4)}
+    per_level = {lvl: 0 for lvl in (1, 2, 3, 4, 5)}
     seen_unreachable = set()
     for r in subs:
         d = (parse_date(r["expiry"]) - t).days
@@ -670,7 +713,7 @@ def stats_text():
     rt = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s FROM payments WHERE substr(paid_at,1,10)=?", (ymd,), "one")
     ra = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s FROM payments", (), "one")
     users = db("SELECT COUNT(*) c FROM users", (), "one")["c"]
-    levels_line = " · ".join(f"Y{lvl}: {per_level[lvl]}" for lvl in (1, 2, 3, 4))
+    levels_line = " · ".join(f"Y{lvl}: {per_level[lvl]}" for lvl in (1, 2, 3, 4)) + f" · FunZone: {per_level[5]}"
     text = (f"\U0001F4CA <b>Stats</b>\n\nActive subscriptions: <b>{active}</b> ({levels_line})\nExpiring within 7 days: <b>{soon}</b>\n"
             f"In grace period: <b>{grace}</b>\n\nToday: {naira(rt['s'])} ({rt['c']} payments)\n"
             f"This month: {naira(rm['s'])} ({rm['c']} payments)\nAll time: {naira(ra['s'])} ({ra['c']} payments)\n\n"
@@ -1013,6 +1056,419 @@ def spam_check(msg):
     return True
 
 
+# ============================ Fun Zone ============================
+UNMUTE_NOTICE = ("Good news travels fast here. Make sure it reaches you.\n"
+    "Tap the group name at the top, tap Notifications, choose Unmute. That is all. "
+    "Quiz results, new materials and exam alerts will reach you first.")
+FUNZONE_UPSELL = ("Reading alone is slow. Drilling is where marks are won.\n"
+    "Your course mates are already testing themselves daily, battling flashcards and asking the AI Tutor at midnight. Every day outside Fun Zone is a day they pull ahead.\n"
+    "Fun Zone Pass is \u20a63,000 monthly. Join them today.")
+BIRTHDAY_ASK = ("One more thing, and it is about you.\n\n"
+    "We honour our students on their big day. Send us your birthday date and one fine photo of "
+    "yourself, and on that day the whole PSB family will celebrate you in the group. "
+    "Your photo is used only for your birthday shoutout.\n\nTap /birthday to add yours.")
+FREE_PERKS = [
+ ("Daily Plant Quiz", "five sharp questions daily to keep your brain exam-ready."),
+ ("Plant of the Week", "identify the specimen, learn its secrets, earn points."),
+ ("Exam Countdown and Daily Tip", "know your days left and exactly what to revise."),
+ ("Leaderboard", "see your rank and chase the top spot."),
+ ("Study Partner Pairing", "never revise alone again."),
+ ("Referral Reward", "invite a friend who joins, get 7 days free."),
+ ("Practical Report Templates", "write lab reports the right way, faster."),
+ ("Monthly Badge", "recognition for consistent top performers."),
+ ("Weekly Revision Checklist", "a clear plan for every week."),
+ ("Course Topic Map", "know what to read first and what matters most."),
+ ("Group Q and A", "ask questions, get guided answers."),
+ ("Birthday Shoutout", "because you matter here."),
+]
+PAID_PERKS = [
+ ("CBT Test Driller", "unlimited timed tests with instant marking, like the real exam hall."),
+ ("Flashcard Battles", "challenge 2 to 5 course mates and defend your honour."),
+ ("AI Tutor", "ask any PSB question anytime and get a guided answer from your course material."),
+ ("Exam Crash Week", "intensive revision when exams are close and time is short."),
+ ("SIWES and Project Support", "logbook, report and defence guidance without confusion."),
+ ("Offline Monthly Pack", "download once, study anywhere, save your data."),
+ ("Certificate", "proof of your performance and consistency."),
+ ("Personal Study Plan", "a timetable built around your courses and your time."),
+ ("Mock Exams with Marking Scheme", "practise full papers and see exactly where marks are won."),
+ ("Viva Drill Simulator", "rehearse oral defence questions before your lecturer asks them."),
+ ("Internship and CV Clinic", "present yourself professionally for SIWES and jobs."),
+]
+def perks_text():
+    lines = ["PSB FUN ZONE", "", "Free for every subscriber:"]
+    lines += [f"    {i}. {n} — {b}" for i, (n, b) in enumerate(FREE_PERKS, 1)]
+    lines += ["", f"Fun Zone Pass — {naira(PRICE_FUNZONE)} monthly:"]
+    lines += [f"    {i}. {n} — {b}" for i, (n, b) in enumerate(PAID_PERKS, 1)]
+    lines += ["", FUNZONE_UPSELL]
+    return "\n".join(lines)
+
+def has_funzone(uid):
+    r = get_sub(uid, FUNZONE_LEVEL)
+    return bool(r and not r["removed"] and parse_date(r["expiry"]) >= today()) or uid in ADMIN_IDS
+
+def funzone_upsell(uid):
+    if has_funzone(uid):
+        return
+    send(uid, FUNZONE_UPSELL + "\n\n"
+              + "\n".join(f"    {i}. {n} — {b}" for i, (n, b) in enumerate(PAID_PERKS[:5], 1)),
+         {"inline_keyboard": [[{"text": f"Add Fun Zone — {naira(PRICE_FUNZONE)}/month",
+                                 "callback_data": "funzone:pay"}],
+                              [{"text": "See all perks", "callback_data": "funzone:perks"}],
+                              [{"text": "Later", "callback_data": "funzone:later"}]]})
+
+def reward_referral(referee, level):
+    if level == FUNZONE_LEVEL:
+        return False
+    r = db("SELECT * FROM referrals WHERE referee=? AND rewarded=0", (referee,), "one")
+    if not r or r["referrer"] == referee:
+        return False
+    db("UPDATE referrals SET rewarded=1 WHERE referee=?", (referee,))
+    exp = grant(r["referrer"], 7, level=level)
+    send(r["referrer"], f"Good news travels fast. Your friend joined PSB, so <b>7 days free</b> "
+                        f"have been added to your Year {level} subscription, now until <b>{fdate(exp)}</b>. "
+                        "Keep sharing and keep earning.")
+    return True
+
+def do_refer(uid):
+    link = f"https://t.me/{BOT_USERNAME}?start=ref_{uid}" if BOT_USERNAME else f"/start ref_{uid}"
+    send(uid, "Share your personal link below. When a friend joins through it and pays, "
+              f"<b>7 days free</b> are added to your subscription automatically.\n\n{esc(link)}")
+
+# ---- question bank / notes ----
+_QBANK = None
+_NOTES = None
+def _load_json(name):
+    for base in (os.path.dirname(os.path.abspath(__file__)), os.getcwd()):
+        try:
+            with open(os.path.join(base, name), encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            continue
+    return []
+def qbank():
+    global _QBANK
+    if _QBANK is None:
+        _QBANK = _load_json("questions.json") or [
+            {"course": "BIO101", "topic": "Cells", "question": "Which organelle produces most ATP?",
+             "answer": "Mitochondrion"}]
+    return _QBANK
+def notes_index():
+    global _NOTES
+    if _NOTES is None:
+        _NOTES = _load_json("notes_index.json")
+    return _NOTES
+def pick_questions(n, course=None):
+    pool = [q for q in qbank() if not course or q.get("course", "").upper() == course.upper()] or qbank()
+    return random.sample(pool, min(n, len(pool)))
+
+def add_score(uid, pts, quiz=False, battle=False):
+    db("INSERT INTO scores (tg_id,points,quizzes,battles_won) VALUES (?,?,?,?) "
+       "ON CONFLICT(tg_id) DO UPDATE SET points=points+?, quizzes=quizzes+?, battles_won=battles_won+?",
+       (uid, pts, 1 if quiz else 0, 1 if battle else 0, pts, 1 if quiz else 0, 1 if battle else 0))
+
+def leaderboard_text(limit=10):
+    rows = db("SELECT * FROM scores ORDER BY points DESC LIMIT ?", (limit,), "all")
+    if not rows:
+        return "The leaderboard is waiting for its first champion. Play the daily quiz and claim your place."
+    return "PSB Leaderboard\n\n" + "\n".join(
+        f"    {i}. {label(r['tg_id'])} — {r['points']} points"
+        for i, r in enumerate(rows, 1))
+
+# ---- CBT / mock / viva sessions (in-memory) ----
+_sessions = {}   # uid -> {kind, qs, idx, score, started}
+def start_drill(uid, kind="cbt", n=10, course=None):
+    if not has_funzone(uid):
+        funzone_upsell(uid); return
+    qs = pick_questions(n, course)
+    _sessions[uid] = {"kind": kind, "qs": qs, "idx": 0, "score": 0, "started": time.time()}
+    title = {"cbt": "CBT Test Driller", "mock": "Mock Exam", "viva": "Viva Drill"}.get(kind, "Drill")
+    send(uid, f"{title} begins. {len(qs)} questions. Answer each in your own words, one message per question.")
+    _ask(uid)
+def _free_quiz(uid):
+    qs = pick_questions(5)
+    _sessions[uid] = {"kind": "quiz", "qs": qs, "idx": 0, "score": 0, "started": time.time()}
+    send(uid, "Daily Plant Quiz begins. Five questions, leaderboard points on the line.")
+    _ask(uid)
+def _ask(uid):
+    s = _sessions.get(uid)
+    if not s:
+        return
+    if s["idx"] >= len(s["qs"]):
+        mins = max(1, round((time.time() - s["started"]) / 60))
+        add_score(uid, s["score"] * 10, quiz=True)
+        send(uid, f"Finished. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
+                  "Consistency beats cramming. Come back tomorrow and beat this score.")
+        _sessions.pop(uid, None); return
+    q = s["qs"][s["idx"]]
+    send(uid, f"Question {s['idx']+1}/{len(s['qs'])} ({esc(q.get('course','PSB'))})\n\n{esc(q['question'])}")
+def _answer_matches(given, expected):
+    g = set(re.findall(r"[a-z0-9]+", given.lower()))
+    e = [w for w in re.findall(r"[a-z0-9]+", str(expected).lower()) if len(w) > 3]
+    return bool(e) and sum(1 for w in e if w in g) >= max(1, len(e) // 3)
+def drill_answer(uid, text):
+    s = _sessions.get(uid)
+    if not s:
+        return False
+    q = s["qs"][s["idx"]]
+    ok = _answer_matches(text, q.get("answer", ""))
+    if ok:
+        s["score"] += 1
+        send(uid, "Correct. Well done.")
+    else:
+        send(uid, f"Not quite. Marking scheme: {esc(q.get('answer',''))}")
+    s["idx"] += 1
+    _ask(uid)
+    return True
+
+# ---- flashcard battles 2-5 players ----
+_battles = {}    # code -> {host, size, players[], qs, idx, scores{}, answered set}
+def battle_create(uid, size=2):
+    if not has_funzone(uid):
+        funzone_upsell(uid); return None
+    size = max(2, min(5, int(size)))
+    code = uuid.uuid4().hex[:6].upper()
+    _battles[code] = {"host": uid, "size": size, "players": [uid], "qs": pick_questions(10),
+                      "idx": 0, "scores": {uid: 0}, "answered": set(), "started": False}
+    send(uid, f"Battle created for {size} players. Share this code with your course mates: <b>{code}</b>\n"
+              "They tap /battle and enter the code. The battle starts when the room is full.")
+    return code
+def battle_join(uid, code):
+    b = _battles.get((code or "").strip().upper())
+    if not b:
+        send(uid, "That battle code was not found. Check it and try again."); return False
+    if uid in b["players"]:
+        send(uid, "You are already in this battle."); return True
+    if len(b["players"]) >= b["size"]:
+        send(uid, "This battle room is full. Create your own with /battle."); return False
+    b["players"].append(uid); b["scores"][uid] = 0
+    for p in b["players"]:
+        send(p, f"{esc(first_name(uid))} joined the battle ({len(b['players'])}/{b['size']}).")
+    if len(b["players"]) == b["size"]:
+        b["started"] = True; _battle_ask(code.strip().upper())
+    return True
+def _battle_ask(code):
+    b = _battles[code]; b["answered"] = set()
+    if b["idx"] >= len(b["qs"]):
+        ranked = sorted(b["scores"].items(), key=lambda kv: -kv[1])
+        for uid, pts in ranked:
+            add_score(uid, pts * 10, battle=(uid == ranked[0][0]))
+        text = "Battle finished.\n\n" + "\n".join(
+            f"    {i}. {label(u)} — {pts}/{len(b['qs'])}" for i, (u, pts) in enumerate(ranked, 1))
+        for p in b["players"]:
+            send(p, text)
+        _battles.pop(code, None); return
+    q = b["qs"][b["idx"]]
+    for p in b["players"]:
+        send(p, f"Battle question {b['idx']+1}/{len(b['qs'])}\n\n{esc(q['question'])}\n\n"
+                "Fastest correct answer wins the point.")
+def battle_answer(uid, text):
+    for code, b in list(_battles.items()):
+        if b["started"] and uid in b["players"] and uid not in b["answered"]:
+            b["answered"].add(uid)
+            q = b["qs"][b["idx"]]
+            if _answer_matches(text, q.get("answer", "")):
+                b["scores"][uid] += 1
+                for p in b["players"]:
+                    send(p, f"{esc(first_name(uid))} takes the point. Answer: {esc(q.get('answer',''))}")
+                b["idx"] += 1; _battle_ask(code)
+            elif len(b["answered"]) == len(b["players"]):
+                for p in b["players"]:
+                    send(p, f"No correct answer. Marking scheme: {esc(q.get('answer',''))}")
+                b["idx"] += 1; _battle_ask(code)
+            return True
+    return False
+
+# ---- study partner ----
+def do_partner(uid):
+    act = [r for r in active_subs(uid) if level_of(r) in (1, 2, 3, 4)]
+    if not act:
+        send(uid, "Study Partner pairing opens after you subscribe to a level. Choose your level with /pay.")
+        return
+    level = level_of(act[0])
+    mine = db("SELECT * FROM partners WHERE tg_id=?", (uid,), "one")
+    if mine and mine["partner"]:
+        send(uid, f"Your study partner is {label(mine['partner'])}. Message them, agree a weekly revision time, and hold each other accountable.")
+        return
+    other = db("SELECT * FROM partners WHERE waiting=1 AND level=? AND tg_id!=?", (level, uid), "one")
+    if other:
+        db("INSERT INTO partners (tg_id,level,partner,waiting) VALUES (?,?,?,0) ON CONFLICT(tg_id) DO UPDATE SET partner=?,waiting=0",
+           (uid, level, other["tg_id"], other["tg_id"]))
+        db("UPDATE partners SET partner=?, waiting=0 WHERE tg_id=?", (uid, other["tg_id"]))
+        send(uid, f"You have a study partner: {label(other['tg_id'])}. Agree a weekly revision time and hold each other accountable.")
+        send(other["tg_id"], f"You have a study partner: {label(uid)}. Agree a weekly revision time and hold each other accountable.")
+    else:
+        db("INSERT INTO partners (tg_id,level,partner,waiting) VALUES (?,?,NULL,1) ON CONFLICT(tg_id) DO UPDATE SET level=?,waiting=1",
+           (uid, level, level))
+        send(uid, "You are on the pairing list. The moment a Year %d course mate joins, I will introduce you." % level)
+
+# ---- birthday ----
+_awaiting = {}  # uid -> state string
+def do_birthday(uid):
+    _awaiting[uid] = "birthday_date"
+    send(uid, BIRTHDAY_ASK + "\n\nFirst, type your birthday as DD/MM, for example 14/02.")
+def birthday_date(uid, text):
+    m = re.match(r"^\s*(\d{1,2})[/\-](\d{1,2})\s*$", text)
+    if not m or not (1 <= int(m.group(1)) <= 31 and 1 <= int(m.group(2)) <= 12):
+        send(uid, "Please type it as DD/MM, for example 14/02."); return
+    db("INSERT INTO birthdays (tg_id,month,day) VALUES (?,?,?) ON CONFLICT(tg_id) DO UPDATE SET month=?,day=?",
+       (uid, int(m.group(2)), int(m.group(1)), int(m.group(2)), int(m.group(1))))
+    _awaiting[uid] = "birthday_photo"
+    send(uid, "Beautiful. Now send one fine photo of yourself for your birthday shoutout.")
+def birthday_photo(uid, file_id):
+    db("UPDATE birthdays SET photo_file_id=? WHERE tg_id=?", (file_id, uid))
+    _awaiting.pop(uid, None)
+    send(uid, "Saved with honour. On your big day, the whole PSB family will celebrate you.")
+
+# ---- AI Tutor (Gemini, grounded in notes) ----
+def notes_search(query, limit=3):
+    words = {w for w in re.findall(r"[a-z]{4,}", query.lower())}
+    scored = []
+    for n in notes_index():
+        hay = (n.get("title", "") + " " + n.get("text", "")).lower()
+        s = sum(1 for w in words if w in hay)
+        if s:
+            scored.append((s, n))
+    return [n for _, n in sorted(scored, key=lambda x: -x[0])[:limit]]
+def ai_tutor(uid, question):
+    if not has_funzone(uid):
+        funzone_upsell(uid); return
+    day = today().isoformat()
+    row = db("SELECT count FROM ai_usage WHERE tg_id=? AND day=?", (uid, day), "one")
+    used = row["count"] if row else 0
+    if used >= AI_DAILY_LIMIT:
+        send(uid, f"You have used today's {AI_DAILY_LIMIT} AI Tutor questions. Rest, revise, and return tomorrow with sharper questions.")
+        return
+    hits = notes_search(question)
+    context = "\n\n".join(f"[{h.get('course','')} {h.get('title','')}] {h.get('text','')[:600]}" for h in hits)
+    if not GEMINI_API_KEY:
+        if hits:
+            send(uid, "From your PSB course material:\n\n" + context[:3000] +
+                      "\n\nAI Tutor full answers open once the tutor is switched on.")
+        else:
+            send(uid, "I could not find that in your PSB material yet. Try naming the course or topic.")
+        return
+    db("INSERT INTO ai_usage (tg_id,day,count) VALUES (?,?,1) ON CONFLICT(tg_id,day) DO UPDATE SET count=count+1",
+       (uid, day))
+    prompt = ("You are the PSB Tutorials AI Tutor for Plant Science and Biotechnology students in Nigeria. "
+              "Answer only from the course material below where possible, explain simply, give one exam tip, "
+              "and cite the course/topic. If the material does not cover it, say so honestly.\n\n"
+              f"Material:\n{context or '(none found)'}\n\nQuestion: {question}")
+    try:
+        r = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
+            headers={"x-goog-api-key": GEMINI_API_KEY, "Content-Type": "application/json"},
+            json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=30).json()
+        text = r["candidates"][0]["content"]["parts"][0]["text"]
+    except Exception:
+        send(uid, "The AI Tutor is resting for a moment. Please try again shortly."); return
+    send(uid, esc(text)[:3800])
+
+# ---- certificate / study plan / offline / templates ----
+def certificate_pdf(name, points):
+    lines = ["PSB TUTORIALS", "Certificate of Achievement", "", name,
+             f"Leaderboard points: {points}", f"Date: {fdate(today())}"]
+    content = "BT /F1 20 Tf 72 720 Td " + " ".join(
+        f"({re.sub(r'[()]', '', l)}) Tj 0 -32 Td " for l in lines) + "ET"
+    objs = ["<< /Type /Catalog /Pages 2 0 R >>",
+            "<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R "
+            "/Resources << /Font << /F1 5 0 R >> >> >>",
+            f"<< /Length {len(content)} >>\nstream\n{content}\nendstream",
+            "<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>"]
+    out, offsets = b"%PDF-1.4\n", []
+    for i, o in enumerate(objs, 1):
+        offsets.append(len(out)); out += f"{i} 0 obj\n{o}\nendobj\n".encode()
+    xref = len(out)
+    out += f"xref\n0 {len(objs)+1}\n0000000000 65535 f \n".encode()
+    out += b"".join(f"{o:010d} 00000 n \n".encode() for o in offsets)
+    out += f"trailer << /Size {len(objs)+1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF".encode()
+    return out
+def do_certificate(uid):
+    if not has_funzone(uid):
+        funzone_upsell(uid); return
+    row = db("SELECT points FROM scores WHERE tg_id=?", (uid,), "one")
+    send_document(uid, "PSB_Certificate.pdf",
+                  certificate_pdf(first_name(uid), row["points"] if row else 0),
+                  "Your PSB certificate. Keep earning it.")
+def do_studyplan(uid):
+    if not has_funzone(uid):
+        funzone_upsell(uid); return
+    act = active_subs(uid)
+    lvl = level_of(act[0]) if act else 1
+    send(uid, f"Your personal study plan, Year {lvl}:\n\n"
+              "    1. Monday to Friday — one audio lesson and its notes daily.\n"
+              "    2. Daily — five quiz questions before you sleep.\n"
+              "    3. Wednesday — one CBT drill, timed.\n"
+              "    4. Saturday — mock exam or flashcard battle with your study partner.\n"
+              "    5. Sunday — rest, then review your weekly checklist.\n\n"
+              "Small daily wins beat last-minute panic.")
+TEMPLATES = {
+ "/templates": "Practical Report Template\n\n    1. Title and date\n    2. Aim\n    3. Apparatus and materials\n    4. Procedure\n    5. Observations and results table\n    6. Calculations\n    7. Discussion\n    8. Conclusion\n    9. Precautions\n\nWrite it clean, label every table, and state units always.",
+ "/checklist": "Weekly Revision Checklist\n\n    1. Five audio lessons heard\n    2. Notes read for each lesson\n    3. Daily quiz attempted five times\n    4. One CBT drill completed\n    5. Weak topics listed and revisited\n    6. Study partner session held",
+ "/topicmap": "Course Topic Map\n\nStart with foundations, then build:\n    1. Introductory topics in your materials channel index\n    2. Core theory topics\n    3. Practical topics linked to each theory\n    4. Past-question style drills in Fun Zone\n\nFollow the pinned semester index in your channel, in order.",
+ "/cv": "Internship and CV Clinic\n\n    1. One page, clean and honest\n    2. Education and relevant PSB skills first\n    3. SIWES experience with duties, not just titles\n    4. Laboratory and field techniques you can defend\n    5. Referees who know your work\n\nFun Zone members: send your draft in the Fun Zone group for guidance.",
+}
+PLANTS = ["Hibiscus rosa-sinensis", "Azadirachta indica (neem)", "Moringa oleifera",
+          "Carica papaya (pawpaw)", "Manihot esculenta (cassava)", "Zea mays (maize)",
+          "Elaeis guineensis (oil palm)", "Theobroma cacao (cocoa)"]
+TIPS = ["Define every term before you explain it. Examiners reward clarity.",
+        "Draw and label diagrams. A labelled diagram can earn marks words alone cannot.",
+        "State units in every calculation, every time.",
+        "Answer the question asked, not the one you revised for.",
+        "Revise weak topics first while your mind is fresh."]
+def daily_funzone_posts():
+    """Daily quiz/plant/tip to level groups; birthday shoutouts; weekly perks/unmute; reminders."""
+    t = today()
+    qs = pick_questions(5)
+    quiz = "Daily Plant Quiz\n\n" + "\n".join(
+        f"    {i}. {esc(q['question'])}" for i, q in enumerate(qs, 1)) + \
+        "\n\nAnswer in the bot with /quiz and earn leaderboard points."
+    plant = PLANTS[t.timetuple().tm_yday % len(PLANTS)]
+    tip = TIPS[t.timetuple().tm_yday % len(TIPS)]
+    for lvl in (1, 2, 3, 4):
+        gid = PACKAGES[lvl]["group_id"]
+        if gid:
+            send(gid, quiz)
+            if t.weekday() == 0:
+                send(gid, f"Plant of the Week: {plant}. Identify its family, economic uses and one "
+                          "adaptation. Best answer earns leaderboard points.")
+            send(gid, f"Exam tip of the day: {tip}")
+    for r in db("SELECT * FROM birthdays WHERE month=? AND day=?", (t.month, t.day), "all"):
+        text = (f"Today we honour {label(r['tg_id'])} on their big day. "
+                "Join us in celebrating them. Happy birthday from the whole PSB family.")
+        for lvl in (1, 2, 3, 4, FUNZONE_LEVEL):
+            gid = PACKAGES[lvl]["group_id"]
+            if gid:
+                if r["photo_file_id"]:
+                    tg("sendPhoto", chat_id=int(gid), photo=r["photo_file_id"], caption=text)
+                else:
+                    send(gid, text)
+    if t.weekday() == 0:  # weekly perks + unmute
+        for lvl in (1, 2, 3, 4, FUNZONE_LEVEL):
+            gid = PACKAGES[lvl]["group_id"]
+            if gid:
+                send(gid, perks_text()); send(gid, UNMUTE_NOTICE)
+    # Fun Zone reminders: Day 2, Day 7, then weekly, non-members only
+    for r in db("SELECT tg_id, joined FROM users WHERE blocked=0", (), "all"):
+        uid = r["tg_id"]
+        if has_funzone(uid) or not active_subs(uid):
+            continue
+        try:
+            age = (t - datetime.fromisoformat(r["joined"]).date()).days
+        except Exception:
+            continue
+        rem = db("SELECT * FROM funzone_reminders WHERE tg_id=?", (uid,), "one")
+        stage = rem["stage"] if rem else 0
+        due = (age >= 2 and stage == 0) or (age >= 7 and stage == 1) or \
+              (stage >= 2 and rem and rem["last_sent"] and
+               (t - datetime.fromisoformat(rem["last_sent"]).date()).days >= 7)
+        if due:
+            funzone_upsell(uid)
+            db("INSERT INTO funzone_reminders (tg_id,joined,last_sent,stage) VALUES (?,?,?,?) "
+               "ON CONFLICT(tg_id) DO UPDATE SET last_sent=?, stage=?",
+               (uid, r["joined"], t.isoformat(), stage + 1, t.isoformat(), stage + 1))
+
+
 # ============================ Telegram webhook ============================
 _seen = deque(maxlen=1000)
 
@@ -1026,6 +1482,8 @@ def on_message(msg):
     if not uid or frm.get("is_bot"):
         return
     record_user(frm)
+    if msg.get("photo") and _awaiting.get(uid) == "birthday_photo":
+        birthday_photo(uid, msg["photo"][-1]["file_id"]); return
     text = (msg.get("text") or "").strip()
     if not text:
         return
@@ -1037,7 +1495,60 @@ def on_message(msg):
     arg_text = pieces[1].strip() if len(pieces) > 1 else ""
 
     if cmd == "/start":
+        for tok in rest:
+            if tok.startswith("ref_") and tok[4:].isdigit() and int(tok[4:]) != uid:
+                db("INSERT OR IGNORE INTO referrals (referee,referrer,created) VALUES (?,?,?)",
+                   (uid, int(tok[4:]), now().isoformat()))
         do_start(uid, frm)
+    elif cmd in ("/funzone",) or text == FUN_BTN:
+        send(uid, perks_text(), {"inline_keyboard": [[{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month",
+              "callback_data": "funzone:pay"}]]})
+    elif cmd == "/perks":
+        send(uid, perks_text())
+    elif cmd == "/refer":
+        do_refer(uid)
+    elif cmd == "/birthday":
+        do_birthday(uid)
+    elif cmd == "/quiz":
+        start_drill(uid, "cbt", 5) if has_funzone(uid) else _free_quiz(uid)
+    elif cmd == "/cbt":
+        start_drill(uid, "cbt", 10, rest[0] if rest else None)
+    elif cmd == "/mock":
+        start_drill(uid, "mock", 20, rest[0] if rest else None)
+    elif cmd == "/viva":
+        start_drill(uid, "viva", 10, rest[0] if rest else None)
+    elif cmd == "/battle":
+        if rest and rest[0].isdigit():
+            battle_create(uid, int(rest[0]))
+        elif rest:
+            battle_join(uid, rest[0])
+        else:
+            send(uid, "Flashcard Battles: choose your room size, then share the code.\n\n"
+                      "    1. /battle 2 — two players\n    2. /battle 3 — three players\n"
+                      "    3. /battle 4 — four players\n    4. /battle 5 — five players\n\n"
+                      "Joining a friend? Type /battle CODE.")
+    elif cmd == "/leaderboard":
+        send(uid, leaderboard_text())
+    elif cmd == "/partner":
+        do_partner(uid)
+    elif cmd == "/tutor":
+        if arg_text:
+            ai_tutor(uid, arg_text)
+        else:
+            _awaiting[uid] = "tutor"
+            send(uid, "Ask the AI Tutor your PSB question. Name the course or topic for the sharpest answer.")
+    elif cmd == "/certificate":
+        do_certificate(uid)
+    elif cmd == "/studyplan":
+        do_studyplan(uid)
+    elif cmd == "/offline":
+        if has_funzone(uid):
+            send(uid, "Your offline monthly pack is prepared from your level materials channel. "
+                      "Download the notes and audio albums there once, then study anywhere and save your data.")
+        else:
+            funzone_upsell(uid)
+    elif cmd in TEMPLATES:
+        send(uid, TEMPLATES[cmd])
     elif cmd == "/pay" or text == PAY_BTN or text.startswith("\U0001F4B3 Pay"):
         # /pay [level] [email]  e.g. /pay, /pay 2, /pay 2 name@gmail.com, /pay name@gmail.com (Year 1)
         level, email = None, None
@@ -1064,10 +1575,20 @@ def on_message(msg):
         send(uid, "Cancelled.", MAIN_KEYBOARD)
     elif uid in ADMIN_IDS and cmd in ADMIN_CMDS:
         admin_command(uid, cmd, rest, arg_text)
+    elif _awaiting.get(uid) == "birthday_date":
+        birthday_date(uid, text)
+    elif _awaiting.get(uid) == "tutor":
+        _awaiting.pop(uid, None); ai_tutor(uid, text)
+    elif uid in _sessions:
+        drill_answer(uid, text)
+    elif battle_answer(uid, text):
+        pass
     elif uid in awaiting_email:
         email = text.strip().lower()
         if valid_email(email):
-            do_pay(uid, email, level=awaiting_email.get(uid, 1))
+            lvl, plan = awaiting_email.get(uid, (1, "monthly")) if isinstance(
+                awaiting_email.get(uid), tuple) else (awaiting_email.get(uid, 1), "monthly")
+            do_pay(uid, email, level=lvl, plan=plan)
         else:
             send(uid, "That does not look like an email. Please type it again, e.g. name@gmail.com (or /cancel).")
     else:
@@ -1081,8 +1602,28 @@ def on_callback(cq):
     record_user(frm)
     if data == "pay":
         do_pay(uid)
-    elif data.startswith("level:") or data.startswith("pay:"):
-        do_pay(uid, level=parse_level_token(data.split(":", 1)[1], 1))
+    elif data.startswith("level:"):
+        lvl = parse_level_token(data.split(":", 1)[1], 1)
+        send(uid, f"Year {lvl}, excellent choice. How would you like to begin?\n\n"
+                  f"    1. Monthly — {naira(PACKAGES[lvl]['price'])} for 30 days.\n"
+                  f"    2. Semester bundle — {naira(PRICE_SEMESTER)} for {DAYS_SEMESTER} days, "
+                  "five months covered and money saved.",
+             {"inline_keyboard": [[{"text": f"Monthly {naira(PACKAGES[lvl]['price'])}",
+                                     "callback_data": f"pay:{lvl}:monthly"}],
+                                  [{"text": f"Semester {naira(PRICE_SEMESTER)}",
+                                    "callback_data": f"pay:{lvl}:semester"}],
+                                  [{"text": f"Add Fun Zone {naira(PRICE_FUNZONE)}/month",
+                                    "callback_data": "funzone:pay"}]]})
+    elif data.startswith("pay:"):
+        parts = data.split(":")
+        do_pay(uid, level=parse_level_token(parts[1], 1),
+               plan=parts[2] if len(parts) > 2 else "monthly")
+    elif data == "funzone:pay":
+        do_pay(uid, level=FUNZONE_LEVEL)
+    elif data == "funzone:perks":
+        send(uid, perks_text())
+    elif data == "funzone:later":
+        send(uid, "No pressure. Fun Zone will be here when you are ready, and your free perks are already yours.")
     elif data == "check":
         do_check(uid)
     elif data == "email" or data.startswith("email:"):
@@ -1106,7 +1647,7 @@ def on_chat_member(cm):
     chats = {}
     for lvl, pkg in PACKAGES.items():
         if pkg["group_id"]:
-            chats[str(pkg["group_id"])] = (lvl, f"the Year {lvl} group")
+            chats[str(pkg["group_id"])] = (lvl, f"the {pkg['name']} group")
         if pkg["channel_id"]:
             chats[str(pkg["channel_id"])] = (lvl, f"the Year {lvl} channel")
     if chat_id not in chats or not chat_id.strip("-"):
@@ -1125,10 +1666,10 @@ def on_chat_member(cm):
     who = f"{esc(user.get('first_name') or 'Someone')} (<code>{uid}</code>)"
     if GATEKEEPER:
         remove_from(chat_id, uid)
-        alert_admins(f"\U0001F6AB Removed {who}: joined {chat_name} without an active Year {level} subscription.")
-        send(uid, f"You need an active Year {level} subscription to join. Open me and tap <b>Pay</b> to subscribe.")
+        alert_admins(f"\U0001F6AB Removed {who}: joined {chat_name} without an active {package(level)['name']} subscription.")
+        send(uid, f"You need an active {package(level)['name']} subscription to join. Open me and tap <b>Pay</b> to subscribe.")
     else:
-        alert_admins(f"\U0001F440 {who} joined {chat_name} without an active Year {level} subscription.\n"
+        alert_admins(f"\U0001F440 {who} joined {chat_name} without an active {package(level)['name']} subscription.\n"
                      f"Remove with /revoke {uid} {level}, or set GATEKEEPER=on to auto-remove.")
 
 
@@ -1213,6 +1754,10 @@ def daily_job():
             send(uid, text + f"\nRenew now - the {package(lvl)['days']} days add on top of what you have left.",
                  renew_markup(lvl))
             db("UPDATE subs SET last_reminded=? WHERE tg_id=? AND level=?", (t.isoformat(), uid, lvl))
+    try:
+        daily_funzone_posts()
+    except Exception:
+        err_alert("funzone daily")
     summary = f"\u2600\ufe0f <b>Daily summary - {fdate(t)}</b>\n\n" + stats_text()
     if removed_today:
         summary += "\n\n\U0001F6AA Removed today: " + ", ".join(f"<code>{x}</code>" for x in removed_today)
@@ -1279,7 +1824,16 @@ def setup():
         {"command": "links", "description": "Get your join links again"},
         {"command": "receipts", "description": "See your payments"},
         {"command": "help", "description": "How it works"},
-        {"command": "contact", "description": "Message the teacher"}])
+        {"command": "contact", "description": "Message the teacher"},
+        {"command": "funzone", "description": "Fun Zone perks and pass"},
+        {"command": "quiz", "description": "Daily plant quiz"},
+        {"command": "cbt", "description": "CBT test driller"},
+        {"command": "battle", "description": "Flashcard battle 2-5 players"},
+        {"command": "tutor", "description": "AI Tutor"},
+        {"command": "leaderboard", "description": "Top scorers"},
+        {"command": "partner", "description": "Study partner pairing"},
+        {"command": "refer", "description": "Refer a friend, earn 7 days"},
+        {"command": "birthday", "description": "Birthday shoutout setup"}])
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[
             {"command": "admin", "description": "Admin panel"},

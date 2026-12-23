@@ -45,6 +45,19 @@ class StudentAccountUiTests(unittest.TestCase):
         self.assertIn("Password updated well. Sign in with your new password.", html)
         self.assertIn("If an eligible account exists, reset instructions will be sent to that email.", html)
 
+    def test_class_buttons_and_guardian_copy_match_current_rules(self):
+        root = Path(__file__).resolve().parents[1] / "frontend"
+        index = (root / "index.html").read_text(encoding="utf-8")
+        for cls in ("JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"):
+            self.assertIn(f"setClass('{cls}',this)\">{cls}</button>", index)
+        account = (root / "account.html").read_text(encoding="utf-8")
+        self.assertIn("no parent/guardian approval step: JSS1", account)
+        guardian = (root / "guardian.html").read_text(encoding="utf-8")
+        self.assertIn("no parent/guardian approval step", guardian)
+        self.assertIn("switched off (dormant)", guardian)
+        self.assertNotIn("aged 13", guardian)
+        self.assertNotIn("under 13 in this pilot", guardian)
+
     def test_dashboard_links_to_account_page(self):
         page = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
         html = page.read_text(encoding="utf-8")

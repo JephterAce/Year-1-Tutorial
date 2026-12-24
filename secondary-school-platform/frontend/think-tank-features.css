@@ -144,3 +144,40 @@ html[data-theme="dark"]{--ink:#eef7e0;--muted:#b9d69a;--line:#3a5a1e;--paper:#14
 a{color:#4e8a12}
 .tt-bot-mine{background:#73c219;color:#1e3305}
 .tt-bot-bubble{background:rgba(234,246,216,.92);color:#2f4a12}
+
+/* White background + subtle light-green brand 2026-12-24 (Emmanuel):
+   white everywhere, brand green only as small accents. Overrides dark
+   theme greens so admin/student pages never sit on dark green. */
+html[data-theme="light"],html[data-theme="dark"]{--ink:#24331c;--muted:#64755c;--line:#e2eed6;--paper:#ffffff;--white:#ffffff;--mint:#f2f8ea;color-scheme:light}
+html body{background:#ffffff!important;color:#24331c!important}
+.card,.panel,.stat,.subject,.notice,section.card,.wrap .card{background:#ffffff!important;color:#24331c!important;border:1px solid #e2eed6!important;box-shadow:0 1px 3px rgba(80,120,40,.06)!important}
+.top,.topbar,.sidebar,header.top{background:#ffffff!important;color:#24331c!important;border-bottom:1px solid #e2eed6}
+.sidebar{border-right:1px solid #e2eed6}
+.sidebar a,.sidebar .nav{color:#33452a!important}
+.sidebar .nav.active,.sidebar .nav:hover{background:#f2f8ea!important;color:#2f4a12!important}
+input,select,textarea{background:#ffffff!important;color:#24331c!important;border-color:#d7e8c6!important}
+a{color:#4e8a12}
+.muted{color:#64755c!important}
+.tt-searchbank{background:#ffffff!important;border-bottom:1px solid #e2eed6!important;box-shadow:none!important;padding:8px 4vw}
+.tt-searchbank input{background:#ffffff!important;border:1.5px solid #cfe6b4!important;min-height:40px}
+.tt-searchbank .tt-go{min-height:40px;background:#73c219!important;color:#ffffff!important;box-shadow:none!important}
+.primary,.tt-btn.tt-primary{background:#73c219!important;color:#ffffff!important;box-shadow:none!important}
+.tt-bot-bubble{background:rgba(255,255,255,.95)!important;color:#2f4a12!important;border:1px solid #e2eed6}
+.tt-scaling-bar{background:#ffffff!important;color:#24331c!important;border:1px solid #e2eed6;box-shadow:0 4px 16px rgba(80,120,40,.10)}
+.tt-scaling-bar a,.tt-scaling-bar button{background:#f2f8ea!important;color:#2f4a12!important}
+/* Top options: small, neat pills, wrap - never big/overlapping/clipped */
+.top,.topbar{flex-wrap:wrap!important;gap:8px!important;align-items:center}
+.top .actions,.top>div:last-child{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+.btn,.btn.alt,a.btn{font-size:12.5px!important;padding:6px 10px!important;min-height:32px!important;line-height:1.2;display:inline-flex;align-items:center;border-radius:999px!important;white-space:nowrap}
+.btn.alt{background:#f2f8ea!important;color:#2f4a12!important;border:1px solid #e2eed6}
+.tt-tools{display:inline-flex;flex-wrap:wrap;gap:5px;align-items:center;max-width:100%}
+.tt-tools.tt-fixed{top:64px;right:8px;padding:3px;background:#ffffff;border:1px solid #e2eed6;box-shadow:0 4px 14px rgba(80,120,40,.10)}
+.tt-tool{width:auto!important;min-width:32px;height:30px!important;min-height:30px!important;padding:0 9px!important;border-radius:999px!important;font-size:12px!important;font-weight:700;white-space:nowrap;background:#ffffff!important;color:#33452a!important;border:1px solid #e2eed6!important}
+.tt-tool:hover{border-color:#73c219!important;background:#f2f8ea!important}
+@media(max-width:860px){
+ .top,.topbar{flex-direction:column;align-items:flex-start!important}
+ .top .actions,.top>div:last-child{justify-content:flex-start}
+ .tt-tools.tt-fixed{top:60px;right:6px}
+ .tt-tool{height:28px!important;min-height:28px!important;padding:0 8px!important;font-size:11.5px!important}
+ .btn,.btn.alt,a.btn{font-size:12px!important;padding:5px 9px!important;min-height:30px!important}
+}

@@ -29,13 +29,15 @@ def _counts(conn, owner_id):
         """SELECT
           (SELECT count(*) FROM students) AS students_total,
           (SELECT count(*) FROM students WHERE id <> %s) AS students_non_owner,
+          (SELECT count(*) FROM students
+             WHERE id <> %s AND is_synthetic_qa = false) AS students_visible_non_owner,
           (SELECT count(*) FROM students WHERE id = %s) AS owner_student,
           (SELECT count(*) FROM payment_transactions) AS payments,
           (SELECT count(*) FROM admin_users
              WHERE lower(email) = %s AND role = 'owner' AND is_active) AS owner_admin,
           (SELECT count(*) FROM bundle_entitlements WHERE student_id = %s) AS owner_bundle_entitlements,
           (SELECT count(*) FROM entitlements WHERE student_id = %s) AS owner_topic_entitlements""",
-        (owner_id, owner_id, _OWNER_EMAIL, owner_id, owner_id),
+        (owner_id, owner_id, owner_id, _OWNER_EMAIL, owner_id, owner_id),
     ).fetchone()
     return {k: int(v) for k, v in row.items()}
 
@@ -156,16 +158,57 @@ def purge():
                         sql.SQL("DELETE FROM {}").format(sql.Identifier(table))
                     )
                     deleted[table] = deleted.get(table, 0) + max(cur.rowcount, 0)
-            # 4. Non-owner students themselves.
-            cur = conn.execute("DELETE FROM students WHERE id <> %s", (owner_id,))
-            deleted["students"] = max(cur.rowcount, 0)
+            # 4. Non-owner students themselves. Immutable audit rows may
+            #    reference them and block hard deletion for the app role;
+            #    then blank every personal detail, close the accounts and
+            #    flag them synthetic so every student list/count is empty.
+            anonymised = 0
+            try:
+                with conn.transaction():
+                    cur = conn.execute(
+                        "DELETE FROM students WHERE id <> %s", (owner_id,))
+                    deleted["students"] = max(cur.rowcount, 0)
+            except Exception:
+                deleted["students"] = 0
+                columns = {r["column_name"] for r in conn.execute(
+                    """SELECT column_name FROM information_schema.columns
+                       WHERE table_schema = 'public' AND table_name = 'students'"""
+                ).fetchall()}
+                assignments = [
+                    "display_name = 'Removed test student'",
+                    "email = 'removed-' || id::text || '@invalid.local'",
+                    "account_status = 'closed'",
+                    "is_synthetic_qa = true",
+                    "synthetic_qa_expires_at = now()",
+                ]
+                for column in (
+                    "username", "first_name", "last_name", "phone",
+                    "parent_email", "guardian_email", "school", "school_name",
+                    "gender", "date_of_birth", "state", "weak_subjects",
+                    "target_exam", "target_exam_year", "referral_source",
+                    "telegram_user_id", "password_hash", "email_verified_at",
+                    "profile_photo_key", "profile_photo_url", "avatar_url",
+                    "help_bot_avatar_gender", "help_bot_avatar_index",
+                    "guardian_name", "guardian_phone",
+                ):
+                    if column in columns:
+                        assignments.append(f"{column} = NULL")
+                cur = conn.execute(
+                    "UPDATE students SET " + ", ".join(assignments)
+                    + " WHERE id <> %s",
+                    (owner_id,),
+                )
+                anonymised = max(cur.rowcount, 0)
 
             after = _counts(conn, owner_id)
-            if (after["students_non_owner"] != 0 or after["payments"] != 0
-                    or after["owner_student"] != 1 or after["owner_admin"] < 1):
+            if (after["students_visible_non_owner"] != 0 or after["payments"] != 0
+                    or after["owner_student"] != 1 or after["owner_admin"] < 1
+                    or after["owner_bundle_entitlements"] < 1
+                    or after["owner_topic_entitlements"] < 1):
                 raise RuntimeError(f"post-purge verification failed: {after}")
         return jsonify({"dry_run": False, "before": before,
-                        "deleted": deleted, "after": after}), 200
+                        "deleted": deleted, "anonymised_students": anonymised,
+                        "after": after}), 200
     except Exception as exc:  # transaction rolls back on connection exit
         diag = getattr(exc, "diag", None)
         return jsonify({"error": "purge_failed", "detail": type(exc).__name__,

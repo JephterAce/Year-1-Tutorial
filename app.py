@@ -10,7 +10,7 @@ from collections import deque
 from datetime import datetime, timedelta, timezone
 
 import requests
-from flask import Flask, request, abort, jsonify
+from flask import Flask, request, abort, jsonify, Response
 
 try:
     from zoneinfo import ZoneInfo
@@ -83,6 +83,7 @@ DAYS_SEMESTER = _env_int("DAYS_SEMESTER", 120)
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").strip()
 AI_DAILY_LIMIT = _env_int("AI_DAILY_LIMIT", 20)
+EXPORT_TOKEN = os.environ.get("EXPORT_TOKEN", "").strip()  # Juno Drive/Gmail export; unset = endpoint 404
 PACKAGES[FUNZONE_LEVEL] = {"level": 5, "name": "Fun Zone",
     "group_id": os.environ.get("GROUP_ID_FUNZONE", "").strip(), "channel_id": "",
     "price": PRICE_FUNZONE, "days": DAYS_FUNZONE, "amount_kobo": PRICE_FUNZONE * 100}
@@ -143,6 +144,7 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS ai_usage (tg_id INTEGER, day TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, day))",
     "CREATE TABLE IF NOT EXISTS suggestions (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, level INTEGER, category TEXT, text TEXT, norm TEXT, created TEXT, status TEXT DEFAULT 'new')",
     "CREATE TABLE IF NOT EXISTS funzone_reminders (tg_id INTEGER PRIMARY KEY, joined TEXT, last_sent TEXT, stage INTEGER DEFAULT 0)",
+    "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
 ):
     db(_ddl)
 
@@ -178,7 +180,8 @@ def _migrate_db():
             ("payments", "level", "ALTER TABLE payments ADD COLUMN level INTEGER DEFAULT 1"),
             ("refs", "amount_kobo", "ALTER TABLE refs ADD COLUMN amount_kobo INTEGER"),
             ("refs", "days", "ALTER TABLE refs ADD COLUMN days INTEGER"),
-            ("refs", "plan", "ALTER TABLE refs ADD COLUMN plan TEXT DEFAULT 'monthly'")):
+            ("refs", "plan", "ALTER TABLE refs ADD COLUMN plan TEXT DEFAULT 'monthly'"),
+            ("users", "last_active", "ALTER TABLE users ADD COLUMN last_active TEXT")):
         if col not in _columns(table):
             try:
                 db(ddl)
@@ -275,9 +278,9 @@ def err_alert(where):
 
 
 def record_user(frm):
-    db("INSERT INTO users (tg_id, first_name, username, joined, blocked) VALUES (?,?,?,?,0) "
-       "ON CONFLICT(tg_id) DO UPDATE SET first_name=excluded.first_name, username=excluded.username, blocked=0",
-       (frm["id"], frm.get("first_name", ""), (frm.get("username") or "").lower(), now().isoformat()))
+    db("INSERT INTO users (tg_id, first_name, username, joined, blocked, last_active) VALUES (?,?,?,?,0,?) "
+       "ON CONFLICT(tg_id) DO UPDATE SET first_name=excluded.first_name, username=excluded.username, blocked=0, last_active=excluded.last_active",
+       (frm["id"], frm.get("first_name", ""), (frm.get("username") or "").lower(), now().isoformat(), now().isoformat()))
 
 
 def first_name(uid):
@@ -348,8 +351,11 @@ def send_access(uid, headline, level=1):
     links, errs = invite_links(level)
     if links:
         markup = {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]}
-        return send(uid, headline + "\n\nTap below and come inside. Each link works <b>once</b> and expires in 24 hours. "
+        ok = send(uid, headline + "\n\nTap below and come inside. Each link works <b>once</b> and expires in 24 hours. "
                                     "Lost it? No wahala, tap <b>My links</b>.", markup)
+        try: prompt_profile(uid)
+        except Exception: pass
+        return ok
     alert_admins(f"\u26a0\ufe0f Could not create {package(level)['name']} join links for {label(uid)} (<code>{uid}</code>): "
                  f"{esc('; '.join(errs) or 'no chat configured')}. Check the bot is an admin in the group and "
                  "channel with the 'Invite users' permission.")
@@ -504,7 +510,8 @@ HELP_BTN = "Help"
 CONTACT_BTN = "Contact me"
 FUN_BTN = "Fun Zone"
 SUGGEST_BTN = "Suggest a topic"
-MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}], [{"text": SUGGEST_BTN}]],
+PROFILE_BTN = "My profile"
+MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}], [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
 awaiting_email = {}  # uid -> (level, plan)
 
@@ -550,6 +557,9 @@ def do_start(uid, frm):
               f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester of {DAYS_SEMESTER} days.\n\n"
               + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, MAIN_KEYBOARD)
     choose_level(uid)
+    if act:
+        try: prompt_profile(uid)
+        except Exception: pass
 
 
 def ask_email(uid, level=1, plan="monthly"):
@@ -676,13 +686,14 @@ def do_help(uid):
               "<b>My link expired.</b> No wahala. Tap My links for fresh ones.\n\n"
               "<b>Can I renew early?</b> Yes, and you lose nothing. Days are added on top of that level's remaining days.\n\n"
               "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
+              "<b>Your profile:</b> tap <b>My profile</b> or /profile so we know your name, level, school and weak courses and can guide you personally. It never blocks your access.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
 
 # ============================== Admin tools ==============================
 ADMIN_CMDS = {"/admin", "/stats", "/members", "/expiring", "/find", "/grant", "/extend", "/revoke",
-              "/broadcast", "/announce", "/export", "/backup", "/suggestions"}
+              "/broadcast", "/announce", "/export", "/backup", "/suggestions", "/students", "/exportstudents"}
 
 
 def parse_level_token(tok, default=1):
@@ -841,13 +852,16 @@ def do_admin_menu(uid):
               "/find ID, @username or email\n/grant ID 30 [level] - give/extend access (default Year 1)\n"
               "/revoke ID [level|all] - remove someone now (default Year 1)\n"
               "/broadcast message - message active members\n/announce message - message everyone who started the bot\n"
-              "/export - spreadsheet of members\n/backup - download the database\n/suggestions [week|month|all|done|csv] - ranked student suggestions",
+              "/export - spreadsheet of members\n/backup - download the database\n/suggestions [week|month|all|done|csv] - ranked student suggestions\n"
+              "/students - compressed student database summary\n/exportstudents - full student database CSV",
          {"inline_keyboard": [[{"text": "\U0001F4CA Stats", "callback_data": "a:stats"},
                                {"text": "\U0001F465 Members", "callback_data": "a:members"}],
                               [{"text": "\u23f3 Expiring", "callback_data": "a:expiring"},
                                {"text": "\U0001F4E4 Export CSV", "callback_data": "a:export"}],
                               [{"text": "\U0001F4BE Backup", "callback_data": "a:backup"},
-                               {"text": "Suggestions", "callback_data": "a:suggestions"}]]})
+                               {"text": "Suggestions", "callback_data": "a:suggestions"}],
+                              [{"text": "Students", "callback_data": "a:students"},
+                               {"text": "Export students", "callback_data": "a:exportstudents"}]]})
 
 
 def admin_command(uid, cmd, rest, arg_text):
@@ -902,6 +916,11 @@ def admin_command(uid, cmd, rest, arg_text):
         threading.Thread(target=bulk_send, args=(ids, arg_text, uid), daemon=True).start()
     elif cmd == "/suggestions":
         do_suggestions(uid, rest[0].lower() if rest else "week")
+    elif cmd == "/students":
+        send_long(uid, students_report())
+    elif cmd == "/exportstudents":
+        send_document(uid, f"students_{today().isoformat()}.csv", students_csv(),
+                      "Full student database (profile, subs, payments, scores, suggestions)")
     elif cmd == "/export":
         send_document(uid, f"members_{today().isoformat()}.csv", export_csv(), "Members spreadsheet (opens in Excel/Sheets)")
     elif cmd == "/backup":
@@ -1062,6 +1081,278 @@ def spam_check(msg):
                       f"Strike {strikes}/{STRIKES_PER_MUTE}. {STRIKES_PER_MUTE} strikes means a mute, so let us keep this place clean for everybody.")
     return True
 
+
+
+# ============================ Student profile ============================
+# Telegram only gives first name/username/id. Everything else is asked,
+# gently, after access is granted (never blocking payment/access), and
+# editable anytime via /profile. Gender also feeds future avatar/help
+# personalisation. Privacy: used only to guide the student; admin-only.
+_profile_state = {}  # uid -> {"step": int, "data": dict}
+PROFILE_STEPS = ["full_name", "gender", "dob", "school", "department",
+                 "study_level", "state", "phone", "weak_courses", "target",
+                 "referral_source"]
+PROFILE_TARGETS = {"exams": "Semester exams", "siwes": "SIWES / IT",
+                   "project": "Final-year project", "general": "General mastery"}
+PROFILE_REFERRALS = {"friend": "Friend / course mate", "group": "WhatsApp/Telegram group",
+                     "social": "Social media", "teacher": "Teacher / lecturer", "other": "Other"}
+
+def get_student(uid):
+    return db("SELECT * FROM students WHERE tg_id=?", (uid,), "one")
+
+def profile_missing(uid):
+    r = get_student(uid)
+    return not r or not r["profile_complete"]
+
+def student_age(r):
+    if not r:
+        return None
+    if r["dob"]:
+        try:
+            d = datetime.strptime(r["dob"], "%Y-%m-%d").date(); t = today()
+            return t.year - d.year - ((t.month, t.day) < (d.month, d.day))
+        except Exception:
+            pass
+    return r["age"]
+
+def prompt_profile(uid):
+    """Gentle, non-blocking prompt (after access / on /start if active)."""
+    if not profile_missing(uid) or uid in ADMIN_IDS:
+        return False
+    send(uid, "One small thing, my friend, so we can guide you like family and not like strangers.\n\n"
+              "Tap <b>Complete my profile</b>: your full name, level, school and the courses wey dey worry you. "
+              "Two minutes, and your lessons, reminders and study plan fit you personally. "
+              "Your details stay private with the admin; they never block your access.",
+         {"inline_keyboard": [[{"text": "Complete my profile", "callback_data": "prof:start"}],
+                              [{"text": "Later", "callback_data": "prof:later"}]]})
+    return True
+
+def _prof_buttons(options):
+    return {"inline_keyboard": [[{"text": t, "callback_data": c}] for t, c in options]}
+
+def _ask_profile_step(uid):
+    st = _profile_state[uid]; step = PROFILE_STEPS[st["step"]]
+    n = f"({st['step']+1}/{len(PROFILE_STEPS)}) "
+    skip = [("Skip", "prof:skip")]
+    if step == "full_name":
+        send(uid, n + "What is your <b>full name</b>? Type am as e dey for your school ID, e.g. Adaeze Chiamaka Okafor.")
+    elif step == "gender":
+        send(uid, n + "Are you <b>male or female</b>? This helps us personalise your help and avatar later.",
+             _prof_buttons([("Male", "prof:gender:male"), ("Female", "prof:gender:female"),
+                            ("Prefer not to say", "prof:gender:prefer_not_say")]))
+    elif step == "dob":
+        send(uid, n + "Your <b>date of birth</b> (YYYY-MM-DD, e.g. 2004-05-17) or just your <b>age</b> (e.g. 21).",
+             _prof_buttons(skip))
+    elif step == "school":
+        send(uid, n + "Which <b>school / university</b> you dey? E.g. Rivers State University.", _prof_buttons(skip))
+    elif step == "department":
+        send(uid, n + "Your <b>department</b>? E.g. Plant Science and Biotechnology.", _prof_buttons(skip))
+    elif step == "study_level":
+        send(uid, n + "Your current <b>level / year</b>?",
+             _prof_buttons([(f"Year {i}", f"prof:level:{i}") for i in (1, 2, 3, 4)]))
+    elif step == "state":
+        send(uid, n + "Which <b>state</b> you dey based? E.g. Rivers.", _prof_buttons(skip))
+    elif step == "phone":
+        send(uid, n + "Your <b>phone / WhatsApp number</b> (optional, for urgent class updates only).",
+             _prof_buttons(skip))
+    elif step == "weak_courses":
+        send(uid, n + "Which <b>courses dey worry you most</b>? List them, e.g. BIO101, CHM201, genetics. "
+                      "Na these ones we go attack first together.", _prof_buttons(skip))
+    elif step == "target":
+        send(uid, n + "Wetin be your <b>main target</b> this semester?",
+             _prof_buttons([(v, f"prof:target:{k}") for k, v in PROFILE_TARGETS.items()]))
+    elif step == "referral_source":
+        send(uid, n + "Last one: how you take <b>hear about us</b>?",
+             _prof_buttons([(v, f"prof:ref:{k}") for k, v in PROFILE_REFERRALS.items()]))
+
+def _advance_profile(uid):
+    st = _profile_state[uid]; st["step"] += 1
+    if st["step"] >= len(PROFILE_STEPS):
+        _save_profile(uid)
+    else:
+        _ask_profile_step(uid)
+
+def _save_profile(uid):
+    d = _profile_state.pop(uid, {}).get("data", {})
+    cols = ["full_name", "gender", "dob", "age", "school", "department", "study_level",
+            "state", "phone", "weak_courses", "target", "referral_source"]
+    vals = [d.get(c) for c in cols]
+    db(f"INSERT INTO students (tg_id,{','.join(cols)},profile_complete,created,updated) "
+       f"VALUES ({','.join('?'*(len(cols)+1))},1,?,?) ON CONFLICT(tg_id) DO UPDATE SET "
+       + ",".join(f"{c}=COALESCE(excluded.{c},{c})" for c in cols)
+       + ",profile_complete=1,updated=excluded.updated",
+       (uid, *vals, now().isoformat(), now().isoformat()))
+    if d.get("dob"):
+        try:
+            dt = datetime.strptime(d["dob"], "%Y-%m-%d")
+            db("INSERT INTO birthdays (tg_id,month,day) VALUES (?,?,?) "
+               "ON CONFLICT(tg_id) DO UPDATE SET month=excluded.month,day=excluded.day",
+               (uid, dt.month, dt.day))
+        except Exception:
+            pass
+    send(uid, "Profile complete, champion. Now we know you, and we fit guide you properly: "
+              "right level, right courses, right reminders.\n\n"
+              "Anytime you wan update am, tap <b>My profile</b> or type /profile. "
+              "Your details stay private with the admin.", MAIN_KEYBOARD)
+
+def start_profile(uid):
+    _profile_state[uid] = {"step": 0, "data": {}}
+    send(uid, "Beautiful. Two minutes, step by step, and you fit skip any optional one. "
+              "Type /cancel anytime to stop; your access no go shake.")
+    _ask_profile_step(uid)
+
+def do_profile(uid):
+    r = get_student(uid)
+    if not r or not r["profile_complete"]:
+        start_profile(uid); return
+    age = student_age(r)
+    lines = [f"<b>Full name:</b> {esc(r['full_name'] or '-')}",
+             f"<b>Gender:</b> {esc((r['gender'] or '-').replace('_',' '))}",
+             f"<b>Age:</b> {age if age else '-'}",
+             f"<b>Email:</b> {esc(get_email(uid) or '-')}",
+             f"<b>School:</b> {esc(r['school'] or '-')}",
+             f"<b>Department:</b> {esc(r['department'] or '-')}",
+             f"<b>Level:</b> {('Year '+str(r['study_level'])) if r['study_level'] else '-'}",
+             f"<b>State:</b> {esc(r['state'] or '-')}",
+             f"<b>Phone/WhatsApp:</b> {esc(r['phone'] or '-')}",
+             f"<b>Weak courses:</b> {esc(r['weak_courses'] or '-')}",
+             f"<b>Target:</b> {esc(PROFILE_TARGETS.get(r['target'], r['target'] or '-'))}"]
+    send(uid, "<b>Your profile</b>\n\n" + "\n".join(lines),
+         {"inline_keyboard": [[{"text": "Update my profile", "callback_data": "prof:start"}]]})
+
+def handle_profile_text(uid, text):
+    if uid not in _profile_state:
+        return False
+    st = _profile_state[uid]; step = PROFILE_STEPS[st["step"]]
+    text = " ".join((text or "").split())
+    if contains_link(text):
+        send(uid, "No links needed here, my friend. Just type the answer clean."); return True
+    if step == "full_name":
+        if not (2 <= len(text) <= 80) or len(text.split()) < 2:
+            send(uid, "Abeg type your full name complete, first name plus surname, e.g. Adaeze Okafor."); return True
+        st["data"]["full_name"] = text.title()
+    elif step == "dob":
+        m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", text)
+        if m and 1950 <= int(m.group(1)) <= today().year - 9:
+            try:
+                datetime.strptime(text, "%Y-%m-%d"); st["data"]["dob"] = text
+            except ValueError:
+                send(uid, "That date no balance. Use YYYY-MM-DD, e.g. 2004-05-17, or just your age."); return True
+        elif text.isdigit() and 10 <= int(text) <= 80:
+            st["data"]["age"] = int(text)
+        else:
+            send(uid, "Type your date of birth as YYYY-MM-DD (2004-05-17) or just your age (21), or tap Skip."); return True
+    elif step == "phone":
+        digits = re.sub(r"[^\d+]", "", text)
+        if not re.fullmatch(r"\+?\d{10,15}", digits):
+            send(uid, "That number no complete. Type am like 08031234567, or tap Skip."); return True
+        st["data"]["phone"] = digits
+    elif step in ("school", "department", "state", "weak_courses"):
+        if not (2 <= len(text) <= 200):
+            send(uid, "Small more detail abeg, or tap Skip."); return True
+        st["data"][step] = text
+    else:  # button steps: nudge
+        send(uid, "Tap one of the buttons above, my friend."); return True
+    _advance_profile(uid)
+    return True
+
+def handle_profile_callback(uid, data):
+    if data == "prof:start":
+        start_profile(uid); return True
+    if data == "prof:later":
+        send(uid, "No wahala. Anytime you ready, tap <b>My profile</b> or type /profile.", MAIN_KEYBOARD); return True
+    if uid not in _profile_state:
+        return False
+    st = _profile_state[uid]; step = PROFILE_STEPS[st["step"]]
+    if data == "prof:skip":
+        _advance_profile(uid); return True
+    if step == "gender" and data.startswith("prof:gender:"):
+        st["data"]["gender"] = data.split(":", 2)[2]
+    elif step == "study_level" and data.startswith("prof:level:"):
+        st["data"]["study_level"] = int(data.rsplit(":", 1)[1])
+    elif step == "target" and data.startswith("prof:target:"):
+        st["data"]["target"] = data.rsplit(":", 1)[1]
+    elif step == "referral_source" and data.startswith("prof:ref:"):
+        st["data"]["referral_source"] = data.rsplit(":", 1)[1]
+    else:
+        return False
+    _advance_profile(uid)
+    return True
+
+# ---- Admin: compressed student summary + full database CSV export ----
+def students_report():
+    from collections import Counter
+    users = db("SELECT tg_id, joined, last_active FROM users", (), "all")
+    profs = db("SELECT * FROM students", (), "all")
+    subs = db("SELECT tg_id, level, expiry, removed FROM subs", (), "all")
+    pay = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s, COUNT(DISTINCT tg_id) u FROM payments", (), "one")
+    active = {r["tg_id"] for r in subs if not r["removed"] and parse_date(r["expiry"]) >= today()}
+    fun = {r["tg_id"] for r in subs if level_of(r) == FUNZONE_LEVEL and not r["removed"]
+           and parse_date(r["expiry"]) >= today()}
+    complete = [r for r in profs if r["profile_complete"]]
+    def cnt(key, rows=complete):
+        c = Counter((r[key] or "unknown") for r in rows)
+        return " · ".join(f"{k}: {v}" for k, v in c.most_common(8)) or "none yet"
+    bands = Counter()
+    for r in complete:
+        a = student_age(r)
+        bands["unknown" if not a else "<18" if a < 18 else "18-21" if a <= 21
+              else "22-25" if a <= 25 else "26+"] += 1
+    weak = Counter()
+    for r in complete:
+        for w in re.findall(r"[A-Za-z]{2,5}\s?-?\d{3}|[A-Za-z]{4,}", r["weak_courses"] or ""):
+            weak[w.upper().replace(" ", "").replace("-", "")] += 1
+    recent = sum(1 for r in users if r["last_active"]
+                 and r["last_active"] >= (now() - timedelta(days=7)).isoformat())
+    lines = ["<b>Students — compressed summary</b>", "",
+             f"Known users: <b>{len(users)}</b> · active subscribers: <b>{len(active)}</b> · Fun Zone: <b>{len(fun)}</b>",
+             f"Profiles complete: <b>{len(complete)}/{len(users)}</b> · active last 7 days: <b>{recent}</b>",
+             f"Payments: <b>{pay['c']}</b> from <b>{pay['u']}</b> students · total <b>{naira(pay['s'])}</b>", "",
+             f"<b>Gender:</b> {cnt('gender')}",
+             f"<b>Level:</b> " + (" · ".join(f"Y{k}: {v}" for k, v in sorted(
+                 Counter(r['study_level'] for r in complete if r['study_level']).items())) or "none yet"),
+             f"<b>Age bands:</b> " + " · ".join(f"{k}: {bands.get(k,0)}" for k in ("<18","18-21","22-25","26+","unknown")),
+             f"<b>School (top):</b> {cnt('school')}",
+             f"<b>State (top):</b> {cnt('state')}",
+             f"<b>Target:</b> {cnt('target')}",
+             f"<b>Heard via:</b> {cnt('referral_source')}",
+             "<b>Weak courses (top):</b> " + (" · ".join(f"{k}: {v}" for k, v in weak.most_common(10)) or "none yet"),
+             "", "/exportstudents = full CSV · /suggestions = ranked requests"]
+    return "\n".join(lines)
+
+def students_csv():
+    out = io.StringIO(); w = csv.writer(out)
+    w.writerow(["telegram_id","telegram_name","username","full_name","gender","dob","age",
+                "email","school","department","study_level","state","phone","weak_courses",
+                "target","referral_source","profile_complete","joined","last_active",
+                "subscriptions","active_levels","payments_count","payments_total_naira",
+                "points","quizzes","battles_won","ai_tutor_uses","suggestions_count",
+                "referrals_made","birthday","study_partner_level"])
+    users = db("SELECT * FROM users ORDER BY joined", (), "all")
+    for u in users:
+        uid = u["tg_id"]; r = get_student(uid)
+        subs = get_subs(uid)
+        sub_s = "; ".join(f"Y{level_of(x)}:{'removed' if x['removed'] else x['expiry']}" for x in subs)
+        act = ",".join(str(level_of(x)) for x in subs
+                       if not x["removed"] and parse_date(x["expiry"]) >= today())
+        pay = db("SELECT COUNT(*) c, COALESCE(SUM(amount),0) s FROM payments WHERE tg_id=?", (uid,), "one")
+        sc = db("SELECT * FROM scores WHERE tg_id=?", (uid,), "one")
+        ai = db("SELECT COALESCE(SUM(count),0) s FROM ai_usage WHERE tg_id=?", (uid,), "one")["s"]
+        sug = db("SELECT COUNT(*) c FROM suggestions WHERE tg_id=?", (uid,), "one")["c"]
+        ref = db("SELECT COUNT(*) c FROM referrals WHERE referrer=?", (uid,), "one")["c"]
+        bd = db("SELECT month, day FROM birthdays WHERE tg_id=?", (uid,), "one")
+        pt = db("SELECT level FROM partners WHERE tg_id=?", (uid,), "one")
+        g = lambda k: (r[k] if r and r[k] is not None else "")
+        w.writerow([uid, u["first_name"] or "", u["username"] or "", g("full_name"), g("gender"),
+                    g("dob"), student_age(r) or "", get_email(uid) or "", g("school"),
+                    g("department"), g("study_level"), g("state"), g("phone"), g("weak_courses"),
+                    g("target"), g("referral_source"), g("profile_complete") or 0,
+                    u["joined"] or "", u["last_active"] or "", sub_s, act, pay["c"], pay["s"],
+                    sc["points"] if sc else 0, sc["quizzes"] if sc else 0,
+                    sc["battles_won"] if sc else 0, ai, sug, ref,
+                    f"{bd['day']:02d}-{bd['month']:02d}" if bd else "",
+                    pt["level"] if pt and pt["level"] else ""])
+    return out.getvalue().encode("utf-8-sig")
 
 
 # ============================ Suggestions ============================
@@ -1687,6 +1978,8 @@ def on_message(msg):
                 db("INSERT OR IGNORE INTO referrals (referee,referrer,created) VALUES (?,?,?)",
                    (uid, int(tok[4:]), now().isoformat()))
         do_start(uid, frm)
+    elif cmd == "/profile" or text == PROFILE_BTN:
+        do_profile(uid)
     elif cmd == "/suggest" or text == SUGGEST_BTN:
         do_suggest(uid, arg_text if cmd == "/suggest" else "")
     elif cmd in ("/funzone",) or text == FUN_BTN:
@@ -1760,10 +2053,12 @@ def on_message(msg):
     elif cmd == "/contact" or text in (CONTACT_BTN, "\U0001F4AC Contact me"):
         do_contact(uid)
     elif cmd == "/cancel":
-        awaiting_email.pop(uid, None); _suggest_state.pop(uid, None)
+        awaiting_email.pop(uid, None); _suggest_state.pop(uid, None); _profile_state.pop(uid, None)
         send(uid, "Cancelled, no wahala. Whenever you are ready, I dey here.", MAIN_KEYBOARD)
     elif uid in ADMIN_IDS and cmd in ADMIN_CMDS:
         admin_command(uid, cmd, rest, arg_text)
+    elif uid in _profile_state and handle_profile_text(uid, text):
+        pass
     elif uid in _suggest_state:
         save_suggestion(uid, _suggest_state.pop(uid), text)
     elif _awaiting.get(uid) == "birthday_date":
@@ -1815,6 +2110,8 @@ def on_callback(cq):
         send(uid, perks_text())
     elif data == "funzone:later":
         send(uid, "No pressure at all, my friend. Fun Zone will be here when you are ready, and your free perks are already yours to enjoy.")
+    elif data.startswith("prof:"):
+        handle_profile_callback(uid, data)
     elif data.startswith("sug:"):
         cat = data[4:] if data[4:] in SUGGEST_CATEGORIES else "Other"
         _suggest_state[uid] = cat
@@ -1836,6 +2133,10 @@ def on_callback(cq):
             admin_command(uid, "/export", [], "")
         elif what == "suggestions":
             do_suggestions(uid)
+        elif what == "students":
+            send_long(uid, students_report())
+        elif what == "exportstudents":
+            admin_command(uid, "/exportstudents", [], "")
         elif what == "backup":
             admin_command(uid, "/backup", [], "")
 
@@ -1902,6 +2203,18 @@ def home():
 @app.route("/health")
 def health():
     return jsonify(ok=True)
+
+
+@app.route("/export/students.csv")
+def export_students_endpoint():
+    """Token-protected full student database for Juno's scheduled
+    Drive (weekly) + Gmail (month-end) copies. 404 unless EXPORT_TOKEN
+    is set in Railway and matches (?token= or X-Export-Token header)."""
+    token = request.args.get("token", "") or request.headers.get("X-Export-Token", "")
+    if not EXPORT_TOKEN or not hmac.compare_digest(token, EXPORT_TOKEN):
+        abort(404)
+    return Response(students_csv(), mimetype="text/csv", headers={
+        "Content-Disposition": f"attachment; filename=students_{today().isoformat()}.csv"})
 
 
 # ================== Background jobs: reminders, healing, summaries ==================
@@ -2039,7 +2352,8 @@ def setup():
         {"command": "partner", "description": "Study partner pairing"},
         {"command": "refer", "description": "Refer a friend, earn 7 days"},
         {"command": "birthday", "description": "Birthday shoutout setup"},
-        {"command": "suggest", "description": "Suggest a course or topic"}])
+        {"command": "suggest", "description": "Suggest a course or topic"},
+        {"command": "profile", "description": "Your student profile"}])
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[
             {"command": "admin", "description": "Admin panel"},
@@ -2054,6 +2368,8 @@ def setup():
             {"command": "export", "description": "Members spreadsheet"},
             {"command": "backup", "description": "Download database"},
             {"command": "suggestions", "description": "Ranked student suggestions"},
+            {"command": "students", "description": "Student database summary"},
+            {"command": "exportstudents", "description": "Full student database CSV"},
             {"command": "start", "description": "Student view"}])
     tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])
     tg("setMyDescription", description=(f"Welcome home to {BUSINESS}. If PSB notes have ever scattered your head, start here: audio lessons, notes, video aids and a family that understands. Subscribe per level for instant access to that level's group and materials channel. Tap Start to begin.")[:500])

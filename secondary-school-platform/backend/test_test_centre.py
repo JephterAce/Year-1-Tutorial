@@ -126,6 +126,8 @@ class TestCentreTests(unittest.TestCase):
                 r = self.client.post("/api/v1/auth/register", json={
                     "email": "a@example.com", "username": "abc",
                     "display_name": "A B", "class_level": "SS1",
+                    "full_name": "A B", "gender": "male", "age_years": 14,
+                    "school_name": "Test Secondary School",
                     "password": "longpassword1", "accept_terms": True,
                     "accept_privacy": True, "birth_year_month": "2012-01",
                     "guardian_email": "g@example.com"})

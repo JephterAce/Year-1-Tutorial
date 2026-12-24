@@ -108,6 +108,8 @@ class StudentRegistrationToResultsJourney(unittest.TestCase):
                 "email": self.email,
                 "username": self.username,
                 "display_name": "Integration Learner",
+                "full_name": "Integration Learner", "gender": "prefer_not_say",
+                "age_years": 16, "school_name": "Integration Secondary School",
                 "class_level": "SS1",
                 "password": self.password,
                 "accept_terms": True,

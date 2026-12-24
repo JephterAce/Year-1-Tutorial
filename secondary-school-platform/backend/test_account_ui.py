@@ -38,7 +38,7 @@ class StudentAccountUiTests(unittest.TestCase):
         page = Path(__file__).resolve().parents[1] / "frontend" / "account.html"
         html = page.read_text(encoding="utf-8")
         self.assertIn("Sending your request, one moment…", html)
-        self.assertIn("We no fit complete the request right now. Check your connection and try again", html)
+        self.assertIn("We could not complete the request right now. Check your connection and try again", html)
         self.assertIn("button.disabled=true", html)
         self.assertIn("button.disabled=false", html)
         self.assertIn("Updating your password, one moment…", html)

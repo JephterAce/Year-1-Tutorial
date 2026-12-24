@@ -68,3 +68,9 @@ html[data-theme="light"] img{filter:none}
 .tt-bot-mine{justify-self:end;background:#4263eb;color:#fff}
 @media(max-width:560px){.tt-bot-bubble{max-width:150px;font-size:11.5px}.tt-bot-btn{width:52px;height:52px;min-height:52px}}
 @media print{.tt-bot-wrap{display:none!important}}
+.tt-bot-picker{margin:12px 0}.tt-bot-set{font-weight:700;margin:10px 0 6px}
+.tt-bot-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.tt-bot-face{padding:0;border:3px solid transparent;border-radius:50%;overflow:hidden;cursor:pointer;background:none;aspect-ratio:1}
+.tt-bot-face img{width:100%;height:100%;object-fit:cover;display:block}
+.tt-bot-face:hover,.tt-bot-face:focus-visible{border-color:#8fb0ff;outline:none}
+.tt-bot-selected{border-color:#4263eb!important;box-shadow:0 0 0 2px #fff,0 0 0 5px #4263eb}

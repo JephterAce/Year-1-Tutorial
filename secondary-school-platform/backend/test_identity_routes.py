@@ -28,12 +28,19 @@ class StudentIdentityRouteTests(unittest.TestCase):
         response = self.client.post("/api/v1/auth/register", json={
             "email": "learner@example.com", "username": "learner_1",
             "display_name": "Learner One", "class_level": "SS1",
+            "full_name": "Learner One", "gender": "female", "age_years": 15, "school_name": "Test Secondary School", 
             "password": "a sufficiently long password",
             "accept_terms": True, "accept_privacy": True,
         })
         self.assertEqual(response.status_code, 202)
         self.assertNotIn("secret-one-time-token", response.get_data(as_text=True))
         send.assert_called_once_with("learner@example.com", "secret-one-time-token", "verify")
+        kwargs = register.call_args.kwargs
+        self.assertEqual(kwargs["full_name"], "Learner One")
+        self.assertEqual(kwargs["gender"], "female")
+        self.assertEqual(kwargs["age_years"], 15)
+        self.assertEqual(kwargs["school_name"], "Test Secondary School")
+        self.assertTrue(kwargs["require_profile"])
 
     @patch("identity_service.login_student")
     def test_login_sets_http_only_session_and_readable_csrf_cookie(self, login):

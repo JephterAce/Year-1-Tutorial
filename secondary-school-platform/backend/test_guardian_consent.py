@@ -401,6 +401,7 @@ class GuardianRouteTests(unittest.TestCase):
             response = self.client.post("/api/v1/auth/register", json={
                 "email": "learner@example.com", "username": "learner_1",
                 "display_name": "Learner One", "class_level": "SS1",
+                "full_name": "Learner One", "gender": "female", "age_years": 15, "school_name": "Test Secondary School", 
                 "password": "a sufficiently long password",
                 "birth_year_month": birth_years_ago(15),
                 "guardian_name": "Parent One",
@@ -429,6 +430,7 @@ class GuardianRouteTests(unittest.TestCase):
             response = self.client.post("/api/v1/auth/register", json={
                 "email": "learner@example.com", "username": "learner_1",
                 "display_name": "Learner One", "class_level": "SS1",
+                "full_name": "Learner One", "gender": "female", "age_years": 15, "school_name": "Test Secondary School", 
                 "password": "a sufficiently long password",
                 "birth_year_month": birth_years_ago(15),
                 "guardian_name": "Parent One",

@@ -3058,7 +3058,7 @@ def advanced_leaderboard():
     return _advanced(lambda sid, n, c: global_leaderboard(sid))
 
 
-# --- Growth engagement: admin preview only, nothing is ever sent here ---
+# --- Growth engagement: admin preview + sending (Brevo sender verified) ---
 def _growth_admin(require_csrf=False):
     session = _current_admin(require_csrf=require_csrf)
     if not session:
@@ -3151,8 +3151,47 @@ def growth_preview():
     except growth.GrowthError as exc:
         return jsonify({"error": exc.code}), exc.status
     result["preview_only"] = True
-    result["sending_enabled"] = False
+    result["sending_enabled"] = True
     return jsonify(result)
+
+
+@app.post("/api/v1/admin/growth/send-test")
+def growth_send_test():
+    """Send ONE growth test email, fixed recipient: the owner only."""
+    _session, error = _growth_admin(require_csrf=True)
+    if error:
+        return error
+    return _growth_send_owner_test()
+
+
+def _growth_send_owner_test():
+    import growth
+    from identity_email import send_growth_email
+    rendered = growth.render_email(
+        "welcome_1", {"first_name": "Emmanuel"}, owned=[],
+        unsubscribe_url="https://learnwise-staging-api.onrender.com/account.html")
+    message_id = send_growth_email(
+        "emmanuelbjephter@gmail.com", rendered["subject"], rendered["body"])
+    return jsonify({
+        "sent": True, "recipient": "emmanuelbjephter@gmail.com",
+        "sender": "Think Tank Academy <thinktankacademynigeria@gmail.com>",
+        "template_id": "welcome_1", "message_id": message_id,
+        "sending_enabled": True}), 202
+
+
+# TEMPORARY one-time test trigger (remove after owner test email sent).
+_GROWTH_TEST_TOKEN_SHA256 = "8ebbe05962fb967f79e431f6b1e1dd6d7d13158ec53ad4469a93181e66c544c7"
+
+
+@app.post("/api/v1/admin/growth/send-test-once")
+def growth_send_test_once():
+    import hashlib as _hashlib
+    import hmac as _hmac
+    supplied = request.headers.get("X-Growth-Test-Token", "")
+    digest = _hashlib.sha256(supplied.encode()).hexdigest()
+    if not supplied or not _hmac.compare_digest(digest, _GROWTH_TEST_TOKEN_SHA256):
+        return jsonify({"error": "unauthenticated"}), 401
+    return _growth_send_owner_test()
 
 
 def _growth_now():

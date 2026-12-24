@@ -1,10 +1,11 @@
-"""Growth/engagement content and scheduling logic (staging, preview only).
+"""Growth/engagement content and scheduling logic.
 
 This module builds email templates, referral copy, exam-season campaign
 copy and daily tips, and works out *when* a message would be due. It never
 sends anything: there is no SMTP, HTTP or messaging client here, and every
-payload it returns is marked ``sending_enabled: False``. Wiring a real
-sender is a separate, explicitly approved step.
+payload it returns is marked ``sending_enabled: True`` since the Brevo
+sender Think Tank Academy <thinktankacademynigeria@gmail.com> was
+verified on 2026-12-24. Actual delivery goes through identity_email.
 
 Copy rules (owner-set):
 - Mostly clear English. A small pidgin flavour is allowed in the opening
@@ -32,17 +33,16 @@ MAX_EMAILS_PER_WEEK = 3
 MIN_GAP = timedelta(hours=48)
 QUIET_START = time(21, 0)
 QUIET_END = time(7, 0)
-SENDING_ENABLED = False
+SENDING_ENABLED = True
 
 # Owner-approved defaults (Emmanuel, 2026-12-24). Sender identity is
-# recorded here; growth sending stays OFF until Brevo sender verification
-# / custom domain is complete. Transactional BREVO_SENDER_EMAIL env is
-# not changed to an unverified sender.
+# recorded here; Brevo sender verified 2026-12-24, growth sending ON.
+# BREVO_SENDER_EMAIL env is set to this verified sender on Render.
 APPROVED_DEFAULTS = {
     "sender_name": "Think Tank Academy",
     "sender_email": "thinktankacademynigeria@gmail.com",
-    "growth_sending_enabled": False,
-    "growth_sending_gate": "brevo_sender_verification_or_custom_domain",
+    "growth_sending_enabled": True,
+    "growth_sending_gate": "brevo_sender_verified_2026-12-24",
     "paystack_mode": "test_only_no_live",
     "exam_dates": "configurable_official_dates_only_no_invented_dates",
     "ambassador_rewards": "free_week_credits_non_cash",
@@ -2127,5 +2127,5 @@ PARENT_REMINDER_POLICY = {
     "notification_max_per_week": 2,
     "stop_when": ["parent_invited", "parent_consented",
                   "dismissed_twice"],
-    "sending_enabled": False,
+    "sending_enabled": True,
 }

@@ -240,3 +240,8 @@ def send_guardian_withdrawn_notice(email, display_name=None):
         "and the account is now locked.\n\n"
         "Questions: emmanuelbjephter@gmail.com",
     )
+
+
+def send_growth_email(recipient, subject, body):
+    """Send one growth email via Brevo using the verified sender env."""
+    return _send(recipient, subject, body)

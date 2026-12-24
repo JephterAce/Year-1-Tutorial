@@ -1,6 +1,6 @@
 """Growth engagement: templates, schedule caps, unsubscribe, referral
 copy, exam campaigns, daily tips, ambassadors, parent reports, low-data
-mode, prizes and subject bundles. Preview only -- nothing sends."""
+mode, prizes and subject bundles. Sending enabled via verified Brevo sender."""
 import re
 import unittest
 from datetime import date, datetime, timedelta, timezone
@@ -51,7 +51,7 @@ class TemplateTests(unittest.TestCase):
             assert_clean_copy(self, rendered["body"])
             self.assertIn("Unsubscribe:", rendered["body"])
             self.assertIn("Realest Gee", rendered["body"])
-            self.assertFalse(rendered["sending_enabled"])
+            self.assertTrue(rendered["sending_enabled"])
             self.assertTrue(rendered["preview_only"])
 
     def test_never_sell_owned(self):
@@ -182,7 +182,7 @@ class ScheduleTests(unittest.TestCase):
         ids = [item["template_id"] for item in plan["planned"]]
         self.assertEqual(ids, growth.WELCOME_SEQUENCE)
         self.assert_caps(plan)
-        self.assertFalse(plan["sending_enabled"])
+        self.assertTrue(plan["sending_enabled"])
 
     def test_weekly_and_feature_spotlight_both_planned(self):
         plan = growth.plan_schedule(self.base_state(), self.NOW,
@@ -280,7 +280,7 @@ class ReferralTests(unittest.TestCase):
                      copy["whatsapp_text"], copy["telegram_text"]):
             assert_clean_copy(self, text)
         self.assertIn("Unsubscribe:", copy["email"]["body"])
-        self.assertFalse(copy["sending_enabled"])
+        self.assertTrue(copy["sending_enabled"])
 
     def test_referral_owned_all_access_not_sold(self):
         copy = growth.generate_referral_copy(
@@ -297,7 +297,7 @@ class ReferralTests(unittest.TestCase):
         for event in ("friend_joined", "credit_earned", "milestone_5"):
             copy = growth.referral_event_copy(event, "Ada")
             assert_clean_copy(self, copy["push"]["body"])
-            self.assertFalse(copy["sending_enabled"])
+            self.assertTrue(copy["sending_enabled"])
 
 
 class ExamCampaignTests(unittest.TestCase):
@@ -365,7 +365,7 @@ class DailyTipTests(unittest.TestCase):
                          {"whatsapp", "telegram"})
         for draft in batch["drafts"]:
             self.assertEqual(draft["status"], "draft_not_sent")
-            self.assertFalse(draft["sending_enabled"])
+            self.assertTrue(draft["sending_enabled"])
             self.assertIn("Realest Gee", draft["text"])
             assert_clean_copy(self, draft["text"])
         with self.assertRaises(growth.GrowthError):
@@ -461,7 +461,7 @@ class FeatureTests(unittest.TestCase):
 
     def test_catalog_and_no_sending_code(self):
         catalog = growth.catalog()
-        self.assertFalse(catalog["sending_enabled"])
+        self.assertTrue(catalog["sending_enabled"])
         self.assertEqual(catalog["max_emails_per_week"], 3)
         self.assertEqual(catalog["exams"]["JAMB"]["configured_date"],
                          None)
@@ -502,7 +502,7 @@ class RouteTests(unittest.TestCase):
             response = self.client.get("/api/v1/admin/growth/catalog")
         self.assertEqual(response.status_code, 200)
         payload = response.get_json()
-        self.assertFalse(payload["sending_enabled"])
+        self.assertTrue(payload["sending_enabled"])
         self.assertEqual(payload["prices"]["exam_pass"],
                          "\u20a65,000/week")
 
@@ -539,7 +539,7 @@ class RouteTests(unittest.TestCase):
                 self.assertEqual(response.status_code, expected,
                                  payload)
                 if expected == 200:
-                    self.assertFalse(
+                    self.assertTrue(
                         response.get_json()["sending_enabled"])
         with patch("app._current_admin", return_value=None):
             response = self.client.post(

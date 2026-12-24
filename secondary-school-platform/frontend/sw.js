@@ -2,7 +2,7 @@
    Never caches API responses, admin pages, or authenticated account pages. */
 "use strict";
 
-var CACHE = "think-tank-shell-v2";
+var CACHE = "think-tank-shell-v3";
 var SHELL = [
   "/",
   "/index.html",
@@ -12,7 +12,8 @@ var SHELL = [
   "/scaling.css",
   "/scaling.js",
   "/manifest.webmanifest",
-  "/icons/icon.svg",
+  "/favicon.png",
+  "/assets/think-tank-logo.png",
   "/og-image.svg"
 ];
 var NEVER_CACHE = ["/api/", "/admin", "/account", "/guardian", "/assessment", "/lesson"];

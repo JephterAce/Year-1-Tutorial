@@ -74,3 +74,7 @@ html[data-theme="light"] img{filter:none}
 .tt-bot-face img{width:100%;height:100%;object-fit:cover;display:block}
 .tt-bot-face:hover,.tt-bot-face:focus-visible{border-color:#8fb0ff;outline:none}
 .tt-bot-selected{border-color:#4263eb!important;box-shadow:0 0 0 2px #fff,0 0 0 5px #4263eb}
+
+/* Final logo */
+.tt-logo{height:34px;width:auto;max-width:190px;object-fit:contain;background:#fff;border-radius:8px;padding:3px 8px;vertical-align:middle}
+.brand .tt-logo{height:38px}

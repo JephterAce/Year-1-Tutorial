@@ -55,13 +55,12 @@ class PwaAssetTests(unittest.TestCase):
         # former icon-192/512/maskable PNGs.
         self.assertEqual(len(manifest["icons"]), 1)
         icon = manifest["icons"][0]
-        self.assertEqual(icon["src"], "/icons/icon.svg")
-        self.assertEqual(icon["type"], "image/svg+xml")
-        self.assertEqual(icon["sizes"], "any")
-        self.assertIn("maskable", icon["purpose"])
-        for entry in manifest["icons"]:
-            self.assertTrue(entry["src"].endswith(".svg"), entry)
-            self.assertTrue((FRONTEND / entry["src"].lstrip("/")).is_file(), entry)
+        self.assertEqual(icon["src"], "/favicon.png")
+        self.assertEqual(icon["type"], "image/png")
+        self.assertEqual(icon["sizes"], "192x192")
+        self.assertEqual(icon["purpose"], "any")
+        # Favicon/logo PNGs are base64-embedded in backend/logo_asset.py
+        # (text-only push) and served by app.py; see test_logo_asset.
         self.assertTrue((FRONTEND / "og-image.svg").is_file())
         for binary in ("icons/icon-192.png", "icons/icon-512.png",
                        "icons/icon-maskable-512.png", "og-image.png"):
@@ -69,9 +68,9 @@ class PwaAssetTests(unittest.TestCase):
 
     def test_service_worker_caches_shell_not_api(self):
         sw = (FRONTEND / "sw.js").read_text()
-        self.assertIn("/icons/icon.svg", sw)
+        self.assertIn("/favicon.png", sw)
+        self.assertIn("/assets/think-tank-logo.png", sw)
         self.assertIn("/og-image.svg", sw)
-        self.assertNotIn(".png", sw)
         self.assertIn("/offline.html", sw)
         self.assertIn('"/api/"', sw)  # in NEVER_CACHE
         self.assertIn("neverCache", sw)

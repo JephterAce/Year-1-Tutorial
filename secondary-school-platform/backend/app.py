@@ -115,6 +115,7 @@ def paystack_webhook():
 # frontend/think-tank-features.{css,js} and are injected into every HTML
 # page here, so no page template needs its own copy of the toolbar.
 _FEATURES_HEAD = (
+    '<link rel="icon" type="image/png" href="/favicon.png">'
     "<script>(function(){try{var t=localStorage.getItem('tt-theme');"
     "if(t!=='dark'&&t!=='light'){t=window.matchMedia&&"
     "matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}"
@@ -2240,6 +2241,19 @@ def admin_notification_broadcasts():
 
 
 # --- Student suggestions: every section -> ranked owner digest ---
+@app.get("/assets/think-tank-logo.png")
+@app.get("/favicon.png")
+@app.get("/favicon.ico")
+def think_tank_logo():
+    import base64
+    from flask import Response, request as _rq
+    from logo_asset import LOGO_PNG_B64, FAVICON_PNG_B64
+    data = FAVICON_PNG_B64 if "favicon" in _rq.path else LOGO_PNG_B64
+    r = Response(base64.b64decode(data), mimetype="image/png")
+    r.headers["Cache-Control"] = "public, max-age=604800"
+    return r
+
+
 @app.get("/assets/help-bot/<name>.jpg")
 def help_bot_avatar(name):
     import base64

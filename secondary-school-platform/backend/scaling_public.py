@@ -81,8 +81,8 @@ def _head(title, description, canonical, og_type="website"):
         f'<meta name="twitter:description" content="{d}">'
         f'<meta name="twitter:image" content="{og_image}">'
         '<link rel="manifest" href="/manifest.webmanifest">'
-        '<link rel="icon" type="image/svg+xml" href="/icons/icon.svg">'
-        '<link rel="apple-touch-icon" href="/icons/icon.svg">'
+        '<link rel="icon" type="image/png" href="/favicon.png">'
+        '<link rel="apple-touch-icon" href="/favicon.png">'
         '<link rel="stylesheet" href="/scaling.css">'
         '<script>try{if(localStorage.getItem("tt-data-light")==="1")'
         'document.documentElement.classList.add("data-light")}catch(e){}</script>'
@@ -163,7 +163,7 @@ def render_topic_page(topic, base_url):
         + '<script type="application/ld+json">' + json_ld + "</script>"
         + '<script type="application/ld+json">' + breadcrumb_ld + "</script></head><body>"
         + '<main class="wrap">'
-        + '<p class="muted"><a href="/">Think Tank</a> · <a href="/topics">Topics</a> · '
+        + '<p><a href="/"><img class="tt-logo" src="/assets/think-tank-logo.png" alt="Think Tank" width="480" height="95"></a></p><p class="muted"><a href="/">Think Tank</a> · <a href="/topics">Topics</a> · '
         + "{} {}</p>".format(topic["class_level"], html.escape(topic["subject"]))
         + '<span class="label">' + html.escape(LABEL) + "</span>"
         + "<h1>" + html.escape(topic["title"]) + "</h1>"

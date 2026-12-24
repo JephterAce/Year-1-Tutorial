@@ -68,11 +68,18 @@ def _send(recipient, subject, body):
     api_key = _required("BREVO_API_KEY")
     # Brevo API has no per-message click/open tracking switch (account-level
     # only), so guardian mail also carries a short plain URL + code.
+    base = os.environ.get("PUBLIC_APP_URL", "").rstrip("/")
+    logo = (f'<p><img src="{base}/assets/think-tank-logo.png" '
+            f'alt="Think Tank" width="240" height="48"></p>') if base else ""
+    import html as _html
+    html_body = logo + "".join(
+        f"<p>{_html.escape(p)}</p>" for p in body.split("\n\n"))
     payload = {
         "sender": _sender(),
         "to": [{"email": recipient}],
         "subject": subject[:180],
         "textContent": body,
+        "htmlContent": html_body,
     }
     request = Request(
         BREVO_SEND_URL,

@@ -506,6 +506,11 @@ def render_email(template_id, context=None, owned=None,
         "category": template["category"],
         "subject": _fill(template["subject"], context),
         "body": body + _footer(unsubscribe_url),
+        "html": ('<p><img src="/assets/think-tank-logo.png" alt="Think Tank" '
+                 'width="240" height="48"></p>' + "".join(
+                     "<p>{}</p>".format(__import__("html").escape(p))
+                     for p in (body + _footer(unsubscribe_url)).split("\n\n"))),
+        "logo_path": "/assets/think-tank-logo.png",
         "cta_label": template["cta_label"],
         "cta_path": template["cta_path"],
         "offers_shown": [line.split(" - ")[0].split(". ", 1)[-1]
@@ -1866,6 +1871,11 @@ def low_data_copy(first_name=None, level="low", owned=None,
         "email": {"subject": "Keep learning on low data, {}"
                              .format(name),
                   "body": body + _footer(unsubscribe_url),
+        "html": ('<p><img src="/assets/think-tank-logo.png" alt="Think Tank" '
+                 'width="240" height="48"></p>' + "".join(
+                     "<p>{}</p>".format(__import__("html").escape(p))
+                     for p in (body + _footer(unsubscribe_url)).split("\n\n"))),
+        "logo_path": "/assets/think-tank-logo.png",
                   "cta_label": "Open low-data tips",
                   "cta_path": "/topics"},
         "preview_only": True,
@@ -1967,6 +1977,11 @@ def prize_copy(first_name, streak_days=0, leaderboard_rank=None,
                  "link_path": "/account.html"},
         "email": {"subject": "Your streak rewards, {}".format(name),
                   "body": body + _footer(unsubscribe_url),
+        "html": ('<p><img src="/assets/think-tank-logo.png" alt="Think Tank" '
+                 'width="240" height="48"></p>' + "".join(
+                     "<p>{}</p>".format(__import__("html").escape(p))
+                     for p in (body + _footer(unsubscribe_url)).split("\n\n"))),
+        "logo_path": "/assets/think-tank-logo.png",
                   "cta_label": "See your streak",
                   "cta_path": "/account.html"},
         "preview_only": True,
@@ -2071,6 +2086,11 @@ def subject_bundle_copy(first_name, bundle_id, topic_count,
         "email": {"subject": "The {}: one clear path, {}".format(
                       quote["label"], name),
                   "body": body + _footer(unsubscribe_url),
+        "html": ('<p><img src="/assets/think-tank-logo.png" alt="Think Tank" '
+                 'width="240" height="48"></p>' + "".join(
+                     "<p>{}</p>".format(__import__("html").escape(p))
+                     for p in (body + _footer(unsubscribe_url)).split("\n\n"))),
+        "logo_path": "/assets/think-tank-logo.png",
                   "cta_label": "Browse the bundle",
                   "cta_path": "/topics"},
         "preview_only": True,

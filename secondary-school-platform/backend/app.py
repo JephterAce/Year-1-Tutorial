@@ -198,16 +198,37 @@ def register():
     # (default off); only if it is explicitly switched on does the age
     # screen/guardian step apply again.
     guardian_on = _guardian_consent_enabled()
-    if guardian_on and not data.get("birth_year_month"):
+    # Registration collects full name, email, gender, DOB/age, class and
+    # school (phone + parent email optional). Display name defaults to the
+    # full name. DOB also supplies the guardian birth month if that dormant
+    # flow is ever switched on; age alone cannot drive the guardian screen.
+    date_of_birth = data.get("date_of_birth") or data.get("dob")
+    birth_year_month = data.get("birth_year_month")
+    if guardian_on and not birth_year_month and isinstance(date_of_birth, str) \
+            and len(date_of_birth) >= 7:
+        birth_year_month = date_of_birth[:7]
+    if guardian_on and not birth_year_month:
         return jsonify({"error": "birth_year_month_required"}), 400
     try:
         result = register_student(
-            data.get("email"), data.get("username"), data.get("display_name"),
+            data.get("email"), data.get("username"),
+            data.get("display_name") or data.get("full_name"),
             data.get("class_level"), data.get("password"),
-            birth_year_month=data.get("birth_year_month") if guardian_on else None,
+            birth_year_month=birth_year_month if guardian_on else None,
             guardian_name=data.get("guardian_name") if guardian_on else None,
             guardian_relationship=data.get("guardian_relationship") if guardian_on else None,
-            guardian_email=data.get("guardian_email") if guardian_on else None,
+            guardian_email=(data.get("guardian_email") or data.get("parent_email")) if guardian_on else None,
+            full_name=data.get("full_name"), gender=data.get("gender"),
+            date_of_birth=date_of_birth,
+            age_years=data.get("age_years", data.get("age")),
+            school_name=data.get("school_name") or data.get("school"),
+            phone_number=data.get("phone_number") or data.get("phone"),
+            parent_email=data.get("parent_email"),
+            state=data.get("state"), weak_subjects=data.get("weak_subjects"),
+            target_exam=data.get("target_exam"),
+            target_exam_year=data.get("target_exam_year"),
+            referral_source=data.get("referral_source"),
+            require_profile=True,
         )
         send_identity_link(result["student"]["email"], result["verification_token"], "verify")
         if result.get("guardian_token") and result.get("guardian_email"):
@@ -217,7 +238,15 @@ def register():
                 result["student"].get("class_level"),
                 code=result.get("guardian_code"),
             )
-        return jsonify({"message": "Welcome to Think Tank! If the details are eligible, a verification email will be sent - check your inbox (and spam folder) to confirm your account."}), 202
+        return jsonify({
+            "message": "Welcome to Think Tank! If the details are eligible, a verification email will be sent - check your inbox (and spam folder) to confirm your account.",
+            "gender": result.get("gender"),
+            "help_bot_avatar": result.get("help_bot_avatar"),
+            # False until an owner applies migration 041; the student can
+            # then complete these profile details from My profile.
+            "registration_profile_stored": bool(
+                result.get("registration_profile_stored")),
+        }), 202
     except (ValueError, IdentityError) as exc:
         return jsonify({"error": "registration_unavailable", "message": str(exc)}), 400
     except Exception:
@@ -2235,6 +2264,37 @@ def help_bot_ask():
         return jsonify({"error": "help_bot_unavailable"}), 503
 
 
+@app.get("/api/v1/student/help-bot-avatar")
+def read_help_bot_avatar():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "unauthenticated"}), 401
+    try:
+        from help_bot_avatar_choice import get_choice, AvatarChoiceError
+        return jsonify(get_choice(student["student_id"])), 200
+    except AvatarChoiceError as exc:
+        return jsonify({"error": exc.code}), exc.status
+    except Exception:
+        app.logger.exception("Help bot avatar read failed")
+        return jsonify({"error": "help_bot_avatar_unavailable"}), 503
+
+
+@app.put("/api/v1/student/help-bot-avatar")
+def choose_help_bot_avatar():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        from help_bot_avatar_choice import save_choice, AvatarChoiceError
+        return jsonify(save_choice(student["student_id"], data)), 200
+    except AvatarChoiceError as exc:
+        return jsonify({"error": exc.code}), exc.status
+    except Exception:
+        app.logger.exception("Help bot avatar save failed")
+        return jsonify({"error": "help_bot_avatar_unavailable"}), 503
+
+
 @app.post("/api/v1/student/suggestions")
 def student_create_suggestion():
     student=_current_student(require_csrf=True)
@@ -2276,6 +2336,34 @@ def admin_suggestion_status(suggestion_id):
         from suggestions import set_status,SuggestionError
         return jsonify(set_status(suggestion_id,data.get("status"))),200
     except SuggestionError as e: return jsonify({"error":e.code}),e.status
+
+@app.post("/api/v1/student/behaviour")
+def student_behaviour_event():
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    data=request.get_json(silent=True) or {}
+    try:
+        from upscale import record_behaviour_event,UpscaleError
+        return jsonify(record_behaviour_event(student["student_id"],data)),201
+    except UpscaleError as e: return jsonify({"error":e.code}),e.status
+    except Exception:
+        app.logger.exception("Behaviour event failed"); return jsonify({"error":"behaviour_unavailable"}),503
+
+@app.get("/api/v1/admin/analytics/summary")
+def admin_analytics_summary():
+    session,error=_broadcast_admin()
+    if error: return error
+    try:
+        from upscale import admin_analytics
+        return jsonify(admin_analytics(request.args.get("days",30))),200
+    except Exception:
+        app.logger.exception("Analytics summary failed"); return jsonify({"error":"analytics_unavailable"}),503
+
+@app.get("/admin/analytics")
+def admin_analytics_page():
+    if not _current_admin(): return redirect("/admin/login")
+    response=send_from_directory(_ADMIN_DIR,"analytics.html")
+    response.headers["Cache-Control"]="no-store"; return response
 
 @app.get("/admin/suggestions")
 def admin_suggestions_page():

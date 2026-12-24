@@ -48,6 +48,10 @@ APPROVED_DEFAULTS = {
     "ambassador_rewards": "free_week_credits_non_cash",
     "prize_rewards": "free_week_credits_non_cash",
     "school_discounts": "per_school_owner_approval_only",
+    "infrastructure": "free_plans_first_no_paid_upgrade_without_owner_approval",
+    "usage_alert_threshold_percent": 80,
+    "usage_check": "daily_notify_before_critical",
+    "domain_choice": "com_ng_6650_ngn_per_year_when_needed",
 }
 
 # Exact owner-set prices. Do not edit without owner approval.
@@ -388,6 +392,70 @@ TEMPLATES = {
         "cta_label": "Restart gently", "cta_path": "/account.html",
         "offers": ["all_access"],
     },
+    "expiry_soon": {
+        "sequence": "trigger", "trigger": "expiry_soon",
+        "category": "engagement",
+        "subject": "Your access ends in {days_left} day(s), {first_name}",
+        "body": (
+            "Quick heads-up, friend - your current access ends in "
+            "{days_left} day(s). No panic, and nothing you have "
+            "learned disappears.\n\n"
+            "Renewing keeps your topics, audio and exam practice "
+            "open without a break:\n\n{offers}\n\n"
+            "If money is tight this week, the free topic pages stay "
+            "open and we will be here when you return."
+        ),
+        "cta_label": "Renew my access", "cta_path": "/account.html",
+        "offers": ["all_access", "exam_pass"],
+    },
+    "expired_winback": {
+        "sequence": "trigger", "trigger": "expired_winback",
+        "category": "engagement",
+        "subject": "Your Think Tank door is still open, {first_name}",
+        "body": (
+            "Your access ended recently, friend, but your progress "
+            "is saved exactly where you left it.\n\n"
+            "Come back gently:\n"
+            "1. Reopen your weakest topic first.\n"
+            "2. Listen once, then test yourself.\n"
+            "3. Small small, the confidence returns.\n\n{offers}"
+        ),
+        "cta_label": "Come back and continue", "cta_path": "/account.html",
+        "offers": ["normal_audio", "podcast_audio", "all_access"],
+    },
+    "weak_subject_upsell": {
+        "sequence": "trigger", "trigger": "weak_subject_upsell",
+        "category": "engagement",
+        "subject": "{weak_subject} can get easier, {first_name}",
+        "body": (
+            "You told us {weak_subject} is one of the subjects "
+            "giving you trouble, friend. That honesty is exactly "
+            "how improvement starts.\n\n"
+            "A focused way through it:\n"
+            "1. Start with the topic your class is doing now.\n"
+            "2. Hear it explained slowly, then practise.\n"
+            "3. Check your score and revisit what you missed.\n\n"
+            "{offers}"
+        ),
+        "cta_label": "Work on my weak subject", "cta_path": "/topics",
+        "offers": ["podcast_audio", "normal_audio"],
+    },
+    "parent_report_ready": {
+        "sequence": "trigger", "trigger": "parent_report_ready",
+        "category": "engagement",
+        "subject": "Your progress report is ready to share, {first_name}",
+        "body": (
+            "Well done, friend - your recent effort is worth "
+            "showing. If you invited a parent for progress "
+            "reports, this week's summary is ready: topics "
+            "completed, streak and practice average.\n\n"
+            "You stay in control: only a parent you invited, who "
+            "accepted, receives it, and you can revoke anytime.\n\n"
+            "{offers}"
+        ),
+        "cta_label": "See my progress", "cta_path": "/account.html",
+        "offers": [],
+    },
 }
 
 WELCOME_SEQUENCE = ["welcome_1", "welcome_2", "welcome_3"]
@@ -714,6 +782,54 @@ def evaluate_triggers(state, now):
                 "expires_at": now + timedelta(days=14),
                 "context": {},
             })
+
+
+    # Upscale triggers: expiry winback, weak-subject upsell, parent
+    # report. Preview only while SENDING_ENABLED is False.
+    expires_at = _optional_dt(state.get("entitlement_expires_at"))
+    if expires_at:
+        days_left = (expires_at - now).days
+        if 0 <= days_left <= 3 and not _recently_sent(
+                sent, "expiry_soon", now, 7):
+            due.append({
+                "template_id": "expiry_soon", "priority": 15,
+                "reason": "access expires in {} day(s)".format(days_left),
+                "dedupe_key": "expiry_soon",
+                "expires_at": expires_at,
+                "context": {"days_left": days_left},
+            })
+        elif -14 <= days_left < 0 and not _recently_sent(
+                sent, "expired_winback", now, 30):
+            due.append({
+                "template_id": "expired_winback", "priority": 40,
+                "reason": "access expired {} day(s) ago".format(-days_left),
+                "dedupe_key": "expired_winback",
+                "expires_at": now + timedelta(days=14),
+                "context": {},
+            })
+
+    weak_subjects = [str(x).strip() for x in
+                     (state.get("weak_subjects") or []) if str(x).strip()]
+    if weak_subjects and "podcast_audio" not in owned and \
+            not _recently_sent(sent, "weak_subject_upsell", now, 14):
+        due.append({
+            "template_id": "weak_subject_upsell", "priority": 35,
+            "reason": "declared weak subject: {}".format(weak_subjects[0]),
+            "dedupe_key": "weak_subject_upsell",
+            "expires_at": now + timedelta(days=7),
+            "context": {"weak_subject": weak_subjects[0][:60]},
+        })
+
+    if parent_report_allowed(state.get("parent_consent")) and \
+            state.get("parent_report_due") and not _recently_sent(
+                sent, "parent_report_ready", now, 7):
+        due.append({
+            "template_id": "parent_report_ready", "priority": 45,
+            "reason": "weekly parent progress report due (consented)",
+            "dedupe_key": "parent_report_ready",
+            "expires_at": now + timedelta(days=7),
+            "context": {},
+        })
 
     return sorted(due, key=lambda item: item["priority"])
 

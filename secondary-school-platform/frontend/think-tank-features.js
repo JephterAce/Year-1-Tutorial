@@ -485,6 +485,30 @@
       choice = randomBot(Math.random() < 0.5 ? "male" : "female");
     }
     function botSrc(c) { return "/assets/help-bot/" + c.gender + "-" + c.index + ".jpg"; }
+    function saveBotChoice(c) {
+      choice = setBotChoice(c.gender, c.index);
+      api("/api/v1/student/help-bot-avatar", { method: "PUT",
+        body: JSON.stringify(choice) }).catch(function () {});
+      return choice;
+    }
+    function pickerHtml() {
+      var html = '<div class="tt-bot-picker" id="ttBotPicker">' +
+        "<p><b>Choose your bot face, champion.</b> Pick any face you like " +
+        "from the male or female set — we go save am for you.</p>";
+      ["male", "female"].forEach(function (g) {
+        html += '<p class="tt-bot-set">' + (g === "male" ? "Male set" : "Female set") +
+          '</p><div class="tt-bot-grid" role="listbox" aria-label="' + g + ' bot faces">';
+        for (var i = 1; i <= 10; i++) {
+          var sel = choice.gender === g && choice.index === i;
+          html += '<button type="button" class="tt-bot-face' + (sel ? " tt-bot-selected" : "") +
+            '" data-gender="' + g + '" data-index="' + i + '" role="option" ' +
+            'aria-selected="' + sel + '" aria-label="Choose ' + g + " face " + i + '">' +
+            '<img loading="lazy" alt="" src="/assets/help-bot/' + g + "-" + i + '.jpg"></button>';
+        }
+        html += "</div>";
+      });
+      return html + '<p class="tt-msg" id="ttBotPickMsg" aria-live="polite"></p></div>';
+    }
     var botWrap = document.createElement("div");
     botWrap.className = "tt-bot-wrap";
     botWrap.innerHTML =
@@ -492,6 +516,24 @@
       '<button type="button" class="tt-bot-btn" id="ttBotBtn" aria-label="Ask Think Tank help bot" title="Ask me anything">' +
       '<img id="ttBotImg" alt="Your Think Tank help bot" src="' + botSrc(choice) + '"></button>';
     document.body.appendChild(botWrap);
+    api("/api/v1/student/help-bot-avatar").then(function (res) {
+      if (!res.ok) return;
+      var img = document.getElementById("ttBotImg");
+      if (res.data.choice) {
+        choice = setBotChoice(res.data.choice.gender, res.data.choice.index);
+      } else if (res.data.gender === "male" || res.data.gender === "female") {
+        // Auto-set by gender: no saved choice yet, so the face comes from
+        // the student's own set even if a stale local choice differs.
+        // A manually picked face is saved server-side and returned as
+        // res.data.choice above, so it is never overridden here.
+        var local = botChoice();
+        if (!local || local.gender !== res.data.gender) {
+          saveBotChoice({ gender: res.data.gender,
+            index: 1 + Math.floor(Math.random() * 10) });
+        } else choice = local;
+      }
+      if (img) img.src = botSrc(choice);
+    }).catch(function () {});
     setTimeout(function () {
       var b = document.getElementById("ttBotBubble");
       if (b) b.classList.add("tt-bot-dim");
@@ -513,19 +555,36 @@
         '<form class="tt-form" id="ttBotForm"><input id="ttBotQ" maxlength="500" required ' +
         'placeholder="Type your question, e.g. quadratic equations">' +
         '<button type="submit" class="tt-btn tt-primary">Ask</button></form>' +
-        '<p class="tt-msg">Your bot face: ' +
-        '<button type="button" class="tt-btn" id="ttBotMale">Male set</button> ' +
-        '<button type="button" class="tt-btn" id="ttBotFemale">Female set</button> ' +
-        '<button type="button" class="tt-btn" id="ttBotShuffle">Change face</button></p>')) return;
+        pickerHtml() +
+        '<p class="tt-msg"><button type="button" class="tt-btn" id="ttBotShuffle">' +
+        "Surprise me — random face</button></p>")) return;
       botMsg("How far, champion? Which topic still dey confuse you, or wetin you wan find?", false);
       function refreshFace() {
         document.getElementById("ttBotImg").src = botSrc(choice);
         var head = panel.querySelector(".tt-bot-head");
         if (head) head.src = botSrc(choice);
       }
-      document.getElementById("ttBotMale").addEventListener("click", function () { choice = randomBot("male"); refreshFace(); });
-      document.getElementById("ttBotFemale").addEventListener("click", function () { choice = randomBot("female"); refreshFace(); });
-      document.getElementById("ttBotShuffle").addEventListener("click", function () { choice = randomBot(choice.gender); refreshFace(); });
+      function markSelected() {
+        panel.querySelectorAll(".tt-bot-face").forEach(function (b) {
+          var sel = b.dataset.gender === choice.gender &&
+            Number(b.dataset.index) === choice.index;
+          b.classList.toggle("tt-bot-selected", sel);
+          b.setAttribute("aria-selected", sel ? "true" : "false");
+        });
+      }
+      panel.querySelectorAll(".tt-bot-face").forEach(function (b) {
+        b.addEventListener("click", function () {
+          saveBotChoice({ gender: b.dataset.gender, index: Number(b.dataset.index) });
+          refreshFace(); markSelected();
+          document.getElementById("ttBotPickMsg").textContent =
+            "Saved, champion. Na this face go dey greet you now.";
+        });
+      });
+      document.getElementById("ttBotShuffle").addEventListener("click", function () {
+        saveBotChoice({ gender: choice.gender,
+          index: 1 + Math.floor(Math.random() * 10) });
+        refreshFace(); markSelected();
+      });
       document.getElementById("ttBotForm").addEventListener("submit", function (ev) {
         ev.preventDefault();
         var q = document.getElementById("ttBotQ").value.trim();
@@ -567,3 +626,21 @@
   }
 
 })();
+
+/* Upscale behaviour tracking: topics opened + audio played (signed-in
+   only; server rate-limits and is pre-migration tolerant). */
+(function(){try{
+  if(location.pathname.indexOf('/admin')===0)return;
+  function csrf(){var m=document.cookie.match(/(?:^|; )learnwise_csrf=([^;]*)/);return m?decodeURIComponent(m[1]):''}
+  function track(event_type,extra){var c=csrf();if(!c)return;
+    fetch('/api/v1/student/behaviour',{method:'POST',credentials:'same-origin',
+      headers:{'Content-Type':'application/json','X-CSRF-Token':c},
+      body:JSON.stringify(Object.assign({event_type:event_type,
+        section:location.pathname.replace(/^\//,'').replace(/\.html$/,'')||'home',
+        topic_title:document.title.slice(0,160)},extra||{}))}).catch(function(){});}
+  if(/lesson/.test(location.pathname))track('topic_opened');
+  document.addEventListener('play',function(e){
+    if(e.target&&e.target.tagName==='AUDIO')track('audio_played');
+    if(e.target&&e.target.tagName==='VIDEO')track('video_opened');
+  },true);
+}catch(e){}})();

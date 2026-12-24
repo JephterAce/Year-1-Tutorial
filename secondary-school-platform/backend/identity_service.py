@@ -19,7 +19,7 @@ from identity_policy import (
     needs_manual_age_review, normalise_email, parse_birth_year_month,
     validate_username, verify_password,
 )
-from database import connection
+from database import connection, table_columns
 
 SESSION_COOKIE = "learnwise_session"
 SESSION_TTL = timedelta(hours=12)
@@ -97,7 +97,12 @@ def _enforce_pilot_cap(conn):
 
 def register_student(email, username, display_name, class_level, password,
                      birth_year_month=None, guardian_name=None,
-                     guardian_relationship=None, guardian_email=None):
+                     guardian_relationship=None, guardian_email=None,
+                     full_name=None, gender=None, date_of_birth=None,
+                     age_years=None, school_name=None, phone_number=None,
+                     parent_email=None, require_profile=False, state=None,
+                     weak_subjects=None, target_exam=None,
+                     target_exam_year=None, referral_source=None):
     """Register a student, applying the age screen when birth month is given.
 
     18+ follows the existing email-verification flow. 13-17 accounts are
@@ -114,6 +119,23 @@ def register_student(email, username, display_name, class_level, password,
     if class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
         raise ValueError("Choose your class: JSS1-JSS3 or SS1-SS3, so we show you the right topics.")
     password_hash = hash_password(password)
+
+    # Registration profile (migration 041): full name, gender, DOB/age and
+    # school are required for new registrations (require_profile, set by
+    # the route); phone and parent email are optional. Legacy/internal
+    # callers without the fields keep working, but any field supplied is
+    # validated. The help-bot avatar set is auto-assigned from gender.
+    profile = None
+    if require_profile or any(
+            value is not None and str(value).strip() != ""
+            for value in (full_name, gender, date_of_birth, age_years,
+                          school_name, phone_number, parent_email)):
+        from registration_profile import validate_registration_profile
+        profile = validate_registration_profile(
+            full_name=full_name or display_name, gender=gender,
+            date_of_birth=date_of_birth, age_years=age_years,
+            school_name=school_name, phone_number=phone_number,
+            parent_email=parent_email, student_email=email)
 
     age_band = None
     manual_age_review = False
@@ -156,29 +178,67 @@ def register_student(email, username, display_name, class_level, password,
     with connection() as conn:
         _rate_limit("register", email, limit=5)
         _enforce_pilot_cap(conn)
+        # Column-tolerant insert: migration 041 columns are only referenced
+        # once they exist (the app role may lack CREATE/ALTER, so an owner
+        # must apply 040). Until then core registration still succeeds and
+        # the result flags registration_profile_stored=False so the student
+        # can complete the profile after the migration lands.
+        student_columns = table_columns(conn, "students")["students"]
+        columns_known = bool(student_columns)
+        insert_columns = ["email", "username", "display_name", "class_level",
+                          "password_hash", "account_status",
+                          "profile_visibility", "marketing_opt_in"]
+        insert_values = [email, username, display_name, class_level,
+                         password_hash, account_status, "private", False]
+        if birth_year_month is not None and (
+                not columns_known or "birth_year_month" in student_columns):
+            insert_columns += [
+                "birth_year_month", "age_band", "guardian_name",
+                "guardian_relationship", "guardian_email",
+                "guardian_consent_status", "guardian_notice_version"]
+            insert_values += [
+                birth_year_month, age_band, clean_guardian_name,
+                clean_relationship, clean_guardian_email, guardian_status,
+                _guardian_notice_version() if is_minor else None]
+        elif profile and profile["birth_year_month"] and \
+                "birth_year_month" in student_columns:
+            # DOB collected for the profile; no guardian gate is applied
+            # (owner decision 2026-12-22), so age_band stays NULL.
+            insert_columns.append("birth_year_month")
+            insert_values.append(profile["birth_year_month"])
+        # Optional upscale fields (migration 042): validated, stored
+        # only where columns exist; never block registration.
+        from upscale import UPSCALE_COLUMNS, validate_upscale_profile
+        upscale_values = validate_upscale_profile({
+            "state": state, "weak_subjects": weak_subjects,
+            "target_exam": target_exam,
+            "target_exam_year": target_exam_year,
+            "referral_source": referral_source})
+        for column in UPSCALE_COLUMNS:
+            if column in student_columns and upscale_values.get(column) is not None:
+                insert_columns.append(column)
+                insert_values.append(upscale_values[column])
+        registration_profile_stored = False
+        if profile:
+            from registration_profile import PROFILE_COLUMNS
+            stored = [c for c in PROFILE_COLUMNS if c in student_columns]
+            registration_profile_stored = len(stored) == len(PROFILE_COLUMNS)
+            for column in stored:
+                insert_columns.append(column)
+                insert_values.append(profile[column])
+            from registration_profile import SYNC_COLUMNS
+            for source, alias in SYNC_COLUMNS.items():
+                if alias in student_columns and alias not in insert_columns:
+                    insert_columns.append(alias)
+                    insert_values.append(profile[source])
+        placeholders = ",".join(["%s"] * len(insert_columns))
         try:
-            if birth_year_month is None:
-                student = conn.execute(
-                    """INSERT INTO students(email,username,display_name,class_level,password_hash,
-                           account_status,profile_visibility,marketing_opt_in)
-                       VALUES (%s,%s,%s,%s,%s,'pending','private',false)
-                       RETURNING id,email,username,display_name,class_level""",
-                    (email, username, display_name, class_level, password_hash),
-                ).fetchone()
-            else:
-                student = conn.execute(
-                    """INSERT INTO students(email,username,display_name,class_level,password_hash,
-                           account_status,profile_visibility,marketing_opt_in,
-                           birth_year_month,age_band,guardian_name,guardian_relationship,
-                           guardian_email,guardian_consent_status,guardian_notice_version)
-                       VALUES (%s,%s,%s,%s,%s,%s,'private',false,%s,%s,%s,%s,%s,%s,%s)
-                       RETURNING id,email,username,display_name,class_level""",
-                    (email, username, display_name, class_level, password_hash,
-                     account_status, birth_year_month, age_band,
-                     clean_guardian_name, clean_relationship,
-                     clean_guardian_email, guardian_status,
-                     _guardian_notice_version() if is_minor else None),
-                ).fetchone()
+            student = conn.execute(
+                f"""INSERT INTO students({",".join(insert_columns)})
+                   VALUES ({placeholders})
+                   RETURNING id,email,username,display_name,class_level""",
+                tuple(insert_values),
+            ).fetchone()
         except Exception as exc:
             # Do not leak which identifier already exists.
             if getattr(exc, "sqlstate", None) == "23505":
@@ -217,6 +277,9 @@ def register_student(email, username, display_name, class_level, password,
         "guardian_email": clean_guardian_email,
         "age_band": age_band,
         "account_status": account_status,
+        "gender": profile["gender"] if profile else None,
+        "help_bot_avatar": profile["help_bot_avatar"] if profile else None,
+        "registration_profile_stored": registration_profile_stored,
     }
 
 def verify_student_email(raw_token):
@@ -835,12 +898,17 @@ def expire_pending_guardian():
             "UPDATE identity_tokens SET consumed_at=now() WHERE student_id=ANY(%s) AND consumed_at IS NULL",
             (ids,),
         )
+        # Also clear migration-041 profile fields when those columns exist.
+        from registration_profile import PROFILE_COLUMNS
+        known = table_columns(conn, "students")["students"]
+        clear_profile = "".join(
+            f",{column}=NULL" for column in PROFILE_COLUMNS if column in known)
         conn.execute(
-            """UPDATE students SET account_status='closed',email=NULL,username=NULL,
+            f"""UPDATE students SET account_status='closed',email=NULL,username=NULL,
                       display_name='Former student',password_hash=NULL,
                       email_verified_at=NULL,bio=NULL,profile_photo_key=NULL,
                       birth_year_month=NULL,age_band=NULL,guardian_name=NULL,
-                      guardian_relationship=NULL,guardian_email=NULL,
+                      guardian_relationship=NULL,guardian_email=NULL{clear_profile},
                       updated_at=now()
                WHERE id=ANY(%s) AND is_synthetic_qa=false""",
             (ids,),

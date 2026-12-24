@@ -3,11 +3,11 @@
    persists the choice in localStorage and sets html.data-light. */
 
 .tt-scaling-bar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:60;
-  display:flex;gap:8px;align-items:center;background:#101b35;color:#fff;border-radius:999px;
+  display:flex;gap:8px;align-items:center;background:#1a2e05;color:#fff;border-radius:999px;
   padding:8px 10px;box-shadow:0 10px 30px rgba(16,27,53,.35);font:600 13px/1.2 system-ui,sans-serif;
   max-width:calc(100vw - 20px);flex-wrap:wrap;justify-content:center}
 .tt-scaling-bar button,.tt-scaling-bar a{border:0;border-radius:999px;padding:8px 12px;cursor:pointer;
-  font:inherit;text-decoration:none;color:#101b35;background:#e8edff;white-space:nowrap}
+  font:inherit;text-decoration:none;color:#1a2e05;background:#eef7e0;white-space:nowrap}
 .tt-scaling-bar .tt-share-wa{background:#25d366;color:#06351a}
 .tt-scaling-bar .tt-share-tg{background:#2aabee;color:#fff}
 .tt-scaling-bar button[aria-pressed="true"]{background:#f4c66a}
@@ -23,6 +23,6 @@ html.data-light *{box-shadow:none!important;text-shadow:none!important}
 html.data-light [style*="background-image"]{background-image:none!important}
 
 /* Referral share card (index / modules / schools). */
-.tt-referral-card [data-referral-code]{background:#e8edff;border-radius:8px;padding:2px 8px;letter-spacing:.4px}
-.tt-referral-card button[data-copy-referral]{border:0;border-radius:10px;padding:10px 14px;cursor:pointer;font:inherit;font-weight:700;background:#101b35;color:#fff}
+.tt-referral-card [data-referral-code]{background:#eef7e0;border-radius:8px;padding:2px 8px;letter-spacing:.4px}
+.tt-referral-card button[data-copy-referral]{border:0;border-radius:10px;padding:10px 14px;cursor:pointer;font:inherit;font-weight:700;background:#1a2e05;color:#fff}
 .tt-referral-card button[data-copy-referral]:focus-visible{outline:3px solid #75e2bd;outline-offset:2px}

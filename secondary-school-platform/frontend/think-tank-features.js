@@ -7,6 +7,8 @@
   "use strict";
   if (window.__ttFeatures) return;
   window.__ttFeatures = true;
+  // Desktop mode by default (Emmanuel 2026-12-24)
+  try{var vp=document.querySelector('meta[name="viewport"]');if(!vp){vp=document.createElement("meta");vp.name="viewport";document.head.appendChild(vp);}vp.content="width=1280";}catch(e){}
   var THEME_KEY = "tt-theme";
   var isAdmin = location.pathname.indexOf("/admin") === 0;
 

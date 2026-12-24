@@ -1601,6 +1601,8 @@ from admin_moderation import admin_moderation
 app.register_blueprint(admin_moderation)
 from student_database_export import student_database_export
 app.register_blueprint(student_database_export)
+from test_data_purge import test_data_purge
+app.register_blueprint(test_data_purge)
 
 
 # Private lesson audio: signed access is scoped to an approved asset and active entitlement.

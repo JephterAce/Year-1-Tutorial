@@ -1,0 +1,147 @@
+"""TEMPORARY staging-only purge of test student/payment data (2026-12-24).
+
+Owner-directed cleanup: remove every student except Emmanuel's owner record
+and every payment record, keeping his admin account and entitlements.
+Token-guarded (SHA-256 hash only), dry-run capable, removed after use.
+"""
+import hashlib
+import hmac
+import os
+
+from flask import Blueprint, jsonify, request
+from psycopg import sql
+
+from database import connection
+
+test_data_purge = Blueprint("test_data_purge", __name__)
+
+_TOKEN_HASH = "96cde551b599fa120b5db6584a96fb867377945a0def156e53e221c0de9e0be1"
+_OWNER_EMAIL = "emmanuelbjephter@gmail.com"
+# FK columns that identify the row's own student: delete non-owner rows.
+_OWN_COLUMNS = {
+    "student_id", "creator_id", "opponent_id", "requester_id",
+    "addressee_id", "sender_id", "recipient_id", "target_student_id",
+}
+
+
+def _counts(conn, owner_id):
+    row = conn.execute(
+        """SELECT
+          (SELECT count(*) FROM students) AS students_total,
+          (SELECT count(*) FROM students WHERE id <> %s) AS students_non_owner,
+          (SELECT count(*) FROM students WHERE id = %s) AS owner_student,
+          (SELECT count(*) FROM payment_transactions) AS payments,
+          (SELECT count(*) FROM admin_users
+             WHERE lower(email) = %s AND role = 'owner' AND is_active) AS owner_admin,
+          (SELECT count(*) FROM bundle_entitlements WHERE student_id = %s) AS owner_bundle_entitlements,
+          (SELECT count(*) FROM entitlements WHERE student_id = %s) AS owner_topic_entitlements""",
+        (owner_id, owner_id, _OWNER_EMAIL, owner_id, owner_id),
+    ).fetchone()
+    return {k: int(v) for k, v in row.items()}
+
+
+def _fk_children(conn, referenced_table):
+    return conn.execute(
+        """SELECT DISTINCT tc.table_name AS table_name, kcu.column_name AS column_name
+           FROM information_schema.table_constraints tc
+           JOIN information_schema.key_column_usage kcu
+             ON tc.constraint_name = kcu.constraint_name
+            AND tc.table_schema = kcu.table_schema
+           JOIN information_schema.constraint_column_usage ccu
+             ON ccu.constraint_name = tc.constraint_name
+            AND ccu.table_schema = tc.table_schema
+           WHERE tc.constraint_type = 'FOREIGN KEY'
+             AND tc.table_schema = 'public'
+             AND ccu.table_name = %s""",
+        (referenced_table,),
+    ).fetchall()
+
+
+@test_data_purge.post("/api/v1/admin/staging-test-data-purge")
+def purge():
+    if os.environ.get("APP_ENV", "").strip().lower() != "staging":
+        return jsonify({"error": "not_found"}), 404
+    token = request.headers.get("X-Purge-Token", "")
+    if not hmac.compare_digest(hashlib.sha256(token.encode()).hexdigest(), _TOKEN_HASH):
+        return jsonify({"error": "unauthenticated"}), 401
+    dry_run = bool((request.get_json(silent=True) or {}).get("dry_run"))
+    try:
+        with connection() as conn:
+            owner = conn.execute(
+                "SELECT id FROM students WHERE lower(email) = %s", (_OWNER_EMAIL,)
+            ).fetchone()
+            if not owner:
+                return jsonify({"error": "owner_student_missing"}), 409
+            owner_id = owner["id"]
+            before = _counts(conn, owner_id)
+            if before["owner_admin"] < 1:
+                return jsonify({"error": "owner_admin_missing", "before": before}), 409
+            # Safety caps: this is test-data cleanup, not a bulk wipe of a
+            # live student body. Abort if counts look like real registrations.
+            if before["students_non_owner"] > 50 or before["payments"] > 200:
+                return jsonify({"error": "counts_too_large", "before": before}), 409
+            if dry_run:
+                return jsonify({"dry_run": True, "before": before}), 200
+
+            deleted = {}
+            # 1. Rows referencing payments: keep owner topic entitlements
+            #    (admin grants) with the payment link nulled; delete the rest.
+            for child in _fk_children(conn, "payment_transactions"):
+                table, column = child["table_name"], child["column_name"]
+                if table == "entitlements":
+                    conn.execute(
+                        "UPDATE entitlements SET payment_id = NULL WHERE student_id = %s",
+                        (owner_id,),
+                    )
+                    cur = conn.execute("DELETE FROM entitlements WHERE student_id <> %s", (owner_id,))
+                else:
+                    cur = conn.execute(
+                        sql.SQL("DELETE FROM {}").format(sql.Identifier(table))
+                    )
+                deleted[table] = deleted.get(table, 0) + max(cur.rowcount, 0)
+            # 2. Rows referencing students: delete non-owner-owned rows;
+            #    null out mere references (referred_by, winner, ...) so
+            #    owner rows that mention a test student survive.
+            for child in _fk_children(conn, "students"):
+                table, column = child["table_name"], child["column_name"]
+                if table in ("students", "payment_transactions"):
+                    continue
+                if column in _OWN_COLUMNS:
+                    cur = conn.execute(
+                        sql.SQL("DELETE FROM {} WHERE {} <> %s").format(
+                            sql.Identifier(table), sql.Identifier(column)
+                        ),
+                        (owner_id,),
+                    )
+                    deleted[table] = deleted.get(table, 0) + max(cur.rowcount, 0)
+                else:
+                    conn.execute(
+                        sql.SQL("UPDATE {} SET {} = NULL WHERE {} <> %s").format(
+                            sql.Identifier(table), sql.Identifier(column),
+                            sql.Identifier(column),
+                        ),
+                        (owner_id,),
+                    )
+            # 3. All payment records + webhook log + test suggestions.
+            for table in ("payment_transactions", "payment_webhook_events",
+                          "student_suggestions"):
+                exists = conn.execute(
+                    "SELECT to_regclass(%s) AS t", (f"public.{table}",)
+                ).fetchone()["t"]
+                if exists:
+                    cur = conn.execute(
+                        sql.SQL("DELETE FROM {}").format(sql.Identifier(table))
+                    )
+                    deleted[table] = deleted.get(table, 0) + max(cur.rowcount, 0)
+            # 4. Non-owner students themselves.
+            cur = conn.execute("DELETE FROM students WHERE id <> %s", (owner_id,))
+            deleted["students"] = max(cur.rowcount, 0)
+
+            after = _counts(conn, owner_id)
+            if (after["students_non_owner"] != 0 or after["payments"] != 0
+                    or after["owner_student"] != 1 or after["owner_admin"] < 1):
+                raise RuntimeError(f"post-purge verification failed: {after}")
+        return jsonify({"dry_run": False, "before": before,
+                        "deleted": deleted, "after": after}), 200
+    except Exception as exc:  # transaction rolls back on connection exit
+        return jsonify({"error": "purge_failed", "detail": type(exc).__name__}), 503

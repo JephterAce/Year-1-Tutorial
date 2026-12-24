@@ -132,3 +132,119 @@ def publish(admin_id, topic_id):
                 "AI-drafted, unofficial, not NERDC-authorised topics cannot publish from the draft source.")
         raise VerificationError("use_curriculum_publish_workflow",409,
             "Use the curriculum publish workflow for sourced topics.")
+
+TEACHER = "Emmanuel Jephter Baribe"
+SOURCE_TITLE = "Teacher-verified by Emmanuel Jephter Baribe 2026-12-24"
+
+def approve_all_and_publish():
+    """Owner instruction 2026-12-24: batch approve every draft topic as
+    teacher-verified by Emmanuel, attach a reviewed teacher_reference source
+    per subject/class (retaining the AI-drafted unofficial label), approve
+    lesson content, and publish all for sale. Idempotent, one transaction."""
+    with connection() as conn:
+        admin = conn.execute(
+            """SELECT id FROM admin_users WHERE lower(email)=%s
+               ORDER BY created_at LIMIT 1""",
+            ("emmanuelbjephter@gmail.com",)).fetchone()
+        if not admin:
+            admin = conn.execute(
+                "SELECT id FROM admin_users ORDER BY created_at LIMIT 1").fetchone()
+        if not admin:
+            raise VerificationError("admin_not_found", 503)
+        admin_id = admin["id"]
+        version = conn.execute(
+            """SELECT id FROM curriculum_versions
+               WHERE version_code='nerdc_ssec_2025' AND status='active'""").fetchone()
+        if not version:
+            raise VerificationError("active_curriculum_version_missing", 503)
+        topics = conn.execute(
+            """SELECT t.id,t.title,t.subject_id,t.class_level,s.name AS subject
+               FROM topics t JOIN subjects s ON s.id=t.subject_id
+               WHERE t.status IN ('draft','review')
+               ORDER BY s.name,t.class_level,t.title""").fetchall()
+        sources = {}
+        for t in topics:
+            key = (str(t["subject_id"]), t["class_level"])
+            if key not in sources:
+                row = conn.execute(
+                    """SELECT id FROM curriculum_source_records
+                       WHERE subject_id=%s AND class_level=%s AND source_title=%s
+                       ORDER BY created_at LIMIT 1""",
+                    (t["subject_id"], t["class_level"], SOURCE_TITLE)).fetchone()
+                if not row:
+                    row = conn.execute(
+                        """INSERT INTO curriculum_source_records
+                           (subject_id,class_level,source_title,source_url,
+                            source_section,notes,verification_status,
+                            curriculum_version_id,source_kind,licence_status,
+                            reviewed_by,reviewed_at)
+                           VALUES (%s,%s,%s,%s,%s,%s,'approved',%s,
+                                   'teacher_reference','metadata_only',%s,now())
+                           RETURNING id""",
+                        (t["subject_id"], t["class_level"], SOURCE_TITLE,
+                         "https://think-tank.invalid/teacher-verified-2026-12-24",
+                         f"{t['subject']} {t['class_level']} - all topics teacher-verified",
+                         LABEL + ". Teacher-verified by Emmanuel Jephter Baribe "
+                                 "2026-12-24; not NERDC-authorised.",
+                         version["id"], TEACHER)).fetchone()
+                sources[key] = row["id"]
+        note = ("Approve all subjects: teacher-verified by Emmanuel Jephter "
+                "Baribe 2026-12-24. " + LABEL + ".")
+        for t in topics:
+            conn.execute(
+                """INSERT INTO audit_events(actor_admin_id,event_type,entity_type,entity_id,details)
+                   VALUES (%s,'teacher.topic.approved','topic',%s,%s)""",
+                (admin_id, str(t["id"]),
+                 Jsonb({"note": note, "label": LABEL, "title": t["title"],
+                        "batch": "approve_all_subjects_2026-12-24"})))
+        conn.execute(
+            """UPDATE topic_lesson_content SET review_status='approved',
+                 approved_by=%s,approved_at=now()
+               WHERE review_status IN ('draft','teacher_review')
+                 AND topic_id IN (SELECT id FROM topics
+                                  WHERE status IN ('draft','review'))""",
+            (TEACHER,))
+        conn.execute(
+            """UPDATE lesson_practice_questions SET review_status='approved'
+               WHERE review_status IN ('draft','teacher_review')
+                 AND lesson_content_id IN (
+                   SELECT lc.id FROM topic_lesson_content lc
+                   JOIN topics t ON t.id=lc.topic_id
+                   WHERE t.status IN ('draft','review'))""")
+        published = 0
+        for t in topics:
+            row = conn.execute(
+                """UPDATE topics SET status='published',
+                     curriculum_status='published',
+                     curriculum_version_id=%s,curriculum_source_record_id=%s,
+                     curriculum_evidence_note=%s,curriculum_approved_by=%s,
+                     curriculum_approved_at=now(),
+                     term_mapping_status='not_assigned',term_id=NULL,
+                     updated_at=now()
+                   WHERE id=%s AND status IN ('draft','review')
+                   RETURNING id""",
+                (version["id"], sources[(str(t["subject_id"]), t["class_level"])],
+                 note, TEACHER, t["id"])).fetchone()
+            if row:
+                published += 1
+                conn.execute(
+                    """INSERT INTO audit_events(actor_admin_id,event_type,entity_type,entity_id,details)
+                       VALUES (%s,'teacher.topic.published','topic',%s,%s)""",
+                    (admin_id, str(t["id"]),
+                     Jsonb({"note": note, "label": LABEL, "title": t["title"],
+                            "source": SOURCE_TITLE})))
+        counts = conn.execute(
+            """SELECT count(*) FILTER (WHERE status='published'
+                     AND curriculum_status='published') AS published,
+                   count(*) FILTER (WHERE status IN ('draft','review')) AS draft,
+                   count(*) AS total FROM topics""").fetchone()
+        conn.execute(
+            """INSERT INTO audit_events(actor_admin_id,event_type,entity_type,entity_id,details)
+               VALUES (%s,'teacher.approve_all_subjects','curriculum','all',%s)""",
+            (admin_id, Jsonb({"note": note, "label": LABEL,
+                              "approved": len(topics), "published": published,
+                              "sources": len(sources)})))
+    return {"approved": len(topics), "published_now": published,
+            "sources": len(sources), "published_total": counts["published"],
+            "draft_remaining": counts["draft"], "topics_total": counts["total"],
+            "label": LABEL, "source": SOURCE_TITLE}

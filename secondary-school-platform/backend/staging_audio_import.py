@@ -111,8 +111,13 @@ def _import_one(item):
     object_key = f"topics/{topic_id}/{asset_type}/import-{uuid4().hex}.mp3"
     try:
         put_private_audio_object(object_key, io.BytesIO(data), "audio/mpeg", size)
-    except AudioStorageError:
-        return {"file": filename, "status": "storage_unavailable"}
+    except AudioStorageError as exc:
+        cause = exc.__cause__
+        detail = type(cause).__name__ if cause else type(exc).__name__
+        resp = getattr(cause, "response", None) or {}
+        code = (resp.get("Error") or {}).get("Code", "")
+        return {"file": filename, "status": "storage_unavailable",
+                "error": f"{detail}:{code}"[:120]}
     try:
         with connection() as conn:
             asset = conn.execute(
@@ -163,8 +168,16 @@ def audio_import_status():
                WHERE review_status='approved'
                  AND asset_type IN ('teacher_audio','podcast_audio')"""
         ).fetchone()["n"]
+    from audio_storage import storage_config_diagnostics
+    try:
+        diag = storage_config_diagnostics()
+    except Exception:
+        diag = {}
     return jsonify({"slots": {r["status"]: int(r["n"]) for r in rows},
-                    "approved_assets": int(approved)}), 200
+                    "approved_assets": int(approved),
+                    "storage": {k: diag.get(k) for k in
+                                ("bucket", "region", "endpoint_account_id",
+                                 "access_key_id_suffix")}}), 200
 
 
 @staging_audio_import.post("/api/v1/staging/audio-import/verify-stream")

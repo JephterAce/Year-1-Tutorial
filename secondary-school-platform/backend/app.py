@@ -414,6 +414,34 @@ def _current_student(require_csrf=False):
     return session
 
 
+def _owner_preview(student):
+    """True for the signed-in owner/admin previewing draft lessons.
+
+    Draft (AI-drafted, teacher-unverified) topics stay unpublished for
+    students/public. The owner must still open them to verify: either an
+    active admin session, or a student account whose email is an active
+    admin_users row. Fail closed on any error.
+    """
+    if not student:
+        return False
+    try:
+        from admin_auth import authenticate_admin
+        if authenticate_admin(request.cookies.get("learnwise_admin_session")):
+            return True
+    except Exception:
+        pass
+    try:
+        from database import connection
+        with connection() as conn:
+            row = conn.execute(
+                "SELECT 1 FROM admin_users WHERE lower(email)=lower(%s) "
+                "AND is_active=true LIMIT 1",
+                (student.get("email") or "",)).fetchone()
+        return bool(row)
+    except Exception:
+        return False
+
+
 @app.get("/api/v1/auth/me")
 def current_student():
     student = _current_student()
@@ -676,7 +704,7 @@ def read_lesson_content(topic_id):
     if not student:
         return jsonify({"error": "unauthenticated"}), 401
     try:
-        return jsonify(get_lesson_content(student["student_id"], topic_id)), 200
+        return jsonify(get_lesson_content(student["student_id"], topic_id, preview=_owner_preview(student))), 200
     except LessonContentError as exc:
         return jsonify({"error": exc.code, "message": str(exc)}), exc.status
     except Exception:
@@ -695,7 +723,8 @@ def answer_lesson_practice(topic_id, question_id):
         return jsonify({"error": "answer_required"}), 400
     try:
         return jsonify(check_practice_answer(
-            student["student_id"], topic_id, question_id, data["answer"]
+            student["student_id"], topic_id, question_id, data["answer"],
+            preview=_owner_preview(student)
         )), 200
     except LessonContentError as exc:
         return jsonify({"error": exc.code, "message": str(exc)}), exc.status
@@ -711,7 +740,7 @@ def complete_lesson_topic(topic_id):
     if not student:
         return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
     try:
-        return jsonify(mark_topic_complete(student["student_id"], topic_id)), 200
+        return jsonify(mark_topic_complete(student["student_id"], topic_id, preview=_owner_preview(student))), 200
     except LessonContentError as exc:
         return jsonify({"error": exc.code, "message": str(exc)}), exc.status
     except Exception:
@@ -1551,20 +1580,22 @@ def create_private_audio_access(topic_id, asset_id):
     student = _current_student(require_csrf=True)
     if not student:
         return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    preview = _owner_preview(student)
     try:
         with connection() as conn:
             row = conn.execute(
                 f"""SELECT a.storage_key FROM lesson_assets a
                    JOIN topics t ON t.id=a.topic_id
-                   WHERE a.id=%s AND a.topic_id=%s AND t.status='published'
+                   WHERE a.id=%s AND a.topic_id=%s
+                     AND (t.status='published' OR %s)
                      AND a.review_status='approved'
                      AND a.asset_type IN ('teacher_audio','podcast_audio')
                      AND {podcast_gate_clause(conn)}
-                     AND EXISTS (SELECT 1 FROM entitlements e
+                     AND (%s OR EXISTS (SELECT 1 FROM entitlements e
                                  WHERE e.student_id=%s AND e.topic_id=t.id
                                    AND e.revoked_at IS NULL
-                                   {entitlement_style_clause(conn)})""",
-                (asset_id, topic_id, student["student_id"]),
+                                   {entitlement_style_clause(conn)}))""",
+                (asset_id, topic_id, preview, preview, student["student_id"]),
             ).fetchone()
         if not row:
             return jsonify({"error": "audio_not_available"}), 404
@@ -1595,6 +1626,7 @@ def stream_private_audio(topic_id, asset_id):
     student = _current_student()
     if not student:
         return jsonify({"error": "unauthenticated"}), 401
+    preview = _owner_preview(student)
     try:
         token = request.cookies.get("learnwise_audio_access", "")
         claims = verify_audio_token(token)
@@ -1604,15 +1636,16 @@ def stream_private_audio(topic_id, asset_id):
             row = conn.execute(
                 f"""SELECT a.storage_key,a.mime_type FROM lesson_assets a
                    JOIN topics t ON t.id=a.topic_id
-                   WHERE a.id=%s AND a.topic_id=%s AND t.status='published'
+                   WHERE a.id=%s AND a.topic_id=%s
+                     AND (t.status='published' OR %s)
                      AND a.review_status='approved'
                      AND a.asset_type IN ('teacher_audio','podcast_audio')
                      AND {podcast_gate_clause(conn)}
-                     AND EXISTS (SELECT 1 FROM entitlements e
+                     AND (%s OR EXISTS (SELECT 1 FROM entitlements e
                                  WHERE e.student_id=%s AND e.topic_id=t.id
                                    AND e.revoked_at IS NULL
-                                   {entitlement_style_clause(conn)})""",
-                (asset_id, topic_id, student["student_id"]),
+                                   {entitlement_style_clause(conn)}))""",
+                (asset_id, topic_id, preview, preview, student["student_id"]),
             ).fetchone()
         if not row or claims.get("key") != row["storage_key"]:
             return jsonify({"error": "audio_access_denied"}), 403
@@ -1667,6 +1700,7 @@ def request_topic_audio(topic_id, audio_style):
     student = _current_student(require_csrf=(request.method == "POST"))
     if not student:
         return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    preview = _owner_preview(student)
     try:
         style = normalise_audio_style(audio_style, default=None)
     except AudioLessonError as exc:
@@ -1677,9 +1711,9 @@ def request_topic_audio(topic_id, audio_style):
             topic = conn.execute(
                 """SELECT t.id,t.title,t.class_level,s.slug AS subject_slug
                    FROM topics t JOIN subjects s ON s.id=t.subject_id
-                   WHERE t.id=%s AND t.status='published'
-                     AND t.curriculum_status='published'""",
-                (topic_id,)).fetchone()
+                   WHERE t.id=%s AND ((t.status='published'
+                     AND t.curriculum_status='published') OR %s)""",
+                (topic_id, preview)).fetchone()
             if not topic:
                 return jsonify({"error": "topic_not_found"}), 404
             entitled = conn.execute(
@@ -1689,7 +1723,7 @@ def request_topic_audio(topic_id, audio_style):
                       {entitlement_style_clause(conn, "'" + asset_type + "'")}
                     LIMIT 1""",
                 (student["student_id"], topic_id)).fetchone()
-            if not entitled:
+            if not entitled and not preview:
                 return jsonify({
                     "error": "audio_not_entitled",
                     "message": f"This topic is still locked, your padi - unlock "
@@ -1763,6 +1797,7 @@ def get_student_topic(topic_id):
     # purchase can be exercised. It is never honoured outside APP_ENV=staging.
     qa_fixture_allowed = (os.environ.get("APP_ENV", "").strip().lower() == "staging"
                           and _feature_enabled("STAGING_QA_TOPIC_ENABLED"))
+    preview = _owner_preview(student)
     try:
         with connection() as conn:
             topic = conn.execute(
@@ -1771,11 +1806,13 @@ def get_student_topic(topic_id):
                    FROM topics t JOIN subjects s ON s.id=t.subject_id
                    LEFT JOIN curriculum_versions cv ON cv.id=t.curriculum_version_id
                    LEFT JOIN curriculum_source_records csr ON csr.id=t.curriculum_source_record_id
-                   WHERE t.id=%s AND t.status='published' AND t.curriculum_status='published'
-                     AND ((cv.version_code='nerdc_ssec_2025'
+                   WHERE t.id=%s AND t.status<>'archived'
+                     AND ((t.status='published' AND t.curriculum_status='published'
+                           AND cv.version_code='nerdc_ssec_2025'
                            AND csr.verification_status='approved')
-                          OR (%s AND t.title LIKE %s))""",
-                (topic_id, qa_fixture_allowed, "[QA TEST]%"),
+                          OR (%s AND t.title LIKE %s)
+                          OR %s)""",
+                (topic_id, qa_fixture_allowed, "[QA TEST]%", preview),
             ).fetchone()
             if not topic:
                 return jsonify({"error": "topic_not_found"}), 404
@@ -1789,7 +1826,9 @@ def get_student_topic(topic_id):
                    WHERE student_id=%s AND topic_id=%s AND revoked_at IS NULL""",
                 (student["student_id"], topic_id),
             ).fetchall()
-            entitlement = bool(entitlement_rows)
+            entitlement = bool(entitlement_rows) or preview
+            if preview:
+                entitlement_rows = [{"audio_style": None}]
             if any(r["audio_style"] is None for r in entitlement_rows):
                 owned_styles = ["normal", "podcast"]
             else:
@@ -1857,6 +1896,10 @@ def get_student_topic(topic_id):
         result = {key: (str(value) if key == "id" else value)
                   for key, value in topic.items()}
         result["has_access"] = bool(entitlement)
+        result["preview"] = bool(preview)
+        if preview:
+            result["preview_label"] = ("Owner preview - AI-drafted, unofficial, "
+                                       "not NERDC-authorised; not published")
         result["owned_audio_styles"] = owned_styles
         result["audio_options"] = audio_options(owned_styles, availability)
         result["videos"] = videos
@@ -2257,7 +2300,32 @@ def exam_resources_catalogue():
 @app.get("/api/v1/modules")
 def course_modules():
     from test_centre import modules
-    return jsonify(modules()), 200
+    data = modules()
+    # Signed-in users get clickable topic links (lesson API still guards
+    # draft/entitlement access). Anonymous catalogue stays plain titles.
+    if _current_student() and os.environ.get("DATABASE_URL"):
+        try:
+            from database import connection
+            with connection() as conn:
+                rows = conn.execute(
+                    """SELECT t.id,t.title,t.class_level,s.slug AS subject_slug
+                       FROM topics t JOIN subjects s ON s.id=t.subject_id
+                       WHERE t.status<>'archived'""").fetchall()
+            index = {(r["subject_slug"], r["class_level"], r["title"]): str(r["id"])
+                     for r in rows}
+            for group in data.get("groups", []):
+                group["topic_links"] = [
+                    {"title": title,
+                     "topic_id": index.get((group.get("subject_slug"),
+                                            group.get("class_level"), title)),
+                     "url": ("/lesson.html?topic=" + index[(group.get("subject_slug"),
+                             group.get("class_level"), title)])
+                            if index.get((group.get("subject_slug"),
+                                          group.get("class_level"), title)) else None}
+                    for title in group.get("topics", [])]
+        except Exception:
+            app.logger.exception("Modules topic link enrichment failed")
+    return jsonify(data), 200
 
 
 @app.post("/api/v1/test-centre/attempts")

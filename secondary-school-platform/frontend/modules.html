@@ -35,7 +35,7 @@ fetch("/api/v1/modules",{credentials:"same-origin"}).then(r=>r.json()).then(d=>{
   const summary=document.createElement("summary");
   summary.textContent=g.subject+" · "+g.class_level+" ("+g.topics.length+" topics — open am, pick your own)";
   const ul=document.createElement("ul");
-  g.topics.forEach(t=>{const li=document.createElement("li");li.textContent=t;ul.append(li)});
+  (g.topic_links||g.topics.map(t=>({title:t}))).forEach(t=>{const li=document.createElement("li");if(t.url){const a=document.createElement("a");a.href=t.url;a.textContent=t.title;li.append(a)}else{li.textContent=t.title}ul.append(li)});
   const p=document.createElement("p");
   const a=document.createElement("a");a.href="/test-centre";
   a.textContent="Test yourself: "+g.class_level+" "+g.subject+" after-test";

@@ -20,26 +20,28 @@ def _require_entitlement(conn, student_id, topic_id):
         raise LessonContentError("entitlement_required", "Unlock this lesson, your padi, to open its notes and practice: Normal audio is \u20a61,000 for this topic (one clear voice + Short video), Podcast is \u20a62,000 (two hosts + Short, Medium and Long videos, transcript and notes). Stream on Think Tank only.", 402)
 
 
-def get_lesson_content(student_id, topic_id):
+def get_lesson_content(student_id, topic_id, preview=False):
     with connection() as conn:
-        _require_entitlement(conn, student_id, topic_id)
+        if not preview:
+            _require_entitlement(conn, student_id, topic_id)
         row = conn.execute(
             """SELECT c.id,c.version,c.content_json
                FROM topic_lesson_content c
                JOIN topics t ON t.id=c.topic_id
-               WHERE c.topic_id=%s AND c.review_status='approved'
-                 AND t.status='published' AND t.curriculum_status='published'
+               WHERE c.topic_id=%s AND (c.review_status='approved' OR %s)
+                 AND ((t.status='published' AND t.curriculum_status='published') OR %s)
                ORDER BY c.version DESC LIMIT 1""",
-            (topic_id,),
+            (topic_id, preview, preview),
         ).fetchone()
         if not row:
             raise LessonContentError("lesson_content_unavailable", "Reviewed lesson notes for this topic are not ready yet - no wahala, check back soon, your padi.", 404)
         questions = conn.execute(
             """SELECT id,question_type,prompt,options,points,sort_order
                FROM lesson_practice_questions
-               WHERE topic_id=%s AND lesson_content_id=%s AND review_status='approved'
+               WHERE topic_id=%s AND lesson_content_id=%s
+                 AND (review_status='approved' OR %s)
                ORDER BY sort_order,id""",
-            (topic_id, row["id"]),
+            (topic_id, row["id"], preview),
         ).fetchall()
     content = row["content_json"] if isinstance(row["content_json"], dict) else {}
     if not content.get("summary"):
@@ -69,22 +71,24 @@ def get_lesson_content(student_id, topic_id):
     }
 
 
-def check_practice_answer(student_id, topic_id, question_id, answer):
+def check_practice_answer(student_id, topic_id, question_id, answer, preview=False):
     if not isinstance(answer, (str, int, float, bool)):
         raise LessonContentError("invalid_answer", "Enter an answer first, your padi - even a try helps you learn.")
     if isinstance(answer, str) and len(answer) > 100:
         raise LessonContentError("invalid_answer", "Your answer is too long - keep it short and clear, like in the exam hall.")
     with connection() as conn:
-        _require_entitlement(conn, student_id, topic_id)
+        if not preview:
+            _require_entitlement(conn, student_id, topic_id)
         row = conn.execute(
             """SELECT q.question_type,q.answer_key,q.explanation
                FROM lesson_practice_questions q
                JOIN topic_lesson_content c ON c.id=q.lesson_content_id
                JOIN topics t ON t.id=q.topic_id
-               WHERE q.id=%s AND q.topic_id=%s AND q.review_status='approved'
-                 AND c.review_status='approved'
-                 AND t.status='published' AND t.curriculum_status='published'""",
-            (question_id, topic_id),
+               WHERE q.id=%s AND q.topic_id=%s
+                 AND (q.review_status='approved' OR %s)
+                 AND (c.review_status='approved' OR %s)
+                 AND ((t.status='published' AND t.curriculum_status='published') OR %s)""",
+            (question_id, topic_id, preview, preview, preview),
         ).fetchone()
         if not row:
             raise LessonContentError("practice_unavailable", "This practice question is not available right now - try the next one, your padi.", 404)
@@ -109,16 +113,17 @@ def check_practice_answer(student_id, topic_id, question_id, answer):
     return {"correct": correct, "explanation": row["explanation"]}
 
 
-def mark_topic_complete(student_id, topic_id):
+def mark_topic_complete(student_id, topic_id, preview=False):
     with connection() as conn:
-        _require_entitlement(conn, student_id, topic_id)
+        if not preview:
+            _require_entitlement(conn, student_id, topic_id)
         content = conn.execute(
             """SELECT c.id FROM topic_lesson_content c
                JOIN topics t ON t.id=c.topic_id
-               WHERE c.topic_id=%s AND c.review_status='approved'
-                 AND t.status='published' AND t.curriculum_status='published'
+               WHERE c.topic_id=%s AND (c.review_status='approved' OR %s)
+                 AND ((t.status='published' AND t.curriculum_status='published') OR %s)
                ORDER BY c.version DESC LIMIT 1""",
-            (topic_id,),
+            (topic_id, preview, preview),
         ).fetchone()
         if not content:
             raise LessonContentError("lesson_content_unavailable", "Reviewed lesson notes for this topic are not ready yet - no wahala, check back soon, your padi.", 404)

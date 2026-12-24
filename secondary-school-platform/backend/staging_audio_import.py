@@ -338,3 +338,83 @@ def audio_import_storage_usage():
             out[name] = {"configured": True, "bucket": cfg["bucket"],
                          "error": type(exc).__name__}
     return jsonify(out), 200
+
+
+@staging_audio_import.post("/api/v1/staging/audio-import/direct")
+def audio_import_direct():
+    """Direct multipart upload (avoids temporary public links)."""
+    guard = _guard()
+    if guard:
+        return guard
+    import json as _json
+    meta = _json.loads(request.form.get("meta", "[]"))
+    if not isinstance(meta, list) or not 1 <= len(meta) <= MAX_ITEMS:
+        return jsonify({"error": "invalid_items"}), 400
+    results = []
+    for idx, item in enumerate(meta):
+        f = request.files.get(f"file{idx}")
+        if f is None:
+            results.append({"file": item.get("filename"), "status": "missing_file"})
+            continue
+        data = f.read(MAX_BYTES + 1)
+        if len(data) != item.get("size") or hashlib.sha256(data).hexdigest() != str(item.get("sha256", "")).lower():
+            results.append({"file": item.get("filename"), "status": "size_or_sha_mismatch"})
+            continue
+        # Reuse _import_one storage/db path via inline copy of its tail:
+        results.append(_store_imported(item, data))
+    return jsonify({"results": results}), 200
+
+
+def _store_imported(item, data):
+    from audio_lessons import AUDIO_PRODUCTS
+    from audio_storage import (AudioStorageError, delete_private_audio_object,
+                               put_private_audio_object)
+    from database import connection
+    subject = str(item.get("subject_slug", "")); class_level = str(item.get("class_level", ""))
+    title = str(item.get("topic_title", "")); style = str(item.get("audio_style", ""))
+    size = item.get("size"); filename = str(item.get("filename", "audio.mp3"))[:255]
+    if style not in AUDIO_PRODUCTS or not isinstance(size, int):
+        return {"file": filename, "status": "invalid_item"}
+    asset_type = AUDIO_PRODUCTS[style]["asset_type"]
+    with connection() as conn:
+        slot = conn.execute(
+            """SELECT s.* FROM topic_audio_slots s WHERE s.subject_slug=%s
+               AND s.class_level=%s AND s.topic_title=%s AND s.audio_style=%s""",
+            (subject, class_level, title, style)).fetchone()
+        if not slot:
+            return {"file": filename, "status": "slot_not_found"}
+        if slot["status"] == "ready" and slot["file_size_bytes"] == size and slot["asset_id"]:
+            return {"file": filename, "status": "already_ready"}
+        topic_id = slot["topic_id"]
+        if not topic_id:
+            m = conn.execute(
+                """SELECT t.id FROM topics t JOIN subjects sub ON sub.id=t.subject_id
+                   WHERE sub.slug=%s AND t.class_level=%s AND t.title=%s LIMIT 1""",
+                (subject, class_level, title)).fetchone()
+            if not m:
+                return {"file": filename, "status": "topic_not_loaded"}
+            topic_id = m["id"]
+        version = conn.execute(
+            """SELECT COALESCE(MAX(version),0)+1 AS v FROM lesson_assets
+               WHERE topic_id=%s AND asset_type=%s""", (topic_id, asset_type)).fetchone()["v"]
+    object_key = f"topics/{topic_id}/{asset_type}/import-{uuid4().hex}.mp3"
+    try:
+        put_private_audio_object(object_key, io.BytesIO(data), "audio/mpeg", size)
+    except AudioStorageError as exc:
+        return {"file": filename, "status": "storage_unavailable", "error": type(exc).__name__}
+    try:
+        with connection() as conn:
+            asset = conn.execute(
+                """INSERT INTO lesson_assets (topic_id,asset_type,storage_key,mime_type,version,review_status)
+                   VALUES (%s,%s,%s,'audio/mpeg',%s,'approved') RETURNING id""",
+                (topic_id, asset_type, object_key, version)).fetchone()
+            conn.execute(
+                """UPDATE topic_audio_slots SET topic_id=%s, asset_id=%s, status='ready',
+                   original_filename=%s, mime_type='audio/mpeg', file_size_bytes=%s,
+                   uploaded_at=now(), updated_at=now() WHERE id=%s""",
+                (topic_id, asset["id"], filename, size, slot["id"]))
+    except Exception:
+        try: delete_private_audio_object(object_key)
+        except Exception: pass
+        return {"file": filename, "status": "db_failed"}
+    return {"file": filename, "status": "ready"}

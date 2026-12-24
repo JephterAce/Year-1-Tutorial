@@ -120,7 +120,8 @@ def purge():
             #    owner rows that mention a test student survive.
             for child in _fk_children(conn, "students"):
                 table, column = child["table_name"], child["column_name"]
-                if table in ("students", "payment_transactions"):
+                if table in ("students", "payment_transactions", "audit_events"):
+                    # audit_events is immutable for the app role by design.
                     continue
                 if column in _OWN_COLUMNS:
                     cur = conn.execute(

@@ -42,17 +42,16 @@ def _counts(conn, owner_id):
 
 def _fk_children(conn, referenced_table):
     return conn.execute(
-        """SELECT DISTINCT tc.table_name AS table_name, kcu.column_name AS column_name
-           FROM information_schema.table_constraints tc
-           JOIN information_schema.key_column_usage kcu
-             ON tc.constraint_name = kcu.constraint_name
-            AND tc.table_schema = kcu.table_schema
-           JOIN information_schema.constraint_column_usage ccu
-             ON ccu.constraint_name = tc.constraint_name
-            AND ccu.table_schema = tc.table_schema
-           WHERE tc.constraint_type = 'FOREIGN KEY'
-             AND tc.table_schema = 'public'
-             AND ccu.table_name = %s""",
+        """SELECT DISTINCT child.relname AS table_name, att.attname AS column_name
+           FROM pg_constraint con
+           JOIN pg_class child ON child.oid = con.conrelid
+           JOIN pg_class parent ON parent.oid = con.confrelid
+           JOIN pg_namespace ns ON ns.oid = child.relnamespace
+           JOIN pg_attribute att
+             ON att.attrelid = child.oid AND att.attnum = ANY (con.conkey)
+           WHERE con.contype = 'f'
+             AND ns.nspname = 'public'
+             AND parent.relname = %s""",
         (referenced_table,),
     ).fetchall()
 

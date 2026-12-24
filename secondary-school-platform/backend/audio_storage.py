@@ -68,6 +68,44 @@ def storage_config_diagnostics():
     }
 
 
+def _r2_config():
+    """Optional Cloudflare R2 config (existing DATA_EXPORT_*/R2_* env).
+
+    The legacy Neon S3 audio bucket hit its free quota at ~1,274 files
+    (QuotaExceeded, 2026-12-24). New writes go to R2 (10GB free); reads
+    fall back to the legacy bucket so already-imported audio still streams.
+    """
+    cfg = {
+        "access_key_id": os.environ.get("DATA_EXPORT_AWS_ACCESS_KEY_ID") or os.environ.get("R2_ACCESS_KEY_ID", ""),
+        "secret_access_key": os.environ.get("DATA_EXPORT_AWS_SECRET_ACCESS_KEY") or os.environ.get("R2_SECRET_ACCESS_KEY", ""),
+        "endpoint_url": os.environ.get("DATA_EXPORT_AWS_ENDPOINT_URL_S3") or os.environ.get("R2_ENDPOINT_URL", ""),
+        "region": os.environ.get("DATA_EXPORT_AWS_REGION") or os.environ.get("R2_REGION", "auto"),
+        "bucket": os.environ.get("DATA_EXPORT_STORAGE_BUCKET") or os.environ.get("R2_BUCKET_NAME", ""),
+    }
+    if not all(isinstance(v, str) and v.strip() for v in cfg.values()):
+        return None
+    if not cfg["endpoint_url"].startswith("https://"):
+        return None
+    if ".r2.cloudflarestorage.com" in cfg["endpoint_url"].lower():
+        cfg["region"] = "auto"
+    return cfg
+
+def _read_configs():
+    configs = []
+    r2 = _r2_config()
+    if r2:
+        configs.append(r2)
+    try:
+        legacy = storage_config()
+    except AudioStorageError:
+        legacy = None
+    if legacy and legacy not in configs:
+        configs.append(legacy)
+    if not configs:
+        raise AudioStorageError("Private object storage is not configured.")
+    return configs
+
+
 def _s3_client(cfg):
     import boto3
     from botocore.config import Config
@@ -87,7 +125,7 @@ def put_private_audio_object(object_key, fileobj, content_type, content_length):
     if isinstance(content_length, bool) or not isinstance(content_length, int) or not 1 <= content_length <= 100 * 1024 * 1024:
         raise AudioStorageError("Audio file must be between 1 byte and 100 MB.")
     try:
-        cfg = storage_config()
+        cfg = _read_configs()[0]
         client = _s3_client(cfg)
         result = client.put_object(
             Bucket=cfg["bucket"], Key=key, Body=fileobj,
@@ -103,8 +141,11 @@ def put_private_audio_object(object_key, fileobj, content_type, content_length):
 def delete_private_audio_object(object_key):
     key = validate_object_key(object_key)
     try:
-        cfg = storage_config()
-        _s3_client(cfg).delete_object(Bucket=cfg["bucket"], Key=key)
+        for cfg in _read_configs():
+            try:
+                _s3_client(cfg).delete_object(Bucket=cfg["bucket"], Key=key)
+            except Exception:
+                pass
     except AudioStorageError:
         raise
     except Exception as exc:
@@ -112,7 +153,16 @@ def delete_private_audio_object(object_key):
 
 def get_private_audio_object(object_key, range_header=None):
     key = validate_object_key(object_key)
-    cfg = storage_config()
+    configs = _read_configs()
+    last_exc = None
+    for cfg in configs:
+        try:
+            return _get_from(cfg, key, range_header)
+        except AudioStorageError as exc:
+            last_exc = exc
+    raise last_exc or AudioStorageError("Private audio object is unavailable.")
+
+def _get_from(cfg, key, range_header=None):
     try:
         params = {"Bucket": cfg["bucket"], "Key": key}
         if range_header:

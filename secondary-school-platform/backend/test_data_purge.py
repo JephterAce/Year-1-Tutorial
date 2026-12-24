@@ -80,9 +80,21 @@ def purge():
             if before["students_non_owner"] > 50 or before["payments"] > 200:
                 return jsonify({"error": "counts_too_large", "before": before}), 409
             if dry_run:
+                tables = sorted({c["table_name"] for c in
+                                 _fk_children(conn, "payment_transactions")
+                                 + _fk_children(conn, "students")}
+                                | {"students", "payment_transactions",
+                                   "payment_webhook_events", "student_suggestions"})
+                privileges = {}
+                for table in tables:
+                    row = conn.execute(
+                        """SELECT has_table_privilege(current_user, %s, 'DELETE') AS can_delete,
+                                  has_table_privilege(current_user, %s, 'UPDATE') AS can_update""",
+                        (f"public.{table}", f"public.{table}"),
+                    ).fetchone()
+                    privileges[table] = {k: bool(v) for k, v in row.items()}
                 return jsonify({"dry_run": True, "before": before,
-                                "payment_children": _fk_children(conn, "payment_transactions"),
-                                "student_children": _fk_children(conn, "students")}), 200
+                                "privileges": privileges}), 200
 
             deleted = {}
             # 1. Rows referencing payments: keep owner topic entitlements

@@ -2373,6 +2373,26 @@ def admin_analytics_summary():
     except Exception:
         app.logger.exception("Analytics summary failed"); return jsonify({"error":"analytics_unavailable"}),503
 
+@app.get("/api/v1/admin/finance/summary")
+def admin_finance_summary():
+    session,error=_broadcast_admin()
+    if error: return error
+    from finance import finance_summary
+    return jsonify(finance_summary(request.args.get("days",30))),200
+
+@app.get("/api/v1/admin/finance/export.csv")
+def admin_finance_csv():
+    if not _current_admin(): return redirect("/admin/login")
+    from finance import finance_csv
+    from flask import Response
+    return Response(finance_csv(request.args.get("days",30)),mimetype="text/csv",headers={"Content-Disposition":"attachment; filename=think-tank-earnings.csv","Cache-Control":"no-store"})
+
+@app.get("/admin/finance")
+def admin_finance_page():
+    if not _current_admin(): return redirect("/admin/login")
+    response=send_from_directory(_ADMIN_DIR,"finance.html")
+    response.headers["Cache-Control"]="no-store"; return response
+
 @app.get("/admin/analytics")
 def admin_analytics_page():
     if not _current_admin(): return redirect("/admin/login")

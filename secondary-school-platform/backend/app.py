@@ -1534,6 +1534,8 @@ from admin_data_exports import admin_exports
 app.register_blueprint(admin_exports)
 from admin_moderation import admin_moderation
 app.register_blueprint(admin_moderation)
+from staging_audio_import import staging_audio_import  # TEMPORARY, staging-only, expires 2026-12-26
+app.register_blueprint(staging_audio_import)
 
 
 # Private lesson audio: signed access is scoped to an approved asset and active entitlement.

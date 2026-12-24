@@ -76,5 +76,28 @@ html[data-theme="light"] img{filter:none}
 .tt-bot-selected{border-color:#4263eb!important;box-shadow:0 0 0 2px #fff,0 0 0 5px #4263eb}
 
 /* Final logo */
-.tt-logo{height:34px;width:auto;max-width:190px;object-fit:contain;background:#fff;border-radius:8px;padding:3px 8px;vertical-align:middle}
+.tt-logo{height:34px;width:auto;max-width:190px;object-fit:contain;background:transparent;border-radius:0;padding:0;vertical-align:middle}
 .brand .tt-logo{height:38px}
+
+/* Layout fixes 2026-12-24: logo/searchbank/controls/bottom overlays */
+.tt-logo{background:transparent!important;padding:0!important;border-radius:0!important;box-shadow:none!important}
+body:has(.sidebar) .tt-searchbank{margin-left:248px;width:calc(100% - 248px)}
+.sidebar{z-index:1200}
+.topbar{flex-wrap:wrap;height:auto!important;min-height:76px;row-gap:8px;padding-top:10px;padding-bottom:10px;top:66px}
+.topright{flex-wrap:wrap;justify-content:flex-end;min-width:0;row-gap:8px}
+.topright .search{min-width:0;flex:1 1 160px}
+.tt-tools{flex-wrap:wrap;row-gap:6px}
+.tt-tool{width:auto!important;min-width:40px;padding:0 12px;border-radius:99px;font-size:13px;font-weight:700;white-space:nowrap}
+body{padding-bottom:110px}
+.tt-bot-bubble{pointer-events:none}
+.tt-logo-mobile{display:none}
+@media(max-width:860px){
+ body:has(.sidebar) .tt-searchbank{margin-left:0;width:100%}
+ .tt-logo-mobile{display:block;height:30px;width:auto}
+ .topbar .crumb{display:none}
+ .topbar{top:62px;padding:8px 12px;min-height:56px}
+ .topright{gap:8px}
+ .tt-bot-wrap{bottom:152px;right:10px}
+ .tt-scaling-bar{bottom:88px!important}
+ body{padding-bottom:200px}
+}

@@ -181,3 +181,27 @@ a{color:#4e8a12}
  .tt-tool{height:28px!important;min-height:28px!important;padding:0 8px!important;font-size:11.5px!important}
  .btn,.btn.alt,a.btn{font-size:12px!important;padding:5px 9px!important;min-height:30px!important}
 }
+
+/* Day/Night distinct 2026-12-24: Day = white + subtle light green.
+   Night = dark readable (deep green-charcoal, light text). Toggle persists
+   via localStorage 'tt-theme' (pre-paint script + think-tank-features.js). */
+html[data-theme="light"]{--ink:#24331c;--muted:#64755c;--line:#e2eed6;--paper:#ffffff;--white:#ffffff;--mint:#f2f8ea;color-scheme:light}
+html[data-theme="dark"]{--ink:#eef6e4;--muted:#b7c9a6;--line:#33452a;--paper:#101a0c;--white:#182612;--mint:#1e3310;color-scheme:dark}
+html[data-theme="dark"] body{background:#101a0c!important;color:#eef6e4!important}
+html[data-theme="dark"] .card,html[data-theme="dark"] .panel,html[data-theme="dark"] .stat,html[data-theme="dark"] .subject,html[data-theme="dark"] .notice,html[data-theme="dark"] section.card,html[data-theme="dark"] .wrap .card{background:#182612!important;color:#eef6e4!important;border:1px solid #33452a!important;box-shadow:0 1px 3px rgba(0,0,0,.35)!important}
+html[data-theme="dark"] .top,html[data-theme="dark"] .topbar,html[data-theme="dark"] .sidebar,html[data-theme="dark"] header.top{background:#14200e!important;color:#eef6e4!important;border-color:#33452a!important}
+html[data-theme="dark"] .sidebar a,html[data-theme="dark"] .sidebar .nav{color:#dbecc8!important}
+html[data-theme="dark"] .sidebar .nav.active,html[data-theme="dark"] .sidebar .nav:hover{background:#243d12!important;color:#ffffff!important}
+html[data-theme="dark"] input,html[data-theme="dark"] select,html[data-theme="dark"] textarea{background:#0d1607!important;color:#eef6e4!important;border-color:#3a5a1e!important}
+html[data-theme="dark"] a{color:#b7e28a}
+html[data-theme="dark"] .muted{color:#b7c9a6!important}
+html[data-theme="dark"] .tt-searchbank{background:#14200e!important;border-bottom:1px solid #33452a!important}
+html[data-theme="dark"] .tt-searchbank input{background:#0d1607!important;color:#eef6e4!important;border-color:#3a5a1e!important}
+html[data-theme="dark"] .tt-bot-bubble{background:rgba(24,38,18,.96)!important;color:#eef6e4!important;border-color:#33452a}
+html[data-theme="dark"] .tt-scaling-bar{background:#182612!important;color:#eef6e4!important;border-color:#33452a}
+html[data-theme="dark"] .tt-scaling-bar a,html[data-theme="dark"] .tt-scaling-bar button{background:#243d12!important;color:#eef6e4!important}
+html[data-theme="dark"] .btn.alt{background:#243d12!important;color:#eef6e4!important;border-color:#33452a}
+html[data-theme="dark"] .tt-tools.tt-fixed{background:#182612;border-color:#33452a}
+html[data-theme="dark"] .tt-tool{background:#182612!important;color:#eef6e4!important;border-color:#33452a!important}
+html[data-theme="dark"] .tt-tool:hover{background:#243d12!important;border-color:#73c219!important}
+html[data-theme="dark"] table,html[data-theme="dark"] th,html[data-theme="dark"] td{color:#eef6e4;border-color:#33452a}

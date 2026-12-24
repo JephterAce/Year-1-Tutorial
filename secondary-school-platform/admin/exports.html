@@ -60,6 +60,14 @@
 </form>
 </section>
 <section class="card">
+<h2>Student database (Excel / CSV)</h2>
+<p class="muted">Owner-only download of every registered student: full name, email, gender, date of birth, age, class, school, phone, parent email, registration date and entitlements summary. No passwords or secrets. Every download is audit-logged. Keep the file private and delete copies you no longer need. The same export is emailed to the owner and uploaded to Google Drive at month-end.</p>
+<div class="actions" style="margin-top:12px">
+<a class="btn" href="/api/v1/admin/student-database-export?format=xlsx" download>Download Excel (.xlsx)</a>
+<a class="btn alt" href="/api/v1/admin/student-database-export?format=csv" download>Download CSV</a>
+</div>
+</section>
+<section class="card">
 <div class="row"><div><h2>Export jobs</h2><p class="muted" id="identity"></p></div><button class="btn alt" id="refresh" type="button">Refresh</button></div>
 <p id="queueMsg" class="msg" aria-live="polite"></p><div id="jobs"></div>
 </section>

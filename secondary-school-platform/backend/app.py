@@ -3179,21 +3179,6 @@ def _growth_send_owner_test():
         "sending_enabled": True}), 202
 
 
-# TEMPORARY one-time test trigger (remove after owner test email sent).
-_GROWTH_TEST_TOKEN_SHA256 = "8ebbe05962fb967f79e431f6b1e1dd6d7d13158ec53ad4469a93181e66c544c7"
-
-
-@app.post("/api/v1/admin/growth/send-test-once")
-def growth_send_test_once():
-    import hashlib as _hashlib
-    import hmac as _hmac
-    supplied = request.headers.get("X-Growth-Test-Token", "")
-    digest = _hashlib.sha256(supplied.encode()).hexdigest()
-    if not supplied or not _hmac.compare_digest(digest, _GROWTH_TEST_TOKEN_SHA256):
-        return jsonify({"error": "unauthenticated"}), 401
-    return _growth_send_owner_test()
-
-
 def _growth_now():
     from datetime import datetime, timezone
     return datetime.now(timezone.utc).isoformat()

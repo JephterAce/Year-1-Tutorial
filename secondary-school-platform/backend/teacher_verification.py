@@ -233,6 +233,21 @@ def approve_all_and_publish():
                     (admin_id, str(t["id"]),
                      Jsonb({"note": note, "label": LABEL, "title": t["title"],
                             "source": SOURCE_TITLE})))
+        # Archive any published topic with no lesson content (QA artefacts);
+        # all 1,190 real topics have lessons.
+        qa = conn.execute(
+            """UPDATE topics SET status='archived',curriculum_status='approved',
+                 updated_at=now()
+               WHERE status='published' AND NOT EXISTS (
+                 SELECT 1 FROM topic_lesson_content lc WHERE lc.topic_id=topics.id)
+               RETURNING id,title""").fetchall()
+        for q in qa:
+            conn.execute(
+                """INSERT INTO audit_events(actor_admin_id,event_type,entity_type,entity_id,details)
+                   VALUES (%s,'teacher.topic.archived_qa','topic',%s,%s)""",
+                (admin_id, str(q["id"]),
+                 Jsonb({"note": "Archived: no lesson content (QA artefact).",
+                        "title": q["title"]})))
         counts = conn.execute(
             """SELECT count(*) FILTER (WHERE status='published'
                      AND curriculum_status='published') AS published,
@@ -246,5 +261,5 @@ def approve_all_and_publish():
                               "sources": len(sources)})))
     return {"approved": len(topics), "published_now": published,
             "sources": len(sources), "published_total": counts["published"],
-            "draft_remaining": counts["draft"], "topics_total": counts["total"],
+            "draft_remaining": counts["draft"], "archived_qa": len(qa), "topics_total": counts["total"],
             "label": LABEL, "source": SOURCE_TITLE}

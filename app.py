@@ -141,6 +141,7 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS referrals (referee INTEGER PRIMARY KEY, referrer INTEGER, rewarded INTEGER DEFAULT 0, created TEXT)",
     "CREATE TABLE IF NOT EXISTS partners (tg_id INTEGER PRIMARY KEY, level INTEGER, partner INTEGER, waiting INTEGER DEFAULT 1)",
     "CREATE TABLE IF NOT EXISTS ai_usage (tg_id INTEGER, day TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, day))",
+    "CREATE TABLE IF NOT EXISTS suggestions (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, level INTEGER, category TEXT, text TEXT, norm TEXT, created TEXT, status TEXT DEFAULT 'new')",
     "CREATE TABLE IF NOT EXISTS funzone_reminders (tg_id INTEGER PRIMARY KEY, joined TEXT, last_sent TEXT, stage INTEGER DEFAULT 0)",
 ):
     db(_ddl)
@@ -502,7 +503,8 @@ LINKS_BTN = "My links"
 HELP_BTN = "Help"
 CONTACT_BTN = "Contact me"
 FUN_BTN = "Fun Zone"
-MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}]],
+SUGGEST_BTN = "Suggest a topic"
+MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}], [{"text": SUGGEST_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
 awaiting_email = {}  # uid -> (level, plan)
 
@@ -543,7 +545,8 @@ def do_start(uid, frm):
     send(uid, f"Welcome home, {esc(frm.get('first_name') or 'friend')}. If PSB has ever made you stare at your notes and ask, where do I even start, you are in the right place.\n\n"
               "    1. Audio lessons and notes for your level — learn in the bus, in your room, anywhere.\n"
               "    2. Video aids for every topic — see it clearly, understand it deeply, remember it in the exam hall.\n"
-              "    3. Free daily quiz, leaderboard and study partner — small daily wins, no more last-minute panic.\n\n"
+              "    3. Your voice counts — tap Suggest a topic anytime and tell us what to build next.\n"
+              "    4. Free daily quiz, leaderboard and study partner — small daily wins, no more last-minute panic.\n\n"
               f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester of {DAYS_SEMESTER} days.\n\n"
               + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, MAIN_KEYBOARD)
     choose_level(uid)
@@ -672,13 +675,14 @@ def do_help(uid):
               "<b>I paid but got no links.</b> Do not panic. Tap I have paid under the payment message, or wait a few minutes for the bank to confirm.\n\n"
               "<b>My link expired.</b> No wahala. Tap My links for fresh ones.\n\n"
               "<b>Can I renew early?</b> Yes, and you lose nothing. Days are added on top of that level's remaining days.\n\n"
+              "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
 
 # ============================== Admin tools ==============================
 ADMIN_CMDS = {"/admin", "/stats", "/members", "/expiring", "/find", "/grant", "/extend", "/revoke",
-              "/broadcast", "/announce", "/export", "/backup"}
+              "/broadcast", "/announce", "/export", "/backup", "/suggestions"}
 
 
 def parse_level_token(tok, default=1):
@@ -837,12 +841,13 @@ def do_admin_menu(uid):
               "/find ID, @username or email\n/grant ID 30 [level] - give/extend access (default Year 1)\n"
               "/revoke ID [level|all] - remove someone now (default Year 1)\n"
               "/broadcast message - message active members\n/announce message - message everyone who started the bot\n"
-              "/export - spreadsheet of members\n/backup - download the database",
+              "/export - spreadsheet of members\n/backup - download the database\n/suggestions [week|month|all|done|csv] - ranked student suggestions",
          {"inline_keyboard": [[{"text": "\U0001F4CA Stats", "callback_data": "a:stats"},
                                {"text": "\U0001F465 Members", "callback_data": "a:members"}],
                               [{"text": "\u23f3 Expiring", "callback_data": "a:expiring"},
                                {"text": "\U0001F4E4 Export CSV", "callback_data": "a:export"}],
-                              [{"text": "\U0001F4BE Backup", "callback_data": "a:backup"}]]})
+                              [{"text": "\U0001F4BE Backup", "callback_data": "a:backup"},
+                               {"text": "Suggestions", "callback_data": "a:suggestions"}]]})
 
 
 def admin_command(uid, cmd, rest, arg_text):
@@ -895,6 +900,8 @@ def admin_command(uid, cmd, rest, arg_text):
             ids = [r["tg_id"] for r in db("SELECT tg_id FROM users WHERE blocked=0", (), "all")]
         send(uid, f"\U0001F4E3 Sending to {len(ids)} people...")
         threading.Thread(target=bulk_send, args=(ids, arg_text, uid), daemon=True).start()
+    elif cmd == "/suggestions":
+        do_suggestions(uid, rest[0].lower() if rest else "week")
     elif cmd == "/export":
         send_document(uid, f"members_{today().isoformat()}.csv", export_csv(), "Members spreadsheet (opens in Excel/Sheets)")
     elif cmd == "/backup":
@@ -1056,6 +1063,185 @@ def spam_check(msg):
     return True
 
 
+
+# ============================ Suggestions ============================
+SUGGEST_CATEGORIES = ["Course", "Topic", "Practical", "Exam prep", "Other"]
+SUGGEST_DAILY_LIMIT = 5
+SUGGESTIONS_CHANNEL_ID = os.environ.get("SUGGESTIONS_CHANNEL_ID", "").strip()
+_suggest_state = {}  # uid -> category awaiting free text
+_STOP = set("the a an and or of for to in on with please add more need want us we i my our this that it is are be can you topic topics course courses lesson lessons material materials video videos audio notes note class classes study reading read help teach teaching explain explanation".split())
+_CODE_RE = re.compile(r"\b([A-Za-z]{2,5})\s?-?(\d{3})\b")
+
+def suggest_norm(text):
+    return " ".join(re.findall(r"[a-z0-9]+", (text or "").lower()))
+
+def suggest_themes(text):
+    """Ranked theme keys: course codes first, then content keywords."""
+    codes = [f"{a.upper()}{b}" for a, b in _CODE_RE.findall(text or "")]
+    words = [w for w in suggest_norm(text).split()
+             if len(w) > 3 and w not in _STOP and not w.isdigit()
+             and w.upper() not in codes]
+    return codes + words
+
+def student_level(uid):
+    act = active_subs(uid)
+    return level_of(act[0]) if act else None
+
+def do_suggest(uid, arg_text=""):
+    if arg_text:
+        save_suggestion(uid, "Other", arg_text)
+        return
+    rows = [[{"text": c, "callback_data": f"sug:{c}"}] for c in SUGGEST_CATEGORIES]
+    send(uid, "Your voice matters here, my friend. This tutorial house is built for you, so tell us plainly: "
+              "which course or topic is worrying you most? The ones students ask for are the ones we build next.\n\n"
+              "First, choose the type below. Examples: a full course we have not covered, one hard topic inside a course, "
+              "a practical you want broken down, or exam-style drilling for a subject.",
+         {"inline_keyboard": rows})
+
+def save_suggestion(uid, category, text):
+    text = " ".join((text or "").split())[:500]
+    if len(text) < 3:
+        send(uid, "That one too short, my friend. Write the course or topic name, small explanation join am, so we fit act on it well.")
+        return False
+    if contains_link(text) or contains_bad_word(text):
+        send(uid, "Abeg, send am clean: no links, no insult words. Just the course or topic you need, and we go hear you.")
+        return False
+    today_s = today().isoformat()
+    n = db("SELECT COUNT(*) c FROM suggestions WHERE tg_id=? AND substr(created,1,10)=?",
+           (uid, today_s), "one")["c"]
+    if n >= SUGGEST_DAILY_LIMIT:
+        send(uid, f"You don send {SUGGEST_DAILY_LIMIT} today already, champion. Rest small; tomorrow the box opens again for you. "
+                  "Every one you sent is already with us.")
+        return False
+    norm = suggest_norm(text)
+    dup = db("SELECT id FROM suggestions WHERE tg_id=? AND norm=? AND created>=?",
+             (uid, norm, (now() - timedelta(days=30)).isoformat()), "one")
+    if dup:
+        send(uid, "We don receive this same one from you before, and e still dey for our list. No need send am again; "
+                  "your voice already counted. Thank you for caring about this house.")
+        return False
+    db("INSERT INTO suggestions (tg_id, level, category, text, norm, created, status) VALUES (?,?,?,?,?,?,'new')",
+       (uid, student_level(uid), category if category in SUGGEST_CATEGORIES else "Other",
+        text, norm, now().isoformat()))
+    themes = suggest_themes(text)
+    similar = 0
+    if themes:
+        rows = db("SELECT tg_id, text FROM suggestions WHERE tg_id!=?", (uid,), "all")
+        similar = len({r["tg_id"] for r in rows if set(suggest_themes(r["text"])) & set(themes)})
+    extra = (f"\n\nYou are not alone: {similar} other student(s) don ask for something similar. "
+             "The more voices behind a topic, the faster e go rise for our list.") if similar else \
+            "\n\nYou be the first voice on this one. If your course mates need am too, tell them to suggest am; numbers move us."
+    lv = f"Y{student_level(uid)}" if student_level(uid) else "Y?"
+    alert_admins(f"New suggestion [{lv} \u00b7 {esc(category)}] {esc(text[:200])} \u2014 {label(uid)}")
+    if SUGGESTIONS_CHANNEL_ID:
+        send(SUGGESTIONS_CHANNEL_ID,
+             f"[{lv} \u00b7 {esc(category)} \u00b7 {today().isoformat()}] {esc(text)} \u2014 {label(uid)} (<code>{uid}</code>)")
+    send(uid, "Received, and thank you. Your suggestion don enter our box, and we read every single one.\n\n"
+              f"<b>{esc(category)}:</b> {esc(text)}" + extra, MAIN_KEYBOARD)
+    return True
+
+SUGGEST_NOTICES = [
+ ("That one topic wey dey scatter your head for night, we wan hear am.\n\n"
+  "This house na for you, so no suffer in silence. Open the bot, tap <b>Suggest a topic</b> (or type /suggest), "
+  "and tell us the course or topic you need most: a course we never cover, one hard topic, a practical, or exam drilling.\n\n"
+  "We read every suggestion, and the topics students ask for most na dem we build next. Your voice fit help your whole class."),
+ ("Quick question, family: if you fit add ONE course or topic to this tutorial today, wetin e go be?\n\n"
+  "No keep am for mind. Open the bot, tap <b>Suggest a topic</b> or type /suggest, choose the type, write am, done. "
+  "Examples: one course code, photosynthesis calculations, practical report wahala, past-question style drilling.\n\n"
+  "Every suggestion is counted and ranked. The loudest needs get built first, so make your need loud."),
+ ("We dey build this thing with you, no be for you alone.\n\n"
+  "Tell us where shoe dey pain you: which topic still no clear, which practical dey fear you, which course you wish say we cover deeper? "
+  "Open the bot, tap <b>Suggest a topic</b> or type /suggest and drop am there, clean and simple.\n\n"
+  "Your course mates don dey send theirs. Add your voice; together una dey decide wetin we produce next."),
+]
+
+def suggestion_notice_job():
+    """Every 3 days to all level groups + Fun Zone, rotating copy."""
+    last = db("SELECT v FROM meta WHERE k='suggest_notice_last'", (), "one")
+    if last:
+        try:
+            if (now() - datetime.fromisoformat(last["v"])).days < 3:
+                return False
+        except Exception:
+            pass
+    idx_row = db("SELECT v FROM meta WHERE k='suggest_notice_idx'", (), "one")
+    idx = int(idx_row["v"]) if idx_row and str(idx_row["v"]).isdigit() else 0
+    text = SUGGEST_NOTICES[idx % len(SUGGEST_NOTICES)]
+    for pkg in PACKAGES.values():
+        if pkg["group_id"]:
+            send(pkg["group_id"], text)
+    for k, v in (("suggest_notice_last", now().isoformat()), ("suggest_notice_idx", str(idx + 1))):
+        db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=?", (k, v, v))
+    return True
+
+def suggestions_report(scope="week"):
+    days = {"week": 7, "month": 30}.get(scope)
+    if days:
+        rows = db("SELECT * FROM suggestions WHERE created>=? ORDER BY created DESC",
+                  ((now() - timedelta(days=days)).isoformat(),), "all")
+        title = f"last {days} days"
+    else:
+        rows = db("SELECT * FROM suggestions ORDER BY created DESC", (), "all")
+        title = "all time"
+    if not rows:
+        return f"<b>Suggestions ({title})</b>\n\nNone yet. The box is open; group notices run every 3 days."
+    from collections import Counter, defaultdict
+    by_level = Counter(r["level"] for r in rows)
+    by_cat = Counter(r["category"] for r in rows)
+    new_n = sum(1 for r in rows if r["status"] == "new")
+    themes = {}
+    for r in rows:
+        for th in set(suggest_themes(r["text"])):
+            t = themes.setdefault(th, {"users": set(), "count": 0, "latest": "", "example": r["text"]})
+            t["users"].add(r["tg_id"]); t["count"] += 1
+            if r["created"] > t["latest"]:
+                t["latest"] = r["created"]
+    ranked = sorted(themes.items(), key=lambda kv: (-len(kv[1]["users"]), -kv[1]["count"], kv[0]))[:15]
+    lvl = " · ".join(f"Y{l}: {by_level.get(l,0)}" for l in (1,2,3,4)) + f" · unknown: {by_level.get(None,0)}"
+    cat = " · ".join(f"{c}: {by_cat.get(c,0)}" for c in SUGGEST_CATEGORIES if by_cat.get(c))
+    lines = [f"<b>Suggestions — {title}</b>",
+             f"Total: <b>{len(rows)}</b> from <b>{len({r['tg_id'] for r in rows})}</b> students · new/unreviewed: <b>{new_n}</b>",
+             f"By level: {lvl}", f"By type: {cat}", "", "<b>Top ranked themes</b> (students asking / mentions):"]
+    for i, (th, t) in enumerate(ranked, 1):
+        ex = t["example"][:90] + ("..." if len(t["example"]) > 90 else "")
+        lines.append(f"    {i}. <b>{esc(th)}</b> — {len(t['users'])} student(s), {t['count']} mention(s), latest {t['latest'][:10]}\n       e.g. {esc(ex)}")
+    lines += ["", "<b>Newest 5</b>:"]
+    for r in rows[:5]:
+        lv = f"Y{r['level']}" if r["level"] else "Y?"
+        lines.append(f"    · [{lv} · {esc(r['category'])} · {r['created'][:10]}] {esc(r['text'][:120])}")
+    lines += ["", "/suggestions week | month | all | done (mark reviewed) | csv"]
+    return "\n".join(lines)
+
+def suggestions_csv():
+    out = io.StringIO(); w = csv.writer(out)
+    w.writerow(["id","created","telegram_id","level","category","status","text"])
+    for r in db("SELECT * FROM suggestions ORDER BY created DESC", (), "all"):
+        w.writerow([r["id"], r["created"], r["tg_id"], r["level"] or "", r["category"], r["status"], r["text"]])
+    return out.getvalue().encode("utf-8-sig")
+
+def suggestions_daily_digest():
+    """Daily (from daily_job): if new suggestions, ranked digest to admins
+    and to SUGGESTIONS_CHANNEL_ID when set. No-op safely otherwise."""
+    n = db("SELECT COUNT(*) c FROM suggestions WHERE status='new'", (), "one")["c"]
+    if not n:
+        return False
+    text = f"<b>Daily suggestions digest</b> \u2014 {n} new since last review\n\n" + suggestions_report("week")
+    alert_admins(text)
+    if SUGGESTIONS_CHANNEL_ID:
+        send(SUGGESTIONS_CHANNEL_ID, text)
+    return True
+
+def do_suggestions(uid, scope="week"):
+    if scope == "done":
+        n = db("UPDATE suggestions SET status='reviewed' WHERE status='new'")
+        send(uid, f"Marked {n} suggestion(s) reviewed. Fresh ones will show as new again.")
+    elif scope == "csv":
+        send_document(uid, f"suggestions_{today().isoformat()}.csv", suggestions_csv(),
+                      "All student suggestions (opens in Excel/Sheets)")
+    else:
+        send_long(uid, suggestions_report(scope if scope in ("week","month","all") else "week"))
+
+
 # ============================ Fun Zone ============================
 UNMUTE_NOTICE = ("Good news travels fast here. Make sure it reaches you.\n"
     "Kindly turn on notifications: tap the group name at the top, tap Notifications, choose Unmute. That is all. "
@@ -1080,6 +1266,7 @@ FREE_PERKS = [
  ("Course Topic Map", "know what to read first and what matters most."),
  ("Group Q and A", "ask questions, get guided answers."),
  ("Birthday Shoutout", "because you matter here."),
+ ("Suggestion Box", "tell us the course or topic you need; we build what students ask for. Tap Suggest a topic in the bot."),
 ]
 PAID_PERKS = [
  ("CBT Test Driller", "unlimited timed tests with instant marking, like the real exam hall."),
@@ -1500,6 +1687,8 @@ def on_message(msg):
                 db("INSERT OR IGNORE INTO referrals (referee,referrer,created) VALUES (?,?,?)",
                    (uid, int(tok[4:]), now().isoformat()))
         do_start(uid, frm)
+    elif cmd == "/suggest" or text == SUGGEST_BTN:
+        do_suggest(uid, arg_text if cmd == "/suggest" else "")
     elif cmd in ("/funzone",) or text == FUN_BTN:
         send(uid, perks_text(), {"inline_keyboard": [[{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month",
               "callback_data": "funzone:pay"}]]})
@@ -1571,10 +1760,12 @@ def on_message(msg):
     elif cmd == "/contact" or text in (CONTACT_BTN, "\U0001F4AC Contact me"):
         do_contact(uid)
     elif cmd == "/cancel":
-        awaiting_email.pop(uid, None)
+        awaiting_email.pop(uid, None); _suggest_state.pop(uid, None)
         send(uid, "Cancelled, no wahala. Whenever you are ready, I dey here.", MAIN_KEYBOARD)
     elif uid in ADMIN_IDS and cmd in ADMIN_CMDS:
         admin_command(uid, cmd, rest, arg_text)
+    elif uid in _suggest_state:
+        save_suggestion(uid, _suggest_state.pop(uid), text)
     elif _awaiting.get(uid) == "birthday_date":
         birthday_date(uid, text)
     elif _awaiting.get(uid) == "tutor":
@@ -1624,6 +1815,11 @@ def on_callback(cq):
         send(uid, perks_text())
     elif data == "funzone:later":
         send(uid, "No pressure at all, my friend. Fun Zone will be here when you are ready, and your free perks are already yours to enjoy.")
+    elif data.startswith("sug:"):
+        cat = data[4:] if data[4:] in SUGGEST_CATEGORIES else "Other"
+        _suggest_state[uid] = cat
+        send(uid, f"<b>{esc(cat)}</b>, noted. Now write am in one message: the course or topic name, plus small explanation if you like. "
+                  "Example: BIO101 cell division, the stages still dey mix for my head.\n\nType /cancel to stop.")
     elif data == "check":
         do_check(uid)
     elif data == "email" or data.startswith("email:"):
@@ -1638,6 +1834,8 @@ def on_callback(cq):
             do_expiring(uid)
         elif what == "export":
             admin_command(uid, "/export", [], "")
+        elif what == "suggestions":
+            do_suggestions(uid)
         elif what == "backup":
             admin_command(uid, "/backup", [], "")
 
@@ -1758,6 +1956,10 @@ def daily_job():
         daily_funzone_posts()
     except Exception:
         err_alert("funzone daily")
+    try:
+        suggestions_daily_digest()
+    except Exception:
+        err_alert("suggestions digest")
     summary = f"\u2600\ufe0f <b>Daily summary - {fdate(t)}</b>\n\n" + stats_text()
     if removed_today:
         summary += "\n\n\U0001F6AA Removed today: " + ", ".join(f"<code>{x}</code>" for x in removed_today)
@@ -1800,6 +2002,7 @@ def scheduler():
         try:
             reconcile_and_nudge()
             rules_job()
+            suggestion_notice_job()
         except Exception:
             err_alert("reconcile")
         try:
@@ -1835,7 +2038,8 @@ def setup():
         {"command": "leaderboard", "description": "Top scorers"},
         {"command": "partner", "description": "Study partner pairing"},
         {"command": "refer", "description": "Refer a friend, earn 7 days"},
-        {"command": "birthday", "description": "Birthday shoutout setup"}])
+        {"command": "birthday", "description": "Birthday shoutout setup"},
+        {"command": "suggest", "description": "Suggest a course or topic"}])
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[
             {"command": "admin", "description": "Admin panel"},
@@ -1849,6 +2053,7 @@ def setup():
             {"command": "announce", "description": "Message everyone"},
             {"command": "export", "description": "Members spreadsheet"},
             {"command": "backup", "description": "Download database"},
+            {"command": "suggestions", "description": "Ranked student suggestions"},
             {"command": "start", "description": "Student view"}])
     tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])
     tg("setMyDescription", description=(f"Welcome home to {BUSINESS}. If PSB notes have ever scattered your head, start here: audio lessons, notes, video aids and a family that understands. Subscribe per level for instant access to that level's group and materials channel. Tap Start to begin.")[:500])

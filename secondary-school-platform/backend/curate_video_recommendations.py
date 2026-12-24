@@ -196,8 +196,20 @@ def main():
     def work(topic):
         try:
             if args.fill_gaps:
-                videos = search_topic(topic, results=30,
-                                      query_suffix="full lesson tutorial")
+                # Deeper rounds: several query phrasings (WAEC/JAMB and
+                # class-level variants surface Nigerian teacher channels
+                # the generic query misses); merge until bands are full.
+                videos = {}
+                for suffix in ("full lesson tutorial",
+                               "WAEC JAMB lesson explained",
+                               f"{topic['class_level']} lesson lecture",
+                               "tutorial class notes"):
+                    found = search_topic(topic, results=30,
+                                         query_suffix=suffix)
+                    for band, video in found.items():
+                        videos.setdefault(band, video)
+                    if len(videos) == len(BAND_ORDER):
+                        break
                 prior = existing.get((topic["subject_slug"],
                                       topic["class_level"],
                                       topic["topic_title"]), {})

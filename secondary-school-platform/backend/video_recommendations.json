@@ -9,11 +9,11 @@
   "topics_curated": 1190,
   "topics_total": 1190,
   "filled": {
-   "short": 971,
-   "medium": 961,
-   "long": 795
+   "short": 1045,
+   "medium": 1028,
+   "long": 963
   },
-  "filled_total": 2727,
+  "filled_total": 3036,
   "slots_total": 3570
  },
  "topics": [
@@ -1024,6 +1024,13 @@
    "class_level": "JSS1",
    "topic_title": "Personal Hygiene and Disease Prevention",
    "videos": {
+    "medium": {
+     "video_id": "Co9j_HKx9fw",
+     "title": "Personal Hygiene and Healthy Living",
+     "channel": "WiRED International",
+     "duration_seconds": 606,
+     "url": "https://www.youtube.com/watch?v=Co9j_HKx9fw"
+    },
     "short": {
      "video_id": "Ps5t112qAt0",
      "title": "Module 3 — Personal Hygiene and PPE",
@@ -1031,12 +1038,12 @@
      "duration_seconds": 121,
      "url": "https://www.youtube.com/watch?v=Ps5t112qAt0"
     },
-    "medium": {
-     "video_id": "Co9j_HKx9fw",
-     "title": "Personal Hygiene and Healthy Living",
-     "channel": "WiRED International",
-     "duration_seconds": 606,
-     "url": "https://www.youtube.com/watch?v=Co9j_HKx9fw"
+    "long": {
+     "video_id": "aZu-I61fyeY",
+     "title": "Class 5 Communicable and non-communicable diseases - Class 5 Disease and prevention",
+     "channel": "Learning Notebook",
+     "duration_seconds": 2139,
+     "url": "https://www.youtube.com/watch?v=aZu-I61fyeY"
     }
    }
   },
@@ -1516,6 +1523,13 @@
      "channel": "UC LIVE",
      "duration_seconds": 1923,
      "url": "https://www.youtube.com/watch?v=nZDhPnzIs4U"
+    },
+    "medium": {
+     "video_id": "NQnVulQCBhk",
+     "title": "Motion on inclined plane including Friction #inclinedplane #motion",
+     "channel": "Excellence Academy",
+     "duration_seconds": 1441,
+     "url": "https://www.youtube.com/watch?v=NQnVulQCBhk"
     }
    }
   },
@@ -1728,19 +1742,19 @@
    "class_level": "JSS1",
    "topic_title": "Drawing Instruments and Lines",
    "videos": {
-    "short": {
-     "video_id": "9M9mcxTVJrQ",
-     "title": "Basic Technology Basic 7: DRAWING INSTRUMENTS AND MATERIALS SIMPLIFIED",
-     "channel": "Ignatius Chukwu Alu",
-     "duration_seconds": 120,
-     "url": "https://www.youtube.com/watch?v=9M9mcxTVJrQ"
-    },
     "medium": {
      "video_id": "RWYfrbMfUAo",
      "title": "ENGINEERING DRAWING || LECTURE 1 || DRAWING INSTRUMENTS AND TYPES OF LINES ||",
      "channel": "EVER GREEN TOPICS",
      "duration_seconds": 1033,
      "url": "https://www.youtube.com/watch?v=RWYfrbMfUAo"
+    },
+    "short": {
+     "video_id": "9M9mcxTVJrQ",
+     "title": "Basic Technology Basic 7: DRAWING INSTRUMENTS AND MATERIALS SIMPLIFIED",
+     "channel": "Ignatius Chukwu Alu",
+     "duration_seconds": 120,
+     "url": "https://www.youtube.com/watch?v=9M9mcxTVJrQ"
     }
    }
   },
@@ -1792,6 +1806,13 @@
      "channel": "GGM Academy  and GGM Tech",
      "duration_seconds": 3200,
      "url": "https://www.youtube.com/watch?v=b6eAaE-xP2E"
+    },
+    "medium": {
+     "video_id": "sq1KM_GTwAA",
+     "title": "Grade 10 ICT Lesson 02 | Fundamentals of a computer system (Sinhala) - Part 2",
+     "channel": "Binary Tec",
+     "duration_seconds": 1221,
+     "url": "https://www.youtube.com/watch?v=sq1KM_GTwAA"
     }
    }
   },
@@ -1917,6 +1938,13 @@
    "class_level": "JSS1",
    "topic_title": "Simple Electrical Circuits",
    "videos": {
+    "medium": {
+     "video_id": "Dl1gFBNa0Ik",
+     "title": "Schematic Diagrams & Symbols, Electrical Circuits - Resistors, Capacitors, Inductors, Diodes, & LEDs",
+     "channel": "The Organic Chemistry Tutor",
+     "duration_seconds": 1079,
+     "url": "https://www.youtube.com/watch?v=Dl1gFBNa0Ik"
+    },
     "short": {
      "video_id": "j0zf-otH3cY",
      "title": "Circuit diagram - Simple circuits | Electricity and Circuits | Don't Memorise",
@@ -1924,12 +1952,12 @@
      "duration_seconds": 228,
      "url": "https://www.youtube.com/watch?v=j0zf-otH3cY"
     },
-    "medium": {
-     "video_id": "Dl1gFBNa0Ik",
-     "title": "Schematic Diagrams & Symbols, Electrical Circuits - Resistors, Capacitors, Inductors, Diodes, & LEDs",
-     "channel": "The Organic Chemistry Tutor",
-     "duration_seconds": 1079,
-     "url": "https://www.youtube.com/watch?v=Dl1gFBNa0Ik"
+    "long": {
+     "video_id": "xTdIteWLWpI",
+     "title": "GOD FIRST COLLEGE: BASIC TECH BASIC ELECTRICITY{SIMPLE ELECTRICAL CIRCUIT CONNECTION} JSS1 WK 10",
+     "channel": "GODFIRST SCHOOLS",
+     "duration_seconds": 1560,
+     "url": "https://www.youtube.com/watch?v=xTdIteWLWpI"
     }
    }
   },
@@ -2229,6 +2257,13 @@
      "duration_seconds": 781,
      "url": "https://www.youtube.com/watch?v=ca0Au0yW9Ak"
     },
+    "short": {
+     "video_id": "83SjvL8u1yc",
+     "title": "BUILDING CONSTRUCTION 20 OBJECTIVE QUESTIONS AND ANSWERS || PART - 2",
+     "channel": "CIVIL ENGINEERING OBJECTIVE",
+     "duration_seconds": 251,
+     "url": "https://www.youtube.com/watch?v=83SjvL8u1yc"
+    },
     "long": {
      "video_id": "PybwLaiECr4",
      "title": "G+2 Building Construction Tutorial | BBS, Lapping, Stirrups Explained",
@@ -2344,6 +2379,13 @@
      "channel": "Elan Electrical",
      "duration_seconds": 1215,
      "url": "https://www.youtube.com/watch?v=IIwasjXd13U"
+    },
+    "long": {
+     "video_id": "j_4jvMwIla0",
+     "title": "Electromechanical Energy Conversion -1 | Electrical Machines | Lec 37 | GATE/ESE | Ankit Goyal",
+     "channel": "Kreatryx GATE - EE, ECE & IN by Unacademy",
+     "duration_seconds": 3325,
+     "url": "https://www.youtube.com/watch?v=j_4jvMwIla0"
     }
    }
   },
@@ -2432,7 +2474,15 @@
    "subject_slug": "basic-technology",
    "class_level": "JSS3",
    "topic_title": "Technical Careers and Practical Skills",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "FK-E0l8XKpc",
+     "title": "7 Tech Skills to Learn in 2027 | A Practical Guide for Developers & Architects",
+     "channel": "Jeet Singh",
+     "duration_seconds": 764,
+     "url": "https://www.youtube.com/watch?v=FK-E0l8XKpc"
+    }
+   }
   },
   {
    "subject": "Basic Technology",
@@ -2780,6 +2830,13 @@
      "channel": "Lumina Learning",
      "duration_seconds": 188,
      "url": "https://www.youtube.com/watch?v=PBgRqiOjG1U"
+    },
+    "medium": {
+     "video_id": "Xfpd2z5e7nc",
+     "title": "JAMB/WAEC Biology 2027 EP 70 - The Digestion Process + Free JAMB Biology Past Questions & Answers",
+     "channel": "O3SCHOOLS",
+     "duration_seconds": 1167,
+     "url": "https://www.youtube.com/watch?v=Xfpd2z5e7nc"
     }
    }
   },
@@ -3614,6 +3671,13 @@
      "channel": "Parth Commerce Academy",
      "duration_seconds": 518,
      "url": "https://www.youtube.com/watch?v=5kN2IrSN2Ho"
+    },
+    "long": {
+     "video_id": "0KyEonMFKfo",
+     "title": "Electronic/Digital Payments | Functions of Bank (Module B) | JAIIB | PPB Paper 1",
+     "channel": "Magnet Brains Competition",
+     "duration_seconds": 2145,
+     "url": "https://www.youtube.com/watch?v=0KyEonMFKfo"
     },
     "short": {
      "video_id": "yFsW08BRte8",
@@ -4645,6 +4709,13 @@
    "class_level": "SS2",
    "topic_title": "Energetics",
    "videos": {
+    "long": {
+     "video_id": "GD4INHJLPPk",
+     "title": "Energetics 1: Enthalpy, Hess’s Law & Bond Enthalpy | A Level Chemistry",
+     "channel": "The Chemistry Tutor",
+     "duration_seconds": 4099,
+     "url": "https://www.youtube.com/watch?v=GD4INHJLPPk"
+    },
     "medium": {
      "video_id": "jYKCWKh98ro",
      "title": "5. Chemical Energetics (Cambridge IGCSE Chemistry 0620 for 2026, 2027 & 2028)",
@@ -4652,12 +4723,12 @@
      "duration_seconds": 646,
      "url": "https://www.youtube.com/watch?v=jYKCWKh98ro"
     },
-    "long": {
-     "video_id": "GD4INHJLPPk",
-     "title": "Energetics 1: Enthalpy, Hess’s Law & Bond Enthalpy | A Level Chemistry",
-     "channel": "The Chemistry Tutor",
-     "duration_seconds": 4099,
-     "url": "https://www.youtube.com/watch?v=GD4INHJLPPk"
+    "short": {
+     "video_id": "Z9UleTDjKa8",
+     "title": "Chemical Energetics | WAEC, NECO & JAMB Chemistry Explained",
+     "channel": "CharisnovaEduconsult",
+     "duration_seconds": 438,
+     "url": "https://www.youtube.com/watch?v=Z9UleTDjKa8"
     }
    }
   },
@@ -5297,6 +5368,13 @@
      "channel": "Religious Studies",
      "duration_seconds": 206,
      "url": "https://www.youtube.com/watch?v=rWyO1hxFZzM"
+    },
+    "long": {
+     "video_id": "LgNgXWvKNCo",
+     "title": "[Lesson 24] God’s Objective: The Re-Creation of Heaven and Earth / Mt 6:10, Gn 1:1-2:3, Rv 21:1-7",
+     "channel": "Shincheonji (New Heaven New Earth) Church UK",
+     "duration_seconds": 2233,
+     "url": "https://www.youtube.com/watch?v=LgNgXWvKNCo"
     }
    }
   },
@@ -5422,6 +5500,13 @@
    "class_level": "SS1",
    "topic_title": "The Bible: origin, divisions and authority",
    "videos": {
+    "short": {
+     "video_id": "2D59msJMZPg",
+     "title": "Organizational Authority | Lesson 9-5 | SDA Sabbath School Bible Study 2026",
+     "channel": "The Eternal Gospel",
+     "duration_seconds": 187,
+     "url": "https://www.youtube.com/watch?v=2D59msJMZPg"
+    },
     "long": {
      "video_id": "0rmspjeaJ5Q",
      "title": "10/24/2021 | The Divine Authority of the Bible  | Evg. Joanna Pae",
@@ -5450,6 +5535,13 @@
      "channel": "The Master's Vessel Classical Academy Primary",
      "duration_seconds": 1198,
      "url": "https://www.youtube.com/watch?v=lnzfQxT6Roc"
+    },
+    "long": {
+     "video_id": "oqBZYGBOJI8",
+     "title": "GOD'S PROMISES TO ABRAHAM",
+     "channel": "Midas international High school Blog",
+     "duration_seconds": 2174,
+     "url": "https://www.youtube.com/watch?v=oqBZYGBOJI8"
     }
    }
   },
@@ -5459,6 +5551,13 @@
    "class_level": "SS2",
    "topic_title": "Christian living: love, forgiveness and honesty",
    "videos": {
+    "long": {
+     "video_id": "sGHMnR1pQ-0",
+     "title": "Christian Ethics: A Comprehensive Guide to Biblical Moral Living I Bible school lecture with notes",
+     "channel": "Church for You - independent baptist",
+     "duration_seconds": 3506,
+     "url": "https://www.youtube.com/watch?v=sGHMnR1pQ-0"
+    },
     "medium": {
      "video_id": "EtF3JpxVvEY",
      "title": "How to Forgive Someone Who Has Hurt You Deeply (Christian/Bible/Forgiveness)",
@@ -5503,6 +5602,13 @@
    "class_level": "SS2",
    "topic_title": "Discipleship and the call of the apostles",
    "videos": {
+    "medium": {
+     "video_id": "zTFyRV18StY",
+     "title": "Lessons in Discipleship Session 1 Respond to The Call",
+     "channel": "Chris Jones Productions",
+     "duration_seconds": 786,
+     "url": "https://www.youtube.com/watch?v=zTFyRV18StY"
+    },
     "long": {
      "video_id": "P9Dv2cyf67g",
      "title": "The Call, Cost and Rewards of Discipleship Lesson 12: Case Studies in the Call",
@@ -5923,6 +6029,13 @@
      "channel": "GODFIRST SCHOOLS",
      "duration_seconds": 551,
      "url": "https://www.youtube.com/watch?v=wGECxqwr66A"
+    },
+    "long": {
+     "video_id": "A0HmrJbkQv0",
+     "title": "National Identity Elements & their adoption | Modern India History for UPSC | Arti Chhawari",
+     "channel": "UPSC Unstoppables by Unacademy",
+     "duration_seconds": 1818,
+     "url": "https://www.youtube.com/watch?v=A0HmrJbkQv0"
     }
    }
   },
@@ -6032,6 +6145,13 @@
      "channel": "NIE SINGAPORE",
      "duration_seconds": 251,
      "url": "https://www.youtube.com/watch?v=aheTlas0COc"
+    },
+    "long": {
+     "video_id": "9aIdwL5Pva8",
+     "title": "Citizenship education Grade 9 Unit 1 Ethical Values Part #5",
+     "channel": "A one studies",
+     "duration_seconds": 1855,
+     "url": "https://www.youtube.com/watch?v=9aIdwL5Pva8"
     }
    }
   },
@@ -6410,6 +6530,13 @@
      "channel": "EXCEL CLASS HUB",
      "duration_seconds": 1729,
      "url": "https://www.youtube.com/watch?v=R2ZAQLtYYnY"
+    },
+    "short": {
+     "video_id": "lzeNXFIZimU",
+     "title": "Origin of Nigerian Federalism",
+     "channel": "Examhood",
+     "duration_seconds": 133,
+     "url": "https://www.youtube.com/watch?v=lzeNXFIZimU"
     }
    }
   },
@@ -7397,6 +7524,13 @@
      "channel": "Mr Bulmer's Learning Zone",
      "duration_seconds": 753,
      "url": "https://www.youtube.com/watch?v=x6VfRVnQ4XE"
+    },
+    "long": {
+     "video_id": "Ui4JBON9pUw",
+     "title": "SS 1 .  Assemblers in System Software",
+     "channel": "Cracking Concepts by Kiran Mary Matthew",
+     "duration_seconds": 1778,
+     "url": "https://www.youtube.com/watch?v=Ui4JBON9pUw"
     }
    }
   },
@@ -7709,6 +7843,13 @@
      "channel": "Reducible",
      "duration_seconds": 1263,
      "url": "https://www.youtube.com/watch?v=ngCos392W4w"
+    },
+    "short": {
+     "video_id": "iMJ-5WX27N0",
+     "title": "Problem Solving Through Programming In C Week 8 | Programming Answers | #nptel #nptel2026 #myswayam",
+     "channel": "MY SWAYAM",
+     "duration_seconds": 239,
+     "url": "https://www.youtube.com/watch?v=iMJ-5WX27N0"
     }
    }
   },
@@ -7760,6 +7901,13 @@
      "channel": "Henry the Computer Guy",
      "duration_seconds": 926,
      "url": "https://www.youtube.com/watch?v=mljaiuk4tgk"
+    },
+    "long": {
+     "video_id": "5yr_QN6Wm_w",
+     "title": "Computer Hardware Free Master Class 2026🔥. Computer Hardware and Troubleshooting Course in Hindi.",
+     "channel": "Complete Technology",
+     "duration_seconds": 5377,
+     "url": "https://www.youtube.com/watch?v=5yr_QN6Wm_w"
     }
    }
   },
@@ -8587,6 +8735,13 @@
      "channel": "Kaspersky",
      "duration_seconds": 242,
      "url": "https://www.youtube.com/watch?v=aO858HyFbKI"
+    },
+    "long": {
+     "video_id": "nxfGCgDPxfY",
+     "title": "Cyber Security | Digital Safety | National ICT Webinars | Day 04 | Empowering Online Teaching",
+     "channel": "Dr. Asad Ahmad",
+     "duration_seconds": 4891,
+     "url": "https://www.youtube.com/watch?v=nxfGCgDPxfY"
     }
    }
   },
@@ -8654,6 +8809,13 @@
    "class_level": "JSS3",
    "topic_title": "Programming Concepts with Scratch and Python",
    "videos": {
+    "short": {
+     "video_id": "XWxG1tNEfmQ",
+     "title": "How Python Makes Decisions! 😱 IF Statements Explained from Scratch! 🐍",
+     "channel": "GOO Coding Academy and 2 more",
+     "duration_seconds": 276,
+     "url": "https://www.youtube.com/watch?v=XWxG1tNEfmQ"
+    },
     "medium": {
      "video_id": "JcOcxKWgnps",
      "title": "INTRODUCTION TO SCRATCH PROGRAMMING",
@@ -8958,6 +9120,13 @@
      "channel": "Hoy Tara!",
      "duration_seconds": 180,
      "url": "https://www.youtube.com/watch?v=JSUud2qzjPk"
+    },
+    "medium": {
+     "video_id": "PRz0_yOjEQA",
+     "title": "HOW TO DANCE IGBO CULTURAL DANCE : TUTORIALS",
+     "channel": "Vheekartz Theatre & Productions",
+     "duration_seconds": 688,
+     "url": "https://www.youtube.com/watch?v=PRz0_yOjEQA"
     }
    }
   },
@@ -9104,6 +9273,13 @@
      "channel": "That Art Teacher",
      "duration_seconds": 1216,
      "url": "https://www.youtube.com/watch?v=J5IAIPCiogo"
+    },
+    "long": {
+     "video_id": "Xc_LgD3DFZ4",
+     "title": "Paper Sculpture Hoodie by KAPD",
+     "channel": "Plentiful Designs",
+     "duration_seconds": 1768,
+     "url": "https://www.youtube.com/watch?v=Xc_LgD3DFZ4"
     }
    }
   },
@@ -9329,6 +9505,13 @@
      "channel": "Inspire Education",
      "duration_seconds": 142,
      "url": "https://www.youtube.com/watch?v=rFDT-c6QGpk"
+    },
+    "long": {
+     "video_id": "_ELP95UxEmQ",
+     "title": "Introduction to Theatre and Drama Arts: Lecture 1 - Introduction",
+     "channel": "Missouri State University",
+     "duration_seconds": 3335,
+     "url": "https://www.youtube.com/watch?v=_ELP95UxEmQ"
     }
    }
   },
@@ -9344,6 +9527,13 @@
      "channel": "Dr. Vinod Kamble",
      "duration_seconds": 2382,
      "url": "https://www.youtube.com/watch?v=fv9UXuImttk"
+    },
+    "short": {
+     "video_id": "c9bzfPu0ZS0",
+     "title": "Pie Chart | Drawing Pie Charts | Features of Pie Chart | Data Charts Types, Graphs & Features | Math",
+     "channel": "TutWay",
+     "duration_seconds": 468,
+     "url": "https://www.youtube.com/watch?v=c9bzfPu0ZS0"
     },
     "medium": {
      "video_id": "XPvRguqMkpI",
@@ -9446,7 +9636,15 @@
    "subject_slug": "data-processing",
    "class_level": "SS1",
    "topic_title": "File organisation and storage",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "brKW8R_6OAM",
+     "title": "file organization on secondary  storage media ics part 2 lecture 4    #fileorganization",
+     "channel": "Technology Hub by Nabila",
+     "duration_seconds": 613,
+     "url": "https://www.youtube.com/watch?v=brKW8R_6OAM"
+    }
+   }
   },
   {
    "subject": "Data Processing",
@@ -9706,6 +9904,13 @@
      "channel": "Shubham",
      "duration_seconds": 545,
      "url": "https://www.youtube.com/watch?v=DJVAnY_cVxg"
+    },
+    "long": {
+     "video_id": "DhB8jsjlqcc",
+     "title": "TN DA 105 Apr 07 2026 :Pivot Tables & Pivot Tables Analysis",
+     "channel": "Palin Analytics",
+     "duration_seconds": 3206,
+     "url": "https://www.youtube.com/watch?v=DhB8jsjlqcc"
     }
    }
   },
@@ -9744,6 +9949,13 @@
    "class_level": "SS3",
    "topic_title": "Advanced spreadsheet modelling",
    "videos": {
+    "long": {
+     "video_id": "UDryxjUUmOw",
+     "title": "- Spreadsheet Modelling in MS Excel",
+     "channel": "data2knowledge",
+     "duration_seconds": 1908,
+     "url": "https://www.youtube.com/watch?v=UDryxjUUmOw"
+    },
     "short": {
      "video_id": "qODlt31sXKQ",
      "title": "Class 12th Data Science Part-A Chapter 3 - Topic Advanced Features in Spreadsheet video",
@@ -9939,6 +10151,13 @@
      "channel": "VTS SCHOOL",
      "duration_seconds": 2251,
      "url": "https://www.youtube.com/watch?v=AnoYGc9Uk7k"
+    },
+    "short": {
+     "video_id": "W2nlfxUPlQg",
+     "title": "X-Informatics Unit 5:Lesson 5: Big Data Processing",
+     "channel": "Digital Science Center Courses",
+     "duration_seconds": 422,
+     "url": "https://www.youtube.com/watch?v=W2nlfxUPlQg"
     },
     "medium": {
      "video_id": "ebobcsbrIlg",
@@ -10490,6 +10709,13 @@
      "channel": "MONEYLINE WITH NANCY TV",
      "duration_seconds": 733,
      "url": "https://www.youtube.com/watch?v=TmAt6q9lAFg"
+    },
+    "long": {
+     "video_id": "qdeAIeA1d9A",
+     "title": "LECTURE-32 ||REGIONAL ECONOMIC INTEGRATION || DEC. 2019 BATCH || NTA NET\\JRF COMMERCE ||",
+     "channel": "MOHIT SHARMA CLASSES",
+     "duration_seconds": 2173,
+     "url": "https://www.youtube.com/watch?v=qdeAIeA1d9A"
     }
    }
   },
@@ -11027,6 +11253,13 @@
      "channel": "Catherine Mabry",
      "duration_seconds": 309,
      "url": "https://www.youtube.com/watch?v=KGuix8IXqLc"
+    },
+    "long": {
+     "video_id": "IoAfE9nBvvg",
+     "title": "A* English Essay Workshop (Part 2): Expository & Argumentative (2026) | Master Teacher Steven Sim",
+     "channel": "Mind Stretcher Education",
+     "duration_seconds": 5654,
+     "url": "https://www.youtube.com/watch?v=IoAfE9nBvvg"
     }
    }
   },
@@ -11261,6 +11494,13 @@
    "class_level": "SS2",
    "topic_title": "Summary and comprehension (inference, main points)",
    "videos": {
+    "long": {
+     "video_id": "6QvjZAnzchs",
+     "title": "Summary and Comprehension Full Course (CSEC English) | Grade 10 Language Arts | EduJA",
+     "channel": "EduJA Official",
+     "duration_seconds": 1777,
+     "url": "https://www.youtube.com/watch?v=6QvjZAnzchs"
+    },
     "short": {
      "video_id": "e6vRSp1Nrl8",
      "title": "Comprehension and summary | Grade 11 English FAL Reading & Viewing: comprehension and summary",
@@ -11268,12 +11508,12 @@
      "duration_seconds": 317,
      "url": "https://www.youtube.com/watch?v=e6vRSp1Nrl8"
     },
-    "long": {
-     "video_id": "6QvjZAnzchs",
-     "title": "Summary and Comprehension Full Course (CSEC English) | Grade 10 Language Arts | EduJA",
-     "channel": "EduJA Official",
-     "duration_seconds": 1777,
-     "url": "https://www.youtube.com/watch?v=6QvjZAnzchs"
+    "medium": {
+     "video_id": "2DPL_6tnynY",
+     "title": "How to Find the Main Idea in Reading Comprehension | CLAT & Law Entrance  2026",
+     "channel": "Adda247 CLAT Preparation",
+     "duration_seconds": 595,
+     "url": "https://www.youtube.com/watch?v=2DPL_6tnynY"
     }
    }
   },
@@ -11399,6 +11639,13 @@
    "class_level": "SS3",
    "topic_title": "Essay/letter/speech exam formats",
    "videos": {
+    "short": {
+     "video_id": "GauwoIz_nHI",
+     "title": "What SHOULD You Include in a Letter / Article / Leaflet / Essay / Speech? (AQA Forms of Writing)",
+     "channel": "Mr Bruff",
+     "duration_seconds": 341,
+     "url": "https://www.youtube.com/watch?v=GauwoIz_nHI"
+    },
     "medium": {
      "video_id": "bkc9rINcYAo",
      "title": "How To Write The Perfect Article, Letter Or Speech For Paper 2: 2026 GCSE Exams & My Predictions!",
@@ -12913,6 +13160,13 @@
      "channel": "Hasham Ali Khan",
      "duration_seconds": 1641,
      "url": "https://www.youtube.com/watch?v=TyNBaQeBKEg"
+    },
+    "short": {
+     "video_id": "OFE70L-e5mU",
+     "title": "Consignment Accounts - Journal entries in Consignee's books",
+     "channel": "CA Seenamol James",
+     "duration_seconds": 392,
+     "url": "https://www.youtube.com/watch?v=OFE70L-e5mU"
     }
    }
   },
@@ -12935,6 +13189,13 @@
      "channel": "Saheb Academy",
      "duration_seconds": 1355,
      "url": "https://www.youtube.com/watch?v=x6Ed5ciKCg8"
+    },
+    "short": {
+     "video_id": "YaSx4Bchf64",
+     "title": "Branch Accounts Format Explained | Financial Accounting",
+     "channel": "Commerce Cell",
+     "duration_seconds": 375,
+     "url": "https://www.youtube.com/watch?v=YaSx4Bchf64"
     }
    }
   },
@@ -12957,6 +13218,13 @@
      "channel": "Joshua Tharby",
      "duration_seconds": 525,
      "url": "https://www.youtube.com/watch?v=_6-PnWoqi14"
+    },
+    "short": {
+     "video_id": "r4KJa81L-jM",
+     "title": "QUESTION OF THE DAY LIMITED LIABILITY COMPANY 2",
+     "channel": "GAPSAcademy",
+     "duration_seconds": 55,
+     "url": "https://www.youtube.com/watch?v=r4KJa81L-jM"
     }
    }
   },
@@ -12995,6 +13263,13 @@
    "class_level": "SS3",
    "topic_title": "Not-for-profit organisations",
    "videos": {
+    "short": {
+     "video_id": "QqPo2YUgjOM",
+     "title": "Financial Statements of Not-for-Profit Organisations | CMA Inter Paper 6 | Module 3.2 | MPA",
+     "channel": "Masters Professional Academy | CMA Coaching",
+     "duration_seconds": 357,
+     "url": "https://www.youtube.com/watch?v=QqPo2YUgjOM"
+    },
     "long": {
      "video_id": "M_e84q9g8rY",
      "title": "Accounts of NOT For Profit (NPO) organisations Video 1",
@@ -13017,6 +13292,13 @@
    "class_level": "SS3",
    "topic_title": "Partnership goodwill, admission and dissolution",
    "videos": {
+    "long": {
+     "video_id": "ig4vZATmNfg",
+     "title": "Lecture 05: Partnership Dissolution. Admission of a partner. [Partnership Accounting]",
+     "channel": "Sir Win - Accounting Lectures",
+     "duration_seconds": 2847,
+     "url": "https://www.youtube.com/watch?v=ig4vZATmNfg"
+    },
     "medium": {
      "video_id": "5xDnmnHjxl0",
      "title": "Partnership Accounting Goodwill Method For Admission Of New Partner (Fair Value)",
@@ -13024,12 +13306,12 @@
      "duration_seconds": 580,
      "url": "https://www.youtube.com/watch?v=5xDnmnHjxl0"
     },
-    "long": {
-     "video_id": "ig4vZATmNfg",
-     "title": "Lecture 05: Partnership Dissolution. Admission of a partner. [Partnership Accounting]",
-     "channel": "Sir Win - Accounting Lectures",
-     "duration_seconds": 2847,
-     "url": "https://www.youtube.com/watch?v=ig4vZATmNfg"
+    "short": {
+     "video_id": "OEiOU6lS6wc",
+     "title": "Lecture 15: Partnership Accounts/ Problem 1a on Admission of a partner",
+     "channel": "nomba",
+     "duration_seconds": 151,
+     "url": "https://www.youtube.com/watch?v=OEiOU6lS6wc"
     }
    }
   },
@@ -13103,6 +13385,13 @@
      "channel": "Paramedical Vigyan",
      "duration_seconds": 1316,
      "url": "https://www.youtube.com/watch?v=t5CT7eScvSM"
+    },
+    "short": {
+     "video_id": "bXMi_5PXNS8",
+     "title": "Top Dietary Sources of Carbohydrates: Fuel Your Body Right | In Hindi | ALKA PANDEY",
+     "channel": "Alka Medical Education",
+     "duration_seconds": 198,
+     "url": "https://www.youtube.com/watch?v=bXMi_5PXNS8"
     }
    }
   },
@@ -13692,6 +13981,13 @@
      "channel": "Hospitality Broadcast",
      "duration_seconds": 1292,
      "url": "https://www.youtube.com/watch?v=u7sQjOFFISw"
+    },
+    "long": {
+     "video_id": "z0Y-sg3Kcjg",
+     "title": "Meal Planning (Meal Planning Practical)",
+     "channel": "Cook & Learn with Professor ( Dr.) Sarita Kumawat",
+     "duration_seconds": 1745,
+     "url": "https://www.youtube.com/watch?v=z0Y-sg3Kcjg"
     }
    }
   },
@@ -15071,6 +15367,13 @@
      "duration_seconds": 1072,
      "url": "https://www.youtube.com/watch?v=9-eHMMpQC2k"
     },
+    "short": {
+     "video_id": "prx-48P9Ulc",
+     "title": "Graphs of the Trigonometric Functions | Math — First Year Secondary, Term 1 — Lesson 4-5",
+     "channel": "مواد تعليمية | Mwad Ta3limyah",
+     "duration_seconds": 317,
+     "url": "https://www.youtube.com/watch?v=prx-48P9Ulc"
+    },
     "long": {
      "video_id": "VgQKc_goVcE",
      "title": "Lesson 4.1: Basic Trigonometric Ratios (Video Lesson)",
@@ -15179,6 +15482,20 @@
      "channel": "Professor Dave Explains",
      "duration_seconds": 482,
      "url": "https://www.youtube.com/watch?v=bqf8m7xNvLg"
+    },
+    "short": {
+     "video_id": "VVl_EGMK1tE",
+     "title": "All 1-13 Waec Maths2020 Theory prep(Q&A)Amazing Graphical Solutions. KME Lessons.",
+     "channel": "King's Mind Educators.",
+     "duration_seconds": 103,
+     "url": "https://www.youtube.com/watch?v=VVl_EGMK1tE"
+    },
+    "long": {
+     "video_id": "-BH1jPggy0Q",
+     "title": "Linear Programming 1 (Graphical Method) #jonahemmanuel  #linearprogrammingsolutions",
+     "channel": "Excellence Academy",
+     "duration_seconds": 2484,
+     "url": "https://www.youtube.com/watch?v=-BH1jPggy0Q"
     }
    }
   },
@@ -15391,12 +15708,12 @@
    "class_level": "SS2",
    "topic_title": "Trigonometry (sine/cosine rules)",
    "videos": {
-    "short": {
-     "video_id": "nqPTMsPV4qw",
-     "title": "Trigonometry-Sine rule",
-     "channel": "Jacob Sichamba Online Math",
-     "duration_seconds": 241,
-     "url": "https://www.youtube.com/watch?v=nqPTMsPV4qw"
+    "long": {
+     "video_id": "HAole1-hadc",
+     "title": "Sine Cosine Tangent Explained - Right Triangle Basic Trigonometry - sin cos tan sec csc cot",
+     "channel": "The Organic Chemistry Tutor",
+     "duration_seconds": 3773,
+     "url": "https://www.youtube.com/watch?v=HAole1-hadc"
     },
     "medium": {
      "video_id": "bDPRWJdVzfs",
@@ -15404,6 +15721,13 @@
      "channel": "Further Maths",
      "duration_seconds": 593,
      "url": "https://www.youtube.com/watch?v=bDPRWJdVzfs"
+    },
+    "short": {
+     "video_id": "nqPTMsPV4qw",
+     "title": "Trigonometry-Sine rule",
+     "channel": "Jacob Sichamba Online Math",
+     "duration_seconds": 241,
+     "url": "https://www.youtube.com/watch?v=nqPTMsPV4qw"
     }
    }
   },
@@ -15513,6 +15837,13 @@
      "channel": "Smart Learning",
      "duration_seconds": 1136,
      "url": "https://www.youtube.com/watch?v=_Cm1UGOMB2A"
+    },
+    "short": {
+     "video_id": "1rMVkFP5GXI",
+     "title": "#61 Introduction to Simple Interest: Financial Mathematics",
+     "channel": "Mathematics with Teacher Abas",
+     "duration_seconds": 348,
+     "url": "https://www.youtube.com/watch?v=1rMVkFP5GXI"
     }
    }
   },
@@ -15667,12 +15998,12 @@
    "class_level": "SS3",
    "topic_title": "Revision/mock",
    "videos": {
-    "long": {
-     "video_id": "DiUy1yW_pAU",
-     "title": "Ultimate GCSE Maths Foundation Revision Video - Edexcel AQA OCR - Corbettmaths",
-     "channel": "corbettmaths",
-     "duration_seconds": 28680,
-     "url": "https://www.youtube.com/watch?v=DiUy1yW_pAU"
+    "short": {
+     "video_id": "WCvLQ7gKW1Q",
+     "title": "30 dino me maths ko jito #mathschallenge #basicmaths #revision #sonututor",
+     "channel": "Sonu Tutor",
+     "duration_seconds": 280,
+     "url": "https://www.youtube.com/watch?v=WCvLQ7gKW1Q"
     },
     "medium": {
      "video_id": "h2puUmCli_Q",
@@ -15680,6 +16011,13 @@
      "channel": "PW Class 6",
      "duration_seconds": 995,
      "url": "https://www.youtube.com/watch?v=h2puUmCli_Q"
+    },
+    "long": {
+     "video_id": "DiUy1yW_pAU",
+     "title": "Ultimate GCSE Maths Foundation Revision Video - Edexcel AQA OCR - Corbettmaths",
+     "channel": "corbettmaths",
+     "duration_seconds": 28680,
+     "url": "https://www.youtube.com/watch?v=DiUy1yW_pAU"
     }
    }
   },
@@ -15898,6 +16236,13 @@
      "channel": "Sociologylearners",
      "duration_seconds": 515,
      "url": "https://www.youtube.com/watch?v=Kh5YiM7RujU"
+    },
+    "long": {
+     "video_id": "9SVrPatJf8I",
+     "title": "Erosion and Deposition - Geomorphic Processes | Class 11 Geography",
+     "channel": "Magnet Brains",
+     "duration_seconds": 1626,
+     "url": "https://www.youtube.com/watch?v=9SVrPatJf8I"
     }
    }
   },
@@ -16045,6 +16390,13 @@
    "class_level": "SS2",
    "topic_title": "Mineral and energy resources of Nigeria",
    "videos": {
+    "long": {
+     "video_id": "6lCqT2t5l0w",
+     "title": "Class 12 Geography Chapter 5 Mineral and energy resources | One shot explanation & notes CBSE, CUET",
+     "channel": "HUMAN-AT-EASE",
+     "duration_seconds": 2594,
+     "url": "https://www.youtube.com/watch?v=6lCqT2t5l0w"
+    },
     "short": {
      "video_id": "vM_soHFZP3g",
      "title": "Mineral resources in Nigeria",
@@ -16225,6 +16577,13 @@
      "channel": "DHS Geography",
      "duration_seconds": 541,
      "url": "https://www.youtube.com/watch?v=C5WRIDEsXcA"
+    },
+    "long": {
+     "video_id": "-UsoYhk23O8",
+     "title": "CONCEPT OF ECOLOGICAL LAND DEGRADATION, DEFORESTATION, DESERTIFICATION,SALINATION,SOIL EROSION",
+     "channel": "ATHUL SANKAR C",
+     "duration_seconds": 2298,
+     "url": "https://www.youtube.com/watch?v=-UsoYhk23O8"
     }
    }
   },
@@ -16370,6 +16729,13 @@
      "channel": "eLearning - Divine Happy School",
      "duration_seconds": 882,
      "url": "https://www.youtube.com/watch?v=ERacHqyFHis"
+    },
+    "long": {
+     "video_id": "zPSOYuqyMHM",
+     "title": "Biomes Complete One Shot | All Major World Biomes | #upsc  Geography Optional | Vimochana Edu",
+     "channel": "Vimochana Edu",
+     "duration_seconds": 15329,
+     "url": "https://www.youtube.com/watch?v=zPSOYuqyMHM"
     }
    }
   },
@@ -16886,6 +17252,13 @@
      "channel": "Lubna Librarian",
      "duration_seconds": 1374,
      "url": "https://www.youtube.com/watch?v=vH5SYFFgYrY"
+    },
+    "long": {
+     "video_id": "gkeUZdEZxis",
+     "title": "Military Politics and Democratic Transitions: Perils and Lessons Learned",
+     "channel": "Aljazeera Centre for Studies",
+     "duration_seconds": 9773,
+     "url": "https://www.youtube.com/watch?v=gkeUZdEZxis"
     }
    }
   },
@@ -16908,6 +17281,13 @@
      "channel": "Aspirants with Aartee",
      "duration_seconds": 2396,
      "url": "https://www.youtube.com/watch?v=mmdsjOI4yvw"
+    },
+    "short": {
+     "video_id": "T-SfO8cZRAE",
+     "title": "Making of the Nationalism in India Quit India  and later Towards independence and partition",
+     "channel": "Niti sharma",
+     "duration_seconds": 357,
+     "url": "https://www.youtube.com/watch?v=T-SfO8cZRAE"
     }
    }
   },
@@ -17061,6 +17441,13 @@
      "channel": "History Short Stories",
      "duration_seconds": 284,
      "url": "https://www.youtube.com/watch?v=MA51zbFIxOg"
+    },
+    "medium": {
+     "video_id": "uZ8zDZzp-SE",
+     "title": "How Did Early Humans Invent the BOAT?!",
+     "channel": "ZainStick",
+     "duration_seconds": 851,
+     "url": "https://www.youtube.com/watch?v=uZ8zDZzp-SE"
     }
    }
   },
@@ -17120,6 +17507,13 @@
      "channel": "Shantanu Singh Parmar",
      "duration_seconds": 1435,
      "url": "https://www.youtube.com/watch?v=p8OzjGYSRsg"
+    },
+    "long": {
+     "video_id": "1K4XTJFYA5E",
+     "title": "AGRICULTURAL SCIENCE | MEANING AND IMPORTANCE OF AGRICULTURE | EXAM GUIDE | LEARNING HUB | ZIGMATECH",
+     "channel": "ExamGuide",
+     "duration_seconds": 2145,
+     "url": "https://www.youtube.com/watch?v=1K4XTJFYA5E"
     },
     "short": {
      "video_id": "dc_nBRDKXqo",
@@ -17251,7 +17645,15 @@
    "subject_slug": "history",
    "class_level": "SS2",
    "topic_title": "European contact, missions and legitimate trade",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "wuDeQDH5O0s",
+     "title": "Class 8 Pearson History Book 3 | European Trade with India | 4, 6 & 10 Mark Questions | Full Marks",
+     "channel": "Alif Online Academy",
+     "duration_seconds": 535,
+     "url": "https://www.youtube.com/watch?v=wuDeQDH5O0s"
+    }
+   }
   },
   {
    "subject": "History",
@@ -17500,19 +17902,19 @@
    "class_level": "SS3",
    "topic_title": "Historical heritage, museums and research skills",
    "videos": {
-    "short": {
-     "video_id": "VKd5egc8aC4",
-     "title": "Doing Local and Oral History Interacting with History through Historical Shrines and Museums",
-     "channel": "Nikki Marie G. Magdadaro",
-     "duration_seconds": 150,
-     "url": "https://www.youtube.com/watch?v=VKd5egc8aC4"
-    },
     "long": {
      "video_id": "qQiwhom-QFM",
      "title": "Preservation of Skills and Training on Living History Sites and Open-Air Museums",
      "channel": "Freilichtlabor Lauresham",
      "duration_seconds": 1743,
      "url": "https://www.youtube.com/watch?v=qQiwhom-QFM"
+    },
+    "short": {
+     "video_id": "VKd5egc8aC4",
+     "title": "Doing Local and Oral History Interacting with History through Historical Shrines and Museums",
+     "channel": "Nikki Marie G. Magdadaro",
+     "duration_seconds": 150,
+     "url": "https://www.youtube.com/watch?v=VKd5egc8aC4"
     }
    }
   },
@@ -17622,6 +18024,13 @@
      "channel": "Meghan Livingstone",
      "duration_seconds": 527,
      "url": "https://www.youtube.com/watch?v=r1OSDnCDoGQ"
+    },
+    "long": {
+     "video_id": "UIYC9WMLZA0",
+     "title": "Meal Planning | Menu Planning | Menu Planning in Nutrition | Meal Planning in Hindi |",
+     "channel": "The Nursing Temple",
+     "duration_seconds": 1639,
+     "url": "https://www.youtube.com/watch?v=UIYC9WMLZA0"
     }
    }
   },
@@ -17739,6 +18148,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 385,
      "url": "https://www.youtube.com/watch?v=HMduj3Car-s"
+    },
+    "long": {
+     "video_id": "00TaLcSgNYs",
+     "title": "Composition of Food & Functions of Energy in the body | Leaving Certificate Home Economics",
+     "channel": "Grinds360",
+     "duration_seconds": 1743,
+     "url": "https://www.youtube.com/watch?v=00TaLcSgNYs"
     }
    }
   },
@@ -18243,19 +18659,19 @@
    "class_level": "JSS3",
    "topic_title": "Household Budgeting, Saving and Investment",
    "videos": {
-    "short": {
-     "video_id": "IHqUFWpn7sE",
-     "title": "English medium Class 10 Subject Home Science investment of saving short answer and question",
-     "channel": "AZL VibeVault",
-     "duration_seconds": 222,
-     "url": "https://www.youtube.com/watch?v=IHqUFWpn7sE"
-    },
     "medium": {
      "video_id": "T_xjKBEjZ6s",
      "title": "Have a Money Glow Up (budgeting, saving, investing 101)",
      "channel": "Mia McGrath",
      "duration_seconds": 787,
      "url": "https://www.youtube.com/watch?v=T_xjKBEjZ6s"
+    },
+    "short": {
+     "video_id": "IHqUFWpn7sE",
+     "title": "English medium Class 10 Subject Home Science investment of saving short answer and question",
+     "channel": "AZL VibeVault",
+     "duration_seconds": 222,
+     "url": "https://www.youtube.com/watch?v=IHqUFWpn7sE"
     }
    }
   },
@@ -18271,6 +18687,13 @@
      "channel": "MGC Home economics department",
      "duration_seconds": 285,
      "url": "https://www.youtube.com/watch?v=gRZqkfMiiX0"
+    },
+    "long": {
+     "video_id": "LyyEmPxvgcA",
+     "title": "UGC NET Home Science Marathon Class | Housing & Interior Design UGC NET Home Science by Aditi Mam",
+     "channel": "UGC NET Testbook",
+     "duration_seconds": 8681,
+     "url": "https://www.youtube.com/watch?v=LyyEmPxvgcA"
     },
     "medium": {
      "video_id": "zEYV89Dmnvs",
@@ -18418,19 +18841,19 @@
    "class_level": "SS1",
    "topic_title": "Salah: prayer, purity and congregation",
    "videos": {
-    "short": {
-     "video_id": "uvwE2m298bs",
-     "title": "10 Prayer Mistakes That May Invalidate Your Salah (Most Muslims Don't Know)",
-     "channel": "Islamic 4D",
-     "duration_seconds": 264,
-     "url": "https://www.youtube.com/watch?v=uvwE2m298bs"
-    },
     "long": {
      "video_id": "MaRl2P3LHpY",
      "title": "The Inner Meanings of the Salah (Prayer) | Shaykh Yahya Rhodus",
      "channel": "MCC East Bay (Muslim Community Center)",
      "duration_seconds": 3535,
      "url": "https://www.youtube.com/watch?v=MaRl2P3LHpY"
+    },
+    "short": {
+     "video_id": "uvwE2m298bs",
+     "title": "10 Prayer Mistakes That May Invalidate Your Salah (Most Muslims Don't Know)",
+     "channel": "Islamic 4D",
+     "duration_seconds": 264,
+     "url": "https://www.youtube.com/watch?v=uvwE2m298bs"
     }
    }
   },
@@ -18482,6 +18905,13 @@
      "channel": "Learning Islam for Young Believers & New Muslims",
      "duration_seconds": 369,
      "url": "https://www.youtube.com/watch?v=YUpA9qzX128"
+    },
+    "long": {
+     "video_id": "4whjsJtEbCk",
+     "title": "Foundation Course - Lesson 4 - The 5 Pillars of Islam - Classes for Reverts and New Muslims",
+     "channel": "Intro to Islam",
+     "duration_seconds": 2101,
+     "url": "https://www.youtube.com/watch?v=4whjsJtEbCk"
     }
    }
   },
@@ -18491,6 +18921,13 @@
    "class_level": "SS1",
    "topic_title": "The Qur'an: revelation, compilation and authority",
    "videos": {
+    "short": {
+     "video_id": "mvc95_KBtak",
+     "title": "Topic 1.0 Paper 1: Qur'an: History & Authority | Revelation & Compilation | O Level Islamiyat 2058",
+     "channel": "Spot Work Learning",
+     "duration_seconds": 406,
+     "url": "https://www.youtube.com/watch?v=mvc95_KBtak"
+    },
     "long": {
      "video_id": "gbhxJueTKEA",
      "title": "IGCSE Islamiyat 0493 Ways of revelation and compilation of Quran lesson 9 recording",
@@ -18739,6 +19176,13 @@
      "duration_seconds": 626,
      "url": "https://www.youtube.com/watch?v=DxDhCQmnikk"
     },
+    "short": {
+     "video_id": "kCBOWHT5YUs",
+     "title": "Etiquette of Da'wah (inviting to Islam) | How to influence people with kind words? | How did the ...",
+     "channel": "مركز الدعوة الإسلامية",
+     "duration_seconds": 79,
+     "url": "https://www.youtube.com/watch?v=kCBOWHT5YUs"
+    },
     "long": {
      "video_id": "4ZTY8arKvOo",
      "title": "From NBA Balling to Calling to Islam - Ibrahim Jaaber",
@@ -18796,6 +19240,13 @@
      "channel": "Knowledge Hub",
      "duration_seconds": 843,
      "url": "https://www.youtube.com/watch?v=gng9ib9P8FY"
+    },
+    "short": {
+     "video_id": "QsfSnjBn8WY",
+     "title": "M.A Islamiat Part 2 Past Papers || Islam & Modern Political and Social Thought || Punjab University",
+     "channel": "Grow with Zara",
+     "duration_seconds": 435,
+     "url": "https://www.youtube.com/watch?v=QsfSnjBn8WY"
     }
    }
   },
@@ -18892,19 +19343,19 @@
    "class_level": "SS3",
    "topic_title": "Religious tolerance and interfaith relations",
    "videos": {
-    "long": {
-     "video_id": "sl7OVbc70Fc",
-     "title": "Promoting Religious Tolerance in India: Learning From Our Past",
-     "channel": "Vidya-mitra",
-     "duration_seconds": 2027,
-     "url": "https://www.youtube.com/watch?v=sl7OVbc70Fc"
-    },
     "medium": {
      "video_id": "ZBpqK94wI6Y",
      "title": "Abdulkarim Ali. lectures on Religious Tolerance-31-7-2019 with regards to Menchum",
      "channel": "Abdulkarim Ali",
      "duration_seconds": 786,
      "url": "https://www.youtube.com/watch?v=ZBpqK94wI6Y"
+    },
+    "long": {
+     "video_id": "sl7OVbc70Fc",
+     "title": "Promoting Religious Tolerance in India: Learning From Our Past",
+     "channel": "Vidya-mitra",
+     "duration_seconds": 2027,
+     "url": "https://www.youtube.com/watch?v=sl7OVbc70Fc"
     }
    }
   },
@@ -19015,6 +19466,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 222,
      "url": "https://www.youtube.com/watch?v=Uh_12-TESGw"
+    },
+    "long": {
+     "video_id": "IRlUYpQWe0w",
+     "title": "Exodus 1-2 • Moses flees Egypt and God remains faithful",
+     "channel": "Through the Bible with Pastor Paul",
+     "duration_seconds": 2363,
+     "url": "https://www.youtube.com/watch?v=IRlUYpQWe0w"
     }
    }
   },
@@ -19044,6 +19502,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 367,
      "url": "https://www.youtube.com/watch?v=c7KqqQlBlT4"
+    },
+    "medium": {
+     "video_id": "Gv3UQ3GXILI",
+     "title": "All 10 Commandments and the POWERS Behind Them — Explained in Detail",
+     "channel": "The Quiet Shepherd",
+     "duration_seconds": 1249,
+     "url": "https://www.youtube.com/watch?v=Gv3UQ3GXILI"
     }
    }
   },
@@ -19059,6 +19524,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 406,
      "url": "https://www.youtube.com/watch?v=xM4qI1uHjOs"
+    },
+    "long": {
+     "video_id": "4MYbv8N5Y5c",
+     "title": "ECoC Service – The Significance of The Resurrection and Ascension of Jesus Christ (April 04, 2021)",
+     "channel": "Enterprise Church of Christ Barbados",
+     "duration_seconds": 3796,
+     "url": "https://www.youtube.com/watch?v=4MYbv8N5Y5c"
     }
    }
   },
@@ -19119,6 +19591,13 @@
    "class_level": "JSS2",
    "topic_title": "Pentecost and the Early Church",
    "videos": {
+    "long": {
+     "video_id": "F5tFM-atyNQ",
+     "title": "The Book of Acts: The Early Church, Paul’s Journey & the Spread of Christianity",
+     "channel": "Bible Unpacked",
+     "duration_seconds": 1595,
+     "url": "https://www.youtube.com/watch?v=F5tFM-atyNQ"
+    },
     "medium": {
      "video_id": "uD2eZ4J41WY",
      "title": "The Early Church: The True Story of the First Christians Like You've Never Seen Before!",
@@ -19251,19 +19730,19 @@
    "class_level": "JSS3",
    "topic_title": "Giving and Stewardship",
    "videos": {
-    "short": {
-     "video_id": "sMXmwrXtYfE",
-     "title": "Matthew 25:15 Explained: Unlock the Secret of Stewardship & Using Your God-Given Talents!",
-     "channel": "Sunday Bible Study",
-     "duration_seconds": 111,
-     "url": "https://www.youtube.com/watch?v=sMXmwrXtYfE"
-    },
     "medium": {
      "video_id": "3Mt0he4IRNE",
      "title": "Stewardship [What is It and What Does God Teach Us?] – Pastor Ted Wilson",
      "channel": "Seventh-day Adventist Church",
      "duration_seconds": 628,
      "url": "https://www.youtube.com/watch?v=3Mt0he4IRNE"
+    },
+    "short": {
+     "video_id": "sMXmwrXtYfE",
+     "title": "Matthew 25:15 Explained: Unlock the Secret of Stewardship & Using Your God-Given Talents!",
+     "channel": "Sunday Bible Study",
+     "duration_seconds": 111,
+     "url": "https://www.youtube.com/watch?v=sMXmwrXtYfE"
     }
    }
   },
@@ -19405,6 +19884,13 @@
    "class_level": "JSS1",
    "topic_title": "Food and Likes",
    "videos": {
+    "short": {
+     "video_id": "NLtn1FU87lQ",
+     "title": "Food Names in French: Les Aliments 🍎 | Blabber Beasts",
+     "channel": "Blabber Beasts",
+     "duration_seconds": 189,
+     "url": "https://www.youtube.com/watch?v=NLtn1FU87lQ"
+    },
     "medium": {
      "video_id": "xZ0tUV0ne8k",
      "title": "CONSERVATION OF FOOD NUTRIENTS IN VARIOUS VEGETABLES FOUND IN OUR LOCALITY||GRADE 7",
@@ -19456,7 +19942,22 @@
    "subject_slug": "jss-french",
    "class_level": "JSS1",
    "topic_title": "School Objects and Classroom Language",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "gi1T3U06Zt0",
+     "title": "Classroom Objects in French | Learn School Supplies Vocabulary in French",
+     "channel": "7 Minute Language School",
+     "duration_seconds": 219,
+     "url": "https://www.youtube.com/watch?v=gi1T3U06Zt0"
+    },
+    "medium": {
+     "video_id": "r2A0ANPXTNY",
+     "title": "How to Handle an Out of Control Middle-School Classroom",
+     "channel": "Thom Gibson",
+     "duration_seconds": 530,
+     "url": "https://www.youtube.com/watch?v=r2A0ANPXTNY"
+    }
+   }
   },
   {
    "subject": "French JSS",
@@ -19610,6 +20111,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 472,
      "url": "https://www.youtube.com/watch?v=UKevxqMtSkI"
+    },
+    "medium": {
+     "video_id": "R7CMGVsanu8",
+     "title": "Être or Avoir in the Passé Composé in French... French PAST TENSE explained!",
+     "channel": "Learn French With Alexa",
+     "duration_seconds": 508,
+     "url": "https://www.youtube.com/watch?v=R7CMGVsanu8"
     }
    }
   },
@@ -19632,6 +20140,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 407,
      "url": "https://www.youtube.com/watch?v=M4_hl-9-258"
+    },
+    "long": {
+     "video_id": "4w0P-yn9ODA",
+     "title": "Look Inside The Human Body With Dr. Binocs!",
+     "channel": "Peekaboo Kidz",
+     "duration_seconds": 1739,
+     "url": "https://www.youtube.com/watch?v=4w0P-yn9ODA"
     }
    }
   },
@@ -19676,7 +20191,22 @@
    "subject_slug": "jss-french",
    "class_level": "JSS3",
    "topic_title": "Letter Writing and Dialogue Skills",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "8Vg2dudJysk",
+     "title": "Letter writing",
+     "channel": "Philip Ababio",
+     "duration_seconds": 2189,
+     "url": "https://www.youtube.com/watch?v=8Vg2dudJysk"
+    },
+    "short": {
+     "video_id": "9OA246UTXc0",
+     "title": "informal letter class 3 | step by step letter writing",
+     "channel": "GochlarWorks",
+     "duration_seconds": 306,
+     "url": "https://www.youtube.com/watch?v=9OA246UTXc0"
+    }
+   }
   },
   {
    "subject": "French JSS",
@@ -19756,6 +20286,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 425,
      "url": "https://www.youtube.com/watch?v=k2vFwdXTWTs"
+    },
+    "medium": {
+     "video_id": "4EAiYOVEFoY",
+     "title": "Social Studies || Class 4 || Chapter 5 || Transport and Communication",
+     "channel": "Learn Together",
+     "duration_seconds": 1163,
+     "url": "https://www.youtube.com/watch?v=4EAiYOVEFoY"
     }
    }
   },
@@ -19778,6 +20315,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 508,
      "url": "https://www.youtube.com/watch?v=hZMTZfgTBeo"
+    },
+    "long": {
+     "video_id": "zE5c3qWNG4U",
+     "title": "Early History of Islam explained  | life of Holy Prophet S.A.W and Rise of Islam",
+     "channel": "Quick Review",
+     "duration_seconds": 5176,
+     "url": "https://www.youtube.com/watch?v=zE5c3qWNG4U"
     }
    }
   },
@@ -19808,7 +20352,22 @@
    "subject_slug": "jss-islamic-religious-studies",
    "class_level": "JSS1",
    "topic_title": "Revelation of the Qur'an",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "btg-ePIXAJk",
+     "title": "Method of Revelation | Islamiyat O Levels | Sir Amir Hasani",
+     "channel": "Islamiyat With Amir Hasani",
+     "duration_seconds": 577,
+     "url": "https://www.youtube.com/watch?v=btg-ePIXAJk"
+    },
+    "short": {
+     "video_id": "KloppFDTcMo",
+     "title": "How the First Revelation Came to Prophet Muhammad ﷺ | PART-5",
+     "channel": "The Straight Path Media Global",
+     "duration_seconds": 375,
+     "url": "https://www.youtube.com/watch?v=KloppFDTcMo"
+    }
+   }
   },
   {
    "subject": "Islamic Religious Studies JSS",
@@ -19911,6 +20470,20 @@
      "channel": "Zad Academy - English",
      "duration_seconds": 240,
      "url": "https://www.youtube.com/watch?v=mWbG69wdO-Q"
+    },
+    "medium": {
+     "video_id": "macdJzCxw4w",
+     "title": "THIS IS THE MOST FAMOUS HADITH THAT EVERY MUSLIM MUST KNOW",
+     "channel": "One Islam Productions",
+     "duration_seconds": 778,
+     "url": "https://www.youtube.com/watch?v=macdJzCxw4w"
+    },
+    "long": {
+     "video_id": "1Y3aAS5UIpY",
+     "title": "Quran & Hadith | Olevel Islamiyat | 2058/01 | Muhammad Yousuf Memon",
+     "channel": "Muhammad Yousuf Memon",
+     "duration_seconds": 1881,
+     "url": "https://www.youtube.com/watch?v=1Y3aAS5UIpY"
     }
    }
   },
@@ -19919,7 +20492,15 @@
    "subject_slug": "jss-islamic-religious-studies",
    "class_level": "JSS2",
    "topic_title": "Hajj and Umrah",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "UhqQRuVdFLs",
+     "title": "JSS 1 Islamic Religious Studies - Hajj: Pilgrimage to Mecca | Nigerian Curriculum",
+     "channel": "Lite Tech Solutions Limited",
+     "duration_seconds": 514,
+     "url": "https://www.youtube.com/watch?v=UhqQRuVdFLs"
+    }
+   }
   },
   {
    "subject": "Islamic Religious Studies JSS",
@@ -19947,6 +20528,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 591,
      "url": "https://www.youtube.com/watch?v=g4r-jHUVnH8"
+    },
+    "long": {
+     "video_id": "9pMKDWg9lDw",
+     "title": "Prophet Stories In English |  Stories from the Quran | Islamic Stories | Ramadan Lessons | #islam",
+     "channel": "Stories of the Prophets - Quran Stories",
+     "duration_seconds": 42896,
+     "url": "https://www.youtube.com/watch?v=9pMKDWg9lDw"
     }
    }
   },
@@ -20012,6 +20600,20 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 234,
      "url": "https://www.youtube.com/watch?v=o1SG4tcuCh0"
+    },
+    "medium": {
+     "video_id": "pMD757VmCAA",
+     "title": "Marriage under Muslim Law - Family Law",
+     "channel": "YG Law",
+     "duration_seconds": 845,
+     "url": "https://www.youtube.com/watch?v=pMD757VmCAA"
+    },
+    "long": {
+     "video_id": "kJcPQIRFpM4",
+     "title": "LECTURE 5 : MARRIAGE, FAMILY,KINSHIP~SUPERVISOR EXAM JKSSB.",
+     "channel": "Current Crunch",
+     "duration_seconds": 1725,
+     "url": "https://www.youtube.com/watch?v=kJcPQIRFpM4"
     }
    }
   },
@@ -20055,6 +20657,13 @@
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 566,
      "url": "https://www.youtube.com/watch?v=wc5LUrgnMWc"
+    },
+    "long": {
+     "video_id": "kANAYJ_RGGw",
+     "title": "Athletics | Class - 1 | History | Organization | Events | Theory+MCQs | Hindi Explanation",
+     "channel": "Sports Engineer",
+     "duration_seconds": 1854,
+     "url": "https://www.youtube.com/watch?v=kANAYJ_RGGw"
     }
    }
   },
@@ -20070,7 +20679,22 @@
    "subject_slug": "jss-physical-health-education",
    "class_level": "JSS1",
    "topic_title": "Ball Games Basics",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "1mPuChO64iA",
+     "title": "Active Maths Games",
+     "channel": "Dan Batty",
+     "duration_seconds": 386,
+     "url": "https://www.youtube.com/watch?v=1mPuChO64iA"
+    },
+    "long": {
+     "video_id": "RP3KTlmlzb4",
+     "title": "Basketball Rules and Measurement | बास्केटबॉल के नियम | Physical Education | Games & Sports",
+     "channel": "Route 2 Physical Education",
+     "duration_seconds": 2099,
+     "url": "https://www.youtube.com/watch?v=RP3KTlmlzb4"
+    }
+   }
   },
   {
    "subject": "Physical and Health Education JSS",
@@ -20113,6 +20737,13 @@
      "channel": "Easy Maths Learning",
      "duration_seconds": 399,
      "url": "https://www.youtube.com/watch?v=ONTX-nKOq-k"
+    },
+    "long": {
+     "video_id": "I_41ziW8f7w",
+     "title": "【JSS/Momiji/Yee Hong Centre e-Learning】Sleep Hygiene 2025-07-09",
+     "channel": "Japanese Social Services Toronto",
+     "duration_seconds": 2033,
+     "url": "https://www.youtube.com/watch?v=I_41ziW8f7w"
     },
     "medium": {
      "video_id": "v6W7qr30ppM",
@@ -20173,19 +20804,19 @@
    "class_level": "JSS1",
    "topic_title": "Warm-Up, Cool-Down and Stretching",
    "videos": {
-    "short": {
-     "video_id": "STJLNBft5YI",
-     "title": "Path Fit 1 - Warm-up, Stretching, Exercise proper, and Cool down",
-     "channel": "Marc Jonas",
-     "duration_seconds": 298,
-     "url": "https://www.youtube.com/watch?v=STJLNBft5YI"
-    },
     "medium": {
      "video_id": "1AGiq77wZ9c",
      "title": "BEST DAILY STRETCHING ROUTINE - 8 min Dynamic Stretching Warm Up Routine",
      "channel": "MIZI",
      "duration_seconds": 539,
      "url": "https://www.youtube.com/watch?v=1AGiq77wZ9c"
+    },
+    "short": {
+     "video_id": "STJLNBft5YI",
+     "title": "Path Fit 1 - Warm-up, Stretching, Exercise proper, and Cool down",
+     "channel": "Marc Jonas",
+     "duration_seconds": 298,
+     "url": "https://www.youtube.com/watch?v=STJLNBft5YI"
     }
    }
   },
@@ -20202,6 +20833,13 @@
      "duration_seconds": 40,
      "url": "https://www.youtube.com/watch?v=XNLe2G43v_w"
     },
+    "medium": {
+     "video_id": "IAA5fHNyug4",
+     "title": "GOD FIRST COLLEGE PHE JSS 2 WK 1&2  NON COMMUNICABLE DISEASES",
+     "channel": "GODFIRST SCHOOLS",
+     "duration_seconds": 811,
+     "url": "https://www.youtube.com/watch?v=IAA5fHNyug4"
+    },
     "long": {
      "video_id": "PZdmoPFKSY4",
      "title": "Pathogens, Diseases and Their Prevention - Part 4",
@@ -20217,6 +20855,13 @@
    "class_level": "JSS2",
    "topic_title": "Determinants of Health",
    "videos": {
+    "long": {
+     "video_id": "G1oE8UsWds0",
+     "title": "Concept of Health Education (Part I)",
+     "channel": "Taogasat Tutorial Consult",
+     "duration_seconds": 2181,
+     "url": "https://www.youtube.com/watch?v=G1oE8UsWds0"
+    },
     "short": {
      "video_id": "8PH4JYfF4Ns",
      "title": "What Makes Us Healthy? Understanding the Social Determinants of Health",
@@ -20238,14 +20883,44 @@
    "subject_slug": "jss-physical-health-education",
    "class_level": "JSS2",
    "topic_title": "Drug, Alcohol and Tobacco Avoidance",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "W_-1ZepAgSg",
+     "title": "Alcohol, Tobacco & Drug Abuse Explained | Effects on Individual, Family & Community | Unit 10",
+     "channel": "Physical Education Adhyayan",
+     "duration_seconds": 2375,
+     "url": "https://www.youtube.com/watch?v=W_-1ZepAgSg"
+    },
+    "short": {
+     "video_id": "wQl_4kcE5nw",
+     "title": "Teen Substance Use & Abuse (Alcohol, Tobacco, Vaping, Marijuana, and More)",
+     "channel": "Oasis Mental Health Applications-Thrive Compass",
+     "duration_seconds": 128,
+     "url": "https://www.youtube.com/watch?v=wQl_4kcE5nw"
+    }
+   }
   },
   {
    "subject": "Physical and Health Education JSS",
    "subject_slug": "jss-physical-health-education",
    "class_level": "JSS2",
    "topic_title": "Fitness Training Principles",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "DcTTOsptCMk",
+     "title": "Principles of Training | Fitness Training & Programming",
+     "channel": "Mike Tyler",
+     "duration_seconds": 1862,
+     "url": "https://www.youtube.com/watch?v=DcTTOsptCMk"
+    },
+    "medium": {
+     "video_id": "9jJJd-PqhQY",
+     "title": "NSW Y11-12 PDHPE: Principles of Training",
+     "channel": "Atomi",
+     "duration_seconds": 515,
+     "url": "https://www.youtube.com/watch?v=9jJJd-PqhQY"
+    }
+   }
   },
   {
    "subject": "Physical and Health Education JSS",
@@ -20309,6 +20984,13 @@
      "channel": "JLD I-ACADEMY",
      "duration_seconds": 334,
      "url": "https://www.youtube.com/watch?v=--6P9Wcj39Q"
+    },
+    "long": {
+     "video_id": "2B_hWeFy_1k",
+     "title": "Athletics || Track and Field FOR UGC NET AND ALL  TGT PGT EXAMS by Monu Madhukar",
+     "channel": "Route 2 Physical Education",
+     "duration_seconds": 2758,
+     "url": "https://www.youtube.com/watch?v=2B_hWeFy_1k"
     }
    }
   },
@@ -20376,12 +21058,26 @@
    "class_level": "JSS3",
    "topic_title": "Mental and Emotional Health",
    "videos": {
+    "long": {
+     "video_id": "MmEhAj8_MUY",
+     "title": "National Level Webinar on Physical Fitness and Mental Health During Covid-19",
+     "channel": "OnFees",
+     "duration_seconds": 8186,
+     "url": "https://www.youtube.com/watch?v=MmEhAj8_MUY"
+    },
     "short": {
      "video_id": "tBmdMNDxfp0",
      "title": "JSS 1 Physical and Health Education - Mental Health: Stress Management | Nigerian Curriculum",
      "channel": "Lite Tech Solutions Limited",
      "duration_seconds": 426,
      "url": "https://www.youtube.com/watch?v=tBmdMNDxfp0"
+    },
+    "medium": {
+     "video_id": "5UKPfRepP-Y",
+     "title": "Part-1 || MENTAL HEALTH AND WELL-BEING || CLASS 12TH EDUCATION || PART-1 || 2026",
+     "channel": "Simplified Concepts Ignou",
+     "duration_seconds": 1053,
+     "url": "https://www.youtube.com/watch?v=5UKPfRepP-Y"
     }
    }
   },
@@ -20404,6 +21100,13 @@
      "channel": "Sarah Okeke",
      "duration_seconds": 555,
      "url": "https://www.youtube.com/watch?v=kaQyBnUiaPc"
+    },
+    "long": {
+     "video_id": "Pf6mczR1T7U",
+     "title": "JSS3 PHE NATURE OF SOME NON COMMUNICABLE DISEASE",
+     "channel": "MySchoollearningTube",
+     "duration_seconds": 2422,
+     "url": "https://www.youtube.com/watch?v=Pf6mczR1T7U"
     }
    }
   },
@@ -20461,7 +21164,15 @@
    "subject_slug": "jss-yoruba-language",
    "class_level": "JSS1",
    "topic_title": "Parts of the Body (Ẹ̀yà Ara)",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "qmCOb2Vo8YU",
+     "title": "Yoruba Stars | Body Parts in Yoruba | Ẹ̀yà Ara ni Èdè Yorùbá",
+     "channel": "Yoruba Stars",
+     "duration_seconds": 446,
+     "url": "https://www.youtube.com/watch?v=qmCOb2Vo8YU"
+    }
+   }
   },
   {
    "subject": "Yoruba Language JSS",
@@ -20603,19 +21314,26 @@
    "class_level": "SS1",
    "topic_title": "Analysing an unseen passage",
    "videos": {
-    "short": {
-     "video_id": "bSOL2oy_R1s",
-     "title": "Analysing Unseen & Seen Text in English Literature",
-     "channel": "Literature Telecast",
-     "duration_seconds": 345,
-     "url": "https://www.youtube.com/watch?v=bSOL2oy_R1s"
-    },
     "medium": {
      "video_id": "rR4AjBI9Fq8",
      "title": "5 Tips for Analysing an Unseen Text",
      "channel": "Jeddle",
      "duration_seconds": 538,
      "url": "https://www.youtube.com/watch?v=rR4AjBI9Fq8"
+    },
+    "long": {
+     "video_id": "qwgkK7IxD0g",
+     "title": "READING COMPREHENSION | UNSEEN PASSAGE | CUET ENGLISH 2026 | FULL EXPLANATION WITH EXAMPLES/PRACTICE",
+     "channel": "Dear Sir",
+     "duration_seconds": 1732,
+     "url": "https://www.youtube.com/watch?v=qwgkK7IxD0g"
+    },
+    "short": {
+     "video_id": "bSOL2oy_R1s",
+     "title": "Analysing Unseen & Seen Text in English Literature",
+     "channel": "Literature Telecast",
+     "duration_seconds": 345,
+     "url": "https://www.youtube.com/watch?v=bSOL2oy_R1s"
     }
    }
   },
@@ -20654,6 +21372,13 @@
    "class_level": "SS1",
    "topic_title": "Elements of poetry",
    "videos": {
+    "medium": {
+     "video_id": "EWpYAH5hBG0",
+     "title": "Elements of Poetry- Creative Writing Instructional Video (Week 3)",
+     "channel": "Teacher Kat",
+     "duration_seconds": 707,
+     "url": "https://www.youtube.com/watch?v=EWpYAH5hBG0"
+    },
     "short": {
      "video_id": "_fJcmgYMUwQ",
      "title": "Elements of Poetry / Poem.",
@@ -20661,12 +21386,12 @@
      "duration_seconds": 181,
      "url": "https://www.youtube.com/watch?v=_fJcmgYMUwQ"
     },
-    "medium": {
-     "video_id": "EWpYAH5hBG0",
-     "title": "Elements of Poetry- Creative Writing Instructional Video (Week 3)",
-     "channel": "Teacher Kat",
-     "duration_seconds": 707,
-     "url": "https://www.youtube.com/watch?v=EWpYAH5hBG0"
+    "long": {
+     "video_id": "mGuPz-A8Q6k",
+     "title": "Class Notes   The Elements of Poetry",
+     "channel": "LWashingtonHayfield",
+     "duration_seconds": 1994,
+     "url": "https://www.youtube.com/watch?v=mGuPz-A8Q6k"
     }
    }
   },
@@ -20718,6 +21443,13 @@
      "channel": "Teacherrific!",
      "duration_seconds": 143,
      "url": "https://www.youtube.com/watch?v=EVdPsvsgORY"
+    },
+    "long": {
+     "video_id": "gJh-fCteUiA",
+     "title": "Introduction to Literary Genres | Drama, Prose & Poetry Explained | JUPEB Literature Week 1",
+     "channel": "Centratutor",
+     "duration_seconds": 2168,
+     "url": "https://www.youtube.com/watch?v=gJh-fCteUiA"
     }
    }
   },
@@ -20740,6 +21472,13 @@
      "channel": "Learn Easy English",
      "duration_seconds": 732,
      "url": "https://www.youtube.com/watch?v=OY2zPFQsKSI"
+    },
+    "long": {
+     "video_id": "F0NiawZK7MU",
+     "title": "Literary Devices in POETRY| ENGLISH 7|| MATATAG Curriculum VIDEO LESSON | QUARTER 1 | LESSON 4",
+     "channel": "ENGLISH TEACHER NI JUAN",
+     "duration_seconds": 2181,
+     "url": "https://www.youtube.com/watch?v=F0NiawZK7MU"
     }
    }
   },
@@ -20755,6 +21494,13 @@
      "channel": "Coach Ayo 01",
      "duration_seconds": 1781,
      "url": "https://www.youtube.com/watch?v=pIPGVUtlv1c"
+    },
+    "medium": {
+     "video_id": "lpwmMOf4YsU",
+     "title": "Introduction to Oral Literature (Lesson 1 of 3 - Oral Literature - English Form 2 )",
+     "channel": "EasyElimu Learning Innovations",
+     "duration_seconds": 643,
+     "url": "https://www.youtube.com/watch?v=lpwmMOf4YsU"
     },
     "short": {
      "video_id": "lVv98LDQEDs",
@@ -20806,6 +21552,13 @@
      "channel": "@hqwords",
      "duration_seconds": 492,
      "url": "https://www.youtube.com/watch?v=Wg8yw0LXu6A"
+    },
+    "short": {
+     "video_id": "Xu9cpNgkeX0",
+     "title": "What is the African Diaspora and How Did it Change HISTORY?",
+     "channel": "African History Made Simple",
+     "duration_seconds": 199,
+     "url": "https://www.youtube.com/watch?v=Xu9cpNgkeX0"
     }
    }
   },
@@ -20828,6 +21581,13 @@
      "channel": "First Rate Tutors",
      "duration_seconds": 328,
      "url": "https://www.youtube.com/watch?v=ju7PnJVtztg"
+    },
+    "long": {
+     "video_id": "RwPkAeMMUAM",
+     "title": "Unseen poetry (paper 2, question 3) part 1 - live group tutorial - GCSE English Literature",
+     "channel": "MyTutor",
+     "duration_seconds": 3557,
+     "url": "https://www.youtube.com/watch?v=RwPkAeMMUAM"
     }
    }
   },
@@ -20873,6 +21633,13 @@
      "duration_seconds": 480,
      "url": "https://www.youtube.com/watch?v=bYDZsf-ABgU"
     },
+    "medium": {
+     "video_id": "WDECVkbHthc",
+     "title": "Satire, Essay and Symbolism/BA Part-3/English Literature/Sampat Bhadu",
+     "channel": "Sampat Bhadu",
+     "duration_seconds": 611,
+     "url": "https://www.youtube.com/watch?v=WDECVkbHthc"
+    },
     "long": {
      "video_id": "cdnTaCBbMrA",
      "title": "Figurative Speech | Literary Terms Part 2 | Simile, Metaphor, Irony & Satire Explained with Examples",
@@ -20887,7 +21654,29 @@
    "subject_slug": "literature-in-english",
    "class_level": "SS2",
    "topic_title": "Non-African prose and universal themes",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "FTLly23G0o8",
+     "title": "African Literature Explained for Beginners | Introduction to African Prose & Fiction",
+     "channel": "Prose & Perspective-247",
+     "duration_seconds": 330,
+     "url": "https://www.youtube.com/watch?v=FTLly23G0o8"
+    },
+    "long": {
+     "video_id": "JLcmVsOOzDY",
+     "title": "UGC NET English Literature | Non Fictional Prose All Previous Year Questions By Aishwarya Ma'am",
+     "channel": "Adda247 UGC NET",
+     "duration_seconds": 3679,
+     "url": "https://www.youtube.com/watch?v=JLcmVsOOzDY"
+    },
+    "medium": {
+     "video_id": "iU82IYOdILA",
+     "title": "|| Non-Fictional Prose || #indianenglishliterature #meg7 #ignou #nonfictionalprose",
+     "channel": "avinashdadwal",
+     "duration_seconds": 633,
+     "url": "https://www.youtube.com/watch?v=iU82IYOdILA"
+    }
+   }
   },
   {
    "subject": "Literature in English",
@@ -20952,7 +21741,29 @@
    "subject_slug": "literature-in-english",
    "class_level": "SS2",
    "topic_title": "Tragedy and comedy in drama",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "cGY7Hw_oSUw",
+     "title": "EUROPEAN DRAMA MA ENGLISH LANGUAGE& LITERATURE SEM3 LECTURE 2 INTRODUCTION TO GREEK THEATRE:TRAGEDY",
+     "channel": "BOSCOCAMPUSVISION",
+     "duration_seconds": 620,
+     "url": "https://www.youtube.com/watch?v=cGY7Hw_oSUw"
+    },
+    "long": {
+     "video_id": "s88S61KsGNI",
+     "title": "Drama Explained: From Tragedy to the Absurd",
+     "channel": "English Literature and  Language",
+     "duration_seconds": 2718,
+     "url": "https://www.youtube.com/watch?v=s88S61KsGNI"
+    },
+    "short": {
+     "video_id": "10J-Fg6xWTQ",
+     "title": "Tragedy in English Literature | Tragedy Definition | Tagedy drama examples | Tragedy in Hindi",
+     "channel": "English Literature Zone",
+     "duration_seconds": 217,
+     "url": "https://www.youtube.com/watch?v=10J-Fg6xWTQ"
+    }
+   }
   },
   {
    "subject": "Literature in English",
@@ -21018,6 +21829,13 @@
      "duration_seconds": 1055,
      "url": "https://www.youtube.com/watch?v=6ReaoWwPA44"
     },
+    "long": {
+     "video_id": "LfKwjZXNFy8",
+     "title": "What Is Postcolonial Literature ? Key Points !Important Books And Authors ! Part -1",
+     "channel": "UGC NET English Literature",
+     "duration_seconds": 3831,
+     "url": "https://www.youtube.com/watch?v=LfKwjZXNFy8"
+    },
     "short": {
      "video_id": "saiNquK6Jzk",
      "title": "Empire VS Identity in English Literature | Postcolonial Themes Explained",
@@ -21062,6 +21880,13 @@
    "class_level": "SS3",
    "topic_title": "Satire and social criticism in African literature",
    "videos": {
+    "medium": {
+     "video_id": "Olg-ZH8nEX8",
+     "title": "Literature - Literary Appreciation of the African Prose Unexpected Joy at Dawn II",
+     "channel": "SabiScholar",
+     "duration_seconds": 580,
+     "url": "https://www.youtube.com/watch?v=Olg-ZH8nEX8"
+    },
     "long": {
      "video_id": "mHddfi1su7o",
      "title": "The Language of African Literature | Ngũgĩ wa Thiong'o | Postcolonial Literature | 2nd Year | Rip...",
@@ -21119,6 +21944,13 @@
      "channel": "Pathway To Pinnacle || ENGLISH LITERATURE",
      "duration_seconds": 892,
      "url": "https://www.youtube.com/watch?v=Y9NFbNWQKqY"
+    },
+    "long": {
+     "video_id": "5d0KpqNZsJY",
+     "title": "Tragic Hero in Shakespearean Tragedy | LT Mains Descriptive Answer | Complete LT Mains Topic",
+     "channel": "Brightword's Academy",
+     "duration_seconds": 1599,
+     "url": "https://www.youtube.com/watch?v=5d0KpqNZsJY"
     }
    }
   },
@@ -21127,7 +21959,15 @@
    "subject_slug": "literature-in-english",
    "class_level": "SS3",
    "topic_title": "Writing essays on set texts",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "xL20GXoZKMg",
+     "title": "THE BEST TIPS FOR ESSAY WRITING IN WASSCE ENGLISH // Learn from Sample Essays // WAEC/WASSCE ENGLISH",
+     "channel": "BENJAMIN'S BRAND CHANNEL",
+     "duration_seconds": 1755,
+     "url": "https://www.youtube.com/watch?v=xL20GXoZKMg"
+    }
+   }
   },
   {
    "subject": "Marketing",
@@ -21287,6 +22127,13 @@
      "duration_seconds": 406,
      "url": "https://www.youtube.com/watch?v=SI2y3Me0aGk"
     },
+    "long": {
+     "video_id": "PwGOAliQfX4",
+     "title": "Pricing Decisions, Pricing Strategies, Marketing Management mba, aktu mba notes, aktu mba lectures",
+     "channel": "DWIVEDI GUIDANCE",
+     "duration_seconds": 1879,
+     "url": "https://www.youtube.com/watch?v=PwGOAliQfX4"
+    },
     "medium": {
      "video_id": "KMElsJcnbMo",
      "title": "A level Business Revision - Pricing Strategies",
@@ -21359,7 +22206,15 @@
    "subject_slug": "marketing",
    "class_level": "SS2",
    "topic_title": "Advertising media and message",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "zz4wU11qOks",
+     "title": "Advertising on social media",
+     "channel": "Digital Garage",
+     "duration_seconds": 225,
+     "url": "https://www.youtube.com/watch?v=zz4wU11qOks"
+    }
+   }
   },
   {
    "subject": "Marketing",
@@ -21380,6 +22235,13 @@
      "channel": "Marley Jaxx",
      "duration_seconds": 726,
      "url": "https://www.youtube.com/watch?v=RmwI_QqcPQc"
+    },
+    "long": {
+     "video_id": "Z8IrCzhLkC8",
+     "title": "Social Media Marketing Full Course 2027 | Complete Social Marketing Course | Simplilearn",
+     "channel": "Simplilearn",
+     "duration_seconds": 18314,
+     "url": "https://www.youtube.com/watch?v=Z8IrCzhLkC8"
     }
    }
   },
@@ -21402,6 +22264,13 @@
      "channel": "FST Study",
      "duration_seconds": 513,
      "url": "https://www.youtube.com/watch?v=C-0ke-gWmDk"
+    },
+    "long": {
+     "video_id": "qYkWgFVKh8Y",
+     "title": "Services Marketing Mix",
+     "channel": "TLC - Teaching-Learning-Continuum",
+     "duration_seconds": 1977,
+     "url": "https://www.youtube.com/watch?v=qYkWgFVKh8Y"
     }
    }
   },
@@ -21453,6 +22322,13 @@
      "channel": "Commerce Learning Tree",
      "duration_seconds": 1429,
      "url": "https://www.youtube.com/watch?v=60Noh3jUmYk"
+    },
+    "long": {
+     "video_id": "ng27fk4mZjQ",
+     "title": "Product Label & Packaging Design | Step by Step Tutorial for Beginners - اردو / हिंदी",
+     "channel": "huraira graphics",
+     "duration_seconds": 2041,
+     "url": "https://www.youtube.com/watch?v=ng27fk4mZjQ"
     }
    }
   },
@@ -21504,6 +22380,13 @@
      "channel": "Two Teachers",
      "duration_seconds": 554,
      "url": "https://www.youtube.com/watch?v=ob5KWs3I3aY"
+    },
+    "long": {
+     "video_id": "m-OMvTWf9mE",
+     "title": "Lecture 06 Product Life-Cycle",
+     "channel": "Operations Management - IITR",
+     "duration_seconds": 1840,
+     "url": "https://www.youtube.com/watch?v=m-OMvTWf9mE"
     }
    }
   },
@@ -21665,6 +22548,13 @@
      "duration_seconds": 1516,
      "url": "https://www.youtube.com/watch?v=bCoL1bKSYSo"
     },
+    "long": {
+     "video_id": "ADgiTLjtAOo",
+     "title": "How to create a winning Digital Marketing Strategy",
+     "channel": "Senator We Run Ads",
+     "duration_seconds": 3138,
+     "url": "https://www.youtube.com/watch?v=ADgiTLjtAOo"
+    },
     "short": {
      "video_id": "FamuphNIhhU",
      "title": "Unit 4.2: Marketing Planning - IB Business Management",
@@ -21709,6 +22599,13 @@
    "class_level": "SS3",
    "topic_title": "SWOT and competitor analysis",
    "videos": {
+    "long": {
+     "video_id": "tO_-lYqbtik",
+     "title": "How to Use Frameworks for Competitor Analysis (SWOT, PESTLE, Porter's Forces)",
+     "channel": "Mehdi Boufous",
+     "duration_seconds": 2146,
+     "url": "https://www.youtube.com/watch?v=tO_-lYqbtik"
+    },
     "short": {
      "video_id": "OIFHWBTI2KM",
      "title": "Industry and Competitor Analysis Explained | Porter's Five Forces, SWOT & Positioning | Business",
@@ -21860,6 +22757,13 @@
      "channel": "The Organic Chemistry Tutor",
      "duration_seconds": 444,
      "url": "https://www.youtube.com/watch?v=fjdeo6anRY4"
+    },
+    "long": {
+     "video_id": "-NL8UsT33EQ",
+     "title": "IGCSE/O LEVEL Maths - LCM/HCF/FACTORS/MULTIPLES/SQUARES/CUBES",
+     "channel": "Mathlete by Saad",
+     "duration_seconds": 5860,
+     "url": "https://www.youtube.com/watch?v=-NL8UsT33EQ"
     }
    }
   },
@@ -21898,6 +22802,13 @@
    "class_level": "JSS1",
    "topic_title": "Integers and Directed Numbers",
    "videos": {
+    "short": {
+     "video_id": "FuZAoU1hv2Y",
+     "title": "What are directed numbers?",
+     "channel": "Master Mathematics! in Minutes",
+     "duration_seconds": 284,
+     "url": "https://www.youtube.com/watch?v=FuZAoU1hv2Y"
+    },
     "medium": {
      "video_id": "uSXcjhhBSAM",
      "title": "Maths Help - 35.  Addition & Subtraction of Directed Numbers",
@@ -21905,12 +22816,12 @@
      "duration_seconds": 703,
      "url": "https://www.youtube.com/watch?v=uSXcjhhBSAM"
     },
-    "short": {
-     "video_id": "FuZAoU1hv2Y",
-     "title": "What are directed numbers?",
-     "channel": "Master Mathematics! in Minutes",
-     "duration_seconds": 284,
-     "url": "https://www.youtube.com/watch?v=FuZAoU1hv2Y"
+    "long": {
+     "video_id": "NKsoImYwyGo",
+     "title": "Lesson 8. Directed Numbers | Maths Session for Grade 07",
+     "channel": "DP Education - Maths",
+     "duration_seconds": 5110,
+     "url": "https://www.youtube.com/watch?v=NKsoImYwyGo"
     }
    }
   },
@@ -21933,6 +22844,13 @@
      "channel": "Learning Notebook",
      "duration_seconds": 2533,
      "url": "https://www.youtube.com/watch?v=FvpUVUgq_lo"
+    },
+    "short": {
+     "video_id": "JCWJihpZ-Lo",
+     "title": "How to Find the Area and Perimeter of a Triangle | Math with Mr. J",
+     "channel": "Math with Mr. J",
+     "duration_seconds": 348,
+     "url": "https://www.youtube.com/watch?v=JCWJihpZ-Lo"
     }
    }
   },
@@ -21948,6 +22866,13 @@
      "channel": "The Organic Chemistry Tutor",
      "duration_seconds": 807,
      "url": "https://www.youtube.com/watch?v=JOZSFwuyqok"
+    },
+    "long": {
+     "video_id": "NgMm5qEoWgM",
+     "title": "Class 6 Ratio and Proportion (Complete Chapter)",
+     "channel": "Learning Notebook",
+     "duration_seconds": 2600,
+     "url": "https://www.youtube.com/watch?v=NgMm5qEoWgM"
     },
     "short": {
      "video_id": "xA435umOQuw",
@@ -22006,6 +22931,13 @@
      "channel": "mathantics",
      "duration_seconds": 566,
      "url": "https://www.youtube.com/watch?v=T5Qf0qSSJFI"
+    },
+    "long": {
+     "video_id": "-fzxnlCRxlM",
+     "title": "DIRECTED NUMBERS & PLACE VALUES//ADDITION & SUBTRACTION OF DIRECTED NUMBERS USING PLACE VALUES",
+     "channel": "GMAETS41 BASIC CLASS",
+     "duration_seconds": 1633,
+     "url": "https://www.youtube.com/watch?v=-fzxnlCRxlM"
     }
    }
   },
@@ -22014,7 +22946,29 @@
    "subject_slug": "mathematics",
    "class_level": "JSS2",
    "topic_title": "Algebraic Expansion and Factorisation",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "ymWwNC0fYx4",
+     "title": "Mathematics Grade 9 Algebraic Expressions  Factorisation 1 @mathszoneafricanmotives",
+     "channel": "Maths Zone African Motives",
+     "duration_seconds": 1369,
+     "url": "https://www.youtube.com/watch?v=ymWwNC0fYx4"
+    },
+    "long": {
+     "video_id": "vUowvvW8Y6w",
+     "title": "Algebraic Expressions, Expansion & Quadratic Equations | GCE / WAEC Maths Live Class | GiagEdu",
+     "channel": "GiagEdu",
+     "duration_seconds": 2353,
+     "url": "https://www.youtube.com/watch?v=vUowvvW8Y6w"
+    },
+    "short": {
+     "video_id": "HBKvp3dGqKU",
+     "title": "Algebraic expression-  Expansion and substitution.  JSS 2 / Year 8 Curriculum@PrinceMathsclinic",
+     "channel": "Prince Mathsclinic",
+     "duration_seconds": 351,
+     "url": "https://www.youtube.com/watch?v=HBKvp3dGqKU"
+    }
+   }
   },
   {
    "subject": "Mathematics",
@@ -22028,6 +22982,20 @@
      "channel": "EduCeption",
      "duration_seconds": 1340,
      "url": "https://www.youtube.com/watch?v=u-mLjN7g4lw"
+    },
+    "long": {
+     "video_id": "HY5qZfVyG5A",
+     "title": "Circles Part - 1 I 10th Class (AP New/NCERT) I Concepts - Theorems - Exercise - 10.1 I Ramesh Sir",
+     "channel": "Ramesh Sir Maths Class",
+     "duration_seconds": 4031,
+     "url": "https://www.youtube.com/watch?v=HY5qZfVyG5A"
+    },
+    "short": {
+     "video_id": "jI8HffOFHno",
+     "title": "Circle Parts & Circle Theorems | Edexcel GCSE Maths Geometry | Foundation & Higher",
+     "channel": "Farrow's Formulae",
+     "duration_seconds": 253,
+     "url": "https://www.youtube.com/watch?v=jI8HffOFHno"
     }
    }
   },
@@ -22037,6 +23005,13 @@
    "class_level": "JSS2",
    "topic_title": "Coordinates and Graphs",
    "videos": {
+    "medium": {
+     "video_id": "jwLUapqnwkk",
+     "title": "Polar Coordinates and Graphing Polar Equations",
+     "channel": "Professor Dave Explains",
+     "duration_seconds": 646,
+     "url": "https://www.youtube.com/watch?v=jwLUapqnwkk"
+    },
     "short": {
      "video_id": "5NyuamsbLMo",
      "title": "How to Plot Points a Coordinate Plane | Positive and Negative Coordinates | Math with Mr. J",
@@ -22044,12 +23019,12 @@
      "duration_seconds": 342,
      "url": "https://www.youtube.com/watch?v=5NyuamsbLMo"
     },
-    "medium": {
-     "video_id": "jwLUapqnwkk",
-     "title": "Polar Coordinates and Graphing Polar Equations",
-     "channel": "Professor Dave Explains",
-     "duration_seconds": 646,
-     "url": "https://www.youtube.com/watch?v=jwLUapqnwkk"
+    "long": {
+     "video_id": "VdL-5VNDFpI",
+     "title": "Introduction to Graphs Class 8 One Shot || Maths || Priyanshu Sir",
+     "channel": "PW Class 8",
+     "duration_seconds": 2209,
+     "url": "https://www.youtube.com/watch?v=VdL-5VNDFpI"
     }
    }
   },
@@ -22217,6 +23192,13 @@
      "channel": "Khan Academy",
      "duration_seconds": 235,
      "url": "https://www.youtube.com/watch?v=k3aKKasOmIw"
+    },
+    "long": {
+     "video_id": "4wcYcjLQeuQ",
+     "title": "STATISTICS: Mean, Median, Mode | Class Interval | Grouped Data #statistics #mean #median #mode",
+     "channel": "ScholarGen",
+     "duration_seconds": 2105,
+     "url": "https://www.youtube.com/watch?v=4wcYcjLQeuQ"
     }
    }
   },
@@ -22255,6 +23237,13 @@
    "class_level": "JSS3",
    "topic_title": "Bearings and Scale Drawing",
    "videos": {
+    "short": {
+     "video_id": "if1TFpDhoXQ",
+     "title": "FORM 1 MATHEMATICS - SCALE DRAWING AND BEARINGS - THE ACHIEVERS FOCUS ACADEMY (TAFA)",
+     "channel": "The Achievers Focus Academy (TAFA)",
+     "duration_seconds": 120,
+     "url": "https://www.youtube.com/watch?v=if1TFpDhoXQ"
+    },
     "medium": {
      "video_id": "1gN6gtvEJE4",
      "title": "SCALE DRAWING MADE EASY! 🔥 | Bearings, Angles & Maps | Grade 9 Mathematics CBC",
@@ -22262,12 +23251,12 @@
      "duration_seconds": 584,
      "url": "https://www.youtube.com/watch?v=1gN6gtvEJE4"
     },
-    "short": {
-     "video_id": "if1TFpDhoXQ",
-     "title": "FORM 1 MATHEMATICS - SCALE DRAWING AND BEARINGS - THE ACHIEVERS FOCUS ACADEMY (TAFA)",
-     "channel": "The Achievers Focus Academy (TAFA)",
-     "duration_seconds": 120,
-     "url": "https://www.youtube.com/watch?v=if1TFpDhoXQ"
+    "long": {
+     "video_id": "bPeDzzoDFmI",
+     "title": "Bearing and scale drawing, unit 19 vedanta excel mathematics publication complete exercises of 19.1",
+     "channel": "MATH TUTOR",
+     "duration_seconds": 1835,
+     "url": "https://www.youtube.com/watch?v=bPeDzzoDFmI"
     }
    }
   },
@@ -22312,6 +23301,20 @@
      "channel": "mrmaisonet",
      "duration_seconds": 598,
      "url": "https://www.youtube.com/watch?v=KXKyeA0Pu5Y"
+    },
+    "long": {
+     "video_id": "ecbMDW4Uz8k",
+     "title": "Volume of Cylinders, cones, Spheres Study guide",
+     "channel": "Mister A in Math",
+     "duration_seconds": 2037,
+     "url": "https://www.youtube.com/watch?v=ecbMDW4Uz8k"
+    },
+    "short": {
+     "video_id": "Nhvgs-pGUdk",
+     "title": "BTG Math: Volume (Cylinders, Cones, & Spheres)",
+     "channel": "BTG Media",
+     "duration_seconds": 193,
+     "url": "https://www.youtube.com/watch?v=Nhvgs-pGUdk"
     }
    }
   },
@@ -22334,6 +23337,13 @@
      "channel": "eHowEducation",
      "duration_seconds": 183,
      "url": "https://www.youtube.com/watch?v=h_eudXb_VnE"
+    },
+    "long": {
+     "video_id": "j-JvS-Se2mw",
+     "title": "JAMB Mathematics 2027 (Episode 1) - Number Bases + Past Questions/Solutions",
+     "channel": "O3SCHOOLS",
+     "duration_seconds": 4226,
+     "url": "https://www.youtube.com/watch?v=j-JvS-Se2mw"
     }
    }
   },
@@ -22372,12 +23382,12 @@
    "class_level": "JSS3",
    "topic_title": "Sets",
    "videos": {
-    "long": {
-     "video_id": "xe3_VpAVmJI",
-     "title": "Grade 7 | Mathematics - Sets ( Lesson 2 )",
-     "channel": "Wisdom Educational Unit",
-     "duration_seconds": 2214,
-     "url": "https://www.youtube.com/watch?v=xe3_VpAVmJI"
+    "short": {
+     "video_id": "5_oCRtEN2pI",
+     "title": "What is a Set?  | Classifying into Sets | Kinder Mathematics | Teacher Ira",
+     "channel": "Teacher Ira",
+     "duration_seconds": 283,
+     "url": "https://www.youtube.com/watch?v=5_oCRtEN2pI"
     },
     "medium": {
      "video_id": "jKUpw3TyjHI",
@@ -22385,6 +23395,13 @@
      "channel": "Vedantu- CBSE Topper",
      "duration_seconds": 1040,
      "url": "https://www.youtube.com/watch?v=jKUpw3TyjHI"
+    },
+    "long": {
+     "video_id": "xe3_VpAVmJI",
+     "title": "Grade 7 | Mathematics - Sets ( Lesson 2 )",
+     "channel": "Wisdom Educational Unit",
+     "duration_seconds": 2214,
+     "url": "https://www.youtube.com/watch?v=xe3_VpAVmJI"
     }
    }
   },
@@ -22394,6 +23411,13 @@
    "class_level": "JSS3",
    "topic_title": "Simple Interest and Financial Mathematics",
    "videos": {
+    "long": {
+     "video_id": "-_oa0iixyuI",
+     "title": "Financial Mathematics: Simple & Compound Interest",
+     "channel": "Tutorials With Ike",
+     "duration_seconds": 1915,
+     "url": "https://www.youtube.com/watch?v=-_oa0iixyuI"
+    },
     "medium": {
      "video_id": "Uf56W2r53gs",
      "title": "Simple and Compound Interest | Math of Finance || Mathematics in the Modern World",
@@ -22429,6 +23453,13 @@
      "channel": "Math with Mr. J",
      "duration_seconds": 376,
      "url": "https://www.youtube.com/watch?v=yGyxtyW3OyU"
+    },
+    "long": {
+     "video_id": "3uk6-AI8CAE",
+     "title": "Class 6 CBSE Maths | Data Handling: Frequency Tables, Pictographs & Bar Graphs | Ch. 9 Part 2",
+     "channel": "Eng.Kareem Ali",
+     "duration_seconds": 3271,
+     "url": "https://www.youtube.com/watch?v=3uk6-AI8CAE"
     }
    }
   },
@@ -22444,6 +23475,13 @@
      "channel": "The Organic Chemistry Tutor",
      "duration_seconds": 1072,
      "url": "https://www.youtube.com/watch?v=9-eHMMpQC2k"
+    },
+    "long": {
+     "video_id": "wGl65NxTBYo",
+     "title": "THE SIX TRIGONOMETRIC RATIOS || GRADE 9 MATHEMATICS Q4",
+     "channel": "WOW MATH",
+     "duration_seconds": 2560,
+     "url": "https://www.youtube.com/watch?v=wGl65NxTBYo"
     },
     "short": {
      "video_id": "-wyc7RY-ebM",
@@ -22473,6 +23511,13 @@
      "channel": "Gopius E-Learning",
      "duration_seconds": 2117,
      "url": "https://www.youtube.com/watch?v=zmft_mZSJHU"
+    },
+    "short": {
+     "video_id": "BldGWkR9ot0",
+     "title": "Q18 Joint Variation || Mathematics Paper 1 2025",
+     "channel": "Faza 1 Online Tutor",
+     "duration_seconds": 397,
+     "url": "https://www.youtube.com/watch?v=BldGWkR9ot0"
     }
    }
   },
@@ -22511,6 +23556,13 @@
    "class_level": "SS1",
    "topic_title": "Major scales and scale degrees",
    "videos": {
+    "medium": {
+     "video_id": "8jvxVN_mPCM",
+     "title": "Introduction to Scale Degrees | Music Theory 101 - Beginner Piano Tutorial",
+     "channel": "Jonathan Beacham",
+     "duration_seconds": 737,
+     "url": "https://www.youtube.com/watch?v=8jvxVN_mPCM"
+    },
     "short": {
      "video_id": "tojM1qapHSU",
      "title": "Learn Scale Degrees- Music Theory for Guitar Players",
@@ -22518,12 +23570,12 @@
      "duration_seconds": 275,
      "url": "https://www.youtube.com/watch?v=tojM1qapHSU"
     },
-    "medium": {
-     "video_id": "8jvxVN_mPCM",
-     "title": "Introduction to Scale Degrees | Music Theory 101 - Beginner Piano Tutorial",
-     "channel": "Jonathan Beacham",
-     "duration_seconds": 737,
-     "url": "https://www.youtube.com/watch?v=8jvxVN_mPCM"
+    "long": {
+     "video_id": "1cOrv0inN5g",
+     "title": "Scale Degree in All 12 Major Keys | Music Ear Training",
+     "channel": "music ear training TOOL",
+     "duration_seconds": 7257,
+     "url": "https://www.youtube.com/watch?v=1cOrv0inN5g"
     }
    }
   },
@@ -22532,7 +23584,15 @@
    "subject_slug": "music",
    "class_level": "SS1",
    "topic_title": "Meaning, branches and careers in music",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "ictoHZq33dM",
+     "title": "What is Chemistry/Branches/Careers/Importance of Chemistry",
+     "channel": "Educational Bank",
+     "duration_seconds": 155,
+     "url": "https://www.youtube.com/watch?v=ictoHZq33dM"
+    }
+   }
   },
   {
    "subject": "Music",
@@ -22562,19 +23622,26 @@
    "class_level": "SS1",
    "topic_title": "Rhythm, metre and time signatures",
    "videos": {
-    "short": {
-     "video_id": "wQHcz7U01M4",
-     "title": "Lesson 1: Note values, duration, and time signatures | Music basics | Music | Khan Academy",
-     "channel": "Khan Academy Partners",
-     "duration_seconds": 175,
-     "url": "https://www.youtube.com/watch?v=wQHcz7U01M4"
-    },
     "medium": {
      "video_id": "VJDCD5hJii4",
      "title": "Understanding Time Signatures in Music ⏰ (Essential Tips for Musicians)",
      "channel": "Pianote",
      "duration_seconds": 894,
      "url": "https://www.youtube.com/watch?v=VJDCD5hJii4"
+    },
+    "long": {
+     "video_id": "GzKlzW2wOZ0",
+     "title": "Music Theory - How to write and recognise Time Signatures and Rhythm Groupings",
+     "channel": "Pagan Music",
+     "duration_seconds": 2370,
+     "url": "https://www.youtube.com/watch?v=GzKlzW2wOZ0"
+    },
+    "short": {
+     "video_id": "wQHcz7U01M4",
+     "title": "Lesson 1: Note values, duration, and time signatures | Music basics | Music | Khan Academy",
+     "channel": "Khan Academy Partners",
+     "duration_seconds": 175,
+     "url": "https://www.youtube.com/watch?v=wQHcz7U01M4"
     }
    }
   },
@@ -22590,6 +23657,13 @@
      "channel": "Robert Lunte & The Vocalist Studio",
      "duration_seconds": 104,
      "url": "https://www.youtube.com/watch?v=5QhVoaVUGmM"
+    },
+    "medium": {
+     "video_id": "8XEH3A1rYHI",
+     "title": "How to Find Your True Singing Voice!  WHY COPY SOMEONE ELSE?",
+     "channel": "Healthy Vocal Technique",
+     "duration_seconds": 747,
+     "url": "https://www.youtube.com/watch?v=8XEH3A1rYHI"
     }
    }
   },
@@ -22599,6 +23673,13 @@
    "class_level": "SS1",
    "topic_title": "Sound, pitch and staff notation",
    "videos": {
+    "short": {
+     "video_id": "qhnc13MCy-c",
+     "title": "Music Theory from Scratch - Notes, Pitch & the Grand Staff | Metalworks Institute",
+     "channel": "Metalworks Institute",
+     "duration_seconds": 141,
+     "url": "https://www.youtube.com/watch?v=qhnc13MCy-c"
+    },
     "medium": {
      "video_id": "R9mVq6LXNGo",
      "title": "#2 PITCH IN MUSIC (Part-1) || EXPLANATION IN TELUGU || STAFF NOTATION || MUSIC THEORY || SAM DEEVEN",
@@ -22606,12 +23687,12 @@
      "duration_seconds": 783,
      "url": "https://www.youtube.com/watch?v=R9mVq6LXNGo"
     },
-    "short": {
-     "video_id": "qhnc13MCy-c",
-     "title": "Music Theory from Scratch - Notes, Pitch & the Grand Staff | Metalworks Institute",
-     "channel": "Metalworks Institute",
-     "duration_seconds": 141,
-     "url": "https://www.youtube.com/watch?v=qhnc13MCy-c"
+    "long": {
+     "video_id": "4nTsej5hcJs",
+     "title": "Pitch 1 - Intro to Pitch, Keyboard, and Notation",
+     "channel": "Pablo Howard Cello",
+     "duration_seconds": 2096,
+     "url": "https://www.youtube.com/watch?v=4nTsej5hcJs"
     }
    }
   },
@@ -22643,12 +23724,26 @@
    "class_level": "SS2",
    "topic_title": "Chords, triads and inversions",
    "videos": {
+    "medium": {
+     "video_id": "gvwxvP3Bx2Y",
+     "title": "Learn Music Theory Lesson 2 - How Chords are Constructed 101 - Triads, Inversions and Progressions",
+     "channel": "Piano Lessons On The Web",
+     "duration_seconds": 997,
+     "url": "https://www.youtube.com/watch?v=gvwxvP3Bx2Y"
+    },
     "long": {
      "video_id": "PY4ZRNIFOfE",
      "title": "Lessons in Music Theory: Introducing Triads and Triad Inversions",
      "channel": "opus1films",
      "duration_seconds": 2579,
      "url": "https://www.youtube.com/watch?v=PY4ZRNIFOfE"
+    },
+    "short": {
+     "video_id": "i5yzVGg9D5c",
+     "title": "Inversions of Triads and 7th Chords - Three Minute Music Theory #22",
+     "channel": "Three Minute Music Theory",
+     "duration_seconds": 215,
+     "url": "https://www.youtube.com/watch?v=i5yzVGg9D5c"
     }
    }
   },
@@ -22693,6 +23788,13 @@
      "channel": "Alexandre David composer",
      "duration_seconds": 492,
      "url": "https://www.youtube.com/watch?v=61TvHiIuYgU"
+    },
+    "short": {
+     "video_id": "_zuBzXYRBAc",
+     "title": "5 Easy Ways To Create A Motif |music theory| melody writing grades 6-8",
+     "channel": "Yin Ping Ng - musictheory&hymnsharing",
+     "duration_seconds": 136,
+     "url": "https://www.youtube.com/watch?v=_zuBzXYRBAc"
     },
     "long": {
      "video_id": "ei652x61Tbk",
@@ -22789,6 +23891,13 @@
    "class_level": "SS2",
    "topic_title": "Orchestral, band and ensemble instruments",
    "videos": {
+    "medium": {
+     "video_id": "RX9o9ttR2bk",
+     "title": "How to Create a Virtual Band Ensemble Concert Video - Part 1: Overview (Music Teacher Tutorial)",
+     "channel": "StepWise Music",
+     "duration_seconds": 775,
+     "url": "https://www.youtube.com/watch?v=RX9o9ttR2bk"
+    },
     "short": {
      "video_id": "DG0XjLlCU3Q",
      "title": "Band VS Orchestra: A Roasting Session Between Brass, Woodwinds & String Instruments",
@@ -22811,6 +23920,13 @@
    "class_level": "SS3",
    "topic_title": "Composition and arrangement techniques",
    "videos": {
+    "medium": {
+     "video_id": "WHWBFkDG_Z8",
+     "title": "Music Composition - Counterpoint & Combining Multiple Techniques",
+     "channel": "Rick Beato",
+     "duration_seconds": 541,
+     "url": "https://www.youtube.com/watch?v=WHWBFkDG_Z8"
+    },
     "short": {
      "video_id": "JjBieqjCRdw",
      "title": "Music Theory Lessons: Song Analysis and Composition Techniques",
@@ -22868,6 +23984,13 @@
      "channel": "Liberty Park Music",
      "duration_seconds": 964,
      "url": "https://www.youtube.com/watch?v=UAKWm1LfSes"
+    },
+    "long": {
+     "video_id": "u5DZD4IHLEU",
+     "title": "Music in 2020 (A Comprehensive History of Western Music: 100 to 2020)",
+     "channel": "Ma3stro Studios",
+     "duration_seconds": 2933,
+     "url": "https://www.youtube.com/watch?v=u5DZD4IHLEU"
     }
    }
   },
@@ -22890,6 +24013,13 @@
      "channel": "At Home With Music",
      "duration_seconds": 1081,
      "url": "https://www.youtube.com/watch?v=QuEht3ZyEps"
+    },
+    "long": {
+     "video_id": "QJKeC3PK1uk",
+     "title": "🔴HOW TRANSPOSITION WORKS",
+     "channel": "Piano Lessons On The Web",
+     "duration_seconds": 2693,
+     "url": "https://www.youtube.com/watch?v=QJKeC3PK1uk"
     }
    }
   },
@@ -22934,7 +24064,15 @@
    "subject_slug": "music",
    "class_level": "SS3",
    "topic_title": "Performance practice, conducting and ensemble skills",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "VX6_MkyHa_E",
+     "title": "Sibelius Tutorial 12 - Preparing a score for performance by virtual choir/band/ensemble",
+     "channel": "David McCoy",
+     "duration_seconds": 416,
+     "url": "https://www.youtube.com/watch?v=VX6_MkyHa_E"
+    }
+   }
   },
   {
    "subject": "Physics",
@@ -22977,6 +24115,13 @@
      "channel": "The Organic Chemistry Tutor",
      "duration_seconds": 1090,
      "url": "https://www.youtube.com/watch?v=r-SCyD7f_zI"
+    },
+    "long": {
+     "video_id": "XncI_jHC0vg",
+     "title": "12th Physics | Chapter 9 | Current Electricity | Lecture 1 | Maharashtra Board | JR Tutorials |",
+     "channel": "JR Tutorials",
+     "duration_seconds": 1686,
+     "url": "https://www.youtube.com/watch?v=XncI_jHC0vg"
     },
     "short": {
      "video_id": "8VN8MDn4CFA",
@@ -23051,6 +24196,13 @@
    "class_level": "SS1",
    "topic_title": "Force",
    "videos": {
+    "short": {
+     "video_id": "B6mi1-YoRT4",
+     "title": "What is Force? - Part 1| Forces and Motion | Physics | Infinity Learn NEET",
+     "channel": "Sri Chaitanya Academy NEET",
+     "duration_seconds": 306,
+     "url": "https://www.youtube.com/watch?v=B6mi1-YoRT4"
+    },
     "medium": {
      "video_id": "LSa17eedH9A",
      "title": "What is Force? (Physics)",
@@ -23058,12 +24210,12 @@
      "duration_seconds": 1313,
      "url": "https://www.youtube.com/watch?v=LSa17eedH9A"
     },
-    "short": {
-     "video_id": "B6mi1-YoRT4",
-     "title": "What is Force? - Part 1| Forces and Motion | Physics | Infinity Learn NEET",
-     "channel": "Sri Chaitanya Academy NEET",
-     "duration_seconds": 306,
-     "url": "https://www.youtube.com/watch?v=B6mi1-YoRT4"
+    "long": {
+     "video_id": "E8C06X-v0_A",
+     "title": "Physics 1 Formulas and Equations - Kinematics, Projectile Motion, Force, Work, Energy, Power, Moment",
+     "channel": "The Organic Chemistry Tutor",
+     "duration_seconds": 2542,
+     "url": "https://www.youtube.com/watch?v=E8C06X-v0_A"
     }
    }
   },
@@ -23086,6 +24238,13 @@
      "channel": "Khan Academy",
      "duration_seconds": 692,
      "url": "https://www.youtube.com/watch?v=-7Gl-yKF6Y4"
+    },
+    "long": {
+     "video_id": "2lziP4O1API",
+     "title": "Heat, Temperature & Change of State | Vacuum Flask, Boiling, Pressure & Calorimetry (Physics)",
+     "channel": "Segun Oladimeji",
+     "duration_seconds": 2404,
+     "url": "https://www.youtube.com/watch?v=2lziP4O1API"
     }
    }
   },
@@ -23108,6 +24267,13 @@
      "channel": "ME English Center",
      "duration_seconds": 1569,
      "url": "https://www.youtube.com/watch?v=9C3Xq9Apgo4"
+    },
+    "medium": {
+     "video_id": "cyIEIRr6fC0",
+     "title": "FSC physics book 1, ch 1, introduction and branches of physics.",
+     "channel": "All FootAge",
+     "duration_seconds": 957,
+     "url": "https://www.youtube.com/watch?v=cyIEIRr6fC0"
     }
    }
   },
@@ -23188,6 +24354,13 @@
      "channel": "Khan Academy India - English",
      "duration_seconds": 674,
      "url": "https://www.youtube.com/watch?v=b2M08aCzfTc"
+    },
+    "short": {
+     "video_id": "WGl6lNVe4XY",
+     "title": "IGCSE Physics 0625 | Unit 1 - Physical Quantities & Measurement Techniques",
+     "channel": "Learn Today IGCSE",
+     "duration_seconds": 464,
+     "url": "https://www.youtube.com/watch?v=WGl6lNVe4XY"
     }
    }
   },
@@ -23255,6 +24428,13 @@
    "class_level": "SS2",
    "topic_title": "Equations of motion",
    "videos": {
+    "long": {
+     "video_id": "E8C06X-v0_A",
+     "title": "Physics 1 Formulas and Equations - Kinematics, Projectile Motion, Force, Work, Energy, Power, Moment",
+     "channel": "The Organic Chemistry Tutor",
+     "duration_seconds": 2542,
+     "url": "https://www.youtube.com/watch?v=E8C06X-v0_A"
+    },
     "medium": {
      "video_id": "GX5zToM_Vvg",
      "title": "Equations of Motion (Physics)",
@@ -23306,6 +24486,13 @@
    "class_level": "SS2",
    "topic_title": "Heat measurement/gas laws",
    "videos": {
+    "long": {
+     "video_id": "eUr34v_PzRw",
+     "title": "E-Belajau Physics Form 4 Chapter 4 Heat 4.4 Gas Laws",
+     "channel": "PHAN LI ZHEN KPM-Guru",
+     "duration_seconds": 1711,
+     "url": "https://www.youtube.com/watch?v=eUr34v_PzRw"
+    },
     "short": {
      "video_id": "robEY-idcLU",
      "title": "Kinetic Molecular Theory and the Ideal Gas Laws",
@@ -23328,6 +24515,13 @@
    "class_level": "SS2",
    "topic_title": "Light/lenses/human eye",
    "videos": {
+    "long": {
+     "video_id": "4TfFb6Xkn7A",
+     "title": "Class 8 Science Chapter 16 | The Human Eye - Light",
+     "channel": "Magnet Brains",
+     "duration_seconds": 5217,
+     "url": "https://www.youtube.com/watch?v=4TfFb6Xkn7A"
+    },
     "medium": {
      "video_id": "eji8zKa7H7s",
      "title": "Diopters, Aberration, and the Human Eye | Geometric optics | Physics | Khan Academy",
@@ -23392,6 +24586,13 @@
      "channel": "Vedantu- CBSE Topper",
      "duration_seconds": 243,
      "url": "https://www.youtube.com/watch?v=CLOZCNNptwk"
+    },
+    "long": {
+     "video_id": "PgrohbgwxxU",
+     "title": "Newton's Laws  -  Problem Solving",
+     "channel": "Physics for College Students",
+     "duration_seconds": 2369,
+     "url": "https://www.youtube.com/watch?v=PgrohbgwxxU"
     }
    }
   },
@@ -23429,7 +24630,29 @@
    "subject_slug": "physics",
    "class_level": "SS2",
    "topic_title": "Projectiles",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "xLFvmoZEEc0",
+     "title": "Mechanics - Projectiles | GCE AL Physics",
+     "channel": "Creative Physics - Gayashan Wagachchi",
+     "duration_seconds": 1923,
+     "url": "https://www.youtube.com/watch?v=xLFvmoZEEc0"
+    },
+    "medium": {
+     "video_id": "hvj563HYAEQ",
+     "title": "JAMB/WAEC PHYSICS 2027 EP 6 - PROJECTILES + FORMULARS + Past Questions + Solutions",
+     "channel": "O3SCHOOLS",
+     "duration_seconds": 1148,
+     "url": "https://www.youtube.com/watch?v=hvj563HYAEQ"
+    },
+    "short": {
+     "video_id": "ZxwmZDZHlLk",
+     "title": "PROJECTILES ( JAMB PHYSICS )",
+     "channel": "MaxChem5",
+     "duration_seconds": 196,
+     "url": "https://www.youtube.com/watch?v=ZxwmZDZHlLk"
+    }
+   }
   },
   {
    "subject": "Physics",
@@ -23479,6 +24702,13 @@
      "channel": "khanacademymedicine",
      "duration_seconds": 316,
      "url": "https://www.youtube.com/watch?v=-_xZZt99MzY"
+    },
+    "long": {
+     "video_id": "F25cSOHRU_w",
+     "title": "11th Physics | Chapter 8 | Sound | Lecture 1 | Maharashtra Board | JR Tutorials |",
+     "channel": "JR Tutorials",
+     "duration_seconds": 1638,
+     "url": "https://www.youtube.com/watch?v=F25cSOHRU_w"
     }
    }
   },
@@ -23617,6 +24847,13 @@
      "channel": "WebMaxi ENG",
      "duration_seconds": 614,
      "url": "https://www.youtube.com/watch?v=fjoOUjfzy-M"
+    },
+    "long": {
+     "video_id": "5nHftme3SU4",
+     "title": "JAMB/WAEC PHYSICS 2027 EP 7- WORK, ENERGY & POWER  + Past Questions + Solutions",
+     "channel": "O3SCHOOLS",
+     "duration_seconds": 1673,
+     "url": "https://www.youtube.com/watch?v=5nHftme3SU4"
     }
    }
   },
@@ -23800,12 +25037,26 @@
    "class_level": "SS3",
    "topic_title": "Lasers/fibre optics",
    "videos": {
+    "short": {
+     "video_id": "Lhp2xqUOrGU",
+     "title": "Introduction to Lasers - Lasers and Fibre Optics - Engineering Physics 2",
+     "channel": "Ekeeda",
+     "duration_seconds": 99,
+     "url": "https://www.youtube.com/watch?v=Lhp2xqUOrGU"
+    },
     "long": {
      "video_id": "NmFik8D7IYA",
      "title": "LASER AND FIBRE OPTICS - PART 1 || SCIENTIFIC OFFICER PHYSICS",
      "channel": "NEILS ACADEMY",
      "duration_seconds": 2939,
      "url": "https://www.youtube.com/watch?v=NmFik8D7IYA"
+    },
+    "medium": {
+     "video_id": "O0Yw3BHTr3g",
+     "title": "Optical fibre 🔥🔥 | lect.-11 | laser optics  #optics #bsc #engineering",
+     "channel": "Virtue Physics Classes",
+     "duration_seconds": 1173,
+     "url": "https://www.youtube.com/watch?v=O0Yw3BHTr3g"
     }
    }
   },
@@ -23828,6 +25079,13 @@
      "channel": "Khan Academy",
      "duration_seconds": 644,
      "url": "https://www.youtube.com/watch?v=8Y4JSp5U82I"
+    },
+    "short": {
+     "video_id": "-bVi1w0m8x8",
+     "title": "Turning Magnetism Into Electricity (Electrodynamics)",
+     "channel": "The Science Asylum",
+     "duration_seconds": 431,
+     "url": "https://www.youtube.com/watch?v=-bVi1w0m8x8"
     }
    }
   },
@@ -23837,6 +25095,13 @@
    "class_level": "SS3",
    "topic_title": "Quantum effects/photoelectric",
    "videos": {
+    "short": {
+     "video_id": "7i6toEAZiV0",
+     "title": "Quantum Chemistry 1.2 - Photoelectric Effect",
+     "channel": "TMP Chem",
+     "duration_seconds": 334,
+     "url": "https://www.youtube.com/watch?v=7i6toEAZiV0"
+    },
     "medium": {
      "video_id": "Hy-XdwU343s",
      "title": "Photoelectric effect explanation using quantum theory | Dual nature of light | Khan Academy",
@@ -23844,12 +25109,12 @@
      "duration_seconds": 617,
      "url": "https://www.youtube.com/watch?v=Hy-XdwU343s"
     },
-    "short": {
-     "video_id": "7i6toEAZiV0",
-     "title": "Quantum Chemistry 1.2 - Photoelectric Effect",
-     "channel": "TMP Chem",
-     "duration_seconds": 334,
-     "url": "https://www.youtube.com/watch?v=7i6toEAZiV0"
+    "long": {
+     "video_id": "GvE2Qfuf8do",
+     "title": "A2 Physics - Quantum and Photoelectric Effect - 9702",
+     "channel": "MEGA Lecture",
+     "duration_seconds": 1984,
+     "url": "https://www.youtube.com/watch?v=GvE2Qfuf8do"
     }
    }
   },
@@ -23865,6 +25130,20 @@
      "channel": "Freesciencelessons",
      "duration_seconds": 217,
      "url": "https://www.youtube.com/watch?v=F_Y1-JieCrg"
+    },
+    "long": {
+     "video_id": "8ajaO4M4oW4",
+     "title": "Radioactivity Complete Chapter in One Shot | Class 10 Physics | ICSE Board | LEGEND 2026",
+     "channel": "ICSE Wallah 9 & 10",
+     "duration_seconds": 9805,
+     "url": "https://www.youtube.com/watch?v=8ajaO4M4oW4"
+    },
+    "medium": {
+     "video_id": "TkC8kAkEYtc",
+     "title": "RADIOACTIVITY in 25 Mins | Complete Chapter Mind  Map | Class 10 ICSE PHYSICS",
+     "channel": "ICSE Wallah 9 & 10",
+     "duration_seconds": 1501,
+     "url": "https://www.youtube.com/watch?v=TkC8kAkEYtc"
     }
    }
   },
@@ -23880,6 +25159,13 @@
      "channel": "Holistic Elearning Platform",
      "duration_seconds": 6785,
      "url": "https://www.youtube.com/watch?v=Un7Xo5NZX_M"
+    },
+    "medium": {
+     "video_id": "XYraCwGvoqU",
+     "title": "🔥 STOP GUESSING! 2026 A-Level Physics Mock Paper 1 | New UNEB Curriculum | TR JOELPCM",
+     "channel": "Tr JoelPCM",
+     "duration_seconds": 1480,
+     "url": "https://www.youtube.com/watch?v=XYraCwGvoqU"
     },
     "short": {
      "video_id": "onkW8BF5I3Q",
@@ -23931,7 +25217,22 @@
    "subject_slug": "security-education",
    "class_level": "JSS1",
    "topic_title": "Bullying Prevention and Reporting",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "S84YdrgVtD0",
+     "title": "Bullying and Cyberbullying: What You Need to Know | Bully Prevention Month",
+     "channel": "Frame the Message Ink",
+     "duration_seconds": 874,
+     "url": "https://www.youtube.com/watch?v=S84YdrgVtD0"
+    },
+    "long": {
+     "video_id": "Hq7alEz_Fr4",
+     "title": "Understanding and Reporting Bullying in CPS",
+     "channel": "CPS Family and Community Engagement",
+     "duration_seconds": 1605,
+     "url": "https://www.youtube.com/watch?v=Hq7alEz_Fr4"
+    }
+   }
   },
   {
    "subject": "Security Education",
@@ -23939,19 +25240,19 @@
    "class_level": "JSS1",
    "topic_title": "Emergency Help and Communication",
    "videos": {
-    "short": {
-     "video_id": "Rxfg9SqYWK0",
-     "title": "How Schools Can Use Technology to Improve Emergency Communication",
-     "channel": "Rise Vision",
-     "duration_seconds": 41,
-     "url": "https://www.youtube.com/watch?v=Rxfg9SqYWK0"
-    },
     "medium": {
      "video_id": "2lxm8ErsIoA",
      "title": "GMDSS Explained: How Maritime Emergency Communication Really Works",
      "channel": "Maritime OOW (Officer of the Watch)",
      "duration_seconds": 502,
      "url": "https://www.youtube.com/watch?v=2lxm8ErsIoA"
+    },
+    "short": {
+     "video_id": "Rxfg9SqYWK0",
+     "title": "How Schools Can Use Technology to Improve Emergency Communication",
+     "channel": "Rise Vision",
+     "duration_seconds": 41,
+     "url": "https://www.youtube.com/watch?v=Rxfg9SqYWK0"
     }
    }
   },
@@ -23961,12 +25262,12 @@
    "class_level": "JSS1",
    "topic_title": "Fire Safety",
    "videos": {
-    "long": {
-     "video_id": "6iWeBM6TTP0",
-     "title": "🔥 Complete Fire Safety Training in Hindi | Security Guard Fire Knowledge",
-     "channel": "Fire Safety Educate",
-     "duration_seconds": 1735,
-     "url": "https://www.youtube.com/watch?v=6iWeBM6TTP0"
+    "short": {
+     "video_id": "Pw_aS3JZUXc",
+     "title": "The MOST Important Lesson In Home Fire Safety | Home Fire Escape Plans",
+     "channel": "FireRy Education",
+     "duration_seconds": 319,
+     "url": "https://www.youtube.com/watch?v=Pw_aS3JZUXc"
     },
     "medium": {
      "video_id": "F4aFONvXkhU",
@@ -23974,6 +25275,13 @@
      "channel": "Mr Cruise World Official",
      "duration_seconds": 1298,
      "url": "https://www.youtube.com/watch?v=F4aFONvXkhU"
+    },
+    "long": {
+     "video_id": "6iWeBM6TTP0",
+     "title": "🔥 Complete Fire Safety Training in Hindi | Security Guard Fire Knowledge",
+     "channel": "Fire Safety Educate",
+     "duration_seconds": 1735,
+     "url": "https://www.youtube.com/watch?v=6iWeBM6TTP0"
     }
    }
   },
@@ -24011,7 +25319,15 @@
    "subject_slug": "security-education",
    "class_level": "JSS1",
    "topic_title": "Personal Safety at Home and School",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "ivW5YlMNdhw",
+     "title": "Home Appliances & Accidents in the School (Revision) - JSS1 Social Studies",
+     "channel": "Preston International School",
+     "duration_seconds": 326,
+     "url": "https://www.youtube.com/watch?v=ivW5YlMNdhw"
+    }
+   }
   },
   {
    "subject": "Security Education",
@@ -24026,6 +25342,13 @@
    "class_level": "JSS1",
    "topic_title": "Road Safety",
    "videos": {
+    "short": {
+     "video_id": "W-FIr6f10Hs",
+     "title": "Smart Road Safety and Security Systems",
+     "channel": "Varun Vaibhav Jha",
+     "duration_seconds": 384,
+     "url": "https://www.youtube.com/watch?v=W-FIr6f10Hs"
+    },
     "medium": {
      "video_id": "9nnhV0aYJYE",
      "title": "Safety & Security on the Road - Risk and Threat Assessment - Road Mishaps",
@@ -24033,12 +25356,12 @@
      "duration_seconds": 910,
      "url": "https://www.youtube.com/watch?v=9nnhV0aYJYE"
     },
-    "short": {
-     "video_id": "W-FIr6f10Hs",
-     "title": "Smart Road Safety and Security Systems",
-     "channel": "Varun Vaibhav Jha",
-     "duration_seconds": 384,
-     "url": "https://www.youtube.com/watch?v=W-FIr6f10Hs"
+    "long": {
+     "video_id": "VachiLVC8bw",
+     "title": "Let's Review the Navigational Rules of the Road",
+     "channel": "US Captain's Training",
+     "duration_seconds": 2584,
+     "url": "https://www.youtube.com/watch?v=VachiLVC8bw"
     }
    }
   },
@@ -24054,6 +25377,13 @@
      "channel": "Kidzee Gita Vatika Gorakhpur",
      "duration_seconds": 267,
      "url": "https://www.youtube.com/watch?v=ugBjqyfRIm8"
+    },
+    "medium": {
+     "video_id": "sjwJGgrlLSo",
+     "title": "Child Safety Safe vs Unsafe poster Drawing|Child Safety Awareness Poster|CACA Awareness|Cyber safety",
+     "channel": "Science Scribbles",
+     "duration_seconds": 666,
+     "url": "https://www.youtube.com/watch?v=sjwJGgrlLSo"
     }
    }
   },
@@ -24120,7 +25450,15 @@
    "subject_slug": "security-education",
    "class_level": "JSS2",
    "topic_title": "Crime Prevention at Home and School",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "KnyWwJUM7S0",
+     "title": "CPTED in Schools: Design Crime Out of School",
+     "channel": "Russell James",
+     "duration_seconds": 1137,
+     "url": "https://www.youtube.com/watch?v=KnyWwJUM7S0"
+    }
+   }
   },
   {
    "subject": "Security Education",
@@ -24128,12 +25466,12 @@
    "class_level": "JSS2",
    "topic_title": "Cyber Safety and Passwords",
    "videos": {
-    "medium": {
-     "video_id": "YC56j2Vsdsk",
-     "title": "Cyber Safety and Security - Kaizen Core  Class 8",
-     "channel": "Binary Education",
-     "duration_seconds": 861,
-     "url": "https://www.youtube.com/watch?v=YC56j2Vsdsk"
+    "short": {
+     "video_id": "nSfVO0xHqi0",
+     "title": "Network Security l 🔐 Cyber Attacks, Hackers & Online Safety | Class 10 Computer Chapter 6",
+     "channel": "Digital Knowledge - Education for All",
+     "duration_seconds": 399,
+     "url": "https://www.youtube.com/watch?v=nSfVO0xHqi0"
     },
     "long": {
      "video_id": "GSWTVpiOw18",
@@ -24141,6 +25479,13 @@
      "channel": "CS Prep Bytes 11th & 12th",
      "duration_seconds": 2332,
      "url": "https://www.youtube.com/watch?v=GSWTVpiOw18"
+    },
+    "medium": {
+     "video_id": "YC56j2Vsdsk",
+     "title": "Cyber Safety and Security - Kaizen Core  Class 8",
+     "channel": "Binary Education",
+     "duration_seconds": 861,
+     "url": "https://www.youtube.com/watch?v=YC56j2Vsdsk"
     }
    }
   },
@@ -24149,21 +25494,66 @@
    "subject_slug": "security-education",
    "class_level": "JSS2",
    "topic_title": "Disaster Safety: Floods and Storms",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "Eo8FipQnZYg",
+     "title": "Louisiana School Safety Plan Prepares for Storms and Threats",
+     "channel": "TFD Supplies",
+     "duration_seconds": 251,
+     "url": "https://www.youtube.com/watch?v=Eo8FipQnZYg"
+    },
+    "long": {
+     "video_id": "YKPGLXruW6U",
+     "title": "Disaster Safety and Preparedness Webinar 2013",
+     "channel": "Child Care Aware® of America",
+     "duration_seconds": 4117,
+     "url": "https://www.youtube.com/watch?v=YKPGLXruW6U"
+    }
+   }
   },
   {
    "subject": "Security Education",
    "subject_slug": "security-education",
    "class_level": "JSS2",
    "topic_title": "First Response and Scene Safety",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "UeLt_Hjs-2I",
+     "title": "Role of the First Officer at Crime Scene | Crime Scene Management",
+     "channel": "Inain's Forensic Classroom",
+     "duration_seconds": 597,
+     "url": "https://www.youtube.com/watch?v=UeLt_Hjs-2I"
+    },
+    "long": {
+     "video_id": "SldAnAekLSY",
+     "title": "Fire Apparatus Placement and Scene Safety 10 Feb 2021",
+     "channel": "Africa Fire Mission",
+     "duration_seconds": 2880,
+     "url": "https://www.youtube.com/watch?v=SldAnAekLSY"
+    },
+    "short": {
+     "video_id": "WCI9E-0dGYk",
+     "title": "Fire Scene Safety and Security | Fire Investigation Module 3",
+     "channel": "FireRescue Training Hub",
+     "duration_seconds": 253,
+     "url": "https://www.youtube.com/watch?v=WCI9E-0dGYk"
+    }
+   }
   },
   {
    "subject": "Security Education",
    "subject_slug": "security-education",
    "class_level": "JSS2",
    "topic_title": "Neighbourhood Watch",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "sJSkTottMjA",
+     "title": "99% Likely JAMB 2027 Economics Questions with Answers | Must-Watch JAMB Exam Prep!",
+     "channel": "AllCBTs by Allschoolabs – 2026 Exam Questions",
+     "duration_seconds": 2099,
+     "url": "https://www.youtube.com/watch?v=sJSkTottMjA"
+    }
+   }
   },
   {
    "subject": "Security Education",
@@ -24213,6 +25603,13 @@
      "channel": "Blue Horse Threat Mitigation Strategies",
      "duration_seconds": 1365,
      "url": "https://www.youtube.com/watch?v=atjG6TjDvik"
+    },
+    "long": {
+     "video_id": "HNkZY5b0wSE",
+     "title": "ICAP/CDC Public Health Emergency Preparedness Response & Recovery Fellowship Capstone Showcase #4",
+     "channel": "ICAP at Columbia University",
+     "duration_seconds": 3817,
+     "url": "https://www.youtube.com/watch?v=HNkZY5b0wSE"
     }
    }
   },
@@ -24322,14 +25719,51 @@
    "subject_slug": "security-education",
    "class_level": "JSS3",
    "topic_title": "Rights, Responsibilities and the Law",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "0CTi5CleKo4",
+     "title": "Civic Education.  Protection Of  Human Rights And The Rule Of Law.",
+     "channel": "Classonlineschool",
+     "duration_seconds": 494,
+     "url": "https://www.youtube.com/watch?v=0CTi5CleKo4"
+    },
+    "long": {
+     "video_id": "Zf9NGO7qQhQ",
+     "title": "Intellectual Property Rights in One Shot | IPR law with Case Laws |  By Apurva Vats Ma’am",
+     "channel": "StudyIQ After LL.B",
+     "duration_seconds": 6458,
+     "url": "https://www.youtube.com/watch?v=Zf9NGO7qQhQ"
+    },
+    "short": {
+     "video_id": "g7rNnT_QuLI",
+     "title": "Article 14 | Fundamental Rights | Equality Before Law & Equal Protection of Laws [ Indian Polity ]",
+     "channel": "Bookstawa",
+     "duration_seconds": 446,
+     "url": "https://www.youtube.com/watch?v=g7rNnT_QuLI"
+    }
+   }
   },
   {
    "subject": "Security Education",
    "subject_slug": "security-education",
    "class_level": "JSS3",
    "topic_title": "Security Careers and Civic Duty",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "fZpR4zI_Grk",
+     "title": "Basic Training Of Security Guard | Main Gate में Security Guard का क्या काम होता है | Main Gate Duty",
+     "channel": "C.S.S Security Service",
+     "duration_seconds": 392,
+     "url": "https://www.youtube.com/watch?v=fZpR4zI_Grk"
+    },
+    "medium": {
+     "video_id": "VCcKqVPlbGI",
+     "title": "#security Duties of security officer | Security officer ki duty kya hai | educational@gautamlifegyan",
+     "channel": "Explain Kar Do",
+     "duration_seconds": 1147,
+     "url": "https://www.youtube.com/watch?v=VCcKqVPlbGI"
+    }
+   }
   },
   {
    "subject": "Social Studies",
@@ -24350,6 +25784,13 @@
      "channel": "Mr. Raymond's Social Studies Academy",
      "duration_seconds": 799,
      "url": "https://www.youtube.com/watch?v=oynRofbXB4s"
+    },
+    "long": {
+     "video_id": "YeAYM-z9hS0",
+     "title": "AQA Citizenship GCSE: Rights and Responsibilities Explained | Lesson 1",
+     "channel": "National Tutors",
+     "duration_seconds": 2969,
+     "url": "https://www.youtube.com/watch?v=YeAYM-z9hS0"
     }
    }
   },
@@ -24372,6 +25813,13 @@
      "channel": "Zerite Network",
      "duration_seconds": 292,
      "url": "https://www.youtube.com/watch?v=g8jg8P5lXLQ"
+    },
+    "long": {
+     "video_id": "4yujWGSdsqc",
+     "title": "Lesson 79: Our Roles in Community Development – Voices from Moi University, Kenya",
+     "channel": "Amb.Dr.Christine K.Obaigwa, PhD, Hon EdD, PMP, MEd",
+     "duration_seconds": 7335,
+     "url": "https://www.youtube.com/watch?v=4yujWGSdsqc"
     }
    }
   },
@@ -24403,6 +25851,13 @@
    "class_level": "JSS1",
    "topic_title": "Environment and Human Activities",
    "videos": {
+    "long": {
+     "video_id": "IZJajjqdhM4",
+     "title": "PEP Workshop 2021 - The Physical Environment and Its Impact on Human Activities",
+     "channel": "National Museum Jamaica",
+     "duration_seconds": 6245,
+     "url": "https://www.youtube.com/watch?v=IZJajjqdhM4"
+    },
     "medium": {
      "video_id": "XgGBED4r8OQ",
      "title": "Human Activities Affect the Environment I Human Impacts on the Earth's Systems I Types of Pollutions",
@@ -24460,6 +25915,20 @@
      "channel": "Vafle Cone",
      "duration_seconds": 246,
      "url": "https://www.youtube.com/watch?v=PonXWKbSPlc"
+    },
+    "long": {
+     "video_id": "vuK0EiKlvCc",
+     "title": "Class 5 Globes and Maps (Complete Chapter)",
+     "channel": "Learning Notebook",
+     "duration_seconds": 1739,
+     "url": "https://www.youtube.com/watch?v=vuK0EiKlvCc"
+    },
+    "medium": {
+     "video_id": "csQN6fmVBpc",
+     "title": "Zein Social Studies Showdown Part 1: Maps and Globes",
+     "channel": "Kashkool Zein",
+     "duration_seconds": 1009,
+     "url": "https://www.youtube.com/watch?v=csQN6fmVBpc"
     }
    }
   },
@@ -24482,6 +25951,13 @@
      "channel": "CoDE E-LEARNING",
      "duration_seconds": 417,
      "url": "https://www.youtube.com/watch?v=loA-Wk6jb70"
+    },
+    "long": {
+     "video_id": "F6Dn0_PAcIM",
+     "title": "OAVS TGT 2026 | Nature and Scope of Social Science | Pedagogy & Social Studies | Dipti Ma’am |",
+     "channel": "Vedang Teachers Point",
+     "duration_seconds": 4091,
+     "url": "https://www.youtube.com/watch?v=F6Dn0_PAcIM"
     }
    }
   },
@@ -24512,14 +25988,51 @@
    "subject_slug": "social-studies",
    "class_level": "JSS1",
    "topic_title": "Socialisation and Its Agents",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "1ouwcrJ2nzs",
+     "title": "Socialisation | Characteristics, Stages, Types, Agents and Factors of Socialisation",
+     "channel": "Sociology Classes by Shibu",
+     "duration_seconds": 2083,
+     "url": "https://www.youtube.com/watch?v=1ouwcrJ2nzs"
+    },
+    "medium": {
+     "video_id": "XA5oHAO-cRE",
+     "title": "Socialization Its Types and Agents in Sociology || @sociopsyche",
+     "channel": "Sociopsyche",
+     "duration_seconds": 1188,
+     "url": "https://www.youtube.com/watch?v=XA5oHAO-cRE"
+    },
+    "short": {
+     "video_id": "IVUdkhv5SBw",
+     "title": "GEN Psychology Unit 1: Agents of socialisation - Family (Parenting styles)",
+     "channel": "Ben D",
+     "duration_seconds": 400,
+     "url": "https://www.youtube.com/watch?v=IVUdkhv5SBw"
+    }
+   }
   },
   {
    "subject": "Social Studies",
    "subject_slug": "social-studies",
    "class_level": "JSS1",
    "topic_title": "Values: Honesty, Discipline and Hard Work",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "YGMmDQ9inIw",
+     "title": "NOBODY CARES: WORK HARD AND FOCUS ON YOU - Jim Rohn Motivation",
+     "channel": "Jim Fan Academy",
+     "duration_seconds": 2928,
+     "url": "https://www.youtube.com/watch?v=YGMmDQ9inIw"
+    },
+    "short": {
+     "video_id": "elQMvmoJkSU",
+     "title": "Hard work essay 5 lines/Easy Essay on Hard work/Hard work is the key to success/Hard work speech",
+     "channel": "GK Learnings",
+     "duration_seconds": 192,
+     "url": "https://www.youtube.com/watch?v=elQMvmoJkSU"
+    }
+   }
   },
   {
    "subject": "Social Studies",
@@ -24556,6 +26069,13 @@
    "class_level": "JSS2",
    "topic_title": "Constitution and Rule of Law",
    "videos": {
+    "medium": {
+     "video_id": "1elV9pftAY0",
+     "title": "Constitutional Democracy and The Rule of Law | Civic Education | SS3 | 2nd term",
+     "channel": "Edufirst TV",
+     "duration_seconds": 534,
+     "url": "https://www.youtube.com/watch?v=1elV9pftAY0"
+    },
     "short": {
      "video_id": "y3am4T5LuKU",
      "title": "The Rule of Law: Civics basics",
@@ -24563,12 +26083,12 @@
      "duration_seconds": 448,
      "url": "https://www.youtube.com/watch?v=y3am4T5LuKU"
     },
-    "medium": {
-     "video_id": "1elV9pftAY0",
-     "title": "Constitutional Democracy and The Rule of Law | Civic Education | SS3 | 2nd term",
-     "channel": "Edufirst TV",
-     "duration_seconds": 534,
-     "url": "https://www.youtube.com/watch?v=1elV9pftAY0"
+    "long": {
+     "video_id": "WWjiEnz1Rco",
+     "title": "Prepare for Constitution Day with Street Law",
+     "channel": "StreetLawInc",
+     "duration_seconds": 3651,
+     "url": "https://www.youtube.com/watch?v=WWjiEnz1Rco"
     }
    }
   },
@@ -24578,12 +26098,26 @@
    "class_level": "JSS2",
    "topic_title": "Democracy and Elections",
    "videos": {
+    "short": {
+     "video_id": "NU08WaGtxvY",
+     "title": "Political Systems and the Quest for Democracy | Grade 12 Social Studies Lesson Preview",
+     "channel": "American Digital Education",
+     "duration_seconds": 204,
+     "url": "https://www.youtube.com/watch?v=NU08WaGtxvY"
+    },
     "medium": {
      "video_id": "qf7ws2DF-zk",
      "title": "Why Democracy Is Mathematically Impossible",
      "channel": "Veritasium",
      "duration_seconds": 1414,
      "url": "https://www.youtube.com/watch?v=qf7ws2DF-zk"
+    },
+    "long": {
+     "video_id": "5T-X1LZlchc",
+     "title": "Lesson 1:  Exploring Democracy",
+     "channel": "Social 30-2",
+     "duration_seconds": 4316,
+     "url": "https://www.youtube.com/watch?v=5T-X1LZlchc"
     }
    }
   },
@@ -24615,6 +26149,13 @@
    "class_level": "JSS2",
    "topic_title": "Human Rights and Child Rights",
    "videos": {
+    "short": {
+     "video_id": "Ek9o6Hdoo0g",
+     "title": "SOCIAL STUDIES-ABUSE OF HUMAN RIGHTS",
+     "channel": "MANIFESTED PUBLISHERS",
+     "duration_seconds": 372,
+     "url": "https://www.youtube.com/watch?v=Ek9o6Hdoo0g"
+    },
     "medium": {
      "video_id": "V0Ycf1MXZjI",
      "title": "Social Studies - Grade 9: Rights of a Child",
@@ -24622,12 +26163,12 @@
      "duration_seconds": 1041,
      "url": "https://www.youtube.com/watch?v=V0Ycf1MXZjI"
     },
-    "short": {
-     "video_id": "Ek9o6Hdoo0g",
-     "title": "SOCIAL STUDIES-ABUSE OF HUMAN RIGHTS",
-     "channel": "MANIFESTED PUBLISHERS",
-     "duration_seconds": 372,
-     "url": "https://www.youtube.com/watch?v=Ek9o6Hdoo0g"
+    "long": {
+     "video_id": "G7dRVnouIyw",
+     "title": "SIET : 08th Class (E/M) || SOCIAL STUDIES - HUMAN RIGHTS & FUNDAMENTAL RIGHTS (PART-2) || T-SAT",
+     "channel": "T-SAT Network",
+     "duration_seconds": 2316,
+     "url": "https://www.youtube.com/watch?v=G7dRVnouIyw"
     }
    }
   },
@@ -24643,6 +26184,13 @@
      "channel": "Tutor Consortium",
      "duration_seconds": 669,
      "url": "https://www.youtube.com/watch?v=LQCDBsMHJ4E"
+    },
+    "long": {
+     "video_id": "4k2zpxGXmrU",
+     "title": "Cambridge ALevel Geography (9696) | Unit 4: Population and Migration | 2027-2029",
+     "channel": "The Geography Academy",
+     "duration_seconds": 8032,
+     "url": "https://www.youtube.com/watch?v=4k2zpxGXmrU"
     },
     "short": {
      "video_id": "HkYEbJfxQyI",
@@ -24738,6 +26286,20 @@
      "channel": "Namibia College Of Open Learning",
      "duration_seconds": 463,
      "url": "https://www.youtube.com/watch?v=wOriX1oCLcU"
+    },
+    "medium": {
+     "video_id": "a7BPD2z0Skk",
+     "title": "10 std # social# Rural Development #class by Noor Ayesha",
+     "channel": "Noor Ayesha",
+     "duration_seconds": 550,
+     "url": "https://www.youtube.com/watch?v=a7BPD2z0Skk"
+    },
+    "long": {
+     "video_id": "9oJpcqCxZL0",
+     "title": "Complete MSOE-110 Urbanisation and Urban Development in One Video | Full Syllabus & Exam Guide IGNOU",
+     "channel": "Dr Kriti Singh",
+     "duration_seconds": 4657,
+     "url": "https://www.youtube.com/watch?v=9oJpcqCxZL0"
     }
    }
   },
@@ -24768,7 +26330,15 @@
    "subject_slug": "social-studies",
    "class_level": "JSS3",
    "topic_title": "Contemporary Issues: Corruption and Insecurity",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "BWZ8cQ6SSVk",
+     "title": "Issues in Nigerian Governance: Corruption, Autocracy, and Leadership Solutions - Essay Example",
+     "channel": "Essay Zone",
+     "duration_seconds": 465,
+     "url": "https://www.youtube.com/watch?v=BWZ8cQ6SSVk"
+    }
+   }
   },
   {
    "subject": "Social Studies",
@@ -24805,6 +26375,20 @@
    "class_level": "JSS3",
    "topic_title": "Environmental Issues in Nigeria",
    "videos": {
+    "medium": {
+     "video_id": "F2RcNKtf6nM",
+     "title": "Environmental Impact Assessment Implementation in Nigeria part 1 by Dr. Comfort",
+     "channel": "Richflood International",
+     "duration_seconds": 678,
+     "url": "https://www.youtube.com/watch?v=F2RcNKtf6nM"
+    },
+    "long": {
+     "video_id": "NW2tQ4oTQSw",
+     "title": "Environmental Impact Assessment Procedure in Nigeria Part 2",
+     "channel": "Richflood International",
+     "duration_seconds": 3785,
+     "url": "https://www.youtube.com/watch?v=NW2tQ4oTQSw"
+    },
     "short": {
      "video_id": "7DjMAe5PmsE",
      "title": "Analysis: Earth Day Initiative Raises Awareness About Environmental Issues",
@@ -24826,6 +26410,13 @@
      "channel": "Your Trusted Tutor",
      "duration_seconds": 751,
      "url": "https://www.youtube.com/watch?v=qjsKW_GSeS0"
+    },
+    "long": {
+     "video_id": "Q6I7vgJ3Q6Q",
+     "title": "Rural Local Government",
+     "channel": "Neso School",
+     "duration_seconds": 1867,
+     "url": "https://www.youtube.com/watch?v=Q6I7vgJ3Q6Q"
     },
     "short": {
      "video_id": "y6tljCXVSdc",
@@ -24871,6 +26462,13 @@
    "class_level": "JSS3",
    "topic_title": "Globalisation and International Organisations",
    "videos": {
+    "long": {
+     "video_id": "MlFdcOTtstU",
+     "title": "International Organisations | One Shot | Class 12 Political Science | Anushya Ma'am",
+     "channel": "Social School by Unacademy",
+     "duration_seconds": 2367,
+     "url": "https://www.youtube.com/watch?v=MlFdcOTtstU"
+    },
     "medium": {
      "video_id": "jJmBywji3kI",
      "title": "Class 12 Political Science chapter 4  International Organisations class 12  | अंतरराष्ट्रीय संगठन",
@@ -24915,19 +26513,19 @@
    "class_level": "JSS3",
    "topic_title": "Nationalism and Nigerian Independence",
    "videos": {
-    "medium": {
-     "video_id": "ys4Fh7W935I",
-     "title": "JSS 1 Social Studies - Independence and Post-Independence Nigeria | Nigerian Curriculum",
-     "channel": "Lite Tech Solutions Limited",
-     "duration_seconds": 909,
-     "url": "https://www.youtube.com/watch?v=ys4Fh7W935I"
-    },
     "short": {
      "video_id": "TMYoxJ4Rioo",
      "title": "CH 39 2B Black African Nationalism and Independence Book Lecture",
      "channel": "prkeith",
      "duration_seconds": 259,
      "url": "https://www.youtube.com/watch?v=TMYoxJ4Rioo"
+    },
+    "medium": {
+     "video_id": "ys4Fh7W935I",
+     "title": "JSS 1 Social Studies - Independence and Post-Independence Nigeria | Nigerian Curriculum",
+     "channel": "Lite Tech Solutions Limited",
+     "duration_seconds": 909,
+     "url": "https://www.youtube.com/watch?v=ys4Fh7W935I"
     }
    }
   },
@@ -24937,12 +26535,26 @@
    "class_level": "JSS3",
    "topic_title": "Political Parties and Electoral Process",
    "videos": {
+    "medium": {
+     "video_id": "tvK7kXL8MoQ",
+     "title": "The Political Process: Parties, Elections, & The Electoral College Explained (Common Core)",
+     "channel": "Tutor Consortium",
+     "duration_seconds": 589,
+     "url": "https://www.youtube.com/watch?v=tvK7kXL8MoQ"
+    },
     "short": {
      "video_id": "hXNJQ6qPg8M",
      "title": "Elections, Voting & the Electoral Process | GED Social Studies 2026 – Session 9",
      "channel": "Bridge to Exam",
      "duration_seconds": 281,
      "url": "https://www.youtube.com/watch?v=hXNJQ6qPg8M"
+    },
+    "long": {
+     "video_id": "cUlxm-GM0w4",
+     "title": "Political Parties full lesson | Social studies | Class 10 | CBSE Syllabus",
+     "channel": "Pebbles CBSE Board Syllabus",
+     "duration_seconds": 4759,
+     "url": "https://www.youtube.com/watch?v=cUlxm-GM0w4"
     }
    }
   },
@@ -24994,6 +26606,13 @@
      "channel": "TheLessonLibrary",
      "duration_seconds": 605,
      "url": "https://www.youtube.com/watch?v=4yXaCHm_zFM"
+    },
+    "long": {
+     "video_id": "VtFbmvlToM4",
+     "title": "#Class8 Science | Crop Production And Management | Agricultural Practices | Part 1 | ScienceHolic",
+     "channel": "SCIENCE HOLIC",
+     "duration_seconds": 2302,
+     "url": "https://www.youtube.com/watch?v=VtFbmvlToM4"
     }
    }
   },
@@ -25293,6 +26912,13 @@
    "class_level": "SS2",
    "topic_title": "Livestock classification, breeds and systems",
    "videos": {
+    "long": {
+     "video_id": "Avb9T03EZ_8",
+     "title": "Swine Production Lecture: Systems, Anatomy, Breeds, and Industry Practices | Teacher Hazel",
+     "channel": "Teacher Hazel",
+     "duration_seconds": 3333,
+     "url": "https://www.youtube.com/watch?v=Avb9T03EZ_8"
+    },
     "medium": {
      "video_id": "KngBk5tJ2TQ",
      "title": "Systems of Livestock Production Explained | SS1 Animal Husbandry (WAEC 2027)",
@@ -25518,6 +27144,13 @@
    "class_level": "SS3",
    "topic_title": "Farm mechanisation and appropriate technology",
    "videos": {
+    "long": {
+     "video_id": "RGPi2k5Hd60",
+     "title": "Doubling Farmers Income Through Appropriate Technology Application and Demonstration Programmes",
+     "channel": "Kashmir Hunt",
+     "duration_seconds": 5274,
+     "url": "https://www.youtube.com/watch?v=RGPi2k5Hd60"
+    },
     "short": {
      "video_id": "7ch6rw6od9w",
      "title": "Farm Mechanisation in Agriculture: How Machines Are Transforming Modern Farming",
@@ -25533,6 +27166,13 @@
    "class_level": "SS3",
    "topic_title": "Farm planning, budgeting and agricultural policies",
    "videos": {
+    "medium": {
+     "video_id": "oOlwv-8eurA",
+     "title": "Farm Planning 2",
+     "channel": "AgriXplainer | The Prosperity of Agriculture",
+     "duration_seconds": 495,
+     "url": "https://www.youtube.com/watch?v=oOlwv-8eurA"
+    },
     "long": {
      "video_id": "aqJSyAhoZiI",
      "title": "Lecture 10 Farm Planning I Budgeting I Good Farm Plan I Type of Farms Budgeting I Partial Budgeting",
@@ -25540,12 +27180,12 @@
      "duration_seconds": 2161,
      "url": "https://www.youtube.com/watch?v=aqJSyAhoZiI"
     },
-    "medium": {
-     "video_id": "oOlwv-8eurA",
-     "title": "Farm Planning 2",
-     "channel": "AgriXplainer | The Prosperity of Agriculture",
-     "duration_seconds": 495,
-     "url": "https://www.youtube.com/watch?v=oOlwv-8eurA"
+    "short": {
+     "video_id": "yteRdJlBotk",
+     "title": "Forage Production Planning Budgets  | Farm Management Minute",
+     "channel": "Agricultural Business and Policy - MU Extension",
+     "duration_seconds": 60,
+     "url": "https://www.youtube.com/watch?v=yteRdJlBotk"
     }
    }
   },
@@ -25555,12 +27195,12 @@
    "class_level": "SS3",
    "topic_title": "Fisheries and aquaculture",
    "videos": {
-    "short": {
-     "video_id": "xfH1JM3LyuY",
-     "title": "AQUACULTURE VS FISHERIES: Differences and similarities between aquaculture and fisheries.",
-     "channel": "tropicsFarming",
-     "duration_seconds": 193,
-     "url": "https://www.youtube.com/watch?v=xfH1JM3LyuY"
+    "long": {
+     "video_id": "GZUrmhFgKfM",
+     "title": "9895031229 | FISHERIES OFFICER | EXTENSION OFFICER | AQUACULTURE MAJOR CARPS | ONLINE OFFLINE CLASS",
+     "channel": "CENTZOB School Of Life Sciences",
+     "duration_seconds": 1744,
+     "url": "https://www.youtube.com/watch?v=GZUrmhFgKfM"
     },
     "medium": {
      "video_id": "wosRvJkM_0E",
@@ -25568,6 +27208,13 @@
      "channel": "Sara Barrento",
      "duration_seconds": 540,
      "url": "https://www.youtube.com/watch?v=wosRvJkM_0E"
+    },
+    "short": {
+     "video_id": "xfH1JM3LyuY",
+     "title": "AQUACULTURE VS FISHERIES: Differences and similarities between aquaculture and fisheries.",
+     "channel": "tropicsFarming",
+     "duration_seconds": 193,
+     "url": "https://www.youtube.com/watch?v=xfH1JM3LyuY"
     }
    }
   },
@@ -25664,12 +27311,12 @@
    "class_level": "SS1",
    "topic_title": "Democracy and democratic values",
    "videos": {
-    "short": {
-     "video_id": "pZODNxPHigM",
-     "title": "What Is Democracy and Why Is Democracy Important | Features, Advantages and Democratic Values",
-     "channel": "TutionE Technology",
-     "duration_seconds": 130,
-     "url": "https://www.youtube.com/watch?v=pZODNxPHigM"
+    "medium": {
+     "video_id": "cqLMkaUnk_o",
+     "title": "Ethiopian Grade 10 Citizenship 1#4 Democratic Values",
+     "channel": "Ethiopian Education",
+     "duration_seconds": 1259,
+     "url": "https://www.youtube.com/watch?v=cqLMkaUnk_o"
     },
     "long": {
      "video_id": "SBThzil8Rqw",
@@ -25677,6 +27324,13 @@
      "channel": "BARNOOTA ACADEMY and Qarooma Diinagdee",
      "duration_seconds": 6098,
      "url": "https://www.youtube.com/watch?v=SBThzil8Rqw"
+    },
+    "short": {
+     "video_id": "pZODNxPHigM",
+     "title": "What Is Democracy and Why Is Democracy Important | Features, Advantages and Democratic Values",
+     "channel": "TutionE Technology",
+     "duration_seconds": 130,
+     "url": "https://www.youtube.com/watch?v=pZODNxPHigM"
     }
    }
   },
@@ -25692,6 +27346,13 @@
      "channel": "Afrilearn Education",
      "duration_seconds": 95,
      "url": "https://www.youtube.com/watch?v=XN-IV-60yUg"
+    },
+    "long": {
+     "video_id": "wAc5orW2S1M",
+     "title": "GFCIS CIVIC EDUCATION PREVENTING DRUG ABUSE PRIMARY SIX WEEK 4 & 5",
+     "channel": "GOD FIRST CHILDREN INTERNATIONAL SCHOOLS",
+     "duration_seconds": 1959,
+     "url": "https://www.youtube.com/watch?v=wAc5orW2S1M"
     },
     "medium": {
      "video_id": "a20xNgK44xo",
@@ -25766,6 +27427,13 @@
    "class_level": "SS1",
    "topic_title": "Rights, duties and obligations of citizens",
    "videos": {
+    "medium": {
+     "video_id": "u7-8xN52t0I",
+     "title": "JSS 1 Civic Education - Citizenship: Rights, Duties and Obligations | Nigerian Curriculum",
+     "channel": "Lite Tech Solutions Limited",
+     "duration_seconds": 997,
+     "url": "https://www.youtube.com/watch?v=u7-8xN52t0I"
+    },
     "short": {
      "video_id": "hjlYTvl6vtQ",
      "title": "Duties and Obligations of Citizens",
@@ -25773,12 +27441,12 @@
      "duration_seconds": 122,
      "url": "https://www.youtube.com/watch?v=hjlYTvl6vtQ"
     },
-    "medium": {
-     "video_id": "u7-8xN52t0I",
-     "title": "JSS 1 Civic Education - Citizenship: Rights, Duties and Obligations | Nigerian Curriculum",
-     "channel": "Lite Tech Solutions Limited",
-     "duration_seconds": 997,
-     "url": "https://www.youtube.com/watch?v=u7-8xN52t0I"
+    "long": {
+     "video_id": "QfqK-30sev0",
+     "title": "Grade 9 Civic Education Unit 3 lesson 4. Rights, Duties & Responsibilities of citizens.",
+     "channel": "chamila kumari",
+     "duration_seconds": 2743,
+     "url": "https://www.youtube.com/watch?v=QfqK-30sev0"
     }
    }
   },
@@ -25852,6 +27520,13 @@
      "channel": "EXCEL CLASS HUB",
      "duration_seconds": 3464,
      "url": "https://www.youtube.com/watch?v=yqnTvKftg6I"
+    },
+    "short": {
+     "video_id": "OLNwfmBrkng",
+     "title": "History of Electoral Bodies in Nigeria | From ECN to INEC 🇳🇬 | Nigerian Electoral History",
+     "channel": "Merchant of Knowledge",
+     "duration_seconds": 228,
+     "url": "https://www.youtube.com/watch?v=OLNwfmBrkng"
     }
    }
   },
@@ -25861,12 +27536,26 @@
    "class_level": "SS2",
    "topic_title": "Environmental sanitation and civic responsibility",
    "videos": {
+    "long": {
+     "video_id": "rvuHj1dKoQ4",
+     "title": "Civic Responsibility: An Ongoing Tradition in American Indian Communities",
+     "channel": "Smithsonian Education",
+     "duration_seconds": 3208,
+     "url": "https://www.youtube.com/watch?v=rvuHj1dKoQ4"
+    },
     "short": {
      "video_id": "Hf3ReAXdaoE",
      "title": "Social and Environmental Responsibility | Grade 12 LO",
      "channel": "Goon School",
      "duration_seconds": 123,
      "url": "https://www.youtube.com/watch?v=Hf3ReAXdaoE"
+    },
+    "medium": {
+     "video_id": "6f2c82jSRDE",
+     "title": "ARTHASHASTRA’S CIVIC RESPONSIBILITY – THE NEED OF THE HOUR. Presentation at IIAS",
+     "channel": "Dr S Venkata Krishnan",
+     "duration_seconds": 601,
+     "url": "https://www.youtube.com/watch?v=6f2c82jSRDE"
     }
    }
   },
@@ -25940,6 +27629,13 @@
      "channel": "StudyIQ IAS",
      "duration_seconds": 946,
      "url": "https://www.youtube.com/watch?v=ZakOS1XX2WI"
+    },
+    "short": {
+     "video_id": "KfjOMfkFS70",
+     "title": "Crimes against Public Order | RPC Book 2 | Criminal Law | Law School Philippines",
+     "channel": "My Nota Bene",
+     "duration_seconds": 84,
+     "url": "https://www.youtube.com/watch?v=KfjOMfkFS70"
     }
    }
   },
@@ -26007,12 +27703,26 @@
    "class_level": "SS3",
    "topic_title": "Corruption and anti-corruption agencies",
    "videos": {
+    "long": {
+     "video_id": "2wWSyFIcbVw",
+     "title": "ANTI CORRUPTION LAW - PART - 2 (CIVICS)",
+     "channel": "Department of Intermediate e-learning Telangana",
+     "duration_seconds": 1759,
+     "url": "https://www.youtube.com/watch?v=2wWSyFIcbVw"
+    },
     "short": {
      "video_id": "9Xk3H0JdUTY",
      "title": "Corruption, Accountability & Transparency Explained | Good Gov & Anti-Corruption Measures | Lec 22",
      "channel": "The Learning Studio",
      "duration_seconds": 239,
      "url": "https://www.youtube.com/watch?v=9Xk3H0JdUTY"
+    },
+    "medium": {
+     "video_id": "-LN-vm79_IY",
+     "title": "FCPA Compliance Report-293 Saskia Zandieh on the new French anti-corruption law Sapin II",
+     "channel": "Compliance Podcast Network",
+     "duration_seconds": 1441,
+     "url": "https://www.youtube.com/watch?v=-LN-vm79_IY"
     }
    }
   },
@@ -26094,7 +27804,29 @@
    "subject_slug": "ss-civic-education",
    "class_level": "SS3",
    "topic_title": "International organisations: UN, AU and ECOWAS",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "97a6XkUBjPw",
+     "title": "International Organisations I (PART 1)",
+     "channel": "Myschool",
+     "duration_seconds": 1190,
+     "url": "https://www.youtube.com/watch?v=97a6XkUBjPw"
+    },
+    "short": {
+     "video_id": "FePTangwUhk",
+     "title": "United Nations and it's Organisations Political Science Project Class12/ International Organisations",
+     "channel": "Parul Creations",
+     "duration_seconds": 107,
+     "url": "https://www.youtube.com/watch?v=FePTangwUhk"
+    },
+    "long": {
+     "video_id": "OXFLpvx_SOs",
+     "title": "ASO & OCS International Organisations  | UN, IMF, WTO, NATO, BRICS, G20 in One Class | SMRUTI SIR",
+     "channel": "Strive Edge OPSC and 2 more",
+     "duration_seconds": 8689,
+     "url": "https://www.youtube.com/watch?v=OXFLpvx_SOs"
+    }
+   }
   },
   {
    "subject": "Civic Education",
@@ -26160,6 +27892,20 @@
    "class_level": "SS1",
    "topic_title": "Articles, gender and plurals",
    "videos": {
+    "medium": {
+     "video_id": "VGW2dW2AnNw",
+     "title": "French articles and gender of nouns - French basics for beginners (with free PDF)",
+     "channel": "The perfect French with Dylane",
+     "duration_seconds": 661,
+     "url": "https://www.youtube.com/watch?v=VGW2dW2AnNw"
+    },
+    "short": {
+     "video_id": "ISvNhqdTPao",
+     "title": "French Articles, Gender & Plural Nouns | Beginner French A1 Lesson 5",
+     "channel": "Learn French",
+     "duration_seconds": 429,
+     "url": "https://www.youtube.com/watch?v=ISvNhqdTPao"
+    },
     "long": {
      "video_id": "x8HSQb8jOGw",
      "title": "Noun Gender & Indefinite Articles in French | Learn French for Beginners | Easy and Clear Grammar",
@@ -26203,7 +27949,15 @@
    "subject_slug": "ss-french",
    "class_level": "SS1",
    "topic_title": "La famille et les descriptions",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "1PlLLv5w5hE",
+     "title": "Les membres de la famille",
+     "channel": "learninglobal",
+     "duration_seconds": 237,
+     "url": "https://www.youtube.com/watch?v=1PlLLv5w5hE"
+    }
+   }
   },
   {
    "subject": "French",
@@ -26233,19 +27987,19 @@
    "class_level": "SS1",
    "topic_title": "Le présent: être, avoir et verbes en -er",
    "videos": {
-    "medium": {
-     "video_id": "ubj2TDV4ZhQ",
-     "title": "French Grammar Builder : Présent of être, avoir, aller, faire & irregular verbs | TEF/TCF | Ep.02",
-     "channel": "French Academy",
-     "duration_seconds": 1272,
-     "url": "https://www.youtube.com/watch?v=ubj2TDV4ZhQ"
-    },
     "short": {
      "video_id": "4QH9d9H6ZUk",
      "title": "ÊTRE and AVOIR in French 🇫🇷 | Conjugation, Pronunciation, Rules, and Exercises",
      "channel": "Amar",
      "duration_seconds": 478,
      "url": "https://www.youtube.com/watch?v=4QH9d9H6ZUk"
+    },
+    "medium": {
+     "video_id": "ubj2TDV4ZhQ",
+     "title": "French Grammar Builder : Présent of être, avoir, aller, faire & irregular verbs | TEF/TCF | Ep.02",
+     "channel": "French Academy",
+     "duration_seconds": 1272,
+     "url": "https://www.youtube.com/watch?v=ubj2TDV4ZhQ"
     }
    }
   },
@@ -26277,12 +28031,26 @@
    "class_level": "SS1",
    "topic_title": "Les nombres, les dates et l'heure",
    "videos": {
+    "medium": {
+     "video_id": "7ykFc04vQgg",
+     "title": "Learn French — Lesson 5: Numbers, time and days | Les nombres, l'heure et les jours",
+     "channel": "GetEasy",
+     "duration_seconds": 1049,
+     "url": "https://www.youtube.com/watch?v=7ykFc04vQgg"
+    },
     "short": {
      "video_id": "SL1914y3rFk",
      "title": "Les nombres 11 à 39 et la date",
      "channel": "Shawna Wheeler",
      "duration_seconds": 366,
      "url": "https://www.youtube.com/watch?v=SL1914y3rFk"
+    },
+    "long": {
+     "video_id": "GFFnNuVUqRU",
+     "title": "DAY - 6 - Les nombres en francais (1-60) et les horaires - LEARN FRENCH IN 14 DAYS",
+     "channel": "Velammal Nexus",
+     "duration_seconds": 3545,
+     "url": "https://www.youtube.com/watch?v=GFFnNuVUqRU"
     }
    }
   },
@@ -26298,6 +28066,13 @@
      "channel": "Frenchify",
      "duration_seconds": 982,
      "url": "https://www.youtube.com/watch?v=_Gzd_X4paYs"
+    },
+    "short": {
+     "video_id": "z7seIx-nU4E",
+     "title": "Learn French With Malcolm: Greetings and Introductions in French",
+     "channel": "Babbel USA",
+     "duration_seconds": 373,
+     "url": "https://www.youtube.com/watch?v=z7seIx-nU4E"
     }
    }
   },
@@ -26343,6 +28118,13 @@
    "class_level": "SS2",
    "topic_title": "La santé et le corps humain",
    "videos": {
+    "medium": {
+     "video_id": "ArrGFZdOjNw",
+     "title": "COMPRENDRE LE SYSTÈME ENDOCRINIEN - Un système très important pour le CORPS HUMAIN",
+     "channel": "Antoine - The Ant! Man",
+     "duration_seconds": 852,
+     "url": "https://www.youtube.com/watch?v=ArrGFZdOjNw"
+    },
     "short": {
      "video_id": "vrocY02z1Ds",
      "title": "APPREND LE CORPS HUMAIN #2 - [Les organes]",
@@ -26350,12 +28132,12 @@
      "duration_seconds": 316,
      "url": "https://www.youtube.com/watch?v=vrocY02z1Ds"
     },
-    "medium": {
-     "video_id": "ArrGFZdOjNw",
-     "title": "COMPRENDRE LE SYSTÈME ENDOCRINIEN - Un système très important pour le CORPS HUMAIN",
-     "channel": "Antoine - The Ant! Man",
-     "duration_seconds": 852,
-     "url": "https://www.youtube.com/watch?v=ArrGFZdOjNw"
+    "long": {
+     "video_id": "qGDoyZiqhRU",
+     "title": "Le corps humain / Parler de son état physique et mental",
+     "channel": "Prêt à Parler CH",
+     "duration_seconds": 2999,
+     "url": "https://www.youtube.com/watch?v=qGDoyZiqhRU"
     }
    }
   },
@@ -26394,6 +28176,13 @@
    "class_level": "SS2",
    "topic_title": "Le futur proche et le futur simple",
    "videos": {
+    "short": {
+     "video_id": "Y4tbkEw-Xlc",
+     "title": "Talking About Your Vacation in French - Le Futur Proche",
+     "channel": "CCube Academy",
+     "duration_seconds": 198,
+     "url": "https://www.youtube.com/watch?v=Y4tbkEw-Xlc"
+    },
     "medium": {
      "video_id": "6HDCdU3yJtk",
      "title": "The Future Tense in French: futur proche or futur simple?",
@@ -26401,12 +28190,12 @@
      "duration_seconds": 830,
      "url": "https://www.youtube.com/watch?v=6HDCdU3yJtk"
     },
-    "short": {
-     "video_id": "Y4tbkEw-Xlc",
-     "title": "Talking About Your Vacation in French - Le Futur Proche",
-     "channel": "CCube Academy",
-     "duration_seconds": 198,
-     "url": "https://www.youtube.com/watch?v=Y4tbkEw-Xlc"
+    "long": {
+     "video_id": "tFzNllGzeqY",
+     "title": "Le Futur Simple (Future tense in French) - Free Full Lesson!",
+     "channel": "Learn French With Alexa",
+     "duration_seconds": 2412,
+     "url": "https://www.youtube.com/watch?v=tFzNllGzeqY"
     }
    }
   },
@@ -26452,6 +28241,13 @@
      "duration_seconds": 591,
      "url": "https://www.youtube.com/watch?v=ias_lZDHeCg"
     },
+    "long": {
+     "video_id": "Ushnucjrs68",
+     "title": "Learn French: The direct and indirect object pronouns (Les Pronoms COD et COI)",
+     "channel": "Francés con Felipe",
+     "duration_seconds": 2408,
+     "url": "https://www.youtube.com/watch?v=Ushnucjrs68"
+    },
     "short": {
      "video_id": "gN2DLe1sQ48",
      "title": "COD and COI | French Grammar Explained",
@@ -26474,6 +28270,20 @@
    "class_level": "SS3",
    "topic_title": "Culture francophone et littérature",
    "videos": {
+    "long": {
+     "video_id": "Y2no_on4uzw",
+     "title": "Français C1 | Les Fondements de la Littérature Française : Ce que Tout Francophone Doit Savoir",
+     "channel": "Français Facile",
+     "duration_seconds": 2463,
+     "url": "https://www.youtube.com/watch?v=Y2no_on4uzw"
+    },
+    "medium": {
+     "video_id": "syXGPccFz_g",
+     "title": "La littérature francophone, sa diffusion, son enseignement",
+     "channel": "Faculté des Lettres de Sorbonne Université",
+     "duration_seconds": 1301,
+     "url": "https://www.youtube.com/watch?v=syXGPccFz_g"
+    },
     "short": {
      "video_id": "u92PnYd-5II",
      "title": "Les secrets de la littérature française - 5 minutes de français",
@@ -26489,19 +28299,26 @@
    "class_level": "SS3",
    "topic_title": "L'environnement et les problèmes sociaux",
    "videos": {
-    "short": {
-     "video_id": "hVSXpsSMZM0",
-     "title": "French GCSE AQA Foundation Module 7.1 F Les problèmes de l'environnement",
-     "channel": "FrenchGCSEonthenet",
-     "duration_seconds": 88,
-     "url": "https://www.youtube.com/watch?v=hVSXpsSMZM0"
-    },
     "medium": {
      "video_id": "itoa0Fxiyoc",
      "title": "Text Questions. P(39) | Les problèmes écologiques Lesson | French Language Third Secondary",
      "channel": "مبادرة مسارات Masarat Initiative",
      "duration_seconds": 646,
      "url": "https://www.youtube.com/watch?v=itoa0Fxiyoc"
+    },
+    "long": {
+     "video_id": "IwR0oPqJJxc",
+     "title": "La théorie économique et les grands problèmes contemporains... (8) - Roger Guesnerie (2012-2013)",
+     "channel": "Sciences sociales - Collège de France",
+     "duration_seconds": 3294,
+     "url": "https://www.youtube.com/watch?v=IwR0oPqJJxc"
+    },
+    "short": {
+     "video_id": "hVSXpsSMZM0",
+     "title": "French GCSE AQA Foundation Module 7.1 F Les problèmes de l'environnement",
+     "channel": "FrenchGCSEonthenet",
+     "duration_seconds": 88,
+     "url": "https://www.youtube.com/watch?v=hVSXpsSMZM0"
     }
    }
   },
@@ -26517,6 +28334,13 @@
      "channel": "French School TV",
      "duration_seconds": 467,
      "url": "https://www.youtube.com/watch?v=ILyL7fN3dY4"
+    },
+    "long": {
+     "video_id": "h4oBD9s0j2Y",
+     "title": "Apprendre le français A2 | L’hypothèse et le conditionnel présent | Si j'étais riche, j'achèterais..",
+     "channel": "Learn French with David",
+     "duration_seconds": 3530,
+     "url": "https://www.youtube.com/watch?v=h4oBD9s0j2Y"
     },
     "medium": {
      "video_id": "tN5eX7xAa88",
@@ -26546,6 +28370,13 @@
      "channel": "French Lessons by Indu",
      "duration_seconds": 532,
      "url": "https://www.youtube.com/watch?v=mJFSeMjRucA"
+    },
+    "long": {
+     "video_id": "OYpqoWzrvkQ",
+     "title": "French Lessons 76- REPORTED SPEECH 2 (Le discours rapporté) | I am learning french",
+     "channel": "Aykut Yavuz Fransızca Dersleri",
+     "duration_seconds": 1610,
+     "url": "https://www.youtube.com/watch?v=OYpqoWzrvkQ"
     }
    }
   },
@@ -26555,6 +28386,13 @@
    "class_level": "SS3",
    "topic_title": "Le subjonctif: introduction",
    "videos": {
+    "long": {
+     "video_id": "w7SOvpdzY3I",
+     "title": "Really Understand SUBJONCTIF (French A2 - B1)",
+     "channel": "NLF Academy | Real French Classes",
+     "duration_seconds": 4887,
+     "url": "https://www.youtube.com/watch?v=w7SOvpdzY3I"
+    },
     "short": {
      "video_id": "QvlGkutnVXE",
      "title": "French Made Easy: le subjonctif (the French subjunctive)",
@@ -26612,6 +28450,13 @@
      "channel": "French Lessons by Indu",
      "duration_seconds": 416,
      "url": "https://www.youtube.com/watch?v=-KJFebVLsTg"
+    },
+    "long": {
+     "video_id": "78MBbybDNwo",
+     "title": "Les Pronoms Relatifs II The Relative Pronouns II French II #33",
+     "channel": "French with Jaynesh",
+     "duration_seconds": 1859,
+     "url": "https://www.youtube.com/watch?v=78MBbybDNwo"
     }
    }
   },
@@ -26620,7 +28465,22 @@
    "subject_slug": "ss-french",
    "class_level": "SS3",
    "topic_title": "Rédaction, compréhension et préparation à l'examen",
-   "videos": {}
+   "videos": {
+    "long": {
+     "video_id": "3TVvqUoXe1I",
+     "title": "TCF 2021 Compréhension écrite  - 1",
+     "channel": "La langue française",
+     "duration_seconds": 2750,
+     "url": "https://www.youtube.com/watch?v=3TVvqUoXe1I"
+    },
+    "medium": {
+     "video_id": "k1vo_hlV-wQ",
+     "title": "Préparer l'épreuve de Compréhension écrite du  #TEF",
+     "channel": "Le français des affaires / CCI Paris Île-de-France",
+     "duration_seconds": 1059,
+     "url": "https://www.youtube.com/watch?v=k1vo_hlV-wQ"
+    }
+   }
   },
   {
    "subject": "Physical and Health Education",
@@ -26751,6 +28611,13 @@
      "duration_seconds": 653,
      "url": "https://www.youtube.com/watch?v=vRxXej9_RQQ"
     },
+    "short": {
+     "video_id": "9jt0Dt8qJ7A",
+     "title": "BSc I Paper II Health & Physical Education Chapter 1 Scope of Health Education By Mr. Arbab Laghari",
+     "channel": "Sindh College Lectures",
+     "duration_seconds": 246,
+     "url": "https://www.youtube.com/watch?v=9jt0Dt8qJ7A"
+    },
     "long": {
      "video_id": "H_boaHrKaBM",
      "title": "Class 11 Health and Physical Education Chapter 1 | Physical Education - Introduction",
@@ -26772,6 +28639,13 @@
      "channel": "Shannon Mills",
      "duration_seconds": 948,
      "url": "https://www.youtube.com/watch?v=PmXTJE0FIoI"
+    },
+    "long": {
+     "video_id": "YFaTGFFKsFg",
+     "title": "Hygiene and Health | Personal hygiene and health care | Avoidable habits | Types of Hygiene #hygiene",
+     "channel": "DEPTH OF BIOLOGY",
+     "duration_seconds": 2060,
+     "url": "https://www.youtube.com/watch?v=YFaTGFFKsFg"
     },
     "short": {
      "video_id": "J6geXfxP6VI",
@@ -26801,6 +28675,13 @@
      "channel": "Mr.Animate",
      "duration_seconds": 260,
      "url": "https://www.youtube.com/watch?v=907TGg-CXYc"
+    },
+    "long": {
+     "video_id": "clHySOMwKyY",
+     "title": "Volleyball rules",
+     "channel": "USF Sports Programs",
+     "duration_seconds": 1681,
+     "url": "https://www.youtube.com/watch?v=clHySOMwKyY"
     }
    }
   },
@@ -26810,6 +28691,13 @@
    "class_level": "SS1",
    "topic_title": "Warm-up, conditioning and cool-down",
    "videos": {
+    "short": {
+     "video_id": "Co8JPwOFrr0",
+     "title": "PHYSICAL EDUCATION- WARM-UP, CONDITIONING, AND COOL DOWN EXERCISES",
+     "channel": "Angel Tamboboy",
+     "duration_seconds": 296,
+     "url": "https://www.youtube.com/watch?v=Co8JPwOFrr0"
+    },
     "medium": {
      "video_id": "h8DElmPA5RI",
      "title": "Warm-Up and Cool-Down Techniques : Chapter 5 fitness & Conditioning BA 1st",
@@ -26817,12 +28705,12 @@
      "duration_seconds": 945,
      "url": "https://www.youtube.com/watch?v=h8DElmPA5RI"
     },
-    "short": {
-     "video_id": "Co8JPwOFrr0",
-     "title": "PHYSICAL EDUCATION- WARM-UP, CONDITIONING, AND COOL DOWN EXERCISES",
-     "channel": "Angel Tamboboy",
-     "duration_seconds": 296,
-     "url": "https://www.youtube.com/watch?v=Co8JPwOFrr0"
+    "long": {
+     "video_id": "RrdR49Q8OOg",
+     "title": "Dance Warm up and Cool Down Exercises",
+     "channel": "Lee TUBO",
+     "duration_seconds": 2352,
+     "url": "https://www.youtube.com/watch?v=RrdR49Q8OOg"
     }
    }
   },
@@ -26832,6 +28720,13 @@
    "class_level": "SS2",
    "topic_title": "Badminton and table tennis",
    "videos": {
+    "long": {
+     "video_id": "lwqKvAL8wHU",
+     "title": "Physical Education Online Classes // Badminton /Boxing/ Table Tennis // Imp. MCQs Series",
+     "channel": "Online Physical Education",
+     "duration_seconds": 1736,
+     "url": "https://www.youtube.com/watch?v=lwqKvAL8wHU"
+    },
     "short": {
      "video_id": "lwOwIBWkxl4",
      "title": "🏓 Rules of Table Tennis : How to Play Table Tennis Or Ping Pong  : Table Tennis Rules EXPLAINED",
@@ -26925,6 +28820,13 @@
      "channel": "Oasis Mental Health Applications-Thrive Compass",
      "duration_seconds": 128,
      "url": "https://www.youtube.com/watch?v=wQl_4kcE5nw"
+    },
+    "medium": {
+     "video_id": "okg6aIgurOo",
+     "title": "Drug Addiction: Types, Causes, Prevention, Problems, Sociological Factors | Sociology",
+     "channel": "TestPrep (AP, GATE, NET ...)",
+     "duration_seconds": 704,
+     "url": "https://www.youtube.com/watch?v=okg6aIgurOo"
     }
    }
   },
@@ -26934,6 +28836,13 @@
    "class_level": "SS2",
    "topic_title": "First aid and safety education",
    "videos": {
+    "medium": {
+     "video_id": "VMe3eQHjZvE",
+     "title": "Meaning and Importance of First Aid and Safety Education",
+     "channel": "BrainFriend",
+     "duration_seconds": 659,
+     "url": "https://www.youtube.com/watch?v=VMe3eQHjZvE"
+    },
     "short": {
      "video_id": "BkZ2HR1h7Hc",
      "title": "Physical And Health Education; First Aid and Safety Education. Jss 2, Second Term, Week 8.",
@@ -26941,12 +28850,12 @@
      "duration_seconds": 309,
      "url": "https://www.youtube.com/watch?v=BkZ2HR1h7Hc"
     },
-    "medium": {
-     "video_id": "VMe3eQHjZvE",
-     "title": "Meaning and Importance of First Aid and Safety Education",
-     "channel": "BrainFriend",
-     "duration_seconds": 659,
-     "url": "https://www.youtube.com/watch?v=VMe3eQHjZvE"
+    "long": {
+     "video_id": "n_jTVy--3Zc",
+     "title": "Class 4 Safety and First Aid - Class 5 Safety and First Aid",
+     "channel": "Learning Notebook",
+     "duration_seconds": 1605,
+     "url": "https://www.youtube.com/watch?v=n_jTVy--3Zc"
     }
    }
   },
@@ -26984,6 +28893,13 @@
      "channel": "NCERT Hindi Tutor",
      "duration_seconds": 518,
      "url": "https://www.youtube.com/watch?v=s17v4N6JYq0"
+    },
+    "long": {
+     "video_id": "OxfbnWF7z6c",
+     "title": "Games and Sports : Basic Rules,Fundamental Skills,Making of Play Fileds",
+     "channel": "Ch-32 Teacher Education",
+     "duration_seconds": 1877,
+     "url": "https://www.youtube.com/watch?v=OxfbnWF7z6c"
     }
    }
   },
@@ -26993,6 +28909,13 @@
    "class_level": "SS2",
    "topic_title": "Swimming and water safety",
    "videos": {
+    "short": {
+     "video_id": "ZgYFuhvGyMI",
+     "title": "Swimming Do's and Dont's, Water safety & Water Confidence Presentation. Tew Kok Seng (269982)",
+     "channel": "Kok Seng",
+     "duration_seconds": 284,
+     "url": "https://www.youtube.com/watch?v=ZgYFuhvGyMI"
+    },
     "long": {
      "video_id": "0lcgoMfA18Y",
      "title": "AFAR PD Series  Swimming and Water Safety Education Session 5",
@@ -27000,12 +28923,12 @@
      "duration_seconds": 2490,
      "url": "https://www.youtube.com/watch?v=0lcgoMfA18Y"
     },
-    "short": {
-     "video_id": "ZgYFuhvGyMI",
-     "title": "Swimming Do's and Dont's, Water safety & Water Confidence Presentation. Tew Kok Seng (269982)",
-     "channel": "Kok Seng",
-     "duration_seconds": 284,
-     "url": "https://www.youtube.com/watch?v=ZgYFuhvGyMI"
+    "medium": {
+     "video_id": "-2zoOl3yQbI",
+     "title": "Swimming | Techniques, Benefits & Water Safety",
+     "channel": "Greenland Hall",
+     "duration_seconds": 791,
+     "url": "https://www.youtube.com/watch?v=-2zoOl3yQbI"
     }
    }
   },
@@ -27015,12 +28938,26 @@
    "class_level": "SS3",
    "topic_title": "Environmental and community health",
    "videos": {
+    "long": {
+     "video_id": "o72-MhV0tn0",
+     "title": "Health Education [Models, Principles & Methods] | PSM lectures | Community Medicine lectures | Arpit",
+     "channel": "Arpits PSM made easy",
+     "duration_seconds": 5093,
+     "url": "https://www.youtube.com/watch?v=o72-MhV0tn0"
+    },
     "short": {
      "video_id": "T97O1VWhglE",
      "title": "What is Environmental Health?",
      "channel": "NYU School of Global Public Health",
      "duration_seconds": 158,
      "url": "https://www.youtube.com/watch?v=T97O1VWhglE"
+    },
+    "medium": {
+     "video_id": "2_zQC4yPpx4",
+     "title": "Chapter-5 Environmental Health",
+     "channel": "Sunil Barot",
+     "duration_seconds": 1513,
+     "url": "https://www.youtube.com/watch?v=2_zQC4yPpx4"
     }
    }
   },
@@ -27081,6 +29018,13 @@
    "class_level": "SS3",
    "topic_title": "Officiating, sports administration and organisation",
    "videos": {
+    "medium": {
+     "video_id": "_0pdW-Uhwwc",
+     "title": "SPORTS ADMINISTRATION AND MANAGEMENT TOURNAMENT MANAGEMENT",
+     "channel": "Social Sciences",
+     "duration_seconds": 1401,
+     "url": "https://www.youtube.com/watch?v=_0pdW-Uhwwc"
+    },
     "short": {
      "video_id": "7J3WPxficiI",
      "title": "Health & Physical Education   Principles of Coaching and Sports Officiating",
@@ -27088,12 +29032,12 @@
      "duration_seconds": 44,
      "url": "https://www.youtube.com/watch?v=7J3WPxficiI"
     },
-    "medium": {
-     "video_id": "_0pdW-Uhwwc",
-     "title": "SPORTS ADMINISTRATION AND MANAGEMENT TOURNAMENT MANAGEMENT",
-     "channel": "Social Sciences",
-     "duration_seconds": 1401,
-     "url": "https://www.youtube.com/watch?v=_0pdW-Uhwwc"
+    "long": {
+     "video_id": "R928xx1oK5I",
+     "title": "Online Class-1 || OSSC previous year question discussion || Organisation and administration ||",
+     "channel": "Sports Darbar",
+     "duration_seconds": 3835,
+     "url": "https://www.youtube.com/watch?v=R928xx1oK5I"
     }
    }
   },
@@ -27161,6 +29105,13 @@
    "class_level": "SS3",
    "topic_title": "Sports marketing, media and careers in sport",
    "videos": {
+    "short": {
+     "video_id": "of-poWTX5NQ",
+     "title": "What is Sport Management? | Degrees in Sports",
+     "channel": "SNHU",
+     "duration_seconds": 254,
+     "url": "https://www.youtube.com/watch?v=of-poWTX5NQ"
+    },
     "long": {
      "video_id": "2tsEPdPNWRs",
      "title": "Careers in the field of Physical Education, Sports, and Fitness Industry",
@@ -27168,12 +29119,12 @@
      "duration_seconds": 4010,
      "url": "https://www.youtube.com/watch?v=2tsEPdPNWRs"
     },
-    "short": {
-     "video_id": "of-poWTX5NQ",
-     "title": "What is Sport Management? | Degrees in Sports",
-     "channel": "SNHU",
-     "duration_seconds": 254,
-     "url": "https://www.youtube.com/watch?v=of-poWTX5NQ"
+    "medium": {
+     "video_id": "OGt4izGR4rU",
+     "title": "30 Best Sports Related Careers after 12th/Graduation - Jobs | Courses | Universities | ChetChat",
+     "channel": "ChetChat",
+     "duration_seconds": 952,
+     "url": "https://www.youtube.com/watch?v=OGt4izGR4rU"
     }
    }
   },
@@ -27218,6 +29169,13 @@
      "channel": "Math with Mr. J",
      "duration_seconds": 180,
      "url": "https://www.youtube.com/watch?v=BxmZr2YcP4g"
+    },
+    "medium": {
+     "video_id": "1ttNOYILTZs",
+     "title": "Triangle construction   one side, two angles",
+     "channel": "Beacon Maths",
+     "duration_seconds": 496,
+     "url": "https://www.youtube.com/watch?v=1ttNOYILTZs"
     }
    }
   },
@@ -27320,6 +29278,13 @@
      "channel": "HowToEGD",
      "duration_seconds": 348,
      "url": "https://www.youtube.com/watch?v=hlvzVsXEEF4"
+    },
+    "long": {
+     "video_id": "sgs0fQXGUdM",
+     "title": "Third Angle Orthographic Projection in technical drawing and engineering graphics.",
+     "channel": "Graphix tutors",
+     "duration_seconds": 2142,
+     "url": "https://www.youtube.com/watch?v=sgs0fQXGUdM"
     }
    }
   },
@@ -27358,6 +29323,13 @@
    "class_level": "SS1",
    "topic_title": "Quadrilaterals and regular polygons",
    "videos": {
+    "medium": {
+     "video_id": "nk5sMEFfuJA",
+     "title": "10.4 Triangles, Quadrilaterals, and Other Polygons (Part 1)",
+     "channel": "Mrs. Pooler - Math Videos",
+     "duration_seconds": 684,
+     "url": "https://www.youtube.com/watch?v=nk5sMEFfuJA"
+    },
     "short": {
      "video_id": "iSC4AoX3_SQ",
      "title": "Class 8 , Mathematics , Understanding Quadrilaterals, Regular and Irregular Polygons",
@@ -27365,12 +29337,12 @@
      "duration_seconds": 434,
      "url": "https://www.youtube.com/watch?v=iSC4AoX3_SQ"
     },
-    "medium": {
-     "video_id": "nk5sMEFfuJA",
-     "title": "10.4 Triangles, Quadrilaterals, and Other Polygons (Part 1)",
-     "channel": "Mrs. Pooler - Math Videos",
-     "duration_seconds": 684,
-     "url": "https://www.youtube.com/watch?v=nk5sMEFfuJA"
+    "long": {
+     "video_id": "fkCLDPz1bkE",
+     "title": "Lesson 2.2: Polygons and Quadrilaterals (Video Lesson)",
+     "channel": "Mr. Solinsky's High School Mathematics Videos",
+     "duration_seconds": 2466,
+     "url": "https://www.youtube.com/watch?v=fkCLDPz1bkE"
     }
    }
   },
@@ -27438,12 +29410,12 @@
    "class_level": "SS2",
    "topic_title": "Building drawing: plans, symbols and elevations",
    "videos": {
-    "long": {
-     "video_id": "R4SrXPZaZsI",
-     "title": "2026 WAEC Floor Plan - Building Drawing",
-     "channel": "His Grace Tech. Tutor - Technical Drawing ACADEMY",
-     "duration_seconds": 3035,
-     "url": "https://www.youtube.com/watch?v=R4SrXPZaZsI"
+    "short": {
+     "video_id": "572Ydr52B_s",
+     "title": "Architectural Drawing Types: Plans, Sections, Elevations and Views; With Architects Workshop India",
+     "channel": "Architects Workshop India",
+     "duration_seconds": 420,
+     "url": "https://www.youtube.com/watch?v=572Ydr52B_s"
     },
     "medium": {
      "video_id": "n5xXi-8G-EY",
@@ -27451,6 +29423,13 @@
      "channel": "His Grace Tech. Tutor - Technical Drawing ACADEMY",
      "duration_seconds": 1435,
      "url": "https://www.youtube.com/watch?v=n5xXi-8G-EY"
+    },
+    "long": {
+     "video_id": "R4SrXPZaZsI",
+     "title": "2026 WAEC Floor Plan - Building Drawing",
+     "channel": "His Grace Tech. Tutor - Technical Drawing ACADEMY",
+     "duration_seconds": 3035,
+     "url": "https://www.youtube.com/watch?v=R4SrXPZaZsI"
     }
    }
   },
@@ -27488,7 +29467,15 @@
    "subject_slug": "technical-drawing",
    "class_level": "SS2",
    "topic_title": "Intersections and developments",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "AzIVcRRC5Z8",
+     "title": "Higher Graphics Intersections Pt. 1 - Elevation & Plan of two cylinders",
+     "channel": "Scottish TekTok 🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+     "duration_seconds": 512,
+     "url": "https://www.youtube.com/watch?v=AzIVcRRC5Z8"
+    }
+   }
   },
   {
    "subject": "Technical Drawing",
@@ -27509,6 +29496,13 @@
      "channel": "Mr. Peck PHS",
      "duration_seconds": 165,
      "url": "https://www.youtube.com/watch?v=3qsKiZaFeOs"
+    },
+    "long": {
+     "video_id": "tJU2gELErkk",
+     "title": "ISOMETRIC PROJECTION TECHNICAL DRAWING ENGINEERING DRAWING #wiselinkacademy",
+     "channel": "Wise Link Academy",
+     "duration_seconds": 1720,
+     "url": "https://www.youtube.com/watch?v=tJU2gELErkk"
     }
    }
   },
@@ -27518,19 +29512,19 @@
    "class_level": "SS2",
    "topic_title": "Loci: mechanisms and moving points",
    "videos": {
-    "short": {
-     "video_id": "gOSfm5LfCTI",
-     "title": "Loci Mechanisms (Grade 12) page 11-5",
-     "channel": "EGD TV",
-     "duration_seconds": 37,
-     "url": "https://www.youtube.com/watch?v=gOSfm5LfCTI"
-    },
     "medium": {
      "video_id": "ObxEj8f4z34",
      "title": "Loci of points in Slider crank mechanism",
      "channel": "Mahesh More",
      "duration_seconds": 583,
      "url": "https://www.youtube.com/watch?v=ObxEj8f4z34"
+    },
+    "short": {
+     "video_id": "gOSfm5LfCTI",
+     "title": "Loci Mechanisms (Grade 12) page 11-5",
+     "channel": "EGD TV",
+     "duration_seconds": 37,
+     "url": "https://www.youtube.com/watch?v=gOSfm5LfCTI"
     }
    }
   },
@@ -27597,7 +29591,22 @@
    "subject_slug": "technical-drawing",
    "class_level": "SS3",
    "topic_title": "Assembly and detail drawings",
-   "videos": {}
+   "videos": {
+    "short": {
+     "video_id": "Rv09rgx7k38",
+     "title": "Assembly Drawings & Bill of Materials (BOM) | Engineering Drawing Course | Lesson 12",
+     "channel": "Mr. Idriss",
+     "duration_seconds": 356,
+     "url": "https://www.youtube.com/watch?v=Rv09rgx7k38"
+    },
+    "long": {
+     "video_id": "T_iva8SMF7w",
+     "title": "Working Drawings Guide: Detail Drawings, Assemblies, and Bill of Materials (BOM)",
+     "channel": "CAD Training Now",
+     "duration_seconds": 2154,
+     "url": "https://www.youtube.com/watch?v=T_iva8SMF7w"
+    }
+   }
   },
   {
    "subject": "Technical Drawing",
@@ -27605,19 +29614,26 @@
    "class_level": "SS3",
    "topic_title": "Blueprint reading, estimating and setting out",
    "videos": {
-    "long": {
-     "video_id": "HHtn2gc4q1I",
-     "title": "HOW TO - BLUEPRINT READING FOR CONSTRUCTION/PAINTING ESTIMATING /   HOW how to read blueprint",
-     "channel": "PLATINUM The Paint Contractor",
-     "duration_seconds": 1774,
-     "url": "https://www.youtube.com/watch?v=HHtn2gc4q1I"
-    },
     "medium": {
      "video_id": "e5GVlJ_N68I",
      "title": "How to Read Construction Drawings | Beginners Guide to Blueprint Reading | Architectural Drawings",
      "channel": "Kienen Koga",
      "duration_seconds": 978,
      "url": "https://www.youtube.com/watch?v=e5GVlJ_N68I"
+    },
+    "short": {
+     "video_id": "_2yJKfWqc4M",
+     "title": "Intro to Blueprint Reading Course Overview",
+     "channel": "VDCI",
+     "duration_seconds": 331,
+     "url": "https://www.youtube.com/watch?v=_2yJKfWqc4M"
+    },
+    "long": {
+     "video_id": "HHtn2gc4q1I",
+     "title": "HOW TO - BLUEPRINT READING FOR CONSTRUCTION/PAINTING ESTIMATING /   HOW how to read blueprint",
+     "channel": "PLATINUM The Paint Contractor",
+     "duration_seconds": 1774,
+     "url": "https://www.youtube.com/watch?v=HHtn2gc4q1I"
     }
    }
   },
@@ -27626,7 +29642,22 @@
    "subject_slug": "technical-drawing",
    "class_level": "SS3",
    "topic_title": "Design project: brief, sketches and presentation",
-   "videos": {}
+   "videos": {
+    "medium": {
+     "video_id": "0F1nOS6UY5Y",
+     "title": "Module 1 Lesson 8 Ms Paint Flag design Drawing & Home Drwaing /Project wise Drawing Practice Class",
+     "channel": "DIIT TECH",
+     "duration_seconds": 1206,
+     "url": "https://www.youtube.com/watch?v=0F1nOS6UY5Y"
+    },
+    "short": {
+     "video_id": "a6IS6vQ4wJc",
+     "title": "Grade 9 | Design Brief | Term 1 | Week 5 | Lesson 1 | Technology",
+     "channel": "Leruo Learning",
+     "duration_seconds": 361,
+     "url": "https://www.youtube.com/watch?v=a6IS6vQ4wJc"
+    }
+   }
   },
   {
    "subject": "Technical Drawing",
@@ -27647,6 +29678,13 @@
      "channel": "The Organic Chemistry Tutor",
      "duration_seconds": 1079,
      "url": "https://www.youtube.com/watch?v=Dl1gFBNa0Ik"
+    },
+    "long": {
+     "video_id": "eUUT5ITVwiA",
+     "title": "How to draw Electrical Circuit and Electrical Symbols in Microsoft Word",
+     "channel": "HBN Infotech - Tutorials",
+     "duration_seconds": 3557,
+     "url": "https://www.youtube.com/watch?v=eUUT5ITVwiA"
     }
    }
   },
@@ -27656,6 +29694,20 @@
    "class_level": "SS3",
    "topic_title": "Gears, cams and linkages in drawing",
    "videos": {
+    "long": {
+     "video_id": "xjxHErVF6J8",
+     "title": "knec past paper question part 1🥸 || cams and followers || Engineering Drawing II and Design",
+     "channel": "Official Mark Mungai",
+     "duration_seconds": 1802,
+     "url": "https://www.youtube.com/watch?v=xjxHErVF6J8"
+    },
+    "medium": {
+     "video_id": "2GEjpnR-xIw",
+     "title": "How to mesh ⚙️⚙️gears || Engineering drawing and design || KNEC past paper questions 2018",
+     "channel": "Official Mark Mungai",
+     "duration_seconds": 754,
+     "url": "https://www.youtube.com/watch?v=2GEjpnR-xIw"
+    },
     "short": {
      "video_id": "wFI9AbKU1b4",
      "title": "Cams 1 - A level Technical Drawing TD",
@@ -27713,6 +29765,13 @@
      "channel": "Mr Tee (Building structural construction  N4)",
      "duration_seconds": 1860,
      "url": "https://www.youtube.com/watch?v=Hi3DwEaiFI4"
+    },
+    "short": {
+     "video_id": "u-9yPfFLaKE",
+     "title": "how to draw a floor plan with it's foundation plan an roof (civil engineering)",
+     "channel": "civil engineering",
+     "duration_seconds": 339,
+     "url": "https://www.youtube.com/watch?v=u-9yPfFLaKE"
     }
    }
   },
@@ -27773,6 +29832,13 @@
    "class_level": "SS1",
    "topic_title": "Colour theory and colour mixing",
    "videos": {
+    "medium": {
+     "video_id": "LFzBuVKqmW4",
+     "title": "Addicted To Art's Art Academy Lesson 19 - Colour Theory And Colour Mixing",
+     "channel": "Natasha Addicted to Art",
+     "duration_seconds": 1368,
+     "url": "https://www.youtube.com/watch?v=LFzBuVKqmW4"
+    },
     "short": {
      "video_id": "bNnlz_4xJD0",
      "title": "Colour mixing basics - Acrylic painting technique to match a colour",
@@ -27808,6 +29874,13 @@
      "channel": "Tabby Lily Art Studio",
      "duration_seconds": 284,
      "url": "https://www.youtube.com/watch?v=urAd2kf6_Zg"
+    },
+    "long": {
+     "video_id": "vldXcG7yZmk",
+     "title": "SHADING AND SHADING TECHNIQUES PART 1 | FINE ART | CREATIVE AND CULTURAL ART",
+     "channel": "ExamGuide",
+     "duration_seconds": 2017,
+     "url": "https://www.youtube.com/watch?v=vldXcG7yZmk"
     }
    }
   },
@@ -27852,6 +29925,20 @@
      "channel": "olatim art and life style",
      "duration_seconds": 417,
      "url": "https://www.youtube.com/watch?v=HeUCgVq8Eqw"
+    },
+    "medium": {
+     "video_id": "_jpsyHV_y2I",
+     "title": "Lesson 1 (Reading Visual Art): Visual Art",
+     "channel": "Joe' Sibi- Herrera,The FreeMind",
+     "duration_seconds": 1405,
+     "url": "https://www.youtube.com/watch?v=_jpsyHV_y2I"
+    },
+    "long": {
+     "video_id": "ziR_y4Q6_Bw",
+     "title": "UGC NET Visual Art | UGC NET Visual Art Unit 2 Interrelationship Of Various Arts By Anjali Mam",
+     "channel": "Adda247 UGC NET",
+     "duration_seconds": 4622,
+     "url": "https://www.youtube.com/watch?v=ziR_y4Q6_Bw"
     }
    }
   },
@@ -27890,6 +29977,13 @@
    "class_level": "SS1",
    "topic_title": "Painting media and techniques",
    "videos": {
+    "short": {
+     "video_id": "j8GpK0Wr5tE",
+     "title": "Introduction to Sumi-e Painting: 5 Basic Ink Techniques - Tutorial by Koshu | Domestika English",
+     "channel": "Domestika English",
+     "duration_seconds": 432,
+     "url": "https://www.youtube.com/watch?v=j8GpK0Wr5tE"
+    },
     "medium": {
      "video_id": "7vq8CrQucC0",
      "title": "Visual Arts: Painting (Definition, Media, Technique and Style)",
@@ -27897,12 +29991,12 @@
      "duration_seconds": 856,
      "url": "https://www.youtube.com/watch?v=7vq8CrQucC0"
     },
-    "short": {
-     "video_id": "j8GpK0Wr5tE",
-     "title": "Introduction to Sumi-e Painting: 5 Basic Ink Techniques - Tutorial by Koshu | Domestika English",
-     "channel": "Domestika English",
-     "duration_seconds": 432,
-     "url": "https://www.youtube.com/watch?v=j8GpK0Wr5tE"
+    "long": {
+     "video_id": "CdsSpQJG3rc",
+     "title": "The Complete Beginner's Guide To Oil Painting: Materials, Setup, Safety, Color Palettes & Techniques",
+     "channel": "Michael John Nolan",
+     "duration_seconds": 7316,
+     "url": "https://www.youtube.com/watch?v=CdsSpQJG3rc"
     }
    }
   },
@@ -27955,6 +30049,13 @@
      "channel": "Wendy Stone ~ Klay Ceramics",
      "duration_seconds": 1155,
      "url": "https://www.youtube.com/watch?v=FkjNbTCFY1Q"
+    },
+    "short": {
+     "video_id": "nLaD3uynpPw",
+     "title": "Raku Ceramics Firing Technique - COA+A Open Doors",
+     "channel": "UNC Charlotte College of Arts + Architecture",
+     "duration_seconds": 61,
+     "url": "https://www.youtube.com/watch?v=nLaD3uynpPw"
     }
    }
   },
@@ -27993,6 +30094,13 @@
    "class_level": "SS2",
    "topic_title": "Museums, galleries and cultural heritage",
    "videos": {
+    "long": {
+     "video_id": "POX-xtG9LJo",
+     "title": "Museums and Art Galleries in India",
+     "channel": "Vidya-mitra",
+     "duration_seconds": 1835,
+     "url": "https://www.youtube.com/watch?v=POX-xtG9LJo"
+    },
     "short": {
      "video_id": "Ejwlo1hR-wg",
      "title": "Art History 1AA3: World Art and Cultural Heritage - Online course",
@@ -28021,6 +30129,13 @@
      "channel": "Daniel Ang Art",
      "duration_seconds": 1310,
      "url": "https://www.youtube.com/watch?v=POHRzCXAOj8"
+    },
+    "long": {
+     "video_id": "N8cVKcGMzG8",
+     "title": "Fine Art Street Photography PERFECT FIRST LESSON",
+     "channel": "Gary Gough",
+     "duration_seconds": 1619,
+     "url": "https://www.youtube.com/watch?v=N8cVKcGMzG8"
     }
    }
   },
@@ -28043,6 +30158,13 @@
      "channel": "nationalgalleries",
      "duration_seconds": 166,
      "url": "https://www.youtube.com/watch?v=HQ1K2vobOrw"
+    },
+    "long": {
+     "video_id": "EBHhZGOMojo",
+     "title": "Linoleum Block Printmaking for Beginners: Step by Step",
+     "channel": "Art Prof: Your Art School",
+     "duration_seconds": 3485,
+     "url": "https://www.youtube.com/watch?v=EBHhZGOMojo"
     }
    }
   },
@@ -28052,12 +30174,26 @@
    "class_level": "SS2",
    "topic_title": "Sculpture: carving, modelling and casting",
    "videos": {
+    "long": {
+     "video_id": "I_LQ_ZOZCOg",
+     "title": "Techniques of Sculpture | Armature, Wood carving, Fiber casting | Ganesh Kushwah | Art Instinct",
+     "channel": "Art Instinct",
+     "duration_seconds": 2285,
+     "url": "https://www.youtube.com/watch?v=I_LQ_ZOZCOg"
+    },
     "short": {
      "video_id": "nX7I8bboX_Q",
      "title": "Mold Making and Casting for a Portrait Sculpture",
      "channel": "Philippe Faraut",
      "duration_seconds": 134,
      "url": "https://www.youtube.com/watch?v=nX7I8bboX_Q"
+    },
+    "medium": {
+     "video_id": "p14ObCtv130",
+     "title": "SCULPTING and LOST-WAX BRONZE CASTING | James Parker Sculpture",
+     "channel": "James Parker Sculpture",
+     "duration_seconds": 553,
+     "url": "https://www.youtube.com/watch?v=p14ObCtv130"
     }
    }
   },
@@ -28067,6 +30203,20 @@
    "class_level": "SS2",
    "topic_title": "Textile design: tie-dye, batik and weaving",
    "videos": {
+    "long": {
+     "video_id": "Nc_xpxkMQRc",
+     "title": "Textile Design : how to do tie and dye and Batik",
+     "channel": "Tomy Rich",
+     "duration_seconds": 1917,
+     "url": "https://www.youtube.com/watch?v=Nc_xpxkMQRc"
+    },
+    "short": {
+     "video_id": "mrVtGL8jPCg",
+     "title": "Tie-dye, vat colour batik design part -3 , Somucha design #how_to_do_tie-dye_or_batik",
+     "channel": "Textile Teach",
+     "duration_seconds": 172,
+     "url": "https://www.youtube.com/watch?v=mrVtGL8jPCg"
+    },
     "medium": {
      "video_id": "IBTuMUQD12Q",
      "title": "Experience Course of Traditional Chinese Batik and Tie-dye",
@@ -28146,6 +30296,13 @@
      "channel": "Jake Bussell Art",
      "duration_seconds": 229,
      "url": "https://www.youtube.com/watch?v=rRCi53wB4D4"
+    },
+    "long": {
+     "video_id": "2ynddR2r5Dk",
+     "title": "(Project 3 , part 3: Drawing Beginner Course) Still Life Composition",
+     "channel": "Leigh Ann Rooney Art",
+     "duration_seconds": 2075,
+     "url": "https://www.youtube.com/watch?v=2ynddR2r5Dk"
     }
    }
   },
@@ -28184,6 +30341,13 @@
    "class_level": "SS3",
    "topic_title": "Exhibition, portfolio and art presentation",
    "videos": {
+    "medium": {
+     "video_id": "BqzcH27XlGE",
+     "title": "THE ULTIMATE GUIDE TO ART PORTFOLIOS | How To Make An Art Portfolio for Art School Applications",
+     "channel": "Rumbo Mercy",
+     "duration_seconds": 848,
+     "url": "https://www.youtube.com/watch?v=BqzcH27XlGE"
+    },
     "short": {
      "video_id": "FquE3u16wfM",
      "title": "All Saints A Level Art and Design presentation",
@@ -28191,12 +30355,12 @@
      "duration_seconds": 477,
      "url": "https://www.youtube.com/watch?v=FquE3u16wfM"
     },
-    "medium": {
-     "video_id": "BqzcH27XlGE",
-     "title": "THE ULTIMATE GUIDE TO ART PORTFOLIOS | How To Make An Art Portfolio for Art School Applications",
-     "channel": "Rumbo Mercy",
-     "duration_seconds": 848,
-     "url": "https://www.youtube.com/watch?v=BqzcH27XlGE"
+    "long": {
+     "video_id": "pR8h_Ekh0Lk",
+     "title": "Portfolio Tips and Submissions |NSCAD University| Global Art & Design Education Expo 2021.",
+     "channel": "Zista EdVentures",
+     "duration_seconds": 2686,
+     "url": "https://www.youtube.com/watch?v=pR8h_Ekh0Lk"
     }
    }
   },
@@ -28219,6 +30383,13 @@
      "channel": "Zoe Hong",
      "duration_seconds": 958,
      "url": "https://www.youtube.com/watch?v=fzYCXVPAvsI"
+    },
+    "long": {
+     "video_id": "hPpq04LvlmA",
+     "title": "TECHNICAL DRAWING FOR FASHION: Part 1 – Creating simple silhouettes & design details",
+     "channel": "PatternLab London",
+     "duration_seconds": 2882,
+     "url": "https://www.youtube.com/watch?v=hPpq04LvlmA"
     }
    }
   },
@@ -28234,6 +30405,13 @@
      "channel": "D.Signers",
      "duration_seconds": 595,
      "url": "https://www.youtube.com/watch?v=EJRwAxdQyLM"
+    },
+    "long": {
+     "video_id": "01dwbYsBnqE",
+     "title": "SketchUp Full Course for Beginners | Interior & Exterior Design with Enscape | 6+ Hour Masterclass",
+     "channel": "PTS CAD EXPERT",
+     "duration_seconds": 24246,
+     "url": "https://www.youtube.com/watch?v=01dwbYsBnqE"
     }
    }
   },
@@ -28342,6 +30520,13 @@
    "class_level": "SS2",
    "topic_title": "Gbólóhùn Yorùbá (sentence structure)",
    "videos": {
+    "short": {
+     "video_id": "HI1TX-KUrAM",
+     "title": "Sentence Structure with examples in the Yoruba Language | Word Order in Yoruba",
+     "channel": "Learn Yoruba online",
+     "duration_seconds": 316,
+     "url": "https://www.youtube.com/watch?v=HI1TX-KUrAM"
+    },
     "long": {
      "video_id": "1RRamYievU0",
      "title": "🏫 Yoruba Foundation Week 2 – Nouns, Pronouns & Yoruba Sentence Structure Explained 🎓",
@@ -28349,12 +30534,12 @@
      "duration_seconds": 11630,
      "url": "https://www.youtube.com/watch?v=1RRamYievU0"
     },
-    "short": {
-     "video_id": "HI1TX-KUrAM",
-     "title": "Sentence Structure with examples in the Yoruba Language | Word Order in Yoruba",
-     "channel": "Learn Yoruba online",
-     "duration_seconds": 316,
-     "url": "https://www.youtube.com/watch?v=HI1TX-KUrAM"
+    "medium": {
+     "video_id": "JcW3puyNdOY",
+     "title": "Gbólóhùn Yorùbá. (Yorùbá Sentence) Types and examples",
+     "channel": "Olùkọ́nilédè Yorùbá",
+     "duration_seconds": 768,
+     "url": "https://www.youtube.com/watch?v=JcW3puyNdOY"
     }
    }
   },
@@ -28414,6 +30599,13 @@
      "duration_seconds": 454,
      "url": "https://www.youtube.com/watch?v=SMhUTQaY_G4"
     },
+    "long": {
+     "video_id": "VVq8w0eZoJk",
+     "title": "ÒWE ILẸ̀ YORÙBÁ — HOW MANY YORUBA PROVERBS DO YOU REALLY KNOW? 🤔",
+     "channel": "AGBAWABURA BIEWEOSEORI",
+     "duration_seconds": 1673,
+     "url": "https://www.youtube.com/watch?v=VVq8w0eZoJk"
+    },
     "medium": {
      "video_id": "IiF8dQeuU0A",
      "title": "Yoruba proverbs and their meaning #yorubagirl tag",
@@ -28470,6 +30662,13 @@
      "channel": "YHistory",
      "duration_seconds": 1432,
      "url": "https://www.youtube.com/watch?v=aPnPJXG6t7s"
+    },
+    "long": {
+     "video_id": "NBtiFPhxh-I",
+     "title": "History of Nigeria Explained: From Ancient Kingdoms to Modern Africa’s Giant | Full Documentary",
+     "channel": "from start to now",
+     "duration_seconds": 2702,
+     "url": "https://www.youtube.com/watch?v=NBtiFPhxh-I"
     },
     "short": {
      "video_id": "ccLQK3djB0M",

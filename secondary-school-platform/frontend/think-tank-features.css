@@ -205,3 +205,16 @@ html[data-theme="dark"] .tt-tools.tt-fixed{background:#182612;border-color:#3345
 html[data-theme="dark"] .tt-tool{background:#182612!important;color:#eef6e4!important;border-color:#33452a!important}
 html[data-theme="dark"] .tt-tool:hover{background:#243d12!important;border-color:#73c219!important}
 html[data-theme="dark"] table,html[data-theme="dark"] th,html[data-theme="dark"] td{color:#eef6e4;border-color:#33452a}
+
+/* No blue sidebar 2026-12-24 (Emmanuel, admin + student):
+   Day = white + subtle light green; Night = dark green-charcoal.
+   Broad selectors cover admin Studio aside/nav variants too. */
+:root{--navy:#ffffff;--navy2:#f2f8ea;--blue:#73c219}
+aside.sidebar,.sidebar,aside.side,nav.side,.sidenav,aside[class*="side"],nav[class*="side"]{background:#ffffff!important;background-image:none!important;color:#24331c!important;border-right:1px solid #e2eed6!important}
+aside.sidebar a,.sidebar a,aside.side a,nav.side a,.sidenav a,.sidebar .nav,.sidebar .navlabel,.sidebar .sidebottom,.sidebar .brand{color:#33452a!important}
+.sidebar .nav.active,.sidebar .nav:hover,.sidenav a.active{background:#f2f8ea!important;color:#2f4a12!important}
+header,header.top,.topbar{background:#ffffff!important;color:#24331c!important}
+html[data-theme="dark"] aside.sidebar,html[data-theme="dark"] .sidebar,html[data-theme="dark"] aside.side,html[data-theme="dark"] nav.side,html[data-theme="dark"] .sidenav,html[data-theme="dark"] aside[class*="side"],html[data-theme="dark"] nav[class*="side"]{background:#14200e!important;background-image:none!important;color:#eef6e4!important;border-right:1px solid #33452a!important}
+html[data-theme="dark"] .sidebar a,html[data-theme="dark"] .sidebar .nav,html[data-theme="dark"] .sidebar .navlabel,html[data-theme="dark"] .sidebar .sidebottom,html[data-theme="dark"] .sidebar .brand{color:#dbecc8!important}
+html[data-theme="dark"] .sidebar .nav.active,html[data-theme="dark"] .sidebar .nav:hover{background:#243d12!important;color:#ffffff!important}
+html[data-theme="dark"] header,html[data-theme="dark"] header.top,html[data-theme="dark"] .topbar{background:#14200e!important;color:#eef6e4!important}

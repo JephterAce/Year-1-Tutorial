@@ -2,7 +2,7 @@
    Never caches API responses, admin pages, or authenticated account pages. */
 "use strict";
 
-var CACHE = "think-tank-shell-v3";
+var CACHE = "think-tank-shell-v4";
 var SHELL = [
   "/",
   "/index.html",

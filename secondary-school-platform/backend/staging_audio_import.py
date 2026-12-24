@@ -343,6 +343,7 @@ def audio_import_storage_usage():
 @staging_audio_import.post("/api/v1/staging/audio-import/direct")
 def audio_import_direct():
     """Direct multipart upload (avoids temporary public links)."""
+    request.max_content_length = 64 * 1024 * 1024
     guard = _guard()
     if guard:
         return guard

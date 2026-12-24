@@ -216,3 +216,125 @@ def audio_import_verify_stream():
         "mp3_signature": chunk.startswith(b"ID3") or
         (len(chunk) > 1 and chunk[0] == 0xFF and chunk[1] & 0xE0 == 0xE0),
     }), 200
+
+
+@staging_audio_import.post("/api/v1/staging/audio-import/migrate-to-r2")
+def audio_import_migrate_to_r2():
+    """Copy legacy (Neon) audio objects to R2 server-side, batch by offset.
+
+    Body: {"offset": int, "limit": <=25, "delete_legacy": bool}
+    delete_legacy only deletes a legacy object after its R2 copy is
+    head-verified with matching size. Idempotent.
+    """
+    guard = _guard()
+    if guard:
+        return guard
+    from audio_storage import _r2_config, _s3_client, storage_config
+    from database import connection
+    data = request.get_json(silent=True) or {}
+    offset = max(0, int(data.get("offset", 0)))
+    limit = min(25, max(1, int(data.get("limit", 25))))
+    delete_legacy = bool(data.get("delete_legacy", False))
+    r2 = _r2_config()
+    if not r2:
+        return jsonify({"error": "r2_not_configured"}), 503
+    try:
+        legacy = storage_config()
+    except Exception:
+        return jsonify({"error": "legacy_not_configured"}), 503
+    if legacy["bucket"] == r2["bucket"] and legacy["endpoint_url"] == r2["endpoint_url"]:
+        return jsonify({"error": "same_bucket"}), 400
+    with connection() as conn:
+        rows = conn.execute(
+            """SELECT a.storage_key, s.file_size_bytes
+               FROM topic_audio_slots s JOIN lesson_assets a ON a.id=s.asset_id
+               WHERE s.status='ready' AND a.review_status='approved'
+               ORDER BY s.id LIMIT %s OFFSET %s""",
+            (limit, offset)).fetchall()
+        total = conn.execute(
+            """SELECT count(*) AS n, COALESCE(sum(s.file_size_bytes),0) AS bytes
+               FROM topic_audio_slots s JOIN lesson_assets a ON a.id=s.asset_id
+               WHERE s.status='ready' AND a.review_status='approved'"""
+        ).fetchone()
+    r2c, legc = _s3_client(r2), _s3_client(legacy)
+    results = []
+    for row in rows:
+        key, size = row["storage_key"], row["file_size_bytes"]
+        entry = {"key": key, "size": size}
+        try:
+            head = r2c.head_object(Bucket=r2["bucket"], Key=key)
+            entry["status"] = "already_in_r2" if head["ContentLength"] == size else "r2_size_mismatch"
+        except Exception:
+            entry["status"] = "missing_in_r2"
+        if entry["status"] == "missing_in_r2":
+            try:
+                obj = legc.get_object(Bucket=legacy["bucket"], Key=key)
+                body = obj["Body"].read()
+                if len(body) != size:
+                    entry["status"] = "legacy_size_mismatch"
+                else:
+                    r2c.put_object(Bucket=r2["bucket"], Key=key, Body=body,
+                                   ContentType="audio/mpeg", ContentLength=size)
+                    head = r2c.head_object(Bucket=r2["bucket"], Key=key)
+                    entry["status"] = "copied" if head["ContentLength"] == size else "copy_unverified"
+            except Exception as exc:
+                entry["status"] = "copy_failed"
+                entry["error"] = type(exc).__name__
+        if delete_legacy and entry["status"] in ("already_in_r2", "copied"):
+            try:
+                legc.delete_object(Bucket=legacy["bucket"], Key=key)
+                entry["legacy_deleted"] = True
+            except Exception as exc:
+                entry["legacy_deleted"] = False
+                entry["error"] = type(exc).__name__
+        results.append(entry)
+    return jsonify({"offset": offset, "total_ready": int(total["n"]),
+                    "total_bytes": int(total["bytes"]),
+                    "r2_bucket": r2["bucket"], "legacy_bucket": legacy["bucket"],
+                    "results": results}), 200
+
+
+@staging_audio_import.get("/api/v1/staging/audio-import/storage-usage")
+def audio_import_storage_usage():
+    guard = _guard()
+    if guard:
+        return guard
+    from audio_storage import _r2_config, _s3_client, storage_config
+    out = {}
+    for name, cfg in (("r2", _r2_config()), ("legacy", None)):
+        if name == "legacy":
+            try:
+                cfg = storage_config()
+            except Exception:
+                cfg = None
+        if not cfg:
+            out[name] = {"configured": False}
+            continue
+        try:
+            client = _s3_client(cfg)
+            n = total = 0
+            prefixes = {}
+            token = None
+            while True:
+                kw = {"Bucket": cfg["bucket"]}
+                if token:
+                    kw["ContinuationToken"] = token
+                page = client.list_objects_v2(**kw)
+                for obj in page.get("Contents", []):
+                    n += 1
+                    total += obj["Size"]
+                    p = obj["Key"].split("/", 1)[0]
+                    a = prefixes.setdefault(p, [0, 0])
+                    a[0] += 1
+                    a[1] += obj["Size"]
+                if not page.get("IsTruncated"):
+                    break
+                token = page.get("NextContinuationToken")
+            out[name] = {"configured": True, "bucket": cfg["bucket"],
+                         "objects": n, "bytes": total,
+                         "prefixes": {k: {"objects": v[0], "bytes": v[1]}
+                                      for k, v in prefixes.items()}}
+        except Exception as exc:
+            out[name] = {"configured": True, "bucket": cfg["bucket"],
+                         "error": type(exc).__name__}
+    return jsonify(out), 200

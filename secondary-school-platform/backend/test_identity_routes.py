@@ -88,5 +88,28 @@ class StudentIdentityRouteTests(unittest.TestCase):
         self.assertIn("if an eligible account exists", response.get_json()["message"])
 
 
+    def test_safe_get_recognises_session_without_csrf_but_post_does_not(self):
+        # Regression: /fun fetched bundle status with a plain GET (no
+        # CSRF header) while _game_student demanded CSRF, so entitled
+        # signed-in students saw "Sign in first" / paywall.
+        import app as app_module
+        session = {"student_id": "student-id", "display_name": "Owner",
+                   "class_level": "SS3", "is_synthetic_qa": False,
+                   "csrf_token_hash": "hash"}
+        with patch("identity_service.authenticate_session", return_value=dict(session)), \
+             patch("identity_service.validate_csrf", return_value=False):
+            with app_module.app.test_request_context(
+                    "/api/v1/advanced/bundle/status", method="GET",
+                    headers={"Cookie": "learnwise_session=" + "s" * 44}):
+                self.assertIsNotNone(
+                    app_module._current_student(require_csrf=True))
+            with app_module.app.test_request_context(
+                    "/api/v1/advanced/bundle/redeem", method="POST",
+                    headers={"Cookie": "learnwise_session=" + "s" * 44}):
+                self.assertIsNone(
+                    app_module._current_student(require_csrf=True))
+
+
+
 if __name__ == "__main__":
     unittest.main()

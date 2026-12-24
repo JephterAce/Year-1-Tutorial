@@ -403,7 +403,13 @@ def _current_student(require_csrf=False):
     # logout are permitted. They cannot reach learner data or mutation routes.
     if session.get("is_synthetic_qa") is True and request.endpoint not in {"current_student", "logout"}:
         return None
-    if require_csrf and not validate_csrf(session, request.headers.get("X-CSRF-Token", "")):
+    # CSRF guards state-changing requests only. Safe reads (GET/HEAD/
+    # OPTIONS) must recognise a signed-in student without the header:
+    # several pages fetch bundle/gamification status with plain GETs,
+    # and requiring CSRF there made entitled students look signed out
+    # ("Sign in first" / paywall) on /fun and /test-centre.
+    if (require_csrf and request.method not in {"GET", "HEAD", "OPTIONS"}
+            and not validate_csrf(session, request.headers.get("X-CSRF-Token", ""))):
         return None
     return session
 

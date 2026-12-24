@@ -137,7 +137,7 @@ function serviceState(code){
  const entry=serviceEntry(code);
  const allEntry=code==="all_access"?entry:serviceEntry("all_access");
  const legacyActive=!!(bundleStatus&&bundleStatus.active);
- const allActive=!!(allEntry&&allEntry.active)||legacyActive;
+ const allActive=(!code.endsWith("_test"))&&(!!(allEntry&&allEntry.active)||legacyActive);
  const ownActive=!!(entry&&entry.active)||(code==="all_access"&&legacyActive);
  const creditsRaw=(entry&&pickCredits(entry))??
   (bundleStatus&&pickCredits(bundleStatus));

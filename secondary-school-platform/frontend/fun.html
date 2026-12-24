@@ -198,7 +198,8 @@ function cookie(n){const v=document.cookie.split("; ").find(x=>x.startsWith(n+"=
 async function api(path,body,method){
  const m=method||(body===undefined?"GET":"POST");
  const headers={"Accept":"application/json"};
- if(m!=="GET"){headers["Content-Type"]="application/json";headers["X-CSRF-Token"]=cookie("learnwise_csrf")}
+ headers["X-CSRF-Token"]=cookie("learnwise_csrf");
+ if(m!=="GET"){headers["Content-Type"]="application/json"}
  const r=await fetch(path,{method:m,credentials:"same-origin",headers,body:body===undefined?undefined:JSON.stringify(body)});
  const d=await r.json().catch(()=>({}));
  if(!r.ok){const e=new Error(d.message||d.error||"Request failed");e.status=r.status;e.code=d.error||d.code||"";throw e}

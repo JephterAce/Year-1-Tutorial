@@ -30,6 +30,11 @@
 @media(max-width:380px){.nav{min-width:62px;padding-inline:4px}.nav .labeltext{font-size:9px}.grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(forced-colors:active){.nav.active,.btn{border:1px solid ButtonText}.skip-link{border:2px solid LinkText}}
+/* Toolbar overlap fix 2026-12-24: header wraps, tools never cover heading */
+header.top{height:auto!important;min-height:62px;flex-wrap:wrap;gap:8px;padding-top:10px;padding-bottom:10px}
+header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:0}
+.tt-tools{position:static!important;flex-wrap:wrap}
+.wrap{clear:both}
 </style>
 </head>
 <body>
@@ -47,28 +52,28 @@
  <div class="navlabel">Operations</div>
  <button class="nav" data-page="students"><span class="ico">♙</span><span class="labeltext">Students & payments</span></button>
  <button class="nav" data-page="settings"><span class="ico">⚙</span><span class="labeltext">Settings</span></button>
- <div class="sidefoot">Think Tank Studio<br>Administrative preview · Not connected</div>
+ <div class="sidefoot">Think Tank Studio<br>Live admin workspace</div>
 </aside>
 <main class="main" id="main-content" tabindex="-1">
 <header class="top"><div class="crumb">Workspace / <b id="crumb">Overview</b></div><div style="display:flex;gap:10px;align-items:center"><a href="/admin/operations" style="font-size:12px;font-weight:750;color:#405bd1;text-decoration:none">Admin operations ↗</a><a href="/admin/reviews" style="font-size:12px;font-weight:750;color:#405bd1;text-decoration:none">Protected assessment reviews ↗</a><a href="/admin/assessments" style="font-size:12px;font-weight:750;color:#405bd1;text-decoration:none">Assessment authoring ↗</a><a href="/admin/data-rights" style="font-size:12px;font-weight:750;color:#405bd1;text-decoration:none">Data rights ↗</a><a href="/admin/moderation" style="font-size:12px;font-weight:750;color:#405bd1;text-decoration:none">Moderation ↗</a><span class="pill">PROTECTED ADMIN · API-BACKED WORKFLOWS</span></div></header>
 <div class="wrap">
 <section class="page active" id="overview">
  <div class="heading"><div><h1>Good work starts with a clear view.</h1><p>Plan curriculum, produce lessons and prepare content for review.</p></div><button class="btn" onclick="showPage('curriculum')">Review curriculum →</button></div>
- <div class="notice">Curriculum source capture, topic drafts, lesson drafts, reviews and private-audio operations use authenticated, audited APIs and are saved to the database. Announcement copy and planning cards are local previews only. Publication remains blocked until source rights, curriculum evidence and qualified teacher review are approved.</div>
+ <div class="notice">Live counts from the database. Lesson material is AI-drafted, unofficial, not NERDC-authorised; topics below are teacher-verified by Emmanuel and published for the pilot.</div>
  <div class="grid">
-  <div class="card"><small>Subjects in scope</small><strong>6</strong><small>Across SS1–SS3</small></div>
-  <div class="card"><small>Class-subject sections</small><strong>18</strong><small>Planned catalogue structure</small></div>
-  <div class="card"><small>Verified topics</small><strong>0</strong><small>Awaiting source capture and review</small></div>
-  <div class="card"><small>Production lessons</small><strong>0</strong><small>No approved scripts or audio yet</small></div>
+  <div class="card"><small>Subjects in scope</small><strong id="mSubjects">…</strong><small>Across JSS1–SS3</small></div>
+  <div class="card"><small>Class-subject sections</small><strong id="mSections">…</strong><small id="mClasses">All classes</small></div>
+  <div class="card"><small>Verified / published topics</small><strong id="mTopics">…</strong><small>Teacher-verified and live</small></div>
+  <div class="card"><small>Production lessons</small><strong id="mLessons">…</strong><small id="mAudio">Approved lesson notes</small></div>
  </div>
  <div class="layout">
-  <section class="card"><div class="cardhead"><h2>Content production workflow</h2><span class="status">Not started</span></div><div class="pipeline">
+  <section class="card"><div class="cardhead"><h2>Content production workflow</h2><span class="status ok">Live</span></div><div class="pipeline">
    <div class="step"><span class="stepnum">1</span><div><b>Curriculum verification</b><small>Capture class-specific NERDC topics, outcomes and evidence</small></div></div>
    <div class="step"><span class="stepnum">2</span><div><b>Script development</b><small>Prepare teacher narration and two-presenter podcast scripts</small></div></div>
    <div class="step"><span class="stepnum">3</span><div><b>Audio production and QA</b><small>Generate, review pronunciation and approve transcripts</small></div></div>
    <div class="step"><span class="stepnum">4</span><div><b>Pricing and publication</b><small>Set topic price, approve content and publish to students</small></div></div>
   </div></section>
-  <section class="card"><div class="cardhead"><h2>Approved subject scope</h2><span class="status ok">6 subjects</span></div><div class="subjectchips"><span class="chip">English Language</span><span class="chip">General Mathematics</span><span class="chip">Further Mathematics</span><span class="chip">Biology</span><span class="chip">Chemistry</span><span class="chip">Physics</span></div><p class="muted" style="font-size:11px">SS1 · SS2 · SS3. Term placement remains pending until supported by official allocation or a verified school scheme of work.</p></section>
+  <section class="card"><div class="cardhead"><h2>Approved subject scope</h2><span class="status ok" id="mScope">All subjects</span></div><p class="muted" style="font-size:11px">JSS1 · JSS2 · JSS3 · SS1 · SS2 · SS3 — Science, Arts, Commercial and Vocational subjects. See Curriculum for the live register.</p></section>
  </div>
 </section>
 <section class="page" id="curriculum">
@@ -190,9 +195,10 @@
  </div>
 </section>
 <section class="page" id="students">
- <div class="heading"><div><h1>Students and payments</h1><p>Student records, purchases and payment reconciliation.</p></div><span class="status">Locked preview</span></div>
- <div class="notice">This section is intentionally unavailable until secure authentication, database permissions, Paystack verification and privacy controls are implemented. No real student or payment records are available.</div>
- <div class="card"><div class="empty">Student management and payment operations will be enabled only after backend security and payment verification are complete.</div></div>
+ <div class="heading"><div><h1>Students and payments</h1><p>Live student records and Paystack payment reconciliation.</p></div><span class="status ok">Live data</span></div>
+ <div class="grid" style="margin-bottom:15px"><div class="card"><small>Students</small><strong id="mStudents">…</strong><small>Registered (QA excluded)</small></div><div class="card"><small>Payments</small><strong id="mPayments">…</strong><small>Transactions recorded</small></div></div>
+ <div class="card" style="margin-bottom:15px"><div class="cardhead"><h2>Recent students</h2><button class="btn secondary" onclick="loadStudentsPayments()">Refresh</button></div><div id="studentList" class="empty">Loading students…</div></div>
+ <div class="card"><div class="cardhead"><h2>Recent payments</h2><a class="btn secondary" href="/admin/finance" style="text-decoration:none">Finance dashboard</a></div><div id="paymentList" class="empty">Loading payments…</div></div>
 </section>
 <section class="page" id="settings">
  <div class="heading"><div><h1>Platform settings</h1><p>Configuration and release controls.</p></div><span class="status">Not connected</span></div>
@@ -447,5 +453,10 @@ function previewBrief(){const title=document.getElementById("lessonTitle").value
 function clearBrief(){["lessonTitle","lessonObjectives"].forEach(id=>document.getElementById(id).value="");document.getElementById("briefPreview").style.display="none"}
 function clearAnnouncement(){["announcementTitle","announcementBody"].forEach(id=>document.getElementById(id).value="")}
 async function copyAnnouncement(){const title=document.getElementById("announcementTitle").value.trim();const body=document.getElementById("announcementBody").value.trim();if(!title||!body){toast("Add a headline and message first.");return}const text="["+document.getElementById("announcementType").value+"] "+title+"\n\n"+body;try{await navigator.clipboard.writeText(text);toast("Announcement copied for manual review and posting.")}catch(e){toast("Clipboard access is unavailable in this browser. Select and copy the announcement manually.")}}
+async function loadOverviewMetrics(){try{const d=await adminApi('/api/v1/admin/overview');const c=d.counts||{};const set=(id,v)=>{const e=document.getElementById(id);if(e)e.textContent=(v==null?'—':Number(v).toLocaleString())};set('mSubjects',c.subjects);set('mSections',c.sections);set('mTopics',c.published_topics);set('mLessons',c.lessons);set('mStudents',c.students);set('mPayments',c.payments);const cl=document.getElementById('mClasses');if(cl&&c.classes)cl.textContent='Across '+c.classes+' classes (JSS1–SS3)';const au=document.getElementById('mAudio');if(au&&c.audio_ready!=null)au.textContent=Number(c.audio_ready).toLocaleString()+' audio lessons ready';const sc=document.getElementById('mScope');if(sc&&c.subjects)sc.textContent=c.subjects+' subjects';}catch(e){}}
+async function loadStudentsPayments(){const sl=document.getElementById('studentList'),pl=document.getElementById('paymentList');try{const d=await adminApi('/api/v1/admin/students?limit=50');sl.replaceChildren();(d.items||[]).forEach(i=>{const r=document.createElement('div');r.className='row';const t=document.createElement('div');addAdminText(t,'b',i.display_name+' · '+i.class_level);addAdminText(t,'small',i.email+' · '+i.account_status+' · '+String(i.created_at).slice(0,10));r.append(t);sl.append(r)});if(!(d.items||[]).length)sl.textContent='No students registered yet.';}catch(e){sl.textContent=e.message}
+try{const d=await adminApi('/api/v1/admin/payments?limit=50');pl.replaceChildren();(d.items||[]).forEach(i=>{const r=document.createElement('div');r.className='row';const t=document.createElement('div');addAdminText(t,'b','₦'+(Number(i.amount_kobo)/100).toLocaleString()+' · '+i.status);addAdminText(t,'small',i.reference+' · '+String(i.created_at).slice(0,10)+(i.verified_at?' · verified':''));r.append(t);pl.append(r)});if(!(d.items||[]).length)pl.textContent='No payments recorded yet.';}catch(e){pl.textContent=e.message}}
+loadOverviewMetrics();
+const _show=showPage;showPage=function(id){_show(id);if(id==='students'){loadOverviewMetrics();loadStudentsPayments()}if(id==='overview')loadOverviewMetrics()};
 </script>
 </body></html>

@@ -38,6 +38,11 @@ def overview():
               (SELECT count(*) FROM students WHERE is_synthetic_qa=false) AS students,
               (SELECT count(*) FROM payment_transactions p JOIN students s ON s.id=p.student_id WHERE s.is_synthetic_qa=false) AS payments,
               (SELECT count(*) FROM topics WHERE status='published' AND curriculum_status='published') AS published_topics,
+              (SELECT count(DISTINCT subject_id) FROM topics WHERE status='published') AS subjects,
+              (SELECT count(*) FROM (SELECT DISTINCT subject_id,class_level FROM topics WHERE status='published') x) AS sections,
+              (SELECT count(DISTINCT class_level) FROM topics WHERE status='published') AS classes,
+              (SELECT count(*) FROM topic_lesson_content WHERE review_status='approved') AS lessons,
+              (SELECT count(*) FROM topic_audio_slots WHERE status='ready') AS audio_ready,
               (SELECT count(*) FROM assessment_issue_reports WHERE status IN ('submitted','under_review')) AS open_reports""").fetchone()
             _audit(conn, session, "admin.overview.viewed", "platform_metrics", 1)
         return jsonify({"counts": {k:int(v) for k,v in counts.items()}}), 200

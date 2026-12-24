@@ -1342,10 +1342,14 @@ TEMPLATES.update({
     },
     "parent_report_invite": {
         "sequence": "feature_spotlight", "category": "weekly_value",
-        "subject": "Let a parent see your progress, {first_name} - only if you choose",
+        "subject": "Let your people see how far you have come, {first_name}",
         "body": (
-            "Your progress deserves a witness, friend - but only "
-            "one you invite.\n\n"
+            "You are putting in the work - let your people see "
+            "it, friend. Small small, your effort is showing.\n\n"
+            "A parent who sees your progress can encourage you, "
+            "support your study time, and celebrate every win "
+            "with you. That kind of backing makes hard topics "
+            "easier to face.\n\n"
             "If you choose, you can invite a parent or guardian to "
             "receive a simple progress report by email:\n"
             "1. You send the invitation; nobody is added without you.\n"
@@ -1412,9 +1416,10 @@ TEMPLATES.update({
     },
 })
 
-FEATURE_SEQUENCE = ["ambassador_invite", "parent_report_invite",
-                    "offline_low_data", "streak_prizes",
-                    "subject_bundle"]
+FEATURE_SEQUENCE = ["parent_report_invite", "ambassador_invite",
+                    "parent_report_invite", "offline_low_data",
+                    "parent_report_invite", "streak_prizes",
+                    "parent_report_invite", "subject_bundle"]
 
 
 def feature_template_for(on_date):
@@ -1925,3 +1930,35 @@ def subject_bundle_copy(first_name, bundle_id, topic_count,
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
     }
+
+
+# Parent-section reminders: frequent, never a nuisance.
+# Email: parent spotlight every other week inside the existing
+# max-3/week, 48h-gap, quiet-hours scheduler (no extra emails).
+# Notifications: rotate below, at most twice a week, stop once a
+# parent is invited/consented or the student dismisses twice.
+PARENT_REMINDER_NOTIFICATIONS = [
+    {"title": "Let your people see your progress",
+     "body": "You are trying, friend. Invite a parent to receive "
+             "your progress report - you choose, you control it, "
+             "and their encouragement can carry you further."},
+    {"title": "Your effort deserves a witness",
+     "body": "Small small, you are improving. Share that win: "
+             "invite a parent for simple progress reports. "
+             "Optional, revocable any time."},
+    {"title": "Support makes study lighter",
+     "body": "When a parent sees your streak and scores, "
+             "support comes easier. Invite them to your "
+             "progress reports - only with your permission."},
+    {"title": "Show them how far you have come",
+     "body": "Do not hide your progress, friend. A parent "
+             "report turns your hard work into encouragement "
+             "at home. You invite; they must accept first."},
+]
+PARENT_REMINDER_POLICY = {
+    "email": "every_other_week_within_weekly_cap",
+    "notification_max_per_week": 2,
+    "stop_when": ["parent_invited", "parent_consented",
+                  "dismissed_twice"],
+    "sending_enabled": False,
+}

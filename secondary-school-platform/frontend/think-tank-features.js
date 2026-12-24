@@ -465,4 +465,105 @@
       }).catch(function () { msg.textContent = "Could not send. Check your network and try again."; });
     });
   }
+
+  /* --- Floating help bot: every interface --- */
+  if (!isAdmin) {
+    var BOT_KEY = "tt-help-bot-avatar";
+    function botChoice() {
+      try { return JSON.parse(localStorage.getItem(BOT_KEY) || "null"); } catch (e) { return null; }
+    }
+    function setBotChoice(gender, index) {
+      var c = { gender: gender, index: index };
+      try { localStorage.setItem(BOT_KEY, JSON.stringify(c)); } catch (e) {}
+      return c;
+    }
+    function randomBot(gender) {
+      return setBotChoice(gender, 1 + Math.floor(Math.random() * 10));
+    }
+    var choice = botChoice();
+    if (!choice || (choice.gender !== "male" && choice.gender !== "female")) {
+      choice = randomBot(Math.random() < 0.5 ? "male" : "female");
+    }
+    function botSrc(c) { return "/assets/help-bot/" + c.gender + "-" + c.index + ".jpg"; }
+    var botWrap = document.createElement("div");
+    botWrap.className = "tt-bot-wrap";
+    botWrap.innerHTML =
+      '<div class="tt-bot-bubble" id="ttBotBubble">Ask me anything, champion. I fit find topics, explain prices and guide you round Think Tank.</div>' +
+      '<button type="button" class="tt-bot-btn" id="ttBotBtn" aria-label="Ask Think Tank help bot" title="Ask me anything">' +
+      '<img id="ttBotImg" alt="Your Think Tank help bot" src="' + botSrc(choice) + '"></button>';
+    document.body.appendChild(botWrap);
+    setTimeout(function () {
+      var b = document.getElementById("ttBotBubble");
+      if (b) b.classList.add("tt-bot-dim");
+    }, 9000);
+    function botMsg(text, mine) {
+      var log = document.getElementById("ttBotLog");
+      var d = document.createElement("div");
+      d.className = "tt-bot-msg" + (mine ? " tt-bot-mine" : "");
+      d.textContent = text;
+      log.appendChild(d); log.scrollTop = log.scrollHeight;
+      return d;
+    }
+    function openBot() {
+      if (!showPanel("helpbot",
+        '<div class="tt-row"><h2>Ask me anything</h2>' +
+        '<img class="tt-bot-head" src="' + botSrc(choice) + '" alt=""></div>' +
+        "<p>Welcome, champion. Ask about any topic, price, exam or corner of Think Tank. No wahala, I dey for you.</p>" +
+        '<div class="tt-bot-log" id="ttBotLog" aria-live="polite"></div>' +
+        '<form class="tt-form" id="ttBotForm"><input id="ttBotQ" maxlength="500" required ' +
+        'placeholder="Type your question, e.g. quadratic equations">' +
+        '<button type="submit" class="tt-btn tt-primary">Ask</button></form>' +
+        '<p class="tt-msg">Your bot face: ' +
+        '<button type="button" class="tt-btn" id="ttBotMale">Male set</button> ' +
+        '<button type="button" class="tt-btn" id="ttBotFemale">Female set</button> ' +
+        '<button type="button" class="tt-btn" id="ttBotShuffle">Change face</button></p>')) return;
+      botMsg("How far, champion? Which topic still dey confuse you, or wetin you wan find?", false);
+      function refreshFace() {
+        document.getElementById("ttBotImg").src = botSrc(choice);
+        var head = panel.querySelector(".tt-bot-head");
+        if (head) head.src = botSrc(choice);
+      }
+      document.getElementById("ttBotMale").addEventListener("click", function () { choice = randomBot("male"); refreshFace(); });
+      document.getElementById("ttBotFemale").addEventListener("click", function () { choice = randomBot("female"); refreshFace(); });
+      document.getElementById("ttBotShuffle").addEventListener("click", function () { choice = randomBot(choice.gender); refreshFace(); });
+      document.getElementById("ttBotForm").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        var q = document.getElementById("ttBotQ").value.trim();
+        if (!q) return;
+        botMsg(q, true);
+        document.getElementById("ttBotQ").value = "";
+        api("/api/v1/help-bot/ask", { method: "POST", body: JSON.stringify({ question: q }) })
+          .then(function (res) {
+            if (!res.ok) { botMsg("Network wahala small. Try again, champion.", false); return; }
+            botMsg(res.data.reply, false);
+            (res.data.topics || []).forEach(function (t) {
+              var a = document.createElement("a");
+              a.className = "tt-item"; a.href = t.url || "/modules";
+              a.innerHTML = "<b>" + esc(t.title) + "</b><span>" +
+                esc([t.subject, t.class_level].filter(Boolean).join(" · ")) + "</span>";
+              document.getElementById("ttBotLog").appendChild(a);
+            });
+            if (res.data.escalate) {
+              var btn = document.createElement("button");
+              btn.type = "button"; btn.className = "tt-btn tt-primary";
+              btn.textContent = "Send as suggestion";
+              btn.addEventListener("click", function () {
+                api("/api/v1/student/suggestions", { method: "POST", body: JSON.stringify({
+                  category: "topic", section: ttSection(), subject: "",
+                  title: q.slice(0, 140), details: "Help bot question: " + q,
+                  context_url: location.pathname + location.search }) })
+                  .then(function (r) {
+                    botMsg(r.status === 401 ? "Sign in first so we know your class, then send am again."
+                      : r.ok ? "Sent. Thank you, champion. Your idea don enter the ranked list."
+                      : "Could not send yet. Tap Suggest at the top and try there.", false);
+                  });
+              });
+              document.getElementById("ttBotLog").appendChild(btn);
+            }
+          }).catch(function () { botMsg("Network wahala small. Try again, champion.", false); });
+      });
+    }
+    document.getElementById("ttBotBtn").addEventListener("click", openBot);
+  }
+
 })();

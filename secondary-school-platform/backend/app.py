@@ -2209,6 +2209,30 @@ def admin_notification_broadcasts():
 
 
 # --- Student suggestions: every section -> ranked owner digest ---
+@app.get("/assets/help-bot/<name>.jpg")
+def help_bot_avatar(name):
+    import base64
+    from flask import Response
+    from help_bot_avatars import AVATARS
+    data = AVATARS.get(name)
+    if not data:
+        return jsonify({"error": "not_found"}), 404
+    response = Response(base64.b64decode(data), mimetype="image/jpeg")
+    response.headers["Cache-Control"] = "public, max-age=604800"
+    return response
+
+
+@app.post("/api/v1/help-bot/ask")
+def help_bot_ask():
+    data = request.get_json(silent=True) or {}
+    try:
+        from help_bot import answer
+        return jsonify(answer(data.get("question"))), 200
+    except Exception:
+        app.logger.exception("Help bot failed")
+        return jsonify({"error": "help_bot_unavailable"}), 503
+
+
 @app.post("/api/v1/student/suggestions")
 def student_create_suggestion():
     student=_current_student(require_csrf=True)

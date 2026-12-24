@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Think Tank Teacher Verification</title><style>body{font-family:system-ui;margin:0;background:#f6f7fb;color:#14213d}main{max-width:980px;margin:auto;padding:20px}.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 12px #0001}button{background:#14213d;color:#fff;border:0;padding:9px 13px;border-radius:10px;margin:3px;cursor:pointer}button.reject{background:#9b2c2c}button.publish{background:#176c49}button:disabled{opacity:.45}.pill{display:inline-block;background:#eef;padding:4px 9px;border-radius:99px;margin:3px}.bar{height:14px;background:#e5e8f0;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#176c49}.topic{border-top:1px solid #eee;padding:12px 0}select{padding:9px;border-radius:9px}</style></head>
+<body><main><h1>Teacher verification</h1>
+<p>AI-drafted, unofficial, not NERDC-authorised. Approve verifies content only — nothing publishes until you press Publish and a reviewed source is attached.</p>
+<p><select id="cls"><option value="">All classes</option><option>JSS1</option><option>JSS2</option><option>JSS3</option><option>SS1</option><option>SS2</option><option>SS3</option></select>
+<select id="subj"><option value="">All subjects</option></select> <button onclick="load()">Refresh</button></p>
+<section class="card"><h2 id="prog">Loading...</h2><div class="bar"><i id="bar" style="width:0%"></i></div><p id="msg"></p></section>
+<div id="groups"></div></main>
+<script>
+const e=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cookie=n=>document.cookie.split("; ").find(x=>x.startsWith(n+"="))?.split("=")[1]||"";
+async function api(path,body){const h={"Accept":"application/json"};if(body!==undefined){h["Content-Type"]="application/json";h["X-CSRF-Token"]=cookie("learnwise_admin_csrf")}
+ const r=await fetch(path,{method:body===undefined?"GET":"POST",credentials:"same-origin",headers:h,body:body===undefined?undefined:JSON.stringify(body)});
+ const d=await r.json().catch(()=>({}));if(!r.ok)throw Error(d.message||d.error||"Request failed");return d}
+async function act(id,decision){let note="";if(decision==="rejected"){note=prompt("What must be fixed?");if(!note)return}
+ try{await api(`/api/v1/admin/verification/topics/${id}/${decision==="approved"?"approve":"reject"}`,{note});msg.textContent="Saved.";load()}catch(x){msg.textContent=x.message}}
+async function pub(id){try{await api(`/api/v1/admin/verification/topics/${id}/publish`,{});msg.textContent="Published.";load()}catch(x){msg.textContent=x.message}}
+async function batch(slug,cls,n){if(!confirm(`Approve all ${n} topics in this group? This does not publish them.`))return;
+ try{const d=await api("/api/v1/admin/verification/batch-approve",{subject_slug:slug,class_level:cls});msg.textContent=`Approved ${d.approved}. Published 0.`;load()}catch(x){msg.textContent=x.message}}
+async function load(){const q=new URLSearchParams();if(cls.value)q.set("class_level",cls.value);if(subj.value)q.set("subject",subj.value);
+ try{const d=await api("/api/v1/admin/verification/queue?"+q);const p=d.progress;
+  prog.textContent=`${p.approved+p.rejected}/${p.total} reviewed (${p.reviewed_percent}%) · ${p.approved} approved · ${p.rejected} rejected · ${p.pending} pending · ${p.published} published`;
+  bar.style.width=p.reviewed_percent+"%";
+  if(subj.options.length===1){[...new Set(d.groups.map(g=>g.subject_slug+"|"+g.subject))].forEach(v=>{const[a,b]=v.split("|");subj.add(new Option(b,a))})}
+  groups.innerHTML=d.groups.map(g=>`<section class="card"><h2>${e(g.subject)} &gt; ${e(g.class_level)}</h2>
+   <p><span class="pill">${g.progress.reviewed_percent}% reviewed</span><span class="pill">${g.progress.approved} approved</span><span class="pill">${g.progress.pending} pending</span>
+   <button onclick="batch('${e(g.subject_slug)}','${e(g.class_level)}',${g.topics.length})">Batch approve group</button></p>
+   ${g.topics.map(t=>`<div class="topic"><b>${e(t.title)}</b> <span class="pill">${e(t.review_status)}</span><br>${e(t.summary)}<br>
+    <a href="${e(t.lesson_url)}" target="_blank">Open lesson summary</a>
+    <button onclick="act('${t.id}','approved')">Approve</button>
+    <button class="reject" onclick="act('${t.id}','rejected')">Reject</button>
+    <button class="publish" ${t.review_status==="approved"?"":"disabled"} onclick="pub('${t.id}')">Publish</button>
+    ${t.review_note?`<br>Note: ${e(t.review_note)}`:""}</div>`).join("")}</section>`).join("")||"<p>No topics.</p>";
+ }catch(x){prog.textContent="Unavailable: "+x.message}}
+cls.onchange=load;subj.onchange=load;load();
+</script></body></html>

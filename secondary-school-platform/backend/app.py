@@ -2257,6 +2257,68 @@ def admin_suggestions_page():
     response=send_from_directory(_ADMIN_DIR,"suggestions.html")
     response.headers["Cache-Control"]="no-store"; return response
 
+# --- Teacher verification queue (draft topics; approve != publish) ---
+def _verification_admin(require_csrf=False):
+    session=_current_admin(require_csrf=require_csrf)
+    if not session: return None,(jsonify({"error":"unauthenticated_or_csrf_failed"}),401)
+    from admin_policy import require
+    try: require(session.get("principal"),"curriculum.publish")
+    except PermissionError: return None,(jsonify({"error":"forbidden"}),403)
+    return session,None
+
+@app.get("/api/v1/admin/verification/queue")
+def admin_verification_queue():
+    session,error=_verification_admin()
+    if error: return error
+    try:
+        from teacher_verification import queue,VerificationError
+        return jsonify(queue(request.args.get("class_level") or None,
+                             request.args.get("subject") or None)),200
+    except VerificationError as e: return jsonify({"error":e.code,"message":e.message}),e.status
+    except Exception:
+        app.logger.exception("Verification queue failed")
+        return jsonify({"error":"verification_unavailable"}),503
+
+@app.post("/api/v1/admin/verification/topics/<topic_id>/<action>")
+def admin_verification_action(topic_id,action):
+    import uuid
+    session,error=_verification_admin(require_csrf=True)
+    if error: return error
+    if action not in {"approve","reject","publish"}:
+        return jsonify({"error":"invalid_action"}),400
+    try: topic_id=str(uuid.UUID(topic_id))
+    except Exception: return jsonify({"error":"topic_not_found"}),404
+    data=request.get_json(silent=True) or {}
+    try:
+        from teacher_verification import decide,publish,VerificationError
+        if action=="publish": return jsonify(publish(session["admin_id"],topic_id)),200
+        return jsonify(decide(session["admin_id"],topic_id,
+            "approved" if action=="approve" else "rejected",data.get("note"))),200
+    except VerificationError as e: return jsonify({"error":e.code,"message":e.message}),e.status
+    except Exception:
+        app.logger.exception("Verification action failed")
+        return jsonify({"error":"verification_unavailable"}),503
+
+@app.post("/api/v1/admin/verification/batch-approve")
+def admin_verification_batch():
+    session,error=_verification_admin(require_csrf=True)
+    if error: return error
+    data=request.get_json(silent=True) or {}
+    try:
+        from teacher_verification import batch_approve,VerificationError
+        return jsonify(batch_approve(session["admin_id"],data.get("subject_slug"),
+            data.get("class_level"),data.get("note") or "Batch approved after teacher review.")),200
+    except VerificationError as e: return jsonify({"error":e.code,"message":e.message}),e.status
+    except Exception:
+        app.logger.exception("Verification batch failed")
+        return jsonify({"error":"verification_unavailable"}),503
+
+@app.get("/admin/verification")
+def admin_verification_page():
+    if not _current_admin(): return redirect("/admin/login")
+    response=send_from_directory(_ADMIN_DIR,"verification.html")
+    response.headers["Cache-Control"]="no-store"; return response
+
 @app.get("/api/v1/student/podcasts")
 def student_podcast_library():
     """Return approved podcast episodes only for the signed-in student's active entitlements."""

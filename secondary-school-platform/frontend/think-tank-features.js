@@ -75,6 +75,7 @@
     '<button type="button" class="tt-tool" id="ttSearchBtn" title="Search topics and subjects — find where you are struggling" aria-label="Search topics and subjects">Search</button>' +
     (isAdmin ? "" :
       '<button type="button" class="tt-tool" id="ttSavedBtn" title="Your saved lessons, continue learning and your coach" aria-label="Your saved lessons, continue learning and your coach">Saved</button>') +
+    (isAdmin ? '' : '<button type="button" class="tt-tool" id="ttSuggestBtn" title="Suggest a course, topic or practical">Suggest</button>') +
     '<button type="button" class="tt-tool" id="ttBellBtn" title="' +
       (isAdmin ? "Broadcast to all students" : "Your notifications — news that concerns you") + '" aria-label="' +
       (isAdmin ? "Broadcast to all students" : "Your notifications") + '">' +
@@ -361,6 +362,54 @@
         });
     });
   });
+
+
+  /* --- Suggestions: every section, friendly frequent prompt --- */
+  function ttSection(){var p=location.pathname;
+    if(/modules/.test(p))return"modules"; if(/lesson/.test(p))return"lesson";
+    if(/test-centre/.test(p))return"test_centre"; if(/fun/.test(p))return"fun_zone";
+    if(/search/.test(p))return"search"; if(/account/.test(p))return"account";
+    if(/schools/.test(p))return"schools"; if(p==="/"||/index/.test(p))return"home"; return"other";}
+  function openSuggest(){
+    if(!showPanel("suggest",
+      "<h2>Your idea fit change everything</h2>"+
+      "<p>Welcome, we dey listen. Which course, topic, practical or exam help you need next? Tell us plainly, no wahala, and the strongest student ideas shape what we build.</p>"+
+      '<form class="tt-form" id="ttSuggestForm">'+
+      '<select id="ttSugCat" aria-label="Suggestion type"><option value="topic">Topic</option><option value="course">Course / subject</option><option value="practical">Practical</option><option value="exam">Exam help</option><option value="feature">Feature</option><option value="other">Other</option></select>'+
+      '<input id="ttSugSubject" maxlength="80" placeholder="Subject, e.g. Physics">'+
+      '<input id="ttSugTitle" maxlength="140" required placeholder="Your suggestion in one clear line">'+
+      '<textarea id="ttSugDetails" maxlength="1000" rows="4" placeholder="Why will this help you? Tell us where shoe dey pain you small."></textarea>'+
+      '<button type="submit" class="tt-btn tt-primary">Send my suggestion</button>'+
+      '<p class="tt-msg" id="ttSugMsg" aria-live="polite"></p></form>'))return;
+    document.getElementById("ttSuggestForm").addEventListener("submit",function(ev){
+      ev.preventDefault();var msg=document.getElementById("ttSugMsg");msg.textContent="Sending...";
+      api("/api/v1/student/suggestions",{method:"POST",body:JSON.stringify({
+        category:document.getElementById("ttSugCat").value,section:ttSection(),
+        subject:document.getElementById("ttSugSubject").value.trim(),
+        title:document.getElementById("ttSugTitle").value.trim(),
+        details:document.getElementById("ttSugDetails").value.trim(),
+        context_url:location.pathname+location.search})}).then(function(res){
+        if(res.status===401){msg.innerHTML='<a href="/account.html">Sign in</a> first, so we know your class and can act on your idea.';return;}
+        msg.textContent=res.ok?res.data.message:"Could not send yet. Check the line and try again.";
+        if(res.ok){document.getElementById("ttSuggestForm").reset();try{localStorage.setItem("tt-suggest-prompt",String(Date.now()));}catch(e){}}
+      }).catch(function(){msg.textContent="Network wahala small. Try again.";});
+    });
+  }
+  var suggestBtn=document.getElementById("ttSuggestBtn");
+  if(suggestBtn)suggestBtn.addEventListener("click",openSuggest);
+  if(!isAdmin&&cookie("learnwise_csrf")){
+    var last=0;try{last=+localStorage.getItem("tt-suggest-prompt")||0;}catch(e){}
+    if(Date.now()-last>3*24*60*60*1000){
+      var prompt=document.createElement("div");prompt.className="tt-suggest-prompt";
+      prompt.innerHTML="<b>Quick one, champion:</b> which topic still dey confuse you? Suggest am, make we build wetin you truly need. "+
+        '<button type="button" class="tt-btn" id="ttPromptYes">Suggest now</button> '+
+        '<button type="button" class="tt-btn" id="ttPromptNo">Later</button>';
+      prompt.style.cssText="margin:10px;padding:12px;border:1px solid var(--tt-border,#ddd);border-radius:14px";
+      document.body.insertBefore(prompt,bank.nextSibling);
+      document.getElementById("ttPromptYes").addEventListener("click",function(){prompt.remove();openSuggest();});
+      document.getElementById("ttPromptNo").addEventListener("click",function(){prompt.remove();try{localStorage.setItem("tt-suggest-prompt",String(Date.now()));}catch(e){}});
+    }
+  }
 
   /* --- Admin broadcast ---------------------------------------------------- */
   function openBroadcast() {

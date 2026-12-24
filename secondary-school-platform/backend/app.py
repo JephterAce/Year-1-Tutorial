@@ -2207,6 +2207,56 @@ def admin_notification_broadcasts():
         return jsonify({"error": "broadcast_unavailable"}), 503
 
 
+
+# --- Student suggestions: every section -> ranked owner digest ---
+@app.post("/api/v1/student/suggestions")
+def student_create_suggestion():
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    data=request.get_json(silent=True) or {}
+    try:
+        from suggestions import create_suggestion,SuggestionError
+        return jsonify(create_suggestion(student["student_id"],student.get("class_level"),data)),201
+    except SuggestionError as e: return jsonify({"error":e.code}),e.status
+    except Exception:
+        app.logger.exception("Suggestion create failed"); return jsonify({"error":"suggestions_unavailable"}),503
+
+@app.get("/api/v1/admin/suggestions/summary")
+def admin_suggestions_summary():
+    session,error=_broadcast_admin()
+    if error: return error
+    try:
+        from suggestions import admin_summary
+        return jsonify(admin_summary(request.args.get("days",30))),200
+    except Exception:
+        app.logger.exception("Suggestion summary failed"); return jsonify({"error":"suggestions_unavailable"}),503
+
+@app.get("/api/v1/admin/suggestions/export.csv")
+def admin_suggestions_export():
+    session,error=_broadcast_admin()
+    if error: return error
+    from suggestions import export_csv
+    return app.response_class(export_csv(),mimetype="text/csv",headers={"Content-Disposition":"attachment; filename=think-tank-suggestions.csv"})
+
+@app.patch("/api/v1/admin/suggestions/<suggestion_id>")
+def admin_suggestion_status(suggestion_id):
+    import uuid
+    session,error=_broadcast_admin(require_csrf=True)
+    if error: return error
+    try: suggestion_id=str(uuid.UUID(suggestion_id))
+    except Exception: return jsonify({"error":"suggestion_not_found"}),404
+    data=request.get_json(silent=True) or {}
+    try:
+        from suggestions import set_status,SuggestionError
+        return jsonify(set_status(suggestion_id,data.get("status"))),200
+    except SuggestionError as e: return jsonify({"error":e.code}),e.status
+
+@app.get("/admin/suggestions")
+def admin_suggestions_page():
+    if not _current_admin(): return redirect("/admin/login")
+    response=send_from_directory(_ADMIN_DIR,"suggestions.html")
+    response.headers["Cache-Control"]="no-store"; return response
+
 @app.get("/api/v1/student/podcasts")
 def student_podcast_library():
     """Return approved podcast episodes only for the signed-in student's active entitlements."""

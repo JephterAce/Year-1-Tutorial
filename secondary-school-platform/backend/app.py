@@ -57,15 +57,15 @@ def catalogue():
     search = request.args.get("q", "").strip()[:100] or None
 
     if class_level and class_level not in ("JSS1","JSS2","JSS3","SS1", "SS2", "SS3"):
-        return jsonify({"error": "invalid_class", "message": "Choose your class, your padi: JSS1-JSS3 or SS1-SS3, so we show you the right topics."}), 400
+        return jsonify({"error": "invalid_class", "message": "Choose your class: JSS1-JSS3 or SS1-SS3, so we show you the right topics."}), 400
     term_number = None
     if term_raw:
         try:
             term_number = int(term_raw)
         except ValueError:
-            return jsonify({"error": "invalid_term", "message": "Choose Term 1, 2 or 3 - no wahala, just pick the one you are in now."}), 400
+            return jsonify({"error": "invalid_term", "message": "Choose Term 1, 2 or 3 - just pick the one you are in now."}), 400
         if term_number not in (1, 2, 3):
-            return jsonify({"error": "invalid_term", "message": "Choose Term 1, 2 or 3 - no wahala, just pick the one you are in now."}), 400
+            return jsonify({"error": "invalid_term", "message": "Choose Term 1, 2 or 3 - just pick the one you are in now."}), 400
 
     if not os.environ.get("DATABASE_URL"):
         items = DEMO_CATALOGUE
@@ -86,7 +86,7 @@ def catalogue():
         return jsonify({"items": [serialise_topic(row) for row in rows], "is_demo": False})
     except Exception:
         app.logger.exception("Catalogue query failed")
-        return jsonify({"error": "catalogue_unavailable", "message": "Our topic list is resting small - please try again in a moment, your padi."}), 503
+        return jsonify({"error": "catalogue_unavailable", "message": "Our topic list is temporarily unavailable - please try again in a moment."}), 503
 
 
 @app.post("/api/v1/webhooks/paystack")
@@ -217,7 +217,7 @@ def register():
                 result["student"].get("class_level"),
                 code=result.get("guardian_code"),
             )
-        return jsonify({"message": "Welcome to Think Tank, your padi! If the details are eligible, a verification email will be sent - check your inbox (and spam folder) to confirm your account."}), 202
+        return jsonify({"message": "Welcome to Think Tank! If the details are eligible, a verification email will be sent - check your inbox (and spam folder) to confirm your account."}), 202
     except (ValueError, IdentityError) as exc:
         return jsonify({"error": "registration_unavailable", "message": str(exc)}), 400
     except Exception:
@@ -343,7 +343,7 @@ def guardian_consent_resend():
     except Exception:
         app.logger.exception("Guardian invite resend failed")
     # Generic response whether or not a pending account exists.
-    return jsonify({"message": "If a pending guardian approval exists, a new invite will be sent to your parent or guardian. No wahala - ask them to check their email."}), 202
+    return jsonify({"message": "If a pending guardian approval exists, a new invite will be sent to your parent or guardian. Please ask them to check their email."}), 202
 
 
 @app.post("/api/v1/auth/guardian-consent/withdraw")
@@ -485,10 +485,10 @@ def password_reset_request():
                 ).fetchone()
             if row:
                 send_identity_link(row["email"], token, "reset")
-        return jsonify({"message": "No wahala - if an eligible account exists, reset instructions will be sent to your email so you can get back to learning."}), 202
+        return jsonify({"message": "Do not worry - if an eligible account exists, reset instructions will be sent to your email so you can get back to learning."}), 202
     except Exception:
         app.logger.exception("Password reset request could not be processed")
-        return jsonify({"message": "No wahala - if an eligible account exists, reset instructions will be sent to your email so you can get back to learning."}), 202
+        return jsonify({"message": "Do not worry - if an eligible account exists, reset instructions will be sent to your email so you can get back to learning."}), 202
 
 
 @app.post("/api/v1/auth/password-reset/complete")
@@ -543,7 +543,7 @@ def start_assessment_attempt(attempt_id):
         try:
             if not has_service(student_id, service):
                 return jsonify({"error": "bundle_required",
-                                "message": "This is TEST DRILLER, your padi - where you practise under real exam pressure before the real day, so fear will not catch you. This exam needs its own weekly pass: \u20a65,000/week for this exam. What you get: 1. Timed exam-style practice - feel the clock now, not for the first time in the hall. 2. Original practice questions in exam style - not past questions of any examination body. 3. Scores and review after every test - see exactly what to fix, small small. Module after-tests stay free.",
+                                "message": "This is TEST DRILLER - where you practise under real exam pressure before the real day, so you walk in calm and ready. This exam needs its own weekly pass: \u20a65,000/week for this exam. What you get: 1. Timed exam-style practice - feel the clock now, not for the first time in the hall. 2. Original practice questions in exam style - not past questions of any examination body. 3. Scores and review after every test - see exactly what to fix, one step at a time. Module after-tests stay free.",
                                 "price_kobo": _exam.get("price_kobo", 200000), "service_code": service}), 402
         except Exception:
             app.logger.exception("Bundle check failed")
@@ -1726,7 +1726,7 @@ def request_topic_audio(topic_id, audio_style):
             if not entitled and not preview:
                 return jsonify({
                     "error": "audio_not_entitled",
-                    "message": f"This topic is still locked, your padi - unlock "
+                    "message": f"This topic is still locked - unlock "
                                f"{AUDIO_PRODUCTS[style]['title'].lower()} for it first. "
                                "Normal audio is \u20a61,000 (one clear voice + Short "
                                "video); Podcast audio is \u20a62,000 (two hosts + "
@@ -1777,7 +1777,7 @@ def request_topic_audio(topic_id, audio_style):
             return jsonify({
                 "status": "queued" if queued else "pending",
                 "audio_status": "pending", "audio_style": style,
-                "message": "Your audio is being prepared, your padi - no wahala. "
+                "message": "Your audio is being prepared. "
                            "It is in the generation queue and will appear here "
                            "as soon as it is ready; you will not pay again."}), 202
     except Exception:
@@ -1948,7 +1948,7 @@ def podcast_transcript(topic_id):
                 (student["student_id"], topic_id)).fetchone()
             if not entitled:
                 return jsonify({"error": "podcast_not_entitled",
-                                "message": "Transcript and study notes come with Podcast audio (\u20a62,000 for this topic), your padi: 1. Read the full transcript on site - revise quietly and save data. 2. Study notes with memory tricks and exam traps - the key points, without replaying everything. 3. Two hosts, basic to pro, plus Short + Medium + Long videos. Stream/read on Think Tank only - no downloads."}), 403
+                                "message": "Transcript and study notes come with Podcast audio (\u20a62,000 for this topic): 1. Read the full transcript on site - revise quietly and save data. 2. Study notes with memory tricks and exam traps - the key points, without replaying everything. 3. Two hosts, basic to pro, plus Short + Medium + Long videos. Stream/read on Think Tank only - no downloads."}), 403
         from audio_scripts import find_script
         from video_lessons import build_podcast_notes
         record = find_script(topic["subject_slug"], topic["class_level"],
@@ -1959,7 +1959,7 @@ def podcast_transcript(topic_id):
         notes = build_podcast_notes(record)
         if request.args.get("download"):
             return jsonify({"error": "download_not_available",
-                            "message": "Audio, video and notes stream on Think Tank only and cannot be downloaded - that is how your paid lesson stays safe in your account, your padi."}), 403
+                            "message": "Audio, video and notes stream on Think Tank only and cannot be downloaded - that is how your paid lesson stays safe in your account."}), 403
         return jsonify({"topic_title": topic["title"], **notes}), 200
     except Exception:
         app.logger.exception("Podcast transcript failed")
@@ -2286,7 +2286,7 @@ def exam_resources_catalogue():
         from advanced import has_service
         if not has_service(student_id, meta["service_code"]):
             return jsonify({"error": "bundle_required",
-                            "message": meta["label"] + " study resources need this exam's weekly pass (\u20a65,000/week for this exam), your padi. Inside: 1. A focused 30-minute study session - core teaching, worked solutions and timed drills. 2. Basic, Advanced and Pro tiers - start where you are, climb small small. 3. Exam traps and memory hooks - so the questions examiners use to catch students will not catch you. TEST DRILLER is simulated preparation with original practice questions in exam style - not past questions of any examination body.",
+                            "message": meta["label"] + " study resources need this exam's weekly pass (\u20a65,000/week for this exam). Inside: 1. A focused 30-minute study session - core teaching, worked solutions and timed drills. 2. Basic, Advanced and Pro tiers - start where you are and build up step by step. 3. Exam traps and memory hooks - so the tricky questions examiners set will not catch you out. TEST DRILLER is simulated preparation with original practice questions in exam style - not past questions of any examination body.",
                             "price_kobo": meta["price_kobo"],
                             "service_code": meta["service_code"]}), 402
     try:
@@ -2341,7 +2341,7 @@ def start_test_centre_attempt():
         _exam = _EXAMS.get(str(data.get("exam")).upper())
         if _exam and not has_service(student_id, _exam["service_code"]):
             return jsonify({"error": "bundle_required",
-                            "message": _exam["label"] + " TEST needs its own weekly pass (\u20a65,000/week for this exam), your padi. Inside: 1. Timed practice under exam rules - train your speed before the real day. 2. Original practice questions in exam style - not past questions of any examination body. 3. Instant score and review - know your weak topics and fix them small small, instead of cramming blindly.",
+                            "message": _exam["label"] + " TEST needs its own weekly pass (\u20a65,000/week for this exam). Inside: 1. Timed practice under exam rules - train your speed before the real day. 2. Original practice questions in exam style - not past questions of any examination body. 3. Instant score and review - know your weak topics and fix them one at a time, instead of cramming blindly.",
                             "price_kobo": _exam["price_kobo"],
                             "service_code": _exam["service_code"]}), 402
     try:
@@ -2704,7 +2704,7 @@ def _advanced(call, status=200, paid=False):
     try:
         if paid and not has_service(sid, paid if isinstance(paid, str) else "all_access"):
             return jsonify({"error": "bundle_required",
-                            "message": "This is a weekly service, your padi - \u20a62,000/week for one service, or All-Access at \u20a64,000/week for both. What you get: 1. Study Partners - find a study padi in your class, set weekly goals and encourage each other, so you never read alone and give up. 2. Exam Plan - a countdown to your JAMB/WAEC date with daily practice picked for you, so revision happens small small, not by cramming the night before. All-Access covers Study Partners + Exam Plan together.",
+                            "message": "This is a weekly service - \u20a62,000/week for one service, or All-Access at \u20a64,000/week for both. What you get: 1. Study Partners - find a study partner in your class, set weekly goals and encourage each other, so you never read alone and give up. 2. Exam Plan - a countdown to your JAMB/WAEC date with daily practice picked for you, so revision happens a little each day, not by cramming the night before. All-Access covers Study Partners + Exam Plan together.",
                             "price_kobo": 200000}), 402
         return jsonify(call(sid, name, cls)), status
     except AdvancedError as exc:
@@ -2809,6 +2809,114 @@ def advanced_exam_plan_get():
 def advanced_leaderboard():
     from advanced import global_leaderboard
     return _advanced(lambda sid, n, c: global_leaderboard(sid))
+
+
+# --- Growth engagement: admin preview only, nothing is ever sent here ---
+def _growth_admin(require_csrf=False):
+    session = _current_admin(require_csrf=require_csrf)
+    if not session:
+        return None, (jsonify({"error": "unauthenticated_or_csrf_failed"
+                                if require_csrf else "unauthenticated"}), 401)
+    from admin_policy import require
+    try:
+        require(session.get("principal"), "settings.manage")
+    except PermissionError:
+        return None, (jsonify({"error": "forbidden"}), 403)
+    return session, None
+
+
+@app.get("/api/v1/admin/growth/catalog")
+def growth_catalog():
+    _session, error = _growth_admin()
+    if error:
+        return error
+    from growth import catalog, load_exam_dates
+    return jsonify(catalog(load_exam_dates(os.environ)))
+
+
+@app.post("/api/v1/admin/growth/preview")
+def growth_preview():
+    _session, error = _growth_admin(require_csrf=True)
+    if error:
+        return error
+    if (request.content_length or 0) > 20000:
+        return jsonify({"error": "payload_too_large"}), 413
+    data = request.get_json(silent=True) or {}
+    kind = data.get("kind")
+    import growth
+    try:
+        if kind == "email":
+            result = growth.render_email(
+                data.get("template_id"), data.get("context"),
+                data.get("owned"))
+        elif kind == "schedule":
+            result = growth.plan_schedule(
+                data.get("state") or {},
+                data.get("now") or _growth_now(),
+                data.get("horizon_days") or 14)
+        elif kind == "referral":
+            result = growth.generate_referral_copy(
+                data.get("first_name"), data.get("referral_code"),
+                data.get("base_url"), data.get("owned"))
+        elif kind == "exam_campaign":
+            exam_dates = growth.load_exam_dates(os.environ)
+            exam = str(data.get("exam") or "").upper()
+            result = growth.render_exam_campaign(
+                exam, data.get("exam_date") or exam_dates.get(exam),
+                data.get("today"), data.get("context"),
+                data.get("owned"))
+            result["campaign_plan"] = growth.campaign_plan(
+                exam, data.get("exam_date") or exam_dates.get(exam),
+                data.get("today"), data.get("owned"))
+        elif kind == "ambassador":
+            result = growth.generate_ambassador_copy(
+                data.get("first_name"), data.get("referral_code"),
+                data.get("referrals_joined") or 0,
+                data.get("base_url"), data.get("owned"))
+        elif kind == "parent_invite":
+            result = growth.parent_invite_copy(
+                data.get("student_name"), data.get("invite_url"))
+        elif kind == "parent_report":
+            result = growth.build_parent_report(
+                data.get("student_name"), data.get("progress"),
+                data.get("consent"), data.get("owned"))
+        elif kind == "offline":
+            result = growth.low_data_copy(
+                data.get("first_name"), data.get("level") or "low",
+                data.get("owned"))
+        elif kind == "prizes":
+            result = growth.prize_copy(
+                data.get("first_name"), data.get("streak_days") or 0,
+                data.get("leaderboard_rank"),
+                data.get("already_awarded"), data.get("owned"))
+        elif kind == "subject_bundle":
+            result = growth.subject_bundle_copy(
+                data.get("first_name"), data.get("bundle_id"),
+                data.get("topic_count") or 0, data.get("owned"),
+                data.get("style") or "normal_audio")
+        elif kind == "daily_tip":
+            result = growth.build_daily_tip_batch(
+                data.get("date") or _growth_today(),
+                data.get("channels") or ("whatsapp", "telegram"),
+                data.get("subject"))
+        else:
+            return jsonify({"error": "unknown_preview_kind"}), 400
+    except growth.GrowthError as exc:
+        return jsonify({"error": exc.code}), exc.status
+    result["preview_only"] = True
+    result["sending_enabled"] = False
+    return jsonify(result)
+
+
+def _growth_now():
+    from datetime import datetime, timezone
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _growth_today():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Africa/Lagos")).date().isoformat()
 
 
 if __name__ == "__main__":

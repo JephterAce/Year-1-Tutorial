@@ -237,7 +237,7 @@ def build_podcast_notes(record):
     mnemonic = "".join(w[0].upper() for w in
                        " ".join(signposts).split() if w[:1].isalpha())[:10]
     notes = "\n".join([
-        f"Think Tank Podcast notes - {record.get('topic_title','Topic')} (revise small small, your padi)",
+        f"Think Tank Podcast notes - {record.get('topic_title','Topic')} (revise step by step)",
         f"{record.get('class_level','')} {record.get('subject','')}",
         "AI-drafted, unofficial, not NERDC-authorised. Teacher review required.",
         "", "CHAPTERS"] +

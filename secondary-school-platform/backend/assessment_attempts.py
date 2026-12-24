@@ -22,7 +22,7 @@ class AttemptError(ValueError):
 POLICY_VERSION = "learnwise-test-briefing-v1"
 DEBOUNCE_SECONDS = 2
 BRIEFING = [
-    "Welcome, your padi. Your test starts only after you accept this briefing and press Start Test - settle down, charge your phone, and breathe.",
+    "Welcome. Your test starts only after you accept this briefing and press Start Test - get settled, charge your phone, and take a breath.",
     "Time allowed is 36 seconds per question, except exactly 10 questions receive 7 minutes.",
     "The server clock controls the deadline. Switching tabs, losing focus, disconnecting, refreshing or reopening the test does not pause or reset time.",
     "Save your answers as you work. Answers already saved on the server are submitted when time expires.",
@@ -88,9 +88,9 @@ def create_attempt(student_id, assessment_id, question_count):
             raise AttemptError("invalid_question_count", "That question count is not offered.")
         now = datetime.now(timezone.utc)
         if assessment["available_from"] and now < assessment["available_from"]:
-            raise AttemptError("not_open", "This assessment has not opened yet - no wahala, check back at the opening time.", 409)
+            raise AttemptError("not_open", "This assessment has not opened yet - please check back at the opening time.", 409)
         if assessment["available_until"] and now >= assessment["available_until"]:
-            raise AttemptError("closed", "This assessment has closed - use the time to revise small small for the next one.", 409)
+            raise AttemptError("closed", "This assessment has closed - use the time to revise step by step for the next one.", 409)
         student = conn.execute("SELECT class_level FROM students WHERE id=%s AND is_synthetic_qa=false", (student_id,)).fetchone()
         if not student or student["class_level"] != assessment["class_level"]:
             raise AttemptError("not_eligible", "You are not eligible for this assessment.", 403)
@@ -103,7 +103,7 @@ def create_attempt(student_id, assessment_id, question_count):
                 (student_id, assessment_id, assessment["class_level"])).fetchone()
             if not owned:
                 raise AttemptError("entitlement_required",
-                                   "Unlock a topic in this subject first, your padi - Normal audio \u20a61,000/topic or Podcast \u20a62,000/topic - then come back and test yourself.", 402)
+                                   "Unlock a topic in this subject first - Normal audio \u20a61,000/topic or Podcast \u20a62,000/topic - then come back and test yourself.", 402)
         conn.execute("SELECT id FROM students WHERE id=%s FOR UPDATE", (student_id,))
         existing = conn.execute(
             """SELECT id, time_limit_seconds FROM assessment_attempts
@@ -122,7 +122,7 @@ def create_attempt(student_id, assessment_id, question_count):
                  AND status <> 'briefing'""", (assessment_id, student_id)
         ).fetchone()["n"]
         if used >= assessment["max_attempts"]:
-            raise AttemptError("attempt_limit", "You have used all your attempts for this assessment - review your answers and learn from them, your padi.", 409)
+            raise AttemptError("attempt_limit", "You have used all your attempts for this assessment - review your answers and learn from them.", 409)
         timing = calculate_test_timing(question_count)
         attempt = conn.execute(
             """INSERT INTO assessment_attempts
@@ -162,7 +162,7 @@ def start_attempt(student_id, attempt_id, accepted, policy_version):
                  AND id <> %s""", (attempt["assessment_id"], student_id, attempt_id)
         ).fetchone()["n"]
         if used >= limit:
-            raise AttemptError("attempt_limit", "You have used all your attempts for this assessment - review your answers and learn from them, your padi.", 409)
+            raise AttemptError("attempt_limit", "You have used all your attempts for this assessment - review your answers and learn from them.", 409)
         questions = conn.execute(
             """SELECT id, question_type, prompt, options, answer_key, points,
                       numeric_tolerance, accepted_answers
@@ -376,14 +376,14 @@ def record_integrity_event(student_id, attempt_id, event_type):
             )
             attempt["integrity_review_required"] = True
             result = _finalize(conn, attempt, "terminated_integrity")
-            result["message"] = "Integrity review required. No wahala - this event is not a finding of misconduct; it will be reviewed fairly."
+            result["message"] = "Integrity review required. Please do not worry - this event is not a finding of misconduct; it will be reviewed fairly."
             return result
         conn.execute(
             "UPDATE assessment_attempts SET integrity_incidents=%s WHERE id=%s",
             (incident, attempt_id)
         )
         return {"recorded": True, "warning": incident, "integrity_incidents": incident,
-                "message": "Please return to the test, your padi. The timer continues, just like the real exam."}
+                "message": "Please return to the test. The timer continues, just like the real exam."}
 
 
 def list_published_assessments(student_id):

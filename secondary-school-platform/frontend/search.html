@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<title>Think Tank Search Bank — find that topic sharp-sharp</title>
+<title>Think Tank Search Bank — find that topic quickly</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.5 system-ui,sans-serif}header{background:#101b35;color:#fff;padding:18px 5vw}header b{font-size:22px}main{max-width:1000px;margin:24px auto;padding:0 16px}.card{background:#fff;border:1px solid #e3e9f2;border-radius:16px;padding:22px;margin:16px 0}.muted{color:#65738a;font-size:13px}a{color:#174ea6;font-weight:700}.result{display:block;padding:12px;border:1px solid #e3e9f2;border-radius:12px;margin:10px 0;text-decoration:none;color:inherit}.chip{display:inline-block;margin:4px;padding:6px 12px;border:1px solid #c9d6ee;border-radius:999px;cursor:pointer;background:#eef3ff}</style>
 <link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"></head>
 <body><header><b>Think Tank</b><div>Search Bank</div></header><main>
-<section class="card"><h1>That topic wey teacher rush? Find am here, sharp-sharp.</h1>
-<p class="muted">Type the topic, lesson, practice question or subject wey dey worry you. No need scroll through everything while exam dey near. Material here is AI-drafted, unofficial, not NERDC-authorised.</p>
+<section class="card"><h1>That topic your teacher rushed? Find it here, quickly.</h1>
+<p class="muted">Type the topic, lesson, practice question or subject that is worrying you. No need to scroll through everything while the exam is near. Material here is AI-drafted, unofficial, not NERDC-authorised.</p>
 <div id="recent"></div><div id="trending"></div>
-<div id="results"><p class="muted">Type for the search bar above to begin. One word fit do — try “bonding”, “quadratic” or “comprehension”.</p></div>
+<div id="results"><p class="muted">Type in the search bar above to begin. One word can do it — try “bonding”, “quadratic” or “comprehension”.</p></div>
 </section></main>
 <script>
 (function(){var q=new URLSearchParams(location.search).get("q")||"";
@@ -15,20 +15,20 @@ function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){retur
 function chip(t){return '<button type="button" class="chip" data-q="'+esc(t)+'">'+esc(t)+"</button>"}
 function bind(el){el.querySelectorAll("[data-q]").forEach(function(b){b.onclick=function(){location.href="/search?q="+encodeURIComponent(b.dataset.q)}})}
 var recent=[];try{recent=JSON.parse(localStorage.getItem("tt-recent-searches")||"[]")}catch(e){}
-if(recent.length){document.getElementById("recent").innerHTML="<h3>Wetin you search before</h3>"+recent.map(chip).join("");bind(document.getElementById("recent"))}
+if(recent.length){document.getElementById("recent").innerHTML="<h3>What you searched before</h3>"+recent.map(chip).join("");bind(document.getElementById("recent"))}
 if(!q){fetch("/api/v1/search?q=").then(function(r){return r.json()}).then(function(d){
-document.getElementById("trending").innerHTML="<h3>Wetin other students dey search</h3>"+(d.trending||[]).map(chip).join("");
+document.getElementById("trending").innerHTML="<h3>What other students are searching</h3>"+(d.trending||[]).map(chip).join("");
 bind(document.getElementById("trending"))});return}
 recent=[q].concat(recent.filter(function(x){return x!==q})).slice(0,8);
 try{localStorage.setItem("tt-recent-searches",JSON.stringify(recent))}catch(e){}
 function item(r){return '<a class="result" href="'+esc(r.url)+'"><b>'+esc(r.title)+"</b><br><span class=muted>"+esc(r.kind)+" · "+esc(r.subject)+(r.class_level?" · "+esc(r.class_level):"")+(r.exam?" · "+esc(r.exam):"")+" · "+esc(r.label)+"</span></a>"}
 fetch("/api/v1/search?q="+encodeURIComponent(q)).then(function(r){return r.json()}).then(function(d){
-var html="<h2>Results for “"+esc(q)+"” — make we see wetin we find</h2>";
-html+=(d.exact||[]).map(item).join("")||"<p>No exact topic match yet. No wahala — check the related ones below, or try a shorter word.</p>";
-html+="<h2>Related topics wey fit help you</h2>";
+var html="<h2>Results for “"+esc(q)+"” — here is what we found</h2>";
+html+=(d.exact||[]).map(item).join("")||"<p>No exact topic match yet. Check the related ones below, or try a shorter word.</p>";
+html+="<h2>Related topics that may help you</h2>";
 html+=(d.related||[]).map(item).join("")||"<p>No related result yet. Try a shorter word, or check the spelling small.</p>";
-html+="<h3>Wetin other students dey search</h3>"+(d.trending||[]).map(chip).join("");
+html+="<h3>What other students are searching</h3>"+(d.trending||[]).map(chip).join("");
 document.getElementById("results").innerHTML=html;bind(document.getElementById("results"));
-}).catch(function(){document.getElementById("results").innerHTML="<p>Search no dey available right now. Check your connection and try again — your topic still dey here.</p>"});
+}).catch(function(){document.getElementById("results").innerHTML="<p>Search is not available right now. Check your connection and try again — your topic is still here.</p>"});
 })();
 </script></body></html>

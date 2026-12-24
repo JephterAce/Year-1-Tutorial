@@ -70,7 +70,7 @@ for _code,_label in [("IGCSE","Cambridge IGCSE"),("SAT","SAT"),("IELTS","IELTS")
                   "service_code":_code.lower()+"_test"}
 CLASSES = ("JSS1","JSS2","JSS3","SS1","SS2","SS3")
 RULES = [
-    "Stay on this test screen until you submit, your padi - treat it like the real exam hall. If you leave the screen "
+    "Stay on this test screen until you submit - treat it like the real exam hall. If you leave the screen "
     "(switch app/tab, minimise, or exit full screen) you will get a warning "
     "the first and second time. The third time, your test ends immediately, "
     "you are signed out of the test, and your score so far is shown.",
@@ -82,7 +82,7 @@ RULES = [
     "runs out. So find a quiet corner, charge your phone, and settle before you start.",
     "Answer on your own, without help from another person, book, phone or AI. Your real score, even if it is small today, shows you exactly what to fix.",
     "When time finishes your answers are marked automatically and your score "
-    "is displayed. No wahala whatever the score - review it, learn from it, and come back stronger.",
+    "is displayed. Whatever the score, review it, learn from it, and come back stronger.",
 ]
 LABEL = ("TEST DRILLER disclaimer: this is a simulated preparation system to help you "
          "prepare ahead. Original practice questions in exam style — not past questions "
@@ -295,23 +295,23 @@ def start_attempt(student_id, kind, exam=None, subject_slug=None,
                   class_level=None, year_style=None, topic=None,
                   question_count=20, agreed=False):
     if agreed is not True:
-        raise TestCentreError("Read and agree to the test rules first, your padi - they protect your practice score.")
+        raise TestCentreError("Read and agree to the test rules first - they protect your practice score.")
     if kind not in ("exam", "module"):
         raise TestCentreError("Choose a test type to begin your practice.")
     if kind == "exam" and exam not in EXAM_YEARS:
         raise TestCentreError("Choose your exam TEST section - JAMB, WAEC or the exam you are preparing for.")
     if subject_slug not in dict(ALL_SUBJECTS):
-        raise TestCentreError("Choose a subject, your padi - start with the one that is worrying you most.")
+        raise TestCentreError("Choose a subject - start with the one that is worrying you most.")
     try:
         count = int(question_count)
     except (TypeError, ValueError):
         raise TestCentreError("Choose how many questions you want - even a short set today beats cramming tomorrow.")
     if not 1 <= count <= 200:
-        raise TestCentreError("Choose between 1 and 200 questions - small small is fine; consistency is what wins.")
+        raise TestCentreError("Choose between 1 and 200 questions - starting small is fine; consistency is what wins.")
     pool = _pool(kind, exam, subject_slug, class_level, year_style, topic)
     if not pool:
         raise TestCentreError(
-            "No practice questions for that selection yet - no wahala, try "
+            "No practice questions for that selection yet - please try "
             "another subject or exam section for now.", 404)
     count = min(count, len(pool))
     rng = random.Random(secrets.token_hex(8))
@@ -357,10 +357,10 @@ def _public(attempt, questions=None):
 def _owned(student_id, attempt_id):
     attempt = _fetch(attempt_id)
     if not attempt:
-        raise TestCentreError("We could not find that test attempt - start a fresh one, your padi.", 404)
+        raise TestCentreError("We could not find that test attempt - start a fresh one.", 404)
     if student_id and attempt.get("student_id") and \
             str(attempt["student_id"]) != str(student_id):
-        raise TestCentreError("We could not find that test attempt - start a fresh one, your padi.", 404)
+        raise TestCentreError("We could not find that test attempt - start a fresh one.", 404)
     return attempt
 
 
@@ -439,14 +439,14 @@ def record_violation(student_id, attempt_id, event="left_screen"):
     if attempt["violations"] >= 3:
         result = _finish(attempt, "ended_left_screen")
         result["message"] = ("You left the test screen three times, so the "
-                             "test has ended and been scored. No wahala - "
+                             "test has ended and been scored. Do not worry - "
                              "review your answers, learn from them, and "
-                             "stay on the screen next time, your padi.")
+                             "stay on the screen next time.")
         result["logout"] = True
         return result
     _save(attempt)
     return {"warning": attempt["violations"], "violations": attempt["violations"],
-            "message": "Warning {} of 2: stay on the test screen, your padi. "
+            "message": "Warning {} of 2: stay on the test screen. "
                        "Your timer keeps running, just like the real exam.".format(attempt["violations"])}
 
 

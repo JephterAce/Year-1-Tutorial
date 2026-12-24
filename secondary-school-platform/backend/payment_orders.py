@@ -83,10 +83,10 @@ def _initialise_with_paystack(email, reference, amount_kobo, callback_url, secre
             result = json.loads(response.read().decode("utf-8"))
     except (HTTPError, URLError, TimeoutError, OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
         logging.getLogger(__name__).error("Paystack initialise failed: %s", _provider_failure_detail(exc))
-        raise PaymentOrderError("provider_unavailable", "Checkout is resting small and is temporarily unavailable - no wahala, your padi, please try again in a moment. You have not been charged.", 503) from exc
+        raise PaymentOrderError("provider_unavailable", "Checkout is temporarily unavailable - please try again in a moment. You have not been charged.", 503) from exc
     data = result.get("data") if isinstance(result, dict) else None
     if result.get("status") is not True or not isinstance(data, dict):
-        raise PaymentOrderError("provider_rejected", "Checkout could not start just now - please try again, your padi. You have not been charged.", 503)
+        raise PaymentOrderError("provider_rejected", "Checkout could not start just now - please try again. You have not been charged.", 503)
     if data.get("reference") != reference or not isinstance(data.get("authorization_url"), str):
         raise PaymentOrderError("provider_response_invalid", "Checkout provider response was invalid.", 503)
     checkout_url = urlsplit(data["authorization_url"])
@@ -120,7 +120,7 @@ def _require_eligible_student(conn, student_id):
            FOR SHARE""", (student_id,)
     ).fetchone()
     if not student:
-        raise PaymentOrderError("account_not_ready", "Verify your account first, your padi, so your purchase is saved safely to you - then come back and unlock your lesson.", 403)
+        raise PaymentOrderError("account_not_ready", "Verify your account first, so your purchase is saved safely to you - then come back and unlock your lesson.", 403)
     return student
 
 
@@ -153,7 +153,7 @@ def create_topic_checkout(student_id, topic_id, audio_style=None, opener=urlopen
     product = AUDIO_PRODUCTS[style]
     amount = product["price_kobo"]
     if not re.fullmatch(r"[0-9a-fA-F-]{36}", str(topic_id)):
-        raise PaymentOrderError("invalid_topic", "Choose a valid lesson topic to unlock, your padi.", 400)
+        raise PaymentOrderError("invalid_topic", "Choose a valid lesson topic to unlock.", 400)
     reference = "lw_" + uuid4().hex
     with connection() as conn:
         student = _require_eligible_student(conn, student_id)
@@ -166,7 +166,7 @@ def create_topic_checkout(student_id, topic_id, audio_style=None, opener=urlopen
                  AND t.curriculum_status='published' FOR SHARE OF t""", (topic_id,)
         ).fetchone()
         if not topic:
-            raise PaymentOrderError("topic_unavailable", "This lesson is not available for purchase yet - no wahala, choose another topic for now.", 404)
+            raise PaymentOrderError("topic_unavailable", "This lesson is not available for purchase yet - please choose another topic for now.", 404)
         if topic["source_kind"] == "ai_drafted_unofficial" or topic["version_code"] == "ai_drafted_unofficial_draft":
             raise PaymentOrderError(
                 "ai_drafted_unofficial_not_for_sale",
@@ -185,7 +185,7 @@ def create_topic_checkout(student_id, topic_id, audio_style=None, opener=urlopen
         if existing:
             raise PaymentOrderError(
                 "already_owned",
-                f"Good news, your padi - you already have {product['title'].lower()} access to this lesson. No need to pay again; press play and learn.", 409)
+                f"Good news - you already have {product['title'].lower()} access to this lesson. No need to pay again; press play and learn.", 409)
         insert_columns = ["student_id", "topic_id", "provider",
                           "provider_reference", "amount_kobo", "currency", "status"]
         values = ["%s", "%s", "'paystack'", "%s", "%s", "'NGN'", "'initialized'"]
@@ -381,7 +381,7 @@ def _bundle_price(service_code, country):
             return ngn_amount, "NGN", service_code, "NG"
         raise PaymentOrderError(
             "unsupported_country",
-            "This weekly pass is not available in your country yet - no wahala, we are working on it.", 400)
+            "This weekly pass is not available in your country yet - we are working on it.", 400)
     amount, currency, service_code, country = parsed
     if currency == "NGN":
         amount = ngn_amount

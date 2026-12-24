@@ -72,11 +72,11 @@
   tools.className = "tt-tools";
   tools.innerHTML =
     '<button type="button" class="tt-tool" id="ttThemeToggle">Night</button>' +
-    '<button type="button" class="tt-tool" id="ttSearchBtn" title="Search topics and subjects — find where shoe dey pain you" aria-label="Search topics and subjects">Search</button>' +
+    '<button type="button" class="tt-tool" id="ttSearchBtn" title="Search topics and subjects — find where you are struggling" aria-label="Search topics and subjects">Search</button>' +
     (isAdmin ? "" :
       '<button type="button" class="tt-tool" id="ttSavedBtn" title="Your saved lessons, continue learning and your coach" aria-label="Your saved lessons, continue learning and your coach">Saved</button>') +
     '<button type="button" class="tt-tool" id="ttBellBtn" title="' +
-      (isAdmin ? "Broadcast to all students" : "Your notifications — news wey concern you") + '" aria-label="' +
+      (isAdmin ? "Broadcast to all students" : "Your notifications — news that concerns you") + '" aria-label="' +
       (isAdmin ? "Broadcast to all students" : "Your notifications") + '">' +
       (isAdmin ? "Broadcast" : "Alerts") + '<span class="tt-badge" id="ttBellBadge" hidden></span></button>';
   var host = document.querySelector(".topright") ||
@@ -121,7 +121,7 @@
     '<input id="ttBankInput" type="search" autocomplete="off" ' +
     'placeholder="Search Bank — type the topic your teacher rushed, we go find am for you…" ' +
     'aria-label="Search Bank: search topics, lessons and questions">' +
-    '<button type="button" class="tt-tool" id="ttVoiceBtn" title="Voice search — just talk, we dey listen" aria-label="Voice search" hidden>Voice</button>' +
+    '<button type="button" class="tt-tool" id="ttVoiceBtn" title="Voice search — just talk, we are listening" aria-label="Voice search" hidden>Voice</button>' +
     '<button type="submit" class="tt-go">Find it for me</button>' +
     '<div class="tt-suggest" id="ttSuggest" hidden></div></form>';
   document.body.insertBefore(bank, document.body.firstChild);
@@ -166,10 +166,10 @@
             return '<a href="/search?q=' + encodeURIComponent(r) + '"><b>Again: ' + esc(r) + "</b></a>";
           }).join("");
         }
-        html += '<div class="tt-head">Trending — wetin your fellow students dey search</div>' + (res.data.trending || []).slice(0, 4).map(function (r) {
+        html += '<div class="tt-head">Trending — what your fellow students are searching</div>' + (res.data.trending || []).slice(0, 4).map(function (r) {
           return '<a href="/search?q=' + encodeURIComponent(r) + '"><b>' + esc(r) + "</b></a>";
         }).join("");
-        suggest.innerHTML = html || '<div class="tt-head">No matches yet — no wahala, press Find it for me and we go search deeper</div>';
+        suggest.innerHTML = html || '<div class="tt-head">No matches yet — press Find it for me and we will search deeper</div>';
         suggest.hidden = false;
       }).catch(function () { suggest.hidden = true; });
     }, 200);
@@ -199,9 +199,9 @@
   var savedBtn = document.getElementById("ttSavedBtn");
   if (savedBtn) savedBtn.addEventListener("click", function () {
     if (!showPanel("saved",
-      "<h2>Your learning, my padi</h2><div id=\"ttContinue\"><p>Bringing up your lessons…</p></div>" +
+      "<h2>Your learning</h2><div id=\"ttContinue\"><p>Bringing up your lessons…</p></div>" +
       "<h3>Saved topics — your own small library</h3><div id=\"ttBookmarks\"><p>Bringing up your saved topics…</p></div>" +
-      "<h3>Your weak-topic coach — where shoe dey pain you</h3><div id=\"ttCoach\"><p>Checking where you need help most…</p></div>")) return;
+      "<h3>Your weak-topic coach — where you are struggling</h3><div id=\"ttCoach\"><p>Checking where you need help most…</p></div>")) return;
     var signedOut = '<p><a href="/account.html">Sign in</a> first, so we can save your progress and coach you properly.</p>';
     api("/api/v1/student/continue-learning").then(function (res) {
       var box = document.getElementById("ttContinue");
@@ -247,7 +247,7 @@
       });
       (res.data.weak_subjects || []).forEach(function (s) {
         html += "<p><b>" + esc(s.subject) + "</b> — you are averaging " + esc(s.average) +
-          "% across " + esc(s.attempts) + " test(s). No shame, my padi; this is exactly where we will work together. Try these, small small:</p>";
+          "% across " + esc(s.attempts) + " test(s). No shame; this is exactly where we will work together. Try these, step by step:</p>";
         (s.recommended_topics || []).forEach(function (t) {
           html += '<a class="tt-item" href="' + esc(t.url) + '"><b>' + esc(t.title) +
             "</b><span>" + esc(t.class_level) + (t.completed ? " · revise it and lock it in" : " · start here") + "</span></a>";
@@ -338,7 +338,7 @@
             });
         });
       });
-    }).catch(function () { list.innerHTML = "<p>Notifications are unavailable right now — check your network and try again, no wahala.</p>"; });
+    }).catch(function () { list.innerHTML = "<p>Notifications are unavailable right now — check your network and try again.</p>"; });
     toggle.addEventListener("change", function () {
       api("/api/v1/student/notifications/preferences", {
         method: "PUT",
@@ -369,7 +369,7 @@
       "<p>Delivered to every active student who has notifications on, so your message reaches the students who want to hear from you. " +
       "Students who turned notifications off are skipped, as they asked.</p>" +
       '<form class="tt-form" id="ttBroadcastForm">' +
-      '<input id="ttBcTitle" maxlength="120" required placeholder="Title students will see first (e.g. New Physics lessons don land)">' +
+      '<input id="ttBcTitle" maxlength="120" required placeholder="Title students will see first (e.g. New Physics lessons have landed)">' +
       '<textarea id="ttBcBody" maxlength="1000" rows="4" required placeholder="Your message to students — warm, clear, encouraging"></textarea>' +
       '<input id="ttBcLink" maxlength="300" placeholder="Optional link for students, e.g. /modules.html">' +
       '<button type="submit" class="tt-btn tt-primary">Send to my students</button>' +

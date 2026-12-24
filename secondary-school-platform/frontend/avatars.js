@@ -172,7 +172,7 @@
     container.replaceChildren();
     var note = document.createElement("p");
     note.className = "tt-avatar-note";
-    note.textContent = "Anyone can choose any avatar, no wahala — pick the one that feels like you, the one your padi will recognise on the leaderboard.";
+    note.textContent = "Anyone can choose any avatar — pick the one that feels like you, the one your friends will recognise on the leaderboard.";
     container.append(note);
     GROUPS.forEach(function (group) {
       var heading = document.createElement("h4");

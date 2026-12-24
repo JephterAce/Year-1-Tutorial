@@ -37,17 +37,17 @@ AUDIO_PRODUCTS = {
         "price_kobo": 100000,  # NGN 1,000 per topic
         "price_naira": 1000,
         "currency": "NGN",
-        "tagline": "Teacher rushed this topic in class? No wahala, your padi. One clear voice teaches it again, small small, until it clicks. Normal audio: \u20a61,000 for this topic.",
+        "tagline": "Teacher rushed this topic in class? We have got you. One clear voice teaches it again, step by step, until it clicks. Normal audio: \u20a61,000 for this topic.",
         "video_count": 1,
         "includes": [
             "1. The full topic in audio - taught step by step, so even if NEPA took light or data finished during class, you can still catch up on your phone",
-            "2. Short video recommendation (\u22648 min) - watch the main idea explained once, without burning plenty data",
+            "2. Short video recommendation (\u22648 min) - watch the main idea explained once, without using too much data",
             "3. Lesson notes for this topic - the key points to read before a test, instead of cramming the whole textbook the night before",
             "4. After-exam revision listening included - come back and listen again when you are revising for the next exam",
             "5. Stream on Think Tank only - press play on this topic page any time; no downloads, so your paid lesson stays safe in your account",
         ],
         "advantages": [
-            "1. The cheapest way in (\u20a61,000) - the full topic in one clear voice, no long story",
+            "1. The cheapest way in (\u20a61,000) - the full topic in one clear voice, clear and direct",
             "2. Short video only (\u22648 min) - Normal unlocks the Short band; Podcast is the one with Short + Medium + Long",
             "3. Best if you just want this topic taught straight - clear, calm and easy to follow, even in JSS1"],
     },
@@ -59,7 +59,7 @@ AUDIO_PRODUCTS = {
         "price_kobo": 200000,  # NGN 2,000 per topic
         "price_naira": 2000,
         "currency": "NGN",
-        "tagline": "The full package, your padi: two friendly hosts teach this topic together like a conversation, from basic to pro, so WAEC/JAMB fear will not catch you unprepared. Podcast audio: \u20a62,000 for this topic.",
+        "tagline": "The full package: two friendly hosts teach this topic together like a conversation, from basic to pro, so you face WAEC and JAMB calm and prepared. Podcast audio: \u20a62,000 for this topic.",
         "video_count": 3,
         "includes": [
             "1. Two-host conversation, basic to advanced to pro - start from where you are, even if this topic confused you in class, and finish ready for harder questions",
@@ -70,11 +70,11 @@ AUDIO_PRODUCTS = {
             "6. Memory tricks (mnemonics) and exam trap warnings - small hooks that help the key points stay in your head on exam day",
             "7. Chapters, speed control and bookmarks - jump straight to the part you need, slow it down, or mark it for later",
             "8. Stream on Think Tank only - no downloads, so your paid lesson stays safe in your account",
-            "9. Priority weak-topic coach recommendations - we point you to what to fix next, small small, instead of guessing",
+            "9. Priority weak-topic coach recommendations - we point you to what to fix next, one step at a time, instead of guessing",
             "10. Podcast completion badge for this topic - proof of work you can show yourself, and Mummy and Daddy too",
         ],
         "advantages": [
-            "1. Two hosts teach you together - it feels like a conversation with your padi, not a boring lecture, so you stay awake and remember more",
+            "1. Two hosts teach you together - it feels like a conversation with a friend, not a boring lecture, so you stay awake and remember more",
             "2. One episode takes you basic to advanced to pro - start where you are, finish ready for the hardest exam questions on this topic",
             "3. Q&A/FAQ inside the episode - answers the exact questions students ask, and exposes the traps examiners set",
             "4. ALL video bands unlocked: Short (\u22648 min) + Medium (9\u201325 min) + Long (26+ min) - Normal gives you Short only; Podcast lets you watch the idea explained three ways (real teaching videos, no cartoon videos)",
@@ -119,7 +119,7 @@ def normalise_audio_style(value, default=NORMAL):
     if style not in AUDIO_PRODUCTS:
         raise AudioLessonError(
             "invalid_audio_style",
-            "Choose your style, your padi: Normal audio (\u20a61,000, one clear voice + Short video) or Podcast audio (\u20a62,000, two hosts + Short, Medium and Long videos).", 400)
+            "Choose your style: Normal audio (\u20a61,000, one clear voice + Short video) or Podcast audio (\u20a62,000, two hosts + Short, Medium and Long videos).", 400)
     return style
 
 
@@ -136,8 +136,8 @@ def audio_options(owned_styles=(), availability=None):
             "owned": style in owned,
             "audio_status": state,  # 'ready' | 'pending'
             "audio_status_label": (
-                "Your audio is ready - press play and learn, small small" if state == "ready"
-                else "Audio pending - still being prepared for this topic, no wahala: "
+                "Your audio is ready - press play and learn step by step" if state == "ready"
+                else "Audio pending - still being prepared for this topic: "
                      "buying now unlocks it in your account as soon as it lands, "
                      "and you will not pay again for this topic"),
         })

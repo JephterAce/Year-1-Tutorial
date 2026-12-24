@@ -60,14 +60,17 @@ def find_topic(class_level, subject_slug, slug):
 
 def _head(title, description, canonical, og_type="website"):
     t, d, c = html.escape(title), html.escape(description), html.escape(canonical)
-    og_image = html.escape(canonical.rsplit("/topics", 1)[0]) + "/og-image.svg"
+    origin = re.match(r"https?://[^/]+", canonical)
+    og_image = html.escape((origin.group(0) if origin else "") + "/og-image.svg")
     return (
         '<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
         '<meta name="theme-color" content="#101b35">'
         f"<title>{t}</title>"
         f'<meta name="description" content="{d}">'
         f'<link rel="canonical" href="{c}">'
+        '<meta name="robots" content="index,follow">'
         f'<meta property="og:type" content="{og_type}">'
+        '<meta property="og:locale" content="en_NG">'
         f'<meta property="og:site_name" content="Think Tank">'
         f'<meta property="og:title" content="{t}">'
         f'<meta property="og:description" content="{d}">'
@@ -76,6 +79,7 @@ def _head(title, description, canonical, og_type="website"):
         '<meta name="twitter:card" content="summary_large_image">'
         f'<meta name="twitter:title" content="{t}">'
         f'<meta name="twitter:description" content="{d}">'
+        f'<meta name="twitter:image" content="{og_image}">'
         '<link rel="manifest" href="/manifest.webmanifest">'
         '<link rel="icon" type="image/svg+xml" href="/icons/icon.svg">'
         '<link rel="apple-touch-icon" href="/icons/icon.svg">'
@@ -101,9 +105,9 @@ _STYLE = (
 
 def _share_buttons(canonical, title):
     share = "{}?ref={}".format(canonical, PLACEHOLDER_REF)
-    text = quote("{} - learn it small small on Think Tank, your padi: {}".format(title, share))
+    text = quote("{} - learn it step by step on Think Tank: {}".format(title, share))
     tg = "https://t.me/share/url?url={}&text={}".format(
-        quote(share, safe=""), quote(title + " - learn it small small on Think Tank"))
+        quote(share, safe=""), quote(title + " - learn it step by step on Think Tank"))
     return (
         '<p><a class="btn wa" data-share-network="whatsapp" target="_blank" rel="noopener" '
         f'href="https://wa.me/?text={text}">Share on WhatsApp</a>'
@@ -120,7 +124,7 @@ def render_topic_page(topic, base_url):
     description = (
         "Free {} {} topic page: {}. Teacher rushed it in class? See the "
         "objectives outline and study teaser on Think Tank, and learn it "
-        "small small on your phone. {}.".format(
+        "step by step on your phone. {}.".format(
             topic["class_level"], topic["subject"], topic["title"], LABEL))
     related = [t for t in load_topics()[1]
                if t["subject_slug"] == topic["subject_slug"]
@@ -129,6 +133,17 @@ def render_topic_page(topic, base_url):
     related_html = "".join(
         '<li><a href="{}">{}</a></li>'.format(t["path"], html.escape(t["title"]))
         for t in related)
+    breadcrumb_ld = json.dumps({
+        "@context": "https://schema.org", "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Think Tank", "item": base + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Topics", "item": base + "/topics"},
+            {"@type": "ListItem", "position": 3,
+             "name": "{} {}".format(topic["class_level"], topic["subject"]),
+             "item": base + "/topics"},
+            {"@type": "ListItem", "position": 4, "name": topic["title"], "item": canonical},
+        ],
+    })
     json_ld = json.dumps({
         "@context": "https://schema.org", "@type": "LearningResource",
         "name": topic["title"], "url": canonical,
@@ -139,36 +154,41 @@ def render_topic_page(topic, base_url):
     })
     objectives = [
         "1. Explain the key ideas in {} in your own words - if you can teach it, you know it.".format(topic["title"]),
-        "2. Recognise how {} questions are asked in class tests and WAEC/JAMB-style practice, so exam fear will not catch you.".format(topic["title"]),
-        "3. Work through guided examples, then check yourself with practice questions - small small, no cramming.",
+        "2. Recognise how {} questions are asked in class tests and WAEC/JAMB-style practice, so you face exam questions with confidence.".format(topic["title"]),
+        "3. Work through guided examples, then check yourself with practice questions - step by step, no cramming.",
     ]
     return (
         '<!doctype html><html lang="en"><head>'
         + _head(title, description, canonical, og_type="article") + _STYLE
-        + '<script type="application/ld+json">' + json_ld + "</script></head><body>"
+        + '<script type="application/ld+json">' + json_ld + "</script>"
+        + '<script type="application/ld+json">' + breadcrumb_ld + "</script></head><body>"
         + '<main class="wrap">'
         + '<p class="muted"><a href="/">Think Tank</a> · <a href="/topics">Topics</a> · '
         + "{} {}</p>".format(topic["class_level"], html.escape(topic["subject"]))
         + '<span class="label">' + html.escape(LABEL) + "</span>"
         + "<h1>" + html.escape(topic["title"]) + "</h1>"
-        + '<p class="muted">{} {} \u00b7 Free topic page - learn on your phone, even when data is small</p>'.format(
+        + '<p class="muted">{} {} \u00b7 Free topic page - learn on your phone, even when your data is low</p>'.format(
             topic["class_level"], html.escape(topic["subject"]))
-        + '<section class="card"><h2>What you will learn, your padi</h2><ul>'
+        + '<section class="card"><h2>What you will learn</h2><ul>'
         + "".join("<li>" + html.escape(o) + "</li>" for o in objectives)
         + "</ul><p class=\"muted\">This outline is " + html.escape(LABEL.lower())
         + " and is awaiting qualified teacher review before the full lesson is published.</p></section>"
         + '<section class="card"><h2>Learn it properly on Think Tank</h2>'
-        + "<p>Class too fast? NEPA took light? No wahala. On Think Tank you get: "
+        + "<p>Class too fast? Power cut? No problem. On Think Tank you get: "
           "1. Clear audio lessons - Normal \u20a61,000/topic (one voice + Short video) "
           "or Podcast \u20a62,000/topic (two hosts + Short, Medium and Long videos, "
           "notes and transcript), streamed on site. "
           "2. Practice questions and TEST DRILLER exam practice - train under real "
           "timing before WAEC/JAMB day. "
-          "3. Study partners, an exam plan and streaks - small small every day, "
+          "3. Study partners, an exam plan and streaks - step by step every day, "
           "instead of cramming the night before. "
           "Track your progress across your subjects, right from your phone.</p>"
-        + '<a class="btn" href="/account.html?ref=' + PLACEHOLDER_REF + '">Start learning, your padi</a>'
+        + '<a class="btn" href="/account.html?ref=' + PLACEHOLDER_REF + '">Start learning</a>'
         + '<a class="btn alt" href="/topics">Browse all topics</a>'
+        + '<a class="btn alt" href="/schools.html">For teachers and schools</a>'
+        + '<p class="muted">Registration is currently off while we finish '
+          "staging checks: this free page and the topic list are "
+          "open now, and paid unlocks open when pilot registration opens.</p>"
         + _share_buttons(canonical, title)
         + "</section>"
         + ('<section class="card"><h2>More {} {} topics</h2><ul>{}</ul></section>'.format(
@@ -184,7 +204,7 @@ def render_topics_index(base_url):
     title = "SS1–SS3 Topics — English, Maths, Biology, Chemistry, Physics | Think Tank"
     description = (
         "Browse {} free topic pages on Think Tank. Rushed topics, cramming "
-        "and WAEC/JAMB fear end here - learn small small on your phone. {}."
+        "and WAEC/JAMB fear end here - learn step by step on your phone. {}."
         .format(len(topics), LABEL))
     groups = {}
     for topic in topics:
@@ -202,10 +222,21 @@ def render_topics_index(base_url):
         + _head(title, description, base + "/topics") + _STYLE + "</head><body>"
         + '<main class="wrap"><p class="muted"><a href="/">Think Tank</a> · Topics</p>'
         + '<span class="label">' + html.escape(label) + "</span>"
-        + "<h1>Topics, explained small small</h1>"
-        + '<p class="muted">{} free topic pages, your padi. Pick the topic '
+        + "<h1>Topics, explained step by step</h1>"
+        + '<p class="muted">{} free topic pages. Pick the topic '
           "that is worrying you and start there. Outlines are {} and awaiting "
           "qualified teacher review.</p>".format(len(topics), html.escape(label.lower()))
+        + '<section class="card"><h2>Start free, then choose your level</h2>'
+          "<p>Honest talk: browse these free pages first, check yourself with "
+          "the free module after-tests, then unlock one topic when it makes "
+          "sense - Normal audio \u20a61,000 per topic or Podcast audio "
+          "\u20a62,000 per topic. Add All-Access \u20a64,000 per week, "
+          "Fun Zone \u20a62,000 per service per week, or TEST DRILLER "
+          "\u20a65,000 per week per exam only when you need them. "
+          "Registration is currently off on staging, so paid unlocks open "
+          "when pilot registration opens.</p>"
+          '<p><a class="btn" href="/modules.html">All topics by class</a>'
+          '<a class="btn alt" href="/schools.html">For teachers and schools</a></p></section>'
         + "".join(sections)
         + _share_buttons(base + "/topics", title)
         + "</main></body></html>"
@@ -214,10 +245,20 @@ def render_topics_index(base_url):
 
 def render_sitemap(base_url):
     base = base_url.rstrip("/")
-    paths = ["/", "/topics", "/test-centre.html", "/fun.html"]
-    paths += [t["path"] for t in load_topics()[1]]
+    core = [("/", "1.0", "daily"), ("/topics", "0.9", "daily"),
+            ("/modules.html", "0.9", "daily"),
+            ("/schools.html", "0.8", "weekly"),
+            ("/test-centre.html", "0.8", "weekly"),
+            ("/fun.html", "0.8", "weekly")]
     urls = "".join(
-        "<url><loc>{}</loc></url>".format(html.escape(base + p)) for p in paths)
+        "<url><loc>{}</loc><changefreq>{}</changefreq>"
+        "<priority>{}</priority></url>".format(
+            html.escape(base + path), freq, priority)
+        for path, priority, freq in core)
+    urls += "".join(
+        "<url><loc>{}</loc><changefreq>weekly</changefreq>"
+        "<priority>0.6</priority></url>".format(html.escape(base + t["path"]))
+        for t in load_topics()[1])
     return ('<?xml version="1.0" encoding="UTF-8"?>'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
             + urls + "</urlset>")
@@ -234,6 +275,12 @@ def render_robots(base_url):
         "Disallow: /guardian\n"
         "Disallow: /assessment\n"
         "Disallow: /lesson\n"
+        "Disallow: /account.html\n"
+        "Disallow: /guardian.html\n"
+        "Disallow: /assessment.html\n"
+        "Disallow: /lesson.html\n"
+        "Disallow: /search.html\n"
+        "Disallow: /offline.html\n"
         "\nSitemap: {}/sitemap.xml\n".format(base)
     )
 
@@ -294,6 +341,11 @@ def register_scaling_routes(app, frontend_dir):
     @app.get("/sitemap.xml")
     def sitemap_xml():
         return Response(render_sitemap(base()), mimetype="application/xml")
+
+    @app.get("/schools")
+    @app.get("/schools.html")
+    def schools_page():
+        return send_from_directory(frontend_dir, "schools.html")
 
     @app.get("/topics")
     def topics_index():

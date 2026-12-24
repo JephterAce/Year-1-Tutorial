@@ -49,19 +49,36 @@
     return url.toString();
   }
   function shareText() {
-    return document.title + " — my padi, come learn with me on Think Tank, small small we go reach there: " + shareUrl();
+    return document.title + " — come learn with me on Think Tank, step by step we will get there: " + shareUrl();
   }
   function whatsappHref() {
     return "https://wa.me/?text=" + encodeURIComponent(shareText());
   }
   function telegramHref() {
     return "https://t.me/share/url?url=" + encodeURIComponent(shareUrl()) +
-      "&text=" + encodeURIComponent(document.title + " — my padi, come learn with me on Think Tank");
+      "&text=" + encodeURIComponent(document.title + " — come learn with me on Think Tank");
   }
   function refreshShareLinks() {
     document.querySelectorAll("[data-share-network]").forEach(function (a) {
       a.href = a.getAttribute("data-share-network") === "telegram"
         ? telegramHref() : whatsappHref();
+    });
+    document.querySelectorAll("[data-referral-code]").forEach(function (el) {
+      el.textContent = referralCode || "sign in to see your code";
+    });
+  }
+  function wireCopyReferral() {
+    document.querySelectorAll("[data-copy-referral]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var original = btn.textContent;
+        var done = function () {
+          btn.textContent = "Copied — share it with your friend";
+          setTimeout(function () { btn.textContent = original; }, 2000);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(shareUrl()).then(done, done);
+        } else { done(); }
+      });
     });
   }
 
@@ -96,12 +113,12 @@
     var bar = document.createElement("div");
     bar.className = "tt-scaling-bar";
     bar.setAttribute("role", "region");
-    bar.setAttribute("aria-label", "Share with your padi, and data-saving options");
+    bar.setAttribute("aria-label", "Share with a friend, and data-saving options");
 
     var toggle = document.createElement("button");
     toggle.type = "button";
     toggle.id = "ttDataLightToggle";
-    toggle.title = "Reduce images and animations to save your data — because data money no be small thing";
+    toggle.title = "Reduce images and animations to save your data — because data money matters";
     toggle.addEventListener("click", function () {
       applyDataLight(!document.documentElement.classList.contains("data-light"), true);
     });
@@ -110,20 +127,20 @@
     wa.className = "tt-share-wa"; wa.textContent = "Share on WhatsApp";
     wa.target = "_blank"; wa.rel = "noopener";
     wa.setAttribute("data-share-network", "whatsapp");
-    wa.setAttribute("aria-label", "Share this page with your padi on WhatsApp");
+    wa.setAttribute("aria-label", "Share this page with a friend on WhatsApp");
 
     var tg = document.createElement("a");
     tg.className = "tt-share-tg"; tg.textContent = "Share on Telegram";
     tg.target = "_blank"; tg.rel = "noopener";
     tg.setAttribute("data-share-network", "telegram");
-    tg.setAttribute("aria-label", "Share this page with your padi on Telegram");
+    tg.setAttribute("aria-label", "Share this page with a friend on Telegram");
 
     var copy = document.createElement("button");
-    copy.type = "button"; copy.textContent = "Copy link for my padi";
+    copy.type = "button"; copy.textContent = "Copy link for a friend";
     copy.addEventListener("click", function () {
       var done = function () {
-        copy.textContent = "Copied — go share am";
-        setTimeout(function () { copy.textContent = "Copy link for my padi"; }, 2000);
+        copy.textContent = "Copied — share it now";
+        setTimeout(function () { copy.textContent = "Copy link for a friend"; }, 2000);
       };
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(shareUrl()).then(done, done);
@@ -137,6 +154,7 @@
 
   function init() {
     buildToolbar();
+    wireCopyReferral();
     applyDataLight(initialDataLight(), false);
     refreshShareLinks();
     fetchReferralCode();

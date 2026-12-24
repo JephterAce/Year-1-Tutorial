@@ -38,7 +38,7 @@ def estimate_request_cost_microusd(input_text, output_token_reservation=600):
 def reserve_tutor_usage(student_id, input_text, output_token_reservation=600, today=None):
     """Atomically enforce daily/monthly request and estimated-spend limits."""
     if not student_id:
-        raise TutorQuotaError("student_required", "Sign in with your verified student account first, your padi, so your AI teacher knows your class.", 401)
+        raise TutorQuotaError("student_required", "Sign in with your verified student account first, so your AI teacher knows your class.", 401)
     usage_day = today or datetime.now(timezone.utc).date()
     month_start = usage_day.replace(day=1)
     input_tokens, cost = estimate_request_cost_microusd(input_text, output_token_reservation)
@@ -66,7 +66,7 @@ def reserve_tutor_usage(student_id, input_text, output_token_reservation=600, to
         ).fetchone()
         platform_daily_cost = platform_daily["estimated_cost_microusd"] if platform_daily else 0
         if platform_daily_cost + cost > platform_daily_budget or platform_monthly["cost"] + cost > platform_monthly_budget:
-            raise TutorQuotaError("platform_budget_reached", "Think Tank's AI teacher is resting small and is temporarily unavailable - no wahala, please try again later.")
+            raise TutorQuotaError("platform_budget_reached", "Think Tank's AI teacher is temporarily unavailable - please try again later.")
         daily = conn.execute(
             """SELECT request_count,estimated_cost_microusd
                FROM student_ai_tutor_usage
@@ -83,9 +83,9 @@ def reserve_tutor_usage(student_id, input_text, output_token_reservation=600, to
         daily_count = daily["request_count"] if daily else 0
         daily_cost = daily["estimated_cost_microusd"] if daily else 0
         if daily_count >= daily_requests or monthly["requests"] >= monthly_requests:
-            raise TutorQuotaError("request_limit_reached", "You have reached your AI teacher limit for now, your padi - well done for asking questions! Revise your lesson notes small small and try again later.")
+            raise TutorQuotaError("request_limit_reached", "You have reached your AI teacher limit for now - well done for asking questions! Revise your lesson notes step by step and try again later.")
         if daily_cost + cost > daily_budget or monthly["cost"] + cost > monthly_budget:
-            raise TutorQuotaError("spend_limit_reached", "Your AI teacher has reached its usage budget for now - no wahala, please try again later.")
+            raise TutorQuotaError("spend_limit_reached", "Your AI teacher has reached its usage budget for now - please try again later.")
         conn.execute(
             """INSERT INTO ai_tutor_platform_usage
                  (usage_date,request_count,estimated_cost_microusd,estimated_input_tokens,reserved_output_tokens)

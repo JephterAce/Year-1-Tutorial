@@ -37,7 +37,9 @@ class TopicPageTests(unittest.TestCase):
 
     def test_sitemap_and_robots(self):
         sitemap = scaling_public.render_sitemap(BASE)
-        self.assertEqual(sitemap.count("<url>"), 1190 + 4)
+        self.assertEqual(sitemap.count("<url>"), 1190 + 6)
+        self.assertIn(BASE + "/schools.html", sitemap)
+        self.assertIn(BASE + "/modules.html", sitemap)
         self.assertIn(BASE + "/topics/ss1/", sitemap)
         robots = scaling_public.render_robots(BASE)
         self.assertIn("Disallow: /admin", robots)
@@ -138,7 +140,7 @@ class ScalingRouteTests(unittest.TestCase):
         self.assertIn(b"Sitemap:", robots.data)
         sitemap = self.client.get("/sitemap.xml")
         self.assertEqual(sitemap.status_code, 200)
-        self.assertEqual(sitemap.data.count(b"<url>"), 1194)
+        self.assertEqual(sitemap.data.count(b"<url>"), 1196)
         index = self.client.get("/topics")
         self.assertEqual(index.status_code, 200)
         _, topics = scaling_public.load_topics()

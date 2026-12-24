@@ -259,7 +259,13 @@ def approve_all_and_publish():
             (admin_id, Jsonb({"note": note, "label": LABEL,
                               "approved": len(topics), "published": published,
                               "sources": len(sources)})))
-    return {"approved": len(topics), "published_now": published,
+        dupes = conn.execute(
+            """SELECT s.name AS subject,t.class_level,t.title,count(*) AS n
+               FROM topics t JOIN subjects s ON s.id=t.subject_id
+               WHERE t.status='published'
+               GROUP BY s.name,t.class_level,t.title HAVING count(*)>1""").fetchall()
+    return {"duplicates": [dict(d) for d in dupes],
+            "approved": len(topics), "published_now": published,
             "sources": len(sources), "published_total": counts["published"],
             "draft_remaining": counts["draft"], "archived_qa": len(qa), "topics_total": counts["total"],
             "label": LABEL, "source": SOURCE_TITLE}

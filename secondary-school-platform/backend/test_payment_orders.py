@@ -285,6 +285,16 @@ class BundleCheckoutTests(unittest.TestCase):
             self.assertEqual(calls, [])
             self.assertEqual(seen, {})
 
+    def test_staging_live_secret_allowed_only_with_explicit_flag(self):
+        # Default off covered above; explicit true passes config guard (DB then reached).
+        calls, seen = [], {}
+        with patch.dict(os.environ, bundle_env(PAYSTACK_SECRET_KEY="sk_live_dummy", ALLOW_LIVE_PAYMENTS="true"), clear=True), \
+                patch.object(payment_orders, "connection", lambda: FakeConnection(calls)):
+            try:
+                create_bundle_checkout("student-1", opener=paystack_opener(seen))
+            except PaymentOrderError as exc:
+                self.assertNotEqual(exc.code, "staging_test_key_required")
+
     def test_staging_guard_is_case_insensitive_and_scoped_to_staging(self):
         calls, seen = [], {}
         with patch.dict(os.environ, bundle_env(APP_ENV=" Staging ",

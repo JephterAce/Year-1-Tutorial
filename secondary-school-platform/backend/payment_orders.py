@@ -98,15 +98,15 @@ def _initialise_with_paystack(email, reference, amount_kobo, callback_url, secre
 def _checkout_config():
     """Return (secret, base_url), failing closed when misconfigured.
 
-    Staging must only ever use a Paystack test secret: a non-sk_test_ secret
-    in APP_ENV=staging is refused before any order row or provider call, so
-    staging can never take a real payment.
+    Staging refuses a live secret unless owner explicitly sets
+    ALLOW_LIVE_PAYMENTS=true (default off). Test secrets always allowed.
     """
     secret = os.environ.get("PAYSTACK_SECRET_KEY", "").strip()
     base_url = os.environ.get("PUBLIC_APP_URL", "").strip().rstrip("/")
     if not secret or not base_url.startswith("https://"):
         raise PaymentOrderError("checkout_not_configured", "Secure checkout is not configured.", 503)
-    if os.environ.get("APP_ENV", "").strip().lower() == "staging" and not secret.startswith("sk_test_"):
+    live_allowed = os.environ.get("ALLOW_LIVE_PAYMENTS", "").strip().lower() == "true"
+    if os.environ.get("APP_ENV", "").strip().lower() == "staging" and not secret.startswith("sk_test_") and not live_allowed:
         raise PaymentOrderError(
             "staging_test_key_required",
             "Staging checkout requires a Paystack test key.", 503)

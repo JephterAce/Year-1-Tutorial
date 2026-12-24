@@ -2056,6 +2056,12 @@ def global_search():
     return jsonify(result), 200
 
 
+@app.get("/payment-return")
+@app.get("/payment-return.html")
+def payment_return_page():
+    return send_from_directory(_FRONTEND_DIR, "payment-return.html")
+
+
 @app.get("/search")
 @app.get("/search.html")
 def search_bank_page():

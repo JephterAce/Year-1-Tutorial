@@ -144,4 +144,7 @@ def purge():
         return jsonify({"dry_run": False, "before": before,
                         "deleted": deleted, "after": after}), 200
     except Exception as exc:  # transaction rolls back on connection exit
-        return jsonify({"error": "purge_failed", "detail": type(exc).__name__}), 503
+        diag = getattr(exc, "diag", None)
+        return jsonify({"error": "purge_failed", "detail": type(exc).__name__,
+                        "constraint": getattr(diag, "constraint_name", None),
+                        "table": getattr(diag, "table_name", None)}), 503

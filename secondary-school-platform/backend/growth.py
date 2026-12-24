@@ -34,6 +34,22 @@ QUIET_START = time(21, 0)
 QUIET_END = time(7, 0)
 SENDING_ENABLED = False
 
+# Owner-approved defaults (Emmanuel, 2026-12-24). Sender identity is
+# recorded here; growth sending stays OFF until Brevo sender verification
+# / custom domain is complete. Transactional BREVO_SENDER_EMAIL env is
+# not changed to an unverified sender.
+APPROVED_DEFAULTS = {
+    "sender_name": "Think Tank Academy",
+    "sender_email": "thinktankacademynigeria@gmail.com",
+    "growth_sending_enabled": False,
+    "growth_sending_gate": "brevo_sender_verification_or_custom_domain",
+    "paystack_mode": "test_only_no_live",
+    "exam_dates": "configurable_official_dates_only_no_invented_dates",
+    "ambassador_rewards": "free_week_credits_non_cash",
+    "prize_rewards": "free_week_credits_non_cash",
+    "school_discounts": "per_school_owner_approval_only",
+}
+
 # Exact owner-set prices. Do not edit without owner approval.
 PRICES = {
     "normal_audio": "\u20a61,000",
@@ -428,6 +444,7 @@ def render_email(template_id, context=None, owned=None,
                          for line in lines],
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -828,6 +845,7 @@ def plan_schedule(state, now, horizon_days=14):
         "quiet_hours_lagos": "21:00-07:00",
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -896,6 +914,7 @@ def generate_referral_copy(first_name, referral_code, base_url=None,
         "telegram_text": share_text,
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -932,6 +951,7 @@ def referral_event_copy(event, first_name=None, owned=None):
                   + _footer(None)},
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1082,6 +1102,7 @@ def render_exam_campaign(exam, exam_date, today=None, context=None,
                  "link_path": "/test-centre.html"},
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1305,6 +1326,7 @@ def catalog(exam_dates=None):
         "tip_channels": list(TIP_CHANNELS),
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1467,6 +1489,7 @@ def ambassador_status(referrals_joined, opted_in=False):
         "enabled": FEATURE_FLAGS["ambassadors_enabled"],
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1506,6 +1529,7 @@ def generate_ambassador_copy(first_name, referral_code,
         "telegram_text": referral["telegram_text"],
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1645,6 +1669,7 @@ def build_parent_report(student_name, progress, consent, owned=None,
         "consent_checked": True,
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1697,6 +1722,7 @@ def low_data_plan(level="low", owned=None):
         "offers_shown": offer_lines(owned, ["podcast_audio"]),
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1728,6 +1754,7 @@ def low_data_copy(first_name=None, level="low", owned=None,
                   "cta_path": "/topics"},
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1790,6 +1817,7 @@ def prize_eligibility(streak_days=0, leaderboard_rank=None,
         "status": "preview_not_awarded",
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1827,6 +1855,7 @@ def prize_copy(first_name, streak_days=0, leaderboard_rank=None,
                   "cta_path": "/account.html"},
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1888,6 +1917,7 @@ def subject_bundle_quote(bundle_id, topic_count, owned=None,
         "enabled": FEATURE_FLAGS["subject_bundles_enabled"],
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 
@@ -1929,6 +1959,7 @@ def subject_bundle_copy(first_name, bundle_id, topic_count,
                   "cta_path": "/topics"},
         "preview_only": True,
         "sending_enabled": SENDING_ENABLED,
+        "approved_defaults": dict(APPROVED_DEFAULTS),
     }
 
 

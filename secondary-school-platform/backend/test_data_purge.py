@@ -81,7 +81,9 @@ def purge():
             if before["students_non_owner"] > 50 or before["payments"] > 200:
                 return jsonify({"error": "counts_too_large", "before": before}), 409
             if dry_run:
-                return jsonify({"dry_run": True, "before": before}), 200
+                return jsonify({"dry_run": True, "before": before,
+                                "payment_children": _fk_children(conn, "payment_transactions"),
+                                "student_children": _fk_children(conn, "students")}), 200
 
             deleted = {}
             # 1. Rows referencing payments: keep owner topic entitlements
@@ -132,8 +134,8 @@ def purge():
             )
             deleted["entitlements"] = deleted.get("entitlements", 0) + max(cur.rowcount, 0)
             # 3. All payment records + webhook log + test suggestions.
-            for table in ("payment_transactions", "payment_webhook_events",
-                          "student_suggestions"):
+            for table in ("payment_notification_outbox", "payment_transactions",
+                          "payment_webhook_events", "student_suggestions"):
                 exists = conn.execute(
                     "SELECT to_regclass(%s) AS t", (f"public.{table}",)
                 ).fetchone()["t"]

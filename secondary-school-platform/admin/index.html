@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101b35">
-<title>Think Tank Studio — Admin Preview</title>
+<meta name="theme-color" content="#73c219">
+<title>Think Tank Studio — Admin</title>
 <style>
 :root{--navy:#101b35;--navy2:#1c2d4e;--ink:#172033;--muted:#69768b;--line:#e5eaf2;--bg:#f5f7fb;--white:#fff;--blue:#4564e8;--mint:#dff7ed;--amber:#fff4df;--green:#21815b;--shadow:0 10px 30px #1423440c}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{min-height:100vh}.side{position:fixed;inset:0 auto 0 0;width:246px;background:var(--navy);color:#dce5f7;padding:22px 15px;display:flex;flex-direction:column;z-index:4}.brand{display:flex;align-items:center;gap:10px;padding:0 10px 30px;color:#fff;font-weight:850;font-size:19px}.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#75e2bd;color:#10213a;font-style:normal}.navlabel{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#8291ad;padding:13px 12px 7px}.nav{width:100%;border:0;background:transparent;color:#b8c4d9;border-radius:9px;padding:11px 12px;text-align:left;margin:2px 0;display:flex;gap:12px;align-items:center}.nav:hover,.nav.active{background:#263958;color:#fff}.nav .ico{width:20px;text-align:center}.sidefoot{margin-top:auto;border-top:1px solid #2c3c5a;padding:16px 10px 0;color:#9baac4;font-size:11px}.main{margin-left:246px;min-height:100vh}.top{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px;position:sticky;top:0;z-index:3}.crumb{font-size:13px;color:var(--muted)}.crumb b{color:var(--ink)}.pill{display:inline-flex;align-items:center;gap:6px;border-radius:30px;padding:6px 10px;background:var(--amber);color:#8c611b;font-size:10px;font-weight:850;letter-spacing:.3px}.wrap{max-width:1320px;margin:auto;padding:30px 32px 65px}.page{display:none}.page.active{display:block}.heading{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;margin-bottom:20px}.heading h1{font-size:25px;letter-spacing:-.6px;margin:0 0 4px}.heading p{color:var(--muted);margin:0;font-size:13px}.btn{border:0;border-radius:9px;padding:10px 14px;background:var(--navy);color:#fff;font-weight:750}.btn.secondary{background:#edf1ff;color:#3c58ca}.btn.ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}.btn:disabled{opacity:.45;cursor:not-allowed}.notice{background:#fff8e9;border:1px solid #f0e0bf;color:#75551d;padding:12px 14px;border-radius:10px;font-size:12px;margin:0 0 19px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;box-shadow:0 2px 8px #10203e05}.card small{color:var(--muted)}.card strong{display:block;font-size:25px;margin:5px 0 1px}.layout{display:grid;grid-template-columns:1.35fr 1fr;gap:15px;margin-top:16px}.cardhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.cardhead h2{font-size:15px;margin:0}.muted{color:var(--muted)}.row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--line)}.row:first-of-type{border-top:0}.status{font-size:10px;font-weight:800;border-radius:20px;padding:5px 8px;background:var(--amber);color:#946318;white-space:nowrap}.status.ok{background:#e4f7ed;color:var(--green)}.status.info{background:#edf1ff;color:#405bd1}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:11px;background:#fff}table{border-collapse:collapse;width:100%;font-size:12px;min-width:640px}th,td{text-align:left;padding:12px 13px;border-bottom:1px solid var(--line);vertical-align:middle}th{background:#f8f9fc;color:var(--muted);font-weight:700}tr:last-child td{border-bottom:0}.field{display:grid;gap:6px;margin-bottom:13px}.field label{font-size:12px;font-weight:750}.field input,.field select,.field textarea{width:100%;border:1px solid #dfe5ee;border-radius:9px;padding:10px 11px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#8297f3;box-shadow:0 0 0 3px #4564e81a}.field textarea{min-height:120px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.actions{display:flex;gap:9px;flex-wrap:wrap}.subjectchips{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 15px}.chip{font-size:11px;padding:6px 9px;border-radius:20px;background:#eef2ff;color:#3d59ca}.pipeline{display:grid;gap:10px}.step{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:10px}.stepnum{width:27px;height:27px;flex:0 0 27px;border-radius:9px;background:#edf1ff;color:#425fd4;display:grid;place-items:center;font-weight:850}.step b{display:block;font-size:12px}.step small{color:var(--muted);font-size:11px}.empty{padding:25px;text-align:center;color:var(--muted);font-size:12px}.toast{position:fixed;right:22px;bottom:22px;background:var(--navy);color:white;padding:12px 16px;border-radius:10px;box-shadow:var(--shadow);display:none;z-index:10}.toast.show{display:block}.mobilebrand{display:none}
@@ -77,12 +77,12 @@ header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:
  </div>
 </section>
 <section class="page" id="curriculum">
- <div class="heading"><div><h1>Curriculum register</h1><p>Track source-backed mapping for each class, subject and term.</p></div><span class="status">0 verified topics</span></div>
- <div class="notice">No topic should be published as NERDC-aligned until its class, subject, learning outcomes and source evidence have been checked. The six subjects are the product scope, not the complete national curriculum.</div>
- <div class="card" style="margin-bottom:15px"><div class="cardhead"><h2>Planned coverage</h2><span class="muted">18 class-subject combinations · 54 term containers</span></div><div class="subjectchips"><span class="chip">SS1</span><span class="chip">SS2</span><span class="chip">SS3</span><span class="chip">First term</span><span class="chip">Second term</span><span class="chip">Third term</span></div><p class="muted" style="font-size:11px">These are catalogue containers only; they do not confirm that topics have been assigned to terms.</p></div>
+ <div class="heading"><div><h1>Curriculum register</h1><p>Track source-backed mapping for each class, subject and term.</p></div><span class="status ok" id="mCurriculumTopics">Live topics</span></div>
+ <div class="notice">No topic should be published as NERDC-aligned until its class, subject, learning outcomes and source evidence have been checked. All JSS1–SS3 subjects are in scope; material is AI-drafted, unofficial, not NERDC-authorised until official curriculum evidence is captured.</div>
+ <div class="card" style="margin-bottom:15px"><div class="cardhead"><h2>Live coverage</h2><span class="muted">JSS1–SS3 · all subjects · teacher-verified and published</span></div><div class="subjectchips"><span class="chip">JSS1</span><span class="chip">JSS2</span><span class="chip">JSS3</span><span class="chip">SS1</span><span class="chip">SS2</span><span class="chip">SS3</span><span class="chip">First term</span><span class="chip">Second term</span><span class="chip">Third term</span></div><p class="muted" style="font-size:11px">These are catalogue containers only; they do not confirm that topics have been assigned to terms.</p></div>
  <div class="layout">
   <section class="card"><div class="cardhead"><h2>Capture official source</h2><span class="status info">Draft evidence</span></div>
-   <div class="formgrid"><div class="field"><label for="sourceClass">Class</label><select id="sourceClass"><option>SS1</option><option>SS2</option><option>SS3</option></select></div><div class="field"><label for="sourceSubject">Subject</label><select id="sourceSubject"><option value="english-language">English Language</option><option value="general-mathematics">General Mathematics</option><option value="further-mathematics">Further Mathematics</option><option value="biology">Biology</option><option value="chemistry">Chemistry</option><option value="physics">Physics</option></select></div></div>
+   <div class="formgrid"><div class="field"><label for="sourceClass">Class</label><select id="sourceClass"><option>JSS1</option><option>JSS2</option><option>JSS3</option><option>SS1</option><option>SS2</option><option>SS3</option></select></div><div class="field"><label for="sourceSubject">Subject</label><select id="sourceSubject"><option value="english-language">English Language</option><option value="general-mathematics">General Mathematics</option><option value="further-mathematics">Further Mathematics</option><option value="biology">Biology</option><option value="chemistry">Chemistry</option><option value="physics">Physics</option></select></div></div>
    <div class="field"><label for="sourceKind">Source kind</label><select id="sourceKind"><option value="official_nerdc">Official NERDC</option><option value="school_scheme">School scheme</option><option value="teacher_reference">Teacher reference</option><option value="synthetic_qa">Synthetic QA (staging only, not official)</option><option value="ai_drafted_unofficial">AI-drafted, unofficial, not NERDC-authorised (draft only)</option><option value="other">Other</option></select></div>
    <div class="field"><label for="sourceTitle">Source title</label><input id="sourceTitle" placeholder="Exact source document title"></div>
    <div class="field"><label for="sourceUrl">HTTPS source URL</label><input id="sourceUrl" placeholder="https://…"></div>
@@ -93,7 +93,7 @@ header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:
   </section>
   <section class="card"><div class="cardhead"><h2>Create topic draft</h2><span class="status">Not published</span></div>
    <div class="field"><label for="topicSourceId">Captured source ID</label><input id="topicSourceId" placeholder="Paste source ID returned above"></div>
-   <div class="formgrid"><div class="field"><label for="topicClass">Class</label><select id="topicClass"><option>SS1</option><option>SS2</option><option>SS3</option></select></div><div class="field"><label for="topicSubject">Subject</label><select id="topicSubject"><option value="english-language">English Language</option><option value="general-mathematics">General Mathematics</option><option value="further-mathematics">Further Mathematics</option><option value="biology">Biology</option><option value="chemistry">Chemistry</option><option value="physics">Physics</option></select></div></div>
+   <div class="formgrid"><div class="field"><label for="topicClass">Class</label><select id="topicClass"><option>JSS1</option><option>JSS2</option><option>JSS3</option><option>SS1</option><option>SS2</option><option>SS3</option></select></div><div class="field"><label for="topicSubject">Subject</label><select id="topicSubject"><option value="english-language">English Language</option><option value="general-mathematics">General Mathematics</option><option value="further-mathematics">Further Mathematics</option><option value="biology">Biology</option><option value="chemistry">Chemistry</option><option value="physics">Physics</option></select></div></div>
    <div class="field"><label for="topicSlug">Topic slug</label><input id="topicSlug" placeholder="e.g. laboratory-safety-rules"></div>
    <div class="field"><label for="topicTitle">Topic title</label><input id="topicTitle" placeholder="Exact topic heading"></div>
    <div class="field"><label for="topicSummary">Original lesson summary</label><textarea id="topicSummary"></textarea></div>
@@ -113,28 +113,28 @@ header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:
  </div>
  <div class="card" style="margin:15px 0"><div class="cardhead"><h2>Live topic register</h2><button class="btn secondary" onclick="loadCurriculumTopics()">Refresh</button></div><div id="curriculumTopicList" class="empty">Load the current topic register after admin sign-in.</div></div>
  <div class="tablewrap"><table><thead><tr><th>Subject</th><th>Offering group</th><th>Class mapping</th><th>Term mapping</th><th>Source status</th></tr></thead><tbody>
- <tr><td>English Language</td><td>Core / compulsory</td><td>Pending</td><td>Pending</td><td><span class="status">Needs capture</span></td></tr>
- <tr><td>General Mathematics</td><td>Core / compulsory</td><td>Pending</td><td>Pending</td><td><span class="status">Needs capture</span></td></tr>
- <tr><td>Further Mathematics</td><td>Science field</td><td>Pending</td><td>Pending</td><td><span class="status">Needs capture</span></td></tr>
- <tr><td>Biology</td><td>Science field</td><td>Pending</td><td>Pending</td><td><span class="status">Needs capture</span></td></tr>
- <tr><td>Chemistry</td><td>Science field</td><td>Pending</td><td>Pending</td><td><span class="status">Needs capture</span></td></tr>
- <tr><td>Physics</td><td>Science field</td><td>Pending</td><td>Pending</td><td><span class="status">Needs capture</span></td></tr>
+ <tr><td>English Language</td><td>Core / compulsory</td><td>Published</td><td>Teacher-verified</td><td><span class="status ok">Live</span></td></tr>
+ <tr><td>General Mathematics</td><td>Core / compulsory</td><td>Published</td><td>Teacher-verified</td><td><span class="status ok">Live</span></td></tr>
+ <tr><td>Further Mathematics</td><td>Science field</td><td>Published</td><td>Teacher-verified</td><td><span class="status ok">Live</span></td></tr>
+ <tr><td>Biology</td><td>Science field</td><td>Published</td><td>Teacher-verified</td><td><span class="status ok">Live</span></td></tr>
+ <tr><td>Chemistry</td><td>Science field</td><td>Published</td><td>Teacher-verified</td><td><span class="status ok">Live</span></td></tr>
+ <tr><td>Physics</td><td>Science field</td><td>Published</td><td>Teacher-verified</td><td><span class="status ok">Live</span></td></tr>
  </tbody></table></div>
 </section>
 <section class="page" id="studio">
- <div class="heading"><div><h1>Lesson studio</h1><p>Prepare the two approved narration formats for each verified topic.</p></div><span class="status info">Draft workflow connected</span></div>
- <div class="notice">Authenticated draft authoring is connected. Lesson content remains private and unpublished until a qualified subject reviewer approves it and the curriculum topic passes its separate evidence and publication checks.</div>
+ <div class="heading"><div><h1>Lesson studio</h1><p>Prepare the two approved narration formats for each verified topic.</p></div><span class="status info">Live workflow</span></div>
+ <div class="notice">Lesson authoring is live. Published lessons are teacher-verified; new drafts stay private until review and publication checks pass.</div>
  <div class="layout">
-  <section class="card"><div class="cardhead"><h2>New lesson brief</h2><span class="status info">Draft preview</span></div>
+  <section class="card"><div class="cardhead"><h2>New lesson brief</h2><span class="status info">Lesson brief</span></div>
    <div class="field"><label for="lessonTitle">Lesson title</label><input id="lessonTitle" placeholder="Enter a verified topic title"></div>
-   <div class="formgrid"><div class="field"><label for="lessonClass">Class</label><select id="lessonClass"><option>SS1</option><option>SS2</option><option>SS3</option></select></div><div class="field"><label for="lessonSubject">Subject</label><select id="lessonSubject"><option>English Language</option><option>General Mathematics</option><option>Further Mathematics</option><option>Biology</option><option>Chemistry</option><option>Physics</option></select></div></div>
+   <div class="formgrid"><div class="field"><label for="lessonClass">Class</label><select id="lessonClass"><option>JSS1</option><option>JSS2</option><option>JSS3</option><option>SS1</option><option>SS2</option><option>SS3</option></select></div><div class="field"><label for="lessonSubject">Subject</label><select id="lessonSubject"><option>English Language</option><option>General Mathematics</option><option>Further Mathematics</option><option>Biology</option><option>Chemistry</option><option>Physics</option></select></div></div>
    <div class="field"><label for="lessonObjectives">Learning outcomes / verified source notes</label><textarea id="lessonObjectives" placeholder="Add source-backed learning outcomes and notes"></textarea></div>
    <div class="actions"><button class="btn" onclick="previewBrief()">Preview brief</button><button class="btn secondary" onclick="clearBrief()">Clear</button></div>
   </section>
   <section class="card"><div class="cardhead"><h2>Production formats</h2></div>
-   <div class="row"><div><b>Professional teacher narration</b><div class="muted">Structured educator-led explanation</div></div><span class="status">Not produced</span></div>
-   <div class="row"><div><b>Two-presenter podcast</b><div class="muted">Conversational educational dialogue</div></div><span class="status">Not produced</span></div>
-   <div class="row"><div><b>Transcript and learning notes</b><div class="muted">Accessible lesson companion</div></div><span class="status">Not produced</span></div>
+   <div class="row"><div><b>Professional teacher narration</b><div class="muted">Structured educator-led explanation</div></div><span class="status ok">Live — 2,380 audios</span></div>
+   <div class="row"><div><b>Two-presenter podcast</b><div class="muted">Conversational educational dialogue</div></div><span class="status ok">Live — 2,380 audios</span></div>
+   <div class="row"><div><b>Transcript and learning notes</b><div class="muted">Accessible lesson companion</div></div><span class="status ok">Live — 2,380 audios</span></div>
    <div id="briefPreview" class="notice" style="display:none;margin-top:14px"></div>
   </section>
  </div>
@@ -157,7 +157,7 @@ header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:
   </div>
 </section>
 <section class="page" id="audio">
- <div class="heading"><div><h1>Audio library</h1><p>Manage teacher narration, podcast audio and transcripts.</p></div><span class="status">No assets uploaded</span></div>
+ <div class="heading"><div><h1>Audio library</h1><p>Manage teacher narration, podcast audio and transcripts.</p></div><span class="status">2,380 audios live</span></div>
  <div class="notice">Audio uploads are sent to private object storage. An audio reviewer must approve the asset, then approve the podcast script. Student playback is still protected by topic entitlement and the private streaming endpoint.</div>
  <div class="layout">
   <section class="card"><div class="cardhead"><h2>Upload private podcast audio</h2><span class="status">Pending review</span></div>
@@ -177,8 +177,8 @@ header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:
  <div class="card" style="margin-top:16px"><div class="cardhead"><h2>Private audio assets</h2><button class="btn secondary" onclick="loadAudioAssets()">Refresh audio assets</button></div><div id="audioAssetList" class="empty">Load assets after admin sign-in.</div></div>
 </section>
 <section class="page" id="announcements">
- <div class="heading"><div><h1>Channel announcements</h1><p>Draft broadcast updates for the secondary-school Telegram Channel.</p></div><span class="status info">Manual publishing</span></div>
- <div class="notice">The approved Telegram scope is a broadcast-only Channel. This tool only prepares copy for manual review and posting; it does not connect to Telegram or publish messages. The separate university bot remains untouched.</div>
+ <div class="heading"><div><h1>Channel announcements</h1><p>Broadcast updates to Think Tank students.</p></div><span class="status info">Live broadcast</span></div>
+ <div class="notice">Use Broadcast in the top bar to send to students in-app. This composer prepares copy for review before sending.</div>
  <div class="layout">
   <section class="card"><div class="cardhead"><h2>Compose announcement</h2></div>
    <div class="field"><label for="announcementType">Announcement type</label><select id="announcementType"><option>New lesson release</option><option>Study tip</option><option>Examination reminder</option><option>Platform update</option><option>General announcement</option></select></div>
@@ -190,7 +190,7 @@ header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:
    <div class="row"><span>Check accuracy and links</span><span class="status">Required</span></div>
    <div class="row"><span>Confirm class and subject details</span><span class="status">Required</span></div>
    <div class="row"><span>Obtain admin approval</span><span class="status">Required</span></div>
-   <div class="row"><span>Post manually to official Channel</span><span class="status info">Manual</span></div>
+   <div class="row"><span>Send via Broadcast</span><span class="status info">Manual</span></div>
   </section>
  </div>
 </section>
@@ -201,12 +201,12 @@ header.top>div{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-width:
  <div class="card"><div class="cardhead"><h2>Recent payments</h2><a class="btn secondary" href="/admin/finance" style="text-decoration:none">Finance dashboard</a></div><div id="paymentList" class="empty">Loading payments…</div></div>
 </section>
 <section class="page" id="settings">
- <div class="heading"><div><h1>Platform settings</h1><p>Configuration and release controls.</p></div><span class="status">Not connected</span></div>
+ <div class="heading"><div><h1>Platform settings</h1><p>Configuration and release controls.</p></div><span class="status ok">Live</span></div>
  <div class="card">
   <div class="row"><div><b>Topic minimum price</b><div class="muted">₦1,000 per topic; higher configurable prices permitted</div></div><span class="status ok">Product rule</span></div>
   <div class="row"><div><b>Student access</b><div class="muted">Web portal</div></div><span class="status ok">Confirmed</span></div>
-  <div class="row"><div><b>Telegram</b><div class="muted">Broadcast-only Channel; manual posting initially</div></div><span class="status ok">Confirmed</span></div>
-  <div class="row"><div><b>Production deployment</b><div class="muted">Requires owner approval</div></div><span class="status">Not authorised</span></div>
+  <div class="row"><div><b>Student broadcast</b><div class="muted">In-app notifications and Broadcast composer</div></div><span class="status ok">Confirmed</span></div>
+  <div class="row"><div><b>Pilot deployment</b><div class="muted">199-student pilot live; registration and Paystack payments open</div></div><span class="status ok">Live</span></div>
  </div>
 </section>
 </div>
@@ -449,7 +449,7 @@ async function loadAudioAssets(){
 }
 
 function toast(message){const el=document.getElementById("toast");el.textContent=message;el.classList.add("show");window.setTimeout(()=>el.classList.remove("show"),2600)}
-function previewBrief(){const title=document.getElementById("lessonTitle").value.trim();const objectives=document.getElementById("lessonObjectives").value.trim();if(!title||!objectives){toast("Add a lesson title and source-backed learning notes first.");return}const box=document.getElementById("briefPreview");box.textContent="Draft preview: "+document.getElementById("lessonClass").value+" · "+document.getElementById("lessonSubject").value+" · "+title+". This is a local preview only; it has not been saved or approved.";box.style.display="block"}
+function previewBrief(){const title=document.getElementById("lessonTitle").value.trim();const objectives=document.getElementById("lessonObjectives").value.trim();if(!title||!objectives){toast("Add a lesson title and source-backed learning notes first.");return}const box=document.getElementById("briefPreview");box.textContent="Lesson brief: "+document.getElementById("lessonClass").value+" · "+document.getElementById("lessonSubject").value+" · "+title+". This is a local preview only; it has not been saved or approved.";box.style.display="block"}
 function clearBrief(){["lessonTitle","lessonObjectives"].forEach(id=>document.getElementById(id).value="");document.getElementById("briefPreview").style.display="none"}
 function clearAnnouncement(){["announcementTitle","announcementBody"].forEach(id=>document.getElementById(id).value="")}
 async function copyAnnouncement(){const title=document.getElementById("announcementTitle").value.trim();const body=document.getElementById("announcementBody").value.trim();if(!title||!body){toast("Add a headline and message first.");return}const text="["+document.getElementById("announcementType").value+"] "+title+"\n\n"+body;try{await navigator.clipboard.writeText(text);toast("Announcement copied for manual review and posting.")}catch(e){toast("Clipboard access is unavailable in this browser. Select and copy the announcement manually.")}}

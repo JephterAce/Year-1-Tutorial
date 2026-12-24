@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101b35">
+<meta name="theme-color" content="#73c219">
 <title>Think Tank — JSS1 to SS3 lessons that finally click</title>
 <style>
 :root{--navy:#101b35;--navy2:#172746;--ink:#172033;--muted:#68758b;--line:#e7ebf2;--paper:#f6f8fc;--white:#fff;--blue:#4263eb;--mint:#dff7ed;--gold:#f4c66a;--shadow:0 12px 35px #15264a12}
@@ -12,7 +12,7 @@
 @media(max-width:760px){.sidebar{width:72px;padding:18px 9px}.brand{padding:0 9px 27px}.brandname,.navlabel,.nav span:not(.ico),.sidebottom{display:none}.nav{justify-content:center;padding:12px 8px}.main{margin-left:72px}.topbar{padding:0 16px;height:64px}.search{width:145px}.content{padding:22px 15px 50px}.welcome{padding:23px 20px;display:block}.welcome h1{font-size:24px}.welcome .cta{margin-top:18px}.subjects{grid-template-columns:repeat(2,1fr);gap:9px}.subject{padding:13px}.lower{grid-template-columns:1fr}.cataloggrid{grid-template-columns:1fr}.stats{gap:9px}.stat{padding:13px}.stat strong{font-size:21px}}
 @media(max-width:390px){.search{width:112px}.crumb{font-size:11px}.subjects{grid-template-columns:1fr 1fr}}
 </style>
-<link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#101b35"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Teacher rushed the topic? Think Tank helps Nigerian JSS1 to SS3 students understand it step by step, with clear audio lessons, lesson notes, practice and honest WAEC/JAMB preparation. AI-drafted, unofficial, not NERDC-authorised."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank — lessons that finally click (JSS1 to SS3)"><meta property="og:description" content="Teacher rushed the topic? Think Tank helps Nigerian JSS1 to SS3 students understand it step by step, with clear audio lessons, lesson notes, practice and honest WAEC/JAMB preparation. AI-drafted, unofficial, not NERDC-authorised."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank — lessons that finally click (JSS1 to SS3)"><meta name="twitter:description" content="Teacher rushed the topic? Think Tank helps Nigerian JSS1 to SS3 students understand it step by step, with clear audio lessons, lesson notes, practice and honest WAEC/JAMB preparation. AI-drafted, unofficial, not NERDC-authorised."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script><link rel="canonical" href="/"><meta name="robots" content="index,follow"><meta property="og:url" content="/"><meta property="og:locale" content="en_NG"><meta name="twitter:image" content="/og-image.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Think Tank","description":"JSS1 to SS3 audio lessons, notes and exam practice for Nigerian students.","inLanguage":"en-NG"}</script></head>
+<link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#73c219"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Teacher rushed the topic? Think Tank helps Nigerian JSS1 to SS3 students understand it step by step, with clear audio lessons, lesson notes, practice and honest WAEC/JAMB preparation. AI-drafted, unofficial, not NERDC-authorised."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank — lessons that finally click (JSS1 to SS3)"><meta property="og:description" content="Teacher rushed the topic? Think Tank helps Nigerian JSS1 to SS3 students understand it step by step, with clear audio lessons, lesson notes, practice and honest WAEC/JAMB preparation. AI-drafted, unofficial, not NERDC-authorised."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank — lessons that finally click (JSS1 to SS3)"><meta name="twitter:description" content="Teacher rushed the topic? Think Tank helps Nigerian JSS1 to SS3 students understand it step by step, with clear audio lessons, lesson notes, practice and honest WAEC/JAMB preparation. AI-drafted, unofficial, not NERDC-authorised."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script><link rel="canonical" href="/"><meta name="robots" content="index,follow"><meta property="og:url" content="/"><meta property="og:locale" content="en_NG"><meta name="twitter:image" content="/og-image.svg"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Think Tank","description":"JSS1 to SS3 audio lessons, notes and exam practice for Nigerian students.","inLanguage":"en-NG"}</script></head>
 <body>
 <div class="shell">
 <aside class="sidebar">
@@ -229,7 +229,7 @@ async function loadPodcastLibrary(){
  try{
   const data=await studentApi('/api/v1/student/podcasts');
   const items=data.items||[];target.replaceChildren();
-  if(!items.length){target.textContent='No approved podcast is in your account yet. Episodes appear here only after the lesson, script and private audio have all passed review — we will not serve you half-done work.';return}
+  if(!items.length){target.textContent='No podcast in your account yet. Buy Podcast for a topic and it will appear here, ready to stream.';return}
   items.forEach(item=>{
    const row=document.createElement('article');row.style.cssText='display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid #e7ebf2';
    const icon=document.createElement('div');icon.textContent='P';icon.setAttribute('aria-hidden','true');icon.style.cssText='width:42px;height:42px;border-radius:12px;background:#edf2ff;color:#4562dc;display:grid;place-items:center;font-size:21px';
@@ -418,7 +418,7 @@ async function renderCatalog(){
   if(requestId!==catalogueRequest)return;
   catalogueApiItems=Array.isArray(payload.items)?payload.items:[];
   if(!catalogueApiItems.length){
-   grid.textContent=payload.is_demo?'No sample topic match your search, and the live catalogue never connect yet.':'No approved lesson is published for this filter yet. Try another subject or class — more are coming after teacher review.';
+   grid.textContent=payload.is_demo?'No topic matches that search yet. Try another subject or class.':'No lesson matches this filter. Try another subject or class.';
    return;
   }
   grid.replaceChildren();
@@ -426,7 +426,7 @@ async function renderCatalog(){
    const card=document.createElement('article');card.className='catalogcard';
    const meta=document.createElement('small');meta.style.color='#66748a';
    meta.textContent=(topic.subject||'Subject')+' · '+(topic.class_level||classLevel)+' · '+(topic.term||'Term allocation pending');
-   const title=document.createElement('h3');title.textContent=topic.title||'Lesson title coming soon';
+   const title=document.createElement('h3');title.textContent=topic.title||'Lesson';
    const summary=document.createElement('p');summary.textContent=topic.summary||'Open this lesson to see what you will learn.';
    const footer=document.createElement('div');footer.style.cssText='display:flex;justify-content:space-between;align-items:center';
    const price=document.createElement('span');price.className='price';
@@ -441,12 +441,12 @@ async function renderCatalog(){
   if(!fallback.length){grid.textContent='Catalogue is not available right now. Check your connection and try again.';return;}
   fallback.forEach(x=>{
    const card=document.createElement('article');card.className='catalogcard';
-   const meta=document.createElement('small');meta.textContent=x[0]+' · '+classLevel+' · Preview only';
+   const meta=document.createElement('small');meta.textContent=x[0]+' · '+classLevel;
    const title=document.createElement('h3');title.textContent=x[1];
    const summary=document.createElement('p');summary.textContent=x[2];
    const footer=document.createElement('div');footer.style.cssText='display:flex;justify-content:space-between;align-items:center';
    const price=document.createElement('span');price.className='price';price.textContent='Sample price ₦'+Number(x[4]).toLocaleString('en-NG');
-   const button=document.createElement('button');button.textContent='See preview';button.addEventListener('click',()=>alert(x[1]+'\\n\\nPreview only. The live catalogue is not available right now.'));
+   const button=document.createElement('button');button.textContent='See preview';button.addEventListener('click',()=>alert(x[1]));
    footer.append(price,button);card.append(meta,title,summary,footer);grid.append(card);
   });
  }

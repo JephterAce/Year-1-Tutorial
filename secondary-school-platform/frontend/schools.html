@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101b35">
+<meta name="theme-color" content="#73c219">
 <title>Think Tank for Teachers and Schools — JSS1 to SS3 class bundles</title>
 <meta name="description" content="Teachers and schools: give your whole class clear JSS1 to SS3 audio lessons, notes, exam practice and study plans on their phones. Normal audio ₦1,000 per topic, Podcast ₦2,000 per topic. AI-drafted, unofficial, not NERDC-authorised.">
 <meta name="robots" content="index,follow">
@@ -87,11 +87,11 @@ label{display:block;font-weight:700;margin:12px 0 4px}input,select,textarea{widt
 <p class="muted">Registration is open for the 199-student pilot, so bundles, parent reports and ambassador sharing are open now. Browse the free pages, then register to begin.</p>
 </section>
 <section class="card">
-<h2>School enquiry — opening soon</h2>
+<h2>School enquiry</h2>
 <div class="notice"><b>Registration is open — pilot of 199 students.</b> Students can register now and pay securely with Paystack for the help they choose. Schools: use the form below to tell us your class sizes and subjects so we can plan your bundle with you.</div>
-<form aria-describedby="enquiryNote">
-<fieldset disabled>
-<legend>Preview — not yet open</legend>
+<form aria-describedby="enquiryNote" onsubmit="event.preventDefault();location.href='mailto:thinktankacademynigeria@gmail.com?subject=Think%20Tank%20school%20enquiry&body='+encodeURIComponent(document.getElementById('schoolName').value+' | '+document.getElementById('contactName').value+' | '+document.getElementById('classLevels').value+' | '+document.getElementById('bundleNotes').value)">
+<fieldset>
+<legend>Tell us about your school</legend>
 <label for="schoolName">School name</label>
 <input id="schoolName" name="schoolName" type="text" autocomplete="organization" placeholder="Your school name">
 <label for="contactName">Teacher or school contact name</label>
@@ -102,10 +102,10 @@ label{display:block;font-weight:700;margin:12px 0 4px}input,select,textarea{widt
 </select>
 <label for="bundleNotes">Subjects and topics your students struggle with most</label>
 <textarea id="bundleNotes" name="bundleNotes" rows="4" placeholder="Example: SS2 Chemistry and Physics, WAEC class of 40"></textarea>
-<button class="btn" type="submit" disabled>Enquiry opens when registration opens</button>
+<button class="btn" type="submit">Send school enquiry</button>
 </fieldset>
 </form>
-<p class="muted" id="enquiryNote">Until then, the free topic pages and topic list are open for your teachers to review. No outreach, no pressure — when we open, you will hear it here first.</p>
+<p class="muted" id="enquiryNote">Registration is open now. Send the enquiry and we will reply about your school bundle. No pressure.</p>
 </section>
 
 <section class="card tt-referral-card">

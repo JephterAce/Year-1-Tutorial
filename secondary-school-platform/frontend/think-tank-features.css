@@ -218,3 +218,24 @@ html[data-theme="dark"] aside.sidebar,html[data-theme="dark"] .sidebar,html[data
 html[data-theme="dark"] .sidebar a,html[data-theme="dark"] .sidebar .nav,html[data-theme="dark"] .sidebar .navlabel,html[data-theme="dark"] .sidebar .sidebottom,html[data-theme="dark"] .sidebar .brand{color:#dbecc8!important}
 html[data-theme="dark"] .sidebar .nav.active,html[data-theme="dark"] .sidebar .nav:hover{background:#243d12!important;color:#ffffff!important}
 html[data-theme="dark"] header,html[data-theme="dark"] header.top,html[data-theme="dark"] .topbar{background:#14200e!important;color:#eef6e4!important}
+
+/* Full audit 2026-12-24: white/subtle light green everywhere, no navy/dark
+   sidebars, small icons, toolbar never overlaps headings. */
+.side{background:#ffffff!important;color:#24331c!important;border-right:1px solid #e2eed6}
+.side .nav{color:#33452a!important;min-height:38px;padding:8px 10px;font-size:13px}
+.side .nav.active,.side .nav:hover{background:#f2f8ea!important;color:#2f4a12!important}
+.side .brand,.side .navlabel,.side .sidefoot{color:#64755c!important}
+html[data-theme="dark"] .side{background:#14200e!important;color:#eef6e4!important;border-color:#33452a}
+html[data-theme="dark"] .side .nav{color:#dbecc8!important}
+html[data-theme="dark"] .side .nav.active,html[data-theme="dark"] .side .nav:hover{background:#243d12!important;color:#fff!important}
+header{background:#ffffff!important;color:#24331c!important;border-bottom:1px solid #e2eed6}
+header a,header b{color:#2f4a12!important}
+html[data-theme="dark"] header{background:#14200e!important;color:#eef6e4!important;border-color:#33452a}
+html[data-theme="dark"] header a,html[data-theme="dark"] header b{color:#eef6e4!important}
+header.top,.topbar{height:auto!important;min-height:52px;flex-wrap:wrap!important;gap:8px;padding-top:8px;padding-bottom:8px;align-items:center}
+.tt-tools{position:static!important;flex-wrap:wrap;max-width:100%}
+.tt-tools.tt-fixed{position:fixed!important;top:auto;bottom:76px;right:8px;z-index:1250}
+.heading{clear:both}
+.ico,.nav .ico{font-size:15px!important;width:18px;flex:0 0 18px;text-align:center}
+img.tt-logo{background:transparent!important}
+@media(max-width:860px){.tt-tools.tt-fixed{bottom:150px}}

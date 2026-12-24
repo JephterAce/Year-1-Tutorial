@@ -186,9 +186,10 @@ def render_topic_page(topic, base_url):
         + '<a class="btn" href="/account.html?ref=' + PLACEHOLDER_REF + '">Start learning</a>'
         + '<a class="btn alt" href="/topics">Browse all topics</a>'
         + '<a class="btn alt" href="/schools.html">For teachers and schools</a>'
-        + '<p class="muted">Registration is currently off while we finish '
-          "staging checks: this free page and the topic list are "
-          "open now, and paid unlocks open when pilot registration opens.</p>"
+        + '<p class="muted">Good news — registration is open now for our '
+          "pilot of 199 students: browse this free page and the topic list, "
+          "register when you are ready, then unlock only the help you choose "
+          "and pay securely with Paystack.</p>"
         + _share_buttons(canonical, title)
         + "</section>"
         + ('<section class="card"><h2>More {} {} topics</h2><ul>{}</ul></section>'.format(
@@ -233,8 +234,8 @@ def render_topics_index(base_url):
           "\u20a62,000 per topic. Add All-Access \u20a64,000 per week, "
           "Fun Zone \u20a62,000 per service per week, or TEST DRILLER "
           "\u20a65,000 per week per exam only when you need them. "
-          "Registration is currently off on staging, so paid unlocks open "
-          "when pilot registration opens.</p>"
+          "Registration is open for the 199-student pilot, so register now "
+          "and pay securely with Paystack for the help you choose.</p>"
           '<p><a class="btn" href="/modules.html">All topics by class</a>'
           '<a class="btn alt" href="/schools.html">For teachers and schools</a></p></section>'
         + "".join(sections)

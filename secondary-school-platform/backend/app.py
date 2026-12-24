@@ -1569,6 +1569,8 @@ from admin_data_exports import admin_exports
 app.register_blueprint(admin_exports)
 from admin_moderation import admin_moderation
 app.register_blueprint(admin_moderation)
+from student_database_export import student_database_export
+app.register_blueprint(student_database_export)
 
 
 # Private lesson audio: signed access is scoped to an approved asset and active entitlement.
@@ -2343,22 +2345,6 @@ def admin_verification_page():
     response=send_from_directory(_ADMIN_DIR,"verification.html")
     response.headers["Cache-Control"]="no-store"; return response
 
-# TEMPORARY one-time owner batch publish 2026-12-24; remove after run.
-@app.post("/api/v1/admin/staging-teacher-publish-all")
-def staging_teacher_publish_all():
-    import hashlib,hmac,os
-    if os.environ.get("APP_ENV","").strip().lower()!="staging":
-        return jsonify({"error":"not_found"}),404
-    supplied=request.headers.get("X-Import-Token","")
-    digest=hashlib.sha256(supplied.encode()).hexdigest()
-    if not hmac.compare_digest(digest,"77019e0ba64d87057f6a9c7399f822648b5828fc7663badc3e6e3b237a9554d1"):
-        return jsonify({"error":"unauthenticated"}),401
-    try:
-        from teacher_verification import approve_all_and_publish
-        return jsonify(approve_all_and_publish()),200
-    except Exception:
-        app.logger.exception("Teacher publish-all failed")
-        return jsonify({"error":"publish_all_failed"}),503
 
 @app.get("/api/v1/student/podcasts")
 def student_podcast_library():

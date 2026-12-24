@@ -93,7 +93,10 @@ def purge():
                         "UPDATE entitlements SET payment_id = NULL WHERE student_id = %s",
                         (owner_id,),
                     )
-                    cur = conn.execute("DELETE FROM entitlements WHERE student_id <> %s", (owner_id,))
+                    cur = conn.execute(
+                        "DELETE FROM entitlements WHERE student_id IS DISTINCT FROM %s",
+                        (owner_id,),
+                    )
                 else:
                     cur = conn.execute(
                         sql.SQL("DELETE FROM {}").format(sql.Identifier(table))
@@ -108,7 +111,7 @@ def purge():
                     continue
                 if column in _OWN_COLUMNS:
                     cur = conn.execute(
-                        sql.SQL("DELETE FROM {} WHERE {} <> %s").format(
+                        sql.SQL("DELETE FROM {} WHERE {} IS DISTINCT FROM %s").format(
                             sql.Identifier(table), sql.Identifier(column)
                         ),
                         (owner_id,),
@@ -122,6 +125,12 @@ def purge():
                         ),
                         (owner_id,),
                     )
+            # Any entitlement still pointing at a payment is not an owner
+            # admin grant (those were nulled above); remove it so payments go.
+            cur = conn.execute(
+                "DELETE FROM entitlements WHERE payment_id IS NOT NULL"
+            )
+            deleted["entitlements"] = deleted.get("entitlements", 0) + max(cur.rowcount, 0)
             # 3. All payment records + webhook log + test suggestions.
             for table in ("payment_transactions", "payment_webhook_events",
                           "student_suggestions"):

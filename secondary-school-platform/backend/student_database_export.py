@@ -326,6 +326,9 @@ def download_student_database():
     session, error = _admin("export.download")
     if error:
         return error
+    if os.environ.get("BULK_EXPORTS_PAUSED", "").strip().lower() in {"1", "true", "yes", "on"}:
+        return jsonify({"error": "bulk_exports_paused",
+                        "message": "Bulk exports are paused to protect the free database allowance. They resume in January."}), 503
     fmt = (request.args.get("format") or "xlsx").strip().lower()
     if fmt not in {"csv", "xlsx"}:
         return jsonify({"error": "invalid_format", "allowed": ["csv", "xlsx"]}), 400

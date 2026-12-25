@@ -4,6 +4,7 @@ DATABASE_URL is supplied by the deployment environment and must never be committ
 The connection string should use TLS and a least-privilege application database role.
 """
 import os
+import time
 from contextlib import contextmanager
 
 import psycopg
@@ -160,7 +161,21 @@ def database_ready():
         return False
 
 
+_CATALOGUE_CACHE = {}
+_CATALOGUE_TTL = 900  # 15 min: catalogue changes rarely; cuts Neon transfer
+
 def list_published_topics(class_level=None, subject_slug=None, term_number=None, search=None):
+    _key = (class_level, subject_slug, term_number, (search or "").lower())
+    _hit = _CATALOGUE_CACHE.get(_key)
+    if _hit and time.monotonic() - _hit[0] < _CATALOGUE_TTL:
+        return [dict(r) for r in _hit[1]]
+    rows = _list_published_topics_uncached(class_level, subject_slug, term_number, search)
+    if len(_CATALOGUE_CACHE) > 200:
+        _CATALOGUE_CACHE.clear()
+    _CATALOGUE_CACHE[_key] = (time.monotonic(), [dict(r) for r in rows])
+    return rows
+
+def _list_published_topics_uncached(class_level=None, subject_slug=None, term_number=None, search=None):
     clauses = [
         "t.status = 'published'",
         "t.curriculum_status = 'published'",

@@ -43,8 +43,12 @@ def serialise_topic(row):
 def health():
     if not os.environ.get("DATABASE_URL"):
         return jsonify({"status": "ok", "service": "secondary-school-api", "mode": "demo"})
-    from database import database_ready
-    if not database_ready():
+    import time as _time
+    _hc = globals().setdefault("_HEALTH_CACHE", {})
+    if _time.monotonic() - _hc.get("at", 0) >= 60:
+        from database import database_ready
+        _hc.update(ok=bool(database_ready()), at=_time.monotonic())
+    if not _hc.get("ok"):
         return jsonify({"status": "degraded", "service": "secondary-school-api", "database": "unavailable"}), 503
     return jsonify({"status": "ok", "service": "secondary-school-api", "mode": "database"})
 
@@ -2580,14 +2584,20 @@ def course_modules():
     # draft/entitlement access). Anonymous catalogue stays plain titles.
     if _current_student() and os.environ.get("DATABASE_URL"):
         try:
-            from database import connection
-            with connection() as conn:
-                rows = conn.execute(
-                    """SELECT t.id,t.title,t.class_level,s.slug AS subject_slug
-                       FROM topics t JOIN subjects s ON s.id=t.subject_id
-                       WHERE t.status<>'archived'""").fetchall()
-            index = {(r["subject_slug"], r["class_level"], r["title"]): str(r["id"])
-                     for r in rows}
+            import time as _time
+            _cache = globals().setdefault("_MODULES_INDEX_CACHE", {})
+            if _cache.get("index") and _time.monotonic() - _cache.get("at", 0) < 900:
+                index = _cache["index"]
+            else:
+                from database import connection
+                with connection() as conn:
+                    rows = conn.execute(
+                        """SELECT t.id,t.title,t.class_level,s.slug AS subject_slug
+                           FROM topics t JOIN subjects s ON s.id=t.subject_id
+                           WHERE t.status<>'archived'""").fetchall()
+                index = {(r["subject_slug"], r["class_level"], r["title"]): str(r["id"])
+                         for r in rows}
+                _cache.update(index=index, at=_time.monotonic())
             for group in data.get("groups", []):
                 group["topic_links"] = [
                     {"title": title,

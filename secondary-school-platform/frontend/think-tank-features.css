@@ -239,3 +239,26 @@ header.top,.topbar{height:auto!important;min-height:52px;flex-wrap:wrap!importan
 .ico,.nav .ico{font-size:15px!important;width:18px;flex:0 0 18px;text-align:center}
 img.tt-logo{background:transparent!important}
 @media(max-width:860px){.tt-tools.tt-fixed{bottom:150px}}
+
+/* Floating Fun Zone button + pop-up journey sheet (opposite help bot) */
+.tt-fun-btn{position:fixed;left:14px;bottom:14px;z-index:1300;min-height:52px;padding:13px 20px;border:3px solid #fff;border-radius:99px;background:#73c219;color:#1e3305;font:inherit;font-weight:900;cursor:pointer;box-shadow:0 12px 32px #0f1a3a55}
+.tt-fun-btn:hover,.tt-fun-btn:focus-visible{background:#8fd63a;outline:3px solid #2f4a12;outline-offset:2px}
+.tt-fun-sheet{position:fixed;left:14px;bottom:78px;z-index:1301;width:min(430px,calc(100vw - 28px));max-height:min(78vh,680px);overflow:auto;background:var(--white,#fff);color:var(--ink,#24331c);border:2px solid #73c219;border-radius:20px;box-shadow:0 24px 60px #0f1a3a40;padding:16px}
+.tt-fun-sheet[hidden]{display:none}
+.tt-fun-sheet h2{margin:0}.tt-fun-sheet h3{margin:16px 0 8px}
+.tt-fun-status{background:#f4fae8;border:1px solid #d9efbd;border-radius:12px;padding:11px 13px;font-weight:700}
+html[data-theme="dark"] .tt-fun-status{background:#243d12;border-color:#3a5a1e}
+.tt-fun-search{font:inherit;padding:12px;border:2px solid #73c219;border-radius:12px;width:100%;box-sizing:border-box;margin:10px 0 4px;background:inherit;color:inherit}
+.tt-fun-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.tt-fun-grid button{display:block;text-align:left;background:#f4fae8;border:1px solid #b9d69a;color:#24331c;border-radius:14px;padding:12px;font:inherit;font-weight:800;cursor:pointer;min-height:52px}
+.tt-fun-grid button small{display:block;font-weight:600;color:#5c7350;margin-top:2px}
+.tt-fun-grid button:hover,.tt-fun-grid button:focus-visible{border-color:#73c219;background:#eaf6d8;outline:none}
+html[data-theme="dark"] .tt-fun-grid button{background:#243d12;color:#eef6e4;border-color:#3a5a1e}
+html[data-theme="dark"] .tt-fun-grid button small{color:#b9d69a}
+.tt-fun-locked{border:1px solid #f4d98c;background:#fffaf0;border-radius:14px;padding:12px;margin:10px 0}
+html[data-theme="dark"] .tt-fun-locked{background:#33290f}
+@media(max-width:860px){
+ .tt-fun-btn{left:10px;bottom:152px;min-height:48px;padding:11px 17px}
+ .tt-fun-sheet{left:10px;bottom:212px;width:calc(100vw - 20px);max-height:62vh}
+}
+@media print{.tt-fun-btn,.tt-fun-sheet{display:none!important}}

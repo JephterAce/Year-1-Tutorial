@@ -397,6 +397,7 @@
       }).catch(function(){msg.textContent="Network wahala small. Try again.";});
     });
   }
+  window.__ttOpenSuggest=openSuggest;
   var suggestBtn=document.getElementById("ttSuggestBtn");
   if(suggestBtn)suggestBtn.addEventListener("click",openSuggest);
   if(!isAdmin&&cookie("learnwise_csrf")){
@@ -624,7 +625,191 @@
           }).catch(function () { botMsg("Network wahala small. Try again, champion.", false); });
       });
     }
+    window.__ttOpenBot=openBot;
     document.getElementById("ttBotBtn").addEventListener("click", openBot);
+  }
+
+
+  /* --- Floating Fun Zone button + pop-up journey sheet (student pages) --- */
+  if (!isAdmin) {
+    var FUN_GROUPS = [
+      ["Free to start", [
+        ["Daily Challenge", "Five minutes, protect your streak", "daily-challenge", "quiz daily challenge questions", ""],
+        ["Leaderboard and Streaks", "See where you stand", "leaderboard", "leaderboard streak rank champions prizes", ""],
+        ["My Badges", "Small wins, big proof", "badges", "badges awards xp level", ""],
+        ["3-Minute Lesson Cards", "Quick revision, small data", "lesson-cards", "lesson cards revision meme quick", ""],
+        ["Invite a Friend", "Earn bonus XP together", "invite", "invite refer friend referral code", ""],
+        ["My Avatar", "Choose your character", "avatar", "avatar character face profile", ""],
+        ["Course Modules", "Free lessons for your class", "/modules.html", "modules lessons subjects course free", ""],
+        ["Module After-Tests", "Free, always", "/test-centre.html", "after test module test free practice", ""],
+        ["Suggest a Topic", "Tell us what you need next", "suggest", "suggest idea topic request", ""],
+        ["Help Bot", "Ask anything, champion", "helpbot", "help bot ask question tutor", ""]
+      ]],
+      ["Fun Zone Pass", [
+        ["Study Partners", "₦2,000/week — read with your people", "study-partners", "partner study partners friends group", "study_partners"],
+        ["Exam Plan", "₦2,000/week — daily direction", "exam-plan", "exam plan countdown timetable waec jamb dates", "exam_plan"],
+        ["All-Access", "₦4,000/week — Partners + Exam Plan", "plans", "all access bundle both join upgrade price pay", "all_access"],
+        ["1v1 Battle", "Challenge a friend, same questions", "battle", "battle 1v1 versus friend code game", ""],
+        ["Exam Countdown", "Know where you stand", "countdown", "countdown predicted score exam date", ""]
+      ]],
+      ["TEST DRILLER", [
+        ["TEST DRILLER", "₦5,000/week per exam — practise like exam day", "/test-centre.html", "test driller jamb waec neco exam practice questions", ""],
+        ["Join / Upgrade", "Clear prices, secure checkout", "plans", "join upgrade price pay plans subscribe", ""]
+      ]]
+    ];
+    var funStatus = null, funKnown = false, funLoaded = false;
+    function funActive(code) {
+      if (!funStatus) return false;
+      var s = funStatus.services || {};
+      function on(e) { return !!(e && (typeof e === "object" ? e.active : e)); }
+      return on(s[code]) || (code !== "all_access" && on(s.all_access)) ||
+        (code === "all_access" && !!funStatus.active) ||
+        (code !== "all_access" && !!funStatus.active);
+    }
+    function funExpiry(code) {
+      var s = (funStatus && funStatus.services) || {};
+      var e = s[code] || s.all_access;
+      return e && typeof e === "object" ? (e.expires_at || e.expiry || e.ends_at) : null;
+    }
+    var funBtn = document.createElement("button");
+    funBtn.type = "button";
+    funBtn.id = "ttFunBtn";
+    funBtn.className = "tt-fun-btn";
+    funBtn.textContent = "Fun Zone";
+    funBtn.title = "Open Fun Zone — begin your journey";
+    funBtn.setAttribute("aria-label", "Open Fun Zone — begin your journey");
+    funBtn.setAttribute("aria-haspopup", "dialog");
+    document.body.appendChild(funBtn);
+
+    var sheet = document.createElement("section");
+    sheet.id = "ttFunSheet";
+    sheet.className = "tt-fun-sheet";
+    sheet.hidden = true;
+    sheet.setAttribute("role", "dialog");
+    sheet.setAttribute("aria-label", "Fun Zone — begin your journey");
+    document.body.appendChild(sheet);
+
+    function funGo(target) {
+      closeFun();
+      if (target === "suggest") { if (window.__ttOpenSuggest) window.__ttOpenSuggest(); return; }
+      if (target === "helpbot") { if (window.__ttOpenBot) window.__ttOpenBot(); return; }
+      if (target.charAt(0) === "/") { location.href = target; return; }
+      if (/fun\.html$/.test(location.pathname) || location.pathname === "/fun") {
+        var el = document.getElementById(target);
+        if (el) { el.scrollIntoView({ behavior: "smooth", block: "start" });
+          history.replaceState(null, "", "#" + target); return; }
+      }
+      location.href = "/fun.html#" + target;
+    }
+    function statusHtml() {
+      if (!funLoaded) return "Checking your Fun Zone status…";
+      if (!funKnown) return 'Free start is open now: Daily Challenge, Leaderboard, Lesson Cards and Modules. <a href="/account.html">Sign in</a> to save XP and unlock your pass.';
+      var parts = [];
+      [["study_partners", "Study Partners"], ["exam_plan", "Exam Plan"],
+       ["all_access", "All-Access"]].forEach(function (p) {
+        if (funActive(p[0])) parts.push(p[1] +
+          (funExpiry(p[0]) ? " until " + new Date(funExpiry(p[0])).toLocaleDateString() : ""));
+      });
+      return parts.length
+        ? "Your Fun Zone is active: " + esc(parts.join(" · ")) + ". Tap any option and continue, champion."
+        : "Free start is open now: Daily Challenge, Leaderboard, Lesson Cards and Modules. Fun Zone Pass options are below whenever you are ready.";
+    }
+    function renderFun(lockedLabel) {
+      var html = '<div class="tt-row"><h2>Fun Zone</h2>' +
+        '<button type="button" class="tt-btn" id="ttFunClose" aria-label="Close Fun Zone">Close</button></div>' +
+        "<p><b>Begin your journey, champion.</b> Tap any option — free ones open immediately, no scrolling and hunting.</p>" +
+        '<p class="tt-fun-status" id="ttFunStatus">' + statusHtml() + "</p>";
+      if (lockedLabel) {
+        html += '<div class="tt-fun-locked"><p><b>' + esc(lockedLabel) +
+          " needs Fun Zone Pass.</b> Join below, or start free right now — no wahala either way.</p>" +
+          '<div class="tt-fun-grid">' +
+          '<button type="button" data-fun-go="plans">Join / Upgrade<small>Clear prices, secure checkout</small></button>' +
+          '<button type="button" data-fun-go="daily-challenge">Daily Challenge<small>Free — start now</small></button>' +
+          '<button type="button" data-fun-go="/modules.html">Course Modules<small>Free lessons</small></button>' +
+          '<button type="button" id="ttFunBack">Back to all options<small>See everything again</small></button>' +
+          "</div></div>";
+      }
+      html += '<input type="search" id="ttFunSearch" class="tt-fun-search" ' +
+        'placeholder="Type what you want: quiz, battle, partner, driller, refer…" ' +
+        'aria-label="Search Fun Zone options in plain English">' +
+        '<p class="tt-msg" id="ttFunSearchMsg" aria-live="polite"></p>';
+      FUN_GROUPS.forEach(function (g) {
+        html += "<h3>" + esc(g[0]) + '</h3><div class="tt-fun-grid">';
+        g[1].forEach(function (o) {
+          html += '<button type="button" data-fun-go="' + esc(o[2]) + '" data-kw="' +
+            esc(o[3]) + '"' + (o[4] ? ' data-locked="' + esc(o[4]) + '"' : "") +
+            ">" + esc(o[0]) + "<small>" + esc(o[1]) + "</small></button>";
+        });
+        html += "</div>";
+      });
+      html += '<p class="tt-msg">Coming soon, honestly: birthday shoutouts, ' +
+        "templates/checklists/topic maps, and a fuller AI Tutor beyond the help bot.</p>";
+      sheet.innerHTML = html;
+      document.getElementById("ttFunClose").addEventListener("click", closeFun);
+      var back = document.getElementById("ttFunBack");
+      if (back) back.addEventListener("click", function () { renderFun(null); });
+      sheet.querySelectorAll("[data-fun-go]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          var locked = b.dataset.locked;
+          if (locked && funKnown && !funActive(locked)) {
+            renderFun(b.textContent.split("₦")[0].trim());
+            sheet.scrollTop = 0;
+            return;
+          }
+          funGo(b.dataset.funGo);
+        });
+      });
+      var search = document.getElementById("ttFunSearch");
+      var msg = document.getElementById("ttFunSearchMsg");
+      search.addEventListener("input", function () {
+        var q = search.value.trim().toLowerCase(), shown = 0;
+        sheet.querySelectorAll("[data-kw]").forEach(function (b) {
+          var hit = !q || (b.textContent + " " + b.dataset.kw).toLowerCase().indexOf(q) > -1;
+          b.style.display = hit ? "" : "none";
+          if (hit) shown++;
+        });
+        if (q && !shown) {
+          sheet.querySelectorAll("[data-kw]").forEach(function (b) { b.style.display = ""; });
+          msg.textContent = "We no see that exact one, champion — here are all your options. Tap any one to begin.";
+        } else {
+          msg.textContent = q ? shown + " option(s) for you — tap one to begin." : "";
+        }
+      });
+    }
+    function loadFunStatus() {
+      api("/api/v1/advanced/bundle/status").then(function (res) {
+        funLoaded = true;
+        if (res.ok) { funStatus = res.data; funKnown = true; }
+        var el = document.getElementById("ttFunStatus");
+        if (el && !sheet.hidden) el.innerHTML = statusHtml();
+      }).catch(function () {
+        funLoaded = true;
+        var el = document.getElementById("ttFunStatus");
+        if (el && !sheet.hidden) el.innerHTML = statusHtml();
+      });
+    }
+    function openFun() {
+      renderFun(null);
+      sheet.hidden = false;
+      funBtn.setAttribute("aria-expanded", "true");
+      if (!funLoaded) loadFunStatus();
+      var s = document.getElementById("ttFunSearch");
+      if (s) s.focus({ preventScroll: true });
+    }
+    function closeFun() {
+      sheet.hidden = true;
+      funBtn.setAttribute("aria-expanded", "false");
+    }
+    window.__ttOpenFunZone = openFun;
+    funBtn.addEventListener("click", function () {
+      if (sheet.hidden) openFun(); else closeFun();
+    });
+    document.addEventListener("click", function (event) {
+      if (!sheet.hidden && !sheet.contains(event.target) && event.target !== funBtn) closeFun();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && !sheet.hidden) closeFun();
+    });
   }
 
 })();

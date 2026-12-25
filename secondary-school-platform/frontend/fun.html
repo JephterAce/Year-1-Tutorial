@@ -66,6 +66,17 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 .champ{border:1px solid #f4d98c;background:#fffaf0;border-radius:14px;padding:14px}
 .champ b{display:block}.pass{color:#137a4a;font-weight:800}.fail{color:#b3261e;font-weight:800}
 .planlist{margin:8px 0;padding-left:20px}.planlist li{margin:6px 0}
+
+.funhub{border:2px solid #73c219}
+.funhub h2{margin:0 0 4px}.funhub .status{background:#f4fae8;border:1px solid #d9efbd;border-radius:12px;padding:11px 13px;font-weight:700}
+.funhub input[type=search]{font:inherit;padding:12px;border:2px solid #73c219;border-radius:12px;width:100%;margin:10px 0}
+.funhub h3{margin:16px 0 8px}
+.journey{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.journey button,.journey a{display:block;text-align:left;background:#f4fae8;border:1px solid #b9d69a;color:#24331c;border-radius:14px;padding:13px 14px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;min-height:52px}
+.journey button small,.journey a small{display:block;font-weight:600;color:#5c7350;margin-top:2px}
+.journey button:hover,.journey a:hover{border-color:#73c219;background:#eaf6d8}
+.journey .join{background:#73c219;color:#1e3305;border-color:#73c219}
+@media(max-width:700px){.journey{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.hero h1{font-size:24px}.card{padding:17px}}
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#73c219"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Classmates are moving ahead and WAEC/JAMB is coming? Earn XP, keep your streak, battle a friend and climb step by step on Think Tank Fun Zone."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank Fun Zone — Step by Step, You Will Get There"><meta property="og:description" content="Classmates are moving ahead and WAEC/JAMB is coming? Earn XP, keep your streak, battle a friend and climb step by step on Think Tank Fun Zone."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank Fun Zone — Step by Step, You Will Get There"><meta name="twitter:description" content="Classmates are moving ahead and WAEC/JAMB is coming? Earn XP, keep your streak, battle a friend and climb step by step on Think Tank Fun Zone."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
 <body>
@@ -87,11 +98,43 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 <p class="hidden" id="signinNote" style="color:#ffe1a8">Sign in first, so your XP, streak and badges are saved safely for you — even if NEPA takes light or your phone goes off. <a href="/account.html" style="color:#6ee7bd;font-weight:800">Sign in / Register →</a></p>
 </section>
 
-<section class="card"><h2>Exam countdown and predicted score — know where you stand</h2>
+
+<section class="card funhub" id="fun-hub">
+<h2>Begin your journey</h2>
+<p class="muted">Welcome, champion. No need to scroll and hunt — tap any option below and start now. Free options open immediately.</p>
+<p class="status" id="hubStatus" aria-live="polite">Checking your Fun Zone status…</p>
+<input type="search" id="hubSearch" placeholder="Type what you want: quiz, battle, partner, driller, refer…" aria-label="Search Fun Zone options in plain English">
+<p class="muted hidden" id="hubSearchMsg" aria-live="polite"></p>
+<h3>Free to start</h3><div class="journey">
+<button type="button" data-target="daily-challenge" data-kw="quiz daily challenge questions">Daily Challenge<small>Five minutes, protect your streak</small></button>
+<button type="button" data-target="leaderboard" data-kw="leaderboard streak rank champions prizes">Leaderboard and Streaks<small>See where you stand</small></button>
+<button type="button" data-target="badges" data-kw="badges awards xp level">My Badges<small>Small wins, big proof</small></button>
+<button type="button" data-target="lesson-cards" data-kw="lesson cards revision meme quick">3-Minute Lesson Cards<small>Quick revision, small data</small></button>
+<button type="button" data-target="invite" data-kw="invite refer friend referral code">Invite a Friend<small>Earn bonus XP together</small></button>
+<button type="button" data-target="avatar" data-kw="avatar character face profile">My Avatar<small>Choose your character</small></button>
+<a href="/modules.html" data-kw="modules lessons subjects course free">Course Modules<small>Free lessons for your class</small></a>
+<a href="/test-centre.html" data-kw="after test module test free practice">Module After-Tests<small>Free, always</small></a>
+</div>
+<h3>Fun Zone Pass</h3><div class="journey">
+<button type="button" data-target="study-partners" data-kw="partner study partners friends group" data-locked="study_partners">Study Partners<small>₦2,000/week — read with your people</small></button>
+<button type="button" data-target="exam-plan" data-kw="exam plan countdown timetable waec jamb dates" data-locked="exam_plan">Exam Plan<small>₦2,000/week — daily direction</small></button>
+<button type="button" data-target="plans" data-kw="all access bundle both join upgrade price pay" data-locked="all_access">All-Access<small>₦4,000/week — Partners + Exam Plan</small></button>
+<button type="button" data-target="battle" data-kw="battle 1v1 versus friend code game">1v1 Battle<small>Challenge a friend, same questions</small></button>
+<button type="button" data-target="countdown" data-kw="countdown predicted score exam date">Exam Countdown<small>Know where you stand</small></button>
+</div>
+<h3>TEST DRILLER</h3><div class="journey">
+<a href="/test-centre.html" data-kw="test driller jamb waec neco exam practice questions">TEST DRILLER<small>₦5,000/week per exam — practise like exam day</small></a>
+<button type="button" class="join" data-target="plans" data-kw="join upgrade price pay plans subscribe">Join / Upgrade<small>Clear prices, secure checkout</small></button>
+</div>
+<p class="muted" id="hubLocked" aria-live="polite"></p>
+<p class="muted">Coming soon, honestly: birthday shoutouts, templates/checklists/topic maps, and a fuller AI Tutor beyond the help bot. We will announce them here when they are ready — no fake buttons.</p>
+</section>
+
+<section class="card" id="countdown"><h2>Exam countdown and predicted score — know where you stand</h2>
 <div id="countdownBody" aria-live="polite"><p class="muted">Checking your exam dates for you…</p></div>
 </section>
 
-<section class="card bundle"><h2>Plans and pricing — clear price, no story</h2>
+<section class="card bundle" id="plans"><h2>Plans and pricing — clear price, no story</h2>
 <p>Data is not cheap and money does not grow on trees, so here is everything plain and clear — no hidden charges, no surprise:</p>
 <ol class="planlist">
 <li><strong>TEST DRILLER examination practice — ₦5,000/week for each exam</strong> in Nigeria (JAMB, WAEC, NECO, NABTEB, GCE, Post-UTME, IJMB, JUPEB, BECE, IGCSE, SAT, IELTS, TOEFL). Each one comes with Basic/Advanced/Pro 30-minute deep study, so you are not just answering questions, you are learning where you are struggling.</li>
@@ -114,7 +157,7 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 <p id="bundleMsg" aria-live="polite"></p>
 </section>
 
-<section class="card"><h2>My Exam Plan — stop cramming, start planning</h2>
+<section class="card" id="exam-plan"><h2>My Exam Plan — stop cramming, start planning</h2>
 <p class="muted">Tell us your exam dates and subjects, and we will turn that fear of WAEC and JAMB into a simple daily plan: what to practise, what to revise, and gentle reminders. Your parents want to see you succeed — this is how you show them, step by step, every day.</p>
 <p class="paynote" id="examPlanPrice"></p>
 <div class="grid">
@@ -128,7 +171,7 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 <div id="examPlanBody" aria-live="polite"><p class="muted">Bringing up your exam plan…</p></div>
 </section>
 
-<section class="card"><h2>Study Partners — you should not read alone</h2>
+<section class="card" id="study-partners"><h2>Study Partners — you should not read alone</h2>
 <p class="muted">Reading alone is hard, especially when light goes and motivation follows it. Find students studying the same subjects, cheer each other on, and keep your streaks alive together. For your safety, encouragement uses preset messages only — there is no free-text chat, so nobody can disturb you here.</p>
 <p class="paynote" id="partnerPrice"></p>
 <label>Subjects where you want a study partner</label>
@@ -140,17 +183,17 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 <h3>My study partners</h3><div id="partnerList" aria-live="polite"><p class="muted">Bringing up your study partners…</p></div>
 </section>
 
-<section class="card"><h2>Your avatar — show them who you are</h2>
+<section class="card" id="avatar"><h2>Your avatar — show them who you are</h2>
 <p class="muted">Pick a character that feels like you for your profile, the leaderboard and your study partners. Choosing an avatar replaces any private profile photo, so your real face stays your own business.</p>
 <div class="row"><div class="tt-avatar-preview" id="funAvatarPreview">S</div><p class="muted" id="funAvatarMsg" aria-live="polite">Bringing up your avatar…</p></div>
 <div id="funAvatarGrid" aria-label="Built-in avatars to choose from"></div>
 </section>
 
-<section class="card"><h2>Your badges — small wins, big proof</h2>
+<section class="card" id="badges"><h2>Your badges — small wins, big proof</h2>
 <div class="badges" id="badgeGrid"><p class="muted">Bringing up your badges…</p></div>
 </section>
 
-<section class="card"><h2>Global Leaderboard — see where you stand</h2>
+<section class="card" id="leaderboard"><h2>Global Leaderboard — see where you stand</h2>
 <p class="muted">Every Think Tank student, ranked by XP. Yes, some classmates are ahead — for now. Check the day streak, pass % and fail % from tests taken, then climb step by step until your own name is the one they are chasing.</p>
 <div id="championsBody" aria-live="polite"></div>
 <div id="leaderboardBody" aria-live="polite"><p class="muted">Bringing up the leaderboard…</p></div>
@@ -165,7 +208,7 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 </ol>
 <p class="muted">Fun Zone services are ₦2,000 per service per week, All-Access is ₦4,000 per week, and TEST DRILLER is ₦5,000 per week per exam. Registration is open now for our pilot of 199 students — sign up, pick your service, and pay securely with Paystack. Your spot is waiting, no wahala.</p>
 </section>
-<section class="card"><h2>Daily challenge — five minutes can save your streak</h2>
+<section class="card" id="daily-challenge"><h2>Daily challenge — five minutes can save your streak</h2>
 <p class="muted" id="dailyMeta">A few quick questions, made for phone-only study. Finish today and protect your streak — even on a busy day, even with small data.</p>
 <div id="dailyBody" aria-live="polite"><p class="muted">Preparing today's challenge for you…</p></div>
 <p class="score hidden" id="dailyScore"></p>
@@ -173,7 +216,7 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 <button class="btn hidden" id="dailySubmit">Submit my answers</button>
 </section>
 
-<section class="card"><h2>1v1 battle — who knows more?</h2>
+<section class="card" id="battle"><h2>1v1 battle — who knows more?</h2>
 <p class="muted">Create a battle and share the code with your friend, or join theirs. Same questions for both of you — the fastest correct answers win the bragging rights. Friendly competition only; everybody learns.</p>
 <div class="grid">
 <div><h3>Create a battle and invite your friend</h3>
@@ -189,16 +232,59 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 </div>
 </section>
 
-<section class="card"><h2>3-minute lesson cards — for when time and data are small</h2>
+<section class="card" id="lesson-cards"><h2>3-minute lesson cards — for when time and data are small</h2>
 <p class="muted">Teacher rushed this topic in class? Start here. Short revision cards you can finish on your phone before NEPA even thinks of taking light. Read one, then test yourself in TEST DRILLER.</p>
 <p><label class="toggle"><input type="checkbox" id="memeToggle"> Meme mode — explain it like a meme, make it stick</label></p>
 <div class="lessons" id="lessonCards"></div>
 </section>
 
-<section class="card"><h2>Invite a friend — bring a friend along</h2>
+<section class="card" id="invite"><h2>Invite a friend — bring a friend along</h2>
 <p class="muted">Do not leave your friend behind. Share your referral code; when your friend joins and starts learning, you both earn bonus XP. That is how champions grow — together.</p>
 <div id="referralBody" aria-live="polite"><p class="muted">Bringing up your invite code…</p></div>
 </section>
+
+<script>
+(function(){
+ var status=null,known=false;
+ function active(code){if(!status)return false;var s=status.services||{};
+  function on(e){return !!(e&&(typeof e==="object"?e.active:e))}
+  return on(s[code])||(code!=="all_access"&&!code.endsWith("_test")&&(on(s.all_access)||!!status.active))||(code==="all_access"&&!!status.active);}
+ function expiry(code){var s=(status&&status.services)||{};var e=s[code]||s.all_access;
+  return e&&typeof e==="object"?(e.expires_at||e.expiry||e.ends_at):null;}
+ function renderStatus(){var el=document.getElementById("hubStatus");if(!el)return;
+  if(!known){el.innerHTML='Free start is open now: Daily Challenge, Leaderboard, Lesson Cards and Modules. <a href="/account.html">Sign in</a> to save XP and unlock your pass.';return;}
+  var parts=[];[["study_partners","Study Partners"],["exam_plan","Exam Plan"],["all_access","All-Access"]].forEach(function(p){
+   if(active(p[0]))parts.push(p[1]+(expiry(p[0])?" until "+new Date(expiry(p[0])).toLocaleDateString():""));});
+  el.textContent=parts.length?("Your Fun Zone is active: "+parts.join(" · ")+". Tap any option and continue, champion.")
+   :"Free start is open now: Daily Challenge, Leaderboard, Lesson Cards and Modules. Fun Zone Pass options are below whenever you are ready.";}
+ fetch("/api/v1/advanced/bundle/status",{credentials:"same-origin",headers:{Accept:"application/json"}})
+  .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){status=d;known=true;renderStatus();})
+  .catch(function(){known=false;renderStatus();});
+ document.querySelectorAll("#fun-hub [data-target]").forEach(function(b){
+  b.addEventListener("click",function(){
+   var locked=b.dataset.locked;
+   if(locked&&known&&!active(locked)){
+    document.getElementById("hubLocked").innerHTML="That one needs Fun Zone Pass, champion. "+
+     '<a href="#plans">See plans and join</a> — or start free now with the <a href="#daily-challenge">Daily Challenge</a> '+
+     'and <a href="/modules.html">Course Modules</a>. No wahala either way.';
+    document.getElementById("plans").scrollIntoView({behavior:"smooth"});return;}
+   var t=document.getElementById(b.dataset.target);
+   if(t){t.scrollIntoView({behavior:"smooth",block:"start"});history.replaceState(null,"","#"+b.dataset.target);}
+  });});
+ var search=document.getElementById("hubSearch"),msg=document.getElementById("hubSearchMsg");
+ search.addEventListener("input",function(){var q=search.value.trim().toLowerCase();var shown=0;
+  document.querySelectorAll("#fun-hub [data-kw]").forEach(function(b){
+   var hit=!q||(b.textContent+" "+b.dataset.kw).toLowerCase().indexOf(q)>-1;
+   b.style.display=hit?"":"none";if(hit)shown++;});
+  if(q&&!shown){document.querySelectorAll("#fun-hub [data-kw]").forEach(function(b){b.style.display="";});
+   msg.textContent="We no see that exact one, champion — here are all your options. Tap any one to begin.";
+   msg.classList.remove("hidden");}
+  else{msg.textContent=q?shown+" option(s) for you — tap one to begin.":"";
+   msg.classList.toggle("hidden",!q);}});
+ if(location.hash){var t=document.querySelector(location.hash);
+  if(t)setTimeout(function(){t.scrollIntoView({block:"start"});},300);}
+})();
+</script>
 </main>
 <script src="/assets/avatars.js"></script>
 <script>

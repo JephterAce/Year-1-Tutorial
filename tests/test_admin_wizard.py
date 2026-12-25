@@ -159,7 +159,7 @@ class AdminWizardTest(unittest.TestCase):
         self.assertIn("not started", self.last())
         app.on_message(msg(7, "asdf qwer"))
         self.assertNotIn("did not catch", self.last().lower())
-        for cb in ("stu:pay", "stu:status", "stu:links", "stu:fun", "stu:help"):
+        for cb in ("stu:pay", "stu:status", "stu:links", "fz:hub", "stu:help"):
             self.assertIn(cb, self.markup())
 
     def test_command_descriptions_plain(self):

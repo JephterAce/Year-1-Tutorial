@@ -25,23 +25,63 @@ class FunZoneHubTest(unittest.TestCase):
         self.sent = []
         self._send = app.send
         app.send = lambda chat, text, markup=None, html_mode=True: self.sent.append((chat, text, markup)) or True
+        self._photo = app.send_avatar_photo
+        app.send_avatar_photo = lambda chat, name, caption, markup=None: self.sent.append((chat, caption, markup)) or True
         app.BOT_USERNAME = "testbot"
         app._QBANK = [{"course":"BIO101","topic":"T","question":"Powerhouse?","answer":"Mitochondrion ATP"}]
     def tearDown(self):
         app.send = self._send
+        app.send_avatar_photo = self._photo
         app._sessions.clear(); app._battles.clear(); app._awaiting.clear()
 
-    def test_hub_buttons_all_options(self):
+    def test_card1_tells_them_where_to_tap(self):
         app.do_funzone_hub(42)
         text, markup = self.sent[-1][1], self.sent[-1][2]
-        self.assertIn("BEGIN YOUR JOURNEY", text)
-        self.assertIn("not on the Fun Zone Pass yet", text)
+        self.assertIn("Tap BEGIN YOUR JOURNEY below to start", text)
+        self.assertIn("1. Tap", text); self.assertIn("not on the Fun Zone Pass yet", text)
+        rows = markup["inline_keyboard"]
+        self.assertEqual(len(rows[0]), 1)  # one big button, not crowded
+        self.assertEqual(rows[0][0]["text"], "BEGIN YOUR JOURNEY")
+        self.assertEqual(rows[0][0]["callback_data"], "fz:begin")
         data = {b["callback_data"] for b in buttons(markup)}
-        for a in ("quiz","leaderboard","partner","refer","birthday","templates","checklist","topicmap",
-                  "suggest","perks","cbt","battle","tutor","mock","viva","certificate","studyplan",
-                  "offline","cv","links","status"):
-            self.assertIn(f"fz:{a}", data, a)
-        self.assertIn("funzone:pay", data)
+        self.assertEqual(data, {"fz:begin", "fz:avatar", "fz:perks"})
+
+    def test_cards_walk_all_options(self):
+        app.do_funzone_begin(42)
+        text, markup = self.sent[-1][1], self.sent[-1][2]
+        self.assertIn("Step 2 of 3", text); self.assertIn("tap ONE", text)
+        free = {b["callback_data"] for b in buttons(markup)}
+        for a in ("quiz","leaderboard","partner","refer","birthday","templates","checklist",
+                  "topicmap","suggest","pass","hub"):
+            self.assertIn(f"fz:{a}", free, a)
+        app.do_funzone_pass(42)
+        text, markup = self.sent[-1][1], self.sent[-1][2]
+        self.assertIn("Fun Zone Pass", text); self.assertIn("Join Fun Zone", text)
+        paid = {b["callback_data"] for b in buttons(markup)}
+        for a in ("cbt","battle","tutor","mock","viva","certificate","studyplan","offline",
+                  "cv","links","status","begin","hub"):
+            self.assertIn(f"fz:{a}", paid, a)
+        self.assertIn("funzone:pay", paid)
+
+    def test_card_transitions_edit_in_place(self):
+        calls = []
+        def fake_tg(method, **kw):
+            calls.append((method, kw)); return {"ok": True}
+        with mock.patch.object(app, "tg", fake_tg):
+            app.handle_funzone_callback(42, "begin", message_id=777)
+            app.handle_funzone_callback(42, "pass", message_id=777)
+            app.handle_funzone_callback(42, "hub", message_id=777)
+        self.assertEqual([c[0] for c in calls], ["editMessageText"] * 3)
+        self.assertTrue(all(c[1]["message_id"] == 777 for c in calls))
+        self.assertIn("BEGIN YOUR JOURNEY", calls[2][1]["text"])
+        # photo card: editMessageText fails, caption edit succeeds, no new message
+        self.sent.clear(); calls.clear()
+        def photo_tg(method, **kw):
+            calls.append(method); return {"ok": method == "editMessageCaption"}
+        with mock.patch.object(app, "tg", photo_tg):
+            app.handle_funzone_callback(42, "begin", message_id=888)
+        self.assertEqual(calls, ["editMessageText", "editMessageCaption"])
+        self.assertEqual(self.sent, [])
 
     def test_member_and_admin_status(self):
         app.grant(42, 30, level=5)
@@ -80,7 +120,7 @@ class FunZoneHubTest(unittest.TestCase):
     def test_every_callback_routes_something(self):
         app.grant(42, 30, level=5); app.grant(42, 30, level=1)
         with mock.patch.object(app, "send_document", return_value=True) as doc:
-            for action in ("hub","perks","leaderboard","partner","refer","birthday","templates",
+            for action in ("hub","begin","pass","perks","leaderboard","partner","refer","birthday","templates",
                            "checklist","topicmap","suggest","tutor","certificate","studyplan",
                            "offline","cv","links","status","battle","battlejoin","unknown"):
                 self.sent.clear(); app._awaiting.clear()
@@ -102,15 +142,15 @@ class FunZoneHubTest(unittest.TestCase):
         self.assertTrue(buttons(self.sent[-1][2]))
         self.sent.clear()
         self.assertTrue(app.handle_student_text(42, "fun zone"))
-        self.assertIn("BEGIN YOUR JOURNEY", self.sent[-1][1])
+        self.assertIn("Tap BEGIN YOUR JOURNEY below to start", self.sent[-1][1])
         self.sent.clear()
         self.assertTrue(app.handle_admin_plain(999, "open fun zone"))
-        self.assertIn("BEGIN YOUR JOURNEY", self.sent[-1][1])
+        self.assertIn("Tap BEGIN YOUR JOURNEY below to start", self.sent[-1][1])
 
     def test_callback_dispatch_fz_and_stu_fun(self):
         with mock.patch.object(app, "tg", return_value={"ok": True}):
             app.on_callback({"id":"1","from":{"id":42,"first_name":"Ada"},"data":"stu:fun"})
-            self.assertIn("BEGIN YOUR JOURNEY", self.sent[-1][1])
+            self.assertIn("Tap BEGIN YOUR JOURNEY below to start", self.sent[-1][1])
             app.on_callback({"id":"2","from":{"id":42,"first_name":"Ada"},"data":"fz:leaderboard"})
             self.assertIn("leaderboard", self.sent[-1][1].lower())
 
@@ -158,6 +198,7 @@ class FunZoneHubTest(unittest.TestCase):
     def test_image_avatar_photo_and_plentiful_picker(self):
         self.assertEqual(len(app.AVATARS), 12)
         self.assertEqual(len(app.AVATAR_IMAGE_KEYS), 6)
+        app.send_avatar_photo = self._photo  # real photo path for this test
         with mock.patch.object(app.requests, "post", return_value=FakeResp({"ok": True})) as post:
             app.handle_funzone_callback(42, "av:0")  # Hero image
             self.assertTrue(post.called)

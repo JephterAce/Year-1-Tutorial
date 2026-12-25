@@ -2060,16 +2060,12 @@ def funzone_upsell(uid):
 
 # ---- Fun Zone avatars (curated, adult, no copyrighted characters) ----
 AVATARS = [
+    ("\U0001F9B8", "Hero"), ("\U0001F9B8\u200D\u2640\uFE0F", "Heroine"),
     ("\U0001F451", "Queen Botanist"), ("\U0001F33B", "Sunflower Scholar"),
-    ("\U0001F6E1\uFE0F", "Plant Guardian"),
-    ("\U0001F985", "Falcon"), ("\U0001F406", "Panther"), ("\U0001F680", "Rocket Scholar"),
-    ("\U0001F981", "Lionheart"), ("\U0001F43A", "Lone Wolf"), ("\U0001F989", "Night Owl"),
-    ("\U0001F525", "Blaze"), ("\u26A1", "Voltage"), ("\U0001F33F", "Botanist"),
-    ("\U0001F9EC", "Gene Genius"), ("\U0001F52C", "Lab Legend"), ("\U0001F331", "Seedling Star"),
-    ("\U0001F333", "Oak Mind"), ("\U0001F98B", "Metamorph"), ("\U0001F41D", "Hive Mind"),
-    ("\U0001F988", "Shark Focus"), ("\U0001F3C6", "Champion"), ("\U0001F3AF", "Sharpshooter"),
-    ("\U0001F9E0", "Brainwave"), ("\U0001F4DA", "Book Titan"), ("\U0001F30D", "Earth Keeper"),
-    ("\u2600\uFE0F", "Solar Scholar"), ("\U0001F319", "Moon Reader"), ("\U0001F48E", "Diamond Mind"),
+    ("\U0001F6E1\uFE0F", "Plant Guardian"), ("\U0001F52C", "Lab Legend"),
+    ("\U0001F985", "Falcon"), ("\U0001F406", "Panther"),
+    ("\U0001F680", "Rocket Scholar"), ("\U0001F981", "Lionheart"),
+    ("\U0001F989", "Night Owl"), ("\U0001F525", "Blaze"),
 ]
 def _avatar_by_name(name):
     for icon, n in AVATARS:
@@ -2105,7 +2101,8 @@ def shuffle_avatar(uid):
     choices = [a for a in AVATARS if f"{a[0]} {a[1]}" != current] or AVATARS
     icon, name = random.choice(choices)
     return set_avatar(uid, name)
-AVATAR_IMAGE_KEYS = {"Queen Botanist": "queen-botanist", "Lab Legend": "lab-legend",
+AVATAR_IMAGE_KEYS = {"Hero": "hero-simple", "Heroine": "heroine-simple",
+                     "Queen Botanist": "queen-botanist", "Lab Legend": "lab-legend",
                      "Sunflower Scholar": "sunflower-scholar", "Plant Guardian": "plant-guardian"}
 def send_avatar_photo(uid, name, caption, markup=None):
     """Send the avatar image if this avatar has one; else plain message. Never dead-ends."""
@@ -2128,8 +2125,8 @@ def send_avatar_photo(uid, name, caption, markup=None):
 
 def do_avatar(uid):
     icon, name = ensure_avatar(uid)
-    rows = [[_fz_btn(f"{i} {n}", f"av:{idx}") for idx, (i, n) in enumerate(AVATARS[r:r+3], r)]
-            for r in range(0, len(AVATARS), 3)]
+    rows = [[_fz_btn(f"{i} {n}", f"av:{idx}") for idx, (i, n) in enumerate(AVATARS[r:r+2], r)]
+            for r in range(0, len(AVATARS), 2)]
     rows.append([_fz_btn("Shuffle - surprise me", "avatar_shuffle")])
     rows.append([_fz_btn("Back to Fun Zone", "hub")])
     send_avatar_photo(uid, name, f"<b>Your Fun Zone avatar: {icon} {name}</b>\n\n"
@@ -2153,17 +2150,17 @@ def _fz_btn(text, action):
 def funzone_hub_markup(uid):
     join = "Renew Fun Zone" if has_funzone(uid) and uid not in ADMIN_IDS else f"Join Fun Zone - {naira(PRICE_FUNZONE)}/month"
     return {"inline_keyboard": [
-        [_fz_btn("Daily Quiz (free)", "quiz"), _fz_btn("Leaderboard (free)", "leaderboard")],
-        [_fz_btn("Study Partner (free)", "partner"), _fz_btn("Refer a friend - 7 days", "refer")],
-        [_fz_btn("Birthday shoutout (free)", "birthday"), _fz_btn("Templates (free)", "templates")],
-        [_fz_btn("Revision Checklist (free)", "checklist"), _fz_btn("Topic Map (free)", "topicmap")],
-        [_fz_btn("Suggest a topic (free)", "suggest"), _fz_btn("See all perks", "perks")],
+        [_fz_btn("Daily Quiz", "quiz"), _fz_btn("Leaderboard", "leaderboard")],
+        [_fz_btn("Study Partner", "partner"), _fz_btn("Refer +7 days", "refer")],
+        [_fz_btn("Birthday", "birthday"), _fz_btn("Templates", "templates")],
+        [_fz_btn("Checklist", "checklist"), _fz_btn("Topic Map", "topicmap")],
+        [_fz_btn("Suggest", "suggest"), _fz_btn("See all perks", "perks")],
         [_fz_btn("My Avatar", "avatar")],
-        [_fz_btn("CBT Test Driller", "cbt"), _fz_btn("Flashcard Battles 2-5", "battle")],
+        [_fz_btn("CBT Driller", "cbt"), _fz_btn("Battles 2-5", "battle")],
         [_fz_btn("AI Tutor", "tutor"), _fz_btn("Mock Exam", "mock")],
         [_fz_btn("Viva Drill", "viva"), _fz_btn("Certificate", "certificate")],
-        [_fz_btn("Personal Study Plan", "studyplan"), _fz_btn("Offline Pack", "offline")],
-        [_fz_btn("CV Clinic", "cv"), _fz_btn("My Fun Zone links", "links")],
+        [_fz_btn("Study Plan", "studyplan"), _fz_btn("Offline Pack", "offline")],
+        [_fz_btn("CV Clinic", "cv"), _fz_btn("My links", "links")],
         [_fz_btn("My status", "status")],
         [{"text": join, "callback_data": "funzone:pay"}],
     ]}
@@ -2178,11 +2175,8 @@ def do_funzone_hub(uid):
               "No blank road: choose where your journey begins today.\n\n"
               + funzone_status_line(uid) + f"\nYour avatar: <b>{icon} {name}</b> - tap My Avatar to shuffle or choose.\n\n"
               "<b>BEGIN YOUR JOURNEY</b>\n"
-              "Free to start: Daily Quiz, Leaderboard, Study Partner, Refer a friend, Birthday shoutout, "
-              "Templates, Revision Checklist, Topic Map and Suggest a topic.\n\n"
-              f"<b>Fun Zone Pass - {naira(PRICE_FUNZONE)}/month:</b> CBT Test Driller, Flashcard Battles, "
-              "AI Tutor, Mock Exam, Viva Drill, Certificate, Personal Study Plan, Offline Pack and CV Clinic.\n\n"
-              "Tap one below and we move together.",
+              "Top buttons are free. Lower buttons are Fun Zone Pass "
+              f"({naira(PRICE_FUNZONE)}/month). Tap one and we move.",
          funzone_hub_markup(uid))
 
 def do_perks(uid):

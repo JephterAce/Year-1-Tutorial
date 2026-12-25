@@ -4,6 +4,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 FUN = (ROOT / "frontend" / "fun.html").read_text()
 JS = (ROOT / "frontend" / "think-tank-features.js").read_text()
 CSS = (ROOT / "frontend" / "think-tank-features.css").read_text()
+SCALING = (ROOT / "frontend" / "scaling.css").read_text()
 
 class FunZoneHubTest(unittest.TestCase):
     def test_hub_under_hero_with_groups(self):
@@ -33,6 +34,17 @@ class FunZoneHubTest(unittest.TestCase):
         self.assertIn(".tt-fun-sheet{position:fixed;left:14px", CSS)
         # help bot stays bottom-right: no overlap
         self.assertIn(".tt-bot-wrap{position:fixed;right:14px;bottom:14px", CSS)
+    def test_simple_not_crowded_layout(self):
+        # share bar in page flow, never fixed over content/prices
+        self.assertIn(".tt-scaling-bar{position:static", SCALING)
+        # same small pill everywhere, never full-width
+        self.assertIn(".tt-fun-btn{width:auto!important;max-width:160px", CSS)
+        # pop-up fits viewport and scrolls, bottom not clipped
+        self.assertIn("max-height:calc(100dvh - 84px)", CSS)
+        self.assertIn("overscroll-behavior:contain", CSS)
+        # help-bot tooltip auto-hides
+        self.assertIn("tt-bot-hidden", JS)
+        self.assertIn("}, 4000);", JS)
     def test_no_checkout_change_in_hub(self):
         hub = FUN[FUN.index('id="fun-hub"'):FUN.index('id="countdown"')]
         self.assertNotIn("checkout", hub.lower().replace("secure checkout", ""))

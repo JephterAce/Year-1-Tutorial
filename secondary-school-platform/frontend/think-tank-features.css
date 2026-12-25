@@ -262,3 +262,19 @@ html[data-theme="dark"] .tt-fun-locked{background:#33290f}
  .tt-fun-sheet{left:10px;bottom:212px;width:calc(100vw - 20px);max-height:62vh}
 }
 @media print{.tt-fun-btn,.tt-fun-sheet{display:none!important}}
+
+/* Simple, not crowded (2026-12-25): one small Fun Zone pill everywhere,
+   no raised mobile stack, pop-up never clipped, quiet help-bot tooltip. */
+.tt-fun-btn{width:auto!important;max-width:160px;display:inline-flex;align-items:center;justify-content:center;left:14px;bottom:14px;min-height:48px;padding:11px 18px}
+.tt-fun-sheet{box-sizing:border-box;bottom:74px;max-height:calc(100dvh - 96px);overflow-y:auto;overscroll-behavior:contain;padding:16px 16px 28px;scroll-padding-bottom:28px}
+.tt-bot-wrap{right:14px;bottom:14px}
+.tt-bot-bubble{max-width:160px;font-size:12px}
+.tt-bot-bubble.tt-bot-hidden{opacity:0;visibility:hidden}
+body{padding-bottom:96px}
+@media(max-width:860px){
+ .tt-fun-btn{left:10px;bottom:12px;min-height:46px;padding:10px 16px}
+ .tt-fun-sheet{left:10px;right:10px;width:auto;bottom:68px;max-height:calc(100dvh - 84px)}
+ .tt-bot-wrap{right:10px;bottom:12px}
+ .tt-bot-bubble{max-width:130px}
+ body{padding-bottom:88px}
+}

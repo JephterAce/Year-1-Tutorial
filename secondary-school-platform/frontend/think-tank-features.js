@@ -539,8 +539,8 @@
     }).catch(function () {});
     setTimeout(function () {
       var b = document.getElementById("ttBotBubble");
-      if (b) b.classList.add("tt-bot-dim");
-    }, 9000);
+      if (b) b.classList.add("tt-bot-hidden");
+    }, 4000);
     function botMsg(text, mine) {
       var log = document.getElementById("ttBotLog");
       var d = document.createElement("div");

@@ -2060,6 +2060,8 @@ def funzone_upsell(uid):
 
 # ---- Fun Zone avatars (curated, adult, no copyrighted characters) ----
 AVATARS = [
+    ("\U0001F451", "Queen Botanist"), ("\U0001F33B", "Sunflower Scholar"),
+    ("\U0001F6E1\uFE0F", "Plant Guardian"),
     ("\U0001F985", "Falcon"), ("\U0001F406", "Panther"), ("\U0001F680", "Rocket Scholar"),
     ("\U0001F981", "Lionheart"), ("\U0001F43A", "Lone Wolf"), ("\U0001F989", "Night Owl"),
     ("\U0001F525", "Blaze"), ("\u26A1", "Voltage"), ("\U0001F33F", "Botanist"),
@@ -2103,15 +2105,36 @@ def shuffle_avatar(uid):
     choices = [a for a in AVATARS if f"{a[0]} {a[1]}" != current] or AVATARS
     icon, name = random.choice(choices)
     return set_avatar(uid, name)
+AVATAR_IMAGE_KEYS = {"Queen Botanist": "queen-botanist", "Lab Legend": "lab-legend",
+                     "Sunflower Scholar": "sunflower-scholar", "Plant Guardian": "plant-guardian"}
+def send_avatar_photo(uid, name, caption, markup=None):
+    """Send the avatar image if this avatar has one; else plain message. Never dead-ends."""
+    key = AVATAR_IMAGE_KEYS.get(name)
+    if key:
+        try:
+            import base64 as _b64
+            from avatars_data import AVATAR_IMAGES
+            data = _b64.b64decode(AVATAR_IMAGES[key])
+            payload = {"chat_id": uid, "caption": caption, "parse_mode": "HTML"}
+            if markup:
+                payload["reply_markup"] = json.dumps(markup)
+            r = requests.post(f"{TG}/sendPhoto", data=payload,
+                              files={"photo": (f"{key}.jpg", data, "image/jpeg")}, timeout=60).json()
+            if r.get("ok"):
+                return True
+        except Exception as e:
+            print("sendPhoto avatar error", e)
+    return send(uid, caption, markup)
+
 def do_avatar(uid):
     icon, name = ensure_avatar(uid)
     rows = [[_fz_btn(f"{i} {n}", f"av:{idx}") for idx, (i, n) in enumerate(AVATARS[r:r+3], r)]
             for r in range(0, len(AVATARS), 3)]
     rows.append([_fz_btn("Shuffle - surprise me", "avatar_shuffle")])
     rows.append([_fz_btn("Back to Fun Zone", "hub")])
-    send(uid, f"<b>Your Fun Zone avatar: {icon} {name}</b>\n\n"
+    send_avatar_photo(uid, name, f"<b>Your Fun Zone avatar: {icon} {name}</b>\n\n"
               "This is how your course mates will know you on the leaderboard, in battles and in the Fun Zone group. "
-              "Keep it, shuffle for a random new one, or choose your own below.",
+              f"Choose from {len(AVATARS)} avatars below, or shuffle for a random new one.",
          {"inline_keyboard": rows})
 
 
@@ -2194,14 +2217,14 @@ def handle_funzone_callback(uid, action):
         do_avatar(uid)
     elif action == "avatar_shuffle":
         icon, name = shuffle_avatar(uid)
-        send(uid, f"Fresh look, fresh energy. Your new avatar is <b>{icon} {name}</b>. Wear it well in the Fun Zone group.",
+        send_avatar_photo(uid, name, f"Fresh look, fresh energy. Your new avatar is <b>{icon} {name}</b>. Wear it well in the Fun Zone group.",
              {"inline_keyboard": [[_fz_btn("Shuffle again", "avatar_shuffle"), _fz_btn("Choose my own", "avatar")],
                                   [_fz_btn("Back to Fun Zone", "hub")]]})
     elif action.startswith("av:"):
         idx = int(action[3:]) if action[3:].isdigit() else -1
         if 0 <= idx < len(AVATARS):
             icon, name = set_avatar(uid, AVATARS[idx][1])
-            send(uid, f"Locked in. You are now <b>{icon} {name}</b> - see you on the leaderboard.",
+            send_avatar_photo(uid, name, f"Locked in. You are now <b>{icon} {name}</b> - see you on the leaderboard.",
                  funzone_back_markup())
         else:
             do_avatar(uid)

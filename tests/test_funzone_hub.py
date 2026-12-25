@@ -141,7 +141,7 @@ class FunZoneHubTest(unittest.TestCase):
         app.handle_funzone_callback(42, "avatar_shuffle")
         self.assertNotEqual(app.avatar_of(42), first)
         app.handle_funzone_callback(42, "av:0")
-        self.assertIn("Falcon", app.avatar_of(42))
+        self.assertIn("Queen Botanist", app.avatar_of(42))
         app.do_avatar(42)
         grid = {b["callback_data"] for b in buttons(self.sent[-1][2])}
         self.assertIn("fz:avatar_shuffle", grid)
@@ -150,10 +150,24 @@ class FunZoneHubTest(unittest.TestCase):
         app.db("INSERT INTO users (tg_id,first_name,username) VALUES (42,'Ada','ada') "
                "ON CONFLICT(tg_id) DO UPDATE SET first_name='Ada'")
         app.add_score(42, 50, quiz=True)
-        self.assertIn("Falcon", app.leaderboard_text())
+        self.assertIn("Queen Botanist", app.leaderboard_text())
         app.handle_funzone_callback(42, "quiz")
         app.drill_answer(42, "mitochondrion")
-        self.assertTrue(any("Falcon" in t for _, t, _ in self.sent))
+        self.assertTrue(any("Queen Botanist" in t for _, t, _ in self.sent))
+
+    def test_image_avatar_photo_and_plentiful_picker(self):
+        self.assertGreaterEqual(len(app.AVATARS), 12)
+        self.assertEqual(len(app.AVATAR_IMAGE_KEYS), 4)
+        with mock.patch.object(app.requests, "post", return_value=FakeResp({"ok": True})) as post:
+            app.handle_funzone_callback(42, "av:0")  # Queen Botanist image
+            self.assertTrue(post.called)
+            self.assertIn("sendPhoto", post.call_args.args[0])
+            self.assertTrue(post.call_args.kwargs["files"]["photo"][1].startswith(b"\xff\xd8"))
+        # icon-only avatar falls back to text, never blank
+        self.sent.clear()
+        idx = [n for _, n in app.AVATARS].index("Falcon")
+        app.handle_funzone_callback(42, f"av:{idx}")
+        self.assertIn("Falcon", self.sent[-1][1])
 
 if __name__ == "__main__":
     unittest.main()

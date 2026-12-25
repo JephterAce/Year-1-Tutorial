@@ -1,0 +1,159 @@
+import os, sys, tempfile, unittest
+from pathlib import Path
+from unittest import mock
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+os.environ.setdefault("DB_PATH", os.path.join(tempfile.mkdtemp(), "fzhub.db"))
+os.environ.setdefault("GROUP_ID_FUNZONE", "-100999")
+for k, v in {"BOT_TOKEN":"test","PAYSTACK_SECRET_KEY":"sk_test","TG_WEBHOOK_SECRET":"s",
+             "ADMIN_IDS":"999","GROUP_ID":"-1001","CHANNEL_ID":"-1002"}.items():
+    os.environ.setdefault(k, v)
+class FakeResp:
+    def __init__(self, p): self._p = p
+    def json(self): return self._p
+with mock.patch("requests.post", return_value=FakeResp({"ok": True, "result": {"username": "testbot"}})):
+    import app
+
+def buttons(markup):
+    return [b for row in (markup or {}).get("inline_keyboard", []) for b in row]
+
+class FunZoneHubTest(unittest.TestCase):
+    def setUp(self):
+        for t in ("subs","users","emails","scores","birthdays","partners","ai_usage","suggestions"):
+            try: app.db(f"DELETE FROM {t}")
+            except Exception: pass
+        self.sent = []
+        self._send = app.send
+        app.send = lambda chat, text, markup=None, html_mode=True: self.sent.append((chat, text, markup)) or True
+        app.BOT_USERNAME = "testbot"
+        app._QBANK = [{"course":"BIO101","topic":"T","question":"Powerhouse?","answer":"Mitochondrion ATP"}]
+    def tearDown(self):
+        app.send = self._send
+        app._sessions.clear(); app._battles.clear(); app._awaiting.clear()
+
+    def test_hub_buttons_all_options(self):
+        app.do_funzone_hub(42)
+        text, markup = self.sent[-1][1], self.sent[-1][2]
+        self.assertIn("BEGIN YOUR JOURNEY", text)
+        self.assertIn("not on the Fun Zone Pass yet", text)
+        data = {b["callback_data"] for b in buttons(markup)}
+        for a in ("quiz","leaderboard","partner","refer","birthday","templates","checklist","topicmap",
+                  "suggest","perks","cbt","battle","tutor","mock","viva","certificate","studyplan",
+                  "offline","cv","links","status"):
+            self.assertIn(f"fz:{a}", data, a)
+        self.assertIn("funzone:pay", data)
+
+    def test_member_and_admin_status(self):
+        app.grant(42, 30, level=5)
+        app.do_funzone_hub(42)
+        self.assertIn("active until", self.sent[-1][1])
+        app.do_funzone_hub(999)  # admin preview, no sub row needed
+        self.assertIn("Admin preview", self.sent[-1][1])
+        self.assertIsNone(app.get_sub(999, 5))
+
+    def test_free_quiz_starts_for_nonmember(self):
+        app.handle_funzone_callback(42, "quiz")
+        self.assertIn(42, app._sessions)
+        self.assertEqual(app._sessions[42]["kind"], "quiz")
+
+    def test_nonmember_paid_gate_upsell_with_free_option(self):
+        for action in ("cbt","mock","viva","battle","tutor","certificate","studyplan","offline","cv"):
+            self.sent.clear(); app._sessions.clear()
+            app.handle_funzone_callback(42, action)
+            self.assertNotIn(42, app._sessions, action)
+            data = {b["callback_data"] for b in buttons(self.sent[-1][2])}
+            self.assertIn("funzone:pay", data, action)
+            self.assertIn("fz:quiz", data, action)  # free way forward, never blank
+            self.assertIn("fz:hub", data, action)
+
+    def test_member_and_admin_paid_access(self):
+        app.grant(42, 30, level=5)
+        app.handle_funzone_callback(42, "cbt")
+        self.assertIn(42, app._sessions)
+        app._sessions.clear()
+        app.handle_funzone_callback(999, "mock")  # admin preview
+        self.assertIn(999, app._sessions)
+        app.handle_funzone_callback(999, "battle")
+        data = {b["callback_data"] for b in buttons(self.sent[-1][2])}
+        self.assertTrue({"fz:battle2","fz:battle3","fz:battle4","fz:battle5","fz:battlejoin"} <= data)
+
+    def test_every_callback_routes_something(self):
+        app.grant(42, 30, level=5); app.grant(42, 30, level=1)
+        with mock.patch.object(app, "send_document", return_value=True) as doc:
+            for action in ("hub","perks","leaderboard","partner","refer","birthday","templates",
+                           "checklist","topicmap","suggest","tutor","certificate","studyplan",
+                           "offline","cv","links","status","battle","battlejoin","unknown"):
+                self.sent.clear(); app._awaiting.clear()
+                app.handle_funzone_callback(42, action)
+                self.assertTrue(self.sent or doc.called, action)
+                if action == "battlejoin":
+                    self.assertEqual(app._awaiting.get(42), "battle_code")
+
+    def test_battle_create_and_join_via_hub(self):
+        app.grant(42, 30, level=5)
+        app.handle_funzone_callback(42, "battle3")
+        self.assertEqual(len(app._battles), 1)
+        code = next(iter(app._battles))
+        self.assertEqual(app._battles[code]["size"], 3)
+
+    def test_perks_has_hub_buttons_and_plain_text_routes(self):
+        app.do_perks(42)
+        self.assertIn("    1. Daily Plant Quiz", self.sent[-1][1])
+        self.assertTrue(buttons(self.sent[-1][2]))
+        self.sent.clear()
+        self.assertTrue(app.handle_student_text(42, "fun zone"))
+        self.assertIn("BEGIN YOUR JOURNEY", self.sent[-1][1])
+        self.sent.clear()
+        self.assertTrue(app.handle_admin_plain(999, "open fun zone"))
+        self.assertIn("BEGIN YOUR JOURNEY", self.sent[-1][1])
+
+    def test_callback_dispatch_fz_and_stu_fun(self):
+        with mock.patch.object(app, "tg", return_value={"ok": True}):
+            app.on_callback({"id":"1","from":{"id":42,"first_name":"Ada"},"data":"stu:fun"})
+            self.assertIn("BEGIN YOUR JOURNEY", self.sent[-1][1])
+            app.on_callback({"id":"2","from":{"id":42,"first_name":"Ada"},"data":"fz:leaderboard"})
+            self.assertIn("leaderboard", self.sent[-1][1].lower())
+
+    def test_funzone_always_one_tap_away(self):
+        # persistent main keyboard keeps Fun Zone visible
+        self.assertTrue(app.MAIN_KEYBOARD["is_persistent"])
+        kb = [b["text"] for row in app.MAIN_KEYBOARD["keyboard"] for b in row]
+        self.assertIn("Fun Zone", kb)
+        for fn in (app.do_status, app.do_help, app.do_contact):
+            self.sent.clear(); fn(42)
+            data = {b.get("callback_data") for b in buttons(self.sent[-1][2])}
+            self.assertIn("fz:hub", data, fn.__name__)
+        data = {b.get("callback_data") for b in buttons(app.student_markup())}
+        self.assertIn("fz:hub", data)
+        data = {b.get("callback_data") for b in buttons(app.level_keyboard())}
+        self.assertIn("fz:hub", data)
+
+    def test_avatar_assign_shuffle_choose_display(self):
+        app.db("DELETE FROM avatars")
+        app.do_funzone_hub(42)  # assigns random on first open
+        first = app.avatar_of(42)
+        self.assertTrue(first)
+        self.assertIn(first, self.sent[-1][1])
+        data = {b["callback_data"] for b in buttons(self.sent[-1][2])}
+        self.assertIn("fz:avatar", data)
+        app.do_funzone_hub(42)  # stable, not re-randomised
+        self.assertEqual(app.avatar_of(42), first)
+        app.handle_funzone_callback(42, "avatar_shuffle")
+        self.assertNotEqual(app.avatar_of(42), first)
+        app.handle_funzone_callback(42, "av:0")
+        self.assertIn("Falcon", app.avatar_of(42))
+        app.do_avatar(42)
+        grid = {b["callback_data"] for b in buttons(self.sent[-1][2])}
+        self.assertIn("fz:avatar_shuffle", grid)
+        self.assertTrue(any(c.startswith("fz:av:") for c in grid))
+        # display in leaderboard + quiz result
+        app.db("INSERT INTO users (tg_id,first_name,username) VALUES (42,'Ada','ada') "
+               "ON CONFLICT(tg_id) DO UPDATE SET first_name='Ada'")
+        app.add_score(42, 50, quiz=True)
+        self.assertIn("Falcon", app.leaderboard_text())
+        app.handle_funzone_callback(42, "quiz")
+        app.drill_answer(42, "mitochondrion")
+        self.assertTrue(any("Falcon" in t for _, t, _ in self.sent))
+
+if __name__ == "__main__":
+    unittest.main()

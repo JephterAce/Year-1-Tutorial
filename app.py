@@ -143,6 +143,7 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS partners (tg_id INTEGER PRIMARY KEY, level INTEGER, partner INTEGER, waiting INTEGER DEFAULT 1)",
     "CREATE TABLE IF NOT EXISTS ai_usage (tg_id INTEGER, day TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, day))",
     "CREATE TABLE IF NOT EXISTS suggestions (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, level INTEGER, category TEXT, text TEXT, norm TEXT, created TEXT, status TEXT DEFAULT 'new')",
+    "CREATE TABLE IF NOT EXISTS avatars (tg_id INTEGER PRIMARY KEY, avatar TEXT, updated TEXT)",
     "CREATE TABLE IF NOT EXISTS funzone_reminders (tg_id INTEGER PRIMARY KEY, joined TEXT, last_sent TEXT, stage INTEGER DEFAULT 0)",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
 ):
@@ -529,6 +530,7 @@ def level_keyboard():
     rows = [[{"text": f"PSB Year {lvl} - {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days",
               "callback_data": f"level:{lvl}"}] for lvl in (1, 2, 3, 4)]
     rows.append([{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month", "callback_data": "funzone:pay"}])
+    rows.append([{"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}])
     return {"inline_keyboard": rows}
 
 
@@ -610,9 +612,12 @@ def do_check(uid):
 
 
 def support_markup():
+    rows = [[{"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}],
+            [{"text": "Pay / Renew", "callback_data": "stu:pay"},
+             {"text": "My status", "callback_data": "stu:status"}]]
     if SUPPORT_URL:
-        return {"inline_keyboard": [[{"text": "Message me on Telegram", "url": SUPPORT_URL}]]}
-    return MAIN_KEYBOARD
+        rows.insert(0, [{"text": "Message me on Telegram", "url": SUPPORT_URL}])
+    return {"inline_keyboard": rows}
 
 
 def do_contact(uid):
@@ -623,7 +628,7 @@ def do_contact(uid):
 def do_status(uid):
     rows = [r for r in get_subs(uid) if not r["removed"]]
     if not rows:
-        send(uid, "You have not started yet, and that is okay. Your first step is simple: tap <b>Pay</b>, choose your level, and let us begin together.", MAIN_KEYBOARD)
+        send(uid, "You have not started yet, and that is okay. Your first step is simple: tap <b>Pay</b>, choose your level, and let us begin together. Or tap <b>Fun Zone</b> below and begin free today.", student_markup())
         return
     blocks, renew_level = [], None
     for row in rows:
@@ -642,8 +647,13 @@ def do_status(uid):
                     f"Access ends in <b>{left} day(s)</b>. Renew now and keep your momentum; do not let a small gap scatter your reading.")
             renew_level = lvl
         blocks.append(text)
-    send(uid, "<b>Your subscriptions, at a glance</b>\n\n" + "\n\n".join(blocks),
-         renew_markup(renew_level) if renew_level else MAIN_KEYBOARD)
+    send(uid, "<b>Your subscriptions, at a glance</b>\n\n" + "\n\n".join(blocks)
+         + "\n\nFun Zone is always one tap away below - daily quiz, battles, AI Tutor and more.",
+         {"inline_keyboard": ([[{"text": f"Renew {package(renew_level)['name']}",
+                                 "callback_data": f"pay:{package(renew_level)['level']}:monthly"}]] if renew_level else [])
+          + [[{"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}],
+             [{"text": "My links", "callback_data": "stu:links"},
+              {"text": "Help", "callback_data": "stu:help"}]]})
 
 
 def do_links(uid):
@@ -687,6 +697,7 @@ def do_help(uid):
               "<b>Can I renew early?</b> Yes, and you lose nothing. Days are added on top of that level's remaining days.\n\n"
               "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
               "<b>Your profile:</b> tap <b>My profile</b> or /profile so we know your name, level, school and weak courses and can guide you personally. It never blocks your access.\n\n"
+              "<b>Fun Zone:</b> tap the <b>Fun Zone</b> button anytime - it is always on your keyboard - and your journey pops up: free daily quiz, leaderboard and study partner, plus CBT drills, battles and AI Tutor on the Pass.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
@@ -1196,6 +1207,8 @@ def handle_admin_callback(uid, data):
 def handle_admin_plain(uid, text):
     """Plain-English admin intents. Always returns True (admins never get a dead end)."""
     low = " " + text.lower().strip() + " "
+    if "fun zone" in low or "funzone" in low:
+        do_funzone_hub(uid); return True
     if "refinery" in low:
         do_admin_menu(uid); return True
     if any(x in low for x in (" give free", " free access", " grant ", " give access", " add free",
@@ -1257,9 +1270,14 @@ def handle_student_text(uid, text):
         do_status(uid); return True
     if any(x in low for x in (" link", " channel", " group", " enter", " access")):
         do_links(uid); return True
-    if "fun zone" in low or "funzone" in low or "quiz" in low or "cbt" in low:
-        send(uid, perks_text(), {"inline_keyboard": [[{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month",
-              "callback_data": "funzone:pay"}]]}); return True
+    if "fun zone" in low or "funzone" in low:
+        do_funzone_hub(uid); return True
+    if "quiz" in low:
+        handle_funzone_callback(uid, "quiz"); return True
+    if "cbt" in low or "battle" in low or "ai tutor" in low or "mock" in low or "viva" in low:
+        handle_funzone_callback(uid, "cbt" if "cbt" in low else "battle" if "battle" in low
+                                else "tutor" if "ai tutor" in low else "mock" if "mock" in low else "viva")
+        return True
     if "suggest" in low:
         do_suggest(uid); return True
     if "profile" in low:
@@ -1277,7 +1295,7 @@ def student_markup():
     return {"inline_keyboard": [[{"text": "Pay / Renew", "callback_data": "stu:pay"},
                                  {"text": "My status", "callback_data": "stu:status"}],
                                 [{"text": "My links", "callback_data": "stu:links"},
-                                 {"text": "Fun Zone", "callback_data": "stu:fun"}],
+                                 {"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}],
                                 [{"text": "Help", "callback_data": "stu:help"}]]}
 
 
@@ -2035,8 +2053,213 @@ def funzone_upsell(uid):
               + "\n".join(f"    {i}. {n} — {b}" for i, (n, b) in enumerate(PAID_PERKS[:5], 1)),
          {"inline_keyboard": [[{"text": f"Add Fun Zone — {naira(PRICE_FUNZONE)}/month",
                                  "callback_data": "funzone:pay"}],
-                              [{"text": "See all perks", "callback_data": "funzone:perks"}],
-                              [{"text": "Later", "callback_data": "funzone:later"}]]})
+                              [{"text": "Start free Daily Quiz", "callback_data": "fz:quiz"},
+                               {"text": "See all perks", "callback_data": "funzone:perks"}],
+                              [{"text": "Back to Fun Zone", "callback_data": "fz:hub"},
+                               {"text": "Later", "callback_data": "funzone:later"}]]})
+
+# ---- Fun Zone avatars (curated, adult, no copyrighted characters) ----
+AVATARS = [
+    ("\U0001F985", "Falcon"), ("\U0001F406", "Panther"), ("\U0001F680", "Rocket Scholar"),
+    ("\U0001F981", "Lionheart"), ("\U0001F43A", "Lone Wolf"), ("\U0001F989", "Night Owl"),
+    ("\U0001F525", "Blaze"), ("\u26A1", "Voltage"), ("\U0001F33F", "Botanist"),
+    ("\U0001F9EC", "Gene Genius"), ("\U0001F52C", "Lab Legend"), ("\U0001F331", "Seedling Star"),
+    ("\U0001F333", "Oak Mind"), ("\U0001F98B", "Metamorph"), ("\U0001F41D", "Hive Mind"),
+    ("\U0001F988", "Shark Focus"), ("\U0001F3C6", "Champion"), ("\U0001F3AF", "Sharpshooter"),
+    ("\U0001F9E0", "Brainwave"), ("\U0001F4DA", "Book Titan"), ("\U0001F30D", "Earth Keeper"),
+    ("\u2600\uFE0F", "Solar Scholar"), ("\U0001F319", "Moon Reader"), ("\U0001F48E", "Diamond Mind"),
+]
+def _avatar_by_name(name):
+    for icon, n in AVATARS:
+        if n == name:
+            return (icon, n)
+    return None
+def ensure_avatar(uid):
+    r = db("SELECT avatar FROM avatars WHERE tg_id=?", (uid,), "one")
+    if r and _avatar_by_name(r["avatar"]):
+        return _avatar_by_name(r["avatar"])
+    icon, name = random.choice(AVATARS)
+    db("INSERT INTO avatars (tg_id,avatar,updated) VALUES (?,?,?) "
+       "ON CONFLICT(tg_id) DO UPDATE SET avatar=?, updated=?",
+       (uid, name, today().isoformat(), name, today().isoformat()))
+    return (icon, name)
+def avatar_of(uid):
+    r = db("SELECT avatar FROM avatars WHERE tg_id=?", (uid,), "one")
+    av = _avatar_by_name(r["avatar"]) if r else None
+    return f"{av[0]} {av[1]}" if av else ""
+def avatar_label(uid):
+    av = avatar_of(uid)
+    return f"{av} {label(uid)}" if av else label(uid)
+def set_avatar(uid, name):
+    av = _avatar_by_name(name)
+    if not av:
+        return None
+    db("INSERT INTO avatars (tg_id,avatar,updated) VALUES (?,?,?) "
+       "ON CONFLICT(tg_id) DO UPDATE SET avatar=?, updated=?",
+       (uid, name, today().isoformat(), name, today().isoformat()))
+    return av
+def shuffle_avatar(uid):
+    current = avatar_of(uid)
+    choices = [a for a in AVATARS if f"{a[0]} {a[1]}" != current] or AVATARS
+    icon, name = random.choice(choices)
+    return set_avatar(uid, name)
+def do_avatar(uid):
+    icon, name = ensure_avatar(uid)
+    rows = [[_fz_btn(f"{i} {n}", f"av:{idx}") for idx, (i, n) in enumerate(AVATARS[r:r+3], r)]
+            for r in range(0, len(AVATARS), 3)]
+    rows.append([_fz_btn("Shuffle - surprise me", "avatar_shuffle")])
+    rows.append([_fz_btn("Back to Fun Zone", "hub")])
+    send(uid, f"<b>Your Fun Zone avatar: {icon} {name}</b>\n\n"
+              "This is how your course mates will know you on the leaderboard, in battles and in the Fun Zone group. "
+              "Keep it, shuffle for a random new one, or choose your own below.",
+         {"inline_keyboard": rows})
+
+
+# ---- Fun Zone interactive hub ----
+def funzone_status_line(uid):
+    if uid in ADMIN_IDS:
+        return "Admin preview is on, Emmanuel: every Fun Zone feature below is open for you to test."
+    r = get_sub(uid, FUNZONE_LEVEL)
+    if r and not r["removed"] and parse_date(r["expiry"]) >= today():
+        return f"You are inside. Your Fun Zone Pass is active until <b>{fdate(parse_date(r['expiry']))}</b>."
+    return "You are not on the Fun Zone Pass yet, and that is fine: begin free below, then join when you are ready."
+
+def _fz_btn(text, action):
+    return {"text": text, "callback_data": f"fz:{action}"}
+
+def funzone_hub_markup(uid):
+    join = "Renew Fun Zone" if has_funzone(uid) and uid not in ADMIN_IDS else f"Join Fun Zone - {naira(PRICE_FUNZONE)}/month"
+    return {"inline_keyboard": [
+        [_fz_btn("Daily Quiz (free)", "quiz"), _fz_btn("Leaderboard (free)", "leaderboard")],
+        [_fz_btn("Study Partner (free)", "partner"), _fz_btn("Refer a friend - 7 days", "refer")],
+        [_fz_btn("Birthday shoutout (free)", "birthday"), _fz_btn("Templates (free)", "templates")],
+        [_fz_btn("Revision Checklist (free)", "checklist"), _fz_btn("Topic Map (free)", "topicmap")],
+        [_fz_btn("Suggest a topic (free)", "suggest"), _fz_btn("See all perks", "perks")],
+        [_fz_btn("My Avatar", "avatar")],
+        [_fz_btn("CBT Test Driller", "cbt"), _fz_btn("Flashcard Battles 2-5", "battle")],
+        [_fz_btn("AI Tutor", "tutor"), _fz_btn("Mock Exam", "mock")],
+        [_fz_btn("Viva Drill", "viva"), _fz_btn("Certificate", "certificate")],
+        [_fz_btn("Personal Study Plan", "studyplan"), _fz_btn("Offline Pack", "offline")],
+        [_fz_btn("CV Clinic", "cv"), _fz_btn("My Fun Zone links", "links")],
+        [_fz_btn("My status", "status")],
+        [{"text": join, "callback_data": "funzone:pay"}],
+    ]}
+
+def funzone_back_markup():
+    return {"inline_keyboard": [[_fz_btn("Back to Fun Zone", "hub")]]}
+
+def do_funzone_hub(uid):
+    icon, name = ensure_avatar(uid)
+    send(uid, "<b>Welcome to PSB Fun Zone, my friend.</b>\n\n"
+              "Reading alone fit tire person, but here you drill, battle, ask and grow with your course mates. "
+              "No blank road: choose where your journey begins today.\n\n"
+              + funzone_status_line(uid) + f"\nYour avatar: <b>{icon} {name}</b> - tap My Avatar to shuffle or choose.\n\n"
+              "<b>BEGIN YOUR JOURNEY</b>\n"
+              "Free to start: Daily Quiz, Leaderboard, Study Partner, Refer a friend, Birthday shoutout, "
+              "Templates, Revision Checklist, Topic Map and Suggest a topic.\n\n"
+              f"<b>Fun Zone Pass - {naira(PRICE_FUNZONE)}/month:</b> CBT Test Driller, Flashcard Battles, "
+              "AI Tutor, Mock Exam, Viva Drill, Certificate, Personal Study Plan, Offline Pack and CV Clinic.\n\n"
+              "Tap one below and we move together.",
+         funzone_hub_markup(uid))
+
+def do_perks(uid):
+    send(uid, perks_text(), funzone_hub_markup(uid))
+
+def do_offline(uid):
+    if has_funzone(uid):
+        send(uid, "Data no suppose stop your reading. Your offline monthly pack is prepared from your level materials channel. "
+                  "Download the notes and audio albums there once, then study anywhere and save your data.",
+             funzone_back_markup())
+    else:
+        funzone_upsell(uid)
+
+def battle_menu(uid):
+    if not has_funzone(uid):
+        funzone_upsell(uid); return
+    send(uid, "<b>Flashcard Battles</b>\n\nReading alone is good, but testing yourself against your course mates "
+              "shows you where you truly stand. Choose your room size, then share the code with your people.\n\n"
+              "Joining a friend instead? Tap Join with a code and type the code I gave them.",
+         {"inline_keyboard": [[_fz_btn("2 players", "battle2"), _fz_btn("3 players", "battle3")],
+                              [_fz_btn("4 players", "battle4"), _fz_btn("5 players", "battle5")],
+                              [_fz_btn("Join with a code", "battlejoin")],
+                              [_fz_btn("Back to Fun Zone", "hub")]]})
+
+def handle_funzone_callback(uid, action):
+    """Route every Fun Zone hub button. Paid features gate to upsell + free options."""
+    if action == "hub":
+        do_funzone_hub(uid)
+    elif action == "perks":
+        do_perks(uid)
+    elif action == "avatar":
+        do_avatar(uid)
+    elif action == "avatar_shuffle":
+        icon, name = shuffle_avatar(uid)
+        send(uid, f"Fresh look, fresh energy. Your new avatar is <b>{icon} {name}</b>. Wear it well in the Fun Zone group.",
+             {"inline_keyboard": [[_fz_btn("Shuffle again", "avatar_shuffle"), _fz_btn("Choose my own", "avatar")],
+                                  [_fz_btn("Back to Fun Zone", "hub")]]})
+    elif action.startswith("av:"):
+        idx = int(action[3:]) if action[3:].isdigit() else -1
+        if 0 <= idx < len(AVATARS):
+            icon, name = set_avatar(uid, AVATARS[idx][1])
+            send(uid, f"Locked in. You are now <b>{icon} {name}</b> - see you on the leaderboard.",
+                 funzone_back_markup())
+        else:
+            do_avatar(uid)
+    elif action == "quiz":
+        start_drill(uid, "cbt", 5) if has_funzone(uid) else _free_quiz(uid)
+    elif action == "leaderboard":
+        send(uid, leaderboard_text(), funzone_back_markup())
+    elif action == "partner":
+        do_partner(uid)
+    elif action == "refer":
+        do_refer(uid)
+    elif action == "birthday":
+        do_birthday(uid)
+    elif action == "suggest":
+        do_suggest(uid)
+    elif action in ("templates", "checklist", "topicmap"):
+        send(uid, TEMPLATES["/" + action], funzone_back_markup())
+    elif action == "cv":
+        if has_funzone(uid):
+            send(uid, TEMPLATES["/cv"], funzone_back_markup())
+        else:
+            funzone_upsell(uid)
+    elif action == "cbt":
+        start_drill(uid, "cbt", 10)
+    elif action == "mock":
+        start_drill(uid, "mock", 20)
+    elif action == "viva":
+        start_drill(uid, "viva", 10)
+    elif action == "battle":
+        battle_menu(uid)
+    elif action in ("battle2", "battle3", "battle4", "battle5"):
+        battle_create(uid, int(action[-1]))
+    elif action == "battlejoin":
+        if not has_funzone(uid):
+            funzone_upsell(uid)
+        else:
+            _awaiting[uid] = "battle_code"
+            send(uid, "Type the battle code your friend shared, and I will put you inside the room.", funzone_back_markup())
+    elif action == "tutor":
+        if not has_funzone(uid):
+            funzone_upsell(uid)
+        else:
+            _awaiting[uid] = "tutor"
+            send(uid, "That topic wey dey worry you, bring am come. Ask the AI Tutor your PSB question; name the course or topic for the sharpest answer.",
+                 funzone_back_markup())
+    elif action == "certificate":
+        do_certificate(uid)
+    elif action == "studyplan":
+        do_studyplan(uid)
+    elif action == "offline":
+        do_offline(uid)
+    elif action == "links":
+        do_links(uid)
+    elif action == "status":
+        do_status(uid)
+    else:
+        do_funzone_hub(uid)
+
 
 def reward_referral(referee, level):
     if level == FUNZONE_LEVEL:
@@ -2054,7 +2277,8 @@ def reward_referral(referee, level):
 def do_refer(uid):
     link = f"https://t.me/{BOT_USERNAME}?start=ref_{uid}" if BOT_USERNAME else f"/start ref_{uid}"
     send(uid, "No be only you suppose enjoy this thing. Share your personal link below with a course mate who is struggling. When a friend joins through it and pays, "
-              f"<b>7 days free</b> are added to your subscription automatically. You help your friend, and your own days grow.\n\n{esc(link)}")
+              f"<b>7 days free</b> are added to your subscription automatically. You help your friend, and your own days grow.\n\n{esc(link)}",
+         funzone_back_markup())
 
 # ---- question bank / notes ----
 _QBANK = None
@@ -2093,7 +2317,7 @@ def leaderboard_text(limit=10):
     if not rows:
         return "The leaderboard is waiting for its first champion. Play the daily quiz, my friend, and claim your place before your course mates do."
     return "PSB Leaderboard — see who is putting in the work\n\n" + "\n".join(
-        f"    {i}. {label(r['tg_id'])} — {r['points']} points"
+        f"    {i}. {avatar_label(r['tg_id'])} — {r['points']} points"
         for i, r in enumerate(rows, 1))
 
 # ---- CBT / mock / viva sessions (in-memory) ----
@@ -2118,8 +2342,9 @@ def _ask(uid):
     if s["idx"] >= len(s["qs"]):
         mins = max(1, round((time.time() - s["started"]) / 60))
         add_score(uid, s["score"] * 10, quiz=True)
-        send(uid, f"Finished, well done for showing up. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
-                  "Consistency beats cramming every time. Come back tomorrow and beat this score.")
+        send(uid, f"Finished, {avatar_of(uid)} - well done for showing up. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
+                  "Consistency beats cramming every time. Come back tomorrow and beat this score.",
+             funzone_back_markup())
         _sessions.pop(uid, None); return
     q = s["qs"][s["idx"]]
     send(uid, f"Question {s['idx']+1}/{len(s['qs'])} ({esc(q.get('course','PSB'))})\n\n{esc(q['question'])}")
@@ -2151,7 +2376,8 @@ def battle_create(uid, size=2):
     code = uuid.uuid4().hex[:6].upper()
     _battles[code] = {"host": uid, "size": size, "players": [uid], "qs": pick_questions(10),
                       "idx": 0, "scores": {uid: 0}, "answered": set(), "started": False}
-    send(uid, f"Battle room ready for {size} players. Share this code with your course mates: <b>{code}</b>\n"
+    ensure_avatar(uid)
+    send(uid, f"{avatar_of(uid)} Battle room ready for {size} players. Share this code with your course mates: <b>{code}</b>\n"
               "They tap /battle and enter the code. When the room is full, we begin. Make nobody hide.")
     return code
 def battle_join(uid, code):
@@ -2164,7 +2390,7 @@ def battle_join(uid, code):
         send(uid, "This battle room is full. No wahala, create your own with /battle and invite your people."); return False
     b["players"].append(uid); b["scores"][uid] = 0
     for p in b["players"]:
-        send(p, f"{esc(first_name(uid))} don enter the battle ({len(b['players'])}/{b['size']}).")
+        send(p, f"{avatar_label(uid)} don enter the battle ({len(b['players'])}/{b['size']}).")
     if len(b["players"]) == b["size"]:
         b["started"] = True; _battle_ask(code.strip().upper())
     return True
@@ -2175,7 +2401,7 @@ def _battle_ask(code):
         for uid, pts in ranked:
             add_score(uid, pts * 10, battle=(uid == ranked[0][0]))
         text = "Battle finished. Respect to everybody who showed up.\n\n" + "\n".join(
-            f"    {i}. {label(u)} — {pts}/{len(b['qs'])}" for i, (u, pts) in enumerate(ranked, 1))
+            f"    {i}. {avatar_label(u)} — {pts}/{len(b['qs'])}" for i, (u, pts) in enumerate(ranked, 1))
         for p in b["players"]:
             send(p, text)
         _battles.pop(code, None); return
@@ -2191,7 +2417,7 @@ def battle_answer(uid, text):
             if _answer_matches(text, q.get("answer", "")):
                 b["scores"][uid] += 1
                 for p in b["players"]:
-                    send(p, f"{esc(first_name(uid))} takes the point. Sharp. Answer: {esc(q.get('answer',''))}")
+                    send(p, f"{avatar_label(uid)} takes the point. Sharp. Answer: {esc(q.get('answer',''))}")
                 b["idx"] += 1; _battle_ask(code)
             elif len(b["answered"]) == len(b["players"]):
                 for p in b["players"]:
@@ -2204,20 +2430,20 @@ def battle_answer(uid, text):
 def do_partner(uid):
     act = [r for r in active_subs(uid) if level_of(r) in (1, 2, 3, 4)]
     if not act:
-        send(uid, "Study Partner pairing opens after you subscribe to a level, so we pair you with your true course mates. Choose your level with /pay.")
+        send(uid, "Study Partner pairing opens after you subscribe to a level, so we pair you with your true course mates. Tap Pay / Renew below, or go back and begin free.", {"inline_keyboard": [[{"text": "Pay / Renew", "callback_data": "stu:pay"}], [{"text": "Back to Fun Zone", "callback_data": "fz:hub"}]]})
         return
     level = level_of(act[0])
     mine = db("SELECT * FROM partners WHERE tg_id=?", (uid,), "one")
     if mine and mine["partner"]:
-        send(uid, f"Your study partner is {label(mine['partner'])}. Message them warmly, agree a weekly revision time, and hold each other accountable. Two heads, one goal.")
+        send(uid, f"Your study partner is {avatar_label(mine['partner'])}. Message them warmly, agree a weekly revision time, and hold each other accountable. Two heads, one goal.")
         return
     other = db("SELECT * FROM partners WHERE waiting=1 AND level=? AND tg_id!=?", (level, uid), "one")
     if other:
         db("INSERT INTO partners (tg_id,level,partner,waiting) VALUES (?,?,?,0) ON CONFLICT(tg_id) DO UPDATE SET partner=?,waiting=0",
            (uid, level, other["tg_id"], other["tg_id"]))
         db("UPDATE partners SET partner=?, waiting=0 WHERE tg_id=?", (uid, other["tg_id"]))
-        send(uid, f"Good news, you have a study partner: {label(other['tg_id'])}. Say hello, agree a weekly revision time, and hold each other accountable.")
-        send(other["tg_id"], f"Good news, you have a study partner: {label(uid)}. Say hello, agree a weekly revision time, and hold each other accountable.")
+        send(uid, f"Good news, you have a study partner: {avatar_label(other['tg_id'])}. Say hello, agree a weekly revision time, and hold each other accountable.")
+        send(other["tg_id"], f"Good news, you have a study partner: {avatar_label(uid)}. Say hello, agree a weekly revision time, and hold each other accountable.")
     else:
         db("INSERT INTO partners (tg_id,level,partner,waiting) VALUES (?,?,NULL,1) ON CONFLICT(tg_id) DO UPDATE SET level=?,waiting=1",
            (uid, level, level))
@@ -2356,7 +2582,7 @@ def daily_funzone_posts():
                           "adaptation. Best answer earns leaderboard points.")
             send(gid, f"Small tip, big difference. Exam tip of the day: {tip}")
     for r in db("SELECT * FROM birthdays WHERE month=? AND day=?", (t.month, t.day), "all"):
-        text = (f"Today we honour {label(r['tg_id'])} on their big day. "
+        text = (f"Today we honour {avatar_label(r['tg_id'])} on their big day. "
                 "Join us in celebrating them with love. Happy birthday from the whole PSB family; we are proud of you.")
         for lvl in (1, 2, 3, 4, FUNZONE_LEVEL):
             gid = PACKAGES[lvl]["group_id"]
@@ -2365,6 +2591,10 @@ def daily_funzone_posts():
                     tg("sendPhoto", chat_id=int(gid), photo=r["photo_file_id"], caption=text)
                 else:
                     send(gid, text)
+    fz_gid = PACKAGES[FUNZONE_LEVEL]["group_id"]
+    if fz_gid:
+        send(fz_gid, quiz)
+        send(fz_gid, leaderboard_text())
     if t.weekday() == 0:  # weekly perks + unmute
         for lvl in (1, 2, 3, 4, FUNZONE_LEVEL):
             gid = PACKAGES[lvl]["group_id"]
@@ -2433,10 +2663,11 @@ def on_message(msg):
     elif cmd == "/suggest" or text == SUGGEST_BTN:
         do_suggest(uid, arg_text if cmd == "/suggest" else "")
     elif cmd in ("/funzone",) or text == FUN_BTN:
-        send(uid, perks_text(), {"inline_keyboard": [[{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month",
-              "callback_data": "funzone:pay"}]]})
+        do_funzone_hub(uid)
     elif cmd == "/perks":
-        send(uid, perks_text())
+        do_perks(uid)
+    elif cmd == "/avatar":
+        do_avatar(uid)
     elif cmd == "/refer":
         do_refer(uid)
     elif cmd == "/birthday":
@@ -2455,10 +2686,7 @@ def on_message(msg):
         elif rest:
             battle_join(uid, rest[0])
         else:
-            send(uid, "Flashcard Battles: reading alone is good, but testing yourself against your course mates shows you where you truly stand. Choose your room size, then share the code.\n\n"
-                      "    1. /battle 2 — two players\n    2. /battle 3 — three players\n"
-                      "    3. /battle 4 — four players\n    4. /battle 5 — five players\n\n"
-                      "Joining a friend? Type /battle CODE.")
+            battle_menu(uid)
     elif cmd == "/leaderboard":
         send(uid, leaderboard_text())
     elif cmd == "/partner":
@@ -2474,13 +2702,12 @@ def on_message(msg):
     elif cmd == "/studyplan":
         do_studyplan(uid)
     elif cmd == "/offline":
-        if has_funzone(uid):
-            send(uid, "Data no suppose stop your reading. Your offline monthly pack is prepared from your level materials channel. "
-                      "Download the notes and audio albums there once, then study anywhere and save your data.")
-        else:
-            funzone_upsell(uid)
+        do_offline(uid)
     elif cmd in TEMPLATES:
-        send(uid, TEMPLATES[cmd])
+        if cmd == "/cv" and not has_funzone(uid):
+            funzone_upsell(uid)
+        else:
+            send(uid, TEMPLATES[cmd], funzone_back_markup())
     elif cmd == "/pay" or text in (PAY_BTN, "\U0001F4B3 Pay / Renew") or text.startswith("\U0001F4B3 Pay"):
         # /pay [level] [email]  e.g. /pay, /pay 2, /pay 2 name@gmail.com, /pay name@gmail.com (Year 1)
         level, email = None, None
@@ -2504,6 +2731,7 @@ def on_message(msg):
         do_contact(uid)
     elif cmd == "/cancel":
         awaiting_email.pop(uid, None); _suggest_state.pop(uid, None); _profile_state.pop(uid, None)
+        _awaiting.pop(uid, None)
         _admin_state.pop(uid, None)
         if uid in ADMIN_IDS:
             send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
@@ -2519,6 +2747,8 @@ def on_message(msg):
         birthday_date(uid, text)
     elif _awaiting.get(uid) == "tutor":
         _awaiting.pop(uid, None); ai_tutor(uid, text)
+    elif _awaiting.get(uid) == "battle_code":
+        _awaiting.pop(uid, None); battle_join(uid, text)
     elif uid in _sessions:
         drill_answer(uid, text)
     elif battle_answer(uid, text):
@@ -2567,9 +2797,12 @@ def on_callback(cq):
     elif data == "funzone:pay":
         do_pay(uid, level=FUNZONE_LEVEL)
     elif data == "funzone:perks":
-        send(uid, perks_text())
+        do_perks(uid)
     elif data == "funzone:later":
-        send(uid, "No pressure at all, my friend. Fun Zone will be here when you are ready, and your free perks are already yours to enjoy.")
+        send(uid, "No pressure at all, my friend. Fun Zone will be here when you are ready, and your free perks are already yours to enjoy.",
+             funzone_back_markup())
+    elif data.startswith("fz:"):
+        handle_funzone_callback(uid, data[3:])
     elif data.startswith("prof:"):
         handle_profile_callback(uid, data)
     elif data.startswith("sug:"):
@@ -2590,8 +2823,7 @@ def on_callback(cq):
         elif what == "links":
             do_links(uid)
         elif what == "fun":
-            send(uid, perks_text(), {"inline_keyboard": [[{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month",
-                  "callback_data": "funzone:pay"}]]})
+            do_funzone_hub(uid)
         elif what == "help":
             do_help(uid)
     elif data.startswith("adm:") and uid in ADMIN_IDS:
@@ -2835,7 +3067,8 @@ def setup():
         {"command": "receipts", "description": "See your payments"},
         {"command": "help", "description": "How it works"},
         {"command": "contact", "description": "Message the teacher"},
-        {"command": "funzone", "description": "Fun Zone perks and pass"},
+        {"command": "funzone", "description": "Fun Zone - begin your journey"},
+        {"command": "avatar", "description": "My Fun Zone avatar"},
         {"command": "quiz", "description": "Daily plant quiz"},
         {"command": "cbt", "description": "CBT test driller"},
         {"command": "battle", "description": "Flashcard battle 2-5 players"},

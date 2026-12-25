@@ -19,7 +19,7 @@ def buttons(markup):
 
 class FunZoneHubTest(unittest.TestCase):
     def setUp(self):
-        for t in ("subs","users","emails","scores","birthdays","partners","ai_usage","suggestions"):
+        for t in ("subs","users","emails","scores","birthdays","partners","ai_usage","suggestions","avatars","meta"):
             try: app.db(f"DELETE FROM {t}")
             except Exception: pass
         self.sent = []
@@ -210,7 +210,7 @@ class FunZoneHubTest(unittest.TestCase):
         self.sent.clear()
         idx = [n for _, n in app.AVATARS].index("Falcon")
         app.handle_funzone_callback(42, f"av:{idx}")
-        self.assertIn("Falcon", self.sent[-1][1])
+        self.assertIn("Falcon", self.sent[-2][1])
 
     def test_avatar_picker_unmissable_and_begin_next(self):
         app.do_avatar(42)
@@ -219,7 +219,7 @@ class FunZoneHubTest(unittest.TestCase):
         labels = [b["text"] for b in buttons(markup)]
         self.assertIn("BEGIN YOUR JOURNEY", labels)
         app.handle_funzone_callback(42, "av:1")
-        labels = [b["text"] for b in buttons(self.sent[-1][2])]
+        labels = [b["text"] for b in buttons(self.sent[-2][2])]
         self.assertEqual(labels[0], "BEGIN YOUR JOURNEY")
 
     def test_privacy_rules_no_admin_alert(self):
@@ -227,6 +227,26 @@ class FunZoneHubTest(unittest.TestCase):
         self.assertIn("report to admin", app.GROUP_RULES)
         self.assertIn("Phone Number to Nobody", app.GROUP_RULES)
         self.assertFalse(hasattr(app, "hide_members_check"))  # Juno handles silently, no alert
+
+    def test_first_entrance_card_auto_and_avatar_button(self):
+        app.do_start(42, {"first_name": "Ada"})
+        texts = [x[1] for x in self.sent]
+        self.assertTrue(any("Step 1: Tap CHOOSE MY AVATAR below" in x for x in texts))
+        self.assertTrue(app._fz_card_seen(42))
+        self.sent.clear(); app.do_start(42, {"first_name": "Ada"})
+        self.assertFalse(any("Step 1: Tap CHOOSE MY AVATAR below" in x[1] for x in self.sent))
+        # choose Falcon -> persistent button becomes avatar icon + Fun Zone, routes to card
+        idx = [n for _, n in app.AVATARS].index("Falcon")
+        self.sent.clear(); app.handle_funzone_callback(42, f"av:{idx}")
+        kb = [b["text"] for row in self.sent[-1][2]["keyboard"] for b in row]
+        self.assertIn("\U0001F985 Fun Zone", kb)
+        self.assertTrue(self.sent[-1][2]["is_persistent"])
+        self.assertTrue(app.is_fun_btn("\U0001F985 Fun Zone"))
+        self.sent.clear()
+        app.on_message({"from": {"id": 42, "first_name": "Ada"}, "chat": {"id": 42, "type": "private"},
+                        "text": "\U0001F985 Fun Zone"})
+        labels = [b["text"] for b in buttons(self.sent[-1][2])]
+        self.assertEqual(labels[:2], ["CHOOSE MY AVATAR", "BEGIN YOUR JOURNEY"])
 
 if __name__ == "__main__":
     unittest.main()

@@ -104,7 +104,7 @@ class MultiLevelTest(unittest.TestCase):
         app.do_start(42, {"first_name": "Test"})
         markups = [m for _, _, m in self.sent if m and "inline_keyboard" in m]
         callbacks = [b["callback_data"] for m in markups for row in m["inline_keyboard"] for b in row]
-        self.assertEqual(callbacks, ["level:1", "level:2", "level:3", "level:4", "funzone:pay", "fz:hub"])
+        self.assertEqual(callbacks, ["level:1", "level:2", "level:3", "level:4", "funzone:pay", "fz:hub", "fz:avatar", "fz:begin", "fz:perks"])  # + first-entrance Fun Zone card
 
     # --- webhook grant / duplicate / wrong amount ---
     def signed_webhook(self, ref):

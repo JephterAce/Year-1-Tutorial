@@ -514,6 +514,35 @@ SUGGEST_BTN = "Suggest a topic"
 PROFILE_BTN = "My profile"
 MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}], [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
+
+def fun_btn_label(uid=None):
+    """Constantly-visible Fun Zone button carries the student's avatar icon."""
+    try:
+        av = avatar_of(uid) if uid else ""
+    except Exception:
+        av = ""
+    return f"{av.split()[0]} {FUN_BTN}" if av else FUN_BTN
+
+def main_keyboard(uid=None):
+    """Persistent keyboard; Fun Zone button shows their avatar icon once chosen."""
+    return {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}],
+                         [{"text": LINKS_BTN}, {"text": fun_btn_label(uid)}],
+                         [{"text": HELP_BTN}, {"text": CONTACT_BTN}],
+                         [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
+            "resize_keyboard": True, "is_persistent": True}
+
+def is_fun_btn(text):
+    text = (text or "").strip()
+    if text == FUN_BTN:
+        return True
+    return any(text == f"{icon} {FUN_BTN}" for icon, _ in globals().get("AVATARS", []))
+
+def _fz_card_seen(uid):
+    return bool(db("SELECT v FROM meta WHERE k=?", (f"fz_card_seen:{uid}",), "one"))
+
+def _fz_mark_card_seen(uid):
+    db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",
+       (f"fz_card_seen:{uid}", today().isoformat()))
 awaiting_email = {}  # uid -> (level, plan)
 
 
@@ -557,8 +586,11 @@ def do_start(uid, frm):
               "    3. Your voice counts — tap Suggest a topic anytime and tell us what to build next.\n"
               "    4. Free daily quiz, leaderboard and study partner — small daily wins, no more last-minute panic.\n\n"
               f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester of {DAYS_SEMESTER} days.\n\n"
-              + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, MAIN_KEYBOARD)
+              + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, main_keyboard(uid))
     choose_level(uid)
+    if not _fz_card_seen(uid):
+        # First entrance: card pops up by itself, no hunting for a button.
+        do_funzone_hub(uid)
     if act:
         try: prompt_profile(uid)
         except Exception: pass
@@ -567,7 +599,7 @@ def do_start(uid, frm):
 def ask_email(uid, level=1, plan="monthly"):
     awaiting_email[uid] = (package(level)["level"], plan)
     send(uid, f"Almost there. Type the email address for your {package(level)['name']} payment receipt, so your proof of payment reaches you safely.",
-         MAIN_KEYBOARD)
+         main_keyboard(uid))
 
 
 def do_pay(uid, email=None, level=None, plan="monthly"):
@@ -591,7 +623,7 @@ def do_pay(uid, email=None, level=None, plan="monthly"):
     price, days = plan_terms(pkg["level"], plan)
     url = start_payment(uid, email, level=pkg["level"], plan=plan)
     if not url:
-        send(uid, "Sorry, my friend, the payment link did not open just now. Give it one minute and try again; your place is still here.", MAIN_KEYBOARD)
+        send(uid, "Sorry, my friend, the payment link did not open just now. Give it one minute and try again; your place is still here.", main_keyboard(uid))
         return
     send(uid, note + f"One tap and you are inside. Pay <b>{naira(price)}</b> for <b>{pkg['name']}</b> "
                      f"({days} days). Card, bank transfer and USSD all work.\n"
@@ -668,21 +700,21 @@ def do_links(uid):
             else:
                 alert_admins(f"⚠️ Could not create Year {lvl} links for {label(uid)}: {esc('; '.join(errs))}")
                 send(uid, f"Sorry, your Year {lvl} links did not open just now. I have alerted the admin; please hold on small, help is coming.",
-                     MAIN_KEYBOARD)
+                     main_keyboard(uid))
     elif any(not r["removed"] for r in get_subs(uid)):
         send(uid, "Your subscription has expired, but your journey does not have to stop here. Renew and your new links will open.", RENEW_MARKUP)
     else:
-        send(uid, "You need an active subscription first, my friend. Tap <b>Pay</b> and let us get you inside.", MAIN_KEYBOARD)
+        send(uid, "You need an active subscription first, my friend. Tap <b>Pay</b> and let us get you inside.", main_keyboard(uid))
 
 
 def do_receipts(uid):
     rows = db("SELECT * FROM payments WHERE tg_id=? ORDER BY paid_at DESC LIMIT 10", (uid,), "all")
     if not rows:
-        send(uid, "No payments here yet. When you make your first one, your receipt will live here for easy reference.", MAIN_KEYBOARD)
+        send(uid, "No payments here yet. When you make your first one, your receipt will live here for easy reference.", main_keyboard(uid))
         return
     lines = [f"• Year {level_of(r)}: {naira(r['amount'])} on {fdate(datetime.fromisoformat(r['paid_at']).date())} "
              f"(<code>{esc(r['ref'])}</code>)" for r in rows]
-    send(uid, "<b>Your last payments</b>\n\n" + "\n".join(lines), MAIN_KEYBOARD)
+    send(uid, "<b>Your last payments</b>\n\n" + "\n".join(lines), main_keyboard(uid))
 
 
 def do_help(uid):
@@ -697,7 +729,7 @@ def do_help(uid):
               "<b>Can I renew early?</b> Yes, and you lose nothing. Days are added on top of that level's remaining days.\n\n"
               "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
               "<b>Your profile:</b> tap <b>My profile</b> or /profile so we know your name, level, school and weak courses and can guide you personally. It never blocks your access.\n\n"
-              "<b>Fun Zone:</b> tap the <b>Fun Zone</b> button anytime - it is always on your keyboard - then tap <b>CHOOSE MY AVATAR</b> first and <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Privacy: Telegram Settings, Privacy and Security, Phone Number Nobody, Forwarded Messages Nobody. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
+              "<b>Fun Zone:</b> tap your avatar <b>Fun Zone</b> button below anytime - it is always on your keyboard - then tap <b>CHOOSE MY AVATAR</b> first and <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Privacy: Telegram Settings, Privacy and Security, Phone Number Nobody, Forwarded Messages Nobody. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
@@ -1655,7 +1687,7 @@ def _save_profile(uid):
     send(uid, "Profile complete, champion. Now we know you, and we fit guide you properly: "
               "right level, right courses, right reminders.\n\n"
               "Anytime you wan update am, tap <b>My profile</b> or type /profile. "
-              "Your details stay private with the admin.", MAIN_KEYBOARD)
+              "Your details stay private with the admin.", main_keyboard(uid))
 
 def start_profile(uid):
     _profile_state[uid] = {"step": 0, "data": {}}
@@ -1722,7 +1754,7 @@ def handle_profile_callback(uid, data):
     if data == "prof:start":
         start_profile(uid); return True
     if data == "prof:later":
-        send(uid, "No wahala. Anytime you ready, tap <b>My profile</b> or type /profile.", MAIN_KEYBOARD); return True
+        send(uid, "No wahala. Anytime you ready, tap <b>My profile</b> or type /profile.", main_keyboard(uid)); return True
     if uid not in _profile_state:
         return False
     st = _profile_state[uid]; step = PROFILE_STEPS[st["step"]]
@@ -1890,7 +1922,7 @@ def save_suggestion(uid, category, text):
         send(SUGGESTIONS_CHANNEL_ID,
              f"[{lv} \u00b7 {esc(category)} \u00b7 {today().isoformat()}] {esc(text)} \u2014 {label(uid)} (<code>{uid}</code>)")
     send(uid, "Received, and thank you. Your suggestion don enter our box, and we read every single one.\n\n"
-              f"<b>{esc(category)}:</b> {esc(text)}" + extra, MAIN_KEYBOARD)
+              f"<b>{esc(category)}:</b> {esc(text)}" + extra, main_keyboard(uid))
     return True
 
 SUGGEST_NOTICES = [
@@ -2123,6 +2155,11 @@ def send_avatar_photo(uid, name, caption, markup=None):
             print("sendPhoto avatar error", e)
     return send(uid, caption, markup)
 
+def _fz_update_keyboard(uid, icon):
+    send(uid, f"Your button below is now <b>{icon} Fun Zone</b> - it stays there. "
+              "Tap it anytime and your card pops up with CHOOSE MY AVATAR and BEGIN YOUR JOURNEY.",
+         main_keyboard(uid))
+
 def do_avatar(uid):
     icon, name = ensure_avatar(uid)
     rows = [[_fz_btn(f"{i} {n}", f"av:{idx}") for idx, (i, n) in enumerate(AVATARS[r:r+2], r)]
@@ -2210,6 +2247,7 @@ def _fz_send_card(uid, text, markup, message_id=None):
 def do_funzone_hub(uid, message_id=None):
     """Card 1 of 3: welcome card. Tells them exactly where to tap."""
     icon, name = ensure_avatar(uid)
+    _fz_mark_card_seen(uid)
     text = ("<b>PSB FUN ZONE</b>\n"
             "Welcome, my friend. Reading alone fit tire person, but here you drill, "
             "battle, ask and grow with your course mates.\n\n"
@@ -2219,6 +2257,8 @@ def do_funzone_hub(uid, message_id=None):
             "    <b>Step 1: Tap CHOOSE MY AVATAR below</b> and pick your face.\n"
             "    <b>Step 2: Tap BEGIN YOUR JOURNEY</b> and choose Free or Fun Zone Pass.\n"
             "    Step 3: Tap one option and play.\n\n"
+            f"Afterwards, your <b>{icon} Fun Zone</b> button stays below - tap it anytime "
+            "and this card pops up again with the same 2 options.\n\n"
             "Privacy tip: Telegram Settings, Privacy and Security, set "
             "<b>Phone Number: Nobody</b> and <b>Forwarded Messages: Nobody</b>, "
             "so strangers cannot disturb you.")
@@ -2287,6 +2327,7 @@ def handle_funzone_callback(uid, action, message_id=None):
              {"inline_keyboard": [[_fz_btn("BEGIN YOUR JOURNEY", "begin")],
                                   [_fz_btn("Shuffle again", "avatar_shuffle"), _fz_btn("CHOOSE MY AVATAR", "avatar")],
                                   [_fz_btn("Back to Fun Zone", "hub")]]})
+        _fz_update_keyboard(uid, icon)
     elif action.startswith("av:"):
         idx = int(action[3:]) if action[3:].isdigit() else -1
         if 0 <= idx < len(AVATARS):
@@ -2295,6 +2336,7 @@ def handle_funzone_callback(uid, action, message_id=None):
                               "Now tap <b>BEGIN YOUR JOURNEY</b> below.",
                  {"inline_keyboard": [[_fz_btn("BEGIN YOUR JOURNEY", "begin")],
                                       [_fz_btn("Back to Fun Zone", "hub")]]})
+            _fz_update_keyboard(uid, icon)
         else:
             do_avatar(uid)
     elif action == "quiz":
@@ -2754,7 +2796,7 @@ def on_message(msg):
         do_profile(uid)
     elif cmd == "/suggest" or text == SUGGEST_BTN:
         do_suggest(uid, arg_text if cmd == "/suggest" else "")
-    elif cmd in ("/funzone",) or text == FUN_BTN:
+    elif cmd in ("/funzone",) or is_fun_btn(text):
         do_funzone_hub(uid)
     elif cmd == "/perks":
         do_perks(uid)
@@ -2828,7 +2870,7 @@ def on_message(msg):
         if uid in ADMIN_IDS:
             send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
         else:
-            send(uid, "Cancelled, no wahala. Whenever you are ready, I dey here.", MAIN_KEYBOARD)
+            send(uid, "Cancelled, no wahala. Whenever you are ready, I dey here.", main_keyboard(uid))
     elif uid in ADMIN_IDS and cmd in ADMIN_CMDS:
         admin_command(uid, cmd, rest, arg_text)
     elif uid in _profile_state and handle_profile_text(uid, text):

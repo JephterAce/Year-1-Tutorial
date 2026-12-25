@@ -78,6 +78,7 @@
     (isAdmin ? "" :
       '<button type="button" class="tt-tool" id="ttSavedBtn" title="Your saved lessons, continue learning and your coach" aria-label="Your saved lessons, continue learning and your coach">Saved</button>') +
     (isAdmin ? '' : '<button type="button" class="tt-tool" id="ttSuggestBtn" title="Suggest a course, topic or practical">Suggest</button>') +
+    (isAdmin ? '' : '<a class="tt-tool" href="/updates" title="Latest school updates - JAMB, WAEC, NECO news, tips and deadlines" style="text-decoration:none">Updates</a>') +
     '<button type="button" class="tt-tool" id="ttBellBtn" title="' +
       (isAdmin ? "Broadcast to all students" : "Your notifications — news that concerns you") + '" aria-label="' +
       (isAdmin ? "Broadcast to all students" : "Your notifications") + '">' +

@@ -2417,6 +2417,94 @@ def admin_suggestions_page():
     response=send_from_directory(_ADMIN_DIR,"suggestions.html")
     response.headers["Cache-Control"]="no-store"; return response
 
+
+# --- Latest School Updates: daily exam/school news, tips, deadlines ---
+@app.get("/api/v1/school-updates")
+def school_updates_list():
+    try:
+        from school_updates import list_published, SchoolUpdateError
+        return jsonify(list_published(
+            request.args.get("category") or None,
+            request.args.get("search") or None,
+            request.args.get("limit", 30))), 200
+    except SchoolUpdateError as e:
+        return jsonify({"error": e.code}), e.status
+    except Exception:
+        app.logger.exception("School updates list failed")
+        return jsonify({"error": "school_updates_unavailable"}), 503
+
+@app.get("/api/v1/admin/school-updates")
+def admin_school_updates_list():
+    session, error = _broadcast_admin()
+    if error: return error
+    try:
+        from school_updates import admin_list
+        return jsonify(admin_list(request.args.get("limit", 50))), 200
+    except Exception:
+        app.logger.exception("Admin school updates failed")
+        return jsonify({"error": "school_updates_unavailable"}), 503
+
+@app.post("/api/v1/admin/school-updates")
+def admin_school_updates_create():
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    data = request.get_json(silent=True) or {}
+    try:
+        from school_updates import create_update, SchoolUpdateError
+        return jsonify(create_update(
+            session["admin_id"], data, notify=bool(data.get("notify")))), 201
+    except SchoolUpdateError as e:
+        return jsonify({"error": e.code}), e.status
+    except Exception:
+        app.logger.exception("Admin school update create failed")
+        return jsonify({"error": "school_updates_unavailable"}), 503
+
+@app.put("/api/v1/admin/school-updates/<update_id>")
+def admin_school_updates_update(update_id):
+    import uuid
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    try: update_id = str(uuid.UUID(update_id))
+    except Exception: return jsonify({"error": "update_not_found"}), 404
+    data = request.get_json(silent=True) or {}
+    try:
+        from school_updates import update_update, SchoolUpdateError
+        return jsonify(update_update(
+            update_id, data, admin_id=session["admin_id"],
+            notify=bool(data.get("notify")))), 200
+    except SchoolUpdateError as e:
+        return jsonify({"error": e.code}), e.status
+    except Exception:
+        app.logger.exception("Admin school update update failed")
+        return jsonify({"error": "school_updates_unavailable"}), 503
+
+@app.delete("/api/v1/admin/school-updates/<update_id>")
+def admin_school_updates_delete(update_id):
+    import uuid
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    try: update_id = str(uuid.UUID(update_id))
+    except Exception: return jsonify({"error": "update_not_found"}), 404
+    try:
+        from school_updates import delete_update, SchoolUpdateError
+        return jsonify(delete_update(update_id)), 200
+    except SchoolUpdateError as e:
+        return jsonify({"error": e.code}), e.status
+    except Exception:
+        app.logger.exception("Admin school update delete failed")
+        return jsonify({"error": "school_updates_unavailable"}), 503
+
+@app.get("/admin/updates")
+def admin_updates_page():
+    if not _current_admin(): return redirect("/admin/login")
+    response = send_from_directory(_ADMIN_DIR, "updates.html")
+    response.headers["Cache-Control"] = "no-store"; return response
+
+@app.get("/updates")
+@app.get("/updates.html")
+def school_updates_page():
+    return send_from_directory(_FRONTEND_DIR, "updates.html")
+
 # --- Teacher verification queue (draft topics; approve != publish) ---
 def _verification_admin(require_csrf=False):
     session=_current_admin(require_csrf=require_csrf)

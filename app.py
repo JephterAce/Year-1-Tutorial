@@ -697,7 +697,7 @@ def do_help(uid):
               "<b>Can I renew early?</b> Yes, and you lose nothing. Days are added on top of that level's remaining days.\n\n"
               "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
               "<b>Your profile:</b> tap <b>My profile</b> or /profile so we know your name, level, school and weak courses and can guide you personally. It never blocks your access.\n\n"
-              "<b>Fun Zone:</b> tap the <b>Fun Zone</b> button anytime - it is always on your keyboard - and your journey pops up: free daily quiz, leaderboard and study partner, plus CBT drills, battles and AI Tutor on the Pass.\n\n"
+              "<b>Fun Zone:</b> tap the <b>Fun Zone</b> button anytime - it is always on your keyboard - then tap <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
@@ -2147,40 +2147,102 @@ def funzone_status_line(uid):
 def _fz_btn(text, action):
     return {"text": text, "callback_data": f"fz:{action}"}
 
-def funzone_hub_markup(uid):
-    join = "Renew Fun Zone" if has_funzone(uid) and uid not in ADMIN_IDS else f"Join Fun Zone - {naira(PRICE_FUNZONE)}/month"
+def _fz_join_label(uid):
+    return "Renew Fun Zone" if has_funzone(uid) and uid not in ADMIN_IDS else f"Join Fun Zone - {naira(PRICE_FUNZONE)}/month"
+
+def funzone_card1_markup(uid):
+    """Card 1: one unmissable next tap."""
+    return {"inline_keyboard": [
+        [_fz_btn("BEGIN YOUR JOURNEY", "begin")],
+        [_fz_btn("My Avatar", "avatar"), _fz_btn("See all perks", "perks")],
+    ]}
+
+def funzone_free_markup(uid):
+    """Card 2: free options, tap one."""
     return {"inline_keyboard": [
         [_fz_btn("Daily Quiz", "quiz"), _fz_btn("Leaderboard", "leaderboard")],
         [_fz_btn("Study Partner", "partner"), _fz_btn("Refer +7 days", "refer")],
         [_fz_btn("Birthday", "birthday"), _fz_btn("Templates", "templates")],
         [_fz_btn("Checklist", "checklist"), _fz_btn("Topic Map", "topicmap")],
-        [_fz_btn("Suggest", "suggest"), _fz_btn("See all perks", "perks")],
-        [_fz_btn("My Avatar", "avatar")],
+        [_fz_btn("Suggest a topic", "suggest")],
+        [_fz_btn("See Fun Zone Pass options", "pass")],
+        [_fz_btn("Back", "hub")],
+    ]}
+
+def funzone_pass_markup(uid):
+    """Card 3: Pass options + Join."""
+    return {"inline_keyboard": [
         [_fz_btn("CBT Driller", "cbt"), _fz_btn("Battles 2-5", "battle")],
         [_fz_btn("AI Tutor", "tutor"), _fz_btn("Mock Exam", "mock")],
         [_fz_btn("Viva Drill", "viva"), _fz_btn("Certificate", "certificate")],
         [_fz_btn("Study Plan", "studyplan"), _fz_btn("Offline Pack", "offline")],
         [_fz_btn("CV Clinic", "cv"), _fz_btn("My links", "links")],
         [_fz_btn("My status", "status")],
-        [{"text": join, "callback_data": "funzone:pay"}],
+        [{"text": _fz_join_label(uid), "callback_data": "funzone:pay"}],
+        [_fz_btn("Back to free options", "begin"), _fz_btn("Back to start", "hub")],
     ]}
+
+def funzone_hub_markup(uid):
+    # Kept for perks/other callers: simple card entry, not a crowded wall.
+    return funzone_card1_markup(uid)
 
 def funzone_back_markup():
     return {"inline_keyboard": [[_fz_btn("Back to Fun Zone", "hub")]]}
 
-def do_funzone_hub(uid):
+def _fz_send_card(uid, text, markup, message_id=None):
+    """Pop-up card transition: edit the same message in place when we can."""
+    if message_id:
+        r = tg("editMessageText", chat_id=uid, message_id=message_id, text=text,
+               parse_mode="HTML", disable_web_page_preview=True, reply_markup=markup)
+        if r.get("ok"):
+            return True
+        # Card 1 may be a photo: its text lives in the caption.
+        r = tg("editMessageCaption", chat_id=uid, message_id=message_id, caption=text[:1024],
+               parse_mode="HTML", reply_markup=markup)
+        if r.get("ok"):
+            return True
+    return send(uid, text, markup)
+
+def do_funzone_hub(uid, message_id=None):
+    """Card 1 of 3: welcome card. Tells them exactly where to tap."""
     icon, name = ensure_avatar(uid)
-    send(uid, "<b>Welcome to PSB Fun Zone, my friend.</b>\n\n"
-              "Reading alone fit tire person, but here you drill, battle, ask and grow with your course mates. "
-              "No blank road: choose where your journey begins today.\n\n"
-              + funzone_status_line(uid) + f"\nYour avatar: <b>{icon} {name}</b> - tap My Avatar to shuffle or choose.\n\n"
-              "<b>BEGIN YOUR JOURNEY</b>\n"
-              "Top buttons are free. Lower buttons are Fun Zone Pass "
-              f"({naira(PRICE_FUNZONE)}/month). Tap one and we move.",
-         funzone_hub_markup(uid))
+    text = ("<b>PSB FUN ZONE</b>\n"
+            "Welcome, my friend. Reading alone fit tire person, but here you drill, "
+            "battle, ask and grow with your course mates.\n\n"
+            f"Your avatar: <b>{icon} {name}</b>\n"
+            + funzone_status_line(uid) + "\n\n"
+            "<b>How to begin:</b>\n"
+            "    1. Tap <b>BEGIN YOUR JOURNEY</b> below\n"
+            "    2. Choose Free or Fun Zone Pass\n"
+            "    3. Tap one option and play\n\n"
+            "<b>Tap BEGIN YOUR JOURNEY below to start.</b>")
+    if message_id:
+        return _fz_send_card(uid, text, funzone_card1_markup(uid), message_id)
+    return send_avatar_photo(uid, name, text, funzone_card1_markup(uid))
+
+def do_funzone_begin(uid, message_id=None):
+    """Card 2 of 3: free options."""
+    text = ("<b>Step 2 of 3 - Choose where to start</b>\n\n"
+            "<b>Free to start:</b> tap ONE option below and we begin at once. "
+            "No payment needed for these ones.\n\n"
+            "Want CBT drills, battles and the AI Tutor? Tap "
+            "<b>See Fun Zone Pass options</b> at the bottom.")
+    return _fz_send_card(uid, text, funzone_free_markup(uid), message_id)
+
+def do_funzone_pass(uid, message_id=None):
+    """Card 3 of 3: Pass options + Join."""
+    text = ("<b>Step 2 of 3 - Fun Zone Pass options</b>\n\n"
+            f"Tap ONE option below. Pass is <b>{naira(PRICE_FUNZONE)}/month</b>: "
+            "CBT Driller, Battles, AI Tutor, Mock, Viva and more.\n\n"
+            + ("You are already inside, so tap any option and play."
+               if has_funzone(uid) else
+               "Not on the Pass yet? Tap <b>Join Fun Zone</b> below, or go back and begin free."))
+    return _fz_send_card(uid, text, funzone_pass_markup(uid), message_id)
 
 def do_perks(uid):
-    send(uid, perks_text(), funzone_hub_markup(uid))
+    send(uid, perks_text(), {"inline_keyboard": [
+        [_fz_btn("BEGIN YOUR JOURNEY", "begin")],
+        [_fz_btn("Back to Fun Zone", "hub")]]})
 
 def do_offline(uid):
     if has_funzone(uid):
@@ -2201,10 +2263,14 @@ def battle_menu(uid):
                               [_fz_btn("Join with a code", "battlejoin")],
                               [_fz_btn("Back to Fun Zone", "hub")]]})
 
-def handle_funzone_callback(uid, action):
-    """Route every Fun Zone hub button. Paid features gate to upsell + free options."""
+def handle_funzone_callback(uid, action, message_id=None):
+    """Route every Fun Zone card button. Paid features gate to upsell + free options."""
     if action == "hub":
-        do_funzone_hub(uid)
+        do_funzone_hub(uid, message_id)
+    elif action == "begin":
+        do_funzone_begin(uid, message_id)
+    elif action == "pass":
+        do_funzone_pass(uid, message_id)
     elif action == "perks":
         do_perks(uid)
     elif action == "avatar":
@@ -2275,7 +2341,7 @@ def handle_funzone_callback(uid, action):
     elif action == "status":
         do_status(uid)
     else:
-        do_funzone_hub(uid)
+        do_funzone_hub(uid, message_id)
 
 
 def reward_referral(referee, level):
@@ -2819,7 +2885,8 @@ def on_callback(cq):
         send(uid, "No pressure at all, my friend. Fun Zone will be here when you are ready, and your free perks are already yours to enjoy.",
              funzone_back_markup())
     elif data.startswith("fz:"):
-        handle_funzone_callback(uid, data[3:])
+        _msg = cq.get("message") or {}
+        handle_funzone_callback(uid, data[3:], _msg.get("message_id"))
     elif data.startswith("prof:"):
         handle_profile_callback(uid, data)
     elif data.startswith("sug:"):
@@ -2840,7 +2907,7 @@ def on_callback(cq):
         elif what == "links":
             do_links(uid)
         elif what == "fun":
-            do_funzone_hub(uid)
+            do_funzone_hub(uid, (cq.get("message") or {}).get("message_id"))
         elif what == "help":
             do_help(uid)
     elif data.startswith("adm:") and uid in ADMIN_IDS:

@@ -6,6 +6,10 @@ prices. Unknown questions escalate to the suggestion system.
 import re
 
 HELP = [
+    (r"refinery",
+     "REFINERY is the admin control room. If you are the admin, open /admin/refinery and tap Give free access, Stats, Students and more. Students do not need REFINERY - tell me your topic and I will guide you."),
+    (r"my status|my access|expired|when does.*end|my links|join link",
+     "Tap Account to see your access and expiry, then Modules for your topics. If access ended, renew from the topic or service page and your days add on top."),
     (r"price|cost|pay|how much|naira|₦",
      "Here are the exact prices, champion: Normal audio ₦1,000 per topic "
      "(with Short video), Podcast ₦2,000 per topic (Short, Medium and Long "

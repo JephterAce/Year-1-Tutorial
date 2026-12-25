@@ -1601,6 +1601,8 @@ from admin_moderation import admin_moderation
 app.register_blueprint(admin_moderation)
 from student_database_export import student_database_export
 app.register_blueprint(student_database_export)
+from refinery import refinery as refinery_blueprint
+app.register_blueprint(refinery_blueprint)
 
 
 # Private lesson audio: signed access is scoped to an approved asset and active entitlement.
@@ -2391,6 +2393,12 @@ def admin_finance_csv():
 def admin_finance_page():
     if not _current_admin(): return redirect("/admin/login")
     response=send_from_directory(_ADMIN_DIR,"finance.html")
+    response.headers["Cache-Control"]="no-store"; return response
+
+@app.get("/admin/refinery")
+def admin_refinery_page():
+    if not _current_admin(): return redirect("/admin/login")
+    response=send_from_directory(_ADMIN_DIR,"refinery.html")
     response.headers["Cache-Control"]="no-store"; return response
 
 @app.get("/admin/analytics")

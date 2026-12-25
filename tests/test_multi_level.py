@@ -208,11 +208,15 @@ class MultiLevelTest(unittest.TestCase):
         self.assertEqual(app.get_sub(42, 1)["removed"], 0)
 
     def test_admin_grant_revoke_default_year1_and_level_arg(self):
-        app.admin_command(999, "/grant", ["55", "30"], "55 30")
+        app.admin_command(999, "/grant", ["55", "30"], "55 30")  # asks level, then confirm
+        app.handle_admin_callback(999, "adm:level:1")
+        app.handle_admin_callback(999, "adm:confirm")
         self.assertIsNotNone(app.get_sub(55, 1))
         app.admin_command(999, "/grant", ["55", "30", "4"], "55 30 4")
+        app.handle_admin_callback(999, "adm:confirm")
         self.assertIsNotNone(app.get_sub(55, 4))
         app.admin_command(999, "/revoke", ["55", "4"], "55 4")
+        app.handle_admin_callback(999, "adm:confirm")
         self.assertEqual(app.get_sub(55, 4)["removed"], 1)
         self.assertEqual(app.get_sub(55, 1)["removed"], 0)
         self.assertIn("Y1:", app.stats_text())

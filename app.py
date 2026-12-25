@@ -485,7 +485,7 @@ def paystack_webhook():
             if res == "unknown":
                 alert_admins(f"\u2139\ufe0f A payment arrived that did not start in the bot.\nRef: <code>{esc(ref)}</code>\n"
                              f"Email: {esc((d.get('customer') or {}).get('email'))}\nAmount: {naira((d.get('amount') or 0) / 100)}\n"
-                             "If it is a student, use /grant TELEGRAM_ID 30 [level]")
+                             "If it is a student, open REFINERY (/refinery) then tap Give free access and I will guide you.")
             elif res == "unpaid":
                 alert_admins(f"\u26a0\ufe0f Paystack sent success but verification disagrees. Access NOT granted.\n"
                              f"Ref: <code>{esc(ref)}</code>")
@@ -692,7 +692,7 @@ def do_help(uid):
 
 
 # ============================== Admin tools ==============================
-ADMIN_CMDS = {"/admin", "/stats", "/members", "/expiring", "/find", "/grant", "/extend", "/revoke",
+ADMIN_CMDS = {"/admin", "/refinery", "/stats", "/members", "/expiring", "/find", "/grant", "/extend", "/revoke",
               "/broadcast", "/announce", "/export", "/backup", "/suggestions", "/students", "/exportstudents"}
 
 
@@ -757,7 +757,7 @@ def send_long(uid, text):
 def do_members(uid, level=None):
     if level:
         rows = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0 AND level=? ORDER BY expiry", (level,), "all")
-        title = f"Year {level} members"
+        title = f"{_level_name(level)} members"
     else:
         rows = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0 ORDER BY level, expiry", (), "all")
         title = "Members (all levels)"
@@ -784,7 +784,7 @@ def do_find(uid, q):
     else:
         row = db("SELECT tg_id FROM emails WHERE lower(email)=? ", (q.lower(),), "one")
     if not row:
-        send(uid, "Nobody found. Use: /find 123456789, /find @username or /find email")
+        send(uid, "I could not find that person yet. They may not have opened @Ustpaymentbot and tapped Start. Tap Find a person and try their @username, ID or email.", admin_markup())
         return
     t = row["tg_id"]
     subs = get_subs(t)
@@ -846,76 +846,520 @@ def bulk_send(ids, body, admin_id):
     send(admin_id, f"\U0001F4E3 Broadcast finished: {sent} delivered, {failed} could not be reached.")
 
 
-def do_admin_menu(uid):
-    send(uid, "\U0001F6E0 <b>Admin panel</b>\n\n"
-              "/stats - money and members at a glance\n/members [level] - everyone active\n/expiring 7 [level] - who is about to expire\n"
-              "/find ID, @username or email\n/grant ID 30 [level] - give/extend access (default Year 1)\n"
-              "/revoke ID [level|all] - remove someone now (default Year 1)\n"
-              "/broadcast message - message active members\n/announce message - message everyone who started the bot\n"
-              "/export - spreadsheet of members\n/backup - download the database\n/suggestions [week|month|all|done|csv] - ranked student suggestions\n"
-              "/students - compressed student database summary\n/exportstudents - full student database CSV",
-         {"inline_keyboard": [[{"text": "\U0001F4CA Stats", "callback_data": "a:stats"},
-                               {"text": "\U0001F465 Members", "callback_data": "a:members"}],
-                              [{"text": "\u23f3 Expiring", "callback_data": "a:expiring"},
-                               {"text": "\U0001F4E4 Export CSV", "callback_data": "a:export"}],
-                              [{"text": "\U0001F4BE Backup", "callback_data": "a:backup"},
-                               {"text": "Suggestions", "callback_data": "a:suggestions"}],
-                              [{"text": "Students", "callback_data": "a:students"},
-                               {"text": "Export students", "callback_data": "a:exportstudents"}]]})
 
+# --- Guided admin flows: buttons + plain English, no syntax to memorise ---
+_admin_state = {}  # uid -> {action, step, target, levels, days, body, kind}
+
+def _level_name(lvl):
+    return "Fun Zone" if lvl == FUNZONE_LEVEL else f"Year {lvl}"
+
+def _levels_name(levels):
+    if levels == [1, 2, 3, 4]:
+        return "All Years (1-4)"
+    if levels == [1, 2, 3, 4, 5]:
+        return "All access (Years 1-4 + Fun Zone)"
+    return ", ".join(_level_name(l) for l in levels)
+
+def admin_markup():
+    return {"inline_keyboard": [
+        [{"text": "Give free access", "callback_data": "a:grant"},
+         {"text": "Remove access", "callback_data": "a:revoke"}],
+        [{"text": "Find a person", "callback_data": "a:find"},
+         {"text": "Stats / money", "callback_data": "a:stats"}],
+        [{"text": "Members", "callback_data": "a:members"},
+         {"text": "Expiring soon", "callback_data": "a:expiring"}],
+        [{"text": "Message active members", "callback_data": "a:broadcast"},
+         {"text": "Message everyone", "callback_data": "a:announce"}],
+        [{"text": "Suggestions", "callback_data": "a:suggestions"},
+         {"text": "Students", "callback_data": "a:students"}],
+        [{"text": "Export members", "callback_data": "a:export"},
+         {"text": "Backup", "callback_data": "a:backup"}]]}
+
+def _cancel_markup(rows):
+    return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
+
+def _ask_who(uid, action):
+    verb = {"grant": "give free access to", "revoke": "remove access from",
+            "find": "find"}.get(action, action)
+    send(uid, f"<b>Who do you want to {verb}?</b>\n\nAny one of these works:\n"
+              "    1. Forward any message from the person to me here.\n"
+              "    2. Type their @username.\n"
+              "    3. Type their Telegram ID number.\n"
+              "    4. Type their email address.\n\n"
+              "Type /cancel anytime to stop.",
+         _cancel_markup([]))
+
+def _ask_level(uid, st):
+    who = label(st["target"])
+    if st["action"] == "revoke":
+        rows = [[{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (1, 2)],
+                [{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (3, 4)],
+                [{"text": "Fun Zone", "callback_data": "adm:level:5"},
+                 {"text": "All access", "callback_data": "adm:level:all"}]]
+        send(uid, f"Remove access for <b>{who}</b>.\n\n<b>Which level?</b>", _cancel_markup(rows))
+    else:
+        rows = [[{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (1, 2)],
+                [{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (3, 4)],
+                [{"text": "All Years", "callback_data": "adm:level:all"},
+                 {"text": "Fun Zone", "callback_data": "adm:level:5"}]]
+        send(uid, f"Giving free access to <b>{who}</b>.\n\n<b>Which level?</b>", _cancel_markup(rows))
+
+def _ask_days(uid, st):
+    send(uid, f"<b>{label(st['target'])}</b> - {_levels_name(st['levels'])}.\n\n<b>For how long?</b>",
+         _cancel_markup([[{"text": "7 days", "callback_data": "adm:days:7"},
+                          {"text": "30 days", "callback_data": "adm:days:30"}],
+                         [{"text": "120 days (semester)", "callback_data": "adm:days:120"},
+                          {"text": "365 days", "callback_data": "adm:days:365"}],
+                         [{"text": "Custom - type number of days", "callback_data": "adm:days:custom"}]]))
+
+def _ask_confirm(uid, st):
+    if st["action"] == "grant":
+        until = fdate(today() + timedelta(days=st["days"]))
+        text = (f"<b>Please confirm</b>\n\nGive <b>{label(st['target'])}</b> free access to "
+                f"<b>{_levels_name(st['levels'])}</b> for <b>{st['days']} days</b> "
+                f"(until about {until}; if they already have days left, these add on top).\n\n"
+                "I will message them their join links straight away.")
+    else:
+        text = (f"<b>Please confirm</b>\n\nRemove <b>{label(st['target'])}</b> from "
+                f"<b>{_levels_name(st['levels'])}</b> now?")
+    send(uid, text, {"inline_keyboard": [[{"text": "Yes, confirm", "callback_data": "adm:confirm"},
+                                          {"text": "Cancel", "callback_data": "adm:cancel"}]]})
+
+def _advance_admin(uid):
+    st = _admin_state.get(uid)
+    if not st:
+        return
+    if st["action"] in ("grant", "revoke", "find") and not st.get("target"):
+        st["step"] = "who"; _ask_who(uid, st["action"]); return
+    if st["action"] == "find":
+        target = st["target"]; _admin_state.pop(uid, None); do_find(uid, str(target)); return
+    if st["action"] in ("grant", "revoke") and not st.get("levels"):
+        st["step"] = "level"; _ask_level(uid, st); return
+    if st["action"] == "grant" and not st.get("days"):
+        st["step"] = "days"; _ask_days(uid, st); return
+    st["step"] = "confirm"; _ask_confirm(uid, st)
+
+def start_admin_flow(uid, action, target=None, levels=None, days=None):
+    _admin_state[uid] = {"action": action, "step": "who", "target": target,
+                         "levels": levels, "days": days}
+    _advance_admin(uid)
+
+def _not_found(uid, what):
+    send(uid, f"I could not find {what} yet, Emmanuel. No wahala - this usually means the person "
+              "has not opened @Ustpaymentbot and tapped <b>Start</b> yet, so I cannot find or message them.\n\n"
+              "Ask them to open @Ustpaymentbot and tap Start, then send me their @username, ID or email again here. "
+              "I am still waiting in this same flow - or type /cancel to stop.",
+         _cancel_markup([]))
+
+def resolve_person_text(text):
+    """Return (tg_id or None, description of what was tried)."""
+    text = (text or "").strip()
+    m = re.search(r"@([A-Za-z0-9_]{3,})", text)
+    if m and not valid_email(text):
+        row = db("SELECT tg_id FROM users WHERE lower(username)=?", (m.group(1).lower(),), "one")
+        return (row["tg_id"] if row else None), f"@{m.group(1)}"
+    m = _EMAIL_RE.search(text)
+    if m:
+        email = m.group(0).lower()
+        row = db("SELECT tg_id FROM emails WHERE lower(email)=?", (email,), "one") or \
+              db("SELECT tg_id FROM subs WHERE lower(email)=?", (email,), "one")
+        return (row["tg_id"] if row else None), email
+    nums = re.findall(r"\b\d{2,}\b", text)
+    if nums:
+        return int(nums[0]), f"ID {nums[0]}"
+    return None, "that person"
+
+def parse_access_request(text):
+    """Parse plain English / flexible args into target/levels/days (any may be None)."""
+    raw = (text or "").strip()
+    low = raw.lower()
+    target, levels, days = None, None, None
+    m = _EMAIL_RE.search(raw)
+    if m:
+        target, _ = resolve_person_text(m.group(0))
+        raw = raw.replace(m.group(0), " "); low = raw.lower()
+    else:
+        m = re.search(r"@([A-Za-z0-9_]{3,})", raw)
+        if m:
+            target, _ = resolve_person_text(m.group(0))
+            raw = raw.replace(m.group(0), " "); low = raw.lower()
+    if re.search(r"\ball\s+(years|levels)\b", low):
+        levels = [1, 2, 3, 4]; low = re.sub(r"\ball\s+(years|levels)\b", " ", low)
+    elif "fun zone" in low or "funzone" in low:
+        levels = [FUNZONE_LEVEL]; low = low.replace("fun zone", " ").replace("funzone", " ")
+    else:
+        m = re.search(r"\b(?:year|level|y)\s*([1-4])\b", low)
+        if m:
+            levels = [int(m.group(1))]; low = low[:m.start()] + " " + low[m.end():]
+    if "semester" in low:
+        days = DAYS_SEMESTER; low = low.replace("semester", " ")
+    m = re.search(r"\b(\d+)\s*(days?|weeks?|months?)\b", low)
+    if m:
+        n, unit = int(m.group(1)), m.group(2)
+        days = n * (7 if unit.startswith("week") else 30 if unit.startswith("month") else 1)
+        low = low[:m.start()] + " " + low[m.end():]
+    elif re.search(r"\b(for\s+)?(a|one|1)\s+year\b", low):
+        days = 365; low = re.sub(r"\b(for\s+)?(a|one|1)\s+year\b", " ", low)
+    nums = [int(x) for x in re.findall(r"\b\d+\b", low)]
+    if target is None and nums:
+        # A long number is an ID; a lone small number is more likely days.
+        big = [n for n in nums if n >= 100]
+        if levels or days:
+            target = nums.pop(0)
+        elif big:
+            target = big[0]; nums.remove(big[0])
+        elif len(nums) >= 2:
+            target = nums.pop(0)
+    if days is None and nums:
+        days = nums[0]
+    if levels is None and len(nums) > 1 and nums[1] in (1, 2, 3, 4):
+        levels = [nums[1]]
+    return {"target": target, "levels": levels, "days": days}
+
+def _finish_grant(uid, st):
+    target, levels, days = st["target"], st["levels"], st["days"]
+    _admin_state.pop(uid, None)
+    lines, messaged = [], True
+    for lvl in levels:
+        exp = grant(target, days, level=lvl)
+        ok = send_access(target, f"Good news, my friend. <b>Access granted - PSB {_level_name(lvl)}</b>\n"
+                                 f"Welcome inside. You now have access until <b>{fdate(exp)}</b>.", level=lvl)
+        messaged = messaged and ok
+        lines.append(f"{_level_name(lvl)} until <b>{fdate(exp)}</b>")
+    send(uid, f"Done. <b>{label(target)}</b> now has free access:\n" + "\n".join("    " + x for x in lines)
+         + ("" if messaged else "\n\nI could not message them their join links - they likely have not tapped "
+                                 "Start on @Ustpaymentbot yet. Ask them to open the bot, tap Start, then tap "
+                                 "<b>My links</b> and their links will appear."),
+         admin_markup())
+
+def _finish_revoke(uid, st):
+    target, levels = st["target"], st["levels"]
+    _admin_state.pop(uid, None)
+    for lvl in levels:
+        remove_member(target, lvl)
+        db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (target, lvl))
+    send(uid, f"Done. <b>{label(target)}</b> has been removed from {_levels_name(levels)}.", admin_markup())
+
+def _broadcast_ids(kind):
+    if kind == "announce":
+        return [r["tg_id"] for r in db("SELECT tg_id FROM users WHERE blocked=0", (), "all")]
+    return [r["tg_id"] for r in db("SELECT DISTINCT tg_id FROM subs WHERE removed=0", (), "all")]
+
+def _ask_broadcast_body(uid, kind):
+    _admin_state[uid] = {"action": "broadcast", "step": "body", "kind": kind}
+    who = "everyone who started the bot" if kind == "announce" else "active members"
+    send(uid, f"<b>Message {who}</b>\n\nType the message in your next message, exactly as students should read it. "
+              "I will show you how many people it goes to and ask you to confirm before sending.\n\nType /cancel to stop.",
+         _cancel_markup([]))
+
+def _ask_broadcast_confirm(uid, st):
+    ids = _broadcast_ids(st["kind"])
+    st["step"] = "confirm"; st["count"] = len(ids)
+    send(uid, f"<b>Please confirm</b>\n\nSend this to <b>{len(ids)} people</b>?\n\n{esc(st['body'])}",
+         {"inline_keyboard": [[{"text": f"Yes, send to {len(ids)}", "callback_data": "adm:confirm"},
+                               {"text": "Cancel", "callback_data": "adm:cancel"}]]})
+
+def _members_menu(uid):
+    send(uid, "<b>Members - which level?</b>",
+         _cancel_markup([[{"text": "All levels", "callback_data": "a:members:all"}],
+                         [{"text": "Year 1", "callback_data": "a:members:1"},
+                          {"text": "Year 2", "callback_data": "a:members:2"}],
+                         [{"text": "Year 3", "callback_data": "a:members:3"},
+                          {"text": "Year 4", "callback_data": "a:members:4"}],
+                         [{"text": "Fun Zone", "callback_data": "a:members:5"}]]))
+
+def _expiring_menu(uid):
+    send(uid, "<b>Who is expiring soon - within how many days?</b>",
+         _cancel_markup([[{"text": "7 days", "callback_data": "a:expiring:7"},
+                          {"text": "14 days", "callback_data": "a:expiring:14"},
+                          {"text": "30 days", "callback_data": "a:expiring:30"}]]))
+
+def _suggestions_menu(uid):
+    send(uid, "<b>Student suggestions - which period?</b>",
+         _cancel_markup([[{"text": "This week", "callback_data": "a:suggestions:week"},
+                          {"text": "This month", "callback_data": "a:suggestions:month"}],
+                         [{"text": "All time", "callback_data": "a:suggestions:all"},
+                          {"text": "Download CSV", "callback_data": "a:suggestions:csv"}]]))
+
+def handle_admin_text(uid, text):
+    """Text inside a guided admin flow. Returns True if consumed."""
+    st = _admin_state.get(uid)
+    if not st:
+        return False
+    if st["action"] == "broadcast" and st.get("step") == "body":
+        st["body"] = text; _ask_broadcast_confirm(uid, st); return True
+    if st.get("step") == "who":
+        target, what = resolve_person_text(text)
+        if target is None:
+            _not_found(uid, what); return True
+        st["target"] = target; _advance_admin(uid); return True
+    if st.get("step") == "custom_days":
+        m = re.search(r"\d+", text)
+        if m and 1 <= int(m.group(0)) <= 3650:
+            st["days"] = int(m.group(0)); _advance_admin(uid)
+        else:
+            send(uid, "Please type just the number of days, e.g. 45 - or /cancel.", _cancel_markup([]))
+        return True
+    if st.get("step") == "level":
+        parsed = parse_access_request(text)
+        if parsed["levels"] or re.fullmatch(r"\s*[1-4]\s*", text):
+            st["levels"] = parsed["levels"] or [int(text.strip())]
+            _advance_admin(uid); return True
+        send(uid, "Please tap one of the level buttons above, Emmanuel - or type e.g. Year 4.", _cancel_markup([]))
+        return True
+    if st.get("step") == "days":
+        parsed = parse_access_request(text)
+        if parsed["days"]:
+            st["days"] = parsed["days"]; _advance_admin(uid); return True
+        send(uid, "Please tap a duration button above, or type e.g. 30 days.", _cancel_markup([]))
+        return True
+    if st.get("step") == "confirm":
+        if text.strip().lower() in ("yes", "confirm", "ok", "send"):
+            return handle_admin_callback(uid, "adm:confirm")
+        send(uid, "Tap <b>Yes, confirm</b> above to go ahead, or Cancel - I have not done anything yet.",
+             _cancel_markup([]))
+        return True
+    return False
+
+def handle_admin_forward(uid, msg):
+    """Forwarded message in admin private chat. Returns True if consumed."""
+    fwd = msg.get("forward_from") or {}
+    origin = msg.get("forward_origin") or {}
+    if not fwd and origin.get("type") == "user":
+        fwd = origin.get("sender_user") or {}
+    hidden = msg.get("forward_sender_name") or (origin.get("sender_user_name") if origin.get("type") == "hidden_user" else None)
+    if not fwd and not hidden:
+        return False
+    st = _admin_state.get(uid)
+    if fwd.get("id"):
+        target = fwd["id"]
+        if st and st.get("step") == "who":
+            st["target"] = target; _advance_admin(uid); return True
+        _admin_state[uid] = {"action": "choose", "step": "choose", "target": target}
+        send(uid, f"You forwarded a message from <b>{esc(fwd.get('first_name') or label(target))}</b>"
+                  + (f" (@{esc(fwd['username'])})" if fwd.get("username") else "") + ".\n\n<b>What do you want to do?</b>",
+             _cancel_markup([[{"text": "Give free access", "callback_data": "adm:choose:grant"},
+                              {"text": "Remove access", "callback_data": "adm:choose:revoke"}],
+                             [{"text": "Find this person", "callback_data": "adm:choose:find"}]]))
+        return True
+    # Hidden forward: Telegram does not reveal who it is.
+    if st and st.get("step") == "who":
+        send(uid, "That forwarded message hides the person's identity, so Telegram will not tell me who they are. "
+                  "No wahala: type their @username, Telegram ID or email here instead - I am still in this flow.",
+             _cancel_markup([]))
+        return True
+    send(uid, "That forwarded message hides the person's identity, so Telegram will not tell me who they are. "
+              "Tap Give free access below and type their @username, ID or email instead.", admin_markup())
+    return True
+
+def handle_admin_callback(uid, data):
+    st = _admin_state.get(uid)
+    if data == "adm:cancel":
+        _admin_state.pop(uid, None)
+        send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
+        return True
+    if data.startswith("adm:choose:") and st:
+        action = data.split(":")[-1]
+        start_admin_flow(uid, action, target=st.get("target"))
+        return True
+    if not st:
+        send(uid, "That button has expired, Emmanuel. Let us start fresh:", admin_markup())
+        return True
+    if data.startswith("adm:level:"):
+        tok = data.split(":")[-1]
+        if tok == "all":
+            st["levels"] = [1, 2, 3, 4, 5] if st["action"] == "revoke" else [1, 2, 3, 4]
+        else:
+            st["levels"] = [int(tok)]
+        _advance_admin(uid); return True
+    if data.startswith("adm:days:"):
+        tok = data.split(":")[-1]
+        if tok == "custom":
+            st["step"] = "custom_days"
+            send(uid, "Type the number of days, e.g. 45.", _cancel_markup([]))
+        else:
+            st["days"] = int(tok); _advance_admin(uid)
+        return True
+    if data == "adm:confirm":
+        if st["action"] == "grant":
+            _finish_grant(uid, st)
+        elif st["action"] == "revoke":
+            _finish_revoke(uid, st)
+        elif st["action"] == "broadcast":
+            ids = _broadcast_ids(st["kind"]); body = st["body"]
+            _admin_state.pop(uid, None)
+            send(uid, f"Sending to {len(ids)} people now...")
+            threading.Thread(target=bulk_send, args=(ids, body, uid), daemon=True).start()
+        return True
+    return False
+
+def handle_admin_plain(uid, text):
+    """Plain-English admin intents. Always returns True (admins never get a dead end)."""
+    low = " " + text.lower().strip() + " "
+    if "refinery" in low:
+        do_admin_menu(uid); return True
+    if any(x in low for x in (" give free", " free access", " grant ", " give access", " add free",
+                              "let them in free", "free entry")) or low.strip().startswith(("give ", "grant ")):
+        p = parse_access_request(text)
+        start_admin_flow(uid, "grant", p["target"], p["levels"], p["days"]); return True
+    if any(x in low for x in (" remove access", " revoke", " take access", " remove @", " remove them",
+                              " kick ")):
+        p = parse_access_request(text)
+        start_admin_flow(uid, "revoke", p["target"], p["levels"]); return True
+    if any(x in low for x in (" find ", " search ", " look up", " who is @")) or low.strip().startswith("find "):
+        target, what = resolve_person_text(text)
+        if target:
+            do_find(uid, str(target))
+        elif "@" in text or _EMAIL_RE.search(text):
+            _admin_state[uid] = {"action": "find", "step": "who", "target": None}
+            _not_found(uid, what)
+        else:
+            start_admin_flow(uid, "find")
+        return True
+    if any(x in low for x in (" broadcast", " announce", " message everyone", " message all",
+                              " message members", " message active", " send message to")):
+        kind = "announce" if ("everyone" in low or "announce" in low) else "broadcast"
+        _ask_broadcast_body(uid, kind); return True
+    if "expir" in low:
+        _expiring_menu(uid); return True
+    if "suggestion" in low:
+        _suggestions_menu(uid); return True
+    if any(x in low for x in (" stats", " money", " earning", " revenue", " how many", " income",
+                              " sales", " payments today")):
+        send(uid, stats_text(), admin_markup()); return True
+    if "member" in low or "who is active" in low or "list students" in low:
+        _members_menu(uid); return True
+    if "student" in low and ("database" in low or "summary" in low or "profile" in low):
+        send_long(uid, students_report()); return True
+    if "export" in low or "spreadsheet" in low or "download members" in low:
+        admin_command(uid, "/exportstudents" if "student" in low else "/export", [], ""); return True
+    if "backup" in low:
+        admin_command(uid, "/backup", [], ""); return True
+    if any(x in low for x in (" admin", " menu", " help", " options", " what can you do")):
+        do_admin_menu(uid); return True
+    send(uid, "I hear you, Emmanuel. I may not have understood that exact sentence, but we are not stuck - "
+              "tap what you want below, or copy one of these and adjust it:\n\n"
+              "    1. Give free access to @username year 4 for 30 days\n"
+              "    2. Find @username\n"
+              "    3. Show me the stats\n\n"
+              "You can also forward me a message from the person and I will ask what to do with them.",
+         admin_markup())
+    return True
+
+def handle_student_text(uid, text):
+    """Keyword intents for students; True if routed."""
+    low = " " + text.lower().strip() + " "
+    if any(x in low for x in (" how much", " price", " cost", " pay", " payment", " subscribe",
+                              " join", " register", " bank transfer", " ussd")):
+        choose_level(uid); return True
+    if any(x in low for x in (" status", " expired", " expire", " days left", " my subscription",
+                              " am i active", " when does")):
+        do_status(uid); return True
+    if any(x in low for x in (" link", " channel", " group", " enter", " access")):
+        do_links(uid); return True
+    if "fun zone" in low or "funzone" in low or "quiz" in low or "cbt" in low:
+        send(uid, perks_text(), {"inline_keyboard": [[{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month",
+              "callback_data": "funzone:pay"}]]}); return True
+    if "suggest" in low:
+        do_suggest(uid); return True
+    if "profile" in low:
+        do_profile(uid); return True
+    if any(x in low for x in (" help", " contact", " teacher", " support", " talk to", " problem",
+                              " i paid", " paid but")):
+        do_help(uid); return True
+    if any(x in low for x in (" hello", " hi ", " hey", " good morning", " good afternoon",
+                              " good evening", " start")):
+        send(uid, "Welcome home, my friend. I dey here for you - tap below and let us move:",
+             student_markup()); return True
+    return False
+
+def student_markup():
+    return {"inline_keyboard": [[{"text": "Pay / Renew", "callback_data": "stu:pay"},
+                                 {"text": "My status", "callback_data": "stu:status"}],
+                                [{"text": "My links", "callback_data": "stu:links"},
+                                 {"text": "Fun Zone", "callback_data": "stu:fun"}],
+                                [{"text": "Help", "callback_data": "stu:help"}]]}
+
+
+def do_admin_menu(uid):
+    _admin_state.pop(uid, None)
+    send(uid, "<b>REFINERY - your admin control room.</b>\n\nTap what you want, Emmanuel.\n\n"
+              "No codes to memorise: I will guide you step by step with buttons. "
+              "You can also just type plain English, e.g.:\n"
+              "    1. Give free access to @username year 4 for 30 days\n"
+              "    2. Find @username\n"
+              "    3. Show me the stats\n\n"
+              "Or forward me any message from a person and I will ask what to do with them.",
+         admin_markup())
 
 def admin_command(uid, cmd, rest, arg_text):
-    if cmd == "/admin":
+    if cmd in ("/admin", "/refinery"):
         do_admin_menu(uid)
     elif cmd == "/stats":
-        send(uid, stats_text())
+        send(uid, stats_text(), admin_markup())
     elif cmd == "/members":
-        do_members(uid, parse_level_token(rest[0], None) if rest else None)
-    elif cmd == "/expiring":
-        do_expiring(uid, int(rest[0]) if rest and rest[0].isdigit() else 7,
-                    parse_level_token(rest[1], None) if len(rest) > 1 else None)
-    elif cmd == "/find":
-        do_find(uid, arg_text)
-    elif cmd in ("/grant", "/extend"):
-        try:
-            target = int(rest[0])
-            days = int(rest[1]) if len(rest) > 1 and rest[1].lstrip("-").isdigit() else PLAN_DAYS
-            level = parse_level_token(rest[2], 1) if len(rest) > 2 else 1
-            exp = grant(target, days, level=level)
-            ok = send_access(target, f"Good news, my friend. <b>Access granted - PSB Year {level}</b>\n"
-                                     f"Welcome inside. You now have access until <b>{fdate(exp)}</b>.", level=level)
-            send(uid, f"Done \u2705 <code>{target}</code> Year {level} is active until {fdate(exp)}."
-                 + ("" if ok else "\n\u26a0\ufe0f I could not message them - they must open the bot and tap Start first. "
-                                  "Then ask them to tap My links."))
-        except Exception:
-            send(uid, "Use: /grant TELEGRAM_ID 30 [level]  (level 1-4, default 1)")
-    elif cmd == "/revoke":
-        try:
-            target = int(rest[0])
-            if len(rest) > 1 and rest[1].lower() == "all":
-                for lvl in (1, 2, 3, 4):
-                    remove_member(target, lvl)
-                db("UPDATE subs SET removed=1 WHERE tg_id=?", (target,))
-                send(uid, f"\u2705 <code>{target}</code> removed from all levels.")
-            else:
-                level = parse_level_token(rest[1], 1) if len(rest) > 1 else 1
-                remove_member(target, level)
-                db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (target, level))
-                send(uid, f"\u2705 <code>{target}</code> removed from the Year {level} group and channel.")
-        except Exception:
-            send(uid, "Use: /revoke TELEGRAM_ID [level|all]  (default level 1)")
-    elif cmd in ("/broadcast", "/announce"):
-        if not arg_text:
-            send(uid, f"Use: {cmd} your message")
-            return
-        if cmd == "/broadcast":
-            ids = [r["tg_id"] for r in db("SELECT DISTINCT tg_id FROM subs WHERE removed=0", (), "all")]
+        lvl = parse_level_token(rest[0], None) if rest else None
+        if rest and rest[0].lower() in ("5", "funzone", "fun"):
+            lvl = FUNZONE_LEVEL
+        if lvl:
+            do_members(uid, lvl)
         else:
-            ids = [r["tg_id"] for r in db("SELECT tg_id FROM users WHERE blocked=0", (), "all")]
-        send(uid, f"\U0001F4E3 Sending to {len(ids)} people...")
-        threading.Thread(target=bulk_send, args=(ids, arg_text, uid), daemon=True).start()
+            _members_menu(uid)
+    elif cmd == "/expiring":
+        if rest and rest[0].isdigit():
+            do_expiring(uid, int(rest[0]),
+                        parse_level_token(rest[1], None) if len(rest) > 1 else None)
+        else:
+            _expiring_menu(uid)
+    elif cmd == "/find":
+        if arg_text:
+            target, what = resolve_person_text(arg_text)
+            if target:
+                do_find(uid, str(target))
+            else:
+                _admin_state[uid] = {"action": "find", "step": "who", "target": None}
+                _not_found(uid, what)
+        else:
+            start_admin_flow(uid, "find")
+    elif cmd in ("/grant", "/extend"):
+        if not arg_text:
+            start_admin_flow(uid, "grant")
+        elif rest[0].isdigit() and (len(rest) == 1 or rest[1].isdigit()):
+            # Old style /grant 123 30 4 still works instantly; /grant 123 asks level+days.
+            if len(rest) >= 3:
+                target, days = int(rest[0]), int(rest[1])
+                level = parse_level_token(rest[2], 1)
+                start_admin_flow(uid, "grant", target, [level], days)
+            elif len(rest) == 2:
+                start_admin_flow(uid, "grant", int(rest[0]), None, int(rest[1]))
+            else:
+                start_admin_flow(uid, "grant", int(rest[0]))
+        else:
+            p = parse_access_request(arg_text)
+            start_admin_flow(uid, "grant", p["target"], p["levels"], p["days"])
+    elif cmd == "/revoke":
+        if not arg_text:
+            start_admin_flow(uid, "revoke")
+        elif rest[0].isdigit() and len(rest) >= 2:
+            levels = [1, 2, 3, 4, 5] if rest[1].lower() == "all" else [parse_level_token(rest[1], 1)]
+            start_admin_flow(uid, "revoke", int(rest[0]), levels)
+        elif rest[0].isdigit():
+            start_admin_flow(uid, "revoke", int(rest[0]))
+        else:
+            p = parse_access_request(arg_text)
+            start_admin_flow(uid, "revoke", p["target"], p["levels"])
+    elif cmd in ("/broadcast", "/announce"):
+        kind = "announce" if cmd == "/announce" else "broadcast"
+        if arg_text:
+            _admin_state[uid] = {"action": "broadcast", "step": "confirm", "kind": kind, "body": arg_text}
+            _ask_broadcast_confirm(uid, _admin_state[uid])
+        else:
+            _ask_broadcast_body(uid, kind)
     elif cmd == "/suggestions":
-        do_suggestions(uid, rest[0].lower() if rest else "week")
+        if rest and rest[0].lower() in ("week", "month", "all", "done", "csv"):
+            do_suggestions(uid, rest[0].lower())
+        else:
+            _suggestions_menu(uid)
     elif cmd == "/students":
         send_long(uid, students_report())
     elif cmd == "/exportstudents":
@@ -1960,6 +2404,8 @@ def on_message(msg):
     if not uid or frm.get("is_bot"):
         return
     record_user(frm)
+    if uid in ADMIN_IDS and handle_admin_forward(uid, msg):
+        return
     if msg.get("photo") and _awaiting.get(uid) == "birthday_photo":
         birthday_photo(uid, msg["photo"][-1]["file_id"]); return
     text = (msg.get("text") or "").strip()
@@ -1972,6 +2418,10 @@ def on_message(msg):
     pieces = text.split(None, 1)
     arg_text = pieces[1].strip() if len(pieces) > 1 else ""
 
+    if uid in ADMIN_IDS and uid in _admin_state and cmd not in ADMIN_CMDS and cmd != "/cancel":
+        # Inside a guided flow every plain message is an answer (who / days / broadcast text).
+        if handle_admin_text(uid, text):
+            return
     if cmd == "/start":
         for tok in rest:
             if tok.startswith("ref_") and tok[4:].isdigit() and int(tok[4:]) != uid:
@@ -2054,7 +2504,11 @@ def on_message(msg):
         do_contact(uid)
     elif cmd == "/cancel":
         awaiting_email.pop(uid, None); _suggest_state.pop(uid, None); _profile_state.pop(uid, None)
-        send(uid, "Cancelled, no wahala. Whenever you are ready, I dey here.", MAIN_KEYBOARD)
+        _admin_state.pop(uid, None)
+        if uid in ADMIN_IDS:
+            send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
+        else:
+            send(uid, "Cancelled, no wahala. Whenever you are ready, I dey here.", MAIN_KEYBOARD)
     elif uid in ADMIN_IDS and cmd in ADMIN_CMDS:
         admin_command(uid, cmd, rest, arg_text)
     elif uid in _profile_state and handle_profile_text(uid, text):
@@ -2069,6 +2523,8 @@ def on_message(msg):
         drill_answer(uid, text)
     elif battle_answer(uid, text):
         pass
+    elif uid in ADMIN_IDS and not (uid in awaiting_email and valid_email(text.strip().lower())) and handle_admin_plain(uid, text):
+        pass
     elif uid in awaiting_email:
         email = text.strip().lower()
         if valid_email(email):
@@ -2077,8 +2533,12 @@ def on_message(msg):
             do_pay(uid, email, level=lvl, plan=plan)
         else:
             send(uid, "That does not look like an email, my friend. Please type it again, e.g. name@gmail.com (or /cancel).")
+    elif handle_student_text(uid, text):
+        pass
     else:
-        send(uid, "I did not catch that one, my friend. Please use the buttons below and I will guide you.", MAIN_KEYBOARD)
+        send(uid, "I hear you, my friend, and I want to help you well. I may not have understood that exact "
+                  "sentence, but no wahala - tap what you need below, or type it simply, e.g. "
+                  "\"how much is Year 2?\" or \"my links\".", student_markup())
 
 
 def on_callback(cq):
@@ -2121,18 +2581,50 @@ def on_callback(cq):
         do_check(uid)
     elif data == "email" or data.startswith("email:"):
         ask_email(uid, parse_level_token(data.split(":", 1)[1], 1) if ":" in data else 1)
+    elif data.startswith("stu:"):
+        what = data[4:]
+        if what == "pay":
+            choose_level(uid)
+        elif what == "status":
+            do_status(uid)
+        elif what == "links":
+            do_links(uid)
+        elif what == "fun":
+            send(uid, perks_text(), {"inline_keyboard": [[{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month",
+                  "callback_data": "funzone:pay"}]]})
+        elif what == "help":
+            do_help(uid)
+    elif data.startswith("adm:") and uid in ADMIN_IDS:
+        handle_admin_callback(uid, data)
     elif data.startswith("a:") and uid in ADMIN_IDS:
         what = data[2:]
-        if what == "stats":
-            send(uid, stats_text())
+        if what == "grant":
+            start_admin_flow(uid, "grant")
+        elif what == "revoke":
+            start_admin_flow(uid, "revoke")
+        elif what == "find":
+            start_admin_flow(uid, "find")
+        elif what == "broadcast":
+            _ask_broadcast_body(uid, "broadcast")
+        elif what == "announce":
+            _ask_broadcast_body(uid, "announce")
+        elif what == "stats":
+            send(uid, stats_text(), admin_markup())
         elif what == "members":
-            do_members(uid)
+            _members_menu(uid)
+        elif what.startswith("members:"):
+            tok = what.split(":", 1)[1]
+            do_members(uid, None if tok == "all" else int(tok))
         elif what == "expiring":
-            do_expiring(uid)
+            _expiring_menu(uid)
+        elif what.startswith("expiring:"):
+            do_expiring(uid, int(what.split(":", 1)[1]))
+        elif what == "suggestions":
+            _suggestions_menu(uid)
+        elif what.startswith("suggestions:"):
+            do_suggestions(uid, what.split(":", 1)[1])
         elif what == "export":
             admin_command(uid, "/export", [], "")
-        elif what == "suggestions":
-            do_suggestions(uid)
         elif what == "students":
             send_long(uid, students_report())
         elif what == "exportstudents":
@@ -2169,7 +2661,7 @@ def on_chat_member(cm):
         send(uid, f"You need an active {package(level)['name']} subscription to join, my friend. Open me and tap <b>Pay</b>, and we will get you inside properly.")
     else:
         alert_admins(f"\U0001F440 {who} joined {chat_name} without an active {package(level)['name']} subscription.\n"
-                     f"Remove with /revoke {uid} {level}, or set GATEKEEPER=on to auto-remove.")
+                     "Open REFINERY (/refinery) then tap Remove access to remove them, or forward me a message from them.")
 
 
 @app.route("/telegram", methods=["POST"])
@@ -2356,21 +2848,22 @@ def setup():
         {"command": "profile", "description": "Your student profile"}])
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[
-            {"command": "admin", "description": "Admin panel"},
-            {"command": "stats", "description": "Money and members"},
-            {"command": "members", "description": "Active members"},
-            {"command": "expiring", "description": "Who expires soon"},
-            {"command": "find", "description": "Look someone up"},
-            {"command": "grant", "description": "Give access: /grant ID 30 [level]"},
-            {"command": "revoke", "description": "Remove: /revoke ID [level|all]"},
-            {"command": "broadcast", "description": "Message active members"},
-            {"command": "announce", "description": "Message everyone"},
-            {"command": "export", "description": "Members spreadsheet"},
-            {"command": "backup", "description": "Download database"},
-            {"command": "suggestions", "description": "Ranked student suggestions"},
-            {"command": "students", "description": "Student database summary"},
-            {"command": "exportstudents", "description": "Full student database CSV"},
-            {"command": "start", "description": "Student view"}])
+            {"command": "refinery", "description": "REFINERY - admin control room"},
+            {"command": "admin", "description": "REFINERY - admin control room"},
+            {"command": "stats", "description": "Stats and money at a glance"},
+            {"command": "members", "description": "Members (tap, choose level)"},
+            {"command": "expiring", "description": "Who expires soon (tap, choose days)"},
+            {"command": "find", "description": "Find a person (tap, I will guide you)"},
+            {"command": "grant", "description": "Give free access (tap, I will guide you)"},
+            {"command": "revoke", "description": "Remove access (tap, I will guide you)"},
+            {"command": "broadcast", "description": "Message active members (tap, I guide you)"},
+            {"command": "announce", "description": "Message everyone (tap, I guide you)"},
+            {"command": "export", "description": "Download members spreadsheet"},
+            {"command": "backup", "description": "Download database backup"},
+            {"command": "suggestions", "description": "Student suggestions (tap, choose period)"},
+            {"command": "students", "description": "Students summary at a glance"},
+            {"command": "exportstudents", "description": "Download full student database"},
+            {"command": "start", "description": "Student view / welcome"}])
     tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])
     tg("setMyDescription", description=(f"Welcome home to {BUSINESS}. If PSB notes have ever scattered your head, start here: audio lessons, notes, video aids and a family that understands. Subscribe per level for instant access to that level's group and materials channel. Tap Start to begin.")[:500])
     if PUBLIC_URL:

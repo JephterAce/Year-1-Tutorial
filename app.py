@@ -697,7 +697,7 @@ def do_help(uid):
               "<b>Can I renew early?</b> Yes, and you lose nothing. Days are added on top of that level's remaining days.\n\n"
               "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
               "<b>Your profile:</b> tap <b>My profile</b> or /profile so we know your name, level, school and weak courses and can guide you personally. It never blocks your access.\n\n"
-              "<b>Fun Zone:</b> tap the <b>Fun Zone</b> button anytime - it is always on your keyboard - then tap <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
+              "<b>Fun Zone:</b> tap the <b>Fun Zone</b> button anytime - it is always on your keyboard - then tap <b>CHOOSE MY AVATAR</b> first and <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Privacy: Telegram Settings, Privacy and Security, Phone Number Nobody, Forwarded Messages Nobody. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
@@ -2128,10 +2128,13 @@ def do_avatar(uid):
     rows = [[_fz_btn(f"{i} {n}", f"av:{idx}") for idx, (i, n) in enumerate(AVATARS[r:r+2], r)]
             for r in range(0, len(AVATARS), 2)]
     rows.append([_fz_btn("Shuffle - surprise me", "avatar_shuffle")])
+    rows.append([_fz_btn("BEGIN YOUR JOURNEY", "begin")])
     rows.append([_fz_btn("Back to Fun Zone", "hub")])
-    send_avatar_photo(uid, name, f"<b>Your Fun Zone avatar: {icon} {name}</b>\n\n"
-              "This is how your course mates will know you on the leaderboard, in battles and in the Fun Zone group. "
-              f"Choose from {len(AVATARS)} avatars below, or shuffle for a random new one.",
+    send_avatar_photo(uid, name, f"<b>CHOOSE MY AVATAR - tap one below</b>\n\n"
+              f"Your avatar now: <b>{icon} {name}</b>. This is how your course mates will know you "
+              "on the leaderboard, in battles and in the Fun Zone group. "
+              f"Tap any of the {len(AVATARS)} avatars below to change it, or shuffle for a random new one. "
+              "When you are happy, tap <b>BEGIN YOUR JOURNEY</b>.",
          {"inline_keyboard": rows})
 
 
@@ -2153,8 +2156,9 @@ def _fz_join_label(uid):
 def funzone_card1_markup(uid):
     """Card 1: one unmissable next tap."""
     return {"inline_keyboard": [
+        [_fz_btn("CHOOSE MY AVATAR", "avatar")],
         [_fz_btn("BEGIN YOUR JOURNEY", "begin")],
-        [_fz_btn("My Avatar", "avatar"), _fz_btn("See all perks", "perks")],
+        [_fz_btn("See all perks", "perks")],
     ]}
 
 def funzone_free_markup(uid):
@@ -2212,10 +2216,12 @@ def do_funzone_hub(uid, message_id=None):
             f"Your avatar: <b>{icon} {name}</b>\n"
             + funzone_status_line(uid) + "\n\n"
             "<b>How to begin:</b>\n"
-            "    1. Tap <b>BEGIN YOUR JOURNEY</b> below\n"
-            "    2. Choose Free or Fun Zone Pass\n"
-            "    3. Tap one option and play\n\n"
-            "<b>Tap BEGIN YOUR JOURNEY below to start.</b>")
+            "    <b>Step 1: Tap CHOOSE MY AVATAR below</b> and pick your face.\n"
+            "    <b>Step 2: Tap BEGIN YOUR JOURNEY</b> and choose Free or Fun Zone Pass.\n"
+            "    Step 3: Tap one option and play.\n\n"
+            "Privacy tip: Telegram Settings, Privacy and Security, set "
+            "<b>Phone Number: Nobody</b> and <b>Forwarded Messages: Nobody</b>, "
+            "so strangers cannot disturb you.")
     if message_id:
         return _fz_send_card(uid, text, funzone_card1_markup(uid), message_id)
     return send_avatar_photo(uid, name, text, funzone_card1_markup(uid))
@@ -2278,14 +2284,17 @@ def handle_funzone_callback(uid, action, message_id=None):
     elif action == "avatar_shuffle":
         icon, name = shuffle_avatar(uid)
         send_avatar_photo(uid, name, f"Fresh look, fresh energy. Your new avatar is <b>{icon} {name}</b>. Wear it well in the Fun Zone group.",
-             {"inline_keyboard": [[_fz_btn("Shuffle again", "avatar_shuffle"), _fz_btn("Choose my own", "avatar")],
+             {"inline_keyboard": [[_fz_btn("BEGIN YOUR JOURNEY", "begin")],
+                                  [_fz_btn("Shuffle again", "avatar_shuffle"), _fz_btn("CHOOSE MY AVATAR", "avatar")],
                                   [_fz_btn("Back to Fun Zone", "hub")]]})
     elif action.startswith("av:"):
         idx = int(action[3:]) if action[3:].isdigit() else -1
         if 0 <= idx < len(AVATARS):
             icon, name = set_avatar(uid, AVATARS[idx][1])
-            send_avatar_photo(uid, name, f"Locked in. You are now <b>{icon} {name}</b> - see you on the leaderboard.",
-                 funzone_back_markup())
+            send_avatar_photo(uid, name, f"Locked in. You are now <b>{icon} {name}</b> - see you on the leaderboard. "
+                              "Now tap <b>BEGIN YOUR JOURNEY</b> below.",
+                 {"inline_keyboard": [[_fz_btn("BEGIN YOUR JOURNEY", "begin")],
+                                      [_fz_btn("Back to Fun Zone", "hub")]]})
         else:
             do_avatar(uid)
     elif action == "quiz":
@@ -3097,6 +3106,8 @@ GROUP_RULES = ("<b>GROUP RULES — PSB Tutorials</b>\n"
  "    2. No vulgar or insulting words, and no arguments. We correct with love here.\n"
  "    3. Maximum 3 messages per 10 seconds; no repeating the same message.\n"
  "    4. Text only, and keep discussion on PSB topics.\n"
+ "    5. No DM spam: do not message members you do not know. If a stranger disturbs you, report to admin at once.\n"
+ "    6. Protect yourself: Telegram Settings, Privacy and Security, set Phone Number to Nobody and Forwarded Messages to Nobody.\n"
  "The bot deletes offences and warns each time: Strike 1/3, 2/3, then mute 1 hour; repeat = mute 24 hours. No excuses, but plenty of love.")
 
 def rules_job():
@@ -3151,8 +3162,8 @@ def setup():
         {"command": "receipts", "description": "See your payments"},
         {"command": "help", "description": "How it works"},
         {"command": "contact", "description": "Message the teacher"},
-        {"command": "funzone", "description": "Fun Zone - begin your journey"},
-        {"command": "avatar", "description": "My Fun Zone avatar"},
+        {"command": "funzone", "description": "Fun Zone card - choose avatar, begin journey"},
+        {"command": "avatar", "description": "CHOOSE MY AVATAR - pick your Fun Zone face"},
         {"command": "quiz", "description": "Daily plant quiz"},
         {"command": "cbt", "description": "CBT test driller"},
         {"command": "battle", "description": "Flashcard battle 2-5 players"},

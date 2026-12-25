@@ -51,7 +51,7 @@ ALL_SUBJECTS = SUBJECTS + JSS_SUBJECTS
 _CORE = [x for x in SUBJECTS if x[0] in ("english-language","general-mathematics","biology","chemistry","physics","government","economics","literature-in-english")]
 _IGCSE = [x for x in SUBJECTS if x[0] in ("english-language","general-mathematics","biology","chemistry","physics","geography","economics","computer-studies")]
 EXAM_SUBJECTS = {"JAMB": SUBJECTS, "WAEC": SUBJECTS, "BECE": JSS_SUBJECTS,
- "NECO": _CORE, "NABTEB": _CORE, "GCE": _CORE, "POSTUTME": _CORE,
+ "NECO": SUBJECTS, "NABTEB": SUBJECTS, "GCE": SUBJECTS, "POSTUTME": _CORE,
  "IJMB": _CORE, "JUPEB": _CORE, "IGCSE": _IGCSE,
  "SAT": [x for x in SUBJECTS if x[0] in ("english-language","general-mathematics")],
  "IELTS": [x for x in SUBJECTS if x[0]=="english-language"],

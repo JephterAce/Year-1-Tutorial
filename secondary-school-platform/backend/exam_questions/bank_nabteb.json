@@ -1,0 +1,4376 @@
+{
+ "label": "Original practice questions in exam style — not past questions of any examination body",
+ "bank": "NABTEB",
+ "questions": [
+  {
+   "id": "nabteb-further-mathematics-x01",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Differential equations",
+   "prompt": "Choose the correct term for an equation involving a function and one or more of its derivatives.",
+   "options": [
+    "Modulus",
+    "Differential equation",
+    "Argument",
+    "Conjugate"
+   ],
+   "answer_index": 1,
+   "explanation": "Differential equation is correct: it is an equation involving a function and one or more of its derivatives.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x02",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Complex numbers",
+   "prompt": "A description of the distance of a complex number from the origin in the Argand diagram refers to ____.",
+   "options": [
+    "Argument",
+    "Conjugate",
+    "Permutation",
+    "Modulus"
+   ],
+   "answer_index": 3,
+   "explanation": "Modulus is correct: it is the distance of a complex number from the origin in the Argand diagram.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x03",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Complex numbers",
+   "prompt": "Which option correctly identifies the angle a complex number makes with the positive real axis in the Argand diagram?",
+   "options": [
+    "Argument",
+    "Conjugate",
+    "Permutation",
+    "Combination"
+   ],
+   "answer_index": 0,
+   "explanation": "Argument is correct: it is the angle a complex number makes with the positive real axis in the Argand diagram.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x04",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Complex numbers",
+   "prompt": "The best label for the complex number formed by changing the sign of the imaginary part is ____.",
+   "options": [
+    "Permutation",
+    "Combination",
+    "Conjugate",
+    "Conditional probability"
+   ],
+   "answer_index": 2,
+   "explanation": "Conjugate is correct: it is the complex number formed by changing the sign of the imaginary part.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x05",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Permutations",
+   "prompt": "Select the term associated with an arrangement of objects in which order matters.",
+   "options": [
+    "Combination",
+    "Conditional probability",
+    "Permutation",
+    "Locus"
+   ],
+   "answer_index": 2,
+   "explanation": "Permutation is correct: it is an arrangement of objects in which order matters.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x06",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Combinations",
+   "prompt": "Choose the correct term for a selection of objects in which order does not matter.",
+   "options": [
+    "Combination",
+    "Conditional probability",
+    "Locus",
+    "Parabola"
+   ],
+   "answer_index": 0,
+   "explanation": "Combination is correct: it is a selection of objects in which order does not matter.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x07",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Probability",
+   "prompt": "A description of the probability of an event occurring given that another event has already occurred refers to ____.",
+   "options": [
+    "Locus",
+    "Parabola",
+    "Ellipse",
+    "Conditional probability"
+   ],
+   "answer_index": 3,
+   "explanation": "Conditional probability is correct: it is the probability of an event occurring given that another event has already occurred.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x08",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Coordinate geometry",
+   "prompt": "Which option correctly identifies the path traced by a point moving under a stated geometric condition?",
+   "options": [
+    "Parabola",
+    "Locus",
+    "Ellipse",
+    "Convergent geometric series"
+   ],
+   "answer_index": 1,
+   "explanation": "Locus is correct: it is the path traced by a point moving under a stated geometric condition.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x09",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Conic sections",
+   "prompt": "The best label for a conic section formed by points equidistant from a focus and a directrix is ____.",
+   "options": [
+    "Parabola",
+    "Ellipse",
+    "Convergent geometric series",
+    "Binomial coefficient"
+   ],
+   "answer_index": 0,
+   "explanation": "Parabola is correct: it is a conic section formed by points equidistant from a focus and a directrix.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-further-mathematics-x10",
+   "exam": "NABTEB",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Conic sections",
+   "prompt": "Select the term associated with a closed oval conic section with two foci and a constant sum of distances from them.",
+   "options": [
+    "Convergent geometric series",
+    "Binomial coefficient",
+    "Ellipse",
+    "Determinant"
+   ],
+   "answer_index": 2,
+   "explanation": "Ellipse is correct: it is a closed oval conic section with two foci and a constant sum of distances from them.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x01",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Holy Spirit",
+   "prompt": "Choose the correct term for the day the Holy Spirit descended on the apostles in Jerusalem.",
+   "options": [
+    "Pentecost",
+    "Baptism",
+    "Holy Communion",
+    "Repentance"
+   ],
+   "answer_index": 0,
+   "explanation": "Pentecost is correct: it is the day the Holy Spirit descended on the apostles in Jerusalem.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x02",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Sacraments",
+   "prompt": "A description of the Christian rite of initiation using water, symbolising new life in Christ refers to ____.",
+   "options": [
+    "Holy Communion",
+    "Repentance",
+    "Baptism",
+    "Forgiveness"
+   ],
+   "answer_index": 2,
+   "explanation": "Baptism is correct: it is the Christian rite of initiation using water, symbolising new life in Christ.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x03",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Worship",
+   "prompt": "Which option correctly identifies the Christian meal remembering the Last Supper of Jesus with His disciples?",
+   "options": [
+    "Repentance",
+    "Forgiveness",
+    "Faith",
+    "Holy Communion"
+   ],
+   "answer_index": 3,
+   "explanation": "Holy Communion is correct: it is the Christian meal remembering the Last Supper of Jesus with His disciples.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x04",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Repentance",
+   "prompt": "The best label for turning away from sin and returning to God with a changed heart is ____.",
+   "options": [
+    "Forgiveness",
+    "Repentance",
+    "Faith",
+    "Grace"
+   ],
+   "answer_index": 1,
+   "explanation": "Repentance is correct: it is turning away from sin and returning to God with a changed heart.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x05",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Forgiveness",
+   "prompt": "Select the term associated with pardoning an offender and no longer holding the wrong against them.",
+   "options": [
+    "Faith",
+    "Forgiveness",
+    "Grace",
+    "Discipleship"
+   ],
+   "answer_index": 1,
+   "explanation": "Forgiveness is correct: it is pardoning an offender and no longer holding the wrong against them.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x06",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Faith",
+   "prompt": "Choose the correct term for trust and belief in God and His promises even without physical proof.",
+   "options": [
+    "Grace",
+    "Discipleship",
+    "Beatitudes",
+    "Faith"
+   ],
+   "answer_index": 3,
+   "explanation": "Faith is correct: it is trust and belief in God and His promises even without physical proof.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x07",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Grace",
+   "prompt": "A description of God's undeserved favour and love given freely to human beings refers to ____.",
+   "options": [
+    "Grace",
+    "Discipleship",
+    "Beatitudes",
+    "Parable of the Good Samaritan"
+   ],
+   "answer_index": 0,
+   "explanation": "Grace is correct: it is God's undeserved favour and love given freely to human beings.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x08",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Discipleship",
+   "prompt": "Which option correctly identifies following Jesus faithfully and obeying His teachings in daily life?",
+   "options": [
+    "Beatitudes",
+    "Parable of the Good Samaritan",
+    "Discipleship",
+    "Creation"
+   ],
+   "answer_index": 2,
+   "explanation": "Discipleship is correct: it is following Jesus faithfully and obeying His teachings in daily life.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x09",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Sermon on the Mount",
+   "prompt": "The best label for the blessings pronounced by Jesus at the beginning of the Sermon on the Mount is ____.",
+   "options": [
+    "Parable of the Good Samaritan",
+    "Creation",
+    "Beatitudes",
+    "Covenant"
+   ],
+   "answer_index": 2,
+   "explanation": "Beatitudes is correct: it is the blessings pronounced by Jesus at the beginning of the Sermon on the Mount.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-christian-religious-studies-x10",
+   "exam": "NABTEB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Parables",
+   "prompt": "Select the term associated with the parable teaching love of neighbour through a traveller who helped a wounded man.",
+   "options": [
+    "Parable of the Good Samaritan",
+    "Creation",
+    "Covenant",
+    "Exodus"
+   ],
+   "answer_index": 0,
+   "explanation": "Parable of the Good Samaritan is correct: it is the parable teaching love of neighbour through a traveller who helped a wounded man.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x01",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Muslim community",
+   "prompt": "Choose the correct term for the worldwide community of Muslims bound by faith.",
+   "options": [
+    "Imam",
+    "Masjid (mosque)",
+    "Ramadan",
+    "Ummah"
+   ],
+   "answer_index": 3,
+   "explanation": "Ummah is correct: it is the worldwide community of Muslims bound by faith.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x02",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Worship",
+   "prompt": "A description of the person who leads congregational prayer in a mosque refers to ____.",
+   "options": [
+    "Masjid (mosque)",
+    "Imam",
+    "Ramadan",
+    "Eid al-Fitr"
+   ],
+   "answer_index": 1,
+   "explanation": "Imam is correct: it is the person who leads congregational prayer in a mosque.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x03",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Worship",
+   "prompt": "Which option correctly identifies the Muslim place of worship?",
+   "options": [
+    "Masjid (mosque)",
+    "Ramadan",
+    "Eid al-Fitr",
+    "Eid al-Adha"
+   ],
+   "answer_index": 0,
+   "explanation": "Masjid (mosque) is correct: it is the Muslim place of worship.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x04",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Fasting",
+   "prompt": "The best label for the ninth month of the Islamic calendar, devoted to fasting is ____.",
+   "options": [
+    "Eid al-Fitr",
+    "Eid al-Adha",
+    "Ramadan",
+    "Wudu"
+   ],
+   "answer_index": 2,
+   "explanation": "Ramadan is correct: it is the ninth month of the Islamic calendar, devoted to fasting.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x05",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Festivals",
+   "prompt": "Select the term associated with the festival marking the end of the Ramadan fast.",
+   "options": [
+    "Eid al-Adha",
+    "Wudu",
+    "Tayammum",
+    "Eid al-Fitr"
+   ],
+   "answer_index": 3,
+   "explanation": "Eid al-Fitr is correct: it is the festival marking the end of the Ramadan fast.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x06",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Festivals",
+   "prompt": "Choose the correct term for the festival of sacrifice commemorating Prophet Ibrahim's obedience.",
+   "options": [
+    "Wudu",
+    "Eid al-Adha",
+    "Tayammum",
+    "Jihad"
+   ],
+   "answer_index": 1,
+   "explanation": "Eid al-Adha is correct: it is the festival of sacrifice commemorating Prophet Ibrahim's obedience.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x07",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Purification",
+   "prompt": "A description of ritual washing with water before prayer refers to ____.",
+   "options": [
+    "Tayammum",
+    "Wudu",
+    "Jihad",
+    "Akhlaq"
+   ],
+   "answer_index": 1,
+   "explanation": "Wudu is correct: it is ritual washing with water before prayer.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x08",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Purification",
+   "prompt": "Which option correctly identifies dry purification with clean earth when water is unavailable?",
+   "options": [
+    "Jihad",
+    "Akhlaq",
+    "Tawhid",
+    "Tayammum"
+   ],
+   "answer_index": 3,
+   "explanation": "Tayammum is correct: it is dry purification with clean earth when water is unavailable.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x09",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Islamic values",
+   "prompt": "The best label for striving in the path of Allah, including the struggle against evil within oneself is ____.",
+   "options": [
+    "Jihad",
+    "Akhlaq",
+    "Tawhid",
+    "Shahada"
+   ],
+   "answer_index": 0,
+   "explanation": "Jihad is correct: it is striving in the path of Allah, including the struggle against evil within oneself.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-islamic-religious-studies-x10",
+   "exam": "NABTEB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Islamic values",
+   "prompt": "Select the term associated with good character and moral conduct in Islam.",
+   "options": [
+    "Tawhid",
+    "Shahada",
+    "Akhlaq",
+    "Salah"
+   ],
+   "answer_index": 2,
+   "explanation": "Akhlaq is correct: it is good character and moral conduct in Islam.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x01",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Slave trade",
+   "prompt": "Choose the correct term for the buying, transporting and selling of enslaved people, especially across the Atlantic.",
+   "options": [
+    "Abolition",
+    "Trans-Atlantic slave trade",
+    "Amalgamation",
+    "Indirect rule"
+   ],
+   "answer_index": 1,
+   "explanation": "Trans-Atlantic slave trade is correct: it is the buying, transporting and selling of enslaved people, especially across the Atlantic.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x02",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Abolition",
+   "prompt": "A description of the official ending of slavery or the slave trade refers to ____.",
+   "options": [
+    "Amalgamation",
+    "Indirect rule",
+    "Decolonisation",
+    "Abolition"
+   ],
+   "answer_index": 3,
+   "explanation": "Abolition is correct: it is the official ending of slavery or the slave trade.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x03",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Nigerian history",
+   "prompt": "Which option correctly identifies the joining of Northern and Southern Nigeria into one country in 1914?",
+   "options": [
+    "Amalgamation",
+    "Indirect rule",
+    "Decolonisation",
+    "Civil war"
+   ],
+   "answer_index": 0,
+   "explanation": "Amalgamation is correct: it is the joining of Northern and Southern Nigeria into one country in 1914.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x04",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Colonial administration",
+   "prompt": "The best label for the British system of governing through existing traditional rulers is ____.",
+   "options": [
+    "Decolonisation",
+    "Civil war",
+    "Indirect rule",
+    "Monarchy"
+   ],
+   "answer_index": 2,
+   "explanation": "Indirect rule is correct: it is the British system of governing through existing traditional rulers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x05",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Decolonisation",
+   "prompt": "Select the term associated with the process by which colonies gained independence from colonial powers.",
+   "options": [
+    "Civil war",
+    "Monarchy",
+    "Decolonisation",
+    "Republic"
+   ],
+   "answer_index": 2,
+   "explanation": "Decolonisation is correct: it is the process by which colonies gained independence from colonial powers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x06",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Conflict",
+   "prompt": "Choose the correct term for a war fought between groups within the same country.",
+   "options": [
+    "Civil war",
+    "Monarchy",
+    "Republic",
+    "Federation"
+   ],
+   "answer_index": 0,
+   "explanation": "Civil war is correct: it is a war fought between groups within the same country.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x07",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Political systems",
+   "prompt": "A description of a system of government headed by a king or queen refers to ____.",
+   "options": [
+    "Republic",
+    "Federation",
+    "Artefact",
+    "Monarchy"
+   ],
+   "answer_index": 3,
+   "explanation": "Monarchy is correct: it is a system of government headed by a king or queen.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x08",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Political systems",
+   "prompt": "Which option correctly identifies a state in which supreme power rests with the people and their elected representatives, headed by a president?",
+   "options": [
+    "Federation",
+    "Republic",
+    "Artefact",
+    "Primary source"
+   ],
+   "answer_index": 1,
+   "explanation": "Republic is correct: it is a state in which supreme power rests with the people and their elected representatives, headed by a president.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x09",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Political systems",
+   "prompt": "The best label for a union of states under a central government while states keep some powers is ____.",
+   "options": [
+    "Federation",
+    "Artefact",
+    "Primary source",
+    "Secondary source"
+   ],
+   "answer_index": 0,
+   "explanation": "Federation is correct: it is a union of states under a central government while states keep some powers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-history-x10",
+   "exam": "NABTEB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical sources",
+   "prompt": "Select the term associated with an object made by humans in the past, studied as historical evidence.",
+   "options": [
+    "Primary source",
+    "Secondary source",
+    "Artefact",
+    "Archaeology"
+   ],
+   "answer_index": 2,
+   "explanation": "Artefact is correct: it is an object made by humans in the past, studied as historical evidence.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x01",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Weather and climate",
+   "prompt": "Choose the correct term for the average weather condition of a place over a long period, usually 30 years.",
+   "options": [
+    "Climate",
+    "Weather",
+    "Precipitation",
+    "Population density"
+   ],
+   "answer_index": 0,
+   "explanation": "Climate is correct: it is the average weather condition of a place over a long period, usually 30 years.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x02",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Weather and climate",
+   "prompt": "A description of the day-to-day condition of the atmosphere, such as rain or sunshine refers to ____.",
+   "options": [
+    "Precipitation",
+    "Population density",
+    "Weather",
+    "Urbanisation"
+   ],
+   "answer_index": 2,
+   "explanation": "Weather is correct: it is the day-to-day condition of the atmosphere, such as rain or sunshine.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x03",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Weather and climate",
+   "prompt": "Which option correctly identifies water falling from the atmosphere as rain, snow, hail or sleet?",
+   "options": [
+    "Population density",
+    "Urbanisation",
+    "Precipitation",
+    "Migration"
+   ],
+   "answer_index": 2,
+   "explanation": "Precipitation is correct: it is water falling from the atmosphere as rain, snow, hail or sleet.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x04",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Population",
+   "prompt": "The best label for the number of people living in a given area per square kilometre is ____.",
+   "options": [
+    "Population density",
+    "Urbanisation",
+    "Migration",
+    "Renewable resource"
+   ],
+   "answer_index": 0,
+   "explanation": "Population density is correct: it is the number of people living in a given area per square kilometre.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x05",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Settlement",
+   "prompt": "Select the term associated with the growth in the proportion of people living in towns and cities.",
+   "options": [
+    "Migration",
+    "Renewable resource",
+    "Ecosystem",
+    "Urbanisation"
+   ],
+   "answer_index": 3,
+   "explanation": "Urbanisation is correct: it is the growth in the proportion of people living in towns and cities.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x06",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Population",
+   "prompt": "Choose the correct term for movement of people from one place to another to live.",
+   "options": [
+    "Renewable resource",
+    "Migration",
+    "Ecosystem",
+    "Drainage basin"
+   ],
+   "answer_index": 1,
+   "explanation": "Migration is correct: it is movement of people from one place to another to live.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x07",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Resources",
+   "prompt": "A description of a resource that can be replaced naturally, such as solar energy or trees refers to ____.",
+   "options": [
+    "Renewable resource",
+    "Ecosystem",
+    "Drainage basin",
+    "Climate change"
+   ],
+   "answer_index": 0,
+   "explanation": "Renewable resource is correct: it is a resource that can be replaced naturally, such as solar energy or trees.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x08",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Environment",
+   "prompt": "Which option correctly identifies a community of living organisms interacting with their physical environment?",
+   "options": [
+    "Drainage basin",
+    "Climate change",
+    "Ecosystem",
+    "Lines of latitude"
+   ],
+   "answer_index": 2,
+   "explanation": "Ecosystem is correct: it is a community of living organisms interacting with their physical environment.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x09",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Drainage",
+   "prompt": "The best label for the area of land drained by a river and its tributaries is ____.",
+   "options": [
+    "Climate change",
+    "Lines of latitude",
+    "Lines of longitude",
+    "Drainage basin"
+   ],
+   "answer_index": 3,
+   "explanation": "Drainage basin is correct: it is the area of land drained by a river and its tributaries.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-geography-x10",
+   "exam": "NABTEB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Environment",
+   "prompt": "Select the term associated with the long-term change in Earth's average temperature and weather patterns, largely from human activity.",
+   "options": [
+    "Lines of latitude",
+    "Climate change",
+    "Lines of longitude",
+    "Equator"
+   ],
+   "answer_index": 1,
+   "explanation": "Climate change is correct: it is the long-term change in Earth's average temperature and weather patterns, largely from human activity.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x01",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Business organisation",
+   "prompt": "Choose the correct term for a business owned and controlled by one person.",
+   "options": [
+    "Partnership",
+    "Limited liability company",
+    "Cooperative society",
+    "Sole proprietorship"
+   ],
+   "answer_index": 3,
+   "explanation": "Sole proprietorship is correct: it is a business owned and controlled by one person.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x02",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Business organisation",
+   "prompt": "A description of a business owned by two to twenty people who share profits and losses refers to ____.",
+   "options": [
+    "Partnership",
+    "Limited liability company",
+    "Cooperative society",
+    "Market"
+   ],
+   "answer_index": 0,
+   "explanation": "Partnership is correct: it is a business owned by two to twenty people who share profits and losses.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x03",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Business organisation",
+   "prompt": "Which option correctly identifies a company whose owners' liability is limited to the amount they invested?",
+   "options": [
+    "Cooperative society",
+    "Market",
+    "Limited liability company",
+    "Consumer"
+   ],
+   "answer_index": 2,
+   "explanation": "Limited liability company is correct: it is a company whose owners' liability is limited to the amount they invested.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x04",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Business organisation",
+   "prompt": "The best label for a business owned by members who join together for their mutual benefit is ____.",
+   "options": [
+    "Market",
+    "Consumer",
+    "Cooperative society",
+    "Producer"
+   ],
+   "answer_index": 2,
+   "explanation": "Cooperative society is correct: it is a business owned by members who join together for their mutual benefit.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x05",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Market",
+   "prompt": "Select the term associated with any arrangement where buyers and sellers meet to exchange goods and services.",
+   "options": [
+    "Market",
+    "Consumer",
+    "Producer",
+    "Intermediary (middleman)"
+   ],
+   "answer_index": 0,
+   "explanation": "Market is correct: it is any arrangement where buyers and sellers meet to exchange goods and services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x06",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "Choose the correct term for the final user of goods and services.",
+   "options": [
+    "Producer",
+    "Intermediary (middleman)",
+    "E-commerce",
+    "Consumer"
+   ],
+   "answer_index": 3,
+   "explanation": "Consumer is correct: it is the final user of goods and services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x07",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "A description of a person or firm that makes goods or provides services refers to ____.",
+   "options": [
+    "Intermediary (middleman)",
+    "Producer",
+    "E-commerce",
+    "Communication"
+   ],
+   "answer_index": 1,
+   "explanation": "Producer is correct: it is a person or firm that makes goods or provides services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x08",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Distribution",
+   "prompt": "Which option correctly identifies a person or firm linking producers and consumers in distribution?",
+   "options": [
+    "Intermediary (middleman)",
+    "E-commerce",
+    "Communication",
+    "Trade"
+   ],
+   "answer_index": 0,
+   "explanation": "Intermediary (middleman) is correct: it is a person or firm linking producers and consumers in distribution.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x09",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Modern commerce",
+   "prompt": "The best label for buying and selling goods and services over the internet is ____.",
+   "options": [
+    "Communication",
+    "Trade",
+    "E-commerce",
+    "Wholesale trade"
+   ],
+   "answer_index": 2,
+   "explanation": "E-commerce is correct: it is buying and selling goods and services over the internet.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-commerce-x10",
+   "exam": "NABTEB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "Select the term associated with exchange of information between people or businesses by phone, post or internet.",
+   "options": [
+    "Trade",
+    "Wholesale trade",
+    "Retail trade",
+    "Communication"
+   ],
+   "answer_index": 3,
+   "explanation": "Communication is correct: it is exchange of information between people or businesses by phone, post or internet.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x01",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Working capital",
+   "prompt": "Choose the correct term for amounts owed to a business by customers who bought on credit.",
+   "options": [
+    "Trade payables (creditors)",
+    "Inventory (stock)",
+    "Gross profit",
+    "Trade receivables (debtors)"
+   ],
+   "answer_index": 3,
+   "explanation": "Trade receivables (debtors) is correct: it is amounts owed to a business by customers who bought on credit.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x02",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Working capital",
+   "prompt": "A description of amounts owed by a business to suppliers for goods bought on credit refers to ____.",
+   "options": [
+    "Trade payables (creditors)",
+    "Inventory (stock)",
+    "Gross profit",
+    "Net profit"
+   ],
+   "answer_index": 0,
+   "explanation": "Trade payables (creditors) is correct: it is amounts owed by a business to suppliers for goods bought on credit.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x03",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Trading account",
+   "prompt": "Which option correctly identifies goods held by a business for resale?",
+   "options": [
+    "Gross profit",
+    "Net profit",
+    "Inventory (stock)",
+    "Cash book"
+   ],
+   "answer_index": 2,
+   "explanation": "Inventory (stock) is correct: it is goods held by a business for resale.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x04",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Trading account",
+   "prompt": "The best label for sales minus cost of goods sold, before operating expenses is ____.",
+   "options": [
+    "Net profit",
+    "Cash book",
+    "Gross profit",
+    "Bank reconciliation"
+   ],
+   "answer_index": 2,
+   "explanation": "Gross profit is correct: it is sales minus cost of goods sold, before operating expenses.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x05",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Income statement",
+   "prompt": "Select the term associated with profit remaining after all expenses have been deducted from gross profit.",
+   "options": [
+    "Net profit",
+    "Cash book",
+    "Bank reconciliation",
+    "Audit"
+   ],
+   "answer_index": 0,
+   "explanation": "Net profit is correct: it is profit remaining after all expenses have been deducted from gross profit.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x06",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Books of account",
+   "prompt": "Choose the correct term for the book recording cash and bank receipts and payments.",
+   "options": [
+    "Bank reconciliation",
+    "Audit",
+    "Dividend",
+    "Cash book"
+   ],
+   "answer_index": 3,
+   "explanation": "Cash book is correct: it is the book recording cash and bank receipts and payments.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x07",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Banking",
+   "prompt": "A description of a statement explaining differences between the cash book bank balance and the bank statement refers to ____.",
+   "options": [
+    "Audit",
+    "Bank reconciliation",
+    "Dividend",
+    "Goodwill"
+   ],
+   "answer_index": 1,
+   "explanation": "Bank reconciliation is correct: it is a statement explaining differences between the cash book bank balance and the bank statement.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x08",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Auditing",
+   "prompt": "Which option correctly identifies an independent examination of financial records to check accuracy and fairness?",
+   "options": [
+    "Audit",
+    "Dividend",
+    "Goodwill",
+    "Assets"
+   ],
+   "answer_index": 0,
+   "explanation": "Audit is correct: it is an independent examination of financial records to check accuracy and fairness.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x09",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Company accounts",
+   "prompt": "The best label for a share of company profit paid to shareholders is ____.",
+   "options": [
+    "Goodwill",
+    "Assets",
+    "Dividend",
+    "Liabilities"
+   ],
+   "answer_index": 2,
+   "explanation": "Dividend is correct: it is a share of company profit paid to shareholders.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-financial-accounting-x10",
+   "exam": "NABTEB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Intangible assets",
+   "prompt": "Select the term associated with the value of a business reputation and customer loyalty above its net assets.",
+   "options": [
+    "Assets",
+    "Liabilities",
+    "Capital",
+    "Goodwill"
+   ],
+   "answer_index": 3,
+   "explanation": "Goodwill is correct: it is the value of a business reputation and customer loyalty above its net assets.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x01",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Promotion",
+   "prompt": "Choose the correct term for paid, non-personal communication through media to promote a product.",
+   "options": [
+    "Advertising",
+    "Sales promotion",
+    "Personal selling",
+    "Public relations"
+   ],
+   "answer_index": 0,
+   "explanation": "Advertising is correct: it is paid, non-personal communication through media to promote a product.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x02",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Promotion",
+   "prompt": "A description of short-term incentives such as discounts or free samples to encourage buying refers to ____.",
+   "options": [
+    "Personal selling",
+    "Public relations",
+    "Sales promotion",
+    "Distribution channel"
+   ],
+   "answer_index": 2,
+   "explanation": "Sales promotion is correct: it is short-term incentives such as discounts or free samples to encourage buying.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x03",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Promotion",
+   "prompt": "Which option correctly identifies face-to-face presentation by a salesperson to persuade a customer?",
+   "options": [
+    "Public relations",
+    "Distribution channel",
+    "Personal selling",
+    "Wholesaler"
+   ],
+   "answer_index": 2,
+   "explanation": "Personal selling is correct: it is face-to-face presentation by a salesperson to persuade a customer.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x04",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Promotion",
+   "prompt": "The best label for building a good public image and relationships for a business is ____.",
+   "options": [
+    "Public relations",
+    "Distribution channel",
+    "Wholesaler",
+    "Retailer"
+   ],
+   "answer_index": 0,
+   "explanation": "Public relations is correct: it is building a good public image and relationships for a business.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x05",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Distribution",
+   "prompt": "Select the term associated with the path a product takes from producer to final consumer.",
+   "options": [
+    "Wholesaler",
+    "Retailer",
+    "Demand",
+    "Distribution channel"
+   ],
+   "answer_index": 3,
+   "explanation": "Distribution channel is correct: it is the path a product takes from producer to final consumer.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x06",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Distribution",
+   "prompt": "Choose the correct term for a trader who buys in bulk and sells to retailers.",
+   "options": [
+    "Retailer",
+    "Wholesaler",
+    "Demand",
+    "Marketing mix"
+   ],
+   "answer_index": 1,
+   "explanation": "Wholesaler is correct: it is a trader who buys in bulk and sells to retailers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x07",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Distribution",
+   "prompt": "A description of a trader who sells directly to final consumers refers to ____.",
+   "options": [
+    "Retailer",
+    "Demand",
+    "Marketing mix",
+    "Niche market"
+   ],
+   "answer_index": 0,
+   "explanation": "Retailer is correct: it is a trader who sells directly to final consumers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x08",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Market",
+   "prompt": "Which option correctly identifies the quantity of a product consumers are willing and able to buy at a price?",
+   "options": [
+    "Marketing mix",
+    "Niche market",
+    "Demand",
+    "Market segmentation"
+   ],
+   "answer_index": 2,
+   "explanation": "Demand is correct: it is the quantity of a product consumers are willing and able to buy at a price.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x09",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "The best label for the combination of product, price, place and promotion used to market a product is ____.",
+   "options": [
+    "Niche market",
+    "Market segmentation",
+    "Target market",
+    "Marketing mix"
+   ],
+   "answer_index": 3,
+   "explanation": "Marketing mix is correct: it is the combination of product, price, place and promotion used to market a product.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-marketing-x10",
+   "exam": "NABTEB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Target market",
+   "prompt": "Select the term associated with a small, specialised segment of a market with particular needs.",
+   "options": [
+    "Market segmentation",
+    "Niche market",
+    "Target market",
+    "Product"
+   ],
+   "answer_index": 1,
+   "explanation": "Niche market is correct: it is a small, specialised segment of a market with particular needs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x01",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Arms of government",
+   "prompt": "Choose the correct term for the arm of government that interprets laws and settles disputes.",
+   "options": [
+    "Local government",
+    "Judiciary",
+    "Federalism",
+    "Patriotism"
+   ],
+   "answer_index": 1,
+   "explanation": "Judiciary is correct: it is the arm of government that interprets laws and settles disputes.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x02",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Levels of government",
+   "prompt": "A description of the third tier of government closest to the grassroots in Nigeria refers to ____.",
+   "options": [
+    "Federalism",
+    "Local government",
+    "Patriotism",
+    "National unity"
+   ],
+   "answer_index": 1,
+   "explanation": "Local government is correct: it is the third tier of government closest to the grassroots in Nigeria.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x03",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Federalism",
+   "prompt": "Which option correctly identifies a system where power is shared between central and state governments?",
+   "options": [
+    "Patriotism",
+    "National unity",
+    "Corruption",
+    "Federalism"
+   ],
+   "answer_index": 3,
+   "explanation": "Federalism is correct: it is a system where power is shared between central and state governments.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x04",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "National values",
+   "prompt": "The best label for love and loyalty to one's country is ____.",
+   "options": [
+    "Patriotism",
+    "National unity",
+    "Corruption",
+    "Accountability"
+   ],
+   "answer_index": 0,
+   "explanation": "Patriotism is correct: it is love and loyalty to one's country.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x05",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "National values",
+   "prompt": "Select the term associated with oneness and harmony among the diverse peoples of a nation.",
+   "options": [
+    "Corruption",
+    "Accountability",
+    "National unity",
+    "Transparency"
+   ],
+   "answer_index": 2,
+   "explanation": "National unity is correct: it is oneness and harmony among the diverse peoples of a nation.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x06",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Social issues",
+   "prompt": "Choose the correct term for dishonest use of public office or power for private gain.",
+   "options": [
+    "Accountability",
+    "Transparency",
+    "Corruption",
+    "Civic responsibility"
+   ],
+   "answer_index": 2,
+   "explanation": "Corruption is correct: it is dishonest use of public office or power for private gain.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x07",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Good governance",
+   "prompt": "A description of the obligation of leaders to explain and answer for their actions refers to ____.",
+   "options": [
+    "Accountability",
+    "Transparency",
+    "Civic responsibility",
+    "Electoral commission (INEC)"
+   ],
+   "answer_index": 0,
+   "explanation": "Accountability is correct: it is the obligation of leaders to explain and answer for their actions.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x08",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Good governance",
+   "prompt": "Which option correctly identifies openness in government dealings so citizens can see how decisions are made?",
+   "options": [
+    "Civic responsibility",
+    "Electoral commission (INEC)",
+    "Citizenship",
+    "Transparency"
+   ],
+   "answer_index": 3,
+   "explanation": "Transparency is correct: it is openness in government dealings so citizens can see how decisions are made.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x09",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "The best label for duties citizens owe society, such as obeying laws and paying taxes is ____.",
+   "options": [
+    "Electoral commission (INEC)",
+    "Civic responsibility",
+    "Citizenship",
+    "Constitution"
+   ],
+   "answer_index": 1,
+   "explanation": "Civic responsibility is correct: it is duties citizens owe society, such as obeying laws and paying taxes.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-civic-education-x10",
+   "exam": "NABTEB",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Elections",
+   "prompt": "Select the term associated with the independent body that conducts elections in Nigeria.",
+   "options": [
+    "Electoral commission (INEC)",
+    "Citizenship",
+    "Constitution",
+    "Democracy"
+   ],
+   "answer_index": 0,
+   "explanation": "Electoral commission (INEC) is correct: it is the independent body that conducts elections in Nigeria.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x01",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Problem solving",
+   "prompt": "Choose the correct term for a step-by-step procedure for solving a problem.",
+   "options": [
+    "Flowchart",
+    "Database",
+    "Algorithm",
+    "Spreadsheet"
+   ],
+   "answer_index": 2,
+   "explanation": "Algorithm is correct: it is a step-by-step procedure for solving a problem.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x02",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Problem solving",
+   "prompt": "A description of a diagram using symbols to represent the steps of an algorithm refers to ____.",
+   "options": [
+    "Database",
+    "Spreadsheet",
+    "Word processor",
+    "Flowchart"
+   ],
+   "answer_index": 3,
+   "explanation": "Flowchart is correct: it is a diagram using symbols to represent the steps of an algorithm.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x03",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Applications",
+   "prompt": "Which option correctly identifies an organised collection of data stored electronically for easy retrieval?",
+   "options": [
+    "Spreadsheet",
+    "Database",
+    "Word processor",
+    "Internet"
+   ],
+   "answer_index": 1,
+   "explanation": "Database is correct: it is an organised collection of data stored electronically for easy retrieval.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x04",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Applications",
+   "prompt": "The best label for application software for organising numbers in rows and columns and performing calculations is ____.",
+   "options": [
+    "Word processor",
+    "Spreadsheet",
+    "Internet",
+    "Web browser"
+   ],
+   "answer_index": 1,
+   "explanation": "Spreadsheet is correct: it is application software for organising numbers in rows and columns and performing calculations.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x05",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Applications",
+   "prompt": "Select the term associated with application software for creating and editing text documents.",
+   "options": [
+    "Internet",
+    "Web browser",
+    "Electronic mail (e-mail)",
+    "Word processor"
+   ],
+   "answer_index": 3,
+   "explanation": "Word processor is correct: it is application software for creating and editing text documents.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x06",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Internet",
+   "prompt": "Choose the correct term for a global network connecting millions of computers.",
+   "options": [
+    "Internet",
+    "Web browser",
+    "Electronic mail (e-mail)",
+    "Malware"
+   ],
+   "answer_index": 0,
+   "explanation": "Internet is correct: it is a global network connecting millions of computers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x07",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Internet",
+   "prompt": "A description of software used to access and view web pages refers to ____.",
+   "options": [
+    "Electronic mail (e-mail)",
+    "Malware",
+    "Web browser",
+    "Backup"
+   ],
+   "answer_index": 2,
+   "explanation": "Web browser is correct: it is software used to access and view web pages.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x08",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Internet",
+   "prompt": "Which option correctly identifies sending and receiving messages electronically over a network?",
+   "options": [
+    "Malware",
+    "Backup",
+    "Electronic mail (e-mail)",
+    "Hardware"
+   ],
+   "answer_index": 2,
+   "explanation": "Electronic mail (e-mail) is correct: it is sending and receiving messages electronically over a network.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x09",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Security",
+   "prompt": "The best label for malicious software designed to harm a computer or steal data is ____.",
+   "options": [
+    "Malware",
+    "Backup",
+    "Hardware",
+    "Software"
+   ],
+   "answer_index": 0,
+   "explanation": "Malware is correct: it is malicious software designed to harm a computer or steal data.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-computer-studies-x10",
+   "exam": "NABTEB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Security",
+   "prompt": "Select the term associated with a copy of data kept safely so it can be restored if the original is lost.",
+   "options": [
+    "Hardware",
+    "Software",
+    "Central Processing Unit (CPU)",
+    "Backup"
+   ],
+   "answer_index": 3,
+   "explanation": "Backup is correct: it is a copy of data kept safely so it can be restored if the original is lost.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x01",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Applications",
+   "prompt": "Choose the correct term for software that arranges data in rows and columns for calculations.",
+   "options": [
+    "Spreadsheet",
+    "Sorting",
+    "Filtering",
+    "Validation"
+   ],
+   "answer_index": 0,
+   "explanation": "Spreadsheet is correct: it is software that arranges data in rows and columns for calculations.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x02",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data handling",
+   "prompt": "A description of arranging data in a particular order, such as alphabetical or numerical refers to ____.",
+   "options": [
+    "Filtering",
+    "Validation",
+    "Sorting",
+    "Verification"
+   ],
+   "answer_index": 2,
+   "explanation": "Sorting is correct: it is arranging data in a particular order, such as alphabetical or numerical.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x03",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data handling",
+   "prompt": "Which option correctly identifies selecting only records that meet specified criteria?",
+   "options": [
+    "Validation",
+    "Verification",
+    "Encoding",
+    "Filtering"
+   ],
+   "answer_index": 3,
+   "explanation": "Filtering is correct: it is selecting only records that meet specified criteria.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x04",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data quality",
+   "prompt": "The best label for checking that data entered is reasonable and follows set rules is ____.",
+   "options": [
+    "Verification",
+    "Validation",
+    "Encoding",
+    "Decoding"
+   ],
+   "answer_index": 1,
+   "explanation": "Validation is correct: it is checking that data entered is reasonable and follows set rules.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x05",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data quality",
+   "prompt": "Select the term associated with checking that data copied or entered matches the original source.",
+   "options": [
+    "Encoding",
+    "Verification",
+    "Decoding",
+    "Data capture"
+   ],
+   "answer_index": 1,
+   "explanation": "Verification is correct: it is checking that data copied or entered matches the original source.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x06",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data representation",
+   "prompt": "Choose the correct term for converting data into a coded form for storage or transmission.",
+   "options": [
+    "Decoding",
+    "Data capture",
+    "Batch processing",
+    "Encoding"
+   ],
+   "answer_index": 3,
+   "explanation": "Encoding is correct: it is converting data into a coded form for storage or transmission.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x07",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data representation",
+   "prompt": "A description of converting coded data back into its original readable form refers to ____.",
+   "options": [
+    "Decoding",
+    "Data capture",
+    "Batch processing",
+    "Real-time processing"
+   ],
+   "answer_index": 0,
+   "explanation": "Decoding is correct: it is converting coded data back into its original readable form.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x08",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data capture",
+   "prompt": "Which option correctly identifies collecting data and entering it into a computer system?",
+   "options": [
+    "Batch processing",
+    "Real-time processing",
+    "Data capture",
+    "Data"
+   ],
+   "answer_index": 2,
+   "explanation": "Data capture is correct: it is collecting data and entering it into a computer system.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x09",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Processing methods",
+   "prompt": "The best label for processing a group of transactions together at a scheduled time is ____.",
+   "options": [
+    "Real-time processing",
+    "Data",
+    "Batch processing",
+    "Information"
+   ],
+   "answer_index": 2,
+   "explanation": "Batch processing is correct: it is processing a group of transactions together at a scheduled time.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-data-processing-x10",
+   "exam": "NABTEB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Processing methods",
+   "prompt": "Select the term associated with processing data immediately as it is received.",
+   "options": [
+    "Real-time processing",
+    "Data",
+    "Information",
+    "Input"
+   ],
+   "answer_index": 0,
+   "explanation": "Real-time processing is correct: it is processing data immediately as it is received.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x01",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil conservation",
+   "prompt": "Choose the correct term for wearing away of topsoil by water or wind.",
+   "options": [
+    "Afforestation",
+    "Deforestation",
+    "Soil erosion",
+    "Farm mechanisation"
+   ],
+   "answer_index": 2,
+   "explanation": "Soil erosion is correct: it is wearing away of topsoil by water or wind.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x02",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Forestry",
+   "prompt": "A description of planting trees on land where there was no forest before refers to ____.",
+   "options": [
+    "Afforestation",
+    "Deforestation",
+    "Farm mechanisation",
+    "Germination"
+   ],
+   "answer_index": 0,
+   "explanation": "Afforestation is correct: it is planting trees on land where there was no forest before.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x03",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Forestry",
+   "prompt": "Which option correctly identifies clearing or cutting down forests without replacing them?",
+   "options": [
+    "Farm mechanisation",
+    "Germination",
+    "Pollination",
+    "Deforestation"
+   ],
+   "answer_index": 3,
+   "explanation": "Deforestation is correct: it is clearing or cutting down forests without replacing them.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x04",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Farm mechanisation",
+   "prompt": "The best label for use of machines and equipment to perform farm operations is ____.",
+   "options": [
+    "Germination",
+    "Farm mechanisation",
+    "Pollination",
+    "Crossbreeding"
+   ],
+   "answer_index": 1,
+   "explanation": "Farm mechanisation is correct: it is use of machines and equipment to perform farm operations.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x05",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop production",
+   "prompt": "Select the term associated with the process by which a seed begins to grow into a seedling.",
+   "options": [
+    "Germination",
+    "Pollination",
+    "Crossbreeding",
+    "Vaccination"
+   ],
+   "answer_index": 0,
+   "explanation": "Germination is correct: it is the process by which a seed begins to grow into a seedling.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x06",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop production",
+   "prompt": "Choose the correct term for transfer of pollen from anther to stigma of a flower.",
+   "options": [
+    "Crossbreeding",
+    "Vaccination",
+    "Pollination",
+    "Quarantine"
+   ],
+   "answer_index": 2,
+   "explanation": "Pollination is correct: it is transfer of pollen from anther to stigma of a flower.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x07",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal breeding",
+   "prompt": "A description of mating animals of different breeds to combine desirable traits refers to ____.",
+   "options": [
+    "Vaccination",
+    "Quarantine",
+    "Silo",
+    "Crossbreeding"
+   ],
+   "answer_index": 3,
+   "explanation": "Crossbreeding is correct: it is mating animals of different breeds to combine desirable traits.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x08",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal health",
+   "prompt": "Which option correctly identifies giving animals a vaccine to protect them against disease?",
+   "options": [
+    "Quarantine",
+    "Vaccination",
+    "Silo",
+    "Crop rotation"
+   ],
+   "answer_index": 1,
+   "explanation": "Vaccination is correct: it is giving animals a vaccine to protect them against disease.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x09",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal health",
+   "prompt": "The best label for isolating newly arrived or sick animals to prevent spread of disease is ____.",
+   "options": [
+    "Silo",
+    "Quarantine",
+    "Crop rotation",
+    "Mixed farming"
+   ],
+   "answer_index": 1,
+   "explanation": "Quarantine is correct: it is isolating newly arrived or sick animals to prevent spread of disease.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-agricultural-science-x10",
+   "exam": "NABTEB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Storage",
+   "prompt": "Select the term associated with a tall structure for storing grain in bulk.",
+   "options": [
+    "Crop rotation",
+    "Mixed farming",
+    "Irrigation",
+    "Silo"
+   ],
+   "answer_index": 3,
+   "explanation": "Silo is correct: it is a tall structure for storing grain in bulk.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x01",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food preservation",
+   "prompt": "Choose the correct term for removing water from food to prevent spoilage.",
+   "options": [
+    "Pasteurisation",
+    "Dehydration (drying)",
+    "Food hygiene",
+    "Menu planning"
+   ],
+   "answer_index": 1,
+   "explanation": "Dehydration (drying) is correct: it is removing water from food to prevent spoilage.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x02",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food preservation",
+   "prompt": "A description of heating milk to a set temperature to kill harmful microbes, then cooling quickly refers to ____.",
+   "options": [
+    "Food hygiene",
+    "Pasteurisation",
+    "Menu planning",
+    "Food poisoning"
+   ],
+   "answer_index": 1,
+   "explanation": "Pasteurisation is correct: it is heating milk to a set temperature to kill harmful microbes, then cooling quickly.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x03",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food hygiene",
+   "prompt": "Which option correctly identifies practices that keep food clean and safe from contamination?",
+   "options": [
+    "Menu planning",
+    "Food poisoning",
+    "Obesity",
+    "Food hygiene"
+   ],
+   "answer_index": 3,
+   "explanation": "Food hygiene is correct: it is practices that keep food clean and safe from contamination.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x04",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Meal planning",
+   "prompt": "The best label for planning meals in advance to meet nutritional needs within a budget is ____.",
+   "options": [
+    "Menu planning",
+    "Food poisoning",
+    "Obesity",
+    "Anaemia"
+   ],
+   "answer_index": 0,
+   "explanation": "Menu planning is correct: it is planning meals in advance to meet nutritional needs within a budget.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x05",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food safety",
+   "prompt": "Select the term associated with illness caused by eating food contaminated with harmful microbes or toxins.",
+   "options": [
+    "Obesity",
+    "Anaemia",
+    "Food poisoning",
+    "Rickets"
+   ],
+   "answer_index": 2,
+   "explanation": "Food poisoning is correct: it is illness caused by eating food contaminated with harmful microbes or toxins.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x06",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrition disorders",
+   "prompt": "Choose the correct term for excess body fat resulting from energy intake exceeding energy use.",
+   "options": [
+    "Anaemia",
+    "Rickets",
+    "Obesity",
+    "Scurvy"
+   ],
+   "answer_index": 2,
+   "explanation": "Obesity is correct: it is excess body fat resulting from energy intake exceeding energy use.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x07",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrition disorders",
+   "prompt": "A description of a condition of too few red blood cells or haemoglobin, often from iron deficiency refers to ____.",
+   "options": [
+    "Anaemia",
+    "Rickets",
+    "Scurvy",
+    "Kwashiorkor"
+   ],
+   "answer_index": 0,
+   "explanation": "Anaemia is correct: it is a condition of too few red blood cells or haemoglobin, often from iron deficiency.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x08",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrition disorders",
+   "prompt": "Which option correctly identifies weak, soft bones in children caused by vitamin D deficiency?",
+   "options": [
+    "Scurvy",
+    "Kwashiorkor",
+    "Balanced diet",
+    "Rickets"
+   ],
+   "answer_index": 3,
+   "explanation": "Rickets is correct: it is weak, soft bones in children caused by vitamin D deficiency.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x09",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrition disorders",
+   "prompt": "The best label for disease caused by vitamin C deficiency, with bleeding gums and weakness is ____.",
+   "options": [
+    "Kwashiorkor",
+    "Scurvy",
+    "Balanced diet",
+    "Carbohydrate"
+   ],
+   "answer_index": 1,
+   "explanation": "Scurvy is correct: it is disease caused by vitamin C deficiency, with bleeding gums and weakness.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-food-and-nutrition-x10",
+   "exam": "NABTEB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrition disorders",
+   "prompt": "Select the term associated with severe protein deficiency in children, with swollen belly and reddish hair.",
+   "options": [
+    "Kwashiorkor",
+    "Balanced diet",
+    "Carbohydrate",
+    "Protein"
+   ],
+   "answer_index": 0,
+   "explanation": "Kwashiorkor is correct: it is severe protein deficiency in children, with swollen belly and reddish hair.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x01",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Instruments",
+   "prompt": "Choose the correct term for an instrument with two legs used for drawing circles and arcs.",
+   "options": [
+    "Set square",
+    "Protractor",
+    "T-square",
+    "Compass"
+   ],
+   "answer_index": 3,
+   "explanation": "Compass is correct: it is an instrument with two legs used for drawing circles and arcs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x02",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Instruments",
+   "prompt": "A description of a triangular instrument used for drawing angles such as 30, 60 and 90 degrees refers to ____.",
+   "options": [
+    "Protractor",
+    "Set square",
+    "T-square",
+    "Drawing board"
+   ],
+   "answer_index": 1,
+   "explanation": "Set square is correct: it is a triangular instrument used for drawing angles such as 30, 60 and 90 degrees.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x03",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Instruments",
+   "prompt": "Which option correctly identifies a semicircular instrument used for measuring and drawing angles?",
+   "options": [
+    "T-square",
+    "Protractor",
+    "Drawing board",
+    "Freehand sketch"
+   ],
+   "answer_index": 1,
+   "explanation": "Protractor is correct: it is a semicircular instrument used for measuring and drawing angles.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x04",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Instruments",
+   "prompt": "The best label for a T-shaped ruler used with a drawing board for horizontal lines is ____.",
+   "options": [
+    "Drawing board",
+    "Freehand sketch",
+    "Perspective drawing",
+    "T-square"
+   ],
+   "answer_index": 3,
+   "explanation": "T-square is correct: it is a T-shaped ruler used with a drawing board for horizontal lines.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x05",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Instruments",
+   "prompt": "Select the term associated with a flat board on which drawing paper is fixed.",
+   "options": [
+    "Drawing board",
+    "Freehand sketch",
+    "Perspective drawing",
+    "Exploded view"
+   ],
+   "answer_index": 0,
+   "explanation": "Drawing board is correct: it is a flat board on which drawing paper is fixed.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x06",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Drawing practice",
+   "prompt": "Choose the correct term for a quick drawing done by hand without instruments.",
+   "options": [
+    "Perspective drawing",
+    "Exploded view",
+    "Freehand sketch",
+    "Assembly drawing"
+   ],
+   "answer_index": 2,
+   "explanation": "Freehand sketch is correct: it is a quick drawing done by hand without instruments.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x07",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Projection",
+   "prompt": "A description of a pictorial drawing showing objects as they appear to the eye, with lines converging refers to ____.",
+   "options": [
+    "Exploded view",
+    "Assembly drawing",
+    "Perspective drawing",
+    "Tolerance"
+   ],
+   "answer_index": 2,
+   "explanation": "Perspective drawing is correct: it is a pictorial drawing showing objects as they appear to the eye, with lines converging.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x08",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Assembly drawing",
+   "prompt": "Which option correctly identifies a drawing showing parts of an object separated but in correct assembly order?",
+   "options": [
+    "Exploded view",
+    "Assembly drawing",
+    "Tolerance",
+    "Orthographic projection"
+   ],
+   "answer_index": 0,
+   "explanation": "Exploded view is correct: it is a drawing showing parts of an object separated but in correct assembly order.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x09",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Assembly drawing",
+   "prompt": "The best label for a drawing showing how the parts of an object fit together is ____.",
+   "options": [
+    "Tolerance",
+    "Orthographic projection",
+    "Isometric drawing",
+    "Assembly drawing"
+   ],
+   "answer_index": 3,
+   "explanation": "Assembly drawing is correct: it is a drawing showing how the parts of an object fit together.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-technical-drawing-x10",
+   "exam": "NABTEB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Dimensioning",
+   "prompt": "Select the term associated with the permissible variation in a dimension during manufacture.",
+   "options": [
+    "Orthographic projection",
+    "Tolerance",
+    "Isometric drawing",
+    "Plan"
+   ],
+   "answer_index": 1,
+   "explanation": "Tolerance is correct: it is the permissible variation in a dimension during manufacture.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x01",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Principles of design",
+   "prompt": "Choose the correct term for repetition of elements creating movement or pattern.",
+   "options": [
+    "Sculpture",
+    "Painting",
+    "Rhythm",
+    "Printmaking"
+   ],
+   "answer_index": 2,
+   "explanation": "Rhythm is correct: it is repetition of elements creating movement or pattern.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x02",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "A description of three-dimensional art made by carving, modelling or casting refers to ____.",
+   "options": [
+    "Painting",
+    "Printmaking",
+    "Sculpture",
+    "Ceramics"
+   ],
+   "answer_index": 2,
+   "explanation": "Sculpture is correct: it is three-dimensional art made by carving, modelling or casting.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x03",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "Which option correctly identifies applying pigment to a surface such as canvas or paper to create an image?",
+   "options": [
+    "Painting",
+    "Printmaking",
+    "Ceramics",
+    "Textile design"
+   ],
+   "answer_index": 0,
+   "explanation": "Painting is correct: it is applying pigment to a surface such as canvas or paper to create an image.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x04",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "The best label for making images by transferring ink from a plate, block or screen to paper is ____.",
+   "options": [
+    "Ceramics",
+    "Textile design",
+    "Perspective",
+    "Printmaking"
+   ],
+   "answer_index": 3,
+   "explanation": "Printmaking is correct: it is making images by transferring ink from a plate, block or screen to paper.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x05",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "Select the term associated with art made from clay hardened by firing in a kiln.",
+   "options": [
+    "Textile design",
+    "Ceramics",
+    "Perspective",
+    "Portrait"
+   ],
+   "answer_index": 1,
+   "explanation": "Ceramics is correct: it is art made from clay hardened by firing in a kiln.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x06",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "Choose the correct term for design and production of fabrics by weaving, dyeing or printing.",
+   "options": [
+    "Textile design",
+    "Perspective",
+    "Portrait",
+    "Landscape"
+   ],
+   "answer_index": 0,
+   "explanation": "Textile design is correct: it is design and production of fabrics by weaving, dyeing or printing.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x07",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Drawing",
+   "prompt": "A description of a technique for showing depth and distance on a flat surface refers to ____.",
+   "options": [
+    "Portrait",
+    "Landscape",
+    "Perspective",
+    "Still life"
+   ],
+   "answer_index": 2,
+   "explanation": "Perspective is correct: it is a technique for showing depth and distance on a flat surface.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x08",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Subject matter",
+   "prompt": "Which option correctly identifies an artwork representing a particular person, usually the face?",
+   "options": [
+    "Landscape",
+    "Still life",
+    "Line",
+    "Portrait"
+   ],
+   "answer_index": 3,
+   "explanation": "Portrait is correct: it is an artwork representing a particular person, usually the face.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x09",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Subject matter",
+   "prompt": "The best label for an artwork showing natural scenery such as hills, rivers and trees is ____.",
+   "options": [
+    "Still life",
+    "Landscape",
+    "Line",
+    "Colour"
+   ],
+   "answer_index": 1,
+   "explanation": "Landscape is correct: it is an artwork showing natural scenery such as hills, rivers and trees.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-visual-art-x10",
+   "exam": "NABTEB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Subject matter",
+   "prompt": "Select the term associated with an artwork showing inanimate objects such as fruit, bottles or flowers.",
+   "options": [
+    "Line",
+    "Still life",
+    "Colour",
+    "Texture"
+   ],
+   "answer_index": 1,
+   "explanation": "Still life is correct: it is an artwork showing inanimate objects such as fruit, bottles or flowers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x01",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Theory",
+   "prompt": "Choose the correct term for the interval between a note and another with double its frequency, eight notes apart in a scale.",
+   "options": [
+    "Chord",
+    "Treble clef",
+    "Bass clef",
+    "Octave"
+   ],
+   "answer_index": 3,
+   "explanation": "Octave is correct: it is the interval between a note and another with double its frequency, eight notes apart in a scale.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x02",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Harmony",
+   "prompt": "A description of three or more notes sounded together refers to ____.",
+   "options": [
+    "Treble clef",
+    "Chord",
+    "Bass clef",
+    "Stave (staff)"
+   ],
+   "answer_index": 1,
+   "explanation": "Chord is correct: it is three or more notes sounded together.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x03",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Notation",
+   "prompt": "Which option correctly identifies the symbol at the beginning of a stave indicating higher-pitched notes?",
+   "options": [
+    "Bass clef",
+    "Treble clef",
+    "Stave (staff)",
+    "Semibreve (whole note)"
+   ],
+   "answer_index": 1,
+   "explanation": "Treble clef is correct: it is the symbol at the beginning of a stave indicating higher-pitched notes.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x04",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Notation",
+   "prompt": "The best label for the symbol at the beginning of a stave indicating lower-pitched notes is ____.",
+   "options": [
+    "Stave (staff)",
+    "Semibreve (whole note)",
+    "Crotchet (quarter note)",
+    "Bass clef"
+   ],
+   "answer_index": 3,
+   "explanation": "Bass clef is correct: it is the symbol at the beginning of a stave indicating lower-pitched notes.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x05",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Notation",
+   "prompt": "Select the term associated with the five horizontal lines on which musical notes are written.",
+   "options": [
+    "Stave (staff)",
+    "Semibreve (whole note)",
+    "Crotchet (quarter note)",
+    "Choir"
+   ],
+   "answer_index": 0,
+   "explanation": "Stave (staff) is correct: it is the five horizontal lines on which musical notes are written.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x06",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Note values",
+   "prompt": "Choose the correct term for a note lasting four crotchet beats in simple time.",
+   "options": [
+    "Crotchet (quarter note)",
+    "Choir",
+    "Semibreve (whole note)",
+    "Orchestra"
+   ],
+   "answer_index": 2,
+   "explanation": "Semibreve (whole note) is correct: it is a note lasting four crotchet beats in simple time.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x07",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Note values",
+   "prompt": "A description of a note lasting one beat in simple time refers to ____.",
+   "options": [
+    "Choir",
+    "Orchestra",
+    "Crotchet (quarter note)",
+    "Folk music"
+   ],
+   "answer_index": 2,
+   "explanation": "Crotchet (quarter note) is correct: it is a note lasting one beat in simple time.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x08",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Performance",
+   "prompt": "Which option correctly identifies an organised group of singers performing together?",
+   "options": [
+    "Choir",
+    "Orchestra",
+    "Folk music",
+    "Melody"
+   ],
+   "answer_index": 0,
+   "explanation": "Choir is correct: it is an organised group of singers performing together.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x09",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Performance",
+   "prompt": "The best label for a large group of instrumentalists playing together, led by a conductor is ____.",
+   "options": [
+    "Folk music",
+    "Melody",
+    "Rhythm",
+    "Orchestra"
+   ],
+   "answer_index": 3,
+   "explanation": "Orchestra is correct: it is a large group of instrumentalists playing together, led by a conductor.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-music-x10",
+   "exam": "NABTEB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Music types",
+   "prompt": "Select the term associated with traditional music of a people, passed down through generations.",
+   "options": [
+    "Melody",
+    "Folk music",
+    "Rhythm",
+    "Tempo"
+   ],
+   "answer_index": 1,
+   "explanation": "Folk music is correct: it is traditional music of a people, passed down through generations.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x01",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Greetings",
+   "prompt": "Choose the correct term for the French greeting meaning 'hello' or 'good morning'.",
+   "options": [
+    "bonjour",
+    "merci",
+    "s'il vous plaît",
+    "oui"
+   ],
+   "answer_index": 0,
+   "explanation": "bonjour is correct: it is the French greeting meaning 'hello' or 'good morning'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x02",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Polite expressions",
+   "prompt": "A description of the French expression meaning 'thank you' refers to ____.",
+   "options": [
+    "s'il vous plaît",
+    "oui",
+    "merci",
+    "non"
+   ],
+   "answer_index": 2,
+   "explanation": "merci is correct: it is the French expression meaning 'thank you'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x03",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Polite expressions",
+   "prompt": "Which option correctly identifies the French expression meaning 'please' (formal)?",
+   "options": [
+    "oui",
+    "non",
+    "s'il vous plaît",
+    "rouge"
+   ],
+   "answer_index": 2,
+   "explanation": "s'il vous plaît is correct: it is the French expression meaning 'please' (formal).",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x04",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Basic responses",
+   "prompt": "The best label for the French word meaning 'yes' is ____.",
+   "options": [
+    "oui",
+    "non",
+    "rouge",
+    "bleu"
+   ],
+   "answer_index": 0,
+   "explanation": "oui is correct: it is the French word meaning 'yes'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x05",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Basic responses",
+   "prompt": "Select the term associated with the French word meaning 'no'.",
+   "options": [
+    "rouge",
+    "bleu",
+    "grand",
+    "non"
+   ],
+   "answer_index": 3,
+   "explanation": "non is correct: it is the French word meaning 'no'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x06",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "Choose the correct term for the French word meaning 'red'.",
+   "options": [
+    "bleu",
+    "rouge",
+    "grand",
+    "petit"
+   ],
+   "answer_index": 1,
+   "explanation": "rouge is correct: it is the French word meaning 'red'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x07",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "A description of the French word meaning 'blue' refers to ____.",
+   "options": [
+    "bleu",
+    "grand",
+    "petit",
+    "manger"
+   ],
+   "answer_index": 0,
+   "explanation": "bleu is correct: it is the French word meaning 'blue'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x08",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Adjectives",
+   "prompt": "Which option correctly identifies the French word meaning 'big' or 'large'?",
+   "options": [
+    "petit",
+    "manger",
+    "grand",
+    "école"
+   ],
+   "answer_index": 2,
+   "explanation": "grand is correct: it is the French word meaning 'big' or 'large'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x09",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Adjectives",
+   "prompt": "The best label for the French word meaning 'small' is ____.",
+   "options": [
+    "manger",
+    "école",
+    "livre",
+    "petit"
+   ],
+   "answer_index": 3,
+   "explanation": "petit is correct: it is the French word meaning 'small'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-french-x10",
+   "exam": "NABTEB",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Verbs",
+   "prompt": "Select the term associated with the French verb meaning 'to eat'.",
+   "options": [
+    "école",
+    "manger",
+    "livre",
+    "maison"
+   ],
+   "answer_index": 1,
+   "explanation": "manger is correct: it is the French verb meaning 'to eat'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x01",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: family",
+   "prompt": "Choose the correct term for the Yoruba word meaning 'child'.",
+   "options": [
+    "ọmọ",
+    "ẹ ṣé",
+    "káàbọ̀",
+    "bẹ́ẹ̀ni"
+   ],
+   "answer_index": 0,
+   "explanation": "ọmọ is correct: it is the Yoruba word meaning 'child'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x02",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Polite expressions",
+   "prompt": "A description of the Yoruba expression meaning 'thank you' refers to ____.",
+   "options": [
+    "káàbọ̀",
+    "bẹ́ẹ̀ni",
+    "ẹ ṣé",
+    "bẹ́ẹ̀kọ́"
+   ],
+   "answer_index": 2,
+   "explanation": "ẹ ṣé is correct: it is the Yoruba expression meaning 'thank you'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x03",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Greetings",
+   "prompt": "Which option correctly identifies the Yoruba greeting meaning 'welcome'?",
+   "options": [
+    "bẹ́ẹ̀ni",
+    "bẹ́ẹ̀kọ́",
+    "pupa",
+    "káàbọ̀"
+   ],
+   "answer_index": 3,
+   "explanation": "káàbọ̀ is correct: it is the Yoruba greeting meaning 'welcome'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x04",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Basic responses",
+   "prompt": "The best label for the Yoruba word meaning 'yes' is ____.",
+   "options": [
+    "bẹ́ẹ̀kọ́",
+    "bẹ́ẹ̀ni",
+    "pupa",
+    "dúdú"
+   ],
+   "answer_index": 1,
+   "explanation": "bẹ́ẹ̀ni is correct: it is the Yoruba word meaning 'yes'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x05",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Basic responses",
+   "prompt": "Select the term associated with the Yoruba word meaning 'no'.",
+   "options": [
+    "pupa",
+    "bẹ́ẹ̀kọ́",
+    "dúdú",
+    "funfun"
+   ],
+   "answer_index": 1,
+   "explanation": "bẹ́ẹ̀kọ́ is correct: it is the Yoruba word meaning 'no'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x06",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "Choose the correct term for the Yoruba word meaning 'red'.",
+   "options": [
+    "dúdú",
+    "funfun",
+    "tóbi",
+    "pupa"
+   ],
+   "answer_index": 3,
+   "explanation": "pupa is correct: it is the Yoruba word meaning 'red'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x07",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "A description of the Yoruba word meaning 'black' refers to ____.",
+   "options": [
+    "dúdú",
+    "funfun",
+    "tóbi",
+    "kékeré"
+   ],
+   "answer_index": 0,
+   "explanation": "dúdú is correct: it is the Yoruba word meaning 'black'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x08",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "Which option correctly identifies the Yoruba word meaning 'white'?",
+   "options": [
+    "tóbi",
+    "kékeré",
+    "funfun",
+    "ilé"
+   ],
+   "answer_index": 2,
+   "explanation": "funfun is correct: it is the Yoruba word meaning 'white'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x09",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Adjectives",
+   "prompt": "The best label for the Yoruba word meaning 'big' is ____.",
+   "options": [
+    "kékeré",
+    "ilé",
+    "tóbi",
+    "ìwé"
+   ],
+   "answer_index": 2,
+   "explanation": "tóbi is correct: it is the Yoruba word meaning 'big'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-yoruba-language-x10",
+   "exam": "NABTEB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Adjectives",
+   "prompt": "Select the term associated with the Yoruba word meaning 'small'.",
+   "options": [
+    "kékeré",
+    "ilé",
+    "ìwé",
+    "omi"
+   ],
+   "answer_index": 0,
+   "explanation": "kékeré is correct: it is the Yoruba word meaning 'small'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x01",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Exercise",
+   "prompt": "Choose the correct term for exercise using oxygen over a sustained period, such as jogging or swimming.",
+   "options": [
+    "Anaerobic exercise",
+    "First aid",
+    "Aerobic exercise",
+    "Personal hygiene"
+   ],
+   "answer_index": 2,
+   "explanation": "Aerobic exercise is correct: it is exercise using oxygen over a sustained period, such as jogging or swimming.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x02",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Exercise",
+   "prompt": "A description of short, intense exercise without sustained oxygen use, such as sprinting refers to ____.",
+   "options": [
+    "First aid",
+    "Personal hygiene",
+    "Communicable disease",
+    "Anaerobic exercise"
+   ],
+   "answer_index": 3,
+   "explanation": "Anaerobic exercise is correct: it is short, intense exercise without sustained oxygen use, such as sprinting.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x03",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health and safety",
+   "prompt": "Which option correctly identifies immediate care given to an injured or ill person before medical help arrives?",
+   "options": [
+    "Personal hygiene",
+    "First aid",
+    "Communicable disease",
+    "Immunisation"
+   ],
+   "answer_index": 1,
+   "explanation": "First aid is correct: it is immediate care given to an injured or ill person before medical help arrives.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x04",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health",
+   "prompt": "The best label for practices that maintain cleanliness and prevent disease is ____.",
+   "options": [
+    "Communicable disease",
+    "Personal hygiene",
+    "Immunisation",
+    "Balanced diet"
+   ],
+   "answer_index": 1,
+   "explanation": "Personal hygiene is correct: it is practices that maintain cleanliness and prevent disease.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x05",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Disease prevention",
+   "prompt": "Select the term associated with a disease that can spread from one person to another.",
+   "options": [
+    "Immunisation",
+    "Balanced diet",
+    "Obesity",
+    "Communicable disease"
+   ],
+   "answer_index": 3,
+   "explanation": "Communicable disease is correct: it is a disease that can spread from one person to another.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x06",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Disease prevention",
+   "prompt": "Choose the correct term for giving vaccines to protect people against specific diseases.",
+   "options": [
+    "Immunisation",
+    "Balanced diet",
+    "Obesity",
+    "Recreation"
+   ],
+   "answer_index": 0,
+   "explanation": "Immunisation is correct: it is giving vaccines to protect people against specific diseases.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x07",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Nutrition",
+   "prompt": "A description of a diet containing all nutrients in correct proportions refers to ____.",
+   "options": [
+    "Obesity",
+    "Recreation",
+    "Balanced diet",
+    "Sportsmanship (fair play)"
+   ],
+   "answer_index": 2,
+   "explanation": "Balanced diet is correct: it is a diet containing all nutrients in correct proportions.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x08",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health",
+   "prompt": "Which option correctly identifies excess body fat that increases risk of diseases such as diabetes?",
+   "options": [
+    "Recreation",
+    "Sportsmanship (fair play)",
+    "Obesity",
+    "Physical fitness"
+   ],
+   "answer_index": 2,
+   "explanation": "Obesity is correct: it is excess body fat that increases risk of diseases such as diabetes.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x09",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Recreation",
+   "prompt": "The best label for activities done in leisure time for enjoyment and relaxation is ____.",
+   "options": [
+    "Recreation",
+    "Sportsmanship (fair play)",
+    "Physical fitness",
+    "Endurance"
+   ],
+   "answer_index": 0,
+   "explanation": "Recreation is correct: it is activities done in leisure time for enjoyment and relaxation.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-ss-physical-health-education-x10",
+   "exam": "NABTEB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Sports values",
+   "prompt": "Select the term associated with respecting rules, opponents and officials in sport.",
+   "options": [
+    "Physical fitness",
+    "Endurance",
+    "Flexibility",
+    "Sportsmanship (fair play)"
+   ],
+   "answer_index": 3,
+   "explanation": "Sportsmanship (fair play) is correct: it is respecting rules, opponents and officials in sport.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-english-language-x01",
+   "exam": "NABTEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Parts of speech",
+   "prompt": "Choose the correct term for a word showing relationship between a noun and another word, such as 'in', 'on' or 'under'.",
+   "options": [
+    "Conjunction",
+    "Synonym",
+    "Preposition",
+    "Antonym"
+   ],
+   "answer_index": 2,
+   "explanation": "Preposition is correct: it is a word showing relationship between a noun and another word, such as 'in', 'on' or 'under'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-english-language-x02",
+   "exam": "NABTEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Parts of speech",
+   "prompt": "A description of a word that joins words, phrases or clauses, such as 'and' or 'but' refers to ____.",
+   "options": [
+    "Synonym",
+    "Antonym",
+    "Metaphor",
+    "Conjunction"
+   ],
+   "answer_index": 3,
+   "explanation": "Conjunction is correct: it is a word that joins words, phrases or clauses, such as 'and' or 'but'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-english-language-x03",
+   "exam": "NABTEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which option correctly identifies a word with the same or nearly the same meaning as another word?",
+   "options": [
+    "Antonym",
+    "Synonym",
+    "Metaphor",
+    "Noun"
+   ],
+   "answer_index": 1,
+   "explanation": "Synonym is correct: it is a word with the same or nearly the same meaning as another word.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-english-language-x04",
+   "exam": "NABTEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The best label for a word opposite in meaning to another word is ____.",
+   "options": [
+    "Metaphor",
+    "Antonym",
+    "Noun",
+    "Verb"
+   ],
+   "answer_index": 1,
+   "explanation": "Antonym is correct: it is a word opposite in meaning to another word.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-english-language-x05",
+   "exam": "NABTEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Figures of speech",
+   "prompt": "Select the term associated with a figure of speech comparing two things directly without using 'like' or 'as'.",
+   "options": [
+    "Noun",
+    "Verb",
+    "Adjective",
+    "Metaphor"
+   ],
+   "answer_index": 3,
+   "explanation": "Metaphor is correct: it is a figure of speech comparing two things directly without using 'like' or 'as'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-general-mathematics-x01",
+   "exam": "NABTEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Ratio",
+   "prompt": "Choose the correct term for a comparison of two quantities of the same kind by division.",
+   "options": [
+    "Right angle",
+    "Ratio",
+    "Perimeter",
+    "Area"
+   ],
+   "answer_index": 1,
+   "explanation": "Ratio is correct: it is a comparison of two quantities of the same kind by division.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-general-mathematics-x02",
+   "exam": "NABTEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Geometry",
+   "prompt": "A description of an angle measuring exactly 90 degrees refers to ____.",
+   "options": [
+    "Perimeter",
+    "Area",
+    "Probability",
+    "Right angle"
+   ],
+   "answer_index": 3,
+   "explanation": "Right angle is correct: it is an angle measuring exactly 90 degrees.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-general-mathematics-x03",
+   "exam": "NABTEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Mensuration",
+   "prompt": "Which option correctly identifies the total distance around a plane shape?",
+   "options": [
+    "Perimeter",
+    "Area",
+    "Probability",
+    "Prime number"
+   ],
+   "answer_index": 0,
+   "explanation": "Perimeter is correct: it is the total distance around a plane shape.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-general-mathematics-x04",
+   "exam": "NABTEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Mensuration",
+   "prompt": "The best label for the amount of surface covered by a plane shape is ____.",
+   "options": [
+    "Probability",
+    "Prime number",
+    "Area",
+    "Factor"
+   ],
+   "answer_index": 2,
+   "explanation": "Area is correct: it is the amount of surface covered by a plane shape.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-general-mathematics-x05",
+   "exam": "NABTEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Probability",
+   "prompt": "Select the term associated with the measure of the likelihood that an event will occur.",
+   "options": [
+    "Prime number",
+    "Factor",
+    "Probability",
+    "Multiple"
+   ],
+   "answer_index": 2,
+   "explanation": "Probability is correct: it is the measure of the likelihood that an event will occur.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-biology-x01",
+   "exam": "NABTEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Energy release",
+   "prompt": "Choose the correct term for the process by which organisms break down food to release energy.",
+   "options": [
+    "Osmosis",
+    "Respiration",
+    "Diffusion",
+    "Ecosystem"
+   ],
+   "answer_index": 1,
+   "explanation": "Respiration is correct: it is the process by which organisms break down food to release energy.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-biology-x02",
+   "exam": "NABTEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Transport in cells",
+   "prompt": "A description of movement of water molecules from a dilute to a concentrated solution through a partially permeable membrane refers to ____.",
+   "options": [
+    "Diffusion",
+    "Ecosystem",
+    "Habitat",
+    "Osmosis"
+   ],
+   "answer_index": 3,
+   "explanation": "Osmosis is correct: it is movement of water molecules from a dilute to a concentrated solution through a partially permeable membrane.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-biology-x03",
+   "exam": "NABTEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Transport in cells",
+   "prompt": "Which option correctly identifies movement of particles from a region of high concentration to low concentration?",
+   "options": [
+    "Diffusion",
+    "Ecosystem",
+    "Habitat",
+    "Cell"
+   ],
+   "answer_index": 0,
+   "explanation": "Diffusion is correct: it is movement of particles from a region of high concentration to low concentration.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-biology-x04",
+   "exam": "NABTEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Ecology",
+   "prompt": "The best label for a community of organisms interacting with their physical environment is ____.",
+   "options": [
+    "Habitat",
+    "Cell",
+    "Ecosystem",
+    "Nucleus"
+   ],
+   "answer_index": 2,
+   "explanation": "Ecosystem is correct: it is a community of organisms interacting with their physical environment.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-biology-x05",
+   "exam": "NABTEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Ecology",
+   "prompt": "Select the term associated with the natural place where an organism lives.",
+   "options": [
+    "Cell",
+    "Nucleus",
+    "Habitat",
+    "Mitochondrion"
+   ],
+   "answer_index": 2,
+   "explanation": "Habitat is correct: it is the natural place where an organism lives.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-chemistry-x01",
+   "exam": "NABTEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Acids and bases",
+   "prompt": "Choose the correct term for a soluble base that produces hydroxide ions in aqueous solution.",
+   "options": [
+    "Alkali",
+    "Oxidation",
+    "Reduction",
+    "Catalyst"
+   ],
+   "answer_index": 0,
+   "explanation": "Alkali is correct: it is a soluble base that produces hydroxide ions in aqueous solution.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-chemistry-x02",
+   "exam": "NABTEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Redox reactions",
+   "prompt": "A description of loss of electrons, or gain of oxygen, during a chemical reaction refers to ____.",
+   "options": [
+    "Reduction",
+    "Catalyst",
+    "Oxidation",
+    "Periodic table"
+   ],
+   "answer_index": 2,
+   "explanation": "Oxidation is correct: it is loss of electrons, or gain of oxygen, during a chemical reaction.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-chemistry-x03",
+   "exam": "NABTEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Redox reactions",
+   "prompt": "Which option correctly identifies gain of electrons, or loss of oxygen, during a chemical reaction?",
+   "options": [
+    "Catalyst",
+    "Periodic table",
+    "Reduction",
+    "Atom"
+   ],
+   "answer_index": 2,
+   "explanation": "Reduction is correct: it is gain of electrons, or loss of oxygen, during a chemical reaction.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-chemistry-x04",
+   "exam": "NABTEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Rates of reaction",
+   "prompt": "The best label for a substance that speeds up a chemical reaction without being used up is ____.",
+   "options": [
+    "Catalyst",
+    "Periodic table",
+    "Atom",
+    "Molecule"
+   ],
+   "answer_index": 0,
+   "explanation": "Catalyst is correct: it is a substance that speeds up a chemical reaction without being used up.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-chemistry-x05",
+   "exam": "NABTEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Periodic table",
+   "prompt": "Select the term associated with the arrangement of elements in order of increasing atomic number in groups and periods.",
+   "options": [
+    "Atom",
+    "Molecule",
+    "Element",
+    "Periodic table"
+   ],
+   "answer_index": 3,
+   "explanation": "Periodic table is correct: it is the arrangement of elements in order of increasing atomic number in groups and periods.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-physics-x01",
+   "exam": "NABTEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Mechanics",
+   "prompt": "Choose the correct term for force acting per unit area.",
+   "options": [
+    "Density",
+    "Pressure",
+    "Friction",
+    "Electric current"
+   ],
+   "answer_index": 1,
+   "explanation": "Pressure is correct: it is force acting per unit area.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-physics-x02",
+   "exam": "NABTEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Mechanics",
+   "prompt": "A description of mass per unit volume of a substance refers to ____.",
+   "options": [
+    "Friction",
+    "Electric current",
+    "Potential difference (voltage)",
+    "Density"
+   ],
+   "answer_index": 3,
+   "explanation": "Density is correct: it is mass per unit volume of a substance.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-physics-x03",
+   "exam": "NABTEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Mechanics",
+   "prompt": "Which option correctly identifies a force that opposes relative motion between surfaces in contact?",
+   "options": [
+    "Friction",
+    "Electric current",
+    "Potential difference (voltage)",
+    "Velocity"
+   ],
+   "answer_index": 0,
+   "explanation": "Friction is correct: it is a force that opposes relative motion between surfaces in contact.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-physics-x04",
+   "exam": "NABTEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "The best label for rate of flow of electric charge is ____.",
+   "options": [
+    "Potential difference (voltage)",
+    "Velocity",
+    "Electric current",
+    "Acceleration"
+   ],
+   "answer_index": 2,
+   "explanation": "Electric current is correct: it is rate of flow of electric charge.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-physics-x05",
+   "exam": "NABTEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "Select the term associated with energy transferred per unit charge between two points in a circuit.",
+   "options": [
+    "Velocity",
+    "Acceleration",
+    "Potential difference (voltage)",
+    "Force"
+   ],
+   "answer_index": 2,
+   "explanation": "Potential difference (voltage) is correct: it is energy transferred per unit charge between two points in a circuit.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-government-x01",
+   "exam": "NABTEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Federalism",
+   "prompt": "Choose the correct term for a system dividing powers between a central government and regional governments.",
+   "options": [
+    "Election",
+    "Political party",
+    "Federalism",
+    "Citizenship"
+   ],
+   "answer_index": 2,
+   "explanation": "Federalism is correct: it is a system dividing powers between a central government and regional governments.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-government-x02",
+   "exam": "NABTEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Elections",
+   "prompt": "A description of the process by which citizens choose their representatives by voting refers to ____.",
+   "options": [
+    "Political party",
+    "Citizenship",
+    "Election",
+    "Separation of powers"
+   ],
+   "answer_index": 2,
+   "explanation": "Election is correct: it is the process by which citizens choose their representatives by voting.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-government-x03",
+   "exam": "NABTEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Political parties",
+   "prompt": "Which option correctly identifies an organised group with common political aims seeking to control government?",
+   "options": [
+    "Political party",
+    "Citizenship",
+    "Separation of powers",
+    "Democracy"
+   ],
+   "answer_index": 0,
+   "explanation": "Political party is correct: it is an organised group with common political aims seeking to control government.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-government-x04",
+   "exam": "NABTEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "The best label for legal membership of a state, carrying rights and obligations is ____.",
+   "options": [
+    "Separation of powers",
+    "Democracy",
+    "Constitution",
+    "Citizenship"
+   ],
+   "answer_index": 3,
+   "explanation": "Citizenship is correct: it is legal membership of a state, carrying rights and obligations.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-government-x05",
+   "exam": "NABTEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Principles of government",
+   "prompt": "Select the term associated with the division of government powers among legislature, executive and judiciary to prevent abuse.",
+   "options": [
+    "Democracy",
+    "Separation of powers",
+    "Constitution",
+    "Legislature"
+   ],
+   "answer_index": 1,
+   "explanation": "Separation of powers is correct: it is the division of government powers among legislature, executive and judiciary to prevent abuse.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-economics-x01",
+   "exam": "NABTEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Macroeconomics",
+   "prompt": "Choose the correct term for the situation where people willing and able to work cannot find jobs.",
+   "options": [
+    "Unemployment",
+    "Monopoly",
+    "Budget",
+    "Tax"
+   ],
+   "answer_index": 0,
+   "explanation": "Unemployment is correct: it is the situation where people willing and able to work cannot find jobs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-economics-x02",
+   "exam": "NABTEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Market structures",
+   "prompt": "A description of a market structure with only one seller of a product refers to ____.",
+   "options": [
+    "Budget",
+    "Tax",
+    "Monopoly",
+    "Scarcity"
+   ],
+   "answer_index": 2,
+   "explanation": "Monopoly is correct: it is a market structure with only one seller of a product.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-economics-x03",
+   "exam": "NABTEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Public finance",
+   "prompt": "Which option correctly identifies a plan of expected income and expenditure over a period?",
+   "options": [
+    "Tax",
+    "Scarcity",
+    "Budget",
+    "Demand"
+   ],
+   "answer_index": 2,
+   "explanation": "Budget is correct: it is a plan of expected income and expenditure over a period.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-economics-x04",
+   "exam": "NABTEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Public finance",
+   "prompt": "The best label for a compulsory payment made to government by individuals and firms is ____.",
+   "options": [
+    "Tax",
+    "Scarcity",
+    "Demand",
+    "Supply"
+   ],
+   "answer_index": 0,
+   "explanation": "Tax is correct: it is a compulsory payment made to government by individuals and firms.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-economics-x05",
+   "exam": "NABTEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "Select the term associated with limited resources relative to unlimited human wants.",
+   "options": [
+    "Demand",
+    "Supply",
+    "Market",
+    "Scarcity"
+   ],
+   "answer_index": 3,
+   "explanation": "Scarcity is correct: it is limited resources relative to unlimited human wants.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-literature-in-english-x01",
+   "exam": "NABTEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Characterisation",
+   "prompt": "Choose the correct term for the character who opposes the protagonist.",
+   "options": [
+    "Antagonist",
+    "Theme",
+    "Plot",
+    "Setting"
+   ],
+   "answer_index": 0,
+   "explanation": "Antagonist is correct: it is the character who opposes the protagonist.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-literature-in-english-x02",
+   "exam": "NABTEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Literary analysis",
+   "prompt": "A description of the central idea or message explored in a literary work refers to ____.",
+   "options": [
+    "Plot",
+    "Setting",
+    "Theme",
+    "Imagery"
+   ],
+   "answer_index": 2,
+   "explanation": "Theme is correct: it is the central idea or message explored in a literary work.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-literature-in-english-x03",
+   "exam": "NABTEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Narrative",
+   "prompt": "Which option correctly identifies the sequence of events in a story?",
+   "options": [
+    "Setting",
+    "Imagery",
+    "Plot",
+    "Prose"
+   ],
+   "answer_index": 2,
+   "explanation": "Plot is correct: it is the sequence of events in a story.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-literature-in-english-x04",
+   "exam": "NABTEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Narrative",
+   "prompt": "The best label for the time and place in which a story occurs is ____.",
+   "options": [
+    "Setting",
+    "Imagery",
+    "Prose",
+    "Poetry"
+   ],
+   "answer_index": 0,
+   "explanation": "Setting is correct: it is the time and place in which a story occurs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "nabteb-literature-in-english-x05",
+   "exam": "NABTEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Literary devices",
+   "prompt": "Select the term associated with descriptive language that appeals to the senses.",
+   "options": [
+    "Prose",
+    "Poetry",
+    "Drama",
+    "Imagery"
+   ],
+   "answer_index": 3,
+   "explanation": "Imagery is correct: it is descriptive language that appeals to the senses.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  }
+ ]
+}

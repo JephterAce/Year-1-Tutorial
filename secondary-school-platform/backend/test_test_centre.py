@@ -102,10 +102,12 @@ class TestCentreTests(unittest.TestCase):
     def test_question_counts_seeded(self):
         from test_centre import exam_questions, module_questions
         qs = exam_questions()
-        self.assertEqual(len(qs), 2480)
-        self.assertEqual(sum(1 for q in qs if q["exam"]=="JAMB"),180)
+        self.assertEqual(len(qs), 3620)
+        self.assertEqual(sum(1 for q in qs if q["exam"]=="JAMB"),390)
         self.assertEqual(sum(1 for q in qs if q["exam"]=="WAEC"),810)
         self.assertEqual(sum(1 for q in qs if q["exam"]=="BECE"),510)
+        for code,total in (("NECO",350),("NABTEB",350),("GCE",350),("POSTUTME",200),("IJMB",200),("JUPEB",200)):
+            self.assertEqual(sum(1 for q in qs if q["exam"]==code),total,code)
         self.assertGreaterEqual(len(module_questions()), 600)
 
     def test_registration_no_age_gate_by_default(self):

@@ -671,15 +671,103 @@
       var e = s[code] || s.all_access;
       return e && typeof e === "object" ? (e.expires_at || e.expiry || e.ends_at) : null;
     }
+    /* First entrance: constantly visible card with the 2 options.
+       Afterwards: minimises to the student's avatar icon (no dash/pill);
+       tapping the avatar pops the card options + hub back up. */
+    var FUN_CARD_KEY = "tt-funzone-card-seen";
+    var FUN_AVATAR_KEY = "tt-fun-avatar-id";
+    var funCardSeen = false;
+    try { funCardSeen = localStorage.getItem(FUN_CARD_KEY) === "1"; } catch (e) {}
+    var funEntrance = /\/(fun\.html|index\.html)?$/.test(location.pathname) ||
+      location.pathname === "/" || location.pathname === "/fun";
     var funBtn = document.createElement("button");
     funBtn.type = "button";
     funBtn.id = "ttFunBtn";
     funBtn.className = "tt-fun-btn";
-    funBtn.textContent = "Fun Zone";
     funBtn.title = "Open Fun Zone — begin your journey";
     funBtn.setAttribute("aria-label", "Open Fun Zone — begin your journey");
     funBtn.setAttribute("aria-haspopup", "dialog");
     document.body.appendChild(funBtn);
+    var funCard = document.createElement("section");
+    funCard.id = "ttFunCard";
+    funCard.className = "tt-fun-card";
+    funCard.hidden = true;
+    funCard.setAttribute("aria-label", "Fun Zone — choose your avatar or begin your journey");
+    document.body.appendChild(funCard);
+    function markFunSeen() {
+      funCardSeen = true;
+      try { localStorage.setItem(FUN_CARD_KEY, "1"); } catch (e) {}
+      funCard.hidden = true;
+      showAvatarIcon();
+    }
+    function avatarFaceHtml() {
+      var id = null;
+      try { id = localStorage.getItem(FUN_AVATAR_KEY); } catch (e) {}
+      if (window.ThinkTankAvatars) {
+        var a = (id && ThinkTankAvatars.byId(id)) || ThinkTankAvatars.list[0];
+        if (a) return ThinkTankAvatars.svg(a);
+      }
+      return '<span class="tt-fun-face-fallback">F</span>';
+    }
+    function showAvatarIcon() {
+      funBtn.classList.add("tt-fun-avatar-icon");
+      funBtn.innerHTML = avatarFaceHtml();
+      funBtn.title = "Fun Zone — tap for CHOOSE MY AVATAR or BEGIN YOUR JOURNEY";
+      funBtn.setAttribute("aria-label", funBtn.title);
+      funBtn.hidden = false;
+    }
+    function showPill() {
+      funBtn.classList.remove("tt-fun-avatar-icon");
+      funBtn.textContent = "Fun Zone";
+      funBtn.hidden = false;
+    }
+    function ensureAvatars(cb) {
+      if (window.ThinkTankAvatars) { cb(); return; }
+      var sc = document.createElement("script");
+      sc.src = "/assets/avatars.js";
+      sc.onload = cb; sc.onerror = cb;
+      document.head.appendChild(sc);
+    }
+    function refreshAvatarIcon() {
+      ensureAvatars(function () {
+        if (funCardSeen) showAvatarIcon();
+        var face = document.getElementById("ttFunCardFace");
+        if (face) face.innerHTML = avatarFaceHtml();
+      });
+      api("/api/v1/student/profile/avatar").then(function (res) {
+        if (res.ok && res.data && res.data.avatar_id) {
+          try { localStorage.setItem(FUN_AVATAR_KEY, res.data.avatar_id); } catch (e) {}
+          ensureAvatars(function () {
+            if (funCardSeen) showAvatarIcon();
+            var face = document.getElementById("ttFunCardFace");
+            if (face) face.innerHTML = avatarFaceHtml();
+          });
+        }
+      }).catch(function () {});
+    }
+    function renderFunCard() {
+      funCard.innerHTML =
+        '<div class="tt-fun-card-head"><span class="tt-fun-card-face" id="ttFunCardFace">' +
+        avatarFaceHtml() + '</span><div><h2>Fun Zone</h2>' +
+        "<p>Welcome, champion. Two easy steps:</p></div>" +
+        '<button type="button" class="tt-btn" id="ttFunCardMin" aria-label="Minimise Fun Zone card">Minimise</button></div>' +
+        '<p class="tt-fun-step">Step 1 — tap below to pick your face:</p>' +
+        '<button type="button" class="tt-fun-big" id="ttFunCardAvatar">CHOOSE MY AVATAR</button>' +
+        '<p class="tt-fun-step">Step 2 — tap below to start playing and learning:</p>' +
+        '<button type="button" class="tt-fun-big tt-fun-big-go" id="ttFunCardBegin">BEGIN YOUR JOURNEY</button>';
+      document.getElementById("ttFunCardMin").addEventListener("click", markFunSeen);
+      document.getElementById("ttFunCardAvatar").addEventListener("click", function () {
+        markFunSeen(); funGo("avatar");
+      });
+      document.getElementById("ttFunCardBegin").addEventListener("click", function () {
+        markFunSeen(); openFun();
+      });
+    }
+    if (funCardSeen) { showAvatarIcon(); }
+    else if (funEntrance) { funBtn.hidden = true; }
+    else { showPill(); }
+    refreshAvatarIcon();
+    window.addEventListener("tt-avatar-chosen", refreshAvatarIcon);
 
     var sheet = document.createElement("section");
     sheet.id = "ttFunSheet";
@@ -717,7 +805,10 @@
     function renderFun(lockedLabel) {
       var html = '<div class="tt-row"><h2>Fun Zone</h2>' +
         '<button type="button" class="tt-btn" id="ttFunClose" aria-label="Close Fun Zone">Close</button></div>' +
-        "<p><b>Begin your journey, champion.</b> Tap any option — free ones open immediately, no scrolling and hunting.</p>" +
+        '<div class="tt-fun-two">' +
+        '<button type="button" class="tt-fun-big" id="ttFunChooseAvatar">CHOOSE MY AVATAR</button>' +
+        '<button type="button" class="tt-fun-big tt-fun-big-go" id="ttFunBeginJourney">BEGIN YOUR JOURNEY</button></div>' +
+        "<p><b>Begin your journey, champion.</b> Tap any option below — free ones open immediately, no scrolling and hunting.</p>" +
         '<p class="tt-fun-status" id="ttFunStatus">' + statusHtml() + "</p>";
       if (lockedLabel) {
         html += '<div class="tt-fun-locked"><p><b>' + esc(lockedLabel) +
@@ -746,6 +837,11 @@
         "templates/checklists/topic maps, and a fuller AI Tutor beyond the help bot.</p>";
       sheet.innerHTML = html;
       document.getElementById("ttFunClose").addEventListener("click", closeFun);
+      document.getElementById("ttFunChooseAvatar").addEventListener("click", function () { funGo("avatar"); });
+      document.getElementById("ttFunBeginJourney").addEventListener("click", function () {
+        var inp = document.getElementById("ttFunSearch");
+        if (inp) { inp.scrollIntoView({ behavior: "smooth", block: "center" }); inp.focus({ preventScroll: true }); }
+      });
       var back = document.getElementById("ttFunBack");
       if (back) back.addEventListener("click", function () { renderFun(null); });
       sheet.querySelectorAll("[data-fun-go]").forEach(function (b) {
@@ -780,10 +876,15 @@
       api("/api/v1/advanced/bundle/status").then(function (res) {
         funLoaded = true;
         if (res.ok) { funStatus = res.data; funKnown = true; }
+        if (!funCardSeen && funEntrance) {
+          if (funKnown) { ensureAvatars(function () { renderFunCard(); funCard.hidden = false; funBtn.hidden = true; }); }
+          else { showPill(); }
+        }
         var el = document.getElementById("ttFunStatus");
         if (el && !sheet.hidden) el.innerHTML = statusHtml();
       }).catch(function () {
         funLoaded = true;
+        if (!funCardSeen && funEntrance) showPill();
         var el = document.getElementById("ttFunStatus");
         if (el && !sheet.hidden) el.innerHTML = statusHtml();
       });
@@ -801,11 +902,12 @@
       funBtn.setAttribute("aria-expanded", "false");
     }
     window.__ttOpenFunZone = openFun;
+    if (!funCardSeen && funEntrance && !funLoaded) loadFunStatus();
     funBtn.addEventListener("click", function () {
       if (sheet.hidden) openFun(); else closeFun();
     });
     document.addEventListener("click", function (event) {
-      if (!sheet.hidden && !sheet.contains(event.target) && event.target !== funBtn) closeFun();
+      if (!sheet.hidden && !sheet.contains(event.target) && !funBtn.contains(event.target)) closeFun();
     });
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape" && !sheet.hidden) closeFun();

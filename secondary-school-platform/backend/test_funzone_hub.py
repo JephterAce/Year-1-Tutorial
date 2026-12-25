@@ -50,5 +50,24 @@ class FunZoneHubTest(unittest.TestCase):
         self.assertNotIn("checkout", hub.lower().replace("secure checkout", ""))
         self.assertNotIn("paystack", hub.lower())
 
+    def test_first_entrance_card_then_avatar_icon(self):
+        # constantly visible card on first entrance, 2 clear options
+        for text in ("ttFunCard", "tt-funzone-card-seen", "CHOOSE MY AVATAR",
+                     "BEGIN YOUR JOURNEY", "ttFunCardAvatar", "ttFunCardBegin",
+                     "ttFunCardMin", "funEntrance"):
+            self.assertIn(text, JS)
+        self.assertIn(".tt-fun-card{position:fixed;left:14px;bottom:14px", CSS)
+        # afterwards minimises to avatar icon, not dash/pill text
+        self.assertIn("tt-fun-avatar-icon", JS)
+        self.assertIn(".tt-fun-btn.tt-fun-avatar-icon{width:60px!important;height:60px", CSS)
+        self.assertIn("avatarFaceHtml", JS)
+        self.assertIn("/api/v1/student/profile/avatar", JS)
+        # tapping avatar icon pops sheet with the 2 options + hub
+        self.assertIn("ttFunChooseAvatar", JS)
+        self.assertIn("ttFunBeginJourney", JS)
+        # original Think Tank avatars only
+        self.assertIn("/assets/avatars.js", JS)
+        self.assertIn("ThinkTankAvatars", JS)
+
 if __name__ == "__main__":
     unittest.main()

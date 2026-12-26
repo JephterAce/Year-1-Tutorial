@@ -13,7 +13,11 @@ class Scripts(HTMLParser):
         self.current = []
         self.items = []
     def handle_starttag(self, tag, attrs):
-        if tag == "script" and not dict(attrs).get("src"):
+        attrs = dict(attrs)
+        # Only JavaScript is syntax-checked; JSON-LD etc. are data blocks.
+        if tag == "script" and not attrs.get("src") and (
+                not attrs.get("type")
+                or attrs["type"] in ("text/javascript", "application/javascript", "module")):
             self.active = True
             self.current = []
     def handle_data(self, data):

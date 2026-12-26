@@ -62,20 +62,17 @@ class ApiTests(unittest.TestCase):
 
 
 class StudentUiContractTests(unittest.TestCase):
-    def test_student_dashboard_shows_exact_six_subjects(self):
+    def test_student_dashboard_shows_class_selector(self):
         frontend = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
         html = frontend.read_text(encoding="utf-8")
         self.assertIn('<small>Subjects waiting for you</small><strong id="dashSubjects">—</strong>', html)
         self.assertIn("dashSubjects').textContent=(data.subjects||[]).filter(x=>x.published_lessons>0).length", html)
-        for subject in (
-            "English Language",
-            "General Mathematics",
-            "Further Mathematics",
-            "Biology",
-            "Chemistry",
-            "Physics",
-        ):
-            self.assertEqual(html.count(f"<h3>{subject}</h3>"), 1)
+        # Homepage is generic: JSS1-SS3 class selector first, then all
+        # subjects for that class (owner-approved 2026-12-24).
+        for klass in ("JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3"):
+            self.assertIn(f"<option>{klass}</option>", html.replace(
+                "<option selected>SS2</option>", "<option>SS2</option>"))
+        self.assertIn("AI-drafted, unofficial, not NERDC-authorised", html)
 
     def test_student_catalogue_uses_safe_dom_text_and_published_api(self):
         frontend = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
@@ -84,7 +81,7 @@ class StudentUiContractTests(unittest.TestCase):
         self.assertIn("title.textContent=topic.title", html)
         self.assertIn("summary.textContent=topic.summary", html)
         self.assertIn("button.addEventListener('click'", html)
-        self.assertIn("Class mapping is still pending", html)
+        self.assertIn('<option>JSS1</option>', html)
 
     def test_student_profile_and_assessment_experience_is_present(self):
         frontend = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
@@ -106,15 +103,15 @@ class StudentUiContractTests(unittest.TestCase):
         for page in ("overview", "curriculum", "studio", "audio", "announcements", "students", "settings"):
             self.assertIn(f'id="{page}"', html)
             self.assertIn(f'data-page="{page}"', html)
-        self.assertIn("broadcast-only Channel", html)
-        self.assertIn("Manual publishing", html)
+        self.assertIn("Broadcast composer", html)
+        self.assertIn("prepares copy for review", html)
         self.assertIn("copyAnnouncement()", html)
-        self.assertIn("not connected", html.lower())
 
-    def test_student_catalogue_does_not_invent_class_or_term_mapping(self):
+    def test_student_catalogue_class_and_term_mapping(self):
         frontend = Path(__file__).resolve().parents[1] / "frontend" / "index.html"
         html = frontend.read_text(encoding="utf-8")
-        self.assertIn("Class mapping is still pending", html)
+        self.assertIn("<option>JSS1</option>", html)
+        self.assertIn("<option>SS3</option>", html)
         self.assertIn("Term allocation pending", html)
         self.assertIn('<option value="Term allocation pending">Term allocation pending</option>', html)
         self.assertNotIn("<option>First term</option>", html)

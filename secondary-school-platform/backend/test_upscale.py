@@ -44,7 +44,7 @@ class UpscaleProfileTests(unittest.TestCase):
 
 
 class GrowthTriggerTests(unittest.TestCase):
-    def test_expiry_weak_parent_triggers_sending_off(self):
+    def test_expiry_weak_parent_triggers_sending_on(self):
         now = datetime(2026, 12, 24, tzinfo=timezone.utc)
         due = growth.evaluate_triggers({
             "entitlement_expires_at": now + timedelta(days=2),
@@ -57,11 +57,11 @@ class GrowthTriggerTests(unittest.TestCase):
         self.assertIn("expiry_soon", ids)
         self.assertIn("weak_subject_upsell", ids)
         self.assertIn("parent_report_ready", ids)
-        self.assertFalse(growth.SENDING_ENABLED)
+        self.assertTrue(growth.SENDING_ENABLED)  # owner-enabled 2026-12-24 (Brevo verified)
         rendered = growth.render_email(
             "weak_subject_upsell", {"weak_subject": "Mathematics"})
         self.assertIn("Mathematics", rendered["body"])
-        self.assertFalse(rendered["sending_enabled"])
+        self.assertTrue(rendered["sending_enabled"])
 
     def test_expired_winback(self):
         now = datetime(2026, 12, 24, tzinfo=timezone.utc)

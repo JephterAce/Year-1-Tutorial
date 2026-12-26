@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Agricultural Science",
+  "subject_slug": "agricultural-science",
+  "questions": [
+    {
+      "id": "agr-bece-001",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Meaning and Importance of Agricultural Science",
+      "prompt": "Agriculture contributes to Nigeria mainly by providing",
+      "options": [
+        "food, jobs and raw materials",
+        "only crude oil",
+        "only foreign loans",
+        "only transport"
+      ],
+      "answer_index": 0,
+      "explanation": "Broad economic importance."
+    },
+    {
+      "id": "agr-bece-002",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Branches of Agriculture",
+      "prompt": "Rearing fish in ponds is called",
+      "options": [
+        "horticulture",
+        "aquaculture",
+        "forestry",
+        "apiculture"
+      ],
+      "answer_index": 1,
+      "explanation": "Controlled fish production."
+    },
+    {
+      "id": "agr-bece-003",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Farm Tools and Equipment",
+      "prompt": "A dibber is used for",
+      "options": [
+        "harvesting fish",
+        "spraying chemicals",
+        "making planting holes",
+        "measuring rainfall"
+      ],
+      "answer_index": 2,
+      "explanation": "Planting tool."
+    },
+    {
+      "id": "agr-bece-004",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Soil Formation and Types",
+      "prompt": "Which soil is generally best for most crops?",
+      "options": [
+        "Pure sand",
+        "Pure clay",
+        "Rocky soil",
+        "Loam"
+      ],
+      "answer_index": 3,
+      "explanation": "Balanced properties."
+    },
+    {
+      "id": "agr-bece-005",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Classification of Crops",
+      "prompt": "Groundnut and beans are classified as",
+      "options": [
+        "legumes",
+        "cereals",
+        "tubers",
+        "fibres"
+      ],
+      "answer_index": 0,
+      "explanation": "Nitrogen-fixing protein crops."
+    },
+    {
+      "id": "agr-bece-006",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Land Preparation for Planting",
+      "prompt": "Contour ridges on slopes mainly reduce",
+      "options": [
+        "rainfall",
+        "erosion",
+        "germination",
+        "spacing"
+      ],
+      "answer_index": 1,
+      "explanation": "Slow runoff."
+    },
+    {
+      "id": "agr-bece-007",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Planting Methods and Seed Selection",
+      "prompt": "Thinning seedlings reduces competition for",
+      "options": [
+        "tools",
+        "markets",
+        "light, water and nutrients",
+        "labour only"
+      ],
+      "answer_index": 2,
+      "explanation": "Fewer plants share resources."
+    },
+    {
+      "id": "agr-bece-008",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Introduction to Farm Animals",
+      "prompt": "Which animal chews cud?",
+      "options": [
+        "Pig",
+        "Chicken",
+        "Duck",
+        "Goat"
+      ],
+      "answer_index": 3,
+      "explanation": "Ruminant."
+    },
+    {
+      "id": "agr-bece-009",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Weather, Climate and Farming",
+      "prompt": "Harmattan is characterised by",
+      "options": [
+        "dry dusty winds",
+        "heavy rainfall",
+        "snow",
+        "flooding"
+      ],
+      "answer_index": 0,
+      "explanation": "Sahara wind."
+    },
+    {
+      "id": "agr-bece-010",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Safety and Health on the Farm",
+      "prompt": "Pesticides should be stored",
+      "options": [
+        "in drink bottles",
+        "locked away from children/food",
+        "in kitchen",
+        "near wells"
+      ],
+      "answer_index": 1,
+      "explanation": "Poison prevention."
+    },
+    {
+      "id": "agr-bece-011",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Soil Fertility, Manures and Fertilisers",
+      "prompt": "Pale yellow maize leaves often indicate deficiency of",
+      "options": [
+        "potassium only",
+        "calcium only",
+        "nitrogen",
+        "iron only"
+      ],
+      "answer_index": 2,
+      "explanation": "Nitrogen for green growth."
+    },
+    {
+      "id": "agr-bece-012",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Irrigation and Drainage",
+      "prompt": "Drip irrigation is efficient because water goes to",
+      "options": [
+        "leaves only",
+        "paths",
+        "air",
+        "root zone"
+      ],
+      "answer_index": 3,
+      "explanation": "Targets roots."
+    },
+    {
+      "id": "agr-bece-013",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Crop Pests, Diseases and Weeds",
+      "prompt": "Integrated pest management combines",
+      "options": [
+        "several control methods",
+        "only chemicals",
+        "no control",
+        "burning only"
+      ],
+      "answer_index": 0,
+      "explanation": "Safer combined approach."
+    },
+    {
+      "id": "agr-bece-014",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Cultural Practices in Crop Production",
+      "prompt": "Staking tomato plants helps prevent",
+      "options": [
+        "germination",
+        "fruit rot on wet soil",
+        "flowering",
+        "pollination"
+      ],
+      "answer_index": 1,
+      "explanation": "Lifts fruits."
+    },
+    {
+      "id": "agr-bece-015",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Livestock Housing and Feeding",
+      "prompt": "Thin eggshells in layers suggest lack of",
+      "options": [
+        "protein only",
+        "water only",
+        "calcium",
+        "energy only"
+      ],
+      "answer_index": 2,
+      "explanation": "Shell formation."
+    },
+    {
+      "id": "agr-bece-016",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Poultry Production",
+      "prompt": "Newcastle disease in poultry is prevented mainly by",
+      "options": [
+        "overcrowding",
+        "dirty water",
+        "starvation",
+        "vaccination"
+      ],
+      "answer_index": 3,
+      "explanation": "Immunity."
+    },
+    {
+      "id": "agr-bece-017",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Fish Farming and Fisheries",
+      "prompt": "Fish gasping at surface in early morning indicates",
+      "options": [
+        "low dissolved oxygen",
+        "excess feed",
+        "high stocking only",
+        "cold water"
+      ],
+      "answer_index": 0,
+      "explanation": "Oxygen shortage."
+    },
+    {
+      "id": "agr-bece-018",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Farm Records and Accounts",
+      "prompt": "Profit is calculated as",
+      "options": [
+        "sales plus costs",
+        "income minus costs",
+        "costs minus income",
+        "stock plus debt"
+      ],
+      "answer_index": 1,
+      "explanation": "Net gain."
+    },
+    {
+      "id": "agr-bece-019",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Agricultural Marketing and Pricing",
+      "prompt": "A glut in tomato market causes prices to",
+      "options": [
+        "rise sharply",
+        "stay fixed",
+        "fall",
+        "disappear"
+      ],
+      "answer_index": 2,
+      "explanation": "Excess supply."
+    },
+    {
+      "id": "agr-bece-020",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Soil Erosion and Conservation",
+      "prompt": "Cover crops protect soil from",
+      "options": [
+        "harvest",
+        "markets",
+        "vaccination",
+        "rain impact/erosion"
+      ],
+      "answer_index": 3,
+      "explanation": "Surface cover."
+    },
+    {
+      "id": "agr-bece-021",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Production of Maize and Cassava",
+      "prompt": "Bitter cassava must be processed properly to reduce",
+      "options": [
+        "cyanide",
+        "starch",
+        "fibre",
+        "water only"
+      ],
+      "answer_index": 0,
+      "explanation": "Safety."
+    },
+    {
+      "id": "agr-bece-022",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Animal Health and Disease Control",
+      "prompt": "Quarantining new livestock helps prevent",
+      "options": [
+        "feeding",
+        "disease introduction",
+        "breeding",
+        "growth"
+      ],
+      "answer_index": 1,
+      "explanation": "Isolation/observation."
+    },
+    {
+      "id": "agr-bece-023",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Farm Machinery and Mechanisation",
+      "prompt": "Mechanisation is limited on small farms mainly by",
+      "options": [
+        "lack of crops",
+        "excess labour only",
+        "high machine cost",
+        "rainfall"
+      ],
+      "answer_index": 2,
+      "explanation": "Capital constraint."
+    },
+    {
+      "id": "agr-bece-024",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Agricultural Extension and Rural Development",
+      "prompt": "Result demonstrations convince farmers because they",
+      "options": [
+        "hear rumours",
+        "avoid farms",
+        "read only",
+        "see outcomes locally"
+      ],
+      "answer_index": 3,
+      "explanation": "Visible proof."
+    },
+    {
+      "id": "agr-bece-025",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Agricultural Credit and Co-operatives",
+      "prompt": "Co-operative bulk buying of fertiliser lowers",
+      "options": [
+        "unit cost",
+        "quality",
+        "bargaining power",
+        "savings"
+      ],
+      "answer_index": 0,
+      "explanation": "Economies of scale."
+    },
+    {
+      "id": "agr-bece-026",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Agro-Processing, Storage and Preservation",
+      "prompt": "Hermetic storage controls grain insects by",
+      "options": [
+        "adding moisture",
+        "limiting oxygen",
+        "heating grain",
+        "exposing to rain"
+      ],
+      "answer_index": 1,
+      "explanation": "Airtight storage."
+    },
+    {
+      "id": "agr-bece-027",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Forestry and Agroforestry",
+      "prompt": "Agroforestry combines trees with",
+      "options": [
+        "buildings only",
+        "mining",
+        "crops or livestock",
+        "roads"
+      ],
+      "answer_index": 2,
+      "explanation": "Integrated land use."
+    },
+    {
+      "id": "agr-bece-028",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Bee Keeping, Snail and Rabbit Farming",
+      "prompt": "Bees are important to crops because they",
+      "options": [
+        "eat leaves",
+        "spread diseases",
+        "make soil",
+        "pollinate flowers"
+      ],
+      "answer_index": 3,
+      "explanation": "Pollination."
+    },
+    {
+      "id": "agr-bece-029",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Climate Change and Sustainable Agriculture",
+      "prompt": "Diversifying crops under climate change reduces risk because",
+      "options": [
+        "not all crops fail together",
+        "rain increases",
+        "prices fixed",
+        "soil improves instantly"
+      ],
+      "answer_index": 0,
+      "explanation": "Risk spreading."
+    },
+    {
+      "id": "agr-bece-030",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Agribusiness Planning and Careers",
+      "prompt": "Market research before starting agribusiness helps identify",
+      "options": [
+        "only costs",
+        "customer demand",
+        "only land",
+        "only weather"
+      ],
+      "answer_index": 1,
+      "explanation": "Demand guides production."
+    }
+  ]
+}

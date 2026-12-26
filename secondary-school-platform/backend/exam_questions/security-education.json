@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in BECE style - not past questions",
+ "subject": "Security Education",
+ "subject_slug": "security-education",
+ "questions": [
+  {
+   "id": "sec-bece-001",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Security types",
+   "prompt": "Information security protects",
+   "options": [
+    "gates",
+    "data and passwords",
+    "roads",
+    "farms"
+   ],
+   "answer_index": 1,
+   "explanation": "Passwords protect information."
+  },
+  {
+   "id": "sec-bece-002",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Personal safety",
+   "prompt": "Trusted adult means",
+   "options": [
+    "any stranger",
+    "online friend only",
+    "responsible helper",
+    "classmate"
+   ],
+   "answer_index": 2,
+   "explanation": "Seek trusted adults."
+  },
+  {
+   "id": "sec-bece-003",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Road safety",
+   "prompt": "Helmet protects the",
+   "options": [
+    "hands",
+    "feet",
+    "back",
+    "head"
+   ],
+   "answer_index": 3,
+   "explanation": "Helmets reduce head injury."
+  },
+  {
+   "id": "sec-bece-004",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Fire safety",
+   "prompt": "Assembly point is for",
+   "options": [
+    "meeting after evacuation",
+    "storing fuel",
+    "playing",
+    "cooking"
+   ],
+   "answer_index": 0,
+   "explanation": "Account for people there."
+  },
+  {
+   "id": "sec-bece-005",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Stranger awareness",
+   "prompt": "Harmful secrets should be",
+   "options": [
+    "kept forever",
+    "told to trusted adult",
+    "shared online",
+    "sold"
+   ],
+   "answer_index": 1,
+   "explanation": "Tell to get protection."
+  },
+  {
+   "id": "sec-bece-006",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Emergency",
+   "prompt": "Nigeria emergency number is",
+   "options": [
+    "911 only",
+    "123",
+    "112",
+    "0000"
+   ],
+   "answer_index": 2,
+   "explanation": "112 is Nigeria's number."
+  },
+  {
+   "id": "sec-bece-007",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Bullying",
+   "prompt": "Cyberbullying uses",
+   "options": [
+    "only fists",
+    "school bell",
+    "library",
+    "digital technology"
+   ],
+   "answer_index": 3,
+   "explanation": "Online harm is cyberbullying."
+  },
+  {
+   "id": "sec-bece-008",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Documents",
+   "prompt": "PIN should be",
+   "options": [
+    "kept secret",
+    "shared with callers",
+    "written on card",
+    "posted"
+   ],
+   "answer_index": 0,
+   "explanation": "Never share PIN."
+  },
+  {
+   "id": "sec-bece-009",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Community policing",
+   "prompt": "Due process protects",
+   "options": [
+    "mob justice",
+    "fair legal rights",
+    "bribery",
+    "secrecy"
+   ],
+   "answer_index": 1,
+   "explanation": "Fair procedures."
+  },
+  {
+   "id": "sec-bece-010",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Crime prevention",
+   "prompt": "Property marking helps",
+   "options": [
+    "attract thieves",
+    "hide serial numbers",
+    "identification and recovery",
+    "avoid locks"
+   ],
+   "answer_index": 2,
+   "explanation": "Marked property is traceable."
+  },
+  {
+   "id": "sec-bece-011",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Cyber safety",
+   "prompt": "Phishing aims to",
+   "options": [
+    "teach fishing",
+    "sell phones",
+    "improve passwords",
+    "steal information"
+   ],
+   "answer_index": 3,
+   "explanation": "Fraudulent messages steal data."
+  },
+  {
+   "id": "sec-bece-012",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Disasters",
+   "prompt": "Floodwater should be",
+   "options": [
+    "avoided",
+    "driven through fast",
+    "played in",
+    "drunk"
+   ],
+   "answer_index": 0,
+   "explanation": "Hidden hazards kill."
+  },
+  {
+   "id": "sec-bece-013",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "First response",
+   "prompt": "Evidence should be",
+   "options": [
+    "cleaned away",
+    "preserved",
+    "taken home",
+    "posted online"
+   ],
+   "answer_index": 1,
+   "explanation": "Investigators need it."
+  },
+  {
+   "id": "sec-bece-014",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Neighbourhood watch",
+   "prompt": "Watch groups should report",
+   "options": [
+    "tribal identity",
+    "religion",
+    "suspicious behaviour",
+    "clothing only"
+   ],
+   "answer_index": 2,
+   "explanation": "Behaviour matters."
+  },
+  {
+   "id": "sec-bece-015",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "De-escalation",
+   "prompt": "Mediation uses a",
+   "options": [
+    "biased friend",
+    "weapon",
+    "crowd",
+    "neutral helper"
+   ],
+   "answer_index": 3,
+   "explanation": "Mediator is neutral."
+  },
+  {
+   "id": "sec-bece-016",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Safe travel",
+   "prompt": "Vehicle plate sharing helps",
+   "options": [
+    "tracing journey",
+    "speeding",
+    "avoiding fare",
+    "finding seat"
+   ],
+   "answer_index": 0,
+   "explanation": "Family can trace."
+  },
+  {
+   "id": "sec-bece-017",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Agencies",
+   "prompt": "NDLEA fights",
+   "options": [
+    "road crashes",
+    "drug trafficking",
+    "flooding",
+    "exam leaks only"
+   ],
+   "answer_index": 1,
+   "explanation": "Drug law enforcement."
+  },
+  {
+   "id": "sec-bece-018",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Extremism",
+   "prompt": "Radicalisation is adopting",
+   "options": [
+    "school uniform",
+    "new hobby",
+    "extremist views",
+    "sports team"
+   ],
+   "answer_index": 2,
+   "explanation": "Process towards extremism."
+  },
+  {
+   "id": "sec-bece-019",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Kidnapping",
+   "prompt": "Family code word helps verify",
+   "options": [
+    "homework",
+    "weather",
+    "price",
+    "genuine messenger"
+   ],
+   "answer_index": 3,
+   "explanation": "Code confirms authenticity."
+  },
+  {
+   "id": "sec-bece-020",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Fake news",
+   "prompt": "Verification checks",
+   "options": [
+    "source and evidence",
+    "likes only",
+    "emojis",
+    "shares"
+   ],
+   "answer_index": 0,
+   "explanation": "Evidence matters."
+  },
+  {
+   "id": "sec-bece-021",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Trafficking",
+   "prompt": "Coercion means forcing by",
+   "options": [
+    "kindness",
+    "threats or pressure",
+    "payment fair",
+    "consent"
+   ],
+   "answer_index": 1,
+   "explanation": "Coercion removes free choice."
+  },
+  {
+   "id": "sec-bece-022",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Preparedness",
+   "prompt": "Roll call checks",
+   "options": [
+    "exam scores",
+    "lunch menu",
+    "who is present",
+    "weather"
+   ],
+   "answer_index": 2,
+   "explanation": "Accountability after evacuation."
+  },
+  {
+   "id": "sec-bece-023",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Rights",
+   "prompt": "Constitution is",
+   "options": [
+    "school rule",
+    "proverb",
+    "newspaper",
+    "supreme law"
+   ],
+   "answer_index": 3,
+   "explanation": "Highest law."
+  },
+  {
+   "id": "sec-bece-024",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Careers",
+   "prompt": "Integrity means",
+   "options": [
+    "honesty and uprightness",
+    "strength only",
+    "speed",
+    "wealth"
+   ],
+   "answer_index": 0,
+   "explanation": "Ethical character."
+  },
+  {
+   "id": "sec-bece-025",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Road safety",
+   "prompt": "Seat belt reduces",
+   "options": [
+    "fuel use",
+    "crash injury",
+    "traffic",
+    "noise"
+   ],
+   "answer_index": 1,
+   "explanation": "Belts restrain occupants."
+  },
+  {
+   "id": "sec-bece-026",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Fire safety",
+   "prompt": "Smoke rises, so crawl",
+   "options": [
+    "high",
+    "upstairs",
+    "low",
+    "into fire"
+   ],
+   "answer_index": 2,
+   "explanation": "Cleaner air below."
+  },
+  {
+   "id": "sec-bece-027",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Cyber safety",
+   "prompt": "Two-factor authentication adds",
+   "options": [
+    "weaker password",
+    "public sharing",
+    "faster phishing",
+    "extra verification"
+   ],
+   "answer_index": 3,
+   "explanation": "Second proof of identity."
+  },
+  {
+   "id": "sec-bece-028",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Agencies",
+   "prompt": "DSS mainly gathers",
+   "options": [
+    "intelligence on internal threats",
+    "road fines",
+    "school fees",
+    "weather data"
+   ],
+   "answer_index": 0,
+   "explanation": "Department of State Services."
+  },
+  {
+   "id": "sec-bece-029",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Trafficking",
+   "prompt": "Debt bondage is a sign of",
+   "options": [
+    "fair employment",
+    "exploitation",
+    "scholarship",
+    "tourism"
+   ],
+   "answer_index": 1,
+   "explanation": "Debt controls victims."
+  },
+  {
+   "id": "sec-bece-030",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Rights",
+   "prompt": "Mob justice violates",
+   "options": [
+    "security",
+    "law",
+    "fair hearing",
+    "rights all"
+   ],
+   "answer_index": 2,
+   "explanation": "Accused deserve trial."
+  }
+ ]
+}

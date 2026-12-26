@@ -1,0 +1,457 @@
+{
+  "label": "Original practice questions in WAEC style - not past questions",
+  "subject": "Data Processing",
+  "subject_slug": "data-processing",
+  "questions": [
+    {
+      "id": "data-processing-waec-001",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Data processing",
+      "prompt": "Information is.",
+      "options": [
+        "raw facts",
+        "processed meaningful data",
+        "hardware",
+        "noise"
+      ],
+      "answer_index": 1,
+      "explanation": "Processing creates meaning."
+    },
+    {
+      "id": "data-processing-waec-002",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Data quality",
+      "prompt": "Primary data is collected.",
+      "options": [
+        "firsthand for purpose",
+        "from old records",
+        "by guessing",
+        "from textbooks only"
+      ],
+      "answer_index": 0,
+      "explanation": "Original collection."
+    },
+    {
+      "id": "data-processing-waec-003",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Collection",
+      "prompt": "Random sampling ensures.",
+      "options": [
+        "bias",
+        "high cost",
+        "complete census",
+        "representative sample"
+      ],
+      "answer_index": 3,
+      "explanation": "Reduces selection bias."
+    },
+    {
+      "id": "data-processing-waec-004",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Validation",
+      "prompt": "Range check detects.",
+      "options": [
+        "blank fields",
+        "wrong format only",
+        "values outside acceptable limits",
+        "duplicates only"
+      ],
+      "answer_index": 2,
+      "explanation": "Plausibility checking."
+    },
+    {
+      "id": "data-processing-waec-005",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Files",
+      "prompt": "Record is collection of related.",
+      "options": [
+        "files",
+        "fields",
+        "databases",
+        "characters only"
+      ],
+      "answer_index": 1,
+      "explanation": "Entity data grouping."
+    },
+    {
+      "id": "data-processing-waec-006",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Word processing",
+      "prompt": "Mail merge combines document with.",
+      "options": [
+        "data source",
+        "printer",
+        "scanner",
+        "database server only"
+      ],
+      "answer_index": 0,
+      "explanation": "Personalisation source."
+    },
+    {
+      "id": "data-processing-waec-007",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Spreadsheet",
+      "prompt": "AVERAGE function calculates.",
+      "options": [
+        "total",
+        "maximum",
+        "count",
+        "mean value"
+      ],
+      "answer_index": 3,
+      "explanation": "Average calculation."
+    },
+    {
+      "id": "data-processing-waec-008",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Charts",
+      "prompt": "Line chart best shows.",
+      "options": [
+        "proportions",
+        "categories only",
+        "trend over time",
+        "frequency only"
+      ],
+      "answer_index": 2,
+      "explanation": "Time trend display."
+    },
+    {
+      "id": "data-processing-waec-009",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Database",
+      "prompt": "Primary key must be.",
+      "options": [
+        "duplicated",
+        "unique",
+        "blank",
+        "optional always"
+      ],
+      "answer_index": 1,
+      "explanation": "Unique identification."
+    },
+    {
+      "id": "data-processing-waec-010",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Pivot tables",
+      "prompt": "Pivot table summarises data by.",
+      "options": [
+        "categories with calculations",
+        "deleting records",
+        "formatting only",
+        "printing only"
+      ],
+      "answer_index": 0,
+      "explanation": "Grouped summary."
+    },
+    {
+      "id": "data-processing-waec-011",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Statistics",
+      "prompt": "Median is.",
+      "options": [
+        "most frequent",
+        "average",
+        "range",
+        "middle ordered value"
+      ],
+      "answer_index": 3,
+      "explanation": "Central value."
+    },
+    {
+      "id": "data-processing-waec-012",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Security",
+      "prompt": "Encryption protects data by.",
+      "options": [
+        "deleting it",
+        "copying it",
+        "coding it",
+        "printing it"
+      ],
+      "answer_index": 2,
+      "explanation": "Confidentiality protection."
+    },
+    {
+      "id": "data-processing-waec-013",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Cloud",
+      "prompt": "Cloud storage accesses files via.",
+      "options": [
+        "only local disk",
+        "internet",
+        "printer",
+        "scanner"
+      ],
+      "answer_index": 1,
+      "explanation": "Remote access."
+    },
+    {
+      "id": "data-processing-waec-014",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Documents",
+      "prompt": "Invoice shows.",
+      "options": [
+        "amount payable for goods",
+        "advertising budget",
+        "employee list",
+        "bank password"
+      ],
+      "answer_index": 0,
+      "explanation": "Billing document."
+    },
+    {
+      "id": "data-processing-waec-015",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Data cleansing",
+      "prompt": "Duplicate records should be.",
+      "options": [
+        "multiplied",
+        "hidden always",
+        "ignored",
+        "identified and merged or removed"
+      ],
+      "answer_index": 3,
+      "explanation": "Deduplication needed."
+    },
+    {
+      "id": "data-processing-waec-016",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Business systems",
+      "prompt": "POS system records.",
+      "options": [
+        "weather",
+        "employee age",
+        "sales at checkout",
+        "building size"
+      ],
+      "answer_index": 2,
+      "explanation": "Transaction recording."
+    },
+    {
+      "id": "data-processing-waec-017",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Modelling",
+      "prompt": "Goal seek finds input for.",
+      "options": [
+        "random result",
+        "target output",
+        "chart colour",
+        "file name"
+      ],
+      "answer_index": 1,
+      "explanation": "Reverse calculation."
+    },
+    {
+      "id": "data-processing-waec-018",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Database design",
+      "prompt": "Normalisation reduces.",
+      "options": [
+        "redundancy",
+        "tables",
+        "keys",
+        "security"
+      ],
+      "answer_index": 0,
+      "explanation": "Efficient organisation."
+    },
+    {
+      "id": "data-processing-waec-019",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Dashboards",
+      "prompt": "KPI means key performance.",
+      "options": [
+        "input",
+        "index",
+        "instruction",
+        "indicator"
+      ],
+      "answer_index": 3,
+      "explanation": "Performance measure."
+    },
+    {
+      "id": "data-processing-waec-020",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Big data",
+      "prompt": "Velocity refers to.",
+      "options": [
+        "data size only",
+        "data variety only",
+        "speed of data generation",
+        "data cost"
+      ],
+      "answer_index": 2,
+      "explanation": "Fast streaming data."
+    },
+    {
+      "id": "data-processing-waec-021",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Privacy",
+      "prompt": "Data minimisation means collect.",
+      "options": [
+        "all data",
+        "only needed data",
+        "data secretly",
+        "data forever"
+      ],
+      "answer_index": 1,
+      "explanation": "Necessity principle."
+    },
+    {
+      "id": "data-processing-waec-022",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Information systems",
+      "prompt": "MIS provides reports for.",
+      "options": [
+        "managers",
+        "customers only",
+        "suppliers only",
+        "government only"
+      ],
+      "answer_index": 0,
+      "explanation": "Management reporting."
+    },
+    {
+      "id": "data-processing-waec-023",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "E-commerce",
+      "prompt": "Basket analysis finds products.",
+      "options": [
+        "returned always",
+        "expired",
+        "advertised only",
+        "bought together"
+      ],
+      "answer_index": 3,
+      "explanation": "Co-purchase insight."
+    },
+    {
+      "id": "data-processing-waec-024",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Project",
+      "prompt": "Data cleaning occurs before.",
+      "options": [
+        "collection only",
+        "presentation only",
+        "analysis",
+        "evaluation only"
+      ],
+      "answer_index": 2,
+      "explanation": "Quality preparation."
+    },
+    {
+      "id": "data-processing-waec-025",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Data cycle",
+      "prompt": "Output stage produces.",
+      "options": [
+        "raw data",
+        "information for users",
+        "hardware",
+        "errors"
+      ],
+      "answer_index": 1,
+      "explanation": "Processed results."
+    },
+    {
+      "id": "data-processing-waec-026",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Sources",
+      "prompt": "Quantitative data are.",
+      "options": [
+        "numerical and measurable",
+        "descriptive only",
+        "opinions only",
+        "colours only"
+      ],
+      "answer_index": 0,
+      "explanation": "Measurable values."
+    },
+    {
+      "id": "data-processing-waec-027",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Entry",
+      "prompt": "Verification checks entered data against.",
+      "options": [
+        "validation rules",
+        "printer",
+        "network",
+        "source document"
+      ],
+      "answer_index": 3,
+      "explanation": "Accuracy comparison."
+    },
+    {
+      "id": "data-processing-waec-028",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Storage",
+      "prompt": "Backup copy protects against.",
+      "options": [
+        "slow typing",
+        "poor spelling",
+        "data loss",
+        "high prices"
+      ],
+      "answer_index": 2,
+      "explanation": "Recovery provision."
+    },
+    {
+      "id": "data-processing-waec-029",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Spreadsheet",
+      "prompt": "Absolute reference remains.",
+      "options": [
+        "changing always",
+        "fixed when copied",
+        "deleted",
+        "hidden"
+      ],
+      "answer_index": 1,
+      "explanation": "Locked reference."
+    },
+    {
+      "id": "data-processing-waec-030",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Analytics",
+      "prompt": "Predictive analytics forecasts.",
+      "options": [
+        "future outcomes",
+        "past only",
+        "present only",
+        "hardware needs"
+      ],
+      "answer_index": 0,
+      "explanation": "Forward-looking models."
+    }
+  ]
+}

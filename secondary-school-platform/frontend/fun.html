@@ -1,0 +1,1106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>Think Tank Fun Zone — Step by Step, You Will Get There</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#172033;font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:linear-gradient(115deg,#142342,#3b2a6d);color:#fff;padding:18px 5vw}
+header b{font-size:22px}header nav{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+header nav a{color:#cfe0ff;font-weight:700;text-decoration:none}header nav a[aria-current]{color:#6ee7bd}
+main{max-width:1000px;margin:24px auto;padding:0 16px 40px}
+.card{background:#fff;border:1px solid #e3e9f2;border-radius:16px;padding:22px;margin:16px 0}
+.muted{color:#65738a;font-size:13px}.hidden{display:none!important}
+.hero{background:linear-gradient(115deg,#142342,#243f6c);color:#fff;border:0}
+.hero h1{margin:0 0 6px;font-size:28px}.hero p{color:#c6d2e6;margin:0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stat{background:#ffffff14;border:1px solid #ffffff2b;border-radius:14px;padding:14px}
+.stat small{color:#b9c8e6}.stat strong{display:block;font-size:26px;line-height:1.2}
+.meter{height:12px;border-radius:99px;background:#e8edf5;overflow:hidden;margin:8px 0}
+.hero .meter{background:#ffffff2b}.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#6ee7bd,#f4c66a);border-radius:99px;transition:width .6s}
+.btn{background:#172746;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:700;cursor:pointer;min-height:44px}
+.btn.secondary{background:#e8edf5;color:#172033}.btn:disabled{opacity:.45;cursor:not-allowed}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.tabs button{background:#e8edf5;color:#172033;border:0;border-radius:99px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.tabs button[aria-selected="true"]{background:#172746;color:#fff}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.badge{border:1px solid #e3e9f2;border-radius:14px;padding:14px;text-align:center}
+.badge .ico{font-size:32px;display:block}.badge b{display:block;margin:6px 0 2px}
+.badge small{color:#65738a}.badge.locked{opacity:.45;filter:grayscale(1)}
+table{width:100%;border-collapse:collapse}th,td{padding:10px 8px;border-bottom:1px solid #e8edf5;text-align:left}
+tr.me{background:#e5f7ef;font-weight:700}
+.choice{display:block;border:1px solid #dfe4ec;border-radius:10px;padding:12px;margin:8px 0;cursor:pointer}
+.choice input{width:auto;margin-right:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.lesson{border:1px solid #e3e9f2;border-radius:14px;padding:16px}
+.lesson .ico{font-size:26px}.lesson h3{margin:8px 0 4px;font-size:16px}.lesson p{margin:0 0 10px;color:#42506a}
+.lesson a{color:#174ea6;font-weight:700}
+input[type=text]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radius:9px;width:100%;text-transform:uppercase}
+select{font:inherit;padding:11px;border:1px solid #dce3ed;border-radius:9px;width:100%}
+label{display:block;margin:12px 0 4px;font-weight:600}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.bigcode{font-size:30px;font-weight:900;letter-spacing:3px}
+.score{font-size:30px;font-weight:800}
+.notice{background:#fff8e9;border:1px solid #f4e4c1;color:#76551d;border-radius:10px;padding:12px;font-size:13px;margin:14px 0}
+.toggle{display:flex;gap:10px;align-items:center;font-weight:700;cursor:pointer}
+.toggle input{width:22px;height:22px}
+.checks{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.checks label{display:flex;gap:7px;align-items:center;background:#eef3fb;border:1px solid #dbe5f3;border-radius:99px;padding:9px 13px;margin:0;cursor:pointer;font-weight:600}
+.checks input{width:19px;height:19px}
+input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radius:9px;width:100%}
+.person{display:flex;gap:12px;align-items:center;flex-wrap:wrap;border:1px solid #e3e9f2;border-radius:14px;padding:13px;margin:10px 0}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#3b2a6d,#174ea6);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex:0 0 auto}
+.person .grow{flex:1;min-width:160px}.person h3{margin:0;font-size:16px}
+.chip{display:inline-block;background:#eef3fb;border-radius:99px;padding:2px 9px;margin:2px 3px 2px 0;font-size:12px;font-weight:700}
+.bundle{background:linear-gradient(115deg,#fff8e9,#fff1d6);border:1px solid #f4d98c}
+.price{font-size:30px;font-weight:900}
+.plans{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:14px 0}
+.plan{background:#fff;border:1px solid #e3e9f2;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.plan.best{border:2px solid #f4c66a;background:#fffaf0}
+.plan h3{margin:0;font-size:17px}.plan p{margin:0;color:#42506a;font-size:14px}
+.plan .price{font-size:24px}.plan .btn{margin-top:auto}
+.plan .btn.secondary{margin-top:0}
+.countryrow{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+.countryrow>div{min-width:240px;flex:1;max-width:360px}
+.paynote{font-weight:700}.flame{white-space:nowrap}
+.champs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:12px 0}
+.champ{border:1px solid #f4d98c;background:#fffaf0;border-radius:14px;padding:14px}
+.champ b{display:block}.pass{color:#137a4a;font-weight:800}.fail{color:#b3261e;font-weight:800}
+.planlist{margin:8px 0;padding-left:20px}.planlist li{margin:6px 0}
+
+.funhub{border:2px solid #73c219}
+.funhub h2{margin:0 0 4px}.funhub .status{background:#f4fae8;border:1px solid #d9efbd;border-radius:12px;padding:11px 13px;font-weight:700}
+.funhub input[type=search]{font:inherit;padding:12px;border:2px solid #73c219;border-radius:12px;width:100%;margin:10px 0}
+.funhub h3{margin:16px 0 8px}
+.journey{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.journey button,.journey a{display:block;text-align:left;background:#f4fae8;border:1px solid #b9d69a;color:#24331c;border-radius:14px;padding:13px 14px;font:inherit;font-weight:800;cursor:pointer;text-decoration:none;min-height:52px}
+.journey button small,.journey a small{display:block;font-weight:600;color:#5c7350;margin-top:2px}
+.journey button:hover,.journey a:hover{border-color:#73c219;background:#eaf6d8}
+.journey .join{background:#73c219;color:#1e3305;border-color:#73c219}
+@media(max-width:700px){.journey{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.hero h1{font-size:24px}.card{padding:17px}}
+</style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#73c219"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Classmates are moving ahead and WAEC/JAMB is coming? Earn XP, keep your streak, battle a friend and climb step by step on Think Tank Fun Zone."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank Fun Zone — Step by Step, You Will Get There"><meta property="og:description" content="Classmates are moving ahead and WAEC/JAMB is coming? Earn XP, keep your streak, battle a friend and climb step by step on Think Tank Fun Zone."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank Fun Zone — Step by Step, You Will Get There"><meta name="twitter:description" content="Classmates are moving ahead and WAEC/JAMB is coming? Earn XP, keep your streak, battle a friend and climb step by step on Think Tank Fun Zone."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
+<body>
+<header><img class="tt-logo" src="/assets/think-tank-logo.png" alt="Think Tank" width="480" height="95"><div>Fun Zone — where studying stops feeling like punishment</div>
+<nav><a href="/index.html">Home</a><a href="/modules.html">Course modules</a><a href="/test-centre.html">TEST DRILLER</a><a href="/fun.html" aria-current="page">Fun Zone</a><a href="/account.html">Account</a></nav>
+</header>
+<main>
+<section class="card hero">
+<h1 id="heroTitle">Welcome. This is your Fun Zone.</h1>
+<p id="heroMsg">We know how it feels: teacher rushed the topic, exam is near, and your classmates look like they have already finished the syllabus. Here, every small effort counts — earn XP, protect your streak, beat today's challenge, and show your friend who is boss in a 1v1 battle. Step by step, you will get there.</p>
+<div class="stats">
+<div class="stat"><small>XP — points for your effort</small><strong id="statXp">—</strong><span id="statXpSub">Counting your XP…</span></div>
+<div class="stat"><small>Your level</small><strong id="statLevel">—</strong><span id="statLevelName"></span></div>
+<div class="stat"><small>Day streak</small><strong id="statStreak">—</strong><span id="statStreakSub">Come back every day, even if na small time you get.</span></div>
+<div class="stat"><small>Badges</small><strong id="statBadges">—</strong><span>earned so far — proof you are moving</span></div>
+</div>
+<p style="margin:16px 0 0"><span id="levelProgressLabel">How close you are to your next level</span></p>
+<div class="meter" role="progressbar" aria-label="How close you are to your next level" id="levelMeter"><i id="levelBar"></i></div>
+<p class="hidden" id="signinNote" style="color:#ffe1a8">Sign in first, so your XP, streak and badges are saved safely for you — even if NEPA takes light or your phone goes off. <a href="/account.html" style="color:#6ee7bd;font-weight:800">Sign in / Register →</a></p>
+</section>
+
+
+<section class="card funhub" id="fun-hub">
+<h2>Begin your journey</h2>
+<p class="muted">Welcome, champion. No need to scroll and hunt — tap any option below and start now. Free options open immediately.</p>
+<p class="status" id="hubStatus" aria-live="polite">Checking your Fun Zone status…</p>
+<input type="search" id="hubSearch" placeholder="Type what you want: quiz, battle, partner, driller, refer…" aria-label="Search Fun Zone options in plain English">
+<p class="muted hidden" id="hubSearchMsg" aria-live="polite"></p>
+<h3>Free to start</h3><div class="journey">
+<button type="button" data-target="daily-challenge" data-kw="quiz daily challenge questions">Daily Challenge<small>Five minutes, protect your streak</small></button>
+<button type="button" data-target="leaderboard" data-kw="leaderboard streak rank champions prizes">Leaderboard and Streaks<small>See where you stand</small></button>
+<button type="button" data-target="badges" data-kw="badges awards xp level">My Badges<small>Small wins, big proof</small></button>
+<button type="button" data-target="lesson-cards" data-kw="lesson cards revision meme quick">3-Minute Lesson Cards<small>Quick revision, small data</small></button>
+<button type="button" data-target="invite" data-kw="invite refer friend referral code">Invite a Friend<small>Earn bonus XP together</small></button>
+<button type="button" data-target="avatar" data-kw="avatar character face profile">My Avatar<small>Choose your character</small></button>
+<a href="/modules.html" data-kw="modules lessons subjects course free">Course Modules<small>Free lessons for your class</small></a>
+<a href="/test-centre.html" data-kw="after test module test free practice">Module After-Tests<small>Free, always</small></a>
+</div>
+<h3>Fun Zone Pass</h3><div class="journey">
+<button type="button" data-target="study-partners" data-kw="partner study partners friends group" data-locked="study_partners">Study Partners<small>₦2,000/week — read with your people</small></button>
+<button type="button" data-target="exam-plan" data-kw="exam plan countdown timetable waec jamb dates" data-locked="exam_plan">Exam Plan<small>₦2,000/week — daily direction</small></button>
+<button type="button" data-target="plans" data-kw="all access bundle both join upgrade price pay" data-locked="all_access">All-Access<small>₦4,000/week — Partners + Exam Plan</small></button>
+<button type="button" data-target="battle" data-kw="battle 1v1 versus friend code game">1v1 Battle<small>Challenge a friend, same questions</small></button>
+<button type="button" data-target="countdown" data-kw="countdown predicted score exam date">Exam Countdown<small>Know where you stand</small></button>
+</div>
+<h3>TEST DRILLER</h3><div class="journey">
+<a href="/test-centre.html" data-kw="test driller jamb waec neco exam practice questions">TEST DRILLER<small>₦5,000/week per exam — practise like exam day</small></a>
+<button type="button" class="join" data-target="plans" data-kw="join upgrade price pay plans subscribe">Join / Upgrade<small>Clear prices, secure checkout</small></button>
+</div>
+<p class="muted" id="hubLocked" aria-live="polite"></p>
+<p class="muted">Coming soon, honestly: birthday shoutouts, templates/checklists/topic maps, and a fuller AI Tutor beyond the help bot. We will announce them here when they are ready — no fake buttons.</p>
+</section>
+
+<section class="card" id="countdown"><h2>Exam countdown and predicted score — know where you stand</h2>
+<div id="countdownBody" aria-live="polite"><p class="muted">Checking your exam dates for you…</p></div>
+</section>
+
+<section class="card bundle" id="plans"><h2>Plans and pricing — clear price, no story</h2>
+<p>Data is not cheap and money does not grow on trees, so here is everything plain and clear — no hidden charges, no surprise:</p>
+<ol class="planlist">
+<li><strong>TEST DRILLER examination practice — ₦5,000/week for each exam</strong> in Nigeria (JAMB, WAEC, NECO, NABTEB, GCE, Post-UTME, IJMB, JUPEB, BECE, IGCSE, SAT, IELTS, TOEFL). Each one comes with Basic/Advanced/Pro 30-minute deep study, so you are not just answering questions, you are learning where you are struggling.</li>
+<li><strong>Study Partners — ₦2,000/week.</strong> Find a friend studying the same subjects, so you stop reading alone and giving up halfway.</li>
+<li><strong>Exam Plan — ₦2,000/week.</strong> Your exam dates turned into a simple daily plan, so cramming the night before stops being your only plan.</li>
+<li><strong>All-Access — ₦4,000/week.</strong> Study Partners plus Exam Plan together. (TEST DRILLER examination practice is separate, at ₦5,000/week for each exam.)</li>
+<li><strong>Course modules and module after-tests stay <span class="free" style="background:#137a4a;color:#fff;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:900">FREE</span></strong> — no pass needed. Start there today, even before you pay for anything.</li>
+</ol>
+<div class="countryrow"><div><label for="country">Your country (so you see prices in your own currency)</label>
+<select id="country">
+<option value="NG">Nigeria (NG) — NGN 2,000 / service</option>
+<option value="GH">Ghana (GH) — GHS 20 / service</option>
+<option value="SL">Sierra Leone (SL) — SLE 4 / service</option>
+<option value="LR">Liberia (LR) — LRD 240 / service</option>
+<option value="GM">The Gambia (GM) — GMD 100 / service</option>
+</select></div>
+<p class="muted" id="countryNote" style="margin:0"></p></div>
+<div id="bundleBody" aria-live="polite"><p class="muted">Checking which plans you already have…</p></div>
+<div class="plans" id="planCards"></div>
+<p id="bundleMsg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="exam-plan"><h2>My Exam Plan — stop cramming, start planning</h2>
+<p class="muted">Tell us your exam dates and subjects, and we will turn that fear of WAEC and JAMB into a simple daily plan: what to practise, what to revise, and gentle reminders. Your parents want to see you succeed — this is how you show them, step by step, every day.</p>
+<p class="paynote" id="examPlanPrice"></p>
+<div class="grid">
+<div><label for="jambDate">Your JAMB exam date</label><input type="date" id="jambDate"></div>
+<div><label for="waecDate">Your WAEC exam date</label><input type="date" id="waecDate"></div>
+</div>
+<label>The subjects you are writing</label>
+<div class="checks" id="examSubjects"></div>
+<p><button class="btn" id="examPlanSave">Save my exam plan — let us start</button></p>
+<p id="examPlanMsg" aria-live="polite"></p>
+<div id="examPlanBody" aria-live="polite"><p class="muted">Bringing up your exam plan…</p></div>
+</section>
+
+<section class="card" id="study-partners"><h2>Study Partners — you should not read alone</h2>
+<p class="muted">Reading alone is hard, especially when light goes and motivation follows it. Find students studying the same subjects, cheer each other on, and keep your streaks alive together. For your safety, encouragement uses preset messages only — there is no free-text chat, so nobody can disturb you here.</p>
+<p class="paynote" id="partnerPrice"></p>
+<label>Subjects where you want a study partner</label>
+<div class="checks" id="partnerSubjects"></div>
+<p><button class="btn" id="partnerSubjectsSave">Save my subjects and find my people</button></p>
+<p id="partnerMsg" aria-live="polite"></p>
+<h3>Discover partners near your level</h3><div id="partnerDiscover" aria-live="polite"><p class="muted">Finding your people…</p></div>
+<h3>Partner requests waiting for you</h3><div id="partnerRequests" aria-live="polite"><p class="muted">Checking who wants to read with you…</p></div>
+<h3>My study partners</h3><div id="partnerList" aria-live="polite"><p class="muted">Bringing up your study partners…</p></div>
+</section>
+
+<section class="card" id="avatar"><h2>Your avatar — show them who you are</h2>
+<p class="muted">Pick a character that feels like you for your profile, the leaderboard and your study partners. Choosing an avatar replaces any private profile photo, so your real face stays your own business.</p>
+<div class="row"><div class="tt-avatar-preview" id="funAvatarPreview">S</div><p class="muted" id="funAvatarMsg" aria-live="polite">Bringing up your avatar…</p></div>
+<div id="funAvatarGrid" aria-label="Built-in avatars to choose from"></div>
+</section>
+
+<section class="card" id="badges"><h2>Your badges — small wins, big proof</h2>
+<div class="badges" id="badgeGrid"><p class="muted">Bringing up your badges…</p></div>
+</section>
+
+<section class="card" id="leaderboard"><h2>Global Leaderboard — see where you stand</h2>
+<p class="muted">Every Think Tank student, ranked by XP. Yes, some classmates are ahead — for now. Check the day streak, pass % and fail % from tests taken, then climb step by step until your own name is the one they are chasing.</p>
+<div id="championsBody" aria-live="polite"></div>
+<div id="leaderboardBody" aria-live="polite"><p class="muted">Bringing up the leaderboard…</p></div>
+</section>
+
+<section class="card" id="streakPrizes"><h2>Streak and leaderboard prizes — your effort, recognised</h2>
+<p class="muted">Small small, every day counts. Keep your streak, earn XP and climb the leaderboard — here is exactly what you can win, with no story added later.</p>
+<ol>
+<li><b>Badges and titles.</b> Streak and leaderboard milestones earn badges such as On Fire and Champion, shown on your profile.</li>
+<li><b>XP and recognition.</b> Your rank, day streak and pass rate are visible on the leaderboard, so your effort is seen.</li>
+<li><b>Honest limit.</b> No cash, airtime or data prize is promised here. If a special prize is ever offered, its rules, dates and prize will be announced in writing before that contest starts.</li>
+</ol>
+<p class="muted">Fun Zone services are ₦2,000 per service per week, All-Access is ₦4,000 per week, and TEST DRILLER is ₦5,000 per week per exam. Registration is open now for our pilot of 199 students — sign up, pick your service, and pay securely with Paystack. Your spot is waiting, no wahala.</p>
+</section>
+<section class="card" id="daily-challenge"><h2>Daily challenge — five minutes can save your streak</h2>
+<p class="muted" id="dailyMeta">A few quick questions, made for phone-only study. Finish today and protect your streak — even on a busy day, even with small data.</p>
+<div id="dailyBody" aria-live="polite"><p class="muted">Preparing today's challenge for you…</p></div>
+<p class="score hidden" id="dailyScore"></p>
+<p id="dailyMsg" aria-live="polite"></p>
+<button class="btn hidden" id="dailySubmit">Submit my answers</button>
+</section>
+
+<section class="card" id="battle"><h2>1v1 battle — who knows more?</h2>
+<p class="muted">Create a battle and share the code with your friend, or join theirs. Same questions for both of you — the fastest correct answers win the bragging rights. Friendly competition only; everybody learns.</p>
+<div class="grid">
+<div><h3>Create a battle and invite your friend</h3>
+<label for="battleSubject">Subject (optional — leave it open if you are feeling brave)</label>
+<select id="battleSubject"><option value="">Any subject</option><option>English</option><option>General Mathematics</option><option>Further Mathematics</option><option>Biology</option><option>Chemistry</option><option>Physics</option></select>
+<p><button class="btn" id="battleCreate">Create my battle</button></p>
+<div id="battleCreated" aria-live="polite"></div></div>
+<div><h3>Join your friend's battle</h3>
+<label for="battleCode">Battle code from your friend</label>
+<input type="text" id="battleCode" maxlength="12" autocomplete="off" placeholder="e.g. AB3K9Q">
+<p><button class="btn" id="battleJoin">Join the battle</button></p>
+<div id="battleJoined" aria-live="polite"></div></div>
+</div>
+</section>
+
+<section class="card" id="lesson-cards"><h2>3-minute lesson cards — for when time and data are small</h2>
+<p class="muted">Teacher rushed this topic in class? Start here. Short revision cards you can finish on your phone before NEPA even thinks of taking light. Read one, then test yourself in TEST DRILLER.</p>
+<p><label class="toggle"><input type="checkbox" id="memeToggle"> Meme mode — explain it like a meme, make it stick</label></p>
+<div class="lessons" id="lessonCards"></div>
+</section>
+
+<section class="card" id="invite"><h2>Invite a friend — bring a friend along</h2>
+<p class="muted">Do not leave your friend behind. Share your referral code; when your friend joins and starts learning, you both earn bonus XP. That is how champions grow — together.</p>
+<div id="referralBody" aria-live="polite"><p class="muted">Bringing up your invite code…</p></div>
+</section>
+
+<script>
+(function(){
+ var status=null,known=false;
+ function active(code){if(!status)return false;var s=status.services||{};
+  function on(e){return !!(e&&(typeof e==="object"?e.active:e))}
+  return on(s[code])||(code!=="all_access"&&!code.endsWith("_test")&&(on(s.all_access)||!!status.active))||(code==="all_access"&&!!status.active);}
+ function expiry(code){var s=(status&&status.services)||{};var e=s[code]||s.all_access;
+  return e&&typeof e==="object"?(e.expires_at||e.expiry||e.ends_at):null;}
+ function renderStatus(){var el=document.getElementById("hubStatus");if(!el)return;
+  if(!known){el.innerHTML='Free start is open now: Daily Challenge, Leaderboard, Lesson Cards and Modules. <a href="/account.html">Sign in</a> to save XP and unlock your pass.';return;}
+  var parts=[];[["study_partners","Study Partners"],["exam_plan","Exam Plan"],["all_access","All-Access"]].forEach(function(p){
+   if(active(p[0]))parts.push(p[1]+(expiry(p[0])?" until "+new Date(expiry(p[0])).toLocaleDateString():""));});
+  el.textContent=parts.length?("Your Fun Zone is active: "+parts.join(" · ")+". Tap any option and continue, champion.")
+   :"Free start is open now: Daily Challenge, Leaderboard, Lesson Cards and Modules. Fun Zone Pass options are below whenever you are ready.";}
+ fetch("/api/v1/advanced/bundle/status",{credentials:"same-origin",headers:{Accept:"application/json"}})
+  .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){status=d;known=true;renderStatus();})
+  .catch(function(){known=false;renderStatus();});
+ document.querySelectorAll("#fun-hub [data-target]").forEach(function(b){
+  b.addEventListener("click",function(){
+   var locked=b.dataset.locked;
+   if(locked&&known&&!active(locked)){
+    document.getElementById("hubLocked").innerHTML="That one needs Fun Zone Pass, champion. "+
+     '<a href="#plans">See plans and join</a> — or start free now with the <a href="#daily-challenge">Daily Challenge</a> '+
+     'and <a href="/modules.html">Course Modules</a>. No wahala either way.';
+    document.getElementById("plans").scrollIntoView({behavior:"smooth"});return;}
+   var t=document.getElementById(b.dataset.target);
+   if(t){t.scrollIntoView({behavior:"smooth",block:"start"});history.replaceState(null,"","#"+b.dataset.target);}
+  });});
+ var search=document.getElementById("hubSearch"),msg=document.getElementById("hubSearchMsg");
+ search.addEventListener("input",function(){var q=search.value.trim().toLowerCase();var shown=0;
+  document.querySelectorAll("#fun-hub [data-kw]").forEach(function(b){
+   var hit=!q||(b.textContent+" "+b.dataset.kw).toLowerCase().indexOf(q)>-1;
+   b.style.display=hit?"":"none";if(hit)shown++;});
+  if(q&&!shown){document.querySelectorAll("#fun-hub [data-kw]").forEach(function(b){b.style.display="";});
+   msg.textContent="We no see that exact one, champion — here are all your options. Tap any one to begin.";
+   msg.classList.remove("hidden");}
+  else{msg.textContent=q?shown+" option(s) for you — tap one to begin.":"";
+   msg.classList.toggle("hidden",!q);}});
+ if(location.hash){var t=document.querySelector(location.hash);
+  if(t)setTimeout(function(){t.scrollIntoView({block:"start"});},300);}
+})();
+</script>
+</main>
+<script src="/assets/avatars.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+function cookie(n){const v=document.cookie.split("; ").find(x=>x.startsWith(n+"="));return v?decodeURIComponent(v.slice(n.length+1)):""}
+async function api(path,body,method){
+ const m=method||(body===undefined?"GET":"POST");
+ const headers={"Accept":"application/json"};
+ if(m!=="GET"){headers["Content-Type"]="application/json";headers["X-CSRF-Token"]=cookie("learnwise_csrf")}
+ const r=await fetch(path,{method:m,credentials:"same-origin",headers,body:body===undefined?undefined:JSON.stringify(body)});
+ const d=await r.json().catch(()=>({}));
+ if(!r.ok){const e=new Error(d.message||d.error||"Request failed");e.status=r.status;e.code=d.error||d.code||"";throw e}
+ return d;
+}
+function pick(obj,names){if(!obj||typeof obj!=="object")return undefined;for(const n of names){if(obj[n]!==undefined&&obj[n]!==null)return obj[n]}return undefined}
+function asArray(d,names){if(Array.isArray(d))return d;for(const n of names){if(d&&Array.isArray(d[n]))return d[n]}return []}
+function el(tag,text,className){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n}
+function friendlyError(e,fallback){
+ if(e&&e.status===401||e&&e.status===403)return "Please sign in first, then come back here — your progress will be waiting for you.";
+ return fallback||"This one is not ready yet — please try again soon.";
+}
+function showSignin(){$("signinNote").classList.remove("hidden")}
+
+/* ---------- XP / level / streak / badges ---------- */
+const DEFAULT_BADGES=[
+ {icon:"Start",name:"First Steps",description:"Complete your first lesson — every champion started somewhere"},
+ {icon:"3 days",name:"On Fire",description:"Keep a 3-day streak, step by step"},
+ {icon:"Daily",name:"Daily Hero",description:"Finish a daily challenge, even on a busy day"},
+ {icon:"1v1",name:"Battle Ready",description:"Play your first 1v1 battle against your friend"},
+ {icon:"80%+",name:"Sharp Shooter",description:"Score 80% or more in a test"},
+ {icon:"Top",name:"Champion",description:"Reach the top of the leaderboard"},
+ {icon:"10 lessons",name:"Bookworm",description:"Complete 10 lessons — see how far you have come"},
+ {icon:"Level 10",name:"Think Tank Royalty",description:"Reach level 10 and wear the crown with pride"}
+];
+let meData=null;
+async function loadMe(){
+ try{
+  const d=await api("/api/v1/gamification/summary");
+  const me=pick(d,["me","profile","user","stats"])||d;
+  meData=me;
+  const xp=Number(pick(me,["xp","total_xp","points"])||0);
+  const level=pick(me,["level","current_level"])||1;
+  const streak=pick(me,["streak","streak_days","current_streak","day_streak"])||0;
+  const name=pick(me,["display_name","name","username"]);
+  if(name)$("heroTitle").textContent="Welcome back, "+name+". We missed you.";
+  $("statXp").textContent=xp.toLocaleString();
+  $("statLevel").textContent=level;
+  $("statLevelName").textContent=pick(me,["level_name","title","rank_name"])||"";
+  $("statStreak").textContent=streak;
+  const best=pick(me,["best_streak","longest_streak"]);
+  if(best!==undefined)$("statStreakSub").textContent="Your best streak so far: "+best+" days. You can beat it.";
+  /* progress to next level: prefer explicit fields, else xp within a 500-XP level band */
+  let pct=pick(me,["level_progress_percent","progress_percent","level_progress"]);
+  const nextAt=Number(pick(me,["next_level_xp","xp_for_next_level","next_level_at"])||0);
+  const levelStart=Number(pick(me,["level_start_xp","current_level_xp"])||0);
+  if(pct===undefined&&nextAt>levelStart)pct=Math.round(100*(xp-levelStart)/(nextAt-levelStart));
+  if(pct===undefined)pct=Math.round(100*((xp%500)/500));
+  pct=Math.max(0,Math.min(100,Number(pct)||0));
+  $("levelBar").style.width=pct+"%";
+  $("levelMeter").setAttribute("aria-valuenow",pct);
+  $("levelProgressLabel").textContent=nextAt>xp
+    ? "Only "+(nextAt-xp).toLocaleString()+" XP to level "+(Number(level)+1)+" — you are close, no give up now"
+    : "You are "+pct+"% of the way to level "+(Number(level)+1)+" — step by step, you will get there";
+  renderBadges(asArray(me,["badges","earned_badges","achievements"]));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("statXp").textContent="0";$("statLevel").textContent="1";$("statStreak").textContent="0";
+  $("statXpSub").textContent=friendlyError(e);
+  $("levelProgressLabel").textContent="Sign in and start learning, and your XP will start counting here.";
+  renderBadges([]);
+ }
+}
+function renderBadges(list){
+ const grid=$("badgeGrid");grid.replaceChildren();
+ const earnedNames=new Set();
+ const earned=[];
+ (list||[]).forEach(b=>{
+  if(typeof b==="string"){earnedNames.add(b.toLowerCase());earned.push({name:b,earned:true});return}
+  const name=pick(b,["name","title","badge_name","code"])||"Badge";
+  const isEarned=pick(b,["earned","unlocked","achieved","is_earned"]);
+  if(isEarned===false)return; /* catalogue entry, handled below */
+  earnedNames.add(String(name).toLowerCase());
+  earned.push({icon:pick(b,["icon","emoji"]),name:name,description:pick(b,["description","desc","detail"])||"",earned:true});
+ });
+ const catalogue=(list||[]).filter(b=>b&&typeof b==="object"&&pick(b,["earned","unlocked","achieved","is_earned"])===false)
+  .map(b=>({icon:pick(b,["icon","emoji"]),name:pick(b,["name","title","badge_name","code"])||"Badge",description:pick(b,["description","desc","detail"])||"",earned:false}));
+ const locked=catalogue.length?catalogue:DEFAULT_BADGES.filter(b=>!earnedNames.has(b.name.toLowerCase()))
+  .map(b=>({icon:b.icon,name:b.name,description:b.description,earned:false}));
+ const all=earned.concat(locked);
+ $("statBadges").textContent=earned.length;
+ if(!all.length){grid.append(el("p","No badges yet, and that is fine — everybody starts from zero. Finish one lesson and earn your first badge today.","muted"));return}
+ all.forEach(b=>{
+  const card=el("div",undefined,"badge"+(b.earned?"":" locked"));
+  card.append(el("span",b.icon||"Badge","ico"),el("b",b.name),el("small",b.earned?(b.description||"Earned — well done, champion"):(b.description||"Still locked — your next small win will open it")));
+  grid.append(card);
+ });
+}
+
+/* ---------- Countdown + predicted score ---------- */
+let examPlanData=null;
+function daysUntil(dateRaw){
+ if(!dateRaw)return undefined;
+ const t=new Date(String(dateRaw).slice(0,10)+"T00:00:00").getTime();
+ if(isNaN(t))return undefined;
+ const today=new Date();today.setHours(0,0,0,0);
+ return Math.round((t-today.getTime())/86400000);
+}
+function fmtDate(dateRaw){
+ const dt=new Date(String(dateRaw).slice(0,10)+"T00:00:00");
+ return isNaN(dt.getTime())?String(dateRaw):dt.toLocaleDateString(undefined,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+}
+function countdownLine(label,dateRaw){
+ const days=daysUntil(dateRaw);
+ const p=el("p");
+ p.append(el("strong",label));
+ if(days===undefined)p.append(document.createTextNode(" — you have not set this date yet. Set it below and let us plan together."));
+ else if(days>0)p.append(document.createTextNode(" — "+days+" day"+(days===1?"":"s")+" to go ("+fmtDate(dateRaw)+"). No panic: use each day well and you will be ready."));
+ else if(days===0)p.append(document.createTextNode(" — today is the day. Breathe. You have prepared; go and show them."));
+ else p.append(document.createTextNode(" — "+fmtDate(dateRaw)+" has passed. That chapter has closed; set your next date in My Exam Plan below and look ahead."));
+ return p;
+}
+async function loadCountdown(){
+ const body=$("countdownBody");
+ let summary=null;
+ try{summary=await api("/api/v1/gamification/summary")}catch(e){if(e.status===401||e.status===403)showSignin()}
+ if(!examPlanData){try{examPlanData=await api("/api/v1/advanced/exam-plan")}catch(e){}}
+ body.replaceChildren();
+ const plan=examPlanData||{};
+ const jamb=pick(plan,["jamb_date","jambDate"]);
+ const waec=pick(plan,["waec_date","waecDate"]);
+ if(jamb||waec){
+  if(jamb)body.append(countdownLine("JAMB",jamb));
+  if(waec)body.append(countdownLine("WAEC",waec));
+ }else{
+  /* fall back to any countdown object on the summary (never render the object itself) */
+  const c=summary&&typeof pick(summary,["countdown","exam"])==="object"?pick(summary,["countdown","exam"]):null;
+  const dateRaw=c?pick(c,["exam_date","date","target_date","starts_at"]):undefined;
+  const name=c?pick(c,["exam_name","name","title"]):undefined;
+  if(dateRaw)body.append(countdownLine(typeof name==="string"?name:"Your exam",dateRaw));
+  else body.append(el("p","Set your JAMB / WAEC dates in My Exam Plan below, and your countdown will appear here — so the exam never catches you by surprise.","muted"));
+ }
+ const src=(summary&&typeof pick(summary,["countdown","exam"])==="object")?pick(summary,["countdown","exam"]):(meData||{});
+ let predicted=pick(src,["predicted_score","prediction","predicted_percentage","predicted"]);
+ if(predicted===undefined&&meData)predicted=pick(meData,["predicted_score","prediction","predicted_percentage"]);
+ if(predicted!==undefined&&predicted!==null&&!isNaN(Number(predicted))){
+  const raw=Number(predicted);
+  const outOf=Number(pick(src,["predicted_out_of","max_score","total"])||(raw>100?400:100));
+  const pct=Math.max(0,Math.min(100,Math.round(100*raw/outOf)));
+  body.append(el("p","Predicted score: "+raw+" / "+outOf+" ("+pct+"%), based on your practice so far. This is not your final story — keep practising and push it up, step by step."));
+  const meter=el("div",undefined,"meter");meter.setAttribute("role","progressbar");
+  meter.setAttribute("aria-label","Your predicted score so far");meter.setAttribute("aria-valuenow",pct);
+  const bar=el("i");bar.style.width=pct+"%";meter.append(bar);body.append(meter);
+ }else{
+  body.append(el("p","Take a test in TEST DRILLER and we will predict your score here, so you know exactly where you are struggling before exam day.","muted"));
+ }
+}
+
+/* ---------- Global leaderboard ---------- */
+function flames(streak){
+ const n=Number(streak)||0;
+ if(n<=0)return "—";
+ return String(n);
+}
+function pctText(v){return v===undefined||v===null||isNaN(Number(v))?"—":Math.round(Number(v))+"%"}
+function champName(c){
+ if(typeof c==="string")return c;
+ return String(pick(c,["display_name","name","username","student_name"])||"Student");
+}
+function renderChampions(d){
+ const wrap=$("championsBody");wrap.replaceChildren();
+ const weekly=asArray(d,["weekly_champions","weeklyChampions"]);
+ const subjects=asArray(d,["subject_champions","subjectChampions"]);
+ if(weekly.length){
+  wrap.append(el("h3","Weekly champions — this week's top students"));
+  const grid=el("div",undefined,"champs");
+  weekly.forEach((c,i)=>{
+   const box=el("div",undefined,"champ");
+   const medal=i===0?"1st":i===1?"2nd":i===2?"3rd":"Top";
+   box.append(el("b",medal+" "+champName(c)));
+   const xp=typeof c==="object"?pick(c,["xp","total_xp","points","weekly_xp"]):undefined;
+   const streak=typeof c==="object"?pick(c,["streak","streak_days"]):undefined;
+   box.append(el("span",(xp!==undefined?Number(xp).toLocaleString()+" XP":"")+(streak!==undefined?" · "+flames(streak)+" day streak":""),"muted"));
+   grid.append(box);
+  });
+  wrap.append(grid);
+ }
+ if(subjects.length){
+  wrap.append(el("h3","Subject kings and queens"));
+  const grid=el("div",undefined,"champs");
+  subjects.forEach(c=>{
+   const box=el("div",undefined,"champ");
+   const subject=typeof c==="object"?pick(c,["subject","subject_name"]):undefined;
+   const title=typeof c==="object"?pick(c,["title","crown"]):undefined;
+   box.append(el("b","Crown: "+(subject?subject+" — ":"")+champName(c)));
+   const xp=typeof c==="object"?pick(c,["xp","total_xp","points","score"]):undefined;
+   box.append(el("span",String(title||"Top of this subject — for now")+(xp!==undefined?" · "+Number(xp).toLocaleString()+" XP":""),"muted"));
+   grid.append(box);
+  });
+  wrap.append(grid);
+ }
+}
+async function loadLeaderboard(){
+ const body=$("leaderboardBody");
+ body.replaceChildren(el("p","Bringing up the leaderboard…","muted"));
+ try{
+  const d=await api("/api/v1/advanced/leaderboard");
+  renderChampions(d);
+  const rows=asArray(d,["entries","leaderboard","results","students","rows"]);
+  body.replaceChildren();
+  if(!rows.length){body.append(el("p","No scores yet — the board is empty and waiting. Be the first name everybody will chase.","muted"));return}
+  const table=el("table");
+  const thead=el("thead");const hr=el("tr");
+  ["Rank","Student","XP","Day streak","Pass %","Fail %"].forEach(h=>hr.append(el("th",h)));
+  thead.append(hr);table.append(thead);
+  const tbody=el("tbody");
+  rows.slice(0,50).forEach((row,i)=>{
+   const tr=el("tr");
+   const isYou=pick(row,["is_you","is_me","is_current_user","me"]);
+   if(isYou)tr.className="me";
+   const rank=Number(pick(row,["rank","position"])||(i+1));
+   tr.append(el("td",rank===1?"1st":rank===2?"2nd":rank===3?"3rd":String(rank)));
+   const who=el("td");
+   const rowAvatar=pick(row,["avatar_id","avatarId"]);
+   if(rowAvatar&&window.ThinkTankAvatars&&ThinkTankAvatars.byId(rowAvatar)){const face=el("span",undefined,"tt-avatar-art");face.style.cssText="width:30px;height:30px;display:inline-block;vertical-align:middle;margin-right:8px";face.innerHTML=ThinkTankAvatars.svg(rowAvatar);face.title=ThinkTankAvatars.byId(rowAvatar).label;who.append(face)}
+   const initials=pick(row,["initials"]);
+   if(initials&&!rowAvatar)who.append(el("span",String(initials),"chip"));
+   who.append(document.createTextNode(String(pick(row,["display_name","name","username","student_name"])||"Student")+(isYou?" (na you be this)":"")));
+   tr.append(who);
+   const xp=pick(row,["xp","total_xp","points","score"]);
+   tr.append(el("td",xp===undefined?"—":Number(xp).toLocaleString()));
+   tr.append(el("td",flames(pick(row,["streak","streak_days","current_streak"])),"flame"));
+   tr.append(el("td",pctText(pick(row,["pass_percent","pass_percentage","pass_rate"])),"pass"));
+   tr.append(el("td",pctText(pick(row,["failure_rate","fail_percent","failure_percent"])),"fail"));
+   tbody.append(tr);
+  });
+  table.append(tbody);body.append(table);
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  body.replaceChildren(el("p",friendlyError(e,"The leaderboard is not available yet — keep earning XP, your name go show."),"muted"));
+ }
+}
+
+/* ---------- Daily challenge ---------- */
+let dailyQuestions=[];
+async function loadDaily(){
+ const body=$("dailyBody");
+ try{
+  const d=await api("/api/v1/gamification/daily-challenge");
+  const challenge=pick(d,["challenge","daily"])||d;
+  dailyQuestions=asArray(challenge,["questions","items"]);
+  if(!dailyQuestions.length&&pick(challenge,["prompt","question","text"]))dailyQuestions=[challenge];
+  const done=pick(challenge,["completed","already_completed","done","submitted"]);
+  const prevScore=pick(challenge,["score","your_score","result"]);
+  const dateRaw=pick(challenge,["date","challenge_date"]);
+  if(dateRaw)$("dailyMeta").textContent="Today's challenge · "+dateRaw+" · Finish it and protect your streak, even if na only small time you get.";
+  body.replaceChildren();
+  if(done){
+   body.append(el("p","You already finished today's challenge — well done, champion. Rest small; come back tomorrow for a new one."));
+   if(prevScore!==undefined&&prevScore!==null)showDailyScore(prevScore,challenge);
+   return;
+  }
+  if(!dailyQuestions.length){body.append(el("p","No challenge today — check back tomorrow and we will go again.","muted"));return}
+  dailyQuestions.forEach((q,qi)=>{
+   const box=el("fieldset");box.style.cssText="border:1px solid #e2e8f0;border-radius:10px;padding:13px;margin:12px 0";
+   const prompt=pick(q,["prompt","question","text","title"])||("Question "+(qi+1));
+   const subject=pick(q,["subject","topic"]);
+   box.append(el("legend",(qi+1)+". "+prompt+(subject?" ("+subject+")":"")));
+   const options=asArray(q,["options","choices","answers"]);
+   if(options.length){
+    options.forEach((opt,oi)=>{
+     const label=el("label",undefined,"choice");
+     const radio=document.createElement("input");
+     radio.type="radio";radio.name="daily-q-"+qi;
+     radio.value=String(pick(opt,["id","value","key"])??oi);
+     radio.dataset.label=String(pick(opt,["text","label","value"])??opt);
+     label.append(radio,document.createTextNode(String(pick(opt,["text","label"])??opt)));
+     box.append(label);
+    });
+   }else{
+    const input=document.createElement("input");
+    input.type="text";input.name="daily-q-"+qi;input.placeholder="Type your answer here, no fear";input.style.textTransform="none";
+    box.append(input);
+   }
+   body.append(box);
+  });
+  $("dailySubmit").classList.remove("hidden");
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  body.replaceChildren(el("p",friendlyError(e,"Today's challenge is not available yet — try again soon."),"muted"));
+ }
+}
+function showDailyScore(score,source){
+ const total=pick(source||{},["total","total_questions"])||dailyQuestions.length;
+ const pct=pick(source||{},["percentage","percent"]);
+ let text="Your score: "+score+(total?" / "+total:"")+(pct!==undefined&&pct!==null?" ("+pct+"%)":"");
+ const xp=pick(source||{},["xp_earned","xp"]);
+ if(xp)text+=" · plus "+xp+" XP for your effort";
+ $("dailyScore").textContent=text;
+ $("dailyScore").classList.remove("hidden");
+}
+$("dailySubmit").onclick=async()=>{
+ const answers={},answerList=[];
+ for(let qi=0;qi<dailyQuestions.length;qi++){
+  const q=dailyQuestions[qi];
+  const qid=String(pick(q,["id","question_id"])??qi);
+  const checked=document.querySelector('input[name="daily-q-'+qi+'"]:checked');
+  const textInput=document.querySelector('input[type="text"][name="daily-q-'+qi+'"]');
+  const value=checked?checked.value:(textInput?textInput.value.trim():"");
+  if(!value){$("dailyMsg").textContent="Answer question "+(qi+1)+" first — guess if you must, but do not leave it blank.";return}
+  answers[qid]=value;
+  answerList.push({question_id:qid,answer:value,option_id:value});
+ }
+ $("dailySubmit").disabled=true;$("dailyMsg").textContent="Sending your answers…";
+ try{
+  const d=await api("/api/v1/gamification/daily-challenge/submit",{answers:answers,answer_list:answerList});
+  const result=pick(d,["result","challenge"])||d;
+  const score=pick(result,["score","correct","correct_count","your_score"]);
+  if(score!==undefined)showDailyScore(score,result);
+  $("dailyMsg").textContent=pick(result,["message"])||"Done. Your streak is safe for today — see you tomorrow, champion.";
+  $("dailySubmit").classList.add("hidden");
+  document.querySelectorAll('#dailyBody input').forEach(i=>i.disabled=true);
+  loadMe();loadLeaderboard();
+ }catch(e){
+  $("dailyMsg").textContent=friendlyError(e,"We could not submit that — check your network and try again, your answers are still here.");
+ }finally{$("dailySubmit").disabled=false}
+};
+
+/* ---------- 1v1 battles ---------- */
+function battleSummary(d){
+ const b=pick(d,["battle","match"])||d;
+ return {
+  code:pick(b,["code","battle_code","join_code","room_code"]),
+  status:pick(b,["status","state"]),
+  opponent:pick(b,["opponent_name","opponent","challenger_name","host_name"]),
+  subject:pick(b,["subject"]),
+  questions:asArray(b,["questions","items"]).length||pick(b,["question_count","total_questions"]),
+  message:pick(b,["message"])
+ };
+}
+$("battleCreate").onclick=async()=>{
+ const out=$("battleCreated");out.replaceChildren(el("p","Setting up your battle arena…","muted"));
+ $("battleCreate").disabled=true;
+ try{
+  const subject=$("battleSubject").value;
+  const d=await api("/api/v1/gamification/battles",subject?{subject:subject}:{});
+  const s=battleSummary(d);out.replaceChildren();
+  if(s.code){
+   out.append(el("p","Share this code with your friend and tell them to come ready:","muted"));
+   const codeEl=el("p",String(s.code),"bigcode");out.append(codeEl);
+   const copy=el("button","Copy the code","btn secondary");
+   copy.onclick=()=>copyText(String(s.code),copy);
+   out.append(copy);
+  }
+  out.append(el("p",s.message||("Your battle is ready"+(s.subject?" · "+s.subject:"")+(s.questions?" · "+s.questions+" questions":"")+". Waiting for your friend to join — sharpen your brain meanwhile.")));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  out.replaceChildren(el("p",friendlyError(e,"We could not create your battle yet — try again, champion."),"muted"));
+ }finally{$("battleCreate").disabled=false}
+};
+$("battleJoin").onclick=async()=>{
+ const out=$("battleJoined");
+ const code=$("battleCode").value.trim().toUpperCase();
+ if(!code){out.replaceChildren(el("p","Enter the battle code your friend gave you first.","muted"));return}
+ out.replaceChildren(el("p","Joining battle "+code+" — get ready…","muted"));
+ $("battleJoin").disabled=true;
+ try{
+  const d=await api("/api/v1/gamification/battles/join",{code:code});
+  const s=battleSummary(d);out.replaceChildren();
+  out.append(el("p",s.message||("You are in."+(s.opponent?" Your opponent: "+s.opponent+".":"")+(s.subject?" Subject: "+s.subject+".":"")+(s.questions?" "+s.questions+" questions.":"")+" No fear — answer fast, answer well.")));
+  if(s.status)out.append(el("p","Battle status: "+String(s.status).replaceAll("_"," "),"muted"));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  out.replaceChildren(el("p",friendlyError(e,"We could not join that battle — check the code well-well and try again."),"muted"));
+ }finally{$("battleJoin").disabled=false}
+};
+
+/* ---------- Referral ---------- */
+async function loadReferral(){
+ const body=$("referralBody");
+ try{
+  const d=await api("/api/v1/gamification/summary");
+  const r=pick(d,["referral"])||d;
+  const code=pick(r,["code","referral_code","invite_code"]);
+  const link=pick(r,["link","referral_link","url","invite_link"])||(code?location.origin+"/account.html?ref="+encodeURIComponent(code):null);
+  const count=pick(r,["referrals","referral_count","friends_joined","count","invited"]);
+  body.replaceChildren();
+  if(!code&&!link){body.append(el("p","Your invite code is not ready yet — check back soon and bring a friend along.","muted"));return}
+  if(code)body.append(el("p",String(code),"bigcode"));
+  if(link){
+   const row=el("div",undefined,"row");
+   const input=document.createElement("input");
+   input.type="text";input.readOnly=true;input.value=link;input.style.textTransform="none";
+   input.setAttribute("aria-label","Your invite link to share with your friend");
+   const copy=el("button","Copy my invite link","btn");
+   copy.onclick=()=>copyText(link,copy,input);
+   row.append(input,copy);body.append(row);
+  }else if(code){
+   const copy=el("button","Copy my invite code","btn");
+   copy.onclick=()=>copyText(String(code),copy);
+   body.append(copy);
+  }
+  if(count!==undefined)body.append(el("p","Friends who joined with your code: "+count+". That is how champions grow — together.","muted"));
+  const reward=pick(r,["reward","reward_xp","bonus_xp"]);
+  if(reward)body.append(el("p","Your reward: "+reward+" XP for every friend who joins and starts learning.","muted"));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  body.replaceChildren(el("p",friendlyError(e,"Your invite code is not available yet — try again soon."),"muted"));
+ }
+}
+async function copyText(text,button,input){
+ try{
+  if(navigator.clipboard&&navigator.clipboard.writeText)await navigator.clipboard.writeText(text);
+  else if(input){input.select();document.execCommand("copy")}
+  else throw new Error("copy unavailable");
+  const old=button.textContent;button.textContent="Copied — share it now";
+  setTimeout(()=>button.textContent=old,2000);
+ }catch(e){
+  if(input){input.focus();input.select()}
+  button.textContent="Press and hold to copy it yourself";
+ }
+}
+
+/* ---------- Short lesson cards + meme mode ---------- */
+const MEME_PREFIXES=["No cap: ","Plot twist: ","Big-brain move: ","Exam-hall trick, the honest kind: ","Your brain right now: "];
+const LESSON_CARDS=[
+ {icon:"ENG",subject:"English",title:"Subject–verb agreement in 30 seconds",body:"This one confuses many students in the WAEC hall, so listen well: a singular subject takes a singular verb. “The list of items is long” — the verb follows “list”, not “items”. Find the real subject first, then pick the verb. That is how simple it is."},
+ {icon:"MATHS",subject:"General Mathematics",title:"Percentages without tears",body:"No fear percentages again. To find 15% of 200, find 10% (20), then 5% (10), and add them: 30. Break any percentage into small 10% chunks and the big scary question becomes simple step-by-step work."},
+ {icon:"F.MATHS",subject:"Further Mathematics",title:"What a derivative really is",body:"Your teacher may have rushed this one, so let us slow down: a derivative is just speed for curves — how fast y changes when x moves a little. dy/dx of x² is 2x, so at x=3 the curve climbs at speed 6."},
+ {icon:"BIO",subject:"Biology",title:"Photosynthesis, one line",body:"Plants turn sunlight + water + carbon dioxide into glucose + oxygen. The oxygen you are breathing right now is the plant's leftover — thank a leaf today, then go and score this mark in your exam."},
+ {icon:"CHEM",subject:"Chemistry",title:"Acids vs bases, pH scale",body:"Hold this one tight: pH below 7 is acid, exactly 7 is neutral, above 7 is base. Each step is 10 times stronger, so pH 3 is 100 times more acidic than pH 5. Examiners love this trap — now you have seen it."},
+ {icon:"PHY",subject:"Physics",title:"Newton's second law",body:"F = ma: force equals mass times acceleration. Push a light trolley and a heavy one with the same force — the light one speeds up faster, like a motorcycle carrying no load. That picture will stay in your head in the exam hall."}
+];
+function renderLessonCards(){
+ const wrap=$("lessonCards");wrap.replaceChildren();
+ const meme=$("memeToggle").checked;
+ LESSON_CARDS.forEach((card,i)=>{
+  const box=el("article",undefined,"lesson");
+  box.append(el("span",card.icon,"ico"));
+  box.append(el("h3",card.subject+": "+card.title));
+  box.append(el("p",(meme?MEME_PREFIXES[i%MEME_PREFIXES.length]:"")+card.body));
+  const a=el("a","Revise "+card.subject+" properly");a.href="/modules.html";
+  const test=el("a","Test yourself now");test.href="/test-centre.html";test.style.marginLeft="14px";
+  box.append(a,test);
+  wrap.append(box);
+ });
+}
+$("memeToggle").addEventListener("change",renderLessonCards);
+
+/* ---------- Shared subjects ---------- */
+const SUBJECTS=["English","General Mathematics","Further Mathematics","Biology","Chemistry","Physics"];
+function subjectChecks(wrapId,selected){
+ const wrap=$(wrapId);wrap.replaceChildren();
+ const chosen=new Set(selected||[]);
+ SUBJECTS.forEach(sub=>{
+  const label=el("label");
+  const box=document.createElement("input");
+  box.type="checkbox";box.value=sub;box.checked=chosen.has(sub);
+  label.append(box,document.createTextNode(sub));
+  wrap.append(label);
+ });
+}
+function checkedSubjects(wrapId){
+ return Array.from(document.querySelectorAll("#"+wrapId+" input:checked")).map(i=>i.value);
+}
+function initialsOf(person){
+ const given=pick(person,["initials"]);
+ if(given)return String(given).slice(0,3).toUpperCase();
+ const name=String(pick(person,["display_name","name","username","student_name"])||"S");
+ return name.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase();
+}
+function personCard(person){
+ const card=el("div",undefined,"person");
+ const avatarId=pick(person,["avatar_id","avatarId"]);
+ const face=el("span",undefined,"avatar");
+ if(avatarId&&window.ThinkTankAvatars&&ThinkTankAvatars.byId(avatarId)){face.innerHTML=ThinkTankAvatars.svg(avatarId);face.style.overflow="hidden";face.title=ThinkTankAvatars.byId(avatarId).label}
+ else face.textContent=initialsOf(person);
+ card.append(face);
+ const grow=el("div",undefined,"grow");
+ grow.append(el("h3",String(pick(person,["display_name","name","username","student_name"])||"Student")));
+ const meta=[];
+ const cls=pick(person,["class_level","class","level_name"]);
+ if(cls)meta.push(String(cls));
+ const streak=pick(person,["streak","streak_days"]);
+ if(streak!==undefined)meta.push(flames(streak)+" day streak");
+ const xp=pick(person,["xp","total_xp"]);
+ if(xp!==undefined)meta.push(Number(xp).toLocaleString()+" XP");
+ if(meta.length)grow.append(el("div",meta.join(" · "),"muted"));
+ const subs=asArray(person,["subjects","shared_subjects","common_subjects"]);
+ if(subs.length){
+  const row=el("div");
+  subs.forEach(sub=>row.append(el("span",String(typeof sub==="object"?(pick(sub,["name","subject"])||"") :sub),"chip")));
+  grow.append(row);
+ }
+ card.append(grow);
+ return {card:card,grow:grow};
+}
+
+/* ---------- Plans & pricing (per-service + All-Access) ---------- */
+const COUNTRIES={
+ NG:{label:"Nigeria",currency:"NGN",symbol:"\u20A6",perService:2000},
+ GH:{label:"Ghana",currency:"GHS",symbol:"GH\u20B5",perService:20},
+ SL:{label:"Sierra Leone",currency:"SLE",symbol:"Le ",perService:4},
+ LR:{label:"Liberia",currency:"LRD",symbol:"L$",perService:240},
+ GM:{label:"The Gambia",currency:"GMD",symbol:"D",perService:100}
+};
+const SERVICES=[
+ {code:"study_partners",icon:"Partners",name:"Study Partners",desc:"1. Find a friend studying the same subjects. 2. Cheer each other on with safe preset messages. 3. Keep your streaks alive together — ₦2,000/week."},
+ {code:"exam_plan",icon:"Plan",name:"Exam Plan",desc:"1. Exam countdown so the date never surprises you. 2. Predicted score so you know where you stand. 3. A simple daily plan instead of night-before cramming — ₦2,000/week."},
+ {code:"jamb_test",icon:"JAMB",name:"JAMB TEST",desc:"Timed JAMB-style practice plus 30-minute deep study, so exam day feels familiar, not frightening — ₦5,000/week."},
+ {code:"waec_test",icon:"WAEC",name:"WAEC TEST",desc:"Timed WAEC-style practice plus 30-minute deep study. Make your parents proud with preparation, not panic — ₦5,000/week."},
+ {code:"neco_test",icon:"NECO",name:"NECO SSCE TEST",desc:"Its own separate NECO section, built for NECO style — ₦5,000/week."},
+ {code:"nabteb_test",icon:"NABTEB",name:"NABTEB TEST",desc:"Its own separate NABTEB section, built for NABTEB style — ₦5,000/week."},
+ {code:"gce_test",icon:"GCE",name:"GCE TEST",desc:"WAEC/NECO private GCE practice for your second-chance comeback — ₦5,000/week."},
+ {code:"postutme_test",icon:"Post-UTME",name:"Post-UTME TEST",desc:"University screening practice, so admission screening does not catch you unprepared — ₦5,000/week."},
+ {code:"ijmb_test",icon:"IJMB",name:"IJMB TEST",desc:"IJMB A-level practice, steady and serious — ₦5,000/week."},
+ {code:"jupeb_test",icon:"JUPEB",name:"JUPEB TEST",desc:"JUPEB foundation practice to build your base well — ₦5,000/week."},
+ {code:"bece_test",icon:"BECE",name:"BECE TEST",desc:"JSS BECE practice in clear, simple language — ₦5,000/week."},
+ {code:"igcse_test",icon:"IGCSE",name:"Cambridge IGCSE TEST",desc:"International IGCSE-style practice — ₦5,000/week."},
+ {code:"sat_test",icon:"SAT",name:"SAT TEST",desc:"International SAT-style practice — ₦5,000/week."},
+ {code:"ielts_test",icon:"IELTS",name:"IELTS TEST",desc:"International IELTS-style practice — ₦5,000/week."},
+ {code:"toefl_test",icon:"TOEFL",name:"TOEFL TEST",desc:"International TOEFL-style practice — ₦5,000/week."},
+ {code:"all_access",icon:"All-Access",name:"All-Access",desc:"1. Study Partners, so you never read alone. 2. Exam Plan, so every day has direction. Both together for ₦4,000/week. TEST DRILLER examination practice is separate at ₦5,000/week for each exam.",best:true}
+];
+let bundleStatus=null;
+function selectedCountry(){
+ const v=$("country").value;
+ return COUNTRIES[v]?v:"NG";
+}
+function priceText(multiplier){
+ const c=COUNTRIES[selectedCountry()];
+ return c.symbol+(c.perService*multiplier).toLocaleString();
+}
+function serviceEntry(code){
+ const services=bundleStatus&&bundleStatus.services;
+ if(services&&typeof services==="object"&&services[code]!==undefined){
+  const entry=services[code];
+  return typeof entry==="object"&&entry!==null?entry:{active:!!entry};
+ }
+ return null;
+}
+function serviceState(code){
+ /* {active, viaAllAccess, expiresAt, credits, known} from status.services{} (+ legacy bundle) */
+ const entry=serviceEntry(code);
+ const allEntry=code==="all_access"?entry:serviceEntry("all_access");
+ const legacyActive=!!(bundleStatus&&bundleStatus.active);
+ const allActive=(!code.endsWith("_test"))&&((!!(allEntry&&allEntry.active))||legacyActive);
+ const ownActive=!!(entry&&entry.active)||(code==="all_access"&&legacyActive);
+ const creditsRaw=(entry&&pick(entry,["free_week_credits","credits"]))??
+  (bundleStatus&&pick(bundleStatus,["free_week_credits","credits"]));
+ return {
+  active:ownActive||allActive,
+  viaAllAccess:!ownActive&&allActive,
+  expiresAt:(entry&&pick(entry,["expires_at","expiry","ends_at"]))||
+   (allEntry&&pick(allEntry,["expires_at","expiry","ends_at"]))||
+   (legacyActive&&bundleStatus?pick(bundleStatus,["expires_at","expiry","ends_at"]):undefined),
+  credits:creditsRaw===undefined||creditsRaw===null?0:Number(creditsRaw)||0,
+  known:!!bundleStatus
+ };
+}
+function renderPlans(){
+ const c=COUNTRIES[selectedCountry()];
+ $("countryNote").textContent="For "+c.label+": "+priceText(1)+"/week for each Fun Zone service ("+c.currency+" "+
+  c.perService.toLocaleString()+"), and All-Access (Study Partners plus Exam Plan) is "+priceText(2)+"/week ("+c.currency+" "+
+  (c.perService*2).toLocaleString()+"). TEST DRILLER examination practice is separate. Module after-tests are FREE, always.";
+ const wrap=$("planCards");wrap.replaceChildren();
+ SERVICES.forEach(svc=>{
+  const state=serviceState(svc.code);
+  const card=el("article",undefined,"plan"+(svc.best?" best":""));
+  card.append(el("h3",svc.name+(svc.best?" — best value":"")));
+  card.append(el("p",svc.desc));
+  const priceEl=el("p");
+  priceEl.append(el("span",priceText(svc.best?2:(svc.code.endsWith("_test")?2.5:1)),"price"),document.createTextNode(" / week — clear price, no hidden story"));
+  card.append(priceEl);
+  if(state.active){
+   card.append(el("p","Active and working for you"+(state.viaAllAccess?" through All-Access":"")+
+    (state.expiresAt?" until "+new Date(state.expiresAt).toLocaleString():"")+"."));
+  }else if(state.known){
+   card.append(el("p","Not active yet — unlock it below whenever you are ready."));
+  }
+  if(state.known)card.append(el("p","Your free-week credits: "+state.credits,"muted"));
+  const buy=el("button",(state.active?"Add another week — ":"Start now: ")+
+   (state.active?"":svc.name+" — ")+priceText(svc.best?2:(svc.code.endsWith("_test")?2.5:1))+"/week","btn");
+  buy.onclick=()=>checkoutService(svc,buy);
+  const redeem=el("button",state.known&&state.credits>0
+   ?"Use a free week ("+state.credits+" left)"
+   :"Use a free week"+(state.known?" (none yet — keep learning, e go come)":""),"btn secondary");
+  redeem.disabled=state.known&&state.credits<=0;
+  redeem.onclick=()=>redeemService(svc,redeem);
+  card.append(buy,redeem);
+  wrap.append(card);
+ });
+ const free=el("article",undefined,"plan");
+ free.append(el("h3","Module after-tests — free forever"));
+ free.append(el("p","1. Finish a course module lesson. 2. Test yourself immediately, while it is fresh. 3. See exactly where you are struggling — all free, even when data money is tight."));
+ const freePrice=el("p");freePrice.append(el("span","FREE","price"));
+ free.append(freePrice,el("p","Always free — no pass needed, no card, no story."));
+ const freeLink=el("a","Go to TEST DRILLER and try one now");freeLink.href="/test-centre.html";
+ free.append(freeLink);
+ wrap.append(free);
+ /* price/status notes on the feature cards below */
+ [["examPlanPrice","exam_plan","Exam Plan"],["partnerPrice","study_partners","Study Partners"]]
+ .forEach(([id,code,name])=>{
+  const state=serviceState(code);
+  $(id).textContent=state.active
+   ?"Good news: "+name+" is active"+(state.viaAllAccess?" through All-Access":"")+
+    (state.expiresAt?" until "+new Date(state.expiresAt).toLocaleString():"")+"."
+   :name+" is "+priceText(1)+"/week, or take All-Access (Study Partners plus Exam Plan together) for "+
+    priceText(2)+"/week — see Plans and pricing above. Module after-tests stay FREE either way.";
+ });
+}
+async function loadBundle(){
+ try{
+  bundleStatus=await api("/api/v1/advanced/bundle/status");
+  $("bundleBody").replaceChildren(el("p",
+   "Pick the one service you need, or All-Access for Study Partners plus Exam Plan together. Buying again while yours is active simply adds another week — nothing is wasted.","muted"));
+ }catch(e){
+  bundleStatus=null;
+  if(e.status===401||e.status===403)showSignin();
+  $("bundleBody").replaceChildren(el("p",
+   friendlyError(e,"We could not check your plan status yet — the prices below still apply."),"muted"));
+ }
+ renderPlans();
+}
+async function checkoutService(svc,button){
+ button.disabled=true;$("bundleMsg").textContent="Opening secure checkout for "+svc.name+" — almost there…";
+ try{
+  const d=await api("/api/v1/advanced/bundle/checkout",
+   {service_code:svc.code,country:selectedCountry()});
+  const url=pick(d,["authorization_url","url","checkout_url"]);
+  if(url&&/^https?:\/\//.test(String(url))){location.href=String(url);return}
+  $("bundleMsg").textContent="Checkout did not return a payment link — please try again, and do not pay anywhere else.";
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("bundleMsg").textContent=friendlyError(e,"We could not start checkout — check your network and try again.");
+ }finally{button.disabled=false}
+}
+async function redeemService(svc,button){
+ button.disabled=true;$("bundleMsg").textContent="Using your free week of "+svc.name+" for you…";
+ try{
+  await api("/api/v1/advanced/bundle/redeem",{service_code:svc.code});
+  $("bundleMsg").textContent="Your free week is active. "+svc.name+" is unlocked — enjoy am, champion.";
+  await loadBundle();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("bundleMsg").textContent=friendlyError(e,"We could not use that free week — you may have no free-week credit left yet.");
+  loadBundle();
+ }
+}
+try{
+ const savedCountry=localStorage.getItem("thinktank_country");
+ if(savedCountry&&COUNTRIES[savedCountry])$("country").value=savedCountry;
+}catch(e){}
+$("country").addEventListener("change",()=>{
+ try{localStorage.setItem("thinktank_country",selectedCountry())}catch(e){}
+ renderPlans();
+});
+
+/* ---------- My Exam Plan ---------- */
+function renderExamPlan(){
+ const body=$("examPlanBody");body.replaceChildren();
+ const plan=examPlanData||{};
+ const jamb=pick(plan,["jamb_date","jambDate"]),waec=pick(plan,["waec_date","waecDate"]);
+ const subjects=asArray(plan,["subjects"]);
+ if(!jamb&&!waec&&!subjects.length){
+  body.append(el("p","No plan yet, and that is how cramming starts. Add your dates and subjects above, tap Save, and let us carry this load together.","muted"));return;
+ }
+ if(jamb)body.append(countdownLine("JAMB",jamb));
+ if(waec)body.append(countdownLine("WAEC",waec));
+ const upcoming=[daysUntil(jamb),daysUntil(waec)].filter(d=>d!==undefined&&d>=0);
+ const nearest=upcoming.length?Math.min.apply(null,upcoming):undefined;
+ const perDay=nearest===undefined?20:nearest<=14?60:nearest<=45?40:nearest<=90?30:20;
+ const focus=subjects.length?subjects[new Date().getDate()%subjects.length]:null;
+ const list=el("ul",undefined,"planlist");
+ list.append(el("li","1. Daily practice: "+perDay+" questions a day"+(nearest!==undefined?" ("+nearest+" days to your nearest exam)":"")+" — mix JAMB/WAEC TEST practice with the free daily challenge. A little every day beats one panicked night."));
+ list.append(el("li","2. Your focus today: "+(focus?focus+" — revise one module lesson, then do its free module after-test while it is fresh.":"pick your subjects above and we will rotate a focus subject for you each day, so nothing is forgotten.")));
+ list.append(el("li","3. Reminders: check this plan and your countdown every morning; protect your streak with the daily challenge, and let a study partner cheer you on when motivation is low."));
+ if(subjects.length)list.append(el("li","4. Your subjects: "+subjects.join(", ")+". One day at a time, you will cover them all."));
+ body.append(list);
+}
+async function loadExamPlan(){
+ try{
+  examPlanData=await api("/api/v1/advanced/exam-plan");
+  const jamb=pick(examPlanData,["jamb_date","jambDate"]),waec=pick(examPlanData,["waec_date","waecDate"]);
+  if(jamb)$("jambDate").value=String(jamb).slice(0,10);
+  if(waec)$("waecDate").value=String(waec).slice(0,10);
+  subjectChecks("examSubjects",asArray(examPlanData,["subjects"]));
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  subjectChecks("examSubjects",[]);
+  $("examPlanMsg").textContent=friendlyError(e,"");
+ }
+ renderExamPlan();
+}
+$("examPlanSave").onclick=async()=>{
+ const subjects=checkedSubjects("examSubjects");
+ if(!$("jambDate").value&&!$("waecDate").value){$("examPlanMsg").textContent="Add at least one exam date first, so we know what we are counting down to.";return}
+ if(!subjects.length){$("examPlanMsg").textContent="Tick at least one subject first — tell us where you are struggling.";return}
+ $("examPlanSave").disabled=true;$("examPlanMsg").textContent="Saving your plan safely…";
+ try{
+  const saved=await api("/api/v1/advanced/exam-plan",{
+   jamb_date:$("jambDate").value||null,
+   waec_date:$("waecDate").value||null,
+   subjects:subjects
+  },"PUT");
+  examPlanData=(saved&&typeof saved==="object"&&(saved.jamb_date||saved.waec_date||saved.subjects))?saved
+   :{jamb_date:$("jambDate").value||null,waec_date:$("waecDate").value||null,subjects:subjects};
+  $("examPlanMsg").textContent="Your exam plan is saved. Countdown and daily plan updated — now we move, step by step.";
+  renderExamPlan();loadCountdown();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("examPlanMsg").textContent=friendlyError(e,"We could not save your plan — try again, your dates are still on this page.");
+ }finally{$("examPlanSave").disabled=false}
+};
+
+/* ---------- Study Partners ---------- */
+const ENCOURAGEMENTS=[
+ {id:"keep_going",label:"Keep going"},
+ {id:"great_work",label:"You can do it — no give up"},
+ {id:"well_done",label:"Great streak, champion"},
+ {id:"study_today",label:"Let us study today"}
+];
+function partnerIdOf(person){
+ return pick(person,["id","request_id","partner_id","student_id","user_id"]);
+}
+async function partnerAction(button,path,body,okMsg){
+ button.disabled=true;
+ try{
+  await api(path,body||{});
+  $("partnerMsg").textContent=okMsg;
+  await loadPartners();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("partnerMsg").textContent=friendlyError(e,"That did not work — please try again.");
+  button.disabled=false;
+ }
+}
+function renderPeople(wrapId,people,emptyText,actions){
+ const wrap=$(wrapId);wrap.replaceChildren();
+ if(!people.length){wrap.append(el("p",emptyText,"muted"));return}
+ people.forEach(person=>{
+  const built=personCard(person);
+  actions(person,built.card);
+  wrap.append(built.card);
+ });
+}
+async function loadPartners(){
+ try{
+  const d=await api("/api/v1/advanced/partners");
+  const mySubjects=asArray(d,["my_subjects","subjects"]);
+  if(mySubjects.length)subjectChecks("partnerSubjects",mySubjects);
+  renderPeople("partnerDiscover",asArray(d,["discover","suggestions","available"]),
+   "No new partners to discover yet. Save your subjects above so we can match you with your own people.",
+   (person,card)=>{
+    const btn=el("button","Send partner request — let us read together","btn");
+    btn.onclick=()=>partnerAction(btn,"/api/v1/advanced/partners/request",
+     {student_id:pick(person,["student_id","id","user_id"])},
+     "Request sent to "+String(pick(person,["display_name","name"])||"your new partner")+". Fingers crossed.");
+    card.append(btn);
+   });
+  renderPeople("partnerRequests",asArray(d,["requests","incoming_requests","pending_requests"]),
+   "No partner requests waiting for you yet. Keep your streak shining and they will come.",
+   (person,card)=>{
+    const id=partnerIdOf(person);
+    const accept=el("button","Accept — welcome","btn");
+    accept.onclick=()=>partnerAction(accept,"/api/v1/advanced/partners/"+encodeURIComponent(id)+"/accept",{},"Partner added. Cheer each other on below — that is how you will grow together.");
+    const decline=el("button","Decline politely","btn secondary");
+    decline.onclick=()=>partnerAction(decline,"/api/v1/advanced/partners/"+encodeURIComponent(id)+"/decline",{},"Request declined. Your right partner is still coming.");
+    card.append(accept,decline);
+   });
+  renderPeople("partnerList",asArray(d,["partners","my_partners"]),
+   "No partners yet — send a request above and stop reading alone. Two heads, one goal.",
+   (person,card)=>{
+    const id=partnerIdOf(person);
+    const row=el("div",undefined,"row");
+    ENCOURAGEMENTS.forEach(msg=>{
+     const btn=el("button",msg.label,"btn secondary");
+     btn.onclick=()=>partnerAction(btn,"/api/v1/advanced/partners/"+encodeURIComponent(id)+"/encourage",
+      {message_id:msg.id},"Encouragement sent. You just made your partner smile.");
+     row.append(btn);
+    });
+    card.append(row);
+   });
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  const text=friendlyError(e,"Study Partners are not available yet — try again soon.");
+  ["partnerDiscover","partnerRequests","partnerList"].forEach(id=>$(id).replaceChildren(el("p",text,"muted")));
+ }
+}
+$("partnerSubjectsSave").onclick=async()=>{
+ const subjects=checkedSubjects("partnerSubjects");
+ if(!subjects.length){$("partnerMsg").textContent="Tick at least one subject first, so we match you with the right partner.";return}
+ $("partnerSubjectsSave").disabled=true;$("partnerMsg").textContent="Saving your subjects…";
+ try{
+  await api("/api/v1/advanced/subjects",{subjects:subjects},"PUT");
+  $("partnerMsg").textContent="Subjects saved — here are students studying the same subjects as you. Say hello with a request.";
+  await loadPartners();
+ }catch(e){
+  if(e.status===401||e.status===403)showSignin();
+  $("partnerMsg").textContent=friendlyError(e,"We could not save your subjects — try again, champion.");
+ }finally{$("partnerSubjectsSave").disabled=false}
+};
+
+/* ---------- Boot: each section loads independently ---------- */
+renderLessonCards();
+subjectChecks("examSubjects",[]);
+subjectChecks("partnerSubjects",[]);
+let funAvatarState=null;
+function renderFunAvatar(){const box=$("funAvatarPreview");if(funAvatarState&&funAvatarState.has_photo){const img=document.createElement("img");img.alt="Your private profile photo";img.src=funAvatarState.photo_url+"?v="+Date.now();box.replaceChildren(img);$("funAvatarMsg").textContent="You are using your private profile photo. Pick an avatar below any time you want to switch — your face, your choice."}else if(funAvatarState&&window.ThinkTankAvatars&&ThinkTankAvatars.byId(funAvatarState.avatar_id)){box.innerHTML=ThinkTankAvatars.svg(funAvatarState.avatar_id);$("funAvatarMsg").textContent="Your avatar: "+ThinkTankAvatars.byId(funAvatarState.avatar_id).label+" — looking sharp, champion."}else{box.textContent="S";$("funAvatarMsg").textContent="No avatar yet — choose one below and let your friends recognise you on the leaderboard."}if(window.ThinkTankAvatars)ThinkTankAvatars.renderPicker($("funAvatarGrid"),(funAvatarState&&!funAvatarState.has_photo)?funAvatarState.avatar_id:null,chooseFunAvatar)}
+async function loadFunAvatar(){try{funAvatarState=await api("/api/v1/student/profile/avatar");renderFunAvatar()}catch(e){$("funAvatarMsg").textContent="Sign in first, then choose the avatar that feels like you.";if(window.ThinkTankAvatars)ThinkTankAvatars.renderPicker($("funAvatarGrid"),null,chooseFunAvatar)}}
+async function chooseFunAvatar(id){try{funAvatarState=await api("/api/v1/student/profile/avatar",{avatar_id:id},"PUT");try{localStorage.setItem("tt-fun-avatar-id",id);window.dispatchEvent(new Event("tt-avatar-chosen"))}catch(e){}renderFunAvatar()}catch(e){$("funAvatarMsg").textContent=friendlyError(e,"That avatar could not be saved — try again.")}}
+loadFunAvatar();
+loadMe().then(loadCountdown);
+loadBundle();
+loadExamPlan().then(loadCountdown);
+loadPartners();
+loadLeaderboard();
+loadDaily();
+loadReferral();
+</script></body></html>

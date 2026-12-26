@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Home Economics",
+  "subject_slug": "home-economics",
+  "questions": [
+    {
+      "id": "hec-bece-001",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Meaning and Branches of Home Economics",
+      "prompt": "Home Economics is best described as study of",
+      "options": [
+        "improving family living",
+        "only cooking",
+        "only sewing",
+        "only decoration"
+      ],
+      "answer_index": 0,
+      "explanation": "Whole household wellbeing."
+    },
+    {
+      "id": "hec-bece-002",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Personal Hygiene and Grooming",
+      "prompt": "Handwashing after toilet mainly prevents",
+      "options": [
+        "body odour only",
+        "disease spread",
+        "hunger",
+        "fatigue"
+      ],
+      "answer_index": 1,
+      "explanation": "Hygiene."
+    },
+    {
+      "id": "hec-bece-003",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Family Needs, Wants and Resources",
+      "prompt": "Which is a basic family need?",
+      "options": [
+        "Designer shoes",
+        "Party",
+        "Shelter",
+        "Latest phone"
+      ],
+      "answer_index": 2,
+      "explanation": "Essential."
+    },
+    {
+      "id": "hec-bece-004",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Food Nutrients and Their Functions",
+      "prompt": "Beans are important in diet mainly for",
+      "options": [
+        "carbohydrate",
+        "vitamin C",
+        "water",
+        "protein"
+      ],
+      "answer_index": 3,
+      "explanation": "Growth/repair."
+    },
+    {
+      "id": "hec-bece-005",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Balanced Diet and Meal Planning Basics",
+      "prompt": "A balanced diet contains nutrients in",
+      "options": [
+        "correct proportions",
+        "one food only",
+        "excess fat",
+        "no water"
+      ],
+      "answer_index": 0,
+      "explanation": "Balance matters."
+    },
+    {
+      "id": "hec-bece-006",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Kitchen Safety and Food Hygiene",
+      "prompt": "Using same chopping board for raw chicken and salad causes",
+      "options": [
+        "preservation",
+        "cross-contamination",
+        "fermentation",
+        "sterilisation"
+      ],
+      "answer_index": 1,
+      "explanation": "Germ transfer."
+    },
+    {
+      "id": "hec-bece-007",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Sewing Tools and Basic Stitches",
+      "prompt": "Tacking stitch is used to",
+      "options": [
+        "make strong seam",
+        "finish hem permanently",
+        "hold fabric temporarily",
+        "cut fabric"
+      ],
+      "answer_index": 2,
+      "explanation": "Temporary."
+    },
+    {
+      "id": "hec-bece-008",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Care of Clothing and Laundry",
+      "prompt": "Sorting laundry prevents",
+      "options": [
+        "washing",
+        "drying",
+        "ironing",
+        "colour transfer"
+      ],
+      "answer_index": 3,
+      "explanation": "Protects clothes."
+    },
+    {
+      "id": "hec-bece-009",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Cleaning and Care of the Home",
+      "prompt": "Removing stagnant water around home reduces",
+      "options": [
+        "mosquito breeding",
+        "rainfall",
+        "dust",
+        "noise"
+      ],
+      "answer_index": 0,
+      "explanation": "Malaria prevention."
+    },
+    {
+      "id": "hec-bece-010",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Consumer Choices and Simple Budgeting",
+      "prompt": "Impulse buying often leads to",
+      "options": [
+        "saving",
+        "waste of money",
+        "better quality",
+        "planning"
+      ],
+      "answer_index": 1,
+      "explanation": "Unplanned spending."
+    },
+    {
+      "id": "hec-bece-011",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Meal Planning for Different Family Members",
+      "prompt": "Pregnant women need extra folate to support",
+      "options": [
+        "bone colour",
+        "hair growth only",
+        "baby development/blood formation",
+        "vision only"
+      ],
+      "answer_index": 2,
+      "explanation": "Pregnancy needs."
+    },
+    {
+      "id": "hec-bece-012",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Food Preservation and Storage",
+      "prompt": "Drying preserves food by removing",
+      "options": [
+        "protein",
+        "minerals",
+        "colour",
+        "moisture"
+      ],
+      "answer_index": 3,
+      "explanation": "Microbes need moisture."
+    },
+    {
+      "id": "hec-bece-013",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Methods of Cooking",
+      "prompt": "Steaming vegetables helps retain",
+      "options": [
+        "nutrients",
+        "oil",
+        "salt",
+        "colour only"
+      ],
+      "answer_index": 0,
+      "explanation": "Gentle cooking."
+    },
+    {
+      "id": "hec-bece-014",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Baking and Flour Mixtures",
+      "prompt": "Yeast is the raising agent in",
+      "options": [
+        "cake only",
+        "bread",
+        "stew",
+        "salad"
+      ],
+      "answer_index": 1,
+      "explanation": "Fermentation gas."
+    },
+    {
+      "id": "hec-bece-015",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Textiles: Fibres and Fabrics",
+      "prompt": "Cotton is suitable for hot weather because it is",
+      "options": [
+        "waterproof",
+        "meltable",
+        "absorbent/breathable",
+        "non-absorbent"
+      ],
+      "answer_index": 2,
+      "explanation": "Comfort."
+    },
+    {
+      "id": "hec-bece-016",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "The Sewing Machine and Its Care",
+      "prompt": "Bobbin in sewing machine holds",
+      "options": [
+        "upper thread",
+        "needle",
+        "fabric",
+        "lower thread"
+      ],
+      "answer_index": 3,
+      "explanation": "Underside stitch."
+    },
+    {
+      "id": "hec-bece-017",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Pattern Drafting and Garment Construction Basics",
+      "prompt": "Seam allowance is added to provide fabric for",
+      "options": [
+        "joining seams",
+        "decoration only",
+        "shrinking",
+        "cutting waste only"
+      ],
+      "answer_index": 0,
+      "explanation": "Construction."
+    },
+    {
+      "id": "hec-bece-018",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Child Care and Development",
+      "prompt": "Immunisation protects children against",
+      "options": [
+        "hunger",
+        "preventable diseases",
+        "accidents",
+        "poor grades"
+      ],
+      "answer_index": 1,
+      "explanation": "Vaccines."
+    },
+    {
+      "id": "hec-bece-019",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Home Management: Time, Energy and Money",
+      "prompt": "Prioritising tasks means doing",
+      "options": [
+        "easiest only",
+        "wants first",
+        "most important first",
+        "nothing"
+      ],
+      "answer_index": 2,
+      "explanation": "Time management."
+    },
+    {
+      "id": "hec-bece-020",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "First Aid and Home Accidents",
+      "prompt": "First aid for a minor burn is to",
+      "options": [
+        "apply oil",
+        "burst blisters",
+        "cover with dirty cloth",
+        "cool with running water"
+      ],
+      "answer_index": 3,
+      "explanation": "Cooling limits damage."
+    },
+    {
+      "id": "hec-bece-021",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Nutrition Deficiency Diseases",
+      "prompt": "Night blindness may result from deficiency of",
+      "options": [
+        "vitamin A",
+        "vitamin C",
+        "iron",
+        "iodine"
+      ],
+      "answer_index": 0,
+      "explanation": "Vision."
+    },
+    {
+      "id": "hec-bece-022",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Special Diets and Food for Invalids",
+      "prompt": "Low-salt diet is recommended for managing",
+      "options": [
+        "anaemia",
+        "hypertension",
+        "rickets",
+        "goitre"
+      ],
+      "answer_index": 1,
+      "explanation": "Blood pressure."
+    },
+    {
+      "id": "hec-bece-023",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Food Labelling, Safety and Consumer Protection",
+      "prompt": "Swollen canned food should be",
+      "options": [
+        "eaten quickly",
+        "sold cheaply",
+        "discarded/not eaten",
+        "mixed with fresh"
+      ],
+      "answer_index": 2,
+      "explanation": "Spoilage risk."
+    },
+    {
+      "id": "hec-bece-024",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Garment Construction and Fashion Design",
+      "prompt": "Interfacing is used to support",
+      "options": [
+        "hems only",
+        "sleeves only",
+        "pockets only",
+        "collars and cuffs"
+      ],
+      "answer_index": 3,
+      "explanation": "Firmness."
+    },
+    {
+      "id": "hec-bece-025",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Interior Decoration and Housing",
+      "prompt": "Light colours in a small room make it appear",
+      "options": [
+        "larger",
+        "smaller",
+        "darker",
+        "hotter"
+      ],
+      "answer_index": 0,
+      "explanation": "Reflect light."
+    },
+    {
+      "id": "hec-bece-026",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Household Budgeting, Saving and Investment",
+      "prompt": "Emergency fund is savings for",
+      "options": [
+        "parties",
+        "unexpected needs",
+        "designer clothes",
+        "holidays only"
+      ],
+      "answer_index": 1,
+      "explanation": "Shock cushion."
+    },
+    {
+      "id": "hec-bece-027",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Entrepreneurship in Home Economics",
+      "prompt": "Pricing a cake below cost leads to",
+      "options": [
+        "profit",
+        "more customers always",
+        "loss",
+        "better quality"
+      ],
+      "answer_index": 2,
+      "explanation": "Unsustainable."
+    },
+    {
+      "id": "hec-bece-028",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Family Health, Care of Elderly and Special Needs",
+      "prompt": "Home safety for elderly includes",
+      "options": [
+        "loose rugs",
+        "dark stairs",
+        "blocked exits",
+        "clear walkways/good lighting"
+      ],
+      "answer_index": 3,
+      "explanation": "Fall prevention."
+    },
+    {
+      "id": "hec-bece-029",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Waste Management and Environmental Health",
+      "prompt": "Composting converts organic waste into",
+      "options": [
+        "manure",
+        "plastic",
+        "glass",
+        "metal"
+      ],
+      "answer_index": 0,
+      "explanation": "Soil enrichment."
+    },
+    {
+      "id": "hec-bece-030",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Catering, Event Planning and Careers",
+      "prompt": "Caterers estimate guest numbers to prevent",
+      "options": [
+        "hygiene",
+        "shortage and waste",
+        "quality",
+        "profit"
+      ],
+      "answer_index": 1,
+      "explanation": "Quantity planning."
+    }
+  ]
+}

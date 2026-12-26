@@ -1,0 +1,4297 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Basic Technology",
+ "subject_slug": "basic-technology",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Safety in the Workshop",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Workshop safety prevents injuries when using tools and machines in woodwork, metalwork and electrical practical lessons.",
+    "learning_objectives": [
+     "State general workshop safety rules",
+     "Use protective clothing and equipment",
+     "Respond correctly to accidents and fire"
+    ],
+    "sections": [
+     {
+      "heading": "General rules",
+      "body": "Enter workshop orderly, listen to teacher, never run or play with tools. Keep floors dry and passages clear, return tools after use, report damaged equipment. Only trained pupils operate machines under supervision. Safety is everyone's responsibility. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Protective equipment",
+      "body": "Wear overall or apron, closed shoes, eye goggles for grinding drilling, gloves for handling rough materials but not rotating machines, dust mask for sanding. Tie back hair, remove jewellery, tuck loose clothing. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Emergencies",
+      "body": "Stop machine, inform teacher, give first aid for cuts burns, do not move seriously injured person unnecessarily. For fire raise alarm, use correct extinguisher if trained, evacuate assembly point. Know exits first-aid box location. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "PPE",
+      "definition": "Personal protective equipment."
+     },
+     {
+      "term": "Hazard",
+      "definition": "Anything that can cause harm."
+     },
+     {
+      "term": "First aid",
+      "definition": "Immediate help before medical care."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Drill bit breaks during practical action?",
+     "steps": [
+      "Switch off machine",
+      "Inform teacher",
+      "Keep hands away"
+     ],
+     "answer": "Stop report and clear safely."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Drill bit breaks during practical action?",
+      "steps": [
+       "Switch off machine",
+       "Inform teacher",
+       "Keep hands away"
+      ],
+      "answer": "Stop report and clear safely."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Eye protection needed when ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Reading"
+      },
+      {
+       "id": "b",
+       "text": "Grinding"
+      },
+      {
+       "id": "c",
+       "text": "Writing"
+      },
+      {
+       "id": "d",
+       "text": "Listening"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Particles may fly."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Loose clothing near rotating machine is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Safe"
+      },
+      {
+       "id": "b",
+       "text": "Dangerous"
+      },
+      {
+       "id": "c",
+       "text": "Required"
+      },
+      {
+       "id": "d",
+       "text": "Fashionable"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It can be caught."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "First action in workshop fire is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hide"
+      },
+      {
+       "id": "b",
+       "text": "Raise alarm"
+      },
+      {
+       "id": "c",
+       "text": "Collect bag"
+      },
+      {
+       "id": "d",
+       "text": "Open windows only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Warn everyone evacuate."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Drawing Instruments and Lines",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Technical drawing communicates ideas precisely to builders and engineers using instruments, standard lines and neat lettering.",
+    "learning_objectives": [
+     "Identify drawing instruments and uses",
+     "Draw types of lines correctly",
+     "Set up drawing paper and title block"
+    ],
+    "sections": [
+     {
+      "heading": "Instruments",
+      "body": "Drawing board and T-square give horizontal lines; set squares 45 and 30-60 degrees draw angles verticals; compass draws circles arcs; dividers transfer measurements; protractor measures angles; pencils H for construction HB outlines; eraser shield cleans. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Line types",
+      "body": "Continuous thick visible outlines, thin construction and dimension lines, dashed hidden detail, chain thin centre lines, cutting plane lines. Line quality communicates meaning; draw dark even lines, avoid sketchy double strokes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Paper setup",
+      "body": "Fix paper square on board with tape, draw border margin, title block bottom right containing title name class scale date. Plan layout before drawing, keep instruments clean, sharpen pencil to conical point. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "T-square",
+      "definition": "Instrument for horizontal lines."
+     },
+     {
+      "term": "Centre line",
+      "definition": "Chain line showing axis symmetry."
+     },
+     {
+      "term": "Title block",
+      "definition": "Box with drawing information."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Draw horizontal line then vertical using instruments.",
+     "steps": [
+      "T-square horizontal",
+      "Set square against T-square",
+      "Slide for verticals"
+     ],
+     "answer": "T-square plus set square."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Draw horizontal line then vertical using instruments.",
+      "steps": [
+       "T-square horizontal",
+       "Set square against T-square",
+       "Slide for verticals"
+      ],
+      "answer": "T-square plus set square."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Compass used for ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Straight lines"
+      },
+      {
+       "id": "b",
+       "text": "Circles and arcs"
+      },
+      {
+       "id": "c",
+       "text": "Angles only"
+      },
+      {
+       "id": "d",
+       "text": "Lettering"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Compass draws circles."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Hidden detail shown by ___ line.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Thick continuous"
+      },
+      {
+       "id": "b",
+       "text": "Dashed"
+      },
+      {
+       "id": "c",
+       "text": "Centre chain"
+      },
+      {
+       "id": "d",
+       "text": "Freehand"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Dashed indicates hidden."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Set squares commonly angles are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "45 and 30-60"
+      },
+      {
+       "id": "b",
+       "text": "10 and 20"
+      },
+      {
+       "id": "c",
+       "text": "90 only"
+      },
+      {
+       "id": "d",
+       "text": "15 only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Standard set squares."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Geometric Construction",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Geometric construction uses compass and straightedge to bisect lines angles and construct polygons accurately without measuring every part.",
+    "learning_objectives": [
+     "Bisect lines and angles",
+     "Construct perpendiculars and parallels",
+     "Construct triangles and regular polygons"
+    ],
+    "sections": [
+     {
+      "heading": "Bisections",
+      "body": "To bisect line AB, arcs same radius from A B intersect above below, join intersections. Angle bisection arcs from vertex then intersecting arcs from points on arms. Accuracy depends sharp pencil unchanged compass radius. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Perpendiculars parallels",
+      "body": "Perpendicular at point or from point uses arcs and bisection method. Parallel lines constructed copying angle or using set squares sliding along ruler. Construction lines remain light, final lines darkened. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Polygons",
+      "body": "Construct triangle given sides using arcs intersecting. Regular hexagon inside circle radius equals side length stepping around circumference. Pentagon octagon methods use bisections. Check sides angles equal. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Bisect",
+      "definition": "Divide into two equal parts."
+     },
+     {
+      "term": "Perpendicular",
+      "definition": "At right angle 90 degrees."
+     },
+     {
+      "term": "Regular polygon",
+      "definition": "Equal sides and angles."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Bisect 10cm line construction result each part?",
+     "steps": [
+      "Arcs from ends",
+      "Join intersections",
+      "Midpoint 5cm"
+     ],
+     "answer": "Two 5cm parts."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Bisect 10cm line construction result each part?",
+      "steps": [
+       "Arcs from ends",
+       "Join intersections",
+       "Midpoint 5cm"
+      ],
+      "answer": "Two 5cm parts."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Bisector divides angle into ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Three"
+      },
+      {
+       "id": "b",
+       "text": "Two equal parts"
+      },
+      {
+       "id": "c",
+       "text": "Unequal"
+      },
+      {
+       "id": "d",
+       "text": "Four"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Equal halves."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Hexagon side equals circle ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Diameter"
+      },
+      {
+       "id": "b",
+       "text": "Radius"
+      },
+      {
+       "id": "c",
+       "text": "Circumference"
+      },
+      {
+       "id": "d",
+       "text": "Chord only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Radius steps six times."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Perpendicular lines meet at ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "45"
+      },
+      {
+       "id": "b",
+       "text": "90"
+      },
+      {
+       "id": "c",
+       "text": "180"
+      },
+      {
+       "id": "d",
+       "text": "60"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Right angle."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Woodwork Hand Tools",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Woodwork hand tools shape timber for stools, boxes and doors; correct selection and handling produce accurate safe work.",
+    "learning_objectives": [
+     "Identify marking measuring cutting tools",
+     "Use saw plane chisel correctly",
+     "Maintain and store woodwork tools"
+    ],
+    "sections": [
+     {
+      "heading": "Marking measuring",
+      "body": "Steel rule tape measure, try square checks right angles, marking gauge lines parallel edge, marking knife scores grain. Measure twice cut once. Mark face side edge reference surfaces. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cutting shaping",
+      "body": "Crosscut saw cuts across grain, rip saw along grain, tenon saw fine joints. Bench plane smooths surfaces; chisel pares joints struck mallet; rasp file shape curves; brace bit drills holes. Secure work vice bench hook. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Maintenance",
+      "body": "Keep cutting edges sharp, handles tight, clean resin rust, light oil metal parts, store racks not loose toolbox. Blunt tools require force causing accidents poor finish. Report split handles. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Try square",
+      "definition": "Tool checking marking right angles."
+     },
+     {
+      "term": "Marking gauge",
+      "definition": "Tool scribing line parallel edge."
+     },
+     {
+      "term": "Bench plane",
+      "definition": "Tool smoothing wood surfaces."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Cut board across grain tool choice?",
+     "steps": [
+      "Crosscut saw",
+      "Secure vice",
+      "Cut waste side line"
+     ],
+     "answer": "Crosscut saw."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cut board across grain tool choice?",
+      "steps": [
+       "Crosscut saw",
+       "Secure vice",
+       "Cut waste side line"
+      ],
+      "answer": "Crosscut saw."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Tool checking right angle is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Try square"
+      },
+      {
+       "id": "b",
+       "text": "Compass"
+      },
+      {
+       "id": "c",
+       "text": "Rasp"
+      },
+      {
+       "id": "d",
+       "text": "Brace"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Try square tests square."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Plane used to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Drill"
+      },
+      {
+       "id": "b",
+       "text": "Smooth wood"
+      },
+      {
+       "id": "c",
+       "text": "Measure"
+      },
+      {
+       "id": "d",
+       "text": "Saw"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Plane shaves surface."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Chisel struck with ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hammer steel"
+      },
+      {
+       "id": "b",
+       "text": "Mallet"
+      },
+      {
+       "id": "c",
+       "text": "Rule"
+      },
+      {
+       "id": "d",
+       "text": "Screwdriver"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Mallet protects handle."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Metalwork Hand Tools",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Metalwork tools cut, file, drill and join metals for gates, hinges and household items in Nigerian workshops.",
+    "learning_objectives": [
+     "Identify metal marking and cutting tools",
+     "Use files hacksaw drills correctly",
+     "Observe metalwork safety and maintenance"
+    ],
+    "sections": [
+     {
+      "heading": "Marking cutting",
+      "body": "Scriber marks lines, centre punch locates holes, odd-leg callipers, steel rule. Hacksaw cuts metal with correct blade teeth direction; tin snips sheet metal; cold chisel cuts with hammer. Clamp work securely. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Filing drilling",
+      "body": "Files flat round half-round smooth shape; file on forward stroke lift return, use handle always. Hand drill pillar drill make holes with twist bits cutting fluid. Deburr sharp edges. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Safety maintenance",
+      "body": "Wear goggles, remove burrs, never use file without handle, keep hacksaw blade tension correct. Clean oil tools, store separately prevent edge damage. Hot metal looks same cold; use tongs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Scriber",
+      "definition": "Tool marking lines metal."
+     },
+     {
+      "term": "Hacksaw",
+      "definition": "Saw cutting metal."
+     },
+     {
+      "term": "Centre punch",
+      "definition": "Marks hole centre indentation."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Cut 10mm steel rod tool?",
+     "steps": [
+      "Hacksaw fine blade",
+      "Clamp vice",
+      "Steady strokes"
+     ],
+     "answer": "Hacksaw."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cut 10mm steel rod tool?",
+      "steps": [
+       "Hacksaw fine blade",
+       "Clamp vice",
+       "Steady strokes"
+      ],
+      "answer": "Hacksaw."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "File without handle is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Safe"
+      },
+      {
+       "id": "b",
+       "text": "Dangerous"
+      },
+      {
+       "id": "c",
+       "text": "Faster"
+      },
+      {
+       "id": "d",
+       "text": "Required"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Tang can pierce hand."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Centre punch used before ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Filing"
+      },
+      {
+       "id": "b",
+       "text": "Drilling"
+      },
+      {
+       "id": "c",
+       "text": "Painting"
+      },
+      {
+       "id": "d",
+       "text": "Welding"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Locates drill."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Tinsnips cut ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Thick rod"
+      },
+      {
+       "id": "b",
+       "text": "Sheet metal"
+      },
+      {
+       "id": "c",
+       "text": "Wood"
+      },
+      {
+       "id": "d",
+       "text": "Concrete"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Sheet cutting tool."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Building Materials",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Builders choose materials like blocks, timber, cement, roofing sheets and tiles for strength, cost and climate suitability.",
+    "learning_objectives": [
+     "Identify common building materials properties",
+     "Explain uses cement sand aggregate concrete",
+     "Select materials for simple structures"
+    ],
+    "sections": [
+     {
+      "heading": "Common materials",
+      "body": "Sandcrete blocks walls, timber roofing furniture, clay bricks, cement binder, sand aggregate, steel reinforcement, aluminium roofing sheets, glass windows, tiles floors, paint protection decoration. Local materials reduce cost transport. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Concrete",
+      "body": "Concrete mixes cement sand stone water, hardens curing. Mortar cement sand binds blocks plaster. Ratios affect strength; excess water weakens. Cure concrete keeping moist days gain strength. Reinforced concrete steel resists tension. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Selection",
+      "body": "Consider strength durability weather resistance cost availability maintenance appearance. Termite-resistant treated timber, rust-proof roofing coastal areas, blocks properly cured. Poor materials cause cracks collapse danger. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Aggregate",
+      "definition": "Sand stone in concrete."
+     },
+     {
+      "term": "Mortar",
+      "definition": "Cement sand water mixture binding blocks."
+     },
+     {
+      "term": "Curing",
+      "definition": "Keeping concrete moist gain strength."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Mix concrete for slab ingredients?",
+     "steps": [
+      "Cement sand stone",
+      "Water correct ratio",
+      "Cure moist"
+     ],
+     "answer": "Cement sand aggregate water cured."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Mix concrete for slab ingredients?",
+      "steps": [
+       "Cement sand stone",
+       "Water correct ratio",
+       "Cure moist"
+      ],
+      "answer": "Cement sand aggregate water cured."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Binder in concrete is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sand"
+      },
+      {
+       "id": "b",
+       "text": "Cement"
+      },
+      {
+       "id": "c",
+       "text": "Stone"
+      },
+      {
+       "id": "d",
+       "text": "Water"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Cement binds."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Steel in reinforced concrete resists ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tension"
+      },
+      {
+       "id": "b",
+       "text": "Colour"
+      },
+      {
+       "id": "c",
+       "text": "Water"
+      },
+      {
+       "id": "d",
+       "text": "Sound"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Steel tensile strength."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Excess water in concrete ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Strengthens"
+      },
+      {
+       "id": "b",
+       "text": "Weakens"
+      },
+      {
+       "id": "c",
+       "text": "No effect"
+      },
+      {
+       "id": "d",
+       "text": "Speeds curing always"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Weakens mix."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Simple Electrical Circuits",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Simple circuits light bulbs and power devices; understanding components symbols connections builds foundation electrical technology.",
+    "learning_objectives": [
+     "Draw circuit symbols diagrams",
+     "Connect series parallel bulb circuits",
+     "Test conductors insulators and faults"
+    ],
+    "sections": [
+     {
+      "heading": "Components symbols",
+      "body": "Cell battery source, switch controls, bulb lamp load, resistor limits current, ammeter series voltmeter parallel, fuse protection, connecting wires. Circuit diagram uses symbols straight lines right-angle bends. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Series parallel",
+      "body": "Series bulbs share voltage dimmer one fails all out. Parallel bulbs full voltage independent. Torch series cells increase voltage. Experiment low voltage batteries only, never mains for class circuits. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Conductors faults",
+      "body": "Metals graphite conduct; plastic wood rubber insulate. Faults loose connection flat battery blown bulb broken wire. Test systematically continuity, replace parts safely. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Circuit",
+      "definition": "Complete path electric current."
+     },
+     {
+      "term": "Conductor",
+      "definition": "Material allowing current flow."
+     },
+     {
+      "term": "Insulator",
+      "definition": "Material resisting current flow."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Bulb not lighting fault checks?",
+     "steps": [
+      "Battery charge",
+      "Connections tight",
+      "Bulb filament"
+     ],
+     "answer": "Check source connections bulb."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Bulb not lighting fault checks?",
+      "steps": [
+       "Battery charge",
+       "Connections tight",
+       "Bulb filament"
+      ],
+      "answer": "Check source connections bulb."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ammeter connected in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Parallel"
+      },
+      {
+       "id": "b",
+       "text": "Series"
+      },
+      {
+       "id": "c",
+       "text": "Across bulb"
+      },
+      {
+       "id": "d",
+       "text": "Earth"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Measures current through."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Parallel bulbs each receive ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Half voltage"
+      },
+      {
+       "id": "b",
+       "text": "Full voltage"
+      },
+      {
+       "id": "c",
+       "text": "No voltage"
+      },
+      {
+       "id": "d",
+       "text": "Alternating only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Branches full supply."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Insulator example is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Copper"
+      },
+      {
+       "id": "b",
+       "text": "Plastic"
+      },
+      {
+       "id": "c",
+       "text": "Iron"
+      },
+      {
+       "id": "d",
+       "text": "Aluminium"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Plastic insulates."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "ICT Basics: Computer Parts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Computers support learning, communication and business; knowing hardware software and safe use is essential modern technology.",
+    "learning_objectives": [
+     "Identify input output storage processing devices",
+     "Distinguish hardware software",
+     "Use computers safely and care for equipment"
+    ],
+    "sections": [
+     {
+      "heading": "Hardware parts",
+      "body": "Monitor output display, keyboard mouse input, system unit CPU processing memory, printer output, speakers, scanner input, flash drive hard disk storage. Motherboard connects components; power supply unit converts mains. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Software",
+      "body": "System software operating system manages computer Windows Linux Android. Application software word processor browser spreadsheet games. Files folders organise data; save backup important work. Antivirus protects malware. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Care safety",
+      "body": "Keep liquids away, shut down properly, use surge protector, sit correct posture rest eyes, strong passwords privacy, avoid pirated software. Clean screen soft cloth, ventilate system unit. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hardware",
+      "definition": "Physical parts computer."
+     },
+     {
+      "term": "Software",
+      "definition": "Programs instructions computer."
+     },
+     {
+      "term": "CPU",
+      "definition": "Central processing unit brain computer."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Save school project safely steps?",
+     "steps": [
+      "Name file",
+      "Save folder",
+      "Backup flash cloud"
+     ],
+     "answer": "Save and backup copies."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Save school project safely steps?",
+      "steps": [
+       "Name file",
+       "Save folder",
+       "Backup flash cloud"
+      ],
+      "answer": "Save and backup copies."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Input device is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Monitor"
+      },
+      {
+       "id": "b",
+       "text": "Keyboard"
+      },
+      {
+       "id": "c",
+       "text": "Printer"
+      },
+      {
+       "id": "d",
+       "text": "Speaker"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Keyboard enters data."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "CPU stands for ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Central Processing Unit"
+      },
+      {
+       "id": "b",
+       "text": "Computer Personal Unit"
+      },
+      {
+       "id": "c",
+       "text": "Central Program Utility"
+      },
+      {
+       "id": "d",
+       "text": "Control Panel Unit"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Processor full name."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Operating system is ___ software.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Application"
+      },
+      {
+       "id": "b",
+       "text": "System"
+      },
+      {
+       "id": "c",
+       "text": "Game"
+      },
+      {
+       "id": "d",
+       "text": "Antivirus only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Manages computer."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Lettering and Dimensioning",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Clear lettering and dimensioning ensure drawings can be read and manufactured exactly as designer intended.",
+    "learning_objectives": [
+     "Letter neatly using guidelines",
+     "Dimension lengths diameters radii",
+     "Avoid common dimensioning errors"
+    ],
+    "sections": [
+     {
+      "heading": "Lettering",
+      "body": "Use single-stroke capital letters uniform height guidelines, spacing consistent. Titles larger than notes. Print legibly not cursive. Guidelines light erased after. Lettering quality affects drawing presentation marks. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Dimensioning",
+      "body": "Dimension line arrows between extension lines, figure above middle. Diameter symbol before number, radius R. Overall dimensions plus detail dimensions, chain dimensions avoid duplication. Units millimetres usually omitted note. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Errors",
+      "body": "Do not dimension hidden lines where possible, place dimensions outside view, avoid crossing lines, align figures readable bottom right. Every feature sized once clearly for manufacture. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Dimension",
+      "definition": "Measurement shown drawing."
+     },
+     {
+      "term": "Extension line",
+      "definition": "Line projecting feature dimension."
+     },
+     {
+      "term": "Diameter",
+      "definition": "Distance across circle centre."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Dimension circle 40mm diameter notation?",
+     "steps": [
+      "Symbol diameter",
+      "Number40",
+      "Place leader"
+     ],
+     "answer": "⌀40."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Dimension circle 40mm diameter notation?",
+      "steps": [
+       "Symbol diameter",
+       "Number40",
+       "Place leader"
+      ],
+      "answer": "⌀40."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Radius indicated by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "D"
+      },
+      {
+       "id": "b",
+       "text": "R"
+      },
+      {
+       "id": "c",
+       "text": "⌀"
+      },
+      {
+       "id": "d",
+       "text": "M"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "R means radius."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Dimension figures placed ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Random"
+      },
+      {
+       "id": "b",
+       "text": "Above dimension line"
+      },
+      {
+       "id": "c",
+       "text": "Inside object always"
+      },
+      {
+       "id": "d",
+       "text": "Margin"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Readable position."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Lettering should be ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cursive"
+      },
+      {
+       "id": "b",
+       "text": "Uniform capitals"
+      },
+      {
+       "id": "c",
+       "text": "Tiny"
+      },
+      {
+       "id": "d",
+       "text": "Decorative"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Clear standard."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Maintenance of Tools and Equipment",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Regular maintenance keeps tools accurate safe long-lasting, saving school and family money.",
+    "learning_objectives": [
+     "Explain preventive maintenance",
+     "Clean lubricate sharpen adjust tools",
+     "Store tools and keep inventory"
+    ],
+    "sections": [
+     {
+      "heading": "Preventive maintenance",
+      "body": "Inspect before after use, clean dirt, tighten loose screws, sharpen edges, lubricate moving parts, replace worn parts. Planned maintenance prevents breakdown accidents during practical work examinations. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cleaning lubrication",
+      "body": "Remove sawdust metal filings, wipe oil prevent rust, grease gears bearings lightly excess attracts dust. Sharpen chisels plane irons correct bevel honing stone. Adjust plane depth saw tension. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Storage inventory",
+      "body": "Store labelled racks shadow boards toolboxes dry secure. Inventory record quantity condition borrower return. Missing damaged tools reported. Proper storage protects edges users. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Maintenance",
+      "definition": "Keeping equipment good condition."
+     },
+     {
+      "term": "Lubrication",
+      "definition": "Applying oil grease reduce friction."
+     },
+     {
+      "term": "Inventory",
+      "definition": "List tools equipment condition."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Plane iron blunt maintenance steps?",
+     "steps": [
+      "Remove iron",
+      "Sharpen bevel hone",
+      "Reset depth"
+     ],
+     "answer": "Sharpen hone adjust."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plane iron blunt maintenance steps?",
+      "steps": [
+       "Remove iron",
+       "Sharpen bevel hone",
+       "Reset depth"
+      ],
+      "answer": "Sharpen hone adjust."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Oil on metal tools prevents ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rust"
+      },
+      {
+       "id": "b",
+       "text": "Sharpness"
+      },
+      {
+       "id": "c",
+       "text": "Weight"
+      },
+      {
+       "id": "d",
+       "text": "Colour"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Protective film."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Shadow board helps ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hide tools"
+      },
+      {
+       "id": "b",
+       "text": "See missing tools"
+      },
+      {
+       "id": "c",
+       "text": "Sharpen"
+      },
+      {
+       "id": "d",
+       "text": "Paint"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Outline shows absence."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Preventive maintenance done ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "After breakdown only"
+      },
+      {
+       "id": "b",
+       "text": "Regularly before failure"
+      },
+      {
+       "id": "c",
+       "text": "Never"
+      },
+      {
+       "id": "d",
+       "text": "Yearly only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Prevents faults."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Orthographic Projection",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Orthographic projection shows front top side views of objects, enabling builders manufacturers understand exact shape dimensions.",
+    "learning_objectives": [
+     "Explain first and third angle projection",
+     "Draw front top side views simple objects",
+     "Align views and project lines correctly"
+    ],
+    "sections": [
+     {
+      "heading": "Projection principles",
+      "body": "Orthographic views look perpendicular object faces. Front elevation, top plan, side end elevation. First angle common Nigeria Britain places top view below front; third angle top above. Symbol indicates system. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Drawing views",
+      "body": "Study object dimensions, choose front showing most detail, draw plan aligned vertically width, side aligned horizontally height. Projectors light lines transfer measurements. Hidden edges dashed centre lines marked. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Applications",
+      "body": "House plans elevations, machine parts, furniture designs use orthographic views. Read dimensions across views construct mental 3D shape. Practice blocks stepped L-shaped objects. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Elevation",
+      "definition": "Front or side view."
+     },
+     {
+      "term": "Plan",
+      "definition": "Top view object."
+     },
+     {
+      "term": "Projection",
+      "definition": "Representing 3D object 2D views."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "L-block front top views alignment rule?",
+     "steps": [
+      "Plan below front first angle",
+      "Widths align vertical",
+      "Projectors transfer"
+     ],
+     "answer": "Aligned widths."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "L-block front top views alignment rule?",
+      "steps": [
+       "Plan below front first angle",
+       "Widths align vertical",
+       "Projectors transfer"
+      ],
+      "answer": "Aligned widths."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Plan is ___ view.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Front"
+      },
+      {
+       "id": "b",
+       "text": "Top"
+      },
+      {
+       "id": "c",
+       "text": "Side"
+      },
+      {
+       "id": "d",
+       "text": "Section"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Looking down."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "First angle top view placed ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Above front"
+      },
+      {
+       "id": "b",
+       "text": "Below front"
+      },
+      {
+       "id": "c",
+       "text": "Left"
+      },
+      {
+       "id": "d",
+       "text": "Right"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "First angle arrangement."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Hidden edges drawn ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Thick"
+      },
+      {
+       "id": "b",
+       "text": "Dashed"
+      },
+      {
+       "id": "c",
+       "text": "Chain"
+      },
+      {
+       "id": "d",
+       "text": "Freehand"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Dashed hidden."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Isometric Drawing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Isometric drawing shows three sides object in one pictorial view, helping clients visualise products before manufacture.",
+    "learning_objectives": [
+     "Draw isometric axes 30 degrees",
+     "Construct isometric blocks objects",
+     "Add circles and details isometric"
+    ],
+    "sections": [
+     {
+      "heading": "Isometric axes",
+      "body": "Three axes 120 degrees apart, vertical height, other axes 30 degrees horizontal. Length width depth measured along axes, parallel edges remain parallel. Isometric grid paper aids beginners. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Construction",
+      "body": "Start bounding box overall dimensions, mark steps cut-outs, darken visible edges erase construction. Circles become ellipses isometric. Keep proportions, label dimensions where needed. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Uses limitations",
+      "body": "Catalogues furniture assembly instructions pictorial views communicate quickly non-technical readers. Distances diagonal distorted, manufacturing requires orthographic dimensioned views. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Isometric",
+      "definition": "Pictorial drawing three axes 30 degrees."
+     },
+     {
+      "term": "Bounding box",
+      "definition": "Overall box enclosing object."
+     },
+     {
+      "term": "Ellipse",
+      "definition": "Oval shape circle isometric."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Draw 60x40x30 block isometric start?",
+     "steps": [
+      "Axes30 degrees",
+      "Bounding box",
+      "Darken edges"
+     ],
+     "answer": "Box then details."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Draw 60x40x30 block isometric start?",
+      "steps": [
+       "Axes30 degrees",
+       "Bounding box",
+       "Darken edges"
+      ],
+      "answer": "Box then details."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Isometric axes to horizontal are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "30 degrees"
+      },
+      {
+       "id": "b",
+       "text": "45"
+      },
+      {
+       "id": "c",
+       "text": "60"
+      },
+      {
+       "id": "d",
+       "text": "90"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "30 degree axes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Circle isometric appears ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Circle"
+      },
+      {
+       "id": "b",
+       "text": "Ellipse"
+      },
+      {
+       "id": "c",
+       "text": "Square"
+      },
+      {
+       "id": "d",
+       "text": "Triangle"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Distorted ellipse."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Vertical edges remain ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Slanted"
+      },
+      {
+       "id": "b",
+       "text": "Vertical"
+      },
+      {
+       "id": "c",
+       "text": "Horizontal"
+      },
+      {
+       "id": "d",
+       "text": "Curved"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Height vertical."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Wood Joints",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Wood joints connect timber strongly for furniture frames boxes; choosing right joint depends strength appearance purpose.",
+    "learning_objectives": [
+     "Identify butt lap housing dovetail mortise tenon joints",
+     "Mark cut simple joints accurately",
+     "Glue clamp assemble joints"
+    ],
+    "sections": [
+     {
+      "heading": "Joint types",
+      "body": "Butt joint simple weak end grain. Lap joint overlapping stronger. Housing joint shelf into side. Dovetail drawer corners resist pulling. Mortise tenon frames chairs doors strong. Mitre picture frames neat corners. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Marking cutting",
+      "body": "Mark face sides, gauge lines, saw waste side, chisel pare test fit dry. Sharp tools accurate marking prevent gaps. Cut slightly large then trim. Safety clamp work. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Assembly",
+      "body": "Apply glue thin even, clamp square check diagonals, remove excess, allow cure. Screws nails dowels reinforce. Sand flush finish. Weak joints fail under load moisture movement. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mortise",
+      "definition": "Rectangular hole receiving tenon."
+     },
+     {
+      "term": "Tenon",
+      "definition": "Projecting tongue fitting mortise."
+     },
+     {
+      "term": "Dovetail",
+      "definition": "Interlocking fan-shaped joint."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Strong joint chair leg rail choice?",
+     "steps": [
+      "Mortise tenon",
+      "Large glue area",
+      "Mechanical strength"
+     ],
+     "answer": "Mortise and tenon."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Strong joint chair leg rail choice?",
+      "steps": [
+       "Mortise tenon",
+       "Large glue area",
+       "Mechanical strength"
+      ],
+      "answer": "Mortise and tenon."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Drawer front joint best is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Butt"
+      },
+      {
+       "id": "b",
+       "text": "Dovetail"
+      },
+      {
+       "id": "c",
+       "text": "Mitre only"
+      },
+      {
+       "id": "d",
+       "text": "Lap"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Resists pulling."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Butt joint weakness due ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "End grain glue"
+      },
+      {
+       "id": "b",
+       "text": "Too strong"
+      },
+      {
+       "id": "c",
+       "text": "Metal"
+      },
+      {
+       "id": "d",
+       "text": "Paint"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "End grain weak."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Check frame square measure ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sides only"
+      },
+      {
+       "id": "b",
+       "text": "Diagonals equal"
+      },
+      {
+       "id": "c",
+       "text": "Weight"
+      },
+      {
+       "id": "d",
+       "text": "Colour"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Equal diagonals square."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Metal Joining and Soldering",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Metal joining by soldering brazing riveting welding fabricates gates tanks electronics and repairs household items.",
+    "learning_objectives": [
+     "Distinguish soldering brazing welding riveting",
+     "Solder simple joints safely",
+     "Identify welding safety equipment"
+    ],
+    "sections": [
+     {
+      "heading": "Joining methods",
+      "body": "Soldering low melting alloy electronics plumbing. Brazing higher temperature stronger brass filler. Welding melts parent metals fusion strongest. Riveting mechanical permanent sheets. Bolting temporary dismantling. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Soldering process",
+      "body": "Clean surfaces flux prevent oxidation, heat joint soldering iron, apply solder flows capillary, cool undisturbed shiny joint. Avoid overheating components, ventilate fumes, burn safety. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Welding safety",
+      "body": "Arc welding intense light sparks fumes: helmet gloves apron boots screen others. Gas cylinders secure upright leak test. Hot metal marked cooled water where appropriate. Trained supervision essential. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Soldering",
+      "definition": "Joining low-melting alloy."
+     },
+     {
+      "term": "Flux",
+      "definition": "Cleans prevents oxidation soldering."
+     },
+     {
+      "term": "Welding",
+      "definition": "Fusion joining metals heat."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Solder two copper wires steps?",
+     "steps": [
+      "Clean flux",
+      "Heat joint",
+      "Apply solder cool"
+     ],
+     "answer": "Clean heat solder inspect."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solder two copper wires steps?",
+      "steps": [
+       "Clean flux",
+       "Heat joint",
+       "Apply solder cool"
+      ],
+      "answer": "Clean heat solder inspect."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Flux purpose is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cool joint"
+      },
+      {
+       "id": "b",
+       "text": "Prevent oxidation"
+      },
+      {
+       "id": "c",
+       "text": "Colour"
+      },
+      {
+       "id": "d",
+       "text": "Insulate"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Cleans surfaces."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Strongest fusion joint is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Soldering"
+      },
+      {
+       "id": "b",
+       "text": "Welding"
+      },
+      {
+       "id": "c",
+       "text": "Gluing"
+      },
+      {
+       "id": "d",
+       "text": "Taping"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Parent metals melt."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Arc welding eye protection is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sunglasses"
+      },
+      {
+       "id": "b",
+       "text": "Welding helmet"
+      },
+      {
+       "id": "c",
+       "text": "Cap"
+      },
+      {
+       "id": "d",
+       "text": "None"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Protects intense light."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Bricklaying and Blockwork",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Blockwork forms walls Nigerian buildings; bonding mortar alignment determine strength appearance durability.",
+    "learning_objectives": [
+     "Identify bonds and wall terms",
+     "Mix mortar lay blocks level plumb",
+     "Explain curing and wall defects"
+    ],
+    "sections": [
+     {
+      "heading": "Bonds terms",
+      "body": "Stretcher bond half blocks offset, English Flemish bonds brick patterns. Course horizontal row, bed joint mortar horizontal, perpend vertical joint, quoin corner, jamb opening side. Bonding spreads load avoids continuous vertical joints. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Laying blocks",
+      "body": "Set out lines profiles, mix mortar workable, lay corner leads first, string line level, spirit level plumb, trowel joints fill. Check diagonals openings lintels. Hollow blocks cores vertical. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Curing defects",
+      "body": "Cure blocks walls moist strengthen, protect fresh work rain sun. Defects cracks from settlement poor foundation, damp rising, efflorescence salts, honeycombing mortar. Quality materials supervision prevent. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Course",
+      "definition": "Horizontal row blocks."
+     },
+     {
+      "term": "Mortar",
+      "definition": "Binding mixture cement sand."
+     },
+     {
+      "term": "Plumb",
+      "definition": "Exactly vertical."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why stagger vertical joints?",
+     "steps": [
+      "Spread load",
+      "Avoid weak line",
+      "Bond strength"
+     ],
+     "answer": "Staggered joints stronger wall."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why stagger vertical joints?",
+      "steps": [
+       "Spread load",
+       "Avoid weak line",
+       "Bond strength"
+      ],
+      "answer": "Staggered joints stronger wall."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Spirit level checks ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Level plumb"
+      },
+      {
+       "id": "b",
+       "text": "Weight"
+      },
+      {
+       "id": "c",
+       "text": "Colour"
+      },
+      {
+       "id": "d",
+       "text": "Mix ratio"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Horizontal vertical."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Perpend is ___ joint.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Horizontal"
+      },
+      {
+       "id": "b",
+       "text": "Vertical"
+      },
+      {
+       "id": "c",
+       "text": "Corner"
+      },
+      {
+       "id": "d",
+       "text": "Foundation"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Vertical joint."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mortar binds ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Roof sheets"
+      },
+      {
+       "id": "b",
+       "text": "Blocks"
+      },
+      {
+       "id": "c",
+       "text": "Glass"
+      },
+      {
+       "id": "d",
+       "text": "Timber only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Blocks masonry."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Plumbing Tools and Fittings",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Plumbing supplies clean water removes waste safely; tools fittings materials prevent leaks contamination.",
+    "learning_objectives": [
+     "Identify plumbing pipes fittings tools",
+     "Explain water supply drainage systems",
+     "Fix simple leaks blockages safely"
+    ],
+    "sections": [
+     {
+      "heading": "Pipes fittings",
+      "body": "PVC uPVC plastic supply drainage, galvanised iron, copper. Fittings elbow tee union coupling valve tap trap. Pipe wrench hacksaw thread cutter plunger spirit level tools. Sizes diameter pressure rating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Systems",
+      "body": "Water supply storage tank gravity pump distribution taps. Drainage waste pipes traps water seal prevents sewer gas, vent allows flow, inspection chambers access. Separate clean waste prevent contamination. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Repairs",
+      "body": "Turn off stopcock drain, replace washer leaking tap, tighten union PTFE tape threads, clear blockage plunger rod not chemicals carelessly. Test leaks, conserve water report major bursts. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Trap",
+      "definition": "Bend retaining water seal."
+     },
+     {
+      "term": "Valve",
+      "definition": "Device controlling flow."
+     },
+     {
+      "term": "Stopcock",
+      "definition": "Main shut-off valve."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Tap dripping repair likely part?",
+     "steps": [
+      "Turn water off",
+      "Replace washer",
+      "Test"
+     ],
+     "answer": "Washer replacement."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Tap dripping repair likely part?",
+      "steps": [
+       "Turn water off",
+       "Replace washer",
+       "Test"
+      ],
+      "answer": "Washer replacement."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Trap prevents ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Water flow"
+      },
+      {
+       "id": "b",
+       "text": "Sewer gas entry"
+      },
+      {
+       "id": "c",
+       "text": "Pressure"
+      },
+      {
+       "id": "d",
+       "text": "Noise only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Water seal blocks gas."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "PTFE tape used on ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Threads seal"
+      },
+      {
+       "id": "b",
+       "text": "Paint"
+      },
+      {
+       "id": "c",
+       "text": "Wood"
+      },
+      {
+       "id": "d",
+       "text": "Glass"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Seals threaded joints."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Elbow fitting changes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Diameter"
+      },
+      {
+       "id": "b",
+       "text": "Direction"
+      },
+      {
+       "id": "c",
+       "text": "Material"
+      },
+      {
+       "id": "d",
+       "text": "Pressure only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Bend direction."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Electrical Wiring and Accessories",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "House wiring distributes electricity safely through cables switches sockets protective devices installed qualified electricians.",
+    "learning_objectives": [
+     "Identify cables switches sockets accessories",
+     "Explain ring radial circuits earthing",
+     "State wiring safety regulations basics"
+    ],
+    "sections": [
+     {
+      "heading": "Accessories",
+      "body": "Switch controls light, socket outlet appliances, plug fuse, ceiling rose pendant, distribution board breakers, conduit trunking protect cables. Cable sizes current rating colour codes live brown neutral blue earth green-yellow modern. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Circuits earthing",
+      "body": "Ring circuit sockets loop reduces voltage drop, radial spur single path. Earthing connects metal casing earth fault current trips breaker prevents shock. Bonding pipes equal potential. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Safety",
+      "body": "Only qualified electricians install test certify. Isolate supply lock off test dead before work. No overloaded adaptors damaged flex bathroom sockets rules. Regular inspection prevents fire. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Live wire",
+      "definition": "Conductor carrying supply voltage."
+     },
+     {
+      "term": "Earth wire",
+      "definition": "Safety conductor fault current."
+     },
+     {
+      "term": "Distribution board",
+      "definition": "Unit containing protective breakers."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Metal kettle casing fault protection?",
+     "steps": [
+      "Earth wire",
+      "Fault current trips breaker",
+      "Prevents shock"
+     ],
+     "answer": "Earthing plus breaker."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Metal kettle casing fault protection?",
+      "steps": [
+       "Earth wire",
+       "Fault current trips breaker",
+       "Prevents shock"
+      ],
+      "answer": "Earthing plus breaker."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Earth wire colour modern is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Brown"
+      },
+      {
+       "id": "b",
+       "text": "Blue"
+      },
+      {
+       "id": "c",
+       "text": "Green-yellow"
+      },
+      {
+       "id": "d",
+       "text": "Red"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Earth identification."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Socket circuit commonly ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ring"
+      },
+      {
+       "id": "b",
+       "text": "Series bulbs"
+      },
+      {
+       "id": "c",
+       "text": "Open"
+      },
+      {
+       "id": "d",
+       "text": "Earth only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Ring main sockets."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Before wiring work first ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Wet hands"
+      },
+      {
+       "id": "b",
+       "text": "Isolate supply"
+      },
+      {
+       "id": "c",
+       "text": "Remove fuse only guess"
+      },
+      {
+       "id": "d",
+       "text": "Stand water"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Isolate test dead."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Electronics Components",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Electronic components control signals in radios phones televisions computers through resistors capacitors diodes transistors.",
+    "learning_objectives": [
+     "Identify resistor capacitor diode transistor LED",
+     "Read simple circuit diagrams",
+     "Solder components circuit board safely"
+    ],
+    "sections": [
+     {
+      "heading": "Components",
+      "body": "Resistor limits current ohms colour code. Capacitor stores charge farads smoothing timing. Diode allows current one direction rectification. LED emits light polarity. Transistor amplifies switches. Integrated circuit many components chip. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Circuits",
+      "body": "Schematic symbols connections power supply input output. Series resistors add, parallel reduce. Ohm's law V=IR calculates. Breadboard prototypes without soldering test design. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Soldering safety",
+      "body": "Correct polarity electrolytic capacitor LED diode, heat briefly avoid component damage, ventilate, eye protection cut leads. Static discharge precautions chips. Test multimeter continuity voltage. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Resistor",
+      "definition": "Component opposing current."
+     },
+     {
+      "term": "Diode",
+      "definition": "Allows current one direction."
+     },
+     {
+      "term": "Transistor",
+      "definition": "Amplifies or switches signals."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "LED not lighting polarity check?",
+     "steps": [
+      "Anode positive",
+      "Series resistor",
+      "Supply voltage"
+     ],
+     "answer": "Check polarity resistor supply."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "LED not lighting polarity check?",
+      "steps": [
+       "Anode positive",
+       "Series resistor",
+       "Supply voltage"
+      ],
+      "answer": "Check polarity resistor supply."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Resistor unit is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Farad"
+      },
+      {
+       "id": "b",
+       "text": "Ohm"
+      },
+      {
+       "id": "c",
+       "text": "Volt"
+      },
+      {
+       "id": "d",
+       "text": "Ampere"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ohms resistance."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Capacitor stores ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Charge"
+      },
+      {
+       "id": "b",
+       "text": "Light"
+      },
+      {
+       "id": "c",
+       "text": "Sound"
+      },
+      {
+       "id": "d",
+       "text": "Heat only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Electric charge."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Diode allows current ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Both ways"
+      },
+      {
+       "id": "b",
+       "text": "One direction"
+      },
+      {
+       "id": "c",
+       "text": "No direction"
+      },
+      {
+       "id": "d",
+       "text": "Alternating only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Rectifies."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Automobile Basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Automobiles combine engine transmission brakes steering electrical systems; basic knowledge helps maintenance road safety.",
+    "learning_objectives": [
+     "Identify major vehicle systems parts",
+     "Explain four-stroke engine cycle",
+     "Describe routine vehicle maintenance checks"
+    ],
+    "sections": [
+     {
+      "heading": "Vehicle systems",
+      "body": "Engine power, transmission clutch gearbox drives wheels, braking slows stops, steering direction, suspension comfort grip, electrical battery starter lights ignition, cooling radiator prevents overheating, lubrication oil reduces wear. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Four-stroke cycle",
+      "body": "Intake fuel-air, compression piston squeezes, power spark ignites expansion drives piston, exhaust expels gases. Diesel compresses air hotter fuel ignites. Timing valves crankshaft camshaft coordinate. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Maintenance",
+      "body": "Check engine oil coolant brake fluid tyre pressure tread lights battery water fuel leaks. Service intervals filters plugs belts. Never work under jack alone use stands, hot engine caution. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Transmission",
+      "definition": "System transferring engine power wheels."
+     },
+     {
+      "term": "Clutch",
+      "definition": "Connects disconnects engine gearbox."
+     },
+     {
+      "term": "Radiator",
+      "definition": "Cools engine coolant."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Engine overheating possible causes?",
+     "steps": [
+      "Low coolant",
+      "Radiator leak",
+      "Fan belt fault"
+     ],
+     "answer": "Check coolant fan leaks."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Engine overheating possible causes?",
+      "steps": [
+       "Low coolant",
+       "Radiator leak",
+       "Fan belt fault"
+      ],
+      "answer": "Check coolant fan leaks."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Power stroke occurs after ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Intake"
+      },
+      {
+       "id": "b",
+       "text": "Compression"
+      },
+      {
+       "id": "c",
+       "text": "Exhaust"
+      },
+      {
+       "id": "d",
+       "text": "Cooling"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ignition after compression."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Brake fluid low affects ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Steering"
+      },
+      {
+       "id": "b",
+       "text": "Braking"
+      },
+      {
+       "id": "c",
+       "text": "Lights"
+      },
+      {
+       "id": "d",
+       "text": "Fuel"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Hydraulic brakes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Tyre pressure checked with ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Thermometer"
+      },
+      {
+       "id": "b",
+       "text": "Pressure gauge"
+      },
+      {
+       "id": "c",
+       "text": "Multimeter"
+      },
+      {
+       "id": "d",
+       "text": "Hydrometer"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Gauge measures pressure."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Entrepreneurship and Craft Production",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Craft production can become small business when quality costing marketing customer service planned properly.",
+    "learning_objectives": [
+     "Identify business opportunities craft skills",
+     "Calculate production cost selling price",
+     "Market products and keep records"
+    ],
+    "sections": [
+     {
+      "heading": "Opportunities",
+      "body": "Survey community needs school bags repairs furniture snacks tailoring soap. Match skills capital tools location competition. Business plan goals products customers costs risks. Register cooperate savings groups. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Costing pricing",
+      "body": "Total cost materials labour transport overhead depreciation. Add profit margin selling price. Example materials 800 labour300 overhead100 cost1200 profit25 percent price1500. Underpricing causes loss despite sales. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Marketing records",
+      "body": "Quality packaging display social media word mouth customer feedback. Record sales expenses stock cash book receipts. Separate business personal money, save reinvest, honest weights service build reputation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Entrepreneur",
+      "definition": "Person organising business risk profit."
+     },
+     {
+      "term": "Overhead",
+      "definition": "Indirect production costs."
+     },
+     {
+      "term": "Profit",
+      "definition": "Selling price minus total cost."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Cost 2000 profit20 percent price?",
+     "steps": [
+      "Profit400",
+      "Add cost",
+      "2400"
+     ],
+     "answer": "N2,400."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cost 2000 profit20 percent price?",
+      "steps": [
+       "Profit400",
+       "Add cost",
+       "2400"
+      ],
+      "answer": "N2,400."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Profit equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cost minus price"
+      },
+      {
+       "id": "b",
+       "text": "Price minus cost"
+      },
+      {
+       "id": "c",
+       "text": "Sales only"
+      },
+      {
+       "id": "d",
+       "text": "Materials only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Revenue less cost."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Market survey identifies ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Customer needs"
+      },
+      {
+       "id": "b",
+       "text": "Tool colour"
+      },
+      {
+       "id": "c",
+       "text": "Weather only"
+      },
+      {
+       "id": "d",
+       "text": "Tax"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Demand research."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Business records help ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hide loss"
+      },
+      {
+       "id": "b",
+       "text": "Track profit stock"
+      },
+      {
+       "id": "c",
+       "text": "Avoid customers"
+      },
+      {
+       "id": "d",
+       "text": "Increase waste"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Monitor performance."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Scale Drawing and Building Plans",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Scale drawings represent buildings land accurately smaller; reading plans is essential construction examinations.",
+    "learning_objectives": [
+     "Use scales convert drawing real dimensions",
+     "Read floor plans symbols abbreviations",
+     "Draw simple room plan scale"
+    ],
+    "sections": [
+     {
+      "heading": "Scales",
+      "body": "Scale ratio drawing real: 1:100 1cm=1m. Architect scale rule reads directly. Enlargement scale 2:1 details small parts. State scale title block, dimension figures real sizes regardless drawing length. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Floor plan symbols",
+      "body": "Walls thick lines, doors arc swing, windows gaps parallel lines, stairs arrows, WC bath sink kitchen fixtures symbols, north point orientation, room names dimensions. Section elevation show heights roofs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Drawing plan",
+      "body": "Measure room, choose scale fit paper, draw walls thickness, openings furniture layout, dimension overall internal, title scale north. Check door swings circulation ventilation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Floor plan",
+      "definition": "Top view building layout."
+     },
+     {
+      "term": "Scale ratio",
+      "definition": "Drawing size compared real."
+     },
+     {
+      "term": "North point",
+      "definition": "Arrow showing north direction."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Plan scale1:50 wall drawn8cm real length?",
+     "steps": [
+      "8x50=400cm",
+      "Convert4m",
+      "Real dimension"
+     ],
+     "answer": "4 metres."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan scale1:50 wall drawn8cm real length?",
+      "steps": [
+       "8x50=400cm",
+       "Convert4m",
+       "Real dimension"
+      ],
+      "answer": "4 metres."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Scale1:100 3cm represents ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "3m"
+      },
+      {
+       "id": "b",
+       "text": "30cm"
+      },
+      {
+       "id": "c",
+       "text": "300m"
+      },
+      {
+       "id": "d",
+       "text": "0.3m"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "300cm=3m."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Door symbol includes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Arc swing"
+      },
+      {
+       "id": "b",
+       "text": "Circle only"
+      },
+      {
+       "id": "c",
+       "text": "Cross"
+      },
+      {
+       "id": "d",
+       "text": "Arrow north"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Arc shows opening."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "North point shows ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Scale"
+      },
+      {
+       "id": "b",
+       "text": "Orientation"
+      },
+      {
+       "id": "c",
+       "text": "Height"
+      },
+      {
+       "id": "d",
+       "text": "Material"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Direction north."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Sectional Views",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Sectional views reveal internal details hidden inside objects buildings by imagining cutting plane removing part.",
+    "learning_objectives": [
+     "Explain cutting plane section lining",
+     "Draw full half sections simple objects",
+     "Read building sections"
+    ],
+    "sections": [
+     {
+      "heading": "Cutting plane",
+      "body": "Cutting plane line arrows viewing direction letters identify section A-A. Imagined cut removes front part revealing interior. Sectioned material hatched 45 degrees spacing material symbols. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Full half sections",
+      "body": "Full section cuts entirely object. Half section quarter removed symmetrical object shows internal external together. Ribs webs shafts bolts not sectioned longitudinally convention. Hidden lines often omitted clarity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Building sections",
+      "body": "Vertical cut shows foundation floor wall roof heights stairs lintels. Levels datum ground floor ceiling. Read with plan elevations understand construction. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Section",
+      "definition": "View after imagined cut."
+     },
+     {
+      "term": "Hatching",
+      "definition": "Diagonal lines cut material."
+     },
+     {
+      "term": "Cutting plane",
+      "definition": "Imaginary plane slicing object."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why section a hollow pipe drawing?",
+     "steps": [
+      "Reveal wall thickness",
+      "Internal diameter",
+      "Hidden detail clear"
+     ],
+     "answer": "Shows inside dimensions."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why section a hollow pipe drawing?",
+      "steps": [
+       "Reveal wall thickness",
+       "Internal diameter",
+       "Hidden detail clear"
+      ],
+      "answer": "Shows inside dimensions."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Cut material shown by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Dots"
+      },
+      {
+       "id": "b",
+       "text": "Hatching"
+      },
+      {
+       "id": "c",
+       "text": "Thick outline only"
+      },
+      {
+       "id": "d",
+       "text": "Colour"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Section lining."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Half section used for ___ objects.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Asymmetrical"
+      },
+      {
+       "id": "b",
+       "text": "Symmetrical"
+      },
+      {
+       "id": "c",
+       "text": "Round only"
+      },
+      {
+       "id": "d",
+       "text": "Large"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Symmetry allows half."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cutting plane arrows show ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Scale"
+      },
+      {
+       "id": "b",
+       "text": "Viewing direction"
+      },
+      {
+       "id": "c",
+       "text": "North"
+      },
+      {
+       "id": "d",
+       "text": "Material"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Direction sight."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Building Construction Stages",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Constructing house follows stages site preparation foundation walls roofing finishing services inspection.",
+    "learning_objectives": [
+     "List construction stages sequence",
+     "Explain foundation types purpose",
+     "Describe roofing finishing services"
+    ],
+    "sections": [
+     {
+      "heading": "Sequence",
+      "body": "Site clearing setting out excavation foundation substructure walls lintels roofing carpentry covering, plaster screed tiling painting, plumbing electrical installations, external works inspection handover. Programme coordinates trades materials weather. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Foundations",
+      "body": "Strip foundation load-bearing walls firm soil, raft weak soil spread load, pile deep weak ground, pad columns. Foundation transfers loads safely prevents settlement. Damp proof course prevents rising moisture. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Roofing finishing",
+      "body": "Wall plate rafters purlins roofing sheets tiles flashing valleys gutters. Finishes plaster paint tiles ceilings doors windows. Services water drainage electrical tested certified before occupation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Foundation",
+      "definition": "Substructure transferring loads ground."
+     },
+     {
+      "term": "Lintel",
+      "definition": "Beam over opening supporting wall."
+     },
+     {
+      "term": "Damp proof course",
+      "definition": "Barrier preventing rising damp."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Order foundation walls roof finishing.",
+     "steps": [
+      "Excavate foundation",
+      "Walls lintels",
+      "Roof then finishes"
+     ],
+     "answer": "Foundation walls roof finishing."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Order foundation walls roof finishing.",
+      "steps": [
+       "Excavate foundation",
+       "Walls lintels",
+       "Roof then finishes"
+      ],
+      "answer": "Foundation walls roof finishing."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Foundation purpose is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Decoration"
+      },
+      {
+       "id": "b",
+       "text": "Transfer loads ground"
+      },
+      {
+       "id": "c",
+       "text": "Hold roof only"
+      },
+      {
+       "id": "d",
+       "text": "Store water"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Supports building."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Lintel placed over ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Floor"
+      },
+      {
+       "id": "b",
+       "text": "Door window opening"
+      },
+      {
+       "id": "c",
+       "text": "Roof ridge"
+      },
+      {
+       "id": "d",
+       "text": "Foundation only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Supports wall above."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "DPC prevents ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rising damp"
+      },
+      {
+       "id": "b",
+       "text": "Fire"
+      },
+      {
+       "id": "c",
+       "text": "Noise"
+      },
+      {
+       "id": "d",
+       "text": "Cracks all"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Moisture barrier."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Concrete and Mortar Technology",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Correct concrete mortar mixing placing curing determine strength durability buildings bridges pavements.",
+    "learning_objectives": [
+     "Select mix ratios materials",
+     "Batch mix place compact concrete",
+     "Test workability cure concrete"
+    ],
+    "sections": [
+     {
+      "heading": "Mix ratios",
+      "body": "Nominal mixes cement sand aggregate 1:2:4 structural, 1:3:6 blinding, mortar 1:4 plaster blockwork variations specification. Clean sharp sand hard aggregate potable water. Batch boxes volume consistency. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Placing compacting",
+      "body": "Mix dry uniform add water gradually workable not soupy, place quickly layers, rod vibrate remove air honeycomb, screed level, joints planned. Formwork strong tight oiled supported. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Curing testing",
+      "body": "Keep moist at least seven days cover wet sacks polythene strength gains. Slump test workability, cube test compressive strength. Poor curing cracks weak surface dusting. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Batching",
+      "definition": "Measuring ingredients proportions."
+     },
+     {
+      "term": "Workability",
+      "definition": "Ease placing compacting concrete."
+     },
+     {
+      "term": "Slump test",
+      "definition": "Test fresh concrete consistency."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Concrete honeycombing cause remedy?",
+     "steps": [
+      "Poor compaction",
+      "Vibrate rod layers",
+      "Correct mix"
+     ],
+     "answer": "Compact properly."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Concrete honeycombing cause remedy?",
+      "steps": [
+       "Poor compaction",
+       "Vibrate rod layers",
+       "Correct mix"
+      ],
+      "answer": "Compact properly."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "1:2:4 mix components order ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sand cement stone"
+      },
+      {
+       "id": "b",
+       "text": "Cement sand aggregate"
+      },
+      {
+       "id": "c",
+       "text": "Aggregate cement sand"
+      },
+      {
+       "id": "d",
+       "text": "Water sand cement"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Standard order."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Slump test measures ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Strength"
+      },
+      {
+       "id": "b",
+       "text": "Workability"
+      },
+      {
+       "id": "c",
+       "text": "Colour"
+      },
+      {
+       "id": "d",
+       "text": "Age"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Fresh consistency."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Curing concrete keeps it ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Dry"
+      },
+      {
+       "id": "b",
+       "text": "Moist"
+      },
+      {
+       "id": "c",
+       "text": "Frozen"
+      },
+      {
+       "id": "d",
+       "text": "Painted"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Moisture hydration."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Electrical Installation Safety",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Safe electrical installation protects life property through correct cable sizing earthing protective devices testing.",
+    "learning_objectives": [
+     "Explain earthing bonding RCD protection",
+     "Select cable fuse ratings",
+     "Test installations insulation continuity"
+    ],
+    "sections": [
+     {
+      "heading": "Protection",
+      "body": "Earth fault current trips breaker, RCD detects leakage imbalance disconnects quickly shock protection, MCB overload short circuit, fuse backup. Bonding metal pipes prevents dangerous voltage differences. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cable selection",
+      "body": "Current rating load cable size voltage drop installation method temperature. Undersized cable overheats fire. Fuse rating above normal current below cable capacity. Diversity allowances design qualified person. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Testing",
+      "body": "Dead tests continuity earth insulation resistance polarity; live tests earth fault loop RCD operation. Certification records results. Never energise faulty installation, isolate lock tag. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "RCD",
+      "definition": "Residual current device leakage protection."
+     },
+     {
+      "term": "MCB",
+      "definition": "Miniature circuit breaker."
+     },
+     {
+      "term": "Insulation resistance",
+      "definition": "Test preventing leakage paths."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "RCD trips repeatedly action?",
+     "steps": [
+      "Do not bypass",
+      "Isolate faulty appliance",
+      "Electrician test"
+     ],
+     "answer": "Find fault safely."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "RCD trips repeatedly action?",
+      "steps": [
+       "Do not bypass",
+       "Isolate faulty appliance",
+       "Electrician test"
+      ],
+      "answer": "Find fault safely."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "RCD protects mainly against ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Overload only"
+      },
+      {
+       "id": "b",
+       "text": "Earth leakage shock"
+      },
+      {
+       "id": "c",
+       "text": "Voltage drop"
+      },
+      {
+       "id": "d",
+       "text": "Noise"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Leakage detection."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Undersized cable risk is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cooling"
+      },
+      {
+       "id": "b",
+       "text": "Overheating fire"
+      },
+      {
+       "id": "c",
+       "text": "Brighter lights"
+      },
+      {
+       "id": "d",
+       "text": "Lower bill"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Excess heat."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Insulation test checks ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Leakage between conductors"
+      },
+      {
+       "id": "b",
+       "text": "Colour"
+      },
+      {
+       "id": "c",
+       "text": "Length"
+      },
+      {
+       "id": "d",
+       "text": "Weight"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Insulation integrity."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Simple Machines and Mechanisms",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Simple machines multiply force or change direction, from wheelbarrow lever pulley gears bicycle mechanisms.",
+    "learning_objectives": [
+     "Identify lever pulley inclined plane screw wedge wheel axle",
+     "Calculate mechanical advantage velocity ratio efficiency",
+     "Explain gear belt chain mechanisms"
+    ],
+    "sections": [
+     {
+      "heading": "Machines",
+      "body": "Lever crowbar seesaw, pulley lifting loads, inclined plane ramp, screw jack, wedge axe, wheel axle winch. Machines trade distance force; no machine creates energy. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Calculations",
+      "body": "Mechanical advantage load/effort. Velocity ratio distance effort/distance load. Efficiency MA/VR x100 percent losses friction. Pulley system VR equals supporting ropes ideally. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Mechanisms",
+      "body": "Gears transmit rotation change speed torque direction; belt pulleys distant shafts; chain sprocket bicycle; crank slider engine; cam follower valves. Lubrication alignment maintenance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mechanical advantage",
+      "definition": "Load divided effort."
+     },
+     {
+      "term": "Velocity ratio",
+      "definition": "Effort distance load distance."
+     },
+     {
+      "term": "Efficiency",
+      "definition": "Useful output input percentage."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Load600N effort200N MA efficiency VR4?",
+     "steps": [
+      "MA3",
+      "Efficiency3/4x100",
+      "75 percent"
+     ],
+     "answer": "MA3 efficiency75%."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Load600N effort200N MA efficiency VR4?",
+      "steps": [
+       "MA3",
+       "Efficiency3/4x100",
+       "75 percent"
+      ],
+      "answer": "MA3 efficiency75%."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ramp is ___ plane.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Inclined"
+      },
+      {
+       "id": "b",
+       "text": "Lever"
+      },
+      {
+       "id": "c",
+       "text": "Pulley"
+      },
+      {
+       "id": "d",
+       "text": "Screw"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Inclined plane."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "MA formula is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Effort/load"
+      },
+      {
+       "id": "b",
+       "text": "Load/effort"
+      },
+      {
+       "id": "c",
+       "text": "Distance/time"
+      },
+      {
+       "id": "d",
+       "text": "Work/power"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Load over effort."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Efficiency less100 due ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Friction"
+      },
+      {
+       "id": "b",
+       "text": "Gravity only"
+      },
+      {
+       "id": "c",
+       "text": "Mass"
+      },
+      {
+       "id": "d",
+       "text": "Speed"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Energy losses."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Energy Conversion Devices",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Devices convert energy forms for cooking lighting transport communication, efficiency determining cost environmental impact.",
+    "learning_objectives": [
+     "Trace conversions generators motors heaters lamps",
+     "Compare efficiency fuels appliances",
+     "Design simple solar cooker or heater"
+    ],
+    "sections": [
+     {
+      "heading": "Devices",
+      "body": "Generator kinetic electrical, motor electrical kinetic, electric heater electrical heat, LED electrical light efficiently, solar cell light electrical, microphone sound electrical, loudspeaker reverse. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Efficiency",
+      "body": "Useful output total input. LED more efficient incandescent, induction cooker gas losses, refrigerator insulation. Energy labels compare running cost. Standby power wastes electricity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Solar design",
+      "body": "Solar cooker reflective surfaces black pot transparent cover insulation trap heat. Solar water heater black pipes glass tank. Orientation sun tracking safety hot surfaces. Test temperature time. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Generator",
+      "definition": "Converts kinetic electrical energy."
+     },
+     {
+      "term": "Efficiency",
+      "definition": "Useful energy proportion input."
+     },
+     {
+      "term": "Solar cell",
+      "definition": "Converts light electricity."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Trace hydroelectric conversion.",
+     "steps": [
+      "Potential water",
+      "Kinetic turbine",
+      "Generator electrical"
+     ],
+     "answer": "Potential kinetic electrical."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Trace hydroelectric conversion.",
+      "steps": [
+       "Potential water",
+       "Kinetic turbine",
+       "Generator electrical"
+      ],
+      "answer": "Potential kinetic electrical."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Motor converts ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Electrical kinetic"
+      },
+      {
+       "id": "b",
+       "text": "Kinetic electrical"
+      },
+      {
+       "id": "c",
+       "text": "Heat light"
+      },
+      {
+       "id": "d",
+       "text": "Chemical sound"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Electrical motion."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Most efficient lamp generally ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Incandescent"
+      },
+      {
+       "id": "b",
+       "text": "LED"
+      },
+      {
+       "id": "c",
+       "text": "Candle"
+      },
+      {
+       "id": "d",
+       "text": "Kerosene"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "LED efficient."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Solar cooker pot colour best ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "White"
+      },
+      {
+       "id": "b",
+       "text": "Black"
+      },
+      {
+       "id": "c",
+       "text": "Silver inside"
+      },
+      {
+       "id": "d",
+       "text": "Transparent"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Absorbs heat."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Computer-Aided Drawing Basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "CAD software creates precise editable drawings for architecture engineering products, replacing manual drafting many offices.",
+    "learning_objectives": [
+     "Explain CAD advantages tools commands",
+     "Draw edit dimension simple shapes",
+     "Save print export CAD files"
+    ],
+    "sections": [
+     {
+      "heading": "CAD advantages",
+      "body": "Accuracy zoom layers copy mirror modify store share 3D modelling. Commands line circle rectangle trim offset array dimension text hatch. Coordinate input snaps grid ensure precision. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Drawing editing",
+      "body": "Set units limits layers colours line types, draw geometry, trim extend fillet chamfer, dimension annotate, scale viewport layout. Undo history correct mistakes. Blocks reuse doors symbols. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Files output",
+      "body": "Save native DWG DXF PDF, backup versions naming, plot scale paper orientation line weights. Copyright client confidentiality, virus scan shared files. Manual sketch still planning. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "CAD",
+      "definition": "Computer-aided design drawing."
+     },
+     {
+      "term": "Layer",
+      "definition": "Organised drawing category visibility."
+     },
+     {
+      "term": "Block",
+      "definition": "Reusable grouped drawing object."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Draw rectangle CAD precise method?",
+     "steps": [
+      "Rectangle command",
+      "Enter coordinates dimensions",
+      "Snap grid"
+     ],
+     "answer": "Coordinates ensure accuracy."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Draw rectangle CAD precise method?",
+      "steps": [
+       "Rectangle command",
+       "Enter coordinates dimensions",
+       "Snap grid"
+      ],
+      "answer": "Coordinates ensure accuracy."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "CAD layer used to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Organise elements"
+      },
+      {
+       "id": "b",
+       "text": "Print only"
+      },
+      {
+       "id": "c",
+       "text": "Delete"
+      },
+      {
+       "id": "d",
+       "text": "Colour screen"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Manage categories."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Trim command ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Extends"
+      },
+      {
+       "id": "b",
+       "text": "Cuts excess line"
+      },
+      {
+       "id": "c",
+       "text": "Dimensions"
+      },
+      {
+       "id": "d",
+       "text": "Copies"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Removes portion."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Common CAD exchange format ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "MP3"
+      },
+      {
+       "id": "b",
+       "text": "DXF"
+      },
+      {
+       "id": "c",
+       "text": "JPG only"
+      },
+      {
+       "id": "d",
+       "text": "DOC"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Drawing exchange."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Woodwork Project and Finishing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Completing woodwork project from design cutting assembly sanding finishing teaches craftsmanship quality control.",
+    "learning_objectives": [
+     "Plan project cutting list costing",
+     "Assemble sand prepare surfaces",
+     "Apply paint varnish polish safely"
+    ],
+    "sections": [
+     {
+      "heading": "Planning",
+      "body": "Design sketch dimensions materials cutting list tools cost time. Select seasoned timber grain defects knots splits. Mark components label avoid confusion. Safety risk assessment. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Assembly preparation",
+      "body": "Cut joints dry fit glue clamp square, fix hardware hinges handles, plane sand progressively coarse fine with grain, fill holes, remove dust. Sharp edges chamfer. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Finishing",
+      "body": "Paint opaque protection colour primer undercoat gloss; varnish clear shows grain; polish wax. Apply thin coats dry sand between ventilation away flames. Quality inspect dimensions finish function. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cutting list",
+      "definition": "List component sizes quantities."
+     },
+     {
+      "term": "Seasoned timber",
+      "definition": "Wood dried suitable moisture."
+     },
+     {
+      "term": "Varnish",
+      "definition": "Clear protective coating."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Paint peeling preparation remedy?",
+     "steps": [
+      "Sand loose paint",
+      "Prime bare wood",
+      "Thin coats dry"
+     ],
+     "answer": "Prepare prime repaint."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Paint peeling preparation remedy?",
+      "steps": [
+       "Sand loose paint",
+       "Prime bare wood",
+       "Thin coats dry"
+      ],
+      "answer": "Prepare prime repaint."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sand wood direction ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Across grain"
+      },
+      {
+       "id": "b",
+       "text": "With grain"
+      },
+      {
+       "id": "c",
+       "text": "Circular only"
+      },
+      {
+       "id": "d",
+       "text": "Against always"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Avoid scratches."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Primer purpose is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Seal prepare surface"
+      },
+      {
+       "id": "b",
+       "text": "Final gloss"
+      },
+      {
+       "id": "c",
+       "text": "Fill joints"
+      },
+      {
+       "id": "d",
+       "text": "Colour only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Adhesion sealing."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cutting list helps ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Estimate materials"
+      },
+      {
+       "id": "b",
+       "text": "Paint"
+      },
+      {
+       "id": "c",
+       "text": "Sharpen"
+      },
+      {
+       "id": "d",
+       "text": "Measure room"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Material planning."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Technical Careers and Practical Skills",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Technical careers in construction engineering ICT manufacturing offer pathways through TVET apprenticeships polytechnics universities.",
+    "learning_objectives": [
+     "Identify technical careers qualifications",
+     "Explain apprenticeship TVET pathways",
+     "Demonstrate practical examination skills"
+    ],
+    "sections": [
+     {
+      "heading": "Careers",
+      "body": "Electrician plumber carpenter welder mason mechanic technician draughtsperson engineer programmer surveyor. Skills demand infrastructure housing energy digital economy. Entrepreneurship self-employment opportunities. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Pathways",
+      "body": "JSS science technology subjects, technical college NTC, apprenticeship master craftsman, polytechnic ND HND, university engineering. Certification safety competence portfolio experience matter. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Practical skills",
+      "body": "Read drawings measure mark cut assemble test finish within time, tool safety housekeeping, costing record. BECE practical assesses process product. Practice past tasks neat accuracy. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "TVET",
+      "definition": "Technical vocational education training."
+     },
+     {
+      "term": "Apprenticeship",
+      "definition": "Learning trade under skilled master."
+     },
+     {
+      "term": "Technician",
+      "definition": "Skilled person applying technical knowledge."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Pathway become electrician options?",
+     "steps": [
+      "Technical college",
+      "Apprenticeship certification",
+      "Experience licensing"
+     ],
+     "answer": "Training plus certification."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Pathway become electrician options?",
+      "steps": [
+       "Technical college",
+       "Apprenticeship certification",
+       "Experience licensing"
+      ],
+      "answer": "Training plus certification."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "NTC means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "National Technical Certificate"
+      },
+      {
+       "id": "b",
+       "text": "Nigeria Trade Council"
+      },
+      {
+       "id": "c",
+       "text": "New Technology Course"
+      },
+      {
+       "id": "d",
+       "text": "National Teaching Cert"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Technical qualification."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Apprentice learns under ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Master craftsman"
+      },
+      {
+       "id": "b",
+       "text": "Customer"
+      },
+      {
+       "id": "c",
+       "text": "Examiner only"
+      },
+      {
+       "id": "d",
+       "text": "Banker"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Skilled mentor."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Practical exam assesses ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Process product safety"
+      },
+      {
+       "id": "b",
+       "text": "Memorisation only"
+      },
+      {
+       "id": "c",
+       "text": "Speed only"
+      },
+      {
+       "id": "d",
+       "text": "Handwriting"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Skills demonstration."
+    }
+   ]
+  }
+ ]
+}

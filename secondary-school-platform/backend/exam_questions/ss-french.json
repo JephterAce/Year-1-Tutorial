@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "French",
+ "subject_slug": "ss-french",
+ "questions": [
+  {
+   "id": "frn-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Greetings",
+   "prompt": "«Bonsoir» means",
+   "options": [
+    "good evening",
+    "good morning",
+    "thank you",
+    "goodbye"
+   ],
+   "answer_index": 0,
+   "explanation": "Bonsoir evening greeting."
+  },
+  {
+   "id": "frn-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Family",
+   "prompt": "«La grand-mère» is",
+   "options": [
+    "mother",
+    "aunt",
+    "sister",
+    "grandmother"
+   ],
+   "answer_index": 3,
+   "explanation": "Grand-mère grandmother."
+  },
+  {
+   "id": "frn-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Numbers",
+   "prompt": "«Soixante-dix» equals",
+   "options": [
+    "80",
+    "90",
+    "60",
+    "70"
+   ],
+   "answer_index": 3,
+   "explanation": "70 in standard French."
+  },
+  {
+   "id": "frn-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "School",
+   "prompt": "«L'emploi du temps» is",
+   "options": [
+    "teacher",
+    "timetable",
+    "homework",
+    "classroom"
+   ],
+   "answer_index": 1,
+   "explanation": "Timetable."
+  },
+  {
+   "id": "frn-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Present tense",
+   "prompt": "Nous ___ élèves. (être)",
+   "options": [
+    "sommes",
+    "êtes",
+    "sont",
+    "suis"
+   ],
+   "answer_index": 0,
+   "explanation": "Nous sommes."
+  },
+  {
+   "id": "frn-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Articles",
+   "prompt": "Article for «école» is",
+   "options": [
+    "le",
+    "les",
+    "un",
+    "l'"
+   ],
+   "answer_index": 3,
+   "explanation": "L'école before vowel."
+  },
+  {
+   "id": "frn-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "House",
+   "prompt": "«La cuisine» is",
+   "options": [
+    "garden",
+    "bathroom",
+    "kitchen",
+    "bedroom"
+   ],
+   "answer_index": 2,
+   "explanation": "Cuisine kitchen."
+  },
+  {
+   "id": "frn-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Loisirs",
+   "prompt": "«J'adore» means",
+   "options": [
+    "I go",
+    "I love",
+    "I hate",
+    "I want"
+   ],
+   "answer_index": 1,
+   "explanation": "Adorer love."
+  },
+  {
+   "id": "frn-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Passé composé",
+   "prompt": "Elle est ___ à l'école. (aller)",
+   "options": [
+    "allée",
+    "allé",
+    "aller",
+    "allait"
+   ],
+   "answer_index": 0,
+   "explanation": "Feminine agreement allée."
+  },
+  {
+   "id": "frn-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Futur",
+   "prompt": "Je ___ demain. (partir, futur simple)",
+   "options": [
+    "partais",
+    "pars",
+    "parti",
+    "partirai"
+   ],
+   "answer_index": 3,
+   "explanation": "Futur simple partirai."
+  },
+  {
+   "id": "frn-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Imparfait",
+   "prompt": "Quand j'étais enfant, je ___ dehors.",
+   "options": [
+    "joue demain",
+    "ai joué hier",
+    "jouais",
+    "jouerai"
+   ],
+   "answer_index": 2,
+   "explanation": "Habitual imparfait."
+  },
+  {
+   "id": "frn-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Pronouns",
+   "prompt": "Je vois Marie → je ___ vois.",
+   "options": [
+    "en",
+    "la",
+    "lui",
+    "leur"
+   ],
+   "answer_index": 1,
+   "explanation": "Direct object la."
+  },
+  {
+   "id": "frn-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Comparatif",
+   "prompt": "Plus grand ___ Paul.",
+   "options": [
+    "que",
+    "de",
+    "à",
+    "en"
+   ],
+   "answer_index": 0,
+   "explanation": "Plus...que."
+  },
+  {
+   "id": "frn-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Marché",
+   "prompt": "«Je voudrais» means",
+   "options": [
+    "I must",
+    "I sell",
+    "I hate",
+    "I would like"
+   ],
+   "answer_index": 3,
+   "explanation": "Polite request."
+  },
+  {
+   "id": "frn-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Santé",
+   "prompt": "«J'ai mal à la tête» means",
+   "options": [
+    "fever",
+    "cough",
+    "headache",
+    "stomach ache"
+   ],
+   "answer_index": 2,
+   "explanation": "Head pain."
+  },
+  {
+   "id": "frn-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Voyages",
+   "prompt": "«La gare» is",
+   "options": [
+    "market",
+    "station",
+    "airport",
+    "hotel"
+   ],
+   "answer_index": 1,
+   "explanation": "Train station."
+  },
+  {
+   "id": "frn-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Subjonctif",
+   "prompt": "Il faut que tu ___ (venir).",
+   "options": [
+    "viennes",
+    "viens",
+    "viendras",
+    "venais"
+   ],
+   "answer_index": 0,
+   "explanation": "Subjunctive viennes."
+  },
+  {
+   "id": "frn-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Conditionnel",
+   "prompt": "Si j'avais de l'argent, je ___ .",
+   "options": [
+    "voyagerai",
+    "voyage",
+    "voyageais",
+    "voyagerais"
+   ],
+   "answer_index": 3,
+   "explanation": "Conditional result."
+  },
+  {
+   "id": "frn-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Relatifs",
+   "prompt": "Le livre ___ je lis est intéressant.",
+   "options": [
+    "où",
+    "dont",
+    "que",
+    "qui"
+   ],
+   "answer_index": 2,
+   "explanation": "Object relative que."
+  },
+  {
+   "id": "frn-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Discours rapporté",
+   "prompt": "Elle demande ___ tu viens.",
+   "options": [
+    "dont",
+    "si",
+    "que",
+    "où"
+   ],
+   "answer_index": 1,
+   "explanation": "Indirect yes/no si."
+  },
+  {
+   "id": "frn-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Environnement",
+   "prompt": "«La pollution» means",
+   "options": [
+    "pollution",
+    "poverty",
+    "education",
+    "health"
+   ],
+   "answer_index": 0,
+   "explanation": "Pollution."
+  },
+  {
+   "id": "frn-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Métiers",
+   "prompt": "«Enseignante» is female",
+   "options": [
+    "nurse",
+    "doctor",
+    "farmer",
+    "teacher"
+   ],
+   "answer_index": 3,
+   "explanation": "Teacher feminine."
+  },
+  {
+   "id": "frn-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Culture",
+   "prompt": "Négritude is associated with",
+   "options": [
+    "Voltaire",
+    "Hugo only",
+    "Senghor",
+    "Molière"
+   ],
+   "answer_index": 2,
+   "explanation": "Senghor co-founder."
+  },
+  {
+   "id": "frn-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Rédaction",
+   "prompt": "«Cependant» means",
+   "options": [
+    "because",
+    "however",
+    "first",
+    "finally"
+   ],
+   "answer_index": 1,
+   "explanation": "Contrast connector."
+  },
+  {
+   "id": "frn-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Être/avoir",
+   "prompt": "J'___ quinze ans.",
+   "options": [
+    "ai",
+    "suis",
+    "est",
+    "ont"
+   ],
+   "answer_index": 0,
+   "explanation": "Age uses avoir."
+  },
+  {
+   "id": "frn-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Plurals",
+   "prompt": "Plural of «cheval» is",
+   "options": [
+    "chevals",
+    "chevales",
+    "cheveux",
+    "chevaux"
+   ],
+   "answer_index": 3,
+   "explanation": "-al to -aux."
+  },
+  {
+   "id": "frn-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Sports",
+   "prompt": "Jouer ___ football.",
+   "options": [
+    "du",
+    "à la",
+    "au",
+    "de la"
+   ],
+   "answer_index": 2,
+   "explanation": "Jouer au football."
+  },
+  {
+   "id": "frn-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Pronouns",
+   "prompt": "Je parle à Paul → je ___ parle.",
+   "options": [
+    "les",
+    "lui",
+    "le",
+    "la"
+   ],
+   "answer_index": 1,
+   "explanation": "Indirect lui."
+  },
+  {
+   "id": "frn-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Superlatif",
+   "prompt": "La ___ grande ville.",
+   "options": [
+    "plus",
+    "que",
+    "de",
+    "aussi"
+   ],
+   "answer_index": 0,
+   "explanation": "La plus grande."
+  },
+  {
+   "id": "frn-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Santé",
+   "prompt": "«La fièvre» means",
+   "options": [
+    "cough",
+    "medicine",
+    "doctor",
+    "fever"
+   ],
+   "answer_index": 3,
+   "explanation": "Fever."
+  }
+ ]
+}

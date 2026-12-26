@@ -1,0 +1,4376 @@
+{
+ "label": "Original practice questions in exam style — not past questions of any examination body",
+ "bank": "NECO",
+ "questions": [
+  {
+   "id": "neco-further-mathematics-x01",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Sequences and series",
+   "prompt": "Which of the following terms best describes a geometric series with a finite sum because the magnitude of its common ratio is less than one?",
+   "options": [
+    "Binomial coefficient",
+    "Convergent geometric series",
+    "Determinant",
+    "Inverse matrix"
+   ],
+   "answer_index": 1,
+   "explanation": "Convergent geometric series is correct: it is a geometric series with a finite sum because the magnitude of its common ratio is less than one.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x02",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Binomial expansion",
+   "prompt": "What name is given to the number that multiplies a term in a binomial expansion and is obtained from combinations?",
+   "options": [
+    "Binomial coefficient",
+    "Determinant",
+    "Inverse matrix",
+    "Magnitude of a vector"
+   ],
+   "answer_index": 0,
+   "explanation": "Binomial coefficient is correct: it is the number that multiplies a term in a binomial expansion and is obtained from combinations.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x03",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Matrices",
+   "prompt": "A single number calculated from a square matrix that shows whether the matrix has an inverse is known as ____.",
+   "options": [
+    "Inverse matrix",
+    "Magnitude of a vector",
+    "Determinant",
+    "Scalar (dot) product"
+   ],
+   "answer_index": 2,
+   "explanation": "Determinant is correct: it is a single number calculated from a square matrix that shows whether the matrix has an inverse.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x04",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Matrices",
+   "prompt": "In Further Mathematics, the term for a matrix which, when multiplied by the original square matrix, gives the identity matrix is ____.",
+   "options": [
+    "Magnitude of a vector",
+    "Scalar (dot) product",
+    "Vector (cross) product",
+    "Inverse matrix"
+   ],
+   "answer_index": 3,
+   "explanation": "Inverse matrix is correct: it is a matrix which, when multiplied by the original square matrix, gives the identity matrix.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x05",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Vectors",
+   "prompt": "Identify the term that means the length of a vector, found from the square root of the sum of squares of its components.",
+   "options": [
+    "Scalar (dot) product",
+    "Magnitude of a vector",
+    "Vector (cross) product",
+    "Derivative"
+   ],
+   "answer_index": 1,
+   "explanation": "Magnitude of a vector is correct: it is the length of a vector, found from the square root of the sum of squares of its components.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x06",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Vectors",
+   "prompt": "Which of the following terms best describes the product of two vectors that gives a scalar and involves the cosine of the angle between them?",
+   "options": [
+    "Vector (cross) product",
+    "Scalar (dot) product",
+    "Derivative",
+    "Indefinite integral"
+   ],
+   "answer_index": 1,
+   "explanation": "Scalar (dot) product is correct: it is the product of two vectors that gives a scalar and involves the cosine of the angle between them.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x07",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Vectors",
+   "prompt": "What name is given to the product of two vectors that gives another vector perpendicular to both original vectors?",
+   "options": [
+    "Derivative",
+    "Indefinite integral",
+    "Definite integral",
+    "Vector (cross) product"
+   ],
+   "answer_index": 3,
+   "explanation": "Vector (cross) product is correct: it is the product of two vectors that gives another vector perpendicular to both original vectors.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x08",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Calculus",
+   "prompt": "The rate of change of a function with respect to its variable is known as ____.",
+   "options": [
+    "Derivative",
+    "Indefinite integral",
+    "Definite integral",
+    "Differential equation"
+   ],
+   "answer_index": 0,
+   "explanation": "Derivative is correct: it is the rate of change of a function with respect to its variable.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x09",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Calculus",
+   "prompt": "In Further Mathematics, the term for the reverse process of differentiation, usually written with an arbitrary constant is ____.",
+   "options": [
+    "Definite integral",
+    "Differential equation",
+    "Indefinite integral",
+    "Modulus"
+   ],
+   "answer_index": 2,
+   "explanation": "Indefinite integral is correct: it is the reverse process of differentiation, usually written with an arbitrary constant.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-further-mathematics-x10",
+   "exam": "NECO",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Calculus",
+   "prompt": "Identify the term that means an integral evaluated between two limits, often used to find area under a curve.",
+   "options": [
+    "Differential equation",
+    "Modulus",
+    "Definite integral",
+    "Argument"
+   ],
+   "answer_index": 2,
+   "explanation": "Definite integral is correct: it is an integral evaluated between two limits, often used to find area under a curve.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x01",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Creation",
+   "prompt": "Which of the following terms best describes God's act of bringing the universe and all life into existence?",
+   "options": [
+    "Covenant",
+    "Exodus",
+    "Creation",
+    "Passover"
+   ],
+   "answer_index": 2,
+   "explanation": "Creation is correct: it is God's act of bringing the universe and all life into existence.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x02",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Covenant",
+   "prompt": "What name is given to a solemn agreement between God and His people, such as that made with Abraham?",
+   "options": [
+    "Exodus",
+    "Passover",
+    "Covenant",
+    "Decalogue (Ten Commandments)"
+   ],
+   "answer_index": 2,
+   "explanation": "Covenant is correct: it is a solemn agreement between God and His people, such as that made with Abraham.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x03",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Exodus",
+   "prompt": "The departure of the Israelites from slavery in Egypt under Moses is known as ____.",
+   "options": [
+    "Exodus",
+    "Passover",
+    "Decalogue (Ten Commandments)",
+    "Prophet"
+   ],
+   "answer_index": 0,
+   "explanation": "Exodus is correct: it is the departure of the Israelites from slavery in Egypt under Moses.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x04",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Passover",
+   "prompt": "In Christian Religious Studies, the term for the Jewish festival remembering how God spared Israelite homes in Egypt is ____.",
+   "options": [
+    "Decalogue (Ten Commandments)",
+    "Prophet",
+    "Parable",
+    "Passover"
+   ],
+   "answer_index": 3,
+   "explanation": "Passover is correct: it is the Jewish festival remembering how God spared Israelite homes in Egypt.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x05",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "The Law",
+   "prompt": "Identify the term that means the ten laws given to Moses on Mount Sinai.",
+   "options": [
+    "Prophet",
+    "Decalogue (Ten Commandments)",
+    "Parable",
+    "Miracle"
+   ],
+   "answer_index": 1,
+   "explanation": "Decalogue (Ten Commandments) is correct: it is the ten laws given to Moses on Mount Sinai.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x06",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Prophets",
+   "prompt": "Which of the following terms best describes a person called by God to speak His message to the people?",
+   "options": [
+    "Prophet",
+    "Parable",
+    "Miracle",
+    "Resurrection"
+   ],
+   "answer_index": 0,
+   "explanation": "Prophet is correct: it is a person called by God to speak His message to the people.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x07",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Teachings of Jesus",
+   "prompt": "What name is given to a short story told by Jesus to teach a spiritual or moral lesson?",
+   "options": [
+    "Miracle",
+    "Resurrection",
+    "Parable",
+    "Ascension"
+   ],
+   "answer_index": 2,
+   "explanation": "Parable is correct: it is a short story told by Jesus to teach a spiritual or moral lesson.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x08",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Ministry of Jesus",
+   "prompt": "An extraordinary act of divine power, such as healing the sick or calming a storm is known as ____.",
+   "options": [
+    "Resurrection",
+    "Ascension",
+    "Pentecost",
+    "Miracle"
+   ],
+   "answer_index": 3,
+   "explanation": "Miracle is correct: it is an extraordinary act of divine power, such as healing the sick or calming a storm.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x09",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Resurrection",
+   "prompt": "In Christian Religious Studies, the term for Jesus rising from the dead on the third day is ____.",
+   "options": [
+    "Ascension",
+    "Resurrection",
+    "Pentecost",
+    "Baptism"
+   ],
+   "answer_index": 1,
+   "explanation": "Resurrection is correct: it is Jesus rising from the dead on the third day.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-christian-religious-studies-x10",
+   "exam": "NECO",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Ascension",
+   "prompt": "Identify the term that means Jesus being taken up into heaven after His resurrection appearances.",
+   "options": [
+    "Pentecost",
+    "Ascension",
+    "Baptism",
+    "Holy Communion"
+   ],
+   "answer_index": 1,
+   "explanation": "Ascension is correct: it is Jesus being taken up into heaven after His resurrection appearances.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x01",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Beliefs",
+   "prompt": "Which of the following terms best describes the belief in the oneness and uniqueness of Allah?",
+   "options": [
+    "Shahada",
+    "Salah",
+    "Zakat",
+    "Tawhid"
+   ],
+   "answer_index": 3,
+   "explanation": "Tawhid is correct: it is the belief in the oneness and uniqueness of Allah.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x02",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "What name is given to the declaration of faith that there is no god but Allah and Muhammad is His Messenger?",
+   "options": [
+    "Shahada",
+    "Salah",
+    "Zakat",
+    "Sawm"
+   ],
+   "answer_index": 0,
+   "explanation": "Shahada is correct: it is the declaration of faith that there is no god but Allah and Muhammad is His Messenger.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x03",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "The obligatory prayer performed five times daily by Muslims is known as ____.",
+   "options": [
+    "Zakat",
+    "Sawm",
+    "Salah",
+    "Hajj"
+   ],
+   "answer_index": 2,
+   "explanation": "Salah is correct: it is the obligatory prayer performed five times daily by Muslims.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x04",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "In Islamic Religious Studies, the term for the obligatory giving of a portion of qualifying wealth to the poor is ____.",
+   "options": [
+    "Sawm",
+    "Hajj",
+    "Zakat",
+    "Qur'an"
+   ],
+   "answer_index": 2,
+   "explanation": "Zakat is correct: it is the obligatory giving of a portion of qualifying wealth to the poor.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x05",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "Identify the term that means fasting from dawn to sunset, especially during Ramadan.",
+   "options": [
+    "Sawm",
+    "Hajj",
+    "Qur'an",
+    "Hadith"
+   ],
+   "answer_index": 0,
+   "explanation": "Sawm is correct: it is fasting from dawn to sunset, especially during Ramadan.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x06",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "Which of the following terms best describes the pilgrimage to Makkah performed once in a lifetime by those who are able?",
+   "options": [
+    "Qur'an",
+    "Hadith",
+    "Sunnah",
+    "Hajj"
+   ],
+   "answer_index": 3,
+   "explanation": "Hajj is correct: it is the pilgrimage to Makkah performed once in a lifetime by those who are able.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x07",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Sources of Islam",
+   "prompt": "What name is given to the holy book revealed to Prophet Muhammad through Angel Jibril?",
+   "options": [
+    "Hadith",
+    "Qur'an",
+    "Sunnah",
+    "Hijrah"
+   ],
+   "answer_index": 1,
+   "explanation": "Qur'an is correct: it is the holy book revealed to Prophet Muhammad through Angel Jibril.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x08",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Sources of Islam",
+   "prompt": "The recorded sayings and actions of Prophet Muhammad is known as ____.",
+   "options": [
+    "Hadith",
+    "Sunnah",
+    "Hijrah",
+    "Ummah"
+   ],
+   "answer_index": 0,
+   "explanation": "Hadith is correct: it is the recorded sayings and actions of Prophet Muhammad.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x09",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Sources of Islam",
+   "prompt": "In Islamic Religious Studies, the term for the practice and example of Prophet Muhammad for Muslims to follow is ____.",
+   "options": [
+    "Hijrah",
+    "Ummah",
+    "Sunnah",
+    "Imam"
+   ],
+   "answer_index": 2,
+   "explanation": "Sunnah is correct: it is the practice and example of Prophet Muhammad for Muslims to follow.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-islamic-religious-studies-x10",
+   "exam": "NECO",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "History of Islam",
+   "prompt": "Identify the term that means the migration of Prophet Muhammad and his followers from Makkah to Madinah.",
+   "options": [
+    "Ummah",
+    "Imam",
+    "Masjid (mosque)",
+    "Hijrah"
+   ],
+   "answer_index": 3,
+   "explanation": "Hijrah is correct: it is the migration of Prophet Muhammad and his followers from Makkah to Madinah.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x01",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical sources",
+   "prompt": "Which of the following terms best describes a first-hand record created at the time of an event, such as a diary or photograph?",
+   "options": [
+    "Secondary source",
+    "Primary source",
+    "Archaeology",
+    "Oral tradition"
+   ],
+   "answer_index": 1,
+   "explanation": "Primary source is correct: it is a first-hand record created at the time of an event, such as a diary or photograph.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x02",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical sources",
+   "prompt": "What name is given to an account produced later using primary sources, such as a textbook?",
+   "options": [
+    "Secondary source",
+    "Archaeology",
+    "Oral tradition",
+    "Colonialism"
+   ],
+   "answer_index": 0,
+   "explanation": "Secondary source is correct: it is an account produced later using primary sources, such as a textbook.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x03",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical sources",
+   "prompt": "The study of past human life through excavated remains and artefacts is known as ____.",
+   "options": [
+    "Oral tradition",
+    "Colonialism",
+    "Archaeology",
+    "Nationalism"
+   ],
+   "answer_index": 2,
+   "explanation": "Archaeology is correct: it is the study of past human life through excavated remains and artefacts.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x04",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical sources",
+   "prompt": "In History, the term for history passed down by word of mouth through stories, songs and proverbs is ____.",
+   "options": [
+    "Colonialism",
+    "Nationalism",
+    "Independence",
+    "Oral tradition"
+   ],
+   "answer_index": 3,
+   "explanation": "Oral tradition is correct: it is history passed down by word of mouth through stories, songs and proverbs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x05",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Colonialism",
+   "prompt": "Identify the term that means the control of one country by another, often for political and economic gain.",
+   "options": [
+    "Nationalism",
+    "Colonialism",
+    "Independence",
+    "Empire"
+   ],
+   "answer_index": 1,
+   "explanation": "Colonialism is correct: it is the control of one country by another, often for political and economic gain.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x06",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Nationalism",
+   "prompt": "Which of the following terms best describes strong loyalty to one's nation and desire for its independence and progress?",
+   "options": [
+    "Independence",
+    "Nationalism",
+    "Empire",
+    "Migration"
+   ],
+   "answer_index": 1,
+   "explanation": "Nationalism is correct: it is strong loyalty to one's nation and desire for its independence and progress.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x07",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Independence",
+   "prompt": "What name is given to freedom of a country from foreign rule and control?",
+   "options": [
+    "Empire",
+    "Migration",
+    "Trade route",
+    "Independence"
+   ],
+   "answer_index": 3,
+   "explanation": "Independence is correct: it is freedom of a country from foreign rule and control.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x08",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Political systems",
+   "prompt": "A large territory made up of many peoples ruled by a single supreme authority is known as ____.",
+   "options": [
+    "Empire",
+    "Migration",
+    "Trade route",
+    "Trans-Atlantic slave trade"
+   ],
+   "answer_index": 0,
+   "explanation": "Empire is correct: it is a large territory made up of many peoples ruled by a single supreme authority.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x09",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Migration",
+   "prompt": "In History, the term for the movement of people from one place to settle in another is ____.",
+   "options": [
+    "Trade route",
+    "Trans-Atlantic slave trade",
+    "Migration",
+    "Abolition"
+   ],
+   "answer_index": 2,
+   "explanation": "Migration is correct: it is the movement of people from one place to settle in another.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-history-x10",
+   "exam": "NECO",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "Identify the term that means a route regularly used for transporting goods between places.",
+   "options": [
+    "Trans-Atlantic slave trade",
+    "Abolition",
+    "Trade route",
+    "Amalgamation"
+   ],
+   "answer_index": 2,
+   "explanation": "Trade route is correct: it is a route regularly used for transporting goods between places.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x01",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "Which of the following terms best describes imaginary lines running east-west around the Earth, measuring distance north or south of the Equator?",
+   "options": [
+    "Lines of longitude",
+    "Equator",
+    "Lines of latitude",
+    "Map scale"
+   ],
+   "answer_index": 2,
+   "explanation": "Lines of latitude is correct: it is imaginary lines running east-west around the Earth, measuring distance north or south of the Equator.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x02",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "What name is given to imaginary lines running north-south from pole to pole, measuring distance east or west of Greenwich?",
+   "options": [
+    "Equator",
+    "Map scale",
+    "Contour line",
+    "Lines of longitude"
+   ],
+   "answer_index": 3,
+   "explanation": "Lines of longitude is correct: it is imaginary lines running north-south from pole to pole, measuring distance east or west of Greenwich.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x03",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "The imaginary line at 0 degrees latitude dividing Earth into Northern and Southern Hemispheres is known as ____.",
+   "options": [
+    "Map scale",
+    "Equator",
+    "Contour line",
+    "Relief"
+   ],
+   "answer_index": 1,
+   "explanation": "Equator is correct: it is the imaginary line at 0 degrees latitude dividing Earth into Northern and Southern Hemispheres.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x04",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "In Geography, the term for the relationship between distance on a map and the actual distance on the ground is ____.",
+   "options": [
+    "Contour line",
+    "Map scale",
+    "Relief",
+    "Erosion"
+   ],
+   "answer_index": 1,
+   "explanation": "Map scale is correct: it is the relationship between distance on a map and the actual distance on the ground.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x05",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "Identify the term that means a line on a map joining places of equal height above sea level.",
+   "options": [
+    "Relief",
+    "Erosion",
+    "Deposition",
+    "Contour line"
+   ],
+   "answer_index": 3,
+   "explanation": "Contour line is correct: it is a line on a map joining places of equal height above sea level.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x06",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Landforms",
+   "prompt": "Which of the following terms best describes the shape and height of the land surface of an area?",
+   "options": [
+    "Relief",
+    "Erosion",
+    "Deposition",
+    "Delta"
+   ],
+   "answer_index": 0,
+   "explanation": "Relief is correct: it is the shape and height of the land surface of an area.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x07",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Physical processes",
+   "prompt": "What name is given to the wearing away and removal of soil and rock by water, wind or ice?",
+   "options": [
+    "Deposition",
+    "Delta",
+    "Erosion",
+    "Plateau"
+   ],
+   "answer_index": 2,
+   "explanation": "Erosion is correct: it is the wearing away and removal of soil and rock by water, wind or ice.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x08",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Physical processes",
+   "prompt": "The laying down of material carried by a river, wind or glacier is known as ____.",
+   "options": [
+    "Delta",
+    "Plateau",
+    "Deposition",
+    "Climate"
+   ],
+   "answer_index": 2,
+   "explanation": "Deposition is correct: it is the laying down of material carried by a river, wind or glacier.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x09",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Landforms",
+   "prompt": "In Geography, the term for a low, flat area of land at a river mouth formed by deposited sediment is ____.",
+   "options": [
+    "Delta",
+    "Plateau",
+    "Climate",
+    "Weather"
+   ],
+   "answer_index": 0,
+   "explanation": "Delta is correct: it is a low, flat area of land at a river mouth formed by deposited sediment.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-geography-x10",
+   "exam": "NECO",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Landforms",
+   "prompt": "Identify the term that means a large raised area of fairly level land.",
+   "options": [
+    "Climate",
+    "Weather",
+    "Precipitation",
+    "Plateau"
+   ],
+   "answer_index": 3,
+   "explanation": "Plateau is correct: it is a large raised area of fairly level land.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x01",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "Which of the following terms best describes the buying and selling of goods and services?",
+   "options": [
+    "Trade",
+    "Wholesale trade",
+    "Retail trade",
+    "Imports"
+   ],
+   "answer_index": 0,
+   "explanation": "Trade is correct: it is the buying and selling of goods and services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x02",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "What name is given to buying goods in large quantities from producers and selling in smaller quantities to retailers?",
+   "options": [
+    "Retail trade",
+    "Imports",
+    "Wholesale trade",
+    "Exports"
+   ],
+   "answer_index": 2,
+   "explanation": "Wholesale trade is correct: it is buying goods in large quantities from producers and selling in smaller quantities to retailers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x03",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "Selling goods in small quantities directly to final consumers is known as ____.",
+   "options": [
+    "Imports",
+    "Exports",
+    "Insurance",
+    "Retail trade"
+   ],
+   "answer_index": 3,
+   "explanation": "Retail trade is correct: it is selling goods in small quantities directly to final consumers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x04",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Foreign trade",
+   "prompt": "In Commerce, the term for goods and services bought from other countries is ____.",
+   "options": [
+    "Exports",
+    "Imports",
+    "Insurance",
+    "Banking"
+   ],
+   "answer_index": 1,
+   "explanation": "Imports is correct: it is goods and services bought from other countries.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x05",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Foreign trade",
+   "prompt": "Identify the term that means goods and services sold to other countries.",
+   "options": [
+    "Insurance",
+    "Exports",
+    "Banking",
+    "Warehousing"
+   ],
+   "answer_index": 1,
+   "explanation": "Exports is correct: it is goods and services sold to other countries.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x06",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "Which of the following terms best describes a contract in which an insurer compensates the insured for specified losses in return for a premium?",
+   "options": [
+    "Banking",
+    "Warehousing",
+    "Advertising",
+    "Insurance"
+   ],
+   "answer_index": 3,
+   "explanation": "Insurance is correct: it is a contract in which an insurer compensates the insured for specified losses in return for a premium.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x07",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "What name is given to the business of keeping money safely, lending and providing payment services?",
+   "options": [
+    "Banking",
+    "Warehousing",
+    "Advertising",
+    "Transportation"
+   ],
+   "answer_index": 0,
+   "explanation": "Banking is correct: it is the business of keeping money safely, lending and providing payment services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x08",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "Storing goods safely until they are needed for sale or use is known as ____.",
+   "options": [
+    "Advertising",
+    "Transportation",
+    "Warehousing",
+    "Sole proprietorship"
+   ],
+   "answer_index": 2,
+   "explanation": "Warehousing is correct: it is storing goods safely until they are needed for sale or use.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x09",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "In Commerce, the term for informing and persuading customers about goods and services through paid media is ____.",
+   "options": [
+    "Transportation",
+    "Sole proprietorship",
+    "Advertising",
+    "Partnership"
+   ],
+   "answer_index": 2,
+   "explanation": "Advertising is correct: it is informing and persuading customers about goods and services through paid media.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-commerce-x10",
+   "exam": "NECO",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "Identify the term that means moving goods and people from one place to another.",
+   "options": [
+    "Transportation",
+    "Sole proprietorship",
+    "Partnership",
+    "Limited liability company"
+   ],
+   "answer_index": 0,
+   "explanation": "Transportation is correct: it is moving goods and people from one place to another.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x01",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Accounting equation",
+   "prompt": "Which of the following terms best describes resources owned by a business that have future economic value?",
+   "options": [
+    "Assets",
+    "Liabilities",
+    "Capital",
+    "Revenue"
+   ],
+   "answer_index": 0,
+   "explanation": "Assets is correct: it is resources owned by a business that have future economic value.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x02",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Accounting equation",
+   "prompt": "What name is given to amounts owed by a business to outsiders?",
+   "options": [
+    "Capital",
+    "Revenue",
+    "Liabilities",
+    "Expenses"
+   ],
+   "answer_index": 2,
+   "explanation": "Liabilities is correct: it is amounts owed by a business to outsiders.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x03",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Accounting equation",
+   "prompt": "The owner's investment and claim in the business is known as ____.",
+   "options": [
+    "Revenue",
+    "Expenses",
+    "Ledger",
+    "Capital"
+   ],
+   "answer_index": 3,
+   "explanation": "Capital is correct: it is the owner's investment and claim in the business.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x04",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Income statement",
+   "prompt": "In Financial Accounting, the term for income earned from selling goods or providing services is ____.",
+   "options": [
+    "Expenses",
+    "Revenue",
+    "Ledger",
+    "Journal"
+   ],
+   "answer_index": 1,
+   "explanation": "Revenue is correct: it is income earned from selling goods or providing services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x05",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Income statement",
+   "prompt": "Identify the term that means costs incurred in running a business, such as rent and salaries.",
+   "options": [
+    "Ledger",
+    "Expenses",
+    "Journal",
+    "Trial balance"
+   ],
+   "answer_index": 1,
+   "explanation": "Expenses is correct: it is costs incurred in running a business, such as rent and salaries.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x06",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Books of account",
+   "prompt": "Which of the following terms best describes the book containing all the accounts of a business?",
+   "options": [
+    "Journal",
+    "Trial balance",
+    "Statement of financial position",
+    "Ledger"
+   ],
+   "answer_index": 3,
+   "explanation": "Ledger is correct: it is the book containing all the accounts of a business.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x07",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Books of account",
+   "prompt": "What name is given to the book of original entry where transactions are first recorded in date order?",
+   "options": [
+    "Journal",
+    "Trial balance",
+    "Statement of financial position",
+    "Depreciation"
+   ],
+   "answer_index": 0,
+   "explanation": "Journal is correct: it is the book of original entry where transactions are first recorded in date order.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x08",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Final accounts",
+   "prompt": "A list of ledger balances used to check that total debits equal total credits is known as ____.",
+   "options": [
+    "Statement of financial position",
+    "Depreciation",
+    "Trial balance",
+    "Trade receivables (debtors)"
+   ],
+   "answer_index": 2,
+   "explanation": "Trial balance is correct: it is a list of ledger balances used to check that total debits equal total credits.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x09",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Final accounts",
+   "prompt": "In Financial Accounting, the term for a statement showing assets, liabilities and capital at a particular date is ____.",
+   "options": [
+    "Depreciation",
+    "Trade receivables (debtors)",
+    "Statement of financial position",
+    "Trade payables (creditors)"
+   ],
+   "answer_index": 2,
+   "explanation": "Statement of financial position is correct: it is a statement showing assets, liabilities and capital at a particular date.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-financial-accounting-x10",
+   "exam": "NECO",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Adjustments",
+   "prompt": "Identify the term that means the systematic reduction in value of a fixed asset over its useful life.",
+   "options": [
+    "Depreciation",
+    "Trade receivables (debtors)",
+    "Trade payables (creditors)",
+    "Inventory (stock)"
+   ],
+   "answer_index": 0,
+   "explanation": "Depreciation is correct: it is the systematic reduction in value of a fixed asset over its useful life.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x01",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Market segmentation",
+   "prompt": "Which of the following terms best describes dividing a market into groups of consumers with similar needs?",
+   "options": [
+    "Target market",
+    "Product",
+    "Market segmentation",
+    "Price"
+   ],
+   "answer_index": 2,
+   "explanation": "Market segmentation is correct: it is dividing a market into groups of consumers with similar needs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x02",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Target market",
+   "prompt": "What name is given to the specific group of consumers a business aims to sell to?",
+   "options": [
+    "Product",
+    "Price",
+    "Place (distribution)",
+    "Target market"
+   ],
+   "answer_index": 3,
+   "explanation": "Target market is correct: it is the specific group of consumers a business aims to sell to.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x03",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "The good or service offered to satisfy consumer needs is known as ____.",
+   "options": [
+    "Price",
+    "Product",
+    "Place (distribution)",
+    "Promotion"
+   ],
+   "answer_index": 1,
+   "explanation": "Product is correct: it is the good or service offered to satisfy consumer needs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x04",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "In Marketing, the term for the amount charged for a product or service is ____.",
+   "options": [
+    "Place (distribution)",
+    "Price",
+    "Promotion",
+    "Branding"
+   ],
+   "answer_index": 1,
+   "explanation": "Price is correct: it is the amount charged for a product or service.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x05",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "Identify the term that means how and where a product is made available to consumers.",
+   "options": [
+    "Promotion",
+    "Branding",
+    "Packaging",
+    "Place (distribution)"
+   ],
+   "answer_index": 3,
+   "explanation": "Place (distribution) is correct: it is how and where a product is made available to consumers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x06",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "Which of the following terms best describes activities used to inform and persuade consumers to buy?",
+   "options": [
+    "Promotion",
+    "Branding",
+    "Packaging",
+    "Market research"
+   ],
+   "answer_index": 0,
+   "explanation": "Promotion is correct: it is activities used to inform and persuade consumers to buy.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x07",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Branding",
+   "prompt": "What name is given to creating a distinct name, symbol or identity for a product?",
+   "options": [
+    "Packaging",
+    "Market research",
+    "Branding",
+    "Consumer behaviour"
+   ],
+   "answer_index": 2,
+   "explanation": "Branding is correct: it is creating a distinct name, symbol or identity for a product.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x08",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Packaging",
+   "prompt": "Wrapping or container that protects a product and attracts buyers is known as ____.",
+   "options": [
+    "Market research",
+    "Consumer behaviour",
+    "Packaging",
+    "Advertising"
+   ],
+   "answer_index": 2,
+   "explanation": "Packaging is correct: it is wrapping or container that protects a product and attracts buyers.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x09",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Market research",
+   "prompt": "In Marketing, the term for gathering and analysing information about consumers and competitors is ____.",
+   "options": [
+    "Market research",
+    "Consumer behaviour",
+    "Advertising",
+    "Sales promotion"
+   ],
+   "answer_index": 0,
+   "explanation": "Market research is correct: it is gathering and analysing information about consumers and competitors.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-marketing-x10",
+   "exam": "NECO",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Consumer behaviour",
+   "prompt": "Identify the term that means the study of how individuals choose, buy and use products.",
+   "options": [
+    "Advertising",
+    "Sales promotion",
+    "Personal selling",
+    "Consumer behaviour"
+   ],
+   "answer_index": 3,
+   "explanation": "Consumer behaviour is correct: it is the study of how individuals choose, buy and use products.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x01",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "Which of the following terms best describes legal membership of a country with rights and duties?",
+   "options": [
+    "Constitution",
+    "Democracy",
+    "Rule of law",
+    "Citizenship"
+   ],
+   "answer_index": 3,
+   "explanation": "Citizenship is correct: it is legal membership of a country with rights and duties.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x02",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Constitution",
+   "prompt": "What name is given to the supreme law that sets out how a country is governed?",
+   "options": [
+    "Democracy",
+    "Constitution",
+    "Rule of law",
+    "Human rights"
+   ],
+   "answer_index": 1,
+   "explanation": "Constitution is correct: it is the supreme law that sets out how a country is governed.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x03",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Democracy",
+   "prompt": "Government by the people, usually through elected representatives is known as ____.",
+   "options": [
+    "Democracy",
+    "Rule of law",
+    "Human rights",
+    "Suffrage (franchise)"
+   ],
+   "answer_index": 0,
+   "explanation": "Democracy is correct: it is government by the people, usually through elected representatives.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x04",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Rule of law",
+   "prompt": "In Civic Education, the term for the principle that everyone, including leaders, is subject to the law is ____.",
+   "options": [
+    "Human rights",
+    "Suffrage (franchise)",
+    "Rule of law",
+    "Election"
+   ],
+   "answer_index": 2,
+   "explanation": "Rule of law is correct: it is the principle that everyone, including leaders, is subject to the law.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x05",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Human rights",
+   "prompt": "Identify the term that means basic rights and freedoms belonging to every human being.",
+   "options": [
+    "Suffrage (franchise)",
+    "Election",
+    "Political party",
+    "Human rights"
+   ],
+   "answer_index": 3,
+   "explanation": "Human rights is correct: it is basic rights and freedoms belonging to every human being.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x06",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Elections",
+   "prompt": "Which of the following terms best describes the right to vote in elections?",
+   "options": [
+    "Election",
+    "Suffrage (franchise)",
+    "Political party",
+    "Legislature"
+   ],
+   "answer_index": 1,
+   "explanation": "Suffrage (franchise) is correct: it is the right to vote in elections.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x07",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Elections",
+   "prompt": "What name is given to the process of choosing leaders by voting?",
+   "options": [
+    "Political party",
+    "Election",
+    "Legislature",
+    "Executive"
+   ],
+   "answer_index": 1,
+   "explanation": "Election is correct: it is the process of choosing leaders by voting.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x08",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Political parties",
+   "prompt": "An organised group seeking to gain political power through elections is known as ____.",
+   "options": [
+    "Legislature",
+    "Executive",
+    "Judiciary",
+    "Political party"
+   ],
+   "answer_index": 3,
+   "explanation": "Political party is correct: it is an organised group seeking to gain political power through elections.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x09",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Arms of government",
+   "prompt": "In Civic Education, the term for the arm of government that makes laws is ____.",
+   "options": [
+    "Legislature",
+    "Executive",
+    "Judiciary",
+    "Local government"
+   ],
+   "answer_index": 0,
+   "explanation": "Legislature is correct: it is the arm of government that makes laws.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-civic-education-x10",
+   "exam": "NECO",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Arms of government",
+   "prompt": "Identify the term that means the arm of government that implements laws and runs day-to-day administration.",
+   "options": [
+    "Judiciary",
+    "Local government",
+    "Executive",
+    "Federalism"
+   ],
+   "answer_index": 2,
+   "explanation": "Executive is correct: it is the arm of government that implements laws and runs day-to-day administration.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x01",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Computer components",
+   "prompt": "Which of the following terms best describes the physical parts of a computer that can be seen and touched?",
+   "options": [
+    "Software",
+    "Central Processing Unit (CPU)",
+    "Hardware",
+    "Random Access Memory (RAM)"
+   ],
+   "answer_index": 2,
+   "explanation": "Hardware is correct: it is the physical parts of a computer that can be seen and touched.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x02",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Computer components",
+   "prompt": "What name is given to programs and instructions that tell a computer what to do?",
+   "options": [
+    "Software",
+    "Central Processing Unit (CPU)",
+    "Random Access Memory (RAM)",
+    "Read Only Memory (ROM)"
+   ],
+   "answer_index": 0,
+   "explanation": "Software is correct: it is programs and instructions that tell a computer what to do.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x03",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Computer components",
+   "prompt": "The main chip that fetches, decodes and executes instructions is known as ____.",
+   "options": [
+    "Random Access Memory (RAM)",
+    "Read Only Memory (ROM)",
+    "Input device",
+    "Central Processing Unit (CPU)"
+   ],
+   "answer_index": 3,
+   "explanation": "Central Processing Unit (CPU) is correct: it is the main chip that fetches, decodes and executes instructions.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x04",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Memory",
+   "prompt": "In Computer Studies, the term for temporary, volatile memory holding data and programs currently in use is ____.",
+   "options": [
+    "Read Only Memory (ROM)",
+    "Random Access Memory (RAM)",
+    "Input device",
+    "Output device"
+   ],
+   "answer_index": 1,
+   "explanation": "Random Access Memory (RAM) is correct: it is temporary, volatile memory holding data and programs currently in use.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x05",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Memory",
+   "prompt": "Identify the term that means permanent memory holding start-up instructions that cannot easily be changed.",
+   "options": [
+    "Read Only Memory (ROM)",
+    "Input device",
+    "Output device",
+    "Operating system"
+   ],
+   "answer_index": 0,
+   "explanation": "Read Only Memory (ROM) is correct: it is permanent memory holding start-up instructions that cannot easily be changed.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x06",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Devices",
+   "prompt": "Which of the following terms best describes a device used to enter data into a computer, such as a keyboard?",
+   "options": [
+    "Output device",
+    "Operating system",
+    "Input device",
+    "Application software"
+   ],
+   "answer_index": 2,
+   "explanation": "Input device is correct: it is a device used to enter data into a computer, such as a keyboard.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x07",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Devices",
+   "prompt": "What name is given to a device that presents processed information, such as a monitor or printer?",
+   "options": [
+    "Operating system",
+    "Application software",
+    "Programming language",
+    "Output device"
+   ],
+   "answer_index": 3,
+   "explanation": "Output device is correct: it is a device that presents processed information, such as a monitor or printer.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x08",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Software",
+   "prompt": "Software that manages computer hardware and provides a platform for applications is known as ____.",
+   "options": [
+    "Application software",
+    "Operating system",
+    "Programming language",
+    "Algorithm"
+   ],
+   "answer_index": 1,
+   "explanation": "Operating system is correct: it is software that manages computer hardware and provides a platform for applications.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x09",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Software",
+   "prompt": "In Computer Studies, the term for software designed for a specific user task, such as word processing is ____.",
+   "options": [
+    "Programming language",
+    "Application software",
+    "Algorithm",
+    "Flowchart"
+   ],
+   "answer_index": 1,
+   "explanation": "Application software is correct: it is software designed for a specific user task, such as word processing.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-computer-studies-x10",
+   "exam": "NECO",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Programming",
+   "prompt": "Identify the term that means a formal language used to write instructions for a computer.",
+   "options": [
+    "Algorithm",
+    "Flowchart",
+    "Database",
+    "Programming language"
+   ],
+   "answer_index": 3,
+   "explanation": "Programming language is correct: it is a formal language used to write instructions for a computer.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x01",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data concepts",
+   "prompt": "Which of the following terms best describes raw facts and figures that have not yet been processed?",
+   "options": [
+    "Information",
+    "Input",
+    "Data",
+    "Processing"
+   ],
+   "answer_index": 2,
+   "explanation": "Data is correct: it is raw facts and figures that have not yet been processed.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x02",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data concepts",
+   "prompt": "What name is given to processed data that is meaningful and useful for decision-making?",
+   "options": [
+    "Input",
+    "Processing",
+    "Information",
+    "Output"
+   ],
+   "answer_index": 2,
+   "explanation": "Information is correct: it is processed data that is meaningful and useful for decision-making.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x03",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data processing cycle",
+   "prompt": "Data entered into a computer system for processing is known as ____.",
+   "options": [
+    "Input",
+    "Processing",
+    "Output",
+    "Storage"
+   ],
+   "answer_index": 0,
+   "explanation": "Input is correct: it is data entered into a computer system for processing.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x04",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data processing cycle",
+   "prompt": "In Data Processing, the term for manipulating data to produce meaningful information is ____.",
+   "options": [
+    "Output",
+    "Storage",
+    "File",
+    "Processing"
+   ],
+   "answer_index": 3,
+   "explanation": "Processing is correct: it is manipulating data to produce meaningful information.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x05",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data processing cycle",
+   "prompt": "Identify the term that means the result produced after data has been processed.",
+   "options": [
+    "Storage",
+    "Output",
+    "File",
+    "Record"
+   ],
+   "answer_index": 1,
+   "explanation": "Output is correct: it is the result produced after data has been processed.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x06",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data processing cycle",
+   "prompt": "Which of the following terms best describes keeping data and information for future use?",
+   "options": [
+    "Storage",
+    "File",
+    "Record",
+    "Field"
+   ],
+   "answer_index": 0,
+   "explanation": "Storage is correct: it is keeping data and information for future use.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x07",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "File organisation",
+   "prompt": "What name is given to a collection of related records stored under one name?",
+   "options": [
+    "Record",
+    "Field",
+    "File",
+    "Database"
+   ],
+   "answer_index": 2,
+   "explanation": "File is correct: it is a collection of related records stored under one name.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x08",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "File organisation",
+   "prompt": "A collection of related fields about one person or item is known as ____.",
+   "options": [
+    "Field",
+    "Database",
+    "Spreadsheet",
+    "Record"
+   ],
+   "answer_index": 3,
+   "explanation": "Record is correct: it is a collection of related fields about one person or item.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x09",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "File organisation",
+   "prompt": "In Data Processing, the term for a single item of data within a record, such as a surname is ____.",
+   "options": [
+    "Database",
+    "Field",
+    "Spreadsheet",
+    "Sorting"
+   ],
+   "answer_index": 1,
+   "explanation": "Field is correct: it is a single item of data within a record, such as a surname.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-data-processing-x10",
+   "exam": "NECO",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Applications",
+   "prompt": "Identify the term that means an organised collection of related data that can be searched and updated.",
+   "options": [
+    "Spreadsheet",
+    "Database",
+    "Sorting",
+    "Filtering"
+   ],
+   "answer_index": 1,
+   "explanation": "Database is correct: it is an organised collection of related data that can be searched and updated.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x01",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Cropping systems",
+   "prompt": "Which of the following terms best describes growing different crops in a planned sequence on the same land?",
+   "options": [
+    "Mixed farming",
+    "Crop rotation",
+    "Irrigation",
+    "Fertilizer"
+   ],
+   "answer_index": 1,
+   "explanation": "Crop rotation is correct: it is growing different crops in a planned sequence on the same land.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x02",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Farming systems",
+   "prompt": "What name is given to raising crops and livestock together on the same farm?",
+   "options": [
+    "Irrigation",
+    "Mixed farming",
+    "Fertilizer",
+    "Manure"
+   ],
+   "answer_index": 1,
+   "explanation": "Mixed farming is correct: it is raising crops and livestock together on the same farm.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x03",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Water management",
+   "prompt": "Supplying water to crops artificially during dry periods is known as ____.",
+   "options": [
+    "Fertilizer",
+    "Manure",
+    "Pest",
+    "Irrigation"
+   ],
+   "answer_index": 3,
+   "explanation": "Irrigation is correct: it is supplying water to crops artificially during dry periods.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x04",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil fertility",
+   "prompt": "In Agricultural Science, the term for a substance added to soil to supply plant nutrients, often manufactured is ____.",
+   "options": [
+    "Fertilizer",
+    "Manure",
+    "Pest",
+    "Weed"
+   ],
+   "answer_index": 0,
+   "explanation": "Fertilizer is correct: it is a substance added to soil to supply plant nutrients, often manufactured.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x05",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil fertility",
+   "prompt": "Identify the term that means organic material from animal dung or decayed plants added to improve soil.",
+   "options": [
+    "Pest",
+    "Weed",
+    "Manure",
+    "Livestock"
+   ],
+   "answer_index": 2,
+   "explanation": "Manure is correct: it is organic material from animal dung or decayed plants added to improve soil.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x06",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop protection",
+   "prompt": "Which of the following terms best describes an organism that damages crops or livestock and reduces yield?",
+   "options": [
+    "Weed",
+    "Livestock",
+    "Pest",
+    "Poultry"
+   ],
+   "answer_index": 2,
+   "explanation": "Pest is correct: it is an organism that damages crops or livestock and reduces yield.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x07",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop protection",
+   "prompt": "What name is given to an unwanted plant growing where it is not desired and competing with crops?",
+   "options": [
+    "Weed",
+    "Livestock",
+    "Poultry",
+    "Aquaculture (fish farming)"
+   ],
+   "answer_index": 0,
+   "explanation": "Weed is correct: it is an unwanted plant growing where it is not desired and competing with crops.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x08",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal production",
+   "prompt": "Farm animals kept for meat, milk, eggs, wool or work is known as ____.",
+   "options": [
+    "Poultry",
+    "Aquaculture (fish farming)",
+    "Soil erosion",
+    "Livestock"
+   ],
+   "answer_index": 3,
+   "explanation": "Livestock is correct: it is farm animals kept for meat, milk, eggs, wool or work.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x09",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal production",
+   "prompt": "In Agricultural Science, the term for domestic birds such as chickens, ducks and turkeys kept for eggs and meat is ____.",
+   "options": [
+    "Aquaculture (fish farming)",
+    "Poultry",
+    "Soil erosion",
+    "Afforestation"
+   ],
+   "answer_index": 1,
+   "explanation": "Poultry is correct: it is domestic birds such as chickens, ducks and turkeys kept for eggs and meat.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-agricultural-science-x10",
+   "exam": "NECO",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal production",
+   "prompt": "Identify the term that means rearing fish and other aquatic organisms under controlled conditions.",
+   "options": [
+    "Aquaculture (fish farming)",
+    "Soil erosion",
+    "Afforestation",
+    "Deforestation"
+   ],
+   "answer_index": 0,
+   "explanation": "Aquaculture (fish farming) is correct: it is rearing fish and other aquatic organisms under controlled conditions.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x01",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Balanced diet",
+   "prompt": "Which of the following terms best describes a diet containing all nutrients in correct proportions for health?",
+   "options": [
+    "Carbohydrate",
+    "Protein",
+    "Fat (lipid)",
+    "Balanced diet"
+   ],
+   "answer_index": 3,
+   "explanation": "Balanced diet is correct: it is a diet containing all nutrients in correct proportions for health.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x02",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "What name is given to the nutrient that mainly provides energy, found in yam, rice and bread?",
+   "options": [
+    "Protein",
+    "Carbohydrate",
+    "Fat (lipid)",
+    "Vitamins"
+   ],
+   "answer_index": 1,
+   "explanation": "Carbohydrate is correct: it is the nutrient that mainly provides energy, found in yam, rice and bread.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x03",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "The nutrient mainly needed for growth and repair of body tissues is known as ____.",
+   "options": [
+    "Protein",
+    "Fat (lipid)",
+    "Vitamins",
+    "Minerals"
+   ],
+   "answer_index": 0,
+   "explanation": "Protein is correct: it is the nutrient mainly needed for growth and repair of body tissues.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x04",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "In Food and Nutrition, the term for the nutrient that provides concentrated energy and insulation, found in oils and butter is ____.",
+   "options": [
+    "Vitamins",
+    "Minerals",
+    "Fat (lipid)",
+    "Nutrient"
+   ],
+   "answer_index": 2,
+   "explanation": "Fat (lipid) is correct: it is the nutrient that provides concentrated energy and insulation, found in oils and butter.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x05",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "Identify the term that means organic substances needed in small amounts to protect the body and regulate processes.",
+   "options": [
+    "Minerals",
+    "Nutrient",
+    "Malnutrition",
+    "Vitamins"
+   ],
+   "answer_index": 3,
+   "explanation": "Vitamins is correct: it is organic substances needed in small amounts to protect the body and regulate processes.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x06",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "Which of the following terms best describes inorganic substances such as iron and calcium needed in small amounts?",
+   "options": [
+    "Nutrient",
+    "Minerals",
+    "Malnutrition",
+    "Food preservation"
+   ],
+   "answer_index": 1,
+   "explanation": "Minerals is correct: it is inorganic substances such as iron and calcium needed in small amounts.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x07",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "What name is given to a substance in food that the body needs for growth, energy and health?",
+   "options": [
+    "Malnutrition",
+    "Nutrient",
+    "Food preservation",
+    "Refrigeration"
+   ],
+   "answer_index": 1,
+   "explanation": "Nutrient is correct: it is a substance in food that the body needs for growth, energy and health.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x08",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrition disorders",
+   "prompt": "Ill health resulting from lack, excess or imbalance of nutrients is known as ____.",
+   "options": [
+    "Food preservation",
+    "Refrigeration",
+    "Dehydration (drying)",
+    "Malnutrition"
+   ],
+   "answer_index": 3,
+   "explanation": "Malnutrition is correct: it is ill health resulting from lack, excess or imbalance of nutrients.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x09",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food preservation",
+   "prompt": "In Food and Nutrition, the term for treating and storing food to prevent spoilage and extend shelf life is ____.",
+   "options": [
+    "Food preservation",
+    "Refrigeration",
+    "Dehydration (drying)",
+    "Pasteurisation"
+   ],
+   "answer_index": 0,
+   "explanation": "Food preservation is correct: it is treating and storing food to prevent spoilage and extend shelf life.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-food-and-nutrition-x10",
+   "exam": "NECO",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food preservation",
+   "prompt": "Identify the term that means keeping food at low temperature to slow microbial growth.",
+   "options": [
+    "Dehydration (drying)",
+    "Pasteurisation",
+    "Refrigeration",
+    "Food hygiene"
+   ],
+   "answer_index": 2,
+   "explanation": "Refrigeration is correct: it is keeping food at low temperature to slow microbial growth.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x01",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Projection",
+   "prompt": "Which of the following terms best describes drawing an object in two dimensions showing front, top and side views?",
+   "options": [
+    "Orthographic projection",
+    "Isometric drawing",
+    "Plan",
+    "Elevation"
+   ],
+   "answer_index": 0,
+   "explanation": "Orthographic projection is correct: it is drawing an object in two dimensions showing front, top and side views.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x02",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Projection",
+   "prompt": "What name is given to a pictorial drawing showing three sides of an object with axes at 120 degrees?",
+   "options": [
+    "Plan",
+    "Elevation",
+    "Sectional view",
+    "Isometric drawing"
+   ],
+   "answer_index": 3,
+   "explanation": "Isometric drawing is correct: it is a pictorial drawing showing three sides of an object with axes at 120 degrees.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x03",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Views",
+   "prompt": "The view of an object seen from directly above is known as ____.",
+   "options": [
+    "Elevation",
+    "Plan",
+    "Sectional view",
+    "Scale"
+   ],
+   "answer_index": 1,
+   "explanation": "Plan is correct: it is the view of an object seen from directly above.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x04",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Views",
+   "prompt": "In Technical Drawing, the term for the view of an object seen from the front or side is ____.",
+   "options": [
+    "Elevation",
+    "Sectional view",
+    "Scale",
+    "Dimension line"
+   ],
+   "answer_index": 0,
+   "explanation": "Elevation is correct: it is the view of an object seen from the front or side.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x05",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Views",
+   "prompt": "Identify the term that means a view showing the inside of an object as if cut through.",
+   "options": [
+    "Scale",
+    "Dimension line",
+    "Sectional view",
+    "Centre line"
+   ],
+   "answer_index": 2,
+   "explanation": "Sectional view is correct: it is a view showing the inside of an object as if cut through.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x06",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Drawing practice",
+   "prompt": "Which of the following terms best describes the ratio between drawing size and actual object size?",
+   "options": [
+    "Dimension line",
+    "Centre line",
+    "Hidden detail line",
+    "Scale"
+   ],
+   "answer_index": 3,
+   "explanation": "Scale is correct: it is the ratio between drawing size and actual object size.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x07",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Lines",
+   "prompt": "What name is given to a line with arrowheads showing the measurement of a feature?",
+   "options": [
+    "Centre line",
+    "Dimension line",
+    "Hidden detail line",
+    "Construction line"
+   ],
+   "answer_index": 1,
+   "explanation": "Dimension line is correct: it is a line with arrowheads showing the measurement of a feature.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x08",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Lines",
+   "prompt": "A long-short dashed line marking the axis of symmetry or centre of a circle is known as ____.",
+   "options": [
+    "Hidden detail line",
+    "Centre line",
+    "Construction line",
+    "Compass"
+   ],
+   "answer_index": 1,
+   "explanation": "Centre line is correct: it is a long-short dashed line marking the axis of symmetry or centre of a circle.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x09",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Lines",
+   "prompt": "In Technical Drawing, the term for a dashed line showing edges that are not visible in that view is ____.",
+   "options": [
+    "Construction line",
+    "Compass",
+    "Set square",
+    "Hidden detail line"
+   ],
+   "answer_index": 3,
+   "explanation": "Hidden detail line is correct: it is a dashed line showing edges that are not visible in that view.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-technical-drawing-x10",
+   "exam": "NECO",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Lines",
+   "prompt": "Identify the term that means a light line used as a guide when setting out a drawing.",
+   "options": [
+    "Construction line",
+    "Compass",
+    "Set square",
+    "Protractor"
+   ],
+   "answer_index": 0,
+   "explanation": "Construction line is correct: it is a light line used as a guide when setting out a drawing.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x01",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "Which of the following terms best describes a mark made by a moving point, used to define shape and direction?",
+   "options": [
+    "Colour",
+    "Texture",
+    "Shape",
+    "Line"
+   ],
+   "answer_index": 3,
+   "explanation": "Line is correct: it is a mark made by a moving point, used to define shape and direction.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x02",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "What name is given to the element of art produced by reflected light, described by hue such as red or blue?",
+   "options": [
+    "Texture",
+    "Colour",
+    "Shape",
+    "Form"
+   ],
+   "answer_index": 1,
+   "explanation": "Colour is correct: it is the element of art produced by reflected light, described by hue such as red or blue.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x03",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "The surface quality of an artwork, how it feels or appears to feel is known as ____.",
+   "options": [
+    "Shape",
+    "Texture",
+    "Form",
+    "Space"
+   ],
+   "answer_index": 1,
+   "explanation": "Texture is correct: it is the surface quality of an artwork, how it feels or appears to feel.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x04",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "In Visual Art, the term for a two-dimensional enclosed area, such as a circle or square is ____.",
+   "options": [
+    "Form",
+    "Space",
+    "Value (tone)",
+    "Shape"
+   ],
+   "answer_index": 3,
+   "explanation": "Shape is correct: it is a two-dimensional enclosed area, such as a circle or square.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x05",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "Identify the term that means a three-dimensional object having height, width and depth.",
+   "options": [
+    "Form",
+    "Space",
+    "Value (tone)",
+    "Balance"
+   ],
+   "answer_index": 0,
+   "explanation": "Form is correct: it is a three-dimensional object having height, width and depth.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x06",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "Which of the following terms best describes the area around, between and within objects in an artwork?",
+   "options": [
+    "Value (tone)",
+    "Balance",
+    "Space",
+    "Contrast"
+   ],
+   "answer_index": 2,
+   "explanation": "Space is correct: it is the area around, between and within objects in an artwork.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x07",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "What name is given to the lightness or darkness of a colour?",
+   "options": [
+    "Balance",
+    "Contrast",
+    "Value (tone)",
+    "Harmony"
+   ],
+   "answer_index": 2,
+   "explanation": "Value (tone) is correct: it is the lightness or darkness of a colour.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x08",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Principles of design",
+   "prompt": "The arrangement of elements to create a sense of stability in an artwork is known as ____.",
+   "options": [
+    "Balance",
+    "Contrast",
+    "Harmony",
+    "Rhythm"
+   ],
+   "answer_index": 0,
+   "explanation": "Balance is correct: it is the arrangement of elements to create a sense of stability in an artwork.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x09",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Principles of design",
+   "prompt": "In Visual Art, the term for the use of opposing elements, such as light against dark, for emphasis is ____.",
+   "options": [
+    "Harmony",
+    "Rhythm",
+    "Sculpture",
+    "Contrast"
+   ],
+   "answer_index": 3,
+   "explanation": "Contrast is correct: it is the use of opposing elements, such as light against dark, for emphasis.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-visual-art-x10",
+   "exam": "NECO",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Principles of design",
+   "prompt": "Identify the term that means pleasing agreement among elements of an artwork.",
+   "options": [
+    "Rhythm",
+    "Harmony",
+    "Sculpture",
+    "Painting"
+   ],
+   "answer_index": 1,
+   "explanation": "Harmony is correct: it is pleasing agreement among elements of an artwork.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x01",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Which of the following terms best describes a succession of musical notes forming a recognisable tune?",
+   "options": [
+    "Melody",
+    "Rhythm",
+    "Tempo",
+    "Pitch"
+   ],
+   "answer_index": 0,
+   "explanation": "Melody is correct: it is a succession of musical notes forming a recognisable tune.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x02",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "What name is given to the pattern of sounds and silences in time in music?",
+   "options": [
+    "Tempo",
+    "Pitch",
+    "Dynamics",
+    "Rhythm"
+   ],
+   "answer_index": 3,
+   "explanation": "Rhythm is correct: it is the pattern of sounds and silences in time in music.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x03",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "The speed at which a piece of music is played is known as ____.",
+   "options": [
+    "Pitch",
+    "Tempo",
+    "Dynamics",
+    "Harmony"
+   ],
+   "answer_index": 1,
+   "explanation": "Tempo is correct: it is the speed at which a piece of music is played.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x04",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "In Music, the term for how high or low a musical sound is is ____.",
+   "options": [
+    "Pitch",
+    "Dynamics",
+    "Harmony",
+    "Timbre"
+   ],
+   "answer_index": 0,
+   "explanation": "Pitch is correct: it is how high or low a musical sound is.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x05",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Identify the term that means how loud or soft music is played.",
+   "options": [
+    "Harmony",
+    "Timbre",
+    "Dynamics",
+    "Beat"
+   ],
+   "answer_index": 2,
+   "explanation": "Dynamics is correct: it is how loud or soft music is played.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x06",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Which of the following terms best describes the combination of notes sounded together to support a melody?",
+   "options": [
+    "Timbre",
+    "Beat",
+    "Bar (measure)",
+    "Harmony"
+   ],
+   "answer_index": 3,
+   "explanation": "Harmony is correct: it is the combination of notes sounded together to support a melody.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x07",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "What name is given to the distinctive quality or colour of a musical sound or instrument?",
+   "options": [
+    "Beat",
+    "Timbre",
+    "Bar (measure)",
+    "Scale"
+   ],
+   "answer_index": 1,
+   "explanation": "Timbre is correct: it is the distinctive quality or colour of a musical sound or instrument.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x08",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Rhythm",
+   "prompt": "The regular pulse underlying a piece of music is known as ____.",
+   "options": [
+    "Bar (measure)",
+    "Beat",
+    "Scale",
+    "Octave"
+   ],
+   "answer_index": 1,
+   "explanation": "Beat is correct: it is the regular pulse underlying a piece of music.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x09",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Notation",
+   "prompt": "In Music, the term for a unit of music between two bar lines containing a set number of beats is ____.",
+   "options": [
+    "Scale",
+    "Octave",
+    "Chord",
+    "Bar (measure)"
+   ],
+   "answer_index": 3,
+   "explanation": "Bar (measure) is correct: it is a unit of music between two bar lines containing a set number of beats.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-music-x10",
+   "exam": "NECO",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Theory",
+   "prompt": "Identify the term that means a series of notes arranged in ascending or descending order of pitch.",
+   "options": [
+    "Scale",
+    "Octave",
+    "Chord",
+    "Treble clef"
+   ],
+   "answer_index": 0,
+   "explanation": "Scale is correct: it is a series of notes arranged in ascending or descending order of pitch.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x01",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: school",
+   "prompt": "Which of the following terms best describes the French word meaning 'school'?",
+   "options": [
+    "livre",
+    "maison",
+    "école",
+    "famille"
+   ],
+   "answer_index": 2,
+   "explanation": "école is correct: it is the French word meaning 'school'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x02",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: school",
+   "prompt": "What name is given to the French word meaning 'book'?",
+   "options": [
+    "maison",
+    "famille",
+    "ami",
+    "livre"
+   ],
+   "answer_index": 3,
+   "explanation": "livre is correct: it is the French word meaning 'book'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x03",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: home",
+   "prompt": "The French word meaning 'house' is known as ____.",
+   "options": [
+    "famille",
+    "maison",
+    "ami",
+    "professeur"
+   ],
+   "answer_index": 1,
+   "explanation": "maison is correct: it is the French word meaning 'house'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x04",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: family",
+   "prompt": "In French, the term for the French word meaning 'family' is ____.",
+   "options": [
+    "ami",
+    "famille",
+    "professeur",
+    "élève"
+   ],
+   "answer_index": 1,
+   "explanation": "famille is correct: it is the French word meaning 'family'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x05",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: people",
+   "prompt": "Identify the term that means the French word meaning 'friend' (masculine).",
+   "options": [
+    "professeur",
+    "élève",
+    "marché",
+    "ami"
+   ],
+   "answer_index": 3,
+   "explanation": "ami is correct: it is the French word meaning 'friend' (masculine).",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x06",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: school",
+   "prompt": "Which of the following terms best describes the French word meaning 'teacher'?",
+   "options": [
+    "professeur",
+    "élève",
+    "marché",
+    "eau"
+   ],
+   "answer_index": 0,
+   "explanation": "professeur is correct: it is the French word meaning 'teacher'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x07",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: school",
+   "prompt": "What name is given to the French word meaning 'pupil' or 'student'?",
+   "options": [
+    "marché",
+    "eau",
+    "élève",
+    "pain"
+   ],
+   "answer_index": 2,
+   "explanation": "élève is correct: it is the French word meaning 'pupil' or 'student'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x08",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: places",
+   "prompt": "The French word meaning 'market' is known as ____.",
+   "options": [
+    "eau",
+    "pain",
+    "marché",
+    "bonjour"
+   ],
+   "answer_index": 2,
+   "explanation": "marché is correct: it is the French word meaning 'market'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x09",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: food and drink",
+   "prompt": "In French, the term for the French word meaning 'water' is ____.",
+   "options": [
+    "eau",
+    "pain",
+    "bonjour",
+    "merci"
+   ],
+   "answer_index": 0,
+   "explanation": "eau is correct: it is the French word meaning 'water'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-french-x10",
+   "exam": "NECO",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary: food and drink",
+   "prompt": "Identify the term that means the French word meaning 'bread'.",
+   "options": [
+    "bonjour",
+    "merci",
+    "s'il vous plaît",
+    "pain"
+   ],
+   "answer_index": 3,
+   "explanation": "pain is correct: it is the French word meaning 'bread'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x01",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: home",
+   "prompt": "Which of the following terms best describes the Yoruba word meaning 'house' or 'home'?",
+   "options": [
+    "ìwé",
+    "omi",
+    "ilé",
+    "oúnjẹ"
+   ],
+   "answer_index": 2,
+   "explanation": "ilé is correct: it is the Yoruba word meaning 'house' or 'home'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x02",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: school",
+   "prompt": "What name is given to the Yoruba word meaning 'book'?",
+   "options": [
+    "omi",
+    "oúnjẹ",
+    "ìwé",
+    "ọ̀rẹ́"
+   ],
+   "answer_index": 2,
+   "explanation": "ìwé is correct: it is the Yoruba word meaning 'book'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x03",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: food and drink",
+   "prompt": "The Yoruba word meaning 'water' is known as ____.",
+   "options": [
+    "omi",
+    "oúnjẹ",
+    "ọ̀rẹ́",
+    "olùkọ́"
+   ],
+   "answer_index": 0,
+   "explanation": "omi is correct: it is the Yoruba word meaning 'water'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x04",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: food and drink",
+   "prompt": "In Yoruba Language, the term for the Yoruba word meaning 'food' is ____.",
+   "options": [
+    "ọ̀rẹ́",
+    "olùkọ́",
+    "akẹ́kọ̀ọ́",
+    "oúnjẹ"
+   ],
+   "answer_index": 3,
+   "explanation": "oúnjẹ is correct: it is the Yoruba word meaning 'food'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x05",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: people",
+   "prompt": "Identify the term that means the Yoruba word meaning 'friend'.",
+   "options": [
+    "olùkọ́",
+    "ọ̀rẹ́",
+    "akẹ́kọ̀ọ́",
+    "ọjà"
+   ],
+   "answer_index": 1,
+   "explanation": "ọ̀rẹ́ is correct: it is the Yoruba word meaning 'friend'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x06",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: school",
+   "prompt": "Which of the following terms best describes the Yoruba word meaning 'teacher'?",
+   "options": [
+    "olùkọ́",
+    "akẹ́kọ̀ọ́",
+    "ọjà",
+    "ìyá"
+   ],
+   "answer_index": 0,
+   "explanation": "olùkọ́ is correct: it is the Yoruba word meaning 'teacher'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x07",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: school",
+   "prompt": "What name is given to the Yoruba word meaning 'student' or 'learner'?",
+   "options": [
+    "ọjà",
+    "ìyá",
+    "akẹ́kọ̀ọ́",
+    "bàbá"
+   ],
+   "answer_index": 2,
+   "explanation": "akẹ́kọ̀ọ́ is correct: it is the Yoruba word meaning 'student' or 'learner'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x08",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: places",
+   "prompt": "The Yoruba word meaning 'market' is known as ____.",
+   "options": [
+    "ìyá",
+    "bàbá",
+    "ọmọ",
+    "ọjà"
+   ],
+   "answer_index": 3,
+   "explanation": "ọjà is correct: it is the Yoruba word meaning 'market'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x09",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: family",
+   "prompt": "In Yoruba Language, the term for the Yoruba word meaning 'mother' is ____.",
+   "options": [
+    "bàbá",
+    "ìyá",
+    "ọmọ",
+    "ẹ ṣé"
+   ],
+   "answer_index": 1,
+   "explanation": "ìyá is correct: it is the Yoruba word meaning 'mother'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-yoruba-language-x10",
+   "exam": "NECO",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary: family",
+   "prompt": "Identify the term that means the Yoruba word meaning 'father'.",
+   "options": [
+    "ọmọ",
+    "bàbá",
+    "ẹ ṣé",
+    "káàbọ̀"
+   ],
+   "answer_index": 1,
+   "explanation": "bàbá is correct: it is the Yoruba word meaning 'father'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x01",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Physical fitness",
+   "prompt": "Which of the following terms best describes the ability of the body to carry out daily tasks without undue fatigue?",
+   "options": [
+    "Endurance",
+    "Flexibility",
+    "Physical fitness",
+    "Muscular strength"
+   ],
+   "answer_index": 2,
+   "explanation": "Physical fitness is correct: it is the ability of the body to carry out daily tasks without undue fatigue.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x02",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "What name is given to the ability to sustain physical activity for a long time?",
+   "options": [
+    "Endurance",
+    "Flexibility",
+    "Muscular strength",
+    "Speed"
+   ],
+   "answer_index": 0,
+   "explanation": "Endurance is correct: it is the ability to sustain physical activity for a long time.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x03",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "The ability to move joints through a wide range of motion is known as ____.",
+   "options": [
+    "Muscular strength",
+    "Speed",
+    "Agility",
+    "Flexibility"
+   ],
+   "answer_index": 3,
+   "explanation": "Flexibility is correct: it is the ability to move joints through a wide range of motion.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x04",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "In Physical and Health Education, the term for the ability of muscles to exert force against resistance is ____.",
+   "options": [
+    "Speed",
+    "Muscular strength",
+    "Agility",
+    "Balance"
+   ],
+   "answer_index": 1,
+   "explanation": "Muscular strength is correct: it is the ability of muscles to exert force against resistance.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x05",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "Identify the term that means the ability to move the body or a part of it quickly.",
+   "options": [
+    "Speed",
+    "Agility",
+    "Balance",
+    "Coordination"
+   ],
+   "answer_index": 0,
+   "explanation": "Speed is correct: it is the ability to move the body or a part of it quickly.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x06",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "Which of the following terms best describes the ability to change direction quickly while maintaining control?",
+   "options": [
+    "Balance",
+    "Coordination",
+    "Agility",
+    "Warm-up"
+   ],
+   "answer_index": 2,
+   "explanation": "Agility is correct: it is the ability to change direction quickly while maintaining control.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x07",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "What name is given to the ability to maintain body stability while still or moving?",
+   "options": [
+    "Coordination",
+    "Warm-up",
+    "Cool-down",
+    "Balance"
+   ],
+   "answer_index": 3,
+   "explanation": "Balance is correct: it is the ability to maintain body stability while still or moving.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x08",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "The ability to use body parts together smoothly and efficiently is known as ____.",
+   "options": [
+    "Warm-up",
+    "Coordination",
+    "Cool-down",
+    "Aerobic exercise"
+   ],
+   "answer_index": 1,
+   "explanation": "Coordination is correct: it is the ability to use body parts together smoothly and efficiently.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x09",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Exercise",
+   "prompt": "In Physical and Health Education, the term for gentle exercises done before main activity to prepare the body and prevent injury is ____.",
+   "options": [
+    "Cool-down",
+    "Warm-up",
+    "Aerobic exercise",
+    "Anaerobic exercise"
+   ],
+   "answer_index": 1,
+   "explanation": "Warm-up is correct: it is gentle exercises done before main activity to prepare the body and prevent injury.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-ss-physical-health-education-x10",
+   "exam": "NECO",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Exercise",
+   "prompt": "Identify the term that means gentle exercises done after main activity to return the body to rest gradually.",
+   "options": [
+    "Aerobic exercise",
+    "Anaerobic exercise",
+    "First aid",
+    "Cool-down"
+   ],
+   "answer_index": 3,
+   "explanation": "Cool-down is correct: it is gentle exercises done after main activity to return the body to rest gradually.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-english-language-x01",
+   "exam": "NECO",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Parts of speech",
+   "prompt": "Which of the following terms best describes a word that names a person, place, thing or idea?",
+   "options": [
+    "Verb",
+    "Adjective",
+    "Noun",
+    "Adverb"
+   ],
+   "answer_index": 2,
+   "explanation": "Noun is correct: it is a word that names a person, place, thing or idea.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-english-language-x02",
+   "exam": "NECO",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Parts of speech",
+   "prompt": "What name is given to a word that shows action or state of being?",
+   "options": [
+    "Verb",
+    "Adjective",
+    "Adverb",
+    "Pronoun"
+   ],
+   "answer_index": 0,
+   "explanation": "Verb is correct: it is a word that shows action or state of being.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-english-language-x03",
+   "exam": "NECO",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Parts of speech",
+   "prompt": "A word that describes or qualifies a noun is known as ____.",
+   "options": [
+    "Adverb",
+    "Pronoun",
+    "Preposition",
+    "Adjective"
+   ],
+   "answer_index": 3,
+   "explanation": "Adjective is correct: it is a word that describes or qualifies a noun.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-english-language-x04",
+   "exam": "NECO",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Parts of speech",
+   "prompt": "In English Language, the term for a word that modifies a verb, adjective or another adverb is ____.",
+   "options": [
+    "Pronoun",
+    "Adverb",
+    "Preposition",
+    "Conjunction"
+   ],
+   "answer_index": 1,
+   "explanation": "Adverb is correct: it is a word that modifies a verb, adjective or another adverb.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-english-language-x05",
+   "exam": "NECO",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Parts of speech",
+   "prompt": "Identify the term that means a word used instead of a noun, such as 'he', 'she' or 'they'.",
+   "options": [
+    "Pronoun",
+    "Preposition",
+    "Conjunction",
+    "Synonym"
+   ],
+   "answer_index": 0,
+   "explanation": "Pronoun is correct: it is a word used instead of a noun, such as 'he', 'she' or 'they'.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-general-mathematics-x01",
+   "exam": "NECO",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Number",
+   "prompt": "Which of the following terms best describes a whole number greater than one whose only factors are one and itself?",
+   "options": [
+    "Factor",
+    "Prime number",
+    "Multiple",
+    "Fraction"
+   ],
+   "answer_index": 1,
+   "explanation": "Prime number is correct: it is a whole number greater than one whose only factors are one and itself.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-general-mathematics-x02",
+   "exam": "NECO",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Number",
+   "prompt": "What name is given to a whole number that divides another number exactly without remainder?",
+   "options": [
+    "Factor",
+    "Multiple",
+    "Fraction",
+    "Percentage"
+   ],
+   "answer_index": 0,
+   "explanation": "Factor is correct: it is a whole number that divides another number exactly without remainder.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-general-mathematics-x03",
+   "exam": "NECO",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Number",
+   "prompt": "The product of a given number and a whole number is known as ____.",
+   "options": [
+    "Fraction",
+    "Percentage",
+    "Multiple",
+    "Ratio"
+   ],
+   "answer_index": 2,
+   "explanation": "Multiple is correct: it is the product of a given number and a whole number.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-general-mathematics-x04",
+   "exam": "NECO",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Number",
+   "prompt": "In General Mathematics, the term for a part of a whole expressed with a numerator and denominator is ____.",
+   "options": [
+    "Percentage",
+    "Ratio",
+    "Right angle",
+    "Fraction"
+   ],
+   "answer_index": 3,
+   "explanation": "Fraction is correct: it is a part of a whole expressed with a numerator and denominator.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-general-mathematics-x05",
+   "exam": "NECO",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Number",
+   "prompt": "Identify the term that means a fraction expressed out of one hundred.",
+   "options": [
+    "Ratio",
+    "Percentage",
+    "Right angle",
+    "Perimeter"
+   ],
+   "answer_index": 1,
+   "explanation": "Percentage is correct: it is a fraction expressed out of one hundred.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-biology-x01",
+   "exam": "NECO",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "Which of the following terms best describes the basic structural and functional unit of living organisms?",
+   "options": [
+    "Nucleus",
+    "Cell",
+    "Mitochondrion",
+    "Chloroplast"
+   ],
+   "answer_index": 1,
+   "explanation": "Cell is correct: it is the basic structural and functional unit of living organisms.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-biology-x02",
+   "exam": "NECO",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "What name is given to the organelle that controls cell activities and contains genetic material?",
+   "options": [
+    "Nucleus",
+    "Mitochondrion",
+    "Chloroplast",
+    "Photosynthesis"
+   ],
+   "answer_index": 0,
+   "explanation": "Nucleus is correct: it is the organelle that controls cell activities and contains genetic material.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-biology-x03",
+   "exam": "NECO",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "The organelle where respiration releases energy in the cell is known as ____.",
+   "options": [
+    "Chloroplast",
+    "Photosynthesis",
+    "Mitochondrion",
+    "Respiration"
+   ],
+   "answer_index": 2,
+   "explanation": "Mitochondrion is correct: it is the organelle where respiration releases energy in the cell.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-biology-x04",
+   "exam": "NECO",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "In Biology, the term for the green organelle in plant cells where photosynthesis occurs is ____.",
+   "options": [
+    "Photosynthesis",
+    "Respiration",
+    "Osmosis",
+    "Chloroplast"
+   ],
+   "answer_index": 3,
+   "explanation": "Chloroplast is correct: it is the green organelle in plant cells where photosynthesis occurs.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-biology-x05",
+   "exam": "NECO",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Plant nutrition",
+   "prompt": "Identify the term that means the process by which green plants make food using sunlight, water and carbon dioxide.",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Osmosis",
+    "Diffusion"
+   ],
+   "answer_index": 1,
+   "explanation": "Photosynthesis is correct: it is the process by which green plants make food using sunlight, water and carbon dioxide.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-chemistry-x01",
+   "exam": "NECO",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Atomic structure",
+   "prompt": "Which of the following terms best describes the smallest particle of an element that can take part in a chemical reaction?",
+   "options": [
+    "Molecule",
+    "Element",
+    "Atom",
+    "Compound"
+   ],
+   "answer_index": 2,
+   "explanation": "Atom is correct: it is the smallest particle of an element that can take part in a chemical reaction.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-chemistry-x02",
+   "exam": "NECO",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Atomic structure",
+   "prompt": "What name is given to two or more atoms chemically joined together?",
+   "options": [
+    "Element",
+    "Compound",
+    "Acid",
+    "Molecule"
+   ],
+   "answer_index": 3,
+   "explanation": "Molecule is correct: it is two or more atoms chemically joined together.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-chemistry-x03",
+   "exam": "NECO",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Classification of matter",
+   "prompt": "A pure substance made of only one type of atom that cannot be broken down chemically is known as ____.",
+   "options": [
+    "Compound",
+    "Element",
+    "Acid",
+    "Alkali"
+   ],
+   "answer_index": 1,
+   "explanation": "Element is correct: it is a pure substance made of only one type of atom that cannot be broken down chemically.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-chemistry-x04",
+   "exam": "NECO",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Classification of matter",
+   "prompt": "In Chemistry, the term for a substance formed when two or more elements combine chemically in fixed proportions is ____.",
+   "options": [
+    "Acid",
+    "Compound",
+    "Alkali",
+    "Oxidation"
+   ],
+   "answer_index": 1,
+   "explanation": "Compound is correct: it is a substance formed when two or more elements combine chemically in fixed proportions.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-chemistry-x05",
+   "exam": "NECO",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Acids and bases",
+   "prompt": "Identify the term that means a substance that produces hydrogen ions in aqueous solution and turns blue litmus red.",
+   "options": [
+    "Alkali",
+    "Oxidation",
+    "Reduction",
+    "Acid"
+   ],
+   "answer_index": 3,
+   "explanation": "Acid is correct: it is a substance that produces hydrogen ions in aqueous solution and turns blue litmus red.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-physics-x01",
+   "exam": "NECO",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Mechanics",
+   "prompt": "Which of the following terms best describes rate of change of displacement, having both magnitude and direction?",
+   "options": [
+    "Acceleration",
+    "Velocity",
+    "Force",
+    "Energy"
+   ],
+   "answer_index": 1,
+   "explanation": "Velocity is correct: it is rate of change of displacement, having both magnitude and direction.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-physics-x02",
+   "exam": "NECO",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Mechanics",
+   "prompt": "What name is given to rate of change of velocity with time?",
+   "options": [
+    "Acceleration",
+    "Force",
+    "Energy",
+    "Power"
+   ],
+   "answer_index": 0,
+   "explanation": "Acceleration is correct: it is rate of change of velocity with time.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-physics-x03",
+   "exam": "NECO",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Mechanics",
+   "prompt": "A push or pull that can change the motion or shape of an object is known as ____.",
+   "options": [
+    "Energy",
+    "Power",
+    "Force",
+    "Pressure"
+   ],
+   "answer_index": 2,
+   "explanation": "Force is correct: it is a push or pull that can change the motion or shape of an object.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-physics-x04",
+   "exam": "NECO",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Energy",
+   "prompt": "In Physics, the term for the ability to do work is ____.",
+   "options": [
+    "Power",
+    "Pressure",
+    "Density",
+    "Energy"
+   ],
+   "answer_index": 3,
+   "explanation": "Energy is correct: it is the ability to do work.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-physics-x05",
+   "exam": "NECO",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Energy",
+   "prompt": "Identify the term that means the rate at which work is done or energy is transferred.",
+   "options": [
+    "Pressure",
+    "Power",
+    "Density",
+    "Friction"
+   ],
+   "answer_index": 1,
+   "explanation": "Power is correct: it is the rate at which work is done or energy is transferred.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-government-x01",
+   "exam": "NECO",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Systems of government",
+   "prompt": "Which of the following terms best describes government by the people through free and fair elections?",
+   "options": [
+    "Constitution",
+    "Legislature",
+    "Executive",
+    "Democracy"
+   ],
+   "answer_index": 3,
+   "explanation": "Democracy is correct: it is government by the people through free and fair elections.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-government-x02",
+   "exam": "NECO",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Constitution",
+   "prompt": "What name is given to the body of fundamental laws and principles by which a state is governed?",
+   "options": [
+    "Legislature",
+    "Constitution",
+    "Executive",
+    "Judiciary"
+   ],
+   "answer_index": 1,
+   "explanation": "Constitution is correct: it is the body of fundamental laws and principles by which a state is governed.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-government-x03",
+   "exam": "NECO",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Arms of government",
+   "prompt": "The organ of government responsible for making laws is known as ____.",
+   "options": [
+    "Executive",
+    "Legislature",
+    "Judiciary",
+    "Federalism"
+   ],
+   "answer_index": 1,
+   "explanation": "Legislature is correct: it is the organ of government responsible for making laws.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-government-x04",
+   "exam": "NECO",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Arms of government",
+   "prompt": "In Government, the term for the organ of government responsible for implementing laws and policies is ____.",
+   "options": [
+    "Judiciary",
+    "Federalism",
+    "Election",
+    "Executive"
+   ],
+   "answer_index": 3,
+   "explanation": "Executive is correct: it is the organ of government responsible for implementing laws and policies.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-government-x05",
+   "exam": "NECO",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Arms of government",
+   "prompt": "Identify the term that means the organ of government responsible for interpreting laws.",
+   "options": [
+    "Judiciary",
+    "Federalism",
+    "Election",
+    "Political party"
+   ],
+   "answer_index": 0,
+   "explanation": "Judiciary is correct: it is the organ of government responsible for interpreting laws.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-economics-x01",
+   "exam": "NECO",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand and supply",
+   "prompt": "Which of the following terms best describes the quantity of a commodity consumers are willing and able to buy at a given price?",
+   "options": [
+    "Supply",
+    "Market",
+    "Demand",
+    "Price"
+   ],
+   "answer_index": 2,
+   "explanation": "Demand is correct: it is the quantity of a commodity consumers are willing and able to buy at a given price.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-economics-x02",
+   "exam": "NECO",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand and supply",
+   "prompt": "What name is given to the quantity of a commodity producers are willing and able to offer for sale at a given price?",
+   "options": [
+    "Market",
+    "Price",
+    "Inflation",
+    "Supply"
+   ],
+   "answer_index": 3,
+   "explanation": "Supply is correct: it is the quantity of a commodity producers are willing and able to offer for sale at a given price.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-economics-x03",
+   "exam": "NECO",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Market",
+   "prompt": "Any arrangement where buyers and sellers interact to exchange goods and services is known as ____.",
+   "options": [
+    "Price",
+    "Market",
+    "Inflation",
+    "Unemployment"
+   ],
+   "answer_index": 1,
+   "explanation": "Market is correct: it is any arrangement where buyers and sellers interact to exchange goods and services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-economics-x04",
+   "exam": "NECO",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Price",
+   "prompt": "In Economics, the term for the amount of money paid for a good or service is ____.",
+   "options": [
+    "Inflation",
+    "Price",
+    "Unemployment",
+    "Monopoly"
+   ],
+   "answer_index": 1,
+   "explanation": "Price is correct: it is the amount of money paid for a good or service.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-economics-x05",
+   "exam": "NECO",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Macroeconomics",
+   "prompt": "Identify the term that means a persistent general rise in the prices of goods and services.",
+   "options": [
+    "Unemployment",
+    "Monopoly",
+    "Budget",
+    "Inflation"
+   ],
+   "answer_index": 3,
+   "explanation": "Inflation is correct: it is a persistent general rise in the prices of goods and services.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-literature-in-english-x01",
+   "exam": "NECO",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Genres",
+   "prompt": "Which of the following terms best describes written works in ordinary language, such as novels and short stories?",
+   "options": [
+    "Poetry",
+    "Drama",
+    "Prose",
+    "Narrator"
+   ],
+   "answer_index": 2,
+   "explanation": "Prose is correct: it is written works in ordinary language, such as novels and short stories.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-literature-in-english-x02",
+   "exam": "NECO",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Genres",
+   "prompt": "What name is given to writing arranged in verses with rhythm and imagery to express feelings and ideas?",
+   "options": [
+    "Drama",
+    "Narrator",
+    "Protagonist",
+    "Poetry"
+   ],
+   "answer_index": 3,
+   "explanation": "Poetry is correct: it is writing arranged in verses with rhythm and imagery to express feelings and ideas.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-literature-in-english-x03",
+   "exam": "NECO",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Genres",
+   "prompt": "A work written to be acted on stage through dialogue and action is known as ____.",
+   "options": [
+    "Narrator",
+    "Drama",
+    "Protagonist",
+    "Antagonist"
+   ],
+   "answer_index": 1,
+   "explanation": "Drama is correct: it is a work written to be acted on stage through dialogue and action.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-literature-in-english-x04",
+   "exam": "NECO",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Narrative",
+   "prompt": "In Literature in English, the term for the person or voice telling a story is ____.",
+   "options": [
+    "Protagonist",
+    "Narrator",
+    "Antagonist",
+    "Theme"
+   ],
+   "answer_index": 1,
+   "explanation": "Narrator is correct: it is the person or voice telling a story.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  },
+  {
+   "id": "neco-literature-in-english-x05",
+   "exam": "NECO",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Characterisation",
+   "prompt": "Identify the term that means the main character in a story, play or novel.",
+   "options": [
+    "Antagonist",
+    "Theme",
+    "Plot",
+    "Protagonist"
+   ],
+   "answer_index": 3,
+   "explanation": "Protagonist is correct: it is the main character in a story, play or novel.",
+   "source": "original_exam_style",
+   "label": "original not past"
+  }
+ ]
+}

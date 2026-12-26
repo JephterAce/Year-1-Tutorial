@@ -1,0 +1,457 @@
+{
+  "label": "Original practice questions in WAEC style - not past questions",
+  "subject": "Economics",
+  "subject_slug": "economics",
+  "questions": [
+    {
+      "id": "economics-waec-001",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Basic concepts",
+      "prompt": "The next best alternative forgone when a choice is made is the.",
+      "options": [
+        "money cost",
+        "opportunity cost",
+        "total cost",
+        "fixed cost"
+      ],
+      "answer_index": 1,
+      "explanation": "Opportunity cost is the sacrificed alternative."
+    },
+    {
+      "id": "economics-waec-002",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Demand",
+      "prompt": "A fall in the price of a commodity, other things equal, causes.",
+      "options": [
+        "extension of demand",
+        "contraction of demand",
+        "leftward shift of demand",
+        "increase in supply"
+      ],
+      "answer_index": 0,
+      "explanation": "Lower own price moves buyers along the demand curve."
+    },
+    {
+      "id": "economics-waec-003",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Supply",
+      "prompt": "Which factor will shift the supply curve of maize to the right?",
+      "options": [
+        "higher fertiliser price",
+        "drought",
+        "higher transport fare",
+        "good rainfall"
+      ],
+      "answer_index": 3,
+      "explanation": "Good rainfall increases output at every price."
+    },
+    {
+      "id": "economics-waec-004",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Equilibrium",
+      "prompt": "A price fixed below equilibrium by government is likely to create.",
+      "options": [
+        "surplus",
+        "equilibrium",
+        "shortage",
+        "excess supply"
+      ],
+      "answer_index": 2,
+      "explanation": "Demand exceeds supply at the low controlled price."
+    },
+    {
+      "id": "economics-waec-005",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Production",
+      "prompt": "The reward for land as a factor of production is.",
+      "options": [
+        "profit",
+        "rent",
+        "interest",
+        "wages"
+      ],
+      "answer_index": 1,
+      "explanation": "Landowners receive rent."
+    },
+    {
+      "id": "economics-waec-006",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Division of labour",
+      "prompt": "Specialisation tends to.",
+      "options": [
+        "increase productivity",
+        "reduce skill",
+        "raise unit cost always",
+        "eliminate machinery"
+      ],
+      "answer_index": 0,
+      "explanation": "Repetition and focus raise skill and output."
+    },
+    {
+      "id": "economics-waec-007",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Utility",
+      "prompt": "Marginal utility is the satisfaction from.",
+      "options": [
+        "all units consumed",
+        "first unit only",
+        "units not consumed",
+        "one additional unit consumed"
+      ],
+      "answer_index": 3,
+      "explanation": "Marginal means extra from one more unit."
+    },
+    {
+      "id": "economics-waec-008",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Market structures",
+      "prompt": "A market with few large firms is.",
+      "options": [
+        "perfect competition",
+        "monopoly",
+        "oligopoly",
+        "monopsony of buyers only"
+      ],
+      "answer_index": 2,
+      "explanation": "Oligopoly is dominated by few firms."
+    },
+    {
+      "id": "economics-waec-009",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Costs",
+      "prompt": "Which cost remains constant as output changes in the short run?",
+      "options": [
+        "cost of raw materials",
+        "rent of factory",
+        "casual wages",
+        "fuel for machines"
+      ],
+      "answer_index": 1,
+      "explanation": "Rent is a fixed cost."
+    },
+    {
+      "id": "economics-waec-010",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Money and banking",
+      "prompt": "The apex bank in Nigeria is the.",
+      "options": [
+        "Central Bank of Nigeria",
+        "First Bank",
+        "Bank of Industry",
+        "microfinance bank"
+      ],
+      "answer_index": 0,
+      "explanation": "The CBN regulates the banking system."
+    },
+    {
+      "id": "economics-waec-011",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Inflation",
+      "prompt": "Inflation is best defined as.",
+      "options": [
+        "rise in one price once",
+        "fall in money supply",
+        "increase in exports",
+        "persistent rise in general price level"
+      ],
+      "answer_index": 3,
+      "explanation": "Inflation concerns general prices over time."
+    },
+    {
+      "id": "economics-waec-012",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Unemployment",
+      "prompt": "Unemployment caused by skill mismatch is.",
+      "options": [
+        "frictional",
+        "seasonal",
+        "structural",
+        "cyclical"
+      ],
+      "answer_index": 2,
+      "explanation": "Structural unemployment reflects mismatched skills."
+    },
+    {
+      "id": "economics-waec-013",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "National income",
+      "prompt": "GDP measures output produced.",
+      "options": [
+        "by citizens everywhere only",
+        "within a country's borders",
+        "by government only",
+        "in informal sector only"
+      ],
+      "answer_index": 1,
+      "explanation": "GDP is territorial production."
+    },
+    {
+      "id": "economics-waec-014",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Taxation",
+      "prompt": "VAT is an example of.",
+      "options": [
+        "indirect tax",
+        "direct tax",
+        "poll tax only",
+        "capital levy"
+      ],
+      "answer_index": 0,
+      "explanation": "VAT is collected through goods and services."
+    },
+    {
+      "id": "economics-waec-015",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Agriculture",
+      "prompt": "A major problem facing Nigerian agriculture is.",
+      "options": [
+        "excess mechanisation",
+        "too much irrigation",
+        "absence of labour",
+        "poor storage facilities"
+      ],
+      "answer_index": 3,
+      "explanation": "Poor storage causes post-harvest losses."
+    },
+    {
+      "id": "economics-waec-016",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "International trade",
+      "prompt": "Comparative advantage is based on.",
+      "options": [
+        "larger population",
+        "more land only",
+        "lower opportunity cost",
+        "higher prices"
+      ],
+      "answer_index": 2,
+      "explanation": "Specialisation follows comparative opportunity cost."
+    },
+    {
+      "id": "economics-waec-017",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Balance of payments",
+      "prompt": "Balance of trade covers.",
+      "options": [
+        "all services",
+        "visible exports and imports only",
+        "remittances only",
+        "foreign loans only"
+      ],
+      "answer_index": 1,
+      "explanation": "Trade balance is goods only."
+    },
+    {
+      "id": "economics-waec-018",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Exchange rate",
+      "prompt": "Depreciation of the naira makes imports.",
+      "options": [
+        "dearer in naira",
+        "cheaper in naira",
+        "duty free",
+        "unavailable by law"
+      ],
+      "answer_index": 0,
+      "explanation": "More naira buy the same foreign currency."
+    },
+    {
+      "id": "economics-waec-019",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Development",
+      "prompt": "Which indicator best reflects human development?",
+      "options": [
+        "oil production",
+        "imports of cars",
+        "government borrowing",
+        "life expectancy"
+      ],
+      "answer_index": 3,
+      "explanation": "Health reflects welfare directly."
+    },
+    {
+      "id": "economics-waec-020",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "ECOWAS",
+      "prompt": "ECOWAS promotes integration in.",
+      "options": [
+        "East Africa",
+        "Central Africa",
+        "West Africa",
+        "Southern Africa"
+      ],
+      "answer_index": 2,
+      "explanation": "ECOWAS is West African."
+    },
+    {
+      "id": "economics-waec-021",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Petroleum",
+      "prompt": "Dependence on oil revenue exposes Nigeria to.",
+      "options": [
+        "stable budgets always",
+        "world price fluctuations",
+        "no environmental harm",
+        "automatic diversification"
+      ],
+      "answer_index": 1,
+      "explanation": "Oil prices are volatile."
+    },
+    {
+      "id": "economics-waec-022",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Poverty",
+      "prompt": "Absolute poverty means inability to meet.",
+      "options": [
+        "basic survival needs",
+        "luxury wants",
+        "foreign travel",
+        "car ownership"
+      ],
+      "answer_index": 0,
+      "explanation": "Absolute poverty concerns basic needs."
+    },
+    {
+      "id": "economics-waec-023",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Fiscal policy",
+      "prompt": "Fiscal policy involves government use of.",
+      "options": [
+        "interest rates only",
+        "exchange controls only",
+        "bank reserves only",
+        "taxation and expenditure"
+      ],
+      "answer_index": 3,
+      "explanation": "Fiscal tools are tax and spending."
+    },
+    {
+      "id": "economics-waec-024",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Monetary policy",
+      "prompt": "Open market operations involve central bank.",
+      "options": [
+        "collecting income tax",
+        "building roads",
+        "buying and selling securities",
+        "issuing passports"
+      ],
+      "answer_index": 2,
+      "explanation": "Securities trades control liquidity."
+    },
+    {
+      "id": "economics-waec-025",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Demand",
+      "prompt": "If income rises, demand for a normal good will.",
+      "options": [
+        "shift left",
+        "shift right",
+        "move along curve only",
+        "become zero"
+      ],
+      "answer_index": 1,
+      "explanation": "Higher income raises demand at each price."
+    },
+    {
+      "id": "economics-waec-026",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Supply",
+      "prompt": "An increase in production cost will.",
+      "options": [
+        "shift supply left",
+        "shift supply right",
+        "increase quantity supplied",
+        "lower price always"
+      ],
+      "answer_index": 0,
+      "explanation": "Higher costs reduce supply at each price."
+    },
+    {
+      "id": "economics-waec-027",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Market structures",
+      "prompt": "In monopoly, the firm is a price.",
+      "options": [
+        "taker",
+        "follower of rivals",
+        "negotiator with buyers only",
+        "maker"
+      ],
+      "answer_index": 3,
+      "explanation": "A monopolist influences price."
+    },
+    {
+      "id": "economics-waec-028",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "National income",
+      "prompt": "Per capita income is national income divided by.",
+      "options": [
+        "exports",
+        "tax revenue",
+        "population",
+        "land area"
+      ],
+      "answer_index": 2,
+      "explanation": "Per capita means per person."
+    },
+    {
+      "id": "economics-waec-029",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Inflation",
+      "prompt": "Cost-push inflation may result from.",
+      "options": [
+        "excess demand only",
+        "rising fuel and wage costs",
+        "falling prices",
+        "higher productivity"
+      ],
+      "answer_index": 1,
+      "explanation": "Rising costs push prices up."
+    },
+    {
+      "id": "economics-waec-030",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Unemployment",
+      "prompt": "Disguised unemployment is common where.",
+      "options": [
+        "extra workers add little output",
+        "no workers exist",
+        "all workers are skilled",
+        "machines replace all labour"
+      ],
+      "answer_index": 0,
+      "explanation": "Surplus workers contribute little extra output."
+    }
+  ]
+}

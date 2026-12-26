@@ -1,0 +1,2335 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Food and Nutrition",
+ "subject_slug": "food-and-nutrition",
+ "lessons": [
+  {
+   "class_level": "SS1",
+   "title": "Meaning, scope and careers in food and nutrition",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Food and nutrition studies how food is chosen, prepared and used by the body to maintain health, growth and energy for work and learning.",
+    "learning_objectives": [
+     "Explain the main ideas in meaning, scope and careers in food and nutrition using correct subject vocabulary.",
+     "Apply meaning, scope and careers in food and nutrition to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on meaning, scope and careers in food and nutrition with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Food and nutrition defined",
+      "body": "Food is any substance eaten to nourish the body; nutrition is the process by which the body takes in and uses food. Good nutrition supports growth, immunity, concentration in class and recovery from illness. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Scope of the subject",
+      "body": "The subject covers nutrients, meal planning, food commodities, cooking, preservation, hygiene, catering and consumer education. It links science with home management, agriculture, health and business. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Careers",
+      "body": "Dietitians, nutritionists, caterers, chefs, food technologists, bakers, health educators and food inspectors use this knowledge. Self-employment in catering, baking and food processing is also possible with good hygiene and costing. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Nutrition",
+      "definition": "Process by which the body uses food for health and growth."
+     },
+     {
+      "term": "Diet",
+      "definition": "Food and drink usually consumed by a person."
+     },
+     {
+      "term": "Dietitian",
+      "definition": "Professional who advises on diets for health and disease."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student eats only garri and sugar daily and feels weak. Identify the problem.",
+      "steps": [
+       "Diet lacks protein, vitamins and minerals.",
+       "Energy alone cannot build or protect the body.",
+       "Add beans, egg, vegetables and fruit."
+      ],
+      "answer": "Unbalanced diet; add protein and protective foods."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which professional advises patients on therapeutic diets?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Dietitian"
+      },
+      {
+       "id": "b",
+       "text": "Tailor"
+      },
+      {
+       "id": "c",
+       "text": "Driver"
+      },
+      {
+       "id": "d",
+       "text": "Carpenter"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Dietitians plan diets for health conditions."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Nutrition is only about cooking tasty food.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It also concerns nutrient use, health and disease prevention."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A caterer serves 6 tables of 8 guests. How many guests?",
+     "answer_key": {
+      "value": 48
+     },
+     "explanation": "6 x 8 = 48 guests."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Food groups and classes of nutrients",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Foods are grouped by the nutrients they supply: energy-giving, body-building and protective foods, plus water.",
+    "learning_objectives": [
+     "Explain the main ideas in food groups and classes of nutrients using correct subject vocabulary.",
+     "Apply food groups and classes of nutrients to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on food groups and classes of nutrients with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Energy and body-building foods",
+      "body": "Carbohydrates and fats supply energy for activity and warmth. Proteins from beans, fish, egg, milk and meat build and repair tissues, make enzymes and support growth in children and teenagers. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Protective foods",
+      "body": "Fruits and vegetables supply vitamins and minerals that protect against disease, help blood formation, vision and bone strength. Eating varied colours of vegetables and fruits widens nutrient intake. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Water and roughage",
+      "body": "Water transports nutrients, regulates temperature and removes waste. Roughage or fibre from vegetables, fruits and whole grains aids bowel movement and prevents constipation. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Nutrient",
+      "definition": "Substance in food needed by the body."
+     },
+     {
+      "term": "Fibre",
+      "definition": "Indigestible plant material aiding digestion."
+     },
+     {
+      "term": "Protective food",
+      "definition": "Food rich in vitamins and minerals."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Classify yam, beans and oranges by main function.",
+      "steps": [
+       "Yam: energy-giving carbohydrate.",
+       "Beans: body-building protein.",
+       "Orange: protective vitamin C."
+      ],
+      "answer": "Yam energy, beans protein, orange protective."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which food is mainly body-building?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Beans"
+      },
+      {
+       "id": "b",
+       "text": "Sugar"
+      },
+      {
+       "id": "c",
+       "text": "Palm oil"
+      },
+      {
+       "id": "d",
+       "text": "Rice"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Beans are rich in protein."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Water is not a nutrient because it gives no energy.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Water is essential though it yields no energy."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A meal has 3 energy, 2 protein and 4 protective items. Total items?",
+     "answer_key": {
+      "value": 9
+     },
+     "explanation": "3+2+4=9 items."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Carbohydrates: sources, functions and deficiency",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Carbohydrates from yam, rice, maize, cassava and bread are the body's main energy source, especially for the brain and muscles.",
+    "learning_objectives": [
+     "Explain the main ideas in carbohydrates: sources, functions and deficiency using correct subject vocabulary.",
+     "Apply carbohydrates: sources, functions and deficiency to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on carbohydrates: sources, functions and deficiency with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Sources and types",
+      "body": "Starches in tubers and cereals digest slowly; sugars in fruit, honey and table sugar digest quickly. Whole grains also supply fibre and B vitamins lost in heavy refining. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Functions",
+      "body": "Carbohydrates provide energy, spare protein for growth, and add bulk as fibre. Excess carbohydrate is stored as fat, while too little causes tiredness and use of body protein for energy. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Deficiency and excess",
+      "body": "Severe energy deficiency causes marasmus in children, with wasting and weakness. Excess sugary foods and drinks promote obesity, tooth decay and diabetes risk, so portion and frequency matter. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Starch",
+      "definition": "Complex carbohydrate stored in plants."
+     },
+     {
+      "term": "Glucose",
+      "definition": "Simple sugar used by cells for energy."
+     },
+     {
+      "term": "Marasmus",
+      "definition": "Severe energy deficiency causing wasting."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "An athlete needs quick and lasting energy before a race. Suggest foods and reasons.",
+      "steps": [
+       "Banana gives quick sugars.",
+       "Rice or yam gives lasting starch energy.",
+       "Water prevents dehydration."
+      ],
+      "answer": "Combine starch, fruit sugars and water."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a starchy food?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fish"
+      },
+      {
+       "id": "b",
+       "text": "Orange"
+      },
+      {
+       "id": "c",
+       "text": "Egg"
+      },
+      {
+       "id": "d",
+       "text": "Yam"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Yam is rich in starch."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Excess sugar can contribute to tooth decay.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Bacteria ferment sugar producing acid that attacks teeth."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Rice gives 4 units energy per cup; 7 cups give how many units?",
+     "answer_key": {
+      "value": 28
+     },
+     "explanation": "4 x 7 = 28 units."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Proteins: sources, functions and deficiency",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Proteins build the body; growing students, pregnant women and recovering patients need enough quality protein daily.",
+    "learning_objectives": [
+     "Explain the main ideas in proteins: sources, functions and deficiency using correct subject vocabulary.",
+     "Apply proteins: sources, functions and deficiency to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on proteins: sources, functions and deficiency with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Sources",
+      "body": "Animal proteins in egg, milk, fish and meat contain all essential amino acids. Plant proteins in beans, groundnut and soybean improve when combined, for example rice and beans together. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Functions",
+      "body": "Protein builds muscles, blood, enzymes, hormones and antibodies, and repairs worn tissues. It can supply energy, but using costly protein for energy wastes its building role. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Deficiency",
+      "body": "Protein deficiency in children causes kwashiorkor: swollen belly and feet, reddish hair, skin changes and poor growth. Balanced meals with legumes, egg or fish prevent it. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Amino acid",
+      "definition": "Building block of protein."
+     },
+     {
+      "term": "Kwashiorkor",
+      "definition": "Protein deficiency disease in children."
+     },
+     {
+      "term": "Essential amino acid",
+      "definition": "Amino acid the body cannot make."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A child has swollen feet, reddish hair and poor growth. Likely condition and dietary remedy?",
+      "steps": [
+       "Signs suggest kwashiorkor from protein deficiency.",
+       "Add beans, egg, fish or milk gradually.",
+       "Seek medical care."
+      ],
+      "answer": "Kwashiorkor; protein-rich foods and medical care."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which meal best complements plant proteins?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bread and jam"
+      },
+      {
+       "id": "b",
+       "text": "Rice and beans"
+      },
+      {
+       "id": "c",
+       "text": "Garri and sugar"
+      },
+      {
+       "id": "d",
+       "text": "Yam and oil"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Rice and beans complement amino acids."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Protein is needed only by bodybuilders.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Everyone needs protein for tissues, enzymes and immunity."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Each egg has about 6 g protein. Protein in 5 eggs in grams?",
+     "answer_key": {
+      "value": 30
+     },
+     "explanation": "6 x 5 = 30 g."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Fats and oils: sources, functions and health",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Fats from palm oil, groundnut, coconut, butter and fatty fish give concentrated energy and help absorb some vitamins.",
+    "learning_objectives": [
+     "Explain the main ideas in fats and oils: sources, functions and health using correct subject vocabulary.",
+     "Apply fats and oils: sources, functions and health to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on fats and oils: sources, functions and health with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Sources and types",
+      "body": "Saturated fats in butter and fatty meat are solid at room temperature; unsaturated oils from groundnut and soybean are liquid. Trans fats in some processed foods are especially harmful and should be limited. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Functions",
+      "body": "Fat supplies energy, insulates the body, protects organs, forms cell membranes and carries vitamins A, D, E and K. Fat also improves flavour and satiety in meals. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Excess and deficiency",
+      "body": "Too much fat, especially with little activity, promotes obesity and heart disease. Too little impairs vitamin absorption and growth. Reusing frying oil many times creates harmful compounds. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Saturated fat",
+      "definition": "Fat mainly from animal sources, solid at room temperature."
+     },
+     {
+      "term": "Insulation",
+      "definition": "Fat layer reducing heat loss."
+     },
+     {
+      "term": "Fat-soluble vitamin",
+      "definition": "Vitamin absorbed with fat, e.g. A, D, E, K."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A family fries with the same oil for two weeks. Advise them.",
+      "steps": [
+       "Repeated heating degrades oil and forms harmful substances.",
+       "Use fresh oil, moderate temperature, strain and limit reuse.",
+       "Choose grilling or boiling sometimes."
+      ],
+      "answer": "Stop prolonged reuse; use fresh oil and varied methods."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which vitamin is fat-soluble?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Vitamin C"
+      },
+      {
+       "id": "b",
+       "text": "Vitamin B1"
+      },
+      {
+       "id": "c",
+       "text": "Vitamin A"
+      },
+      {
+       "id": "d",
+       "text": "Vitamin B12"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Vitamin A is absorbed with fat."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: All fats are bad and should be avoided completely.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "The body needs some healthy fats."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Oil is 9 energy units per gram; 10 g gives how many units?",
+     "answer_key": {
+      "value": 90
+     },
+     "explanation": "9 x 10 = 90 units."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Vitamins, minerals and water",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Micronutrients are needed in small amounts but prevent serious deficiency diseases and keep body systems working.",
+    "learning_objectives": [
+     "Explain the main ideas in vitamins, minerals and water using correct subject vocabulary.",
+     "Apply vitamins, minerals and water to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on vitamins, minerals and water with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Vitamins",
+      "body": "Vitamin A protects vision, vitamin C aids healing and iron absorption, vitamin D strengthens bones, and B vitamins release energy. Fresh fruits, vegetables, egg, milk and sunlight support supply. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Minerals",
+      "body": "Iron forms haemoglobin, calcium and phosphorus build bones and teeth, iodine prevents goitre, and zinc supports immunity and healing. Anaemia from iron deficiency causes tiredness and poor concentration. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Water",
+      "body": "Drink clean water regularly; needs rise with heat, exercise, fever and diarrhoea. Dehydration causes headache, dizziness and dark urine. Oral rehydration solution replaces water and salts in diarrhoea. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Anaemia",
+      "definition": "Low haemoglobin, often from iron deficiency."
+     },
+     {
+      "term": "Goitre",
+      "definition": "Swelling of thyroid from iodine deficiency."
+     },
+     {
+      "term": "Dehydration",
+      "definition": "Excessive loss of body water."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A girl is pale, tired and cannot concentrate. Which deficiency is possible and what foods help?",
+      "steps": [
+       "Pallor and tiredness suggest iron-deficiency anaemia.",
+       "Eat liver, meat, beans, green leaves with vitamin C fruit.",
+       "Seek medical testing."
+      ],
+      "answer": "Possible iron deficiency; iron foods plus vitamin C, and medical check."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Iodine deficiency causes",
+     "options": [
+      {
+       "id": "a",
+       "text": "goitre"
+      },
+      {
+       "id": "b",
+       "text": "scurvy"
+      },
+      {
+       "id": "c",
+       "text": "beriberi"
+      },
+      {
+       "id": "d",
+       "text": "rickets"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Iodine is needed for thyroid hormones."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Vitamin C helps iron absorption.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Vitamin C improves absorption of plant iron."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A student drinks 8 cups of 250 ml water. Total in millilitres?",
+     "answer_key": {
+      "value": 2000
+     },
+     "explanation": "8 x 250 = 2,000 ml."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Balanced diet and meal planning",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A balanced diet contains all nutrients in correct proportions for age, sex, activity and health, planned within family income.",
+    "learning_objectives": [
+     "Explain the main ideas in balanced diet and meal planning using correct subject vocabulary.",
+     "Apply balanced diet and meal planning to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on balanced diet and meal planning with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Principles of meal planning",
+      "body": "Include energy, protein and protective foods at main meals; vary colour, texture and flavour; consider season, cost, religion, health and family preferences. Breakfast supports morning learning. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Planning for groups",
+      "body": "Children need protein and calcium for growth; adolescents need iron and energy; pregnant women need folate, iron and protein; elderly people need softer, fibre-rich, lower-salt meals. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Economy in planning",
+      "body": "Buy seasonal foods in bulk, use legumes as cheaper protein, avoid waste, plan leftovers safely, and compare unit prices. Home gardens supply vegetables and reduce cost. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Balanced diet",
+      "definition": "Diet containing all nutrients in correct proportions."
+     },
+     {
+      "term": "Menu",
+      "definition": "List of dishes served at a meal."
+     },
+     {
+      "term": "Unit price",
+      "definition": "Cost per standard quantity for comparison."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan a balanced low-cost lunch for a student.",
+      "steps": [
+       "Rice or yam for energy.",
+       "Beans or egg for protein.",
+       "Vegetables and orange for protection; water to drink."
+      ],
+      "answer": "Energy + protein + protective food + water."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which lunch is balanced?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bread and jam only"
+      },
+      {
+       "id": "b",
+       "text": "Fried yam alone"
+      },
+      {
+       "id": "c",
+       "text": "Garri and sugar only"
+      },
+      {
+       "id": "d",
+       "text": "Rice, beans, vegetables and orange"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Energy, protein and protective foods together."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Seasonal foods are often cheaper and fresher.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Abundance lowers price and transport time."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A family budgets 3,000 naira daily for 7 days. Weekly budget in naira?",
+     "answer_key": {
+      "value": 21000
+     },
+     "explanation": "3,000 x 7 = 21,000 naira."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Kitchen safety, hygiene and sanitation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Clean hands, surfaces and food prevent food poisoning, while safe handling of knives, fire and electricity prevents injuries.",
+    "learning_objectives": [
+     "Explain the main ideas in kitchen safety, hygiene and sanitation using correct subject vocabulary.",
+     "Apply kitchen safety, hygiene and sanitation to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on kitchen safety, hygiene and sanitation with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Personal and food hygiene",
+      "body": "Wash hands before cooking and after toilet or handling raw meat; tie hair, cover cuts, keep nails short. Separate raw and cooked foods, wash vegetables, and cook meat thoroughly. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Kitchen safety",
+      "body": "Keep knife handles dry, cut away from the body, turn pot handles inward, and keep children from hot oil. Switch off gas and electricity after use and know where the fire extinguisher or sand is. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Waste and pest control",
+      "body": "Cover bins, remove refuse daily, drain stagnant water, and store food in covered containers. Flies, cockroaches and rats spread germs, so seal cracks and keep the kitchen dry. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cross-contamination",
+      "definition": "Transfer of germs from raw to cooked food."
+     },
+     {
+      "term": "Sanitation",
+      "definition": "Measures keeping environment clean and healthy."
+     },
+     {
+      "term": "Food poisoning",
+      "definition": "Illness from contaminated food."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Raw chicken is cut, then salad is chopped on same board. What is wrong?",
+      "steps": [
+       "Raw chicken germs contaminate salad eaten raw.",
+       "Wash board and knife, or use separate boards.",
+       "Wash hands between tasks."
+      ],
+      "answer": "Cross-contamination; separate and wash equipment and hands."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which prevents cross-contamination?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tasting with cooking spoon"
+      },
+      {
+       "id": "b",
+       "text": "Same board for raw meat and salad"
+      },
+      {
+       "id": "c",
+       "text": "Separate boards and handwashing"
+      },
+      {
+       "id": "d",
+       "text": "Leaving food uncovered"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Separation and washing block germ transfer."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Cooked food can safely stay uncovered all day in heat.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Bacteria multiply rapidly in warm uncovered food."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Hands are washed 6 times daily for 7 days. How many washes?",
+     "answer_key": {
+      "value": 42
+     },
+     "explanation": "6 x 7 = 42 washes."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Cereals, roots and tubers as food commodities",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Rice, maize, millet, yam, cassava and cocoyam supply most energy in Nigerian diets; processing affects nutrient retention and safety.",
+    "learning_objectives": [
+     "Explain the main ideas in cereals, roots and tubers as food commodities using correct subject vocabulary.",
+     "Apply cereals, roots and tubers as food commodities to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on cereals, roots and tubers as food commodities with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Cereals",
+      "body": "Rice, maize, sorghum and millet provide starch, fibre and B vitamins, especially when whole. Parboiled rice retains more nutrients than highly polished rice; store grains dry against weevils and mould. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Roots and tubers",
+      "body": "Yam, cassava, sweet potato and cocoyam are energy-rich and versatile. Cassava must be properly processed to remove cyanide compounds; orange sweet potato supplies vitamin A. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Selection and storage",
+      "body": "Choose firm, undamaged tubers and clean, dry grains without mould or insect holes. Store in cool, ventilated places, use older stock first, and keep away from chemicals. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Parboiling",
+      "definition": "Partial boiling of rice in husk before milling."
+     },
+     {
+      "term": "Cyanide",
+      "definition": "Poisonous compound in improperly processed cassava."
+     },
+     {
+      "term": "Commodity",
+      "definition": "Food item bought and sold in bulk."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why must bitter cassava be fermented and dried properly?",
+      "steps": [
+       "Bitter cassava contains cyanide compounds.",
+       "Fermentation and processing reduce them.",
+       "Improper processing can poison consumers."
+      ],
+      "answer": "To remove cyanide and make cassava safe."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Orange sweet potato is rich in",
+     "options": [
+      {
+       "id": "a",
+       "text": "vitamin A"
+      },
+      {
+       "id": "b",
+       "text": "vitamin D"
+      },
+      {
+       "id": "c",
+       "text": "iron only"
+      },
+      {
+       "id": "d",
+       "text": "protein"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Its orange pigment is beta-carotene, vitamin A precursor."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Mouldy grain is safe after washing.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Some mould toxins survive washing and cooking."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A store has 12 bags of rice at 50 kg each. Total kilograms?",
+     "answer_key": {
+      "value": 600
+     },
+     "explanation": "12 x 50 = 600 kg."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Legumes, fruits and vegetables",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Beans, groundnut, fruits and vegetables add protein, fibre, vitamins and colour, and help prevent constipation and deficiency diseases.",
+    "learning_objectives": [
+     "Explain the main ideas in legumes, fruits and vegetables using correct subject vocabulary.",
+     "Apply legumes, fruits and vegetables to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on legumes, fruits and vegetables with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Legumes",
+      "body": "Beans, cowpea, soybean and groundnut supply protein, iron and fibre. Soaking reduces cooking time and gas; cook thoroughly to destroy harmful substances in some beans. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Fruits",
+      "body": "Oranges, mango, pawpaw, banana and pineapple supply vitamin C, potassium and fibre. Eat whole fruit rather than only juice to retain fibre and limit sugar intake. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Vegetables",
+      "body": "Leafy greens supply iron, calcium and folate; carrots and peppers supply vitamin A and C. Wash well, cook briefly with little water, and avoid overcooking to preserve vitamins. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Legume",
+      "definition": "Pod plant such as beans or groundnut."
+     },
+     {
+      "term": "Folate",
+      "definition": "B vitamin important in pregnancy."
+     },
+     {
+      "term": "Beta-carotene",
+      "definition": "Plant pigment converted to vitamin A."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Vegetables are boiled long in much water and water discarded. What is lost?",
+      "steps": [
+       "Water-soluble vitamins leach into cooking water.",
+       "Long heat destroys vitamin C.",
+       "Cook briefly in little water or use liquid in soup."
+      ],
+      "answer": "Vitamins are lost; cook briefly with little water."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which legume is rich in protein and oil?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cucumber"
+      },
+      {
+       "id": "b",
+       "text": "Lettuce"
+      },
+      {
+       "id": "c",
+       "text": "Onion"
+      },
+      {
+       "id": "d",
+       "text": "Groundnut"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Groundnut supplies protein and healthy oil."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Whole fruit generally has more fibre than juice.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Juicing removes much fibre."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A vendor sells 9 baskets of oranges with 20 each. Total oranges?",
+     "answer_key": {
+      "value": 180
+     },
+     "explanation": "9 x 20 = 180 oranges."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Meat, fish, eggs and milk",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Animal foods supply quality protein, iron, calcium and vitamin B12, but spoil quickly and need hygienic handling.",
+    "learning_objectives": [
+     "Explain the main ideas in meat, fish, eggs and milk using correct subject vocabulary.",
+     "Apply meat, fish, eggs and milk to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on meat, fish, eggs and milk with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Meat and fish",
+      "body": "Choose fresh meat with firm texture and no off-odour; fish should have clear eyes, red gills and firm flesh. Cook thoroughly and refrigerate leftovers promptly. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Eggs",
+      "body": "Eggs supply protein, iron and vitamins; test freshness in water, fresh eggs sink. Cook until white and yolk are firm for safety, especially for children and pregnant women. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Milk and products",
+      "body": "Milk, yoghurt and cheese supply calcium and protein. Pasteurisation kills harmful germs; keep milk cold, boil raw milk, and check expiry dates on packaged products. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pasteurisation",
+      "definition": "Heating milk to kill harmful germs."
+     },
+     {
+      "term": "Perishable",
+      "definition": "Spoiling quickly without cold storage."
+     },
+     {
+      "term": "Yolk",
+      "definition": "Yellow part of egg rich in nutrients."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Fish has sunken eyes, grey gills and sour smell. Should it be bought?",
+      "steps": [
+       "Signs indicate spoilage.",
+       "Spoiled fish can cause food poisoning.",
+       "Choose firm fish with clear eyes and red gills."
+      ],
+      "answer": "No; it is spoiled and unsafe."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Pasteurisation of milk mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "removes calcium"
+      },
+      {
+       "id": "b",
+       "text": "colours milk"
+      },
+      {
+       "id": "c",
+       "text": "adds sugar"
+      },
+      {
+       "id": "d",
+       "text": "kills harmful germs"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Heat treatment destroys pathogens."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Raw milk is always safer than pasteurised milk.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Raw milk may carry harmful germs."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A crate holds 30 eggs; 8 crates hold how many eggs?",
+     "answer_key": {
+      "value": 240
+     },
+     "explanation": "30 x 8 = 240 eggs."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Cooking methods and nutrient retention",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Boiling, steaming, frying, grilling, baking and stewing change flavour, texture, safety and nutrient content of food.",
+    "learning_objectives": [
+     "Explain the main ideas in cooking methods and nutrient retention using correct subject vocabulary.",
+     "Apply cooking methods and nutrient retention to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on cooking methods and nutrient retention with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Moist-heat methods",
+      "body": "Boiling, steaming and stewing suit tough foods and grains. Steaming retains more vitamins than boiling in excess water; use cooking liquid in soups to recover minerals. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Dry-heat methods",
+      "body": "Grilling, roasting, baking and frying give browning and flavour. Frying adds fat and calories; grilling lean meat allows fat to drip away but avoid charring. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Choosing methods",
+      "body": "Match method to food, fuel, time, health and occasion. Cook foods thoroughly for safety, season moderately with salt, and combine methods for variety in menus. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Steaming",
+      "definition": "Cooking with steam above boiling water."
+     },
+     {
+      "term": "Grilling",
+      "definition": "Cooking by direct radiant heat."
+     },
+     {
+      "term": "Retention",
+      "definition": "Keeping nutrients during cooking."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A hypertensive patient loves fried yam daily. Suggest healthier preparation.",
+      "steps": [
+       "Frying adds fat and often salt.",
+       "Boil, bake or grill yam with vegetable sauce.",
+       "Reduce salt and portion."
+      ],
+      "answer": "Baked/boiled yam with low-salt vegetable sauce."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which method best retains vegetable vitamins?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Burning"
+      },
+      {
+       "id": "b",
+       "text": "Long boiling"
+      },
+      {
+       "id": "c",
+       "text": "Steaming briefly"
+      },
+      {
+       "id": "d",
+       "text": "Deep frying"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Short steaming limits leaching and heat damage."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Charring meat heavily is healthy.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Heavy charring forms harmful compounds."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Rice cooks 25 minutes and stew 35 minutes if done separately. Total minutes?",
+     "answer_key": {
+      "value": 60
+     },
+     "explanation": "25+35=60 minutes."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Food preservation and storage",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Preservation slows spoilage by removing water, lowering temperature, adding acid/salt/sugar, or sealing out air and germs.",
+    "learning_objectives": [
+     "Explain the main ideas in food preservation and storage using correct subject vocabulary.",
+     "Apply food preservation and storage to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on food preservation and storage with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Traditional methods",
+      "body": "Sun-drying fish and vegetables, smoking, salting, fermenting ogi and locust beans, and storing grains in barns are time-tested Nigerian methods. Clean handling prevents contamination during drying. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Modern methods",
+      "body": "Refrigeration and freezing slow germ growth; canning and bottling use heat and airtight seals; pasteurisation and vacuum packaging extend shelf life. Follow expiry dates and cold-chain rules. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Storage principles",
+      "body": "Store dry foods cool and dry, raw meat below cooked food in fridge, and chemicals far from food. Label and date stored items and use first-in, first-out rotation. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Fermentation",
+      "definition": "Microbial action preserving and flavouring food."
+     },
+     {
+      "term": "Cold chain",
+      "definition": "Continuous refrigeration from production to use."
+     },
+     {
+      "term": "Shelf life",
+      "definition": "Period food remains safe and acceptable."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Fresh fish must be kept two days without fridge. Suggest preservation.",
+      "steps": [
+       "Clean and salt fish.",
+       "Smoke or sun-dry thoroughly.",
+       "Store dry, covered, away from flies."
+      ],
+      "answer": "Salt and smoke/dry, store hygienically."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Freezing mainly preserves food by",
+     "options": [
+      {
+       "id": "a",
+       "text": "adding vitamins"
+      },
+      {
+       "id": "b",
+       "text": "slowing germ growth"
+      },
+      {
+       "id": "c",
+       "text": "removing all germs"
+      },
+      {
+       "id": "d",
+       "text": "cooking food"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Cold slows microbial activity."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Expired canned food with swollen tin is safe.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Swollen tins may indicate dangerous bacterial growth."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A freezer stores 15 packs per shelf on 6 shelves. Total packs?",
+     "answer_key": {
+      "value": 90
+     },
+     "explanation": "15 x 6 = 90 packs."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Food spoilage, poisoning and quality control",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Spoilage changes smell, taste and texture; some germs and toxins cause illness even when food looks normal.",
+    "learning_objectives": [
+     "Explain the main ideas in food spoilage, poisoning and quality control using correct subject vocabulary.",
+     "Apply food spoilage, poisoning and quality control to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on food spoilage, poisoning and quality control with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Causes of spoilage",
+      "body": "Bacteria, yeasts and moulds, enzymes, insects, heat, moisture and air spoil food. Warm, moist, protein-rich foods spoil fastest and need prompt cooling. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Food poisoning",
+      "body": "Salmonella from eggs and poultry, staphylococcal toxin from handled foods, and botulism from improperly canned foods cause vomiting, diarrhoea and fever. Seek care for dehydration, blood in stool or high fever. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Quality control",
+      "body": "Inspect raw materials, follow recipes and temperatures, train handlers, keep records and test finished products. Clean-as-you-go and pest control maintain standards in homes and catering. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Spoilage",
+      "definition": "Deterioration making food unfit to eat."
+     },
+     {
+      "term": "Toxin",
+      "definition": "Poison produced by germs or moulds."
+     },
+     {
+      "term": "Quality control",
+      "definition": "Checks ensuring food meets standards."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cooked rice left warm overnight is reheated and eaten; people vomit. Likely lesson?",
+      "steps": [
+       "Bacteria grew in warm rice and may form toxin.",
+       "Cool rice quickly and refrigerate.",
+       "Reheat thoroughly once."
+      ],
+      "answer": "Unsafe storage; cool and refrigerate promptly."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which food spoils fastest in heat?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cooked chicken"
+      },
+      {
+       "id": "b",
+       "text": "Sugar"
+      },
+      {
+       "id": "c",
+       "text": "Salt"
+      },
+      {
+       "id": "d",
+       "text": "Dry rice"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Moist protein-rich chicken supports germ growth."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Reheating always destroys bacterial toxins.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Some toxins are heat-stable."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "If 9 of 45 guests fall ill, what percentage is ill?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "9/45 x 100 = 20 percent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Special diets for vulnerable groups",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Pregnant women, infants, elderly people, invalids and athletes need diets adjusted in nutrients, texture and meal timing.",
+    "learning_objectives": [
+     "Explain the main ideas in special diets for vulnerable groups using correct subject vocabulary.",
+     "Apply special diets for vulnerable groups to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on special diets for vulnerable groups with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Pregnancy and lactation",
+      "body": "Extra iron, folate, protein, calcium and energy support mother and baby. Avoid alcohol and excess vitamin A supplements; eat varied meals and attend antenatal care. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Infants, children and elderly",
+      "body": "Breast milk alone suits first six months; then add nutritious complementary foods. Elderly people need protein, calcium, fibre, fluids and softer textures if teeth are weak. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Invalids and athletes",
+      "body": "Ill people may need light, easily digested, high-protein meals and fluids, adjusted to medical advice. Athletes need extra energy, carbohydrate, protein and water around training. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Complementary food",
+      "definition": "Food added to breast milk after six months."
+     },
+     {
+      "term": "Invalid diet",
+      "definition": "Diet modified for illness or recovery."
+     },
+     {
+      "term": "Lactation",
+      "definition": "Production of breast milk."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan feeding advice for a six-month-old baby.",
+      "steps": [
+       "Continue breastfeeding.",
+       "Add soft enriched pap with groundnut/egg and vegetables.",
+       "Feed hygienically with cup and spoon."
+      ],
+      "answer": "Continue breast milk plus nutritious complementary foods."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Exclusive breastfeeding is recommended for first",
+     "options": [
+      {
+       "id": "a",
+       "text": "two years only"
+      },
+      {
+       "id": "b",
+       "text": "one week"
+      },
+      {
+       "id": "c",
+       "text": "one month"
+      },
+      {
+       "id": "d",
+       "text": "six months"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Six months exclusive breastfeeding is recommended."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Elderly people need no protein.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "They need protein to maintain muscle and healing."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "An athlete drinks 500 ml before and 750 ml after training. Total millilitres?",
+     "answer_key": {
+      "value": 1250
+     },
+     "explanation": "500+750=1,250 ml."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Kitchen equipment, layout and labour saving",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good layout and equipment save time, energy and accidents, whether in a home kitchen or catering establishment.",
+    "learning_objectives": [
+     "Explain the main ideas in kitchen equipment, layout and labour saving using correct subject vocabulary.",
+     "Apply kitchen equipment, layout and labour saving to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on kitchen equipment, layout and labour saving with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Kitchen layout",
+      "body": "Work triangle links sink, cooker and fridge/storage to reduce steps. Provide ventilation, lighting, washable surfaces, water supply and waste disposal; keep raw and cooked zones separate. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Equipment",
+      "body": "Knives, chopping boards, pots, blender, oven, fridge and measuring tools each have uses and care needs. Buy durable sizes suited to family or business, and service gas/electrical items safely. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Labour saving",
+      "body": "Plan menus, prepare ingredients together, use pressure cookers and batch cooking, store items near point of use, and clean as you go. Organisation saves fuel and time. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Work triangle",
+      "definition": "Efficient arrangement of sink, cooker and storage."
+     },
+     {
+      "term": "Labour saving",
+      "definition": "Reducing time and effort in tasks."
+     },
+     {
+      "term": "Ventilation",
+      "definition": "Movement of fresh air removing heat and fumes."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A cook walks across kitchen repeatedly for water, fire and ingredients. Improvement?",
+      "steps": [
+       "Rearrange into work triangle.",
+       "Store frequently used items near preparation area.",
+       "Plan ingredients before cooking."
+      ],
+      "answer": "Improve layout and organisation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Work triangle connects sink, cooker and",
+     "options": [
+      {
+       "id": "a",
+       "text": "bathroom"
+      },
+      {
+       "id": "b",
+       "text": "bedroom"
+      },
+      {
+       "id": "c",
+       "text": "storage/fridge"
+      },
+      {
+       "id": "d",
+       "text": "gate"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "These are main kitchen work centres."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Pressure cookers can save fuel and time.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Higher pressure cooks food faster."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Batch cooking saves 20 minutes daily for 6 days. Minutes saved?",
+     "answer_key": {
+      "value": 120
+     },
+     "explanation": "20 x 6 = 120 minutes."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Diet-related diseases and healthy eating",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Excess salt, sugar, fat and low fibre, with inactivity, increase obesity, hypertension, diabetes and heart disease; balanced eating and activity prevent much illness.",
+    "learning_objectives": [
+     "Explain the main ideas in diet-related diseases and healthy eating using correct subject vocabulary.",
+     "Apply diet-related diseases and healthy eating to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on diet-related diseases and healthy eating with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Obesity and diabetes",
+      "body": "Energy intake above expenditure stores fat; obesity raises diabetes and joint problems. Reduce sugary drinks and large portions, choose fibre-rich foods, and exercise regularly. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Hypertension and heart disease",
+      "body": "Excess salt, saturated fat, smoking and stress raise blood pressure and heart risk. Use herbs instead of much salt, choose fish and legumes, and check blood pressure. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Deficiency and eating disorders",
+      "body": "Anaemia, goitre and vitamin deficiencies persist where diets are poor. Under-eating and body-image disorders also harm health; seek professional help early. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hypertension",
+      "definition": "Persistently high blood pressure."
+     },
+     {
+      "term": "Obesity",
+      "definition": "Excess body fat harming health."
+     },
+     {
+      "term": "Diabetes",
+      "definition": "Disorder of blood sugar regulation."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A man with hypertension eats salty suya and instant noodles daily. Advise changes.",
+      "steps": [
+       "Reduce salt and processed foods.",
+       "Choose fresh foods, vegetables, fish and legumes.",
+       "Exercise and monitor blood pressure with clinician."
+      ],
+      "answer": "Low-salt fresh diet, activity and medical monitoring."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Excess salt intake is linked to",
+     "options": [
+      {
+       "id": "a",
+       "text": "hypertension"
+      },
+      {
+       "id": "b",
+       "text": "goitre"
+      },
+      {
+       "id": "c",
+       "text": "scurvy"
+      },
+      {
+       "id": "d",
+       "text": "rickets"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Salt raises blood pressure in many people."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Sugary drinks can contribute to obesity.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "They add energy with little satiety."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Salt intake falls from 12 g to 6 g daily. Percentage reduction?",
+     "answer_key": {
+      "value": 50
+     },
+     "explanation": "6/12 x 100 = 50 percent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Food additives, labelling and consumer protection",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Additives preserve, colour or flavour food, but must be approved and declared; labels help consumers choose safely.",
+    "learning_objectives": [
+     "Explain the main ideas in food additives, labelling and consumer protection using correct subject vocabulary.",
+     "Apply food additives, labelling and consumer protection to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on food additives, labelling and consumer protection with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types of additives",
+      "body": "Preservatives slow spoilage, antioxidants prevent rancidity, colours and flavours improve appeal, and emulsifiers mix oil and water. Only permitted additives at safe levels should be used. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Reading labels",
+      "body": "Check ingredients, allergens, net weight, manufacturer, expiry date, storage instructions and nutrition information. Beware exaggerated health claims and unlabelled repackaged foods. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Consumer rights",
+      "body": "Consumers deserve safe food, correct weights, honest advertising and redress. Report spoiled or adulterated food to regulatory authorities and keep receipts and packaging as evidence. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Additive",
+      "definition": "Substance added to food for a technological purpose."
+     },
+     {
+      "term": "Allergen",
+      "definition": "Substance causing allergic reaction."
+     },
+     {
+      "term": "Adulteration",
+      "definition": "Lowering food quality by adding inferior substances."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A drink label lists no expiry date or manufacturer. Why avoid it?",
+      "steps": [
+       "Safety and traceability cannot be verified.",
+       "It may be expired or adulterated.",
+       "Choose labelled products from known makers."
+      ],
+      "answer": "Unlabelled food is untraceable and risky."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Food labels must show expiry date mainly for",
+     "options": [
+      {
+       "id": "a",
+       "text": "safety"
+      },
+      {
+       "id": "b",
+       "text": "advertising"
+      },
+      {
+       "id": "c",
+       "text": "weight"
+      },
+      {
+       "id": "d",
+       "text": "decoration"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Expiry dates protect consumers."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: All additives are illegal.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Approved additives at safe levels are permitted."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A label shows 250 kcal per serving and 4 servings. Total kcal?",
+     "answer_key": {
+      "value": 1000
+     },
+     "explanation": "250 x 4 = 1,000 kcal."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Catering, food service and hospitality",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Catering provides food and service for events and institutions, requiring planning, hygiene, costing and customer care.",
+    "learning_objectives": [
+     "Explain the main ideas in catering, food service and hospitality using correct subject vocabulary.",
+     "Apply catering, food service and hospitality to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on catering, food service and hospitality with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types of catering",
+      "body": "Commercial catering includes restaurants, hotels and event caterers; welfare catering serves schools, hospitals and staff canteens. Each has different budgets, menus and nutritional duties. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Service styles",
+      "body": "Buffet, plated service, cafeteria and takeaway suit different occasions. Staff grooming, polite communication, correct table setting and prompt service create customer satisfaction. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Hygiene and safety in catering",
+      "body": "Food handlers need medical fitness, handwashing, protective clothing and temperature control. Keep hot food hot and cold food cold, and document cleaning schedules. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Catering",
+      "definition": "Providing food and drink service for people."
+     },
+     {
+      "term": "Buffet",
+      "definition": "Self-service from displayed dishes."
+     },
+     {
+      "term": "Hospitality",
+      "definition": "Welcoming care of guests/customers."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A school canteen serves many pupils cheaply but food is often cold. Improve service.",
+      "steps": [
+       "Plan production timing and use insulated containers.",
+       "Keep hot food above safe temperature.",
+       "Train handlers and monitor queues."
+      ],
+      "answer": "Time production, keep food hot, train staff."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Welfare catering is found in",
+     "options": [
+      {
+       "id": "a",
+       "text": "nightclubs"
+      },
+      {
+       "id": "b",
+       "text": "airports only"
+      },
+      {
+       "id": "c",
+       "text": "schools and hospitals"
+      },
+      {
+       "id": "d",
+       "text": "only hotels"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It serves institutions with welfare aims."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Food handlers should work while vomiting if busy.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Ill handlers can spread infection and must stay away."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A buffet serves 120 guests at 2,500 naira each. Revenue in naira?",
+     "answer_key": {
+      "value": 300000
+     },
+     "explanation": "120 x 2,500 = 300,000 naira."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Menu planning, costing and portion control",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Profitable, nutritious menus balance customer needs, ingredient cost, portion size and waste control.",
+    "learning_objectives": [
+     "Explain the main ideas in menu planning, costing and portion control using correct subject vocabulary.",
+     "Apply menu planning, costing and portion control to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on menu planning, costing and portion control with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Menu types and planning",
+      "body": "À la carte menus price items separately; table d'hôte offers set meals. Plan variety, season, equipment, staff skill and dietary needs across the week. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Costing",
+      "body": "Food cost includes ingredients; total cost adds labour, fuel, rent and overheads. Selling price must cover cost plus profit while remaining acceptable to customers. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Portion control",
+      "body": "Standard recipes, scoops and scales give consistent portions, control cost and nutrition, and reduce waste. Record leftovers and adjust production quantities. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "À la carte",
+      "definition": "Menu with separately priced items."
+     },
+     {
+      "term": "Overhead",
+      "definition": "Indirect cost such as rent and utilities."
+     },
+     {
+      "term": "Portion control",
+      "definition": "Serving consistent measured amounts."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Ingredient cost per plate is 800 naira, overhead 200, desired profit 300. Selling price?",
+      "steps": [
+       "Add food cost and overhead: 1,000.",
+       "Add profit 300.",
+       "Price = 1,300 naira."
+      ],
+      "answer": "1,300 naira per plate."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Standard recipes mainly ensure",
+     "options": [
+      {
+       "id": "a",
+       "text": "higher salt"
+      },
+      {
+       "id": "b",
+       "text": "inconsistency"
+      },
+      {
+       "id": "c",
+       "text": "consistent quality and cost"
+      },
+      {
+       "id": "d",
+       "text": "more waste"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "They standardise portions and quality."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Portion control reduces waste.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Measured servings match demand."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Food cost 60,000 naira for 100 plates. Cost per plate in naira?",
+     "answer_key": {
+      "value": 600
+     },
+     "explanation": "60,000 / 100 = 600 naira."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Food hygiene laws and inspection",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Laws and inspectors protect the public by setting standards for premises, handlers, water, waste and food quality.",
+    "learning_objectives": [
+     "Explain the main ideas in food hygiene laws and inspection using correct subject vocabulary.",
+     "Apply food hygiene laws and inspection to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on food hygiene laws and inspection with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Regulatory roles",
+      "body": "Health officers and food agencies inspect premises, sample food, enforce labelling and can close unsafe outlets. Businesses should register, keep records and correct faults promptly. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Premises requirements",
+      "body": "Clean water, washable surfaces, ventilation, pest-proofing, toilets away from food areas, and proper refuse disposal are basic requirements for food premises. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Handler responsibilities",
+      "body": "Handlers must wash hands, wear clean protective clothing, report illness, avoid jewellery and nail polish, and never smoke or eat in food areas. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Inspection",
+      "definition": "Official examination for compliance."
+     },
+     {
+      "term": "Premises",
+      "definition": "Building/place where food business operates."
+     },
+     {
+      "term": "Compliance",
+      "definition": "Meeting required standards."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "An inspector finds uncovered refuse and flies in a restaurant. Required actions?",
+      "steps": [
+       "Cover and remove refuse, clean area.",
+       "Pest-proof doors/windows and store food covered.",
+       "Train staff and re-inspect."
+      ],
+      "answer": "Clean, pest-proof, cover food and retrain staff."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Food premises toilets should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "inside kitchen"
+      },
+      {
+       "id": "b",
+       "text": "separate from food areas"
+      },
+      {
+       "id": "c",
+       "text": "without water"
+      },
+      {
+       "id": "d",
+       "text": "unventilated"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Separation prevents contamination."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Handlers may smoke in food preparation areas.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Smoking contaminates food and hands."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Inspectors visit 4 outlets weekly for 9 weeks. Total visits?",
+     "answer_key": {
+      "value": 36
+     },
+     "explanation": "4 x 9 = 36 visits."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Nutrition education and community health",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nutrition education helps families use local foods wisely, prevent deficiency and manage disease within their budgets.",
+    "learning_objectives": [
+     "Explain the main ideas in nutrition education and community health using correct subject vocabulary.",
+     "Apply nutrition education and community health to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on nutrition education and community health with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Methods of education",
+      "body": "Demonstrations, posters, radio, school gardens, cooking classes and counselling reach different audiences. Messages should be practical, in local language, and based on affordable foods. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Community problems",
+      "body": "Child malnutrition, anaemia in pregnancy, obesity in towns and unsafe water need combined action: gardens, clean water, immunisation, deworming and income support. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Evaluating programmes",
+      "body": "Measure attendance, knowledge, dietary change, child growth and anaemia rates before and after. Use results to improve messages and target vulnerable households. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Counselling",
+      "definition": "Guided discussion helping people change behaviour."
+     },
+     {
+      "term": "Malnutrition",
+      "definition": "Poor nutrition from deficiency or excess."
+     },
+     {
+      "term": "Intervention",
+      "definition": "Action designed to improve health."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Mothers feed babies only watery pap. Design education response.",
+      "steps": [
+       "Demonstrate enriched pap with groundnut, egg, milk, vegetables.",
+       "Explain growth needs and feeding frequency.",
+       "Follow up child weights."
+      ],
+      "answer": "Practical demonstration of enriched complementary food."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Nutrition education should use",
+     "options": [
+      {
+       "id": "a",
+       "text": "affordable local foods"
+      },
+      {
+       "id": "b",
+       "text": "fear only"
+      },
+      {
+       "id": "c",
+       "text": "no demonstrations"
+      },
+      {
+       "id": "d",
+       "text": "only imported foods"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Local affordable foods make change feasible."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: School gardens can support nutrition education.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "They supply vegetables and practical learning."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A class of 40 mothers, 30 adopt enriched pap. Percentage adopting?",
+     "answer_key": {
+      "value": 75
+     },
+     "explanation": "30/40 x 100 = 75 percent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Food processing, packaging and entrepreneurship",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Processing turns raw produce into safer, longer-lasting, higher-value products; good packaging protects and sells them.",
+    "learning_objectives": [
+     "Explain the main ideas in food processing, packaging and entrepreneurship using correct subject vocabulary.",
+     "Apply food processing, packaging and entrepreneurship to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on food processing, packaging and entrepreneurship with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Processing methods",
+      "body": "Milling grains, drying fruits, smoking fish, fermenting, juicing and baking add value and reduce waste. Hygiene, standard recipes and quality checks keep products consistent. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Packaging functions",
+      "body": "Packaging protects from moisture, pests, light and damage, carries labels, and aids transport and marketing. Choose food-grade materials and seal properly; consider environmental impact. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Starting a food business",
+      "body": "Research market, cost products, register business, obtain permits, keep records, price for profit and promote honestly. Start small, reinvest profits and maintain quality. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Value addition",
+      "definition": "Processing increasing product worth."
+     },
+     {
+      "term": "Packaging",
+      "definition": "Material protecting and presenting product."
+     },
+     {
+      "term": "Entrepreneur",
+      "definition": "Person starting and running a business."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Mango glut wastes fruit in a village. Propose enterprise.",
+      "steps": [
+       "Dry or juice mangoes hygienically.",
+       "Package with labels and expiry dates.",
+       "Cost, price and sell to schools/shops."
+      ],
+      "answer": "Process mango into dried fruit/juice with proper packaging."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Packaging mainly protects food from",
+     "options": [
+      {
+       "id": "a",
+       "text": "cooking"
+      },
+      {
+       "id": "b",
+       "text": "nutrients"
+      },
+      {
+       "id": "c",
+       "text": "customers"
+      },
+      {
+       "id": "d",
+       "text": "moisture and damage"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It barriers moisture, pests and damage."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Food businesses need no records if small.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Records control cost, stock and profit."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Processing 200 kg mango yields 40 kg dried. Percentage yield?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "40/200 x 100 = 20 percent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Practical meal production and project work",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Practical work integrates planning, hygiene, cooking, presentation, costing and evaluation under time limits.",
+    "learning_objectives": [
+     "Explain the main ideas in practical meal production and project work using correct subject vocabulary.",
+     "Apply practical meal production and project work to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on practical meal production and project work with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Planning the practical",
+      "body": "Read the task, plan menu and time, list ingredients and equipment, and order operations so dishes finish together. Prepare ingredients before heating pans. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Execution and presentation",
+      "body": "Work cleanly, taste and adjust seasoning, cook safely, and present attractively with suitable garnish and portioning. Keep workspace tidy and wash up as you go. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Evaluation",
+      "body": "Judge appearance, flavour, texture, nutrition, cost and timing honestly. Record what worked, what failed and improvements for examination practicals and future catering. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mise en place",
+      "definition": "Preparing ingredients/equipment before cooking."
+     },
+     {
+      "term": "Garnish",
+      "definition": "Edible decoration improving presentation."
+     },
+     {
+      "term": "Evaluation",
+      "definition": "Judging quality against criteria."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Two dishes must finish together but one takes 60 and other 25 minutes. Plan start times.",
+      "steps": [
+       "Start long dish first.",
+       "Start short dish 35 minutes later.",
+       "Prepare ingredients before either starts."
+      ],
+      "answer": "Stagger starts by 35 minutes."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Mise en place means",
+     "options": [
+      {
+       "id": "a",
+       "text": "pricing menu"
+      },
+      {
+       "id": "b",
+       "text": "serving guests"
+      },
+      {
+       "id": "c",
+       "text": "preparing before cooking"
+      },
+      {
+       "id": "d",
+       "text": "washing after only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It is advance preparation."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tasting with the cooking spoon and returning it is hygienic.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Use a clean spoon each time."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A practical lasts 150 minutes; planning takes 20 and washing 30. Cooking time available in minutes?",
+     "answer_key": {
+      "value": 100
+     },
+     "explanation": "150-20-30=100 minutes."
+    }
+   ]
+  }
+ ]
+}

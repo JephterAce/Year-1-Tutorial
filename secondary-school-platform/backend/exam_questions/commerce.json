@@ -1,0 +1,457 @@
+{
+  "label": "Original practice questions in WAEC style - not past questions",
+  "subject": "Commerce",
+  "subject_slug": "commerce",
+  "questions": [
+    {
+      "id": "commerce-waec-001",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Commerce",
+      "prompt": "Commerce comprises trade and.",
+      "options": [
+        "production only",
+        "aids to trade",
+        "farming only",
+        "mining only"
+      ],
+      "answer_index": 1,
+      "explanation": "Commerce includes trade plus supporting services."
+    },
+    {
+      "id": "commerce-waec-002",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Trade",
+      "prompt": "Buying and selling within Nigeria is.",
+      "options": [
+        "home trade",
+        "foreign trade",
+        "entrepot trade",
+        "invisible trade"
+      ],
+      "answer_index": 0,
+      "explanation": "Internal trade is home trade."
+    },
+    {
+      "id": "commerce-waec-003",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Aids to trade",
+      "prompt": "Which aid removes time barrier?",
+      "options": [
+        "transport",
+        "advertising",
+        "insurance",
+        "warehousing"
+      ],
+      "answer_index": 3,
+      "explanation": "Storage bridges time gap."
+    },
+    {
+      "id": "commerce-waec-004",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Retail",
+      "prompt": "Retailers sell in small quantities to.",
+      "options": [
+        "wholesalers",
+        "manufacturers",
+        "final consumers",
+        "exporters"
+      ],
+      "answer_index": 2,
+      "explanation": "Retail is final link."
+    },
+    {
+      "id": "commerce-waec-005",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Wholesale",
+      "prompt": "Wholesalers buy in bulk from.",
+      "options": [
+        "final consumers",
+        "producers",
+        "retailers only",
+        "hawkers"
+      ],
+      "answer_index": 1,
+      "explanation": "Wholesalers source from producers."
+    },
+    {
+      "id": "commerce-waec-006",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Business units",
+      "prompt": "Unlimited liability is a feature of.",
+      "options": [
+        "sole proprietorship",
+        "public company",
+        "private company",
+        "cooperative only"
+      ],
+      "answer_index": 0,
+      "explanation": "Sole owner bears all debts."
+    },
+    {
+      "id": "commerce-waec-007",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Companies",
+      "prompt": "Document inviting public to buy shares is.",
+      "options": [
+        "articles",
+        "memorandum",
+        "receipt",
+        "prospectus"
+      ],
+      "answer_index": 3,
+      "explanation": "Prospectus invites subscription."
+    },
+    {
+      "id": "commerce-waec-008",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Cooperatives",
+      "prompt": "Cooperative voting principle is.",
+      "options": [
+        "one share one vote only",
+        "government decides",
+        "one member one vote",
+        "oldest member decides"
+      ],
+      "answer_index": 2,
+      "explanation": "Democratic control applies."
+    },
+    {
+      "id": "commerce-waec-009",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Transport",
+      "prompt": "Fastest transport for urgent perishables is.",
+      "options": [
+        "rail",
+        "air",
+        "water",
+        "pipeline"
+      ],
+      "answer_index": 1,
+      "explanation": "Air is fastest."
+    },
+    {
+      "id": "commerce-waec-010",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Warehousing",
+      "prompt": "Bonded warehouse goods are released after.",
+      "options": [
+        "duty payment",
+        "advertising",
+        "insurance claim",
+        "retail sale"
+      ],
+      "answer_index": 0,
+      "explanation": "Customs duty must be paid."
+    },
+    {
+      "id": "commerce-waec-011",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Insurance",
+      "prompt": "Premium is amount paid by.",
+      "options": [
+        "insurer",
+        "government",
+        "broker only",
+        "insured"
+      ],
+      "answer_index": 3,
+      "explanation": "Insured pays premium."
+    },
+    {
+      "id": "commerce-waec-012",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Banking",
+      "prompt": "Current account is suitable for.",
+      "options": [
+        "locking funds for years",
+        "no withdrawals",
+        "frequent transactions",
+        "only students"
+      ],
+      "answer_index": 2,
+      "explanation": "Current accounts allow frequent use."
+    },
+    {
+      "id": "commerce-waec-013",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Advertising",
+      "prompt": "Free samples are example of.",
+      "options": [
+        "publicity",
+        "sales promotion",
+        "advertising media",
+        "personal selling only"
+      ],
+      "answer_index": 1,
+      "explanation": "Samples promote immediate trial."
+    },
+    {
+      "id": "commerce-waec-014",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Documents",
+      "prompt": "Credit note is issued for.",
+      "options": [
+        "returned goods",
+        "cash payment",
+        "quotation",
+        "order"
+      ],
+      "answer_index": 0,
+      "explanation": "Returns reduce debt."
+    },
+    {
+      "id": "commerce-waec-015",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Consumer protection",
+      "prompt": "NAFDAC regulates.",
+      "options": [
+        "stock exchange",
+        "railways",
+        "universities",
+        "food and drugs"
+      ],
+      "answer_index": 3,
+      "explanation": "NAFDAC controls food and drugs."
+    },
+    {
+      "id": "commerce-waec-016",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "E-commerce",
+      "prompt": "Pay on delivery helps reduce buyer fear of.",
+      "options": [
+        "delivery",
+        "choice",
+        "fraud",
+        "advertising"
+      ],
+      "answer_index": 2,
+      "explanation": "Inspection before payment builds trust."
+    },
+    {
+      "id": "commerce-waec-017",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Foreign trade",
+      "prompt": "Bill of lading is document of.",
+      "options": [
+        "origin only",
+        "title to goods",
+        "insurance only",
+        "tax payment"
+      ],
+      "answer_index": 1,
+      "explanation": "It evidences title."
+    },
+    {
+      "id": "commerce-waec-018",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Customs",
+      "prompt": "Tariff is tax on.",
+      "options": [
+        "imports",
+        "local salaries",
+        "land only",
+        "bank deposits"
+      ],
+      "answer_index": 0,
+      "explanation": "Tariffs tax traded goods."
+    },
+    {
+      "id": "commerce-waec-019",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Stock exchange",
+      "prompt": "Dividend is paid to.",
+      "options": [
+        "debenture holders",
+        "creditors",
+        "government only",
+        "shareholders"
+      ],
+      "answer_index": 3,
+      "explanation": "Shareholders receive dividends."
+    },
+    {
+      "id": "commerce-waec-020",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Money market",
+      "prompt": "Treasury bills are.",
+      "options": [
+        "shares",
+        "long-term bonds",
+        "short-term government securities",
+        "debentures"
+      ],
+      "answer_index": 2,
+      "explanation": "They mature within a year."
+    },
+    {
+      "id": "commerce-waec-021",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Finance",
+      "prompt": "Retained profit is.",
+      "options": [
+        "bank loan",
+        "internal finance",
+        "trade credit",
+        "share issue"
+      ],
+      "answer_index": 1,
+      "explanation": "Generated within business."
+    },
+    {
+      "id": "commerce-waec-022",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Entrepreneurship",
+      "prompt": "Entrepreneur mainly bears.",
+      "options": [
+        "business risk",
+        "no risk",
+        "government risk",
+        "consumer risk"
+      ],
+      "answer_index": 0,
+      "explanation": "Risk-bearing is key function."
+    },
+    {
+      "id": "commerce-waec-023",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Associations",
+      "prompt": "Chamber of commerce promotes.",
+      "options": [
+        "workers only",
+        "political parties",
+        "religion",
+        "business interests"
+      ],
+      "answer_index": 3,
+      "explanation": "It represents business community."
+    },
+    {
+      "id": "commerce-waec-024",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Contract",
+      "prompt": "Consideration means.",
+      "options": [
+        "advertising",
+        "delivery note",
+        "value exchanged",
+        "insurance"
+      ],
+      "answer_index": 2,
+      "explanation": "Parties exchange value."
+    },
+    {
+      "id": "commerce-waec-025",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Retail",
+      "prompt": "Breaking bulk means.",
+      "options": [
+        "increasing prices",
+        "dividing into small units",
+        "storing goods",
+        "transporting goods"
+      ],
+      "answer_index": 1,
+      "explanation": "Retailers split bulk."
+    },
+    {
+      "id": "commerce-waec-026",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Wholesale",
+      "prompt": "Cash-and-carry wholesaler requires buyers to.",
+      "options": [
+        "pay cash and transport goods",
+        "buy on credit",
+        "sell to consumers",
+        "manufacture goods"
+      ],
+      "answer_index": 0,
+      "explanation": "Cash payment and self-transport."
+    },
+    {
+      "id": "commerce-waec-027",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Insurance",
+      "prompt": "Utmost good faith requires.",
+      "options": [
+        "concealment",
+        "fraud",
+        "delay",
+        "full disclosure"
+      ],
+      "answer_index": 3,
+      "explanation": "Material facts must be disclosed."
+    },
+    {
+      "id": "commerce-waec-028",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Banking",
+      "prompt": "Overdraft is suitable for.",
+      "options": [
+        "building factory",
+        "buying land permanently",
+        "short-term finance",
+        "retirement"
+      ],
+      "answer_index": 2,
+      "explanation": "Overdraft is temporary."
+    },
+    {
+      "id": "commerce-waec-029",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Foreign trade",
+      "prompt": "Letter of credit is issued by.",
+      "options": [
+        "exporter",
+        "importer's bank",
+        "shipping company",
+        "customs"
+      ],
+      "answer_index": 1,
+      "explanation": "Bank guarantees payment."
+    },
+    {
+      "id": "commerce-waec-030",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Consumer protection",
+      "prompt": "Consumer right to redress means.",
+      "options": [
+        "compensation for faulty goods",
+        "free goods always",
+        "no payment",
+        "choosing prices"
+      ],
+      "answer_index": 0,
+      "explanation": "Redress corrects harm."
+    }
+  ]
+}

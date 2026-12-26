@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Commerce",
+  "subject_slug": "commerce",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction to commerce",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Commerce moves goods from producers to consumers through trade and aids such as transport, banking and insurance. Without it, farmers in Benue could not sell yams to families in Lagos.",
+        "learning_objectives": [
+          "Define commerce and distinguish it from trade and production.",
+          "Explain branches of commerce and aids to trade.",
+          "State importance of commerce to Nigeria's economy."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning of commerce",
+            "body": "Commerce is the branch of business concerned with distribution of goods and services from producers to final consumers. It comprises trade, which is buying and selling, and aids to trade such as transport, warehousing, banking, insurance, advertising and communication. Production creates goods; commerce ensures they reach people who need them at the right place and time."
+          },
+          {
+            "heading": "Branches and aids",
+            "body": "Home trade occurs within Nigeria as wholesale and retail trade, while foreign trade involves imports and exports. Aids to trade remove barriers: transport removes place barrier, warehousing removes time barrier, banking removes finance barrier, insurance removes risk, advertising removes information barrier and communication links buyers and sellers quickly."
+          },
+          {
+            "heading": "Importance",
+            "body": "Commerce creates employment for traders, drivers, bankers and warehouse workers, widens consumer choice, stabilises prices by moving goods from surplus to scarcity areas and earns foreign exchange through exports. It encourages production because farmers and manufacturers are assured of markets. Efficient commerce lowers distribution costs and raises living standards."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Commerce",
+            "definition": "Distribution of goods and services from producers to consumers."
+          },
+          {
+            "term": "Trade",
+            "definition": "Buying and selling of goods and services."
+          },
+          {
+            "term": "Aids to trade",
+            "definition": "Services such as transport and banking that facilitate trade."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A farmer harvests oranges in Benue and a Lagos retailer sells them. Identify commerce activities involved.",
+            "steps": [
+              "Transport moves oranges to Lagos.",
+              "Wholesaler and retailer buy and sell them.",
+              "Banking and communication support payment and orders."
+            ],
+            "answer": "Transport, wholesale and retail trade, banking and communication are involved."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which activity is an aid to trade?",
+          "options": [
+            {
+              "id": "a",
+              "text": "insurance"
+            },
+            {
+              "id": "b",
+              "text": "manufacturing"
+            },
+            {
+              "id": "c",
+              "text": "mining"
+            },
+            {
+              "id": "d",
+              "text": "farming"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Insurance supports trade by covering risks."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Commerce and trade mean exactly the same thing.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Trade is buying and selling; commerce includes trade plus aids to trade."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A trader buys 240 cartons and sells 175. How many cartons remain?",
+          "answer_key": {
+            "value": 65
+          },
+          "explanation": "240 − 175 = 65 cartons."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Home and foreign trade",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Trade within Nigeria distributes local produce, while foreign trade exchanges Nigerian goods with other countries. Both require documents, finance and trust between buyers and sellers.",
+        "learning_objectives": [
+          "Distinguish home trade from foreign trade.",
+          "Explain import, export and entrepot trade.",
+          "State advantages and disadvantages of foreign trade."
+        ],
+        "sections": [
+          {
+            "heading": "Home trade",
+            "body": "Home or internal trade is buying and selling within a country's boundaries, divided into wholesale and retail trade. It uses the naira, local laws and familiar customs, and moves goods from farms and factories to Nigerian consumers. Examples include a Kano wholesaler supplying retailers in Kaduna and a market woman selling pepper in Ibadan."
+          },
+          {
+            "heading": "Foreign trade types",
+            "body": "Foreign or external trade crosses national boundaries. Import trade brings goods into Nigeria, export trade sends Nigerian goods abroad, and entrepot trade imports goods for re-export after sorting or repacking. Foreign trade uses foreign currencies, customs procedures and shipping documents, and is affected by exchange rates and trade policies."
+          },
+          {
+            "heading": "Benefits and problems",
+            "body": "Foreign trade earns foreign exchange, widens choice, encourages specialisation and brings technology. It can also cause dependence on imports, expose local industries to unfair competition, drain reserves and import harmful goods. Nigeria gains most when exports are diversified beyond crude oil and imports support local production. When answering WAEC-style questions on benefits and problems, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in home and foreign trade."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Home trade",
+            "definition": "Buying and selling within a country's boundaries."
+          },
+          {
+            "term": "Entrepot trade",
+            "definition": "Importing goods for re-export to another country."
+          },
+          {
+            "term": "Import trade",
+            "definition": "Buying goods from abroad into a country."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Nigeria imports tea, blends and repacks it, then exports to Ghana. What type of trade is this?",
+            "steps": [
+              "Goods enter Nigeria from abroad.",
+              "They are processed slightly and sent out again.",
+              "This is entrepot trade."
+            ],
+            "answer": "It is entrepot trade."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Trade between Onitsha and Aba is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "foreign trade"
+            },
+            {
+              "id": "b",
+              "text": "home trade"
+            },
+            {
+              "id": "c",
+              "text": "entrepot trade"
+            },
+            {
+              "id": "d",
+              "text": "invisible trade"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Both towns are within Nigeria, so it is home trade."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Export trade brings goods into a country.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Exports send goods out; imports bring goods in."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Exports earn ₦4.2 billion and imports cost ₦3.7 billion in a model. What is the surplus in billions of naira?",
+          "answer_key": {
+            "value": 0.5
+          },
+          "explanation": "4.2 − 3.7 = 0.5 billion naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Aids to trade",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Goods do not move themselves from factory to consumer. Transport, warehousing, banking, insurance, advertising and communication each remove a specific obstacle to trade.",
+        "learning_objectives": [
+          "Identify aids to trade and barriers they remove.",
+          "Explain functions of each aid with Nigerian examples.",
+          "Evaluate effects of poor aids to trade on prices."
+        ],
+        "sections": [
+          {
+            "heading": "Transport and warehousing",
+            "body": "Transport moves goods from areas of production to areas of consumption, removing place barrier and widening markets. Warehousing stores goods safely until needed, removing time barrier, stabilising prices and protecting perishables through cold storage. Poor roads and inadequate warehouses in Nigeria raise food prices and cause spoilage of tomatoes, fish and grains."
+          },
+          {
+            "heading": "Banking, insurance and communication",
+            "body": "Banks provide finance, accept deposits, transfer payments and issue letters of credit for foreign trade. Insurance protects traders against fire, theft, accident and marine risks, encouraging them to stock goods confidently. Communication through phones, email and internet speeds orders, price information and tracking, reducing delays and uncertainty in business."
+          },
+          {
+            "heading": "Advertising and effects",
+            "body": "Advertising informs consumers about availability, price and uses of goods, persuades them to buy and helps producers expand markets. When aids to trade are efficient, distribution costs fall and goods reach consumers fresh and cheap. When they fail, shortages, high prices, losses and reduced production follow across the economy."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Warehousing",
+            "definition": "Storing goods safely until they are needed."
+          },
+          {
+            "term": "Insurance",
+            "definition": "Protection against financial loss from specified risks."
+          },
+          {
+            "term": "Advertising",
+            "definition": "Paid communication informing and persuading consumers about goods."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Match barriers: oranges rot before reaching market; trader lacks cash to buy stock. Which aids help?",
+            "steps": [
+              "Warehousing and refrigerated transport reduce spoilage.",
+              "Bank loans or overdraft provide finance.",
+              "Each aid removes a specific barrier."
+            ],
+            "answer": "Warehousing/transport and banking respectively solve the problems."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which aid to trade removes the risk barrier?",
+          "options": [
+            {
+              "id": "a",
+              "text": "transport"
+            },
+            {
+              "id": "b",
+              "text": "advertising"
+            },
+            {
+              "id": "c",
+              "text": "insurance"
+            },
+            {
+              "id": "d",
+              "text": "warehousing"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Insurance compensates for specified losses."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Advertising removes the place barrier in trade.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Transport removes place barrier; advertising removes information barrier."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A warehouse holds 900 bags; 275 are dispatched. How many bags remain?",
+          "answer_key": {
+            "value": 625
+          },
+          "explanation": "900 − 275 = 625 bags."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Retail trade",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Retailers are the final link to consumers, selling in small quantities from shops, markets, stalls and online stores. Their services shape prices and convenience in every Nigerian neighbourhood.",
+        "learning_objectives": [
+          "Explain functions of retailers.",
+          "Distinguish types of retail outlets.",
+          "Evaluate advantages and problems of small-scale retailing."
+        ],
+        "sections": [
+          {
+            "heading": "Functions of retailers",
+            "body": "Retailers buy in bulk from wholesalers or manufacturers and sell in small units consumers can afford. They break bulk, provide variety, give information and advice, offer credit to trusted customers, display goods attractively and sometimes deliver. A neighbourhood provision store in Abuja saves residents long trips for daily needs."
+          },
+          {
+            "heading": "Types of retailers",
+            "body": "Retail outlets include market stalls, kiosks, shops, supermarkets, department stores, chain stores, mail-order and online retailers. Supermarkets offer self-service and wide variety, while hawkers and itinerant traders reach customers at home or in traffic. E-commerce retailers sell through websites and social media with delivery services. Careful note-making on types of retailers, with headings, examples and key terms, gives learners a reliable revision base for retail trade and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Problems and prospects",
+            "body": "Small retailers face inadequate capital, poor storage, high rent, multiple levies, theft and competition from supermarkets and online sellers. Yet they provide employment, personal service and credit, and reach rural areas large stores ignore. Cooperatives, microfinance and digital payments can strengthen small retail businesses. A useful revision approach for problems and prospects is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of retail trade."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Retailer",
+            "definition": "Trader who sells goods in small quantities to final consumers."
+          },
+          {
+            "term": "Breaking bulk",
+            "definition": "Dividing large quantities into smaller units for sale."
+          },
+          {
+            "term": "Supermarket",
+            "definition": "Large self-service retail store selling wide variety of goods."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why do consumers patronise a nearby kiosk despite slightly higher prices than a supermarket?",
+            "steps": [
+              "Kiosk is convenient and saves transport time.",
+              "It sells small quantities and may give credit.",
+              "Personal service offsets higher price."
+            ],
+            "answer": "Convenience, small units and credit attract consumers."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The retailer sells mainly to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "manufacturers"
+            },
+            {
+              "id": "b",
+              "text": "wholesalers"
+            },
+            {
+              "id": "c",
+              "text": "exporters"
+            },
+            {
+              "id": "d",
+              "text": "final consumers"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Retailers are the last link before consumers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Breaking bulk is a function of retailers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Retailers divide bulk purchases into affordable small quantities."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A retailer buys 48 bottles and sells in packs of 6. How many packs can be made?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "48 ÷ 6 = 8 packs."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Wholesale trade",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Wholesalers buy in large quantities from producers and sell to retailers, financing and storing goods along the way. Markets like Onitsha and Kano thrive on wholesale activity.",
+        "learning_objectives": [
+          "Explain functions of wholesalers to producers and retailers.",
+          "Distinguish types of wholesalers.",
+          "Evaluate whether wholesalers can be eliminated."
+        ],
+        "sections": [
+          {
+            "heading": "Functions to producers",
+            "body": "Wholesalers buy in bulk, relieving producers of storage and distribution burdens and providing ready market and prompt payment. They give market information about consumer tastes and may promote products. A rice miller selling to wholesalers can concentrate on production instead of supplying hundreds of small retailers across Nigeria."
+          },
+          {
+            "heading": "Functions to retailers",
+            "body": "To retailers, wholesalers break bulk into manageable quantities, offer variety from many producers, grant credit, deliver goods and advise on fast-selling lines. This reduces retailers' capital needs and storage problems. Without wholesalers, small shops would struggle to stock wide assortments at reasonable prices. Teachers can deepen understanding of functions to retailers through discussion, local case examples and short exercises that require students to apply wholesale trade rather than merely memorise definitions."
+          },
+          {
+            "heading": "Types and elimination",
+            "body": "Wholesalers include general merchants, specialist wholesalers, cash-and-carry wholesalers and agents who do not own goods. Large supermarkets and online platforms sometimes bypass wholesalers, but their functions of storage, finance, bulk-breaking and risk-bearing must still be performed by someone, so elimination is only partial. A useful revision approach for types and elimination is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of wholesale trade."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Wholesaler",
+            "definition": "Trader who buys in bulk and sells to retailers or institutions."
+          },
+          {
+            "term": "Cash-and-carry",
+            "definition": "Wholesale system where buyers pay cash and transport goods themselves."
+          },
+          {
+            "term": "Agent",
+            "definition": "Intermediary who sells goods on behalf of a principal for commission."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A manufacturer sells 10,000 cartons to one wholesaler instead of 500 retailers. State two benefits.",
+            "steps": [
+              "One bulk sale reduces distribution cost and paperwork.",
+              "Prompt bulk payment improves cash flow.",
+              "Manufacturer concentrates on production."
+            ],
+            "answer": "Lower distribution cost and improved cash flow benefit the manufacturer."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Wholesalers sell mainly to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "retailers"
+            },
+            {
+              "id": "b",
+              "text": "final consumers"
+            },
+            {
+              "id": "c",
+              "text": "producers of raw materials"
+            },
+            {
+              "id": "d",
+              "text": "government only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Wholesalers supply retailers in smaller bulk."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Wholesalers grant credit to retailers as one of their functions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Credit helps retailers stock goods before paying fully."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A wholesaler buys 1,200 units and supplies 75 units each to retailers. How many retailers can be supplied?",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "1,200 ÷ 75 = 16 retailers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Business units: sole proprietorship and partnership",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Most Nigerian businesses start as one-person enterprises or partnerships among friends and family. Their simplicity aids quick decisions but limits capital and exposes owners to risk.",
+        "learning_objectives": [
+          "Explain features of sole proprietorship.",
+          "Explain partnership, deed and types of partners.",
+          "Compare advantages and disadvantages of both forms."
+        ],
+        "sections": [
+          {
+            "heading": "Sole proprietorship",
+            "body": "A sole proprietorship is owned and controlled by one person who provides capital, makes decisions and bears all risks. It is easy to start, profits belong to owner, secrecy is maintained and personal attention pleases customers. Disadvantages include unlimited liability, limited capital, dependence on owner's health and skills, and difficulty expanding."
+          },
+          {
+            "heading": "Partnership",
+            "body": "A partnership is owned by two to twenty persons who contribute capital, skills and share profits and losses according to agreement. A partnership deed states capital, profit-sharing ratio, duties, salaries, interest and dissolution terms. General partners manage and bear unlimited liability; limited partners contribute capital without managing, where law permits."
+          },
+          {
+            "heading": "Comparison",
+            "body": "Partnerships raise more capital and combine skills better than sole proprietorships, and losses are shared. However, disagreements, unlimited liability for general partners and slower decisions are drawbacks. Both forms suit small businesses like salons, farms, law and accounting practices where personal trust and service matter. Students should note common misconceptions about comparison, compare similar concepts carefully and practise explaining business units: sole proprietorship and partnership with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Sole proprietorship",
+            "definition": "Business owned and controlled by one person."
+          },
+          {
+            "term": "Partnership deed",
+            "definition": "Written agreement governing partners' rights and duties."
+          },
+          {
+            "term": "Unlimited liability",
+            "definition": "Owner's personal assets may be used to pay business debts."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Two friends contribute ₦600,000 and ₦400,000 and share profit in capital ratio. Profit is ₦250,000. Find each share.",
+            "steps": [
+              "Ratio is 3 to 2, total parts 5.",
+              "First gets three-fifths of ₦250,000, equal to ₦150,000.",
+              "Second gets two-fifths, equal to ₦100,000."
+            ],
+            "answer": "Shares are ₦150,000 and ₦100,000 respectively."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A major disadvantage of sole proprietorship is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "easy formation"
+            },
+            {
+              "id": "b",
+              "text": "unlimited liability"
+            },
+            {
+              "id": "c",
+              "text": "quick decisions"
+            },
+            {
+              "id": "d",
+              "text": "secrecy"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Owner's personal property is at risk for business debts."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A partnership deed helps prevent disputes among partners.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Written terms clarify capital, duties and profit sharing."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Partners share profit equally. Profit is ₦480,000 among 4 partners. How much does each receive in naira?",
+          "answer_key": {
+            "value": 120000
+          },
+          "explanation": "₦480,000 ÷ 4 = ₦120,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Limited liability companies",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Companies raise large capital from many shareholders and limit owners' risk to their shares. Nigerian banks, manufacturers and telecom firms operate mainly as public or private companies.",
+        "learning_objectives": [
+          "Distinguish private and public limited companies.",
+          "Explain formation documents and organs of a company.",
+          "Evaluate advantages and disadvantages of incorporation."
+        ],
+        "sections": [
+          {
+            "heading": "Private and public companies",
+            "body": "A private limited company restricts share transfer, limits membership and cannot invite the public to buy shares. A public limited company can sell shares to the public through the stock exchange and usually has many shareholders. Both have separate legal personality from owners and limited liability for shareholders."
+          },
+          {
+            "heading": "Formation and documents",
+            "body": "Formation requires memorandum of association stating name, objects, capital and liability, and articles of association governing internal management. A prospectus invites public subscription for public companies. Certificate of incorporation from the Corporate Affairs Commission brings the company into legal existence; public companies also need certificate to commence business."
+          },
+          {
+            "heading": "Advantages and disadvantages",
+            "body": "Companies raise large capital, enjoy continuity despite death of shareholders, spread risk and attract skilled managers. Disadvantages include complex formation, public disclosure, possible conflict between shareholders and directors, double taxation concerns and loss of secrecy. Regulation protects investors but adds compliance costs. Students should note common misconceptions about advantages and disadvantages, compare similar concepts carefully and practise explaining limited liability companies with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Limited liability",
+            "definition": "Shareholder's loss is limited to amount invested in shares."
+          },
+          {
+            "term": "Memorandum of association",
+            "definition": "Document defining a company's name, objects and capital."
+          },
+          {
+            "term": "Prospectus",
+            "definition": "Document inviting the public to subscribe for company shares."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A shareholder holds 2,000 shares of ₦5 each fully paid. Company fails with huge debts. What more must she pay?",
+            "steps": [
+              "Liability limited to share value.",
+              "Shares are fully paid.",
+              "No further payment is required."
+            ],
+            "answer": "She pays nothing more; loss is limited to her investment."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which document governs internal management of a company?",
+          "options": [
+            {
+              "id": "a",
+              "text": "memorandum of association"
+            },
+            {
+              "id": "b",
+              "text": "prospectus"
+            },
+            {
+              "id": "c",
+              "text": "articles of association"
+            },
+            {
+              "id": "d",
+              "text": "share certificate"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Articles regulate directors, meetings and shareholders' rights."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A private company can invite the general public to buy its shares.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Only public companies may offer shares to the public."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A company issues 50,000 shares at ₦20 each. How much capital is raised in naira?",
+          "answer_key": {
+            "value": 1000000
+          },
+          "explanation": "50,000 × ₦20 = ₦1,000,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Cooperative societies and public enterprises",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cooperatives let farmers, traders and workers pool resources for credit and marketing, while public enterprises provide essential services government considers too important to leave solely to private firms.",
+        "learning_objectives": [
+          "Explain principles and types of cooperative societies.",
+          "State advantages and problems of cooperatives.",
+          "Explain reasons for public enterprises and privatisation debate."
+        ],
+        "sections": [
+          {
+            "heading": "Cooperative principles and types",
+            "body": "A cooperative society is a voluntary association of people pooling resources for mutual benefit, governed democratically on one-member-one-vote basis. Types include consumer, producer, marketing, credit and thrift societies, and multipurpose cooperatives. Nigerian farmers' cooperatives bulk-buy fertiliser and market cocoa or grains to obtain better prices. Linking cooperative principles and types to current Nigerian experience makes cooperative societies and public enterprises easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Advantages and problems",
+            "body": "Cooperatives provide cheap credit, eliminate middlemen, encourage saving, give members voice and spread risk. Problems include inadequate capital, poor management, illiteracy, dishonesty, government interference and members selling produce outside society when prices tempt. Training, audit and transparent records improve cooperative performance. When answering WAEC-style questions on advantages and problems, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in cooperative societies and public enterprises."
+          },
+          {
+            "heading": "Public enterprises",
+            "body": "Public enterprises are businesses owned wholly or partly by government to provide essential services like water, railways and electricity, prevent monopoly exploitation, create jobs and develop strategic industries. Inefficiency, corruption and political interference often plague them, leading to commercialisation or privatisation debates about efficiency versus public access. Students should note common misconceptions about public enterprises, compare similar concepts carefully and practise explaining cooperative societies and public enterprises with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cooperative society",
+            "definition": "Voluntary association pooling resources for members' mutual benefit."
+          },
+          {
+            "term": "Public enterprise",
+            "definition": "Business owned wholly or partly by government."
+          },
+          {
+            "term": "Privatisation",
+            "definition": "Transfer of government-owned enterprise to private ownership."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why can a farmers' cooperative obtain fertiliser cheaper than individual farmers?",
+            "steps": [
+              "Bulk purchase attracts discount.",
+              "Transport cost is shared.",
+              "Middlemen margins are reduced."
+            ],
+            "answer": "Bulk buying and shared costs lower fertiliser price."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In a cooperative, voting is usually based on.",
+          "options": [
+            {
+              "id": "a",
+              "text": "amount of shares only"
+            },
+            {
+              "id": "b",
+              "text": "age of member"
+            },
+            {
+              "id": "c",
+              "text": "government appointment"
+            },
+            {
+              "id": "d",
+              "text": "one member one vote"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Cooperatives are democratically controlled by members."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Public enterprises are owned by private shareholders only.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They are owned wholly or partly by government."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A cooperative has 120 members; each saves ₦5,000 monthly. How much is saved monthly in naira?",
+          "answer_key": {
+            "value": 600000
+          },
+          "explanation": "120 × ₦5,000 = ₦600,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Transport in commerce",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Roads, railways, waterways, air and pipelines move goods and people across Nigeria. Choice of transport affects cost, speed, safety and freshness of products reaching consumers.",
+        "learning_objectives": [
+          "Compare forms of transport by cost, speed and suitability.",
+          "Explain importance and problems of transport in Nigeria.",
+          "Suggest solutions to transport challenges."
+        ],
+        "sections": [
+          {
+            "heading": "Forms of transport",
+            "body": "Road transport is flexible and door-to-door but affected by bad roads and accidents. Rail suits bulky goods over long distances cheaply but routes are limited. Water transport carries heavy cargo cheaply through ports and rivers but is slow. Air is fastest for perishable and valuable goods but expensive; pipelines move oil and gas continuously."
+          },
+          {
+            "heading": "Importance",
+            "body": "Transport widens markets, moves food from surplus to deficit areas, stabilises prices, creates employment and supports tourism and industrial location. Without transport, farmers' produce rots, factories lack raw materials and consumers face shortages. Efficient transport integrates Nigeria's regions and links producers to ports for export. In Nigerian schools and workplaces, applying importance carefully helps learners connect transport in commerce to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Problems and solutions",
+            "body": "Problems include poor road maintenance, traffic congestion, inadequate rail network, port delays, high fuel costs and insecurity. Solutions include road rehabilitation, rail expansion, inland waterways development, traffic management, vehicle maintenance culture and public-private investment. Transport planning should connect farms, industrial zones and markets. When answering WAEC-style questions on problems and solutions, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in transport in commerce."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Pipeline transport",
+            "definition": "Movement of liquids and gases through pipes."
+          },
+          {
+            "term": "Containerisation",
+            "definition": "Packing goods in standard containers for easy handling."
+          },
+          {
+            "term": "Freight",
+            "definition": "Goods carried by transport or charge for carrying them."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Choose transport for fresh fish from Lagos to Abuja urgently and cement from factory to distant site.",
+            "steps": [
+              "Fish is perishable and urgent, so air or refrigerated road suits.",
+              "Cement is bulky and heavy, so rail or road truck suits.",
+              "Match mode to nature, urgency and cost."
+            ],
+            "answer": "Air/refrigerated transport for fish; rail or heavy trucks for cement."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which transport is cheapest for bulky goods over long distance?",
+          "options": [
+            {
+              "id": "a",
+              "text": "rail or water transport"
+            },
+            {
+              "id": "b",
+              "text": "air transport"
+            },
+            {
+              "id": "c",
+              "text": "motorcycle"
+            },
+            {
+              "id": "d",
+              "text": "pipeline for solid goods"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Rail and water carry bulk cheaply."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Road transport provides door-to-door service.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Road vehicles can reach shops and homes directly."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A truck carries 30 tonnes per trip and makes 7 trips. How many tonnes are moved?",
+          "answer_key": {
+            "value": 210
+          },
+          "explanation": "30 × 7 = 210 tonnes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Warehousing",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Warehouses store goods between production and consumption, protecting them and stabilising supply. Modern warehouses also sort, package and prepare goods for distribution.",
+        "learning_objectives": [
+          "Explain functions and types of warehouses.",
+          "State qualities of a good warehouse.",
+          "Evaluate importance of warehousing to trade and prices."
+        ],
+        "sections": [
+          {
+            "heading": "Functions",
+            "body": "Warehousing stores goods safely, protects against theft, weather and pests, enables bulk-breaking and repacking, stabilises prices by releasing stock during scarcity and allows production to continue ahead of demand. Bonded warehouses store imported goods until customs duties are paid, helping importers manage cash flow. Teachers can deepen understanding of functions through discussion, local case examples and short exercises that require students to apply warehousing rather than merely memorise definitions."
+          },
+          {
+            "heading": "Types of warehouses",
+            "body": "Private warehouses belong to manufacturers or traders; public warehouses rent space to others; bonded warehouses are licensed by customs; cold stores preserve fish, meat and medicines. Automated warehouses use machines and computer systems for sorting and tracking, increasingly used by e-commerce firms in Lagos. For everyday life in Nigeria, types of warehouses matters because sound decisions about warehousing affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Qualities and importance",
+            "body": "A good warehouse is well located near transport, spacious, ventilated, secure, fire-resistant and equipped for handling. Effective warehousing reduces post-harvest losses, ensures regular supply, supports credit through warehouse receipts and lowers prices. Poor storage in Nigeria wastes grains and perishables and raises food inflation. When answering WAEC-style questions on qualities and importance, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in warehousing."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bonded warehouse",
+            "definition": "Licensed store for imported goods before duty is paid."
+          },
+          {
+            "term": "Cold store",
+            "definition": "Refrigerated warehouse for perishable goods."
+          },
+          {
+            "term": "Warehouse receipt",
+            "definition": "Document evidencing goods stored, usable as security for loans."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An importer stores goods in bonded warehouse and withdraws in batches. State two benefits.",
+            "steps": [
+              "Duty is paid only on withdrawn batches, easing cash flow.",
+              "Goods are secure while awaiting buyers.",
+              "Storage prevents congestion at port."
+            ],
+            "answer": "Deferred duty payment and secure storage benefit the importer."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Goods stored in bonded warehouse are released after.",
+          "options": [
+            {
+              "id": "a",
+              "text": "advertising is done"
+            },
+            {
+              "id": "b",
+              "text": "customs duty is paid"
+            },
+            {
+              "id": "c",
+              "text": "insurance expires"
+            },
+            {
+              "id": "d",
+              "text": "retailers complain"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Duty must be paid before release for home use."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Warehousing helps stabilise prices by releasing goods during scarcity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Stored stock moderates shortages and price spikes."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Warehouse capacity is 5,000 bags and 3,650 are stored. How many more bags can fit?",
+          "answer_key": {
+            "value": 1350
+          },
+          "explanation": "5,000 − 3,650 = 1,350 bags."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Insurance",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Fire, theft, accidents and death can ruin families and businesses. Insurance pools risks so that the unfortunate few are compensated from contributions of the many.",
+        "learning_objectives": [
+          "Explain principles of insurance.",
+          "Distinguish types of insurance policies.",
+          "Explain procedures for taking insurance and making claims."
+        ],
+        "sections": [
+          {
+            "heading": "Principles",
+            "body": "Insurance is based on pooling risks: many policyholders pay premiums into a fund from which losses are compensated. Principles include utmost good faith, insurable interest, indemnity, contribution, subrogation and proximate cause. A trader must disclose material facts honestly and can only insure property in which she has financial interest."
+          },
+          {
+            "heading": "Types of insurance",
+            "body": "Life assurance covers death or survival to maturity and encourages saving. Fire insurance covers property damage; marine insurance covers ships and cargo; motor insurance may be third-party or comprehensive; burglary, fidelity guarantee and agricultural insurance cover theft, employee dishonesty and crop or livestock losses. Health insurance helps pay medical bills."
+          },
+          {
+            "heading": "Taking cover and claims",
+            "body": "To insure, a proposer completes proposal form, insurer assesses risk and premium, issues policy document after payment. When loss occurs, insured notifies insurer promptly, completes claim form and provides evidence; insurer investigates and pays compensation up to sum insured. Fraudulent claims are offences and raise premiums for honest policyholders."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Premium",
+            "definition": "Amount paid by insured for insurance cover."
+          },
+          {
+            "term": "Indemnity",
+            "definition": "Compensation restoring insured to pre-loss financial position."
+          },
+          {
+            "term": "Insurable interest",
+            "definition": "Financial interest in subject matter of insurance."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A shop worth ₦2,000,000 is insured for ₦1,200,000 and suffers total fire loss. How much is payable under indemnity?",
+            "steps": [
+              "Compensation cannot exceed sum insured.",
+              "Loss exceeds cover.",
+              "Insurer pays ₦1,200,000."
+            ],
+            "answer": "Insurer pays ₦1,200,000, the sum insured."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which principle requires full disclosure of material facts?",
+          "options": [
+            {
+              "id": "a",
+              "text": "indemnity"
+            },
+            {
+              "id": "b",
+              "text": "contribution"
+            },
+            {
+              "id": "c",
+              "text": "utmost good faith"
+            },
+            {
+              "id": "d",
+              "text": "subrogation"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Both parties must act in utmost good faith."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Life assurance is a contract of indemnity.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Human life cannot be valued exactly, so life assurance pays agreed sum."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Premium rate is 2 percent on property worth ₦3,500,000. What is annual premium in naira?",
+          "answer_key": {
+            "value": 70000
+          },
+          "explanation": "2 percent of ₦3,500,000 is ₦70,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Banking and finance in commerce",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Banks and finance houses provide credit, payments and safekeeping that keep commerce moving. Digital banking now lets Nigerian traders receive transfers instantly across the country.",
+        "learning_objectives": [
+          "Explain functions of commercial banks to traders.",
+          "Distinguish bank accounts and payment instruments.",
+          "Explain roles of central bank, development and microfinance banks."
+        ],
+        "sections": [
+          {
+            "heading": "Commercial bank functions",
+            "body": "Commercial banks accept deposits, grant loans and overdrafts, transfer money, finance foreign trade, keep valuables, provide cards, mobile and internet banking and advise customers. They act as referees on customers' creditworthiness. Traders use bank transfers and point-of-sale terminals to receive payment safely without carrying cash. Teachers can deepen understanding of commercial bank functions through discussion, local case examples and short exercises that require students to apply banking and finance in commerce rather than merely memorise definitions."
+          },
+          {
+            "heading": "Accounts and instruments",
+            "body": "Current accounts allow frequent withdrawals by cheque or transfer and may earn little interest; savings accounts encourage thrift and earn interest; fixed deposit accounts lock funds for a period at higher interest. Instruments include cheques, bank drafts, debit cards, standing orders and electronic transfers. A dishonoured cheque damages business reputation."
+          },
+          {
+            "heading": "Other financial institutions",
+            "body": "The Central Bank of Nigeria regulates banks and issues currency. Development banks finance agriculture and industry long-term; merchant banks serve large companies; microfinance banks serve small traders, artisans and farmers; finance houses provide hire purchase and leasing. Together they channel savings into productive investment. When answering WAEC-style questions on other financial institutions, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in banking and finance in commerce."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Overdraft",
+            "definition": "Facility to withdraw beyond account balance up to agreed limit."
+          },
+          {
+            "term": "Current account",
+            "definition": "Account for frequent transactions by cheque or transfer."
+          },
+          {
+            "term": "Standing order",
+            "definition": "Instruction to bank to pay fixed amounts regularly."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A trader needs short-term finance to buy seasonal stock but lacks collateral for loan. Suggest suitable bank facility.",
+            "steps": [
+              "Need is temporary and seasonal.",
+              "Overdraft on current account fits short-term needs.",
+              "Interest is paid only on amount used."
+            ],
+            "answer": "A bank overdraft is suitable for short-term seasonal finance."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which account is most suitable for a trader making daily payments?",
+          "options": [
+            {
+              "id": "a",
+              "text": "fixed deposit account"
+            },
+            {
+              "id": "b",
+              "text": "savings account only"
+            },
+            {
+              "id": "c",
+              "text": "joint account only"
+            },
+            {
+              "id": "d",
+              "text": "current account"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Current accounts permit frequent withdrawals."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Microfinance banks mainly serve small traders and artisans.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They provide small loans and savings services to low-income clients."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Savings of ₦400,000 earn 5 percent simple interest yearly. How much interest is earned in one year in naira?",
+          "answer_key": {
+            "value": 20000
+          },
+          "explanation": "5 percent of ₦400,000 is ₦20,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Advertising and sales promotion",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Advertising informs and persuades consumers, while sales promotion offers short-term incentives to buy. Nigerian brands compete through television, radio, social media, billboards and market activations.",
+        "learning_objectives": [
+          "Distinguish advertising from sales promotion and publicity.",
+          "Explain media and functions of advertising.",
+          "Evaluate advantages and criticisms of advertising."
+        ],
+        "sections": [
+          {
+            "heading": "Advertising meaning and media",
+            "body": "Advertising is paid, non-personal communication by an identified sponsor to inform and persuade consumers. Media include television, radio, newspapers, billboards, social media, influencers and vehicle branding. Choice depends on target audience, cost, literacy and product nature: radio reaches rural listeners, while social media targets urban youths. Linking advertising meaning and media to current Nigerian experience makes advertising and sales promotion easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Functions",
+            "body": "Advertising informs about new products, prices and outlets, persuades brand preference, reminds consumers, builds goodwill and expands markets, enabling mass production and lower unit costs. It supports media houses through revenue and creates jobs in creative industries. Informative advertising helps consumers compare before buying. In Nigerian schools and workplaces, applying functions carefully helps learners connect advertising and sales promotion to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Sales promotion and criticisms",
+            "body": "Sales promotion uses discounts, free samples, gifts, competitions and buy-one-get-one offers to stimulate immediate purchase. Critics say advertising raises prices, encourages wasteful consumption, misleads through exaggeration and promotes harmful products. Regulation by advertising authorities and consumer education reduce abuses. For everyday life in Nigeria, sales promotion and criticisms matters because sound decisions about advertising and sales promotion affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Advertising",
+            "definition": "Paid non-personal communication to inform and persuade consumers."
+          },
+          {
+            "term": "Sales promotion",
+            "definition": "Short-term incentives to encourage immediate purchase."
+          },
+          {
+            "term": "Publicity",
+            "definition": "Unpaid favourable mention of a product or firm in media."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A soap maker gives free sachets in markets and runs radio jingles. Classify each activity.",
+            "steps": [
+              "Free sachets are sales promotion.",
+              "Radio jingles are paid advertising.",
+              "Both aim to increase sales differently."
+            ],
+            "answer": "Samples are sales promotion; jingles are advertising."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a sales promotion device?",
+          "options": [
+            {
+              "id": "a",
+              "text": "free sample"
+            },
+            {
+              "id": "b",
+              "text": "television advert"
+            },
+            {
+              "id": "c",
+              "text": "billboard"
+            },
+            {
+              "id": "d",
+              "text": "newspaper advert"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Samples incentivise immediate trial and purchase."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Advertising is always unpaid communication.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Advertising is paid for by the sponsor; publicity is unpaid."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A promotion sells 3 bars for ₦900 instead of ₦350 each. How much does a buyer save in naira?",
+          "answer_key": {
+            "value": 150
+          },
+          "explanation": "3 × ₦350 = ₦1,050; saving is ₦150."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Business documents in home trade",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Quotations, invoices, receipts and credit notes create a paper trail that prevents disputes and supports accounting. Even small Nigerian traders benefit from proper documents.",
+        "learning_objectives": [
+          "Identify documents used in buying and selling.",
+          "Explain contents and uses of invoice, receipt and credit note.",
+          "Distinguish cash and trade discounts and terms of payment."
+        ],
+        "sections": [
+          {
+            "heading": "Enquiry to order",
+            "body": "A buyer sends enquiry asking price and terms; seller replies with quotation or price list; buyer places order stating quantity and delivery details. Seller may send proforma invoice showing amount payable before delivery, especially for new customers. Clear documents prevent misunderstanding about quality, price and delivery date. For everyday life in Nigeria, enquiry to order matters because sound decisions about business documents in home trade affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Invoice, debit and credit notes",
+            "body": "An invoice lists goods supplied, quantities, prices, discounts and total payable, sent by seller to buyer. A debit note increases amount owed, for undercharged items; a credit note reduces amount owed for returned or damaged goods and overcharges. Delivery note accompanies goods and is signed as evidence of receipt."
+          },
+          {
+            "heading": "Payment documents and discounts",
+            "body": "Receipt acknowledges payment; statement of account summarises transactions over a period. Trade discount is reduction from list price given to traders; cash discount rewards prompt payment. Terms such as net monthly or cash on delivery state when payment is due. Prompt documentation improves credit control and audit. Students should note common misconceptions about payment documents and discounts, compare similar concepts carefully and practise explaining business documents in home trade with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Invoice",
+            "definition": "Document listing goods supplied and amount payable by buyer."
+          },
+          {
+            "term": "Credit note",
+            "definition": "Document reducing amount owed by buyer for returns or overcharge."
+          },
+          {
+            "term": "Trade discount",
+            "definition": "Reduction from list price allowed to traders."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Goods listed at ₦100,000 attract 20 percent trade discount and 5 percent cash discount for prompt payment. Find amount payable.",
+            "steps": [
+              "Trade discount leaves ₦80,000.",
+              "Cash discount is 5 percent of ₦80,000, equal to ₦4,000.",
+              "Amount payable is ₦76,000."
+            ],
+            "answer": "Amount payable is ₦76,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A credit note is issued when.",
+          "options": [
+            {
+              "id": "a",
+              "text": "buyer pays cash"
+            },
+            {
+              "id": "b",
+              "text": "goods are returned by buyer"
+            },
+            {
+              "id": "c",
+              "text": "seller sends quotation"
+            },
+            {
+              "id": "d",
+              "text": "goods are advertised"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Credit notes reduce buyer's debt for returns."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A receipt is evidence that payment has been made.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Receipts acknowledge money received."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Invoice total is ₦250,000; credit note of ₦30,000 is issued. How much remains payable in naira?",
+          "answer_key": {
+            "value": 220000
+          },
+          "explanation": "₦250,000 − ₦30,000 = ₦220,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Consumer protection",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Consumers face fake drugs, expired food, false advertising and faulty goods. Laws, agencies and consumer associations in Nigeria protect buyers and promote fair trading.",
+        "learning_objectives": [
+          "Explain rights of consumers.",
+          "Identify agencies protecting consumers in Nigeria.",
+          "Suggest ways consumers can protect themselves."
+        ],
+        "sections": [
+          {
+            "heading": "Consumer rights",
+            "body": "Consumers have rights to safety, information, choice, be heard, redress, consumer education, healthy environment and satisfaction of basic needs. Sellers must not sell dangerous or expired products, must label contents and expiry dates truthfully and should honour warranties. Rights balance the power of large producers and traders. For everyday life in Nigeria, consumer rights matters because sound decisions about consumer protection affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Protection agencies",
+            "body": "The Federal Competition and Consumer Protection Commission promotes fair competition and protects consumers. NAFDAC regulates food and drugs, Standards Organisation of Nigeria sets product standards, and weights and measures authorities check scales. Courts, consumer associations and media also expose exploitation and seek redress for victims. For everyday life in Nigeria, protection agencies matters because sound decisions about consumer protection affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Self-protection",
+            "body": "Consumers should read labels, check expiry dates, demand receipts, compare prices, avoid suspiciously cheap fake goods and report violations. Keeping warranties and evidence helps claims. Consumer education in schools and markets, honest traders' associations and effective enforcement together create fair markets. When answering WAEC-style questions on self-protection, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in consumer protection."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Consumer protection",
+            "definition": "Measures safeguarding buyers from exploitation and unsafe goods."
+          },
+          {
+            "term": "Warranty",
+            "definition": "Seller's promise to repair or replace faulty goods within period."
+          },
+          {
+            "term": "Redress",
+            "definition": "Compensation or correction obtained for faulty goods or services."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A buyer discovers expired milk sold in a supermarket. What should she do?",
+            "steps": [
+              "Keep receipt and product as evidence.",
+              "Complain to seller and seek refund or replacement.",
+              "Report to consumer protection or food agency if unresolved."
+            ],
+            "answer": "Seek redress from seller with evidence and report if necessary."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which agency regulates food and drugs in Nigeria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "SON only"
+            },
+            {
+              "id": "b",
+              "text": "customs only"
+            },
+            {
+              "id": "c",
+              "text": "NAFDAC"
+            },
+            {
+              "id": "d",
+              "text": "stock exchange"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "NAFDAC controls food, drugs and related products."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Consumers have a right to accurate information about products.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Information right helps consumers make informed choices."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "In a survey, 68 of 80 consumers check expiry dates. How many do not check?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "80 − 68 = 12 consumers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "E-commerce and ICT in commerce",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Phones and internet have transformed Nigerian commerce: traders sell on social media, buyers pay by transfer and delivery riders complete transactions. Digital trade brings speed and new risks.",
+        "learning_objectives": [
+          "Explain forms and benefits of e-commerce.",
+          "Identify requirements for successful online trading.",
+          "Evaluate challenges of e-commerce in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Forms and benefits",
+            "body": "E-commerce is buying and selling through electronic networks. Forms include business-to-consumer online shops, business-to-business platforms, consumer-to-consumer marketplaces and mobile commerce through phones. Benefits include wider market reach, lower shop rent, 24-hour trading, quick price comparison and electronic records for accounting and tax. Teachers can deepen understanding of forms and benefits through discussion, local case examples and short exercises that require students to apply e-commerce and ICT in commerce rather than merely memorise definitions."
+          },
+          {
+            "heading": "Requirements",
+            "body": "Successful e-commerce needs reliable internet, secure payment systems, accurate product information, efficient delivery and returns, customer service and trust. Nigerian sellers use bank transfers, cards, payment gateways and pay-on-delivery to reassure buyers. Good photographs, honest descriptions and prompt responses build reputation and repeat patronage. Teachers can deepen understanding of requirements through discussion, local case examples and short exercises that require students to apply e-commerce and ICT in commerce rather than merely memorise definitions."
+          },
+          {
+            "heading": "Challenges",
+            "body": "Challenges include internet fraud, fake products, poor addressing, high delivery costs, unreliable power and network, low digital literacy and data protection concerns. Regulation, escrow payments, verified sellers and consumer education reduce risks. E-commerce complements physical markets rather than fully replacing personal inspection for some goods. Students should note common misconceptions about challenges, compare similar concepts carefully and practise explaining e-commerce and ICT in commerce with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "E-commerce",
+            "definition": "Buying and selling goods and services through electronic networks."
+          },
+          {
+            "term": "Payment gateway",
+            "definition": "Service processing online payments securely."
+          },
+          {
+            "term": "Pay on delivery",
+            "definition": "Payment made when goods are received by buyer."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why do many Nigerian online buyers prefer pay on delivery?",
+            "steps": [
+              "They fear fraud or fake goods.",
+              "Inspection before payment builds trust.",
+              "Sellers bear risk of refused deliveries."
+            ],
+            "answer": "Pay on delivery reduces buyers' fear of fraud."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a benefit of e-commerce to sellers?",
+          "options": [
+            {
+              "id": "a",
+              "text": "higher shop rent"
+            },
+            {
+              "id": "b",
+              "text": "limited trading hours"
+            },
+            {
+              "id": "c",
+              "text": "no delivery needed"
+            },
+            {
+              "id": "d",
+              "text": "wider market reach"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Online shops reach customers beyond physical location."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: E-commerce eliminates all risks of fraud.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Online fraud and fake goods remain risks requiring safeguards."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An online store receives 450 orders and delivers 423 successfully. How many orders were not delivered?",
+          "answer_key": {
+            "value": 27
+          },
+          "explanation": "450 − 423 = 27 orders."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Foreign trade documents and procedures",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Exporting cocoa or importing machinery involves documents proving ownership, shipment, insurance and origin. Correct paperwork prevents delays, losses and disputes across borders.",
+        "learning_objectives": [
+          "Identify major foreign trade documents.",
+          "Explain functions of bill of lading, certificate of origin and letter of credit.",
+          "Outline export and import procedures."
+        ],
+        "sections": [
+          {
+            "heading": "Shipping documents",
+            "body": "Bill of lading is receipt for goods shipped, evidence of contract of carriage and document of title transferable to buyer. Air waybill serves similar purpose for air cargo but is not document of title. Marine insurance policy covers cargo risks, while packing list and commercial invoice detail contents and value."
+          },
+          {
+            "heading": "Origin and payment documents",
+            "body": "Certificate of origin states country where goods were produced, needed for tariffs and trade preferences. Letter of credit is bank undertaking to pay exporter when specified documents are presented, reducing payment risk. Bill of exchange is written order to pay a sum at sight or future date in international trade."
+          },
+          {
+            "heading": "Procedures",
+            "body": "Exporter obtains order, prepares goods, arranges insurance and shipping, completes customs export declaration and sends documents through banks for payment. Importer obtains import licence where required, arranges foreign exchange, clears goods through customs paying duties and takes delivery. Agents and freight forwarders assist with complex procedures. Linking procedures to current Nigerian experience makes foreign trade documents and procedures easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bill of lading",
+            "definition": "Shipping document evidencing receipt, carriage contract and title to goods."
+          },
+          {
+            "term": "Letter of credit",
+            "definition": "Bank undertaking to pay exporter against specified documents."
+          },
+          {
+            "term": "Certificate of origin",
+            "definition": "Document stating country where goods were produced."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why does an exporter prefer payment by letter of credit over open account?",
+            "steps": [
+              "Bank guarantees payment if documents comply.",
+              "Risk of buyer default is reduced.",
+              "Exporter can obtain finance against it."
+            ],
+            "answer": "Letter of credit provides bank-backed payment security."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which document is evidence of title to shipped goods?",
+          "options": [
+            {
+              "id": "a",
+              "text": "bill of lading"
+            },
+            {
+              "id": "b",
+              "text": "certificate of origin"
+            },
+            {
+              "id": "c",
+              "text": "packing list"
+            },
+            {
+              "id": "d",
+              "text": "insurance proposal"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Bill of lading can transfer ownership of goods."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A letter of credit is issued by the importer's bank.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Importer's bank undertakes to pay exporter against documents."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An exporter ships 18 containers; 5 are delayed. How many arrive on schedule?",
+          "answer_key": {
+            "value": 13
+          },
+          "explanation": "18 − 5 = 13 containers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Customs, ports and trade policy",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Customs collects duties, prevents smuggling and protects society from dangerous imports. Port efficiency and trade policy affect prices of imported goods in Nigerian markets.",
+        "learning_objectives": [
+          "Explain functions of customs and excise.",
+          "Distinguish tariffs, quotas and embargoes.",
+          "Evaluate effects of protection on local industry and consumers."
+        ],
+        "sections": [
+          {
+            "heading": "Customs functions",
+            "body": "Nigeria Customs Service collects import and export duties, prevents smuggling, enforces import prohibitions, collects trade statistics and protects society from arms, hard drugs and fake goods. Excise duties are taxes on locally produced goods such as alcohol and tobacco. Efficient customs clearance reduces port congestion and business costs."
+          },
+          {
+            "heading": "Trade restrictions",
+            "body": "Tariffs are taxes on imports raising their prices; quotas limit quantity imported; embargoes ban trade completely; import licences control who may import. Government uses these to protect infant industries, conserve foreign exchange, retaliate against unfair trade and safeguard health and security. Students should note common misconceptions about trade restrictions, compare similar concepts carefully and practise explaining customs, ports and trade policy with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Effects of protection",
+            "body": "Protection can help local industries grow, create jobs and reduce dependence, but raises consumer prices, encourages smuggling and inefficiency if prolonged. Infant industry protection should be temporary and linked to performance. Port reforms, single-window clearance and anti-corruption measures lower trade costs without harming consumers. For everyday life in Nigeria, effects of protection matters because sound decisions about customs, ports and trade policy affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Tariff",
+            "definition": "Tax imposed on imported or exported goods."
+          },
+          {
+            "term": "Quota",
+            "definition": "Limit on quantity of a good that may be imported."
+          },
+          {
+            "term": "Smuggling",
+            "definition": "Illegal importation or exportation of goods evading duty or bans."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Imported rice costs ₦60,000 per bag before 20 percent duty. Calculate duty-inclusive cost ignoring other charges.",
+            "steps": [
+              "Duty is 20 percent of ₦60,000, equal to ₦12,000.",
+              "Add duty to cost.",
+              "Total is ₦72,000."
+            ],
+            "answer": "Duty-inclusive cost is ₦72,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Excise duty is charged on.",
+          "options": [
+            {
+              "id": "a",
+              "text": "exports only"
+            },
+            {
+              "id": "b",
+              "text": "locally produced goods"
+            },
+            {
+              "id": "c",
+              "text": "foreign tourists"
+            },
+            {
+              "id": "d",
+              "text": "bank deposits"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Excise taxes domestic production such as alcohol."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Quotas limit quantity of imports rather than taxing them.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Quotas are quantitative restrictions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Customs collects ₦850 million duty; ₦120 million is refunded. How much is retained in millions of naira?",
+          "answer_key": {
+            "value": 730
+          },
+          "explanation": "850 − 120 = 730 million naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Stock exchange and capital market",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The Nigerian Exchange lets companies raise long-term capital and investors buy shares and bonds. It also signals economic confidence and values companies daily.",
+        "learning_objectives": [
+          "Explain functions of stock exchange.",
+          "Distinguish shares, debentures and government securities.",
+          "Explain roles of brokers, issuing houses and regulators."
+        ],
+        "sections": [
+          {
+            "heading": "Functions",
+            "body": "Stock exchange provides market for buying and selling securities, raises long-term capital for companies and government, determines share prices through demand and supply, mobilises savings for investment and indicates economic performance. Listing imposes disclosure that protects investors and improves corporate governance. Careful note-making on functions, with headings, examples and key terms, gives learners a reliable revision base for stock exchange and capital market and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Securities",
+            "body": "Ordinary shares confer ownership, voting rights and dividends varying with profit. Preference shares receive fixed dividends before ordinary shareholders. Debentures are loan stock earning fixed interest and repayable at maturity. Government bonds and treasury bills finance public spending with relatively low risk. Linking securities to current Nigerian experience makes stock exchange and capital market easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Participants and regulation",
+            "body": "Stockbrokers buy and sell for clients; issuing houses arrange new issues; registrars keep shareholder records; Securities and Exchange Commission regulates capital market to protect investors. Investors should diversify, study company reports and avoid rumour-driven speculation that can wipe out savings. For everyday life in Nigeria, participants and regulation matters because sound decisions about stock exchange and capital market affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Stock exchange",
+            "definition": "Organised market for buying and selling securities."
+          },
+          {
+            "term": "Debenture",
+            "definition": "Loan stock issued by a company earning fixed interest."
+          },
+          {
+            "term": "Dividend",
+            "definition": "Share of company profit paid to shareholders."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An investor buys 1,000 shares at ₦12 and sells at ₦15, ignoring charges. Calculate capital gain.",
+            "steps": [
+              "Gain per share is ₦3.",
+              "Multiply by 1,000 shares.",
+              "Capital gain is ₦3,000."
+            ],
+            "answer": "Capital gain is ₦3,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Ordinary shareholders receive income called.",
+          "options": [
+            {
+              "id": "a",
+              "text": "interest"
+            },
+            {
+              "id": "b",
+              "text": "rent"
+            },
+            {
+              "id": "c",
+              "text": "dividend"
+            },
+            {
+              "id": "d",
+              "text": "commission"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Dividends are paid from profits to shareholders."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Debenture holders are owners of the company.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Debenture holders are creditors earning interest."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A share price rises from ₦40 to ₦46. What is percentage increase?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "(46 − 40) ÷ 40 × 100 = 15 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Money market and financial institutions",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Banks, finance houses and money market instruments channel short-term funds to traders and government. Understanding them helps businesses choose suitable finance.",
+        "learning_objectives": [
+          "Distinguish money market from capital market.",
+          "Identify money market instruments.",
+          "Explain functions of finance houses, insurance and pension funds."
+        ],
+        "sections": [
+          {
+            "heading": "Money versus capital market",
+            "body": "Money market deals in short-term funds and instruments maturing within one year, such as treasury bills, commercial paper and certificates of deposit. Capital market deals in long-term securities like shares and bonds. Businesses use money market for working capital and capital market for expansion and fixed assets. In Nigerian schools and workplaces, applying money versus capital market carefully helps learners connect money market and financial institutions to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Instruments",
+            "body": "Treasury bills are short-term government borrowing instruments sold at discount. Commercial paper is unsecured short-term debt issued by large companies. Bankers' acceptances finance trade, while call money is lent overnight among banks. These instruments are liquid and relatively safe, suiting temporary surplus funds. Teachers can deepen understanding of instruments through discussion, local case examples and short exercises that require students to apply money market and financial institutions rather than merely memorise definitions."
+          },
+          {
+            "heading": "Other institutions",
+            "body": "Finance houses provide hire purchase, leasing and loans; insurance companies mobilise premiums for investment; pension funds invest workers' retirement savings long-term; cooperative societies pool members' savings. Development finance institutions support agriculture, industry and housing where commercial banks hesitate due to risk or long gestation. Teachers can deepen understanding of other institutions through discussion, local case examples and short exercises that require students to apply money market and financial institutions rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Money market",
+            "definition": "Market for short-term funds and instruments under one year."
+          },
+          {
+            "term": "Treasury bill",
+            "definition": "Short-term government security sold at a discount."
+          },
+          {
+            "term": "Leasing",
+            "definition": "Using an asset for periodic rentals without owning it."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A trader has surplus cash for 90 days and wants safety and liquidity. Suggest suitable instrument.",
+            "steps": [
+              "Period is short-term.",
+              "Treasury bill matures within a year and is government-backed.",
+              "It can be sold before maturity if needed."
+            ],
+            "answer": "Treasury bills suit short-term surplus funds."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which instrument belongs to money market?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ordinary share"
+            },
+            {
+              "id": "b",
+              "text": "20-year bond"
+            },
+            {
+              "id": "c",
+              "text": "debenture stock"
+            },
+            {
+              "id": "d",
+              "text": "treasury bill"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Treasury bills are short-term instruments."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Pension funds invest for long-term retirement benefits.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Pension contributions are invested to pay future pensions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Treasury bill face value ₦1,000,000 is bought for ₦940,000. What is discount in naira?",
+          "answer_key": {
+            "value": 60000
+          },
+          "explanation": "₦1,000,000 − ₦940,000 = ₦60,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Sources of business finance",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Businesses need short-term finance for stock and wages and long-term finance for buildings and machines. Choosing wrong source creates repayment pressure or loss of control.",
+        "learning_objectives": [
+          "Distinguish internal and external sources of finance.",
+          "Match finance sources to business needs and duration.",
+          "Evaluate factors affecting choice of finance."
+        ],
+        "sections": [
+          {
+            "heading": "Internal sources",
+            "body": "Internal finance includes owner's capital, retained profits, sale of assets and depreciation provisions. It avoids interest and loss of control but may be insufficient for expansion. Retaining profits requires discipline and profitable trading; many Nigerian small businesses fail by consuming all profit instead of reinvesting. In Nigerian schools and workplaces, applying internal sources carefully helps learners connect sources of business finance to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "External sources",
+            "body": "External finance includes bank loans and overdrafts, trade credit from suppliers, hire purchase, leasing, factoring, venture capital, grants and issuing shares or debentures for companies. Overdraft suits temporary needs, loans suit equipment, shares suit large expansion, and trade credit eases stock purchase. Careful note-making on external sources, with headings, examples and key terms, gives learners a reliable revision base for sources of business finance and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Choosing finance",
+            "body": "Choice depends on amount, duration, cost, risk, control, collateral and repayment capacity. Long-term assets should not be financed with overdraft repayable on demand. Businesses should compare interest and fees, keep records to access credit and avoid excessive debt that threatens survival during slow sales. Linking choosing finance to current Nigerian experience makes sources of business finance easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Retained profit",
+            "definition": "Profit kept in business for reinvestment instead of distribution."
+          },
+          {
+            "term": "Trade credit",
+            "definition": "Supplier allowing buyer to pay after delivery."
+          },
+          {
+            "term": "Hire purchase",
+            "definition": "Buying goods by instalments with ownership after final payment."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A bakery needs oven lasting ten years and flour for one month. Suggest finance for each.",
+            "steps": [
+              "Oven is long-term asset needing loan, leasing or retained profit.",
+              "Flour is short-term needing overdraft or trade credit.",
+              "Match duration of finance to asset life."
+            ],
+            "answer": "Long-term finance for oven; short-term finance for flour."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is internal source of finance?",
+          "options": [
+            {
+              "id": "a",
+              "text": "retained profit"
+            },
+            {
+              "id": "b",
+              "text": "bank loan"
+            },
+            {
+              "id": "c",
+              "text": "trade credit"
+            },
+            {
+              "id": "d",
+              "text": "share issue to public"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Retained profit is generated within business."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Overdraft is ideal for financing a factory building.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Buildings need long-term finance; overdraft is short-term."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A loan of ₦2,000,000 at 15 percent simple interest for one year accrues how much interest in naira?",
+          "answer_key": {
+            "value": 300000
+          },
+          "explanation": "15 percent of ₦2,000,000 is ₦300,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Entrepreneurship and small businesses",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Entrepreneurs spot opportunities, organise resources and bear risk to create goods, services and jobs. Nigerian small businesses in trade, fashion, food and technology drive much employment.",
+        "learning_objectives": [
+          "Explain qualities and functions of entrepreneurs.",
+          "Identify opportunities and challenges for small businesses in Nigeria.",
+          "Outline steps in starting a business and business plan contents."
+        ],
+        "sections": [
+          {
+            "heading": "Entrepreneur qualities",
+            "body": "Entrepreneurs identify opportunities, innovate, organise resources, bear risk and make decisions. Qualities include creativity, persistence, integrity, leadership, financial discipline and willingness to learn. A young Nigerian turning plantain into packaged chips for supermarkets combines local resources with branding and quality control. Teachers can deepen understanding of entrepreneur qualities through discussion, local case examples and short exercises that require students to apply entrepreneurship and small businesses rather than merely memorise definitions."
+          },
+          {
+            "heading": "Opportunities and challenges",
+            "body": "Opportunities exist in agro-processing, digital services, fashion, logistics, renewable energy and recycling. Challenges include inadequate finance, unreliable power, multiple taxation, poor infrastructure, insecurity and limited managerial skills. Government agencies, cooperatives and digital platforms provide training, grants and market access to reduce these constraints. For everyday life in Nigeria, opportunities and challenges matters because sound decisions about entrepreneurship and small businesses affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Starting a business",
+            "body": "Steps include identifying idea, market research, preparing business plan, choosing legal form, registering with Corporate Affairs Commission, raising finance, obtaining permits and launching with marketing. Business plan covers objectives, products, market, operations, management and financial projections, guiding owner and convincing lenders or investors. A useful revision approach for starting a business is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of entrepreneurship and small businesses."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Entrepreneur",
+            "definition": "Person who organises resources, innovates and bears business risk."
+          },
+          {
+            "term": "Business plan",
+            "definition": "Document describing business objectives, market, operations and finances."
+          },
+          {
+            "term": "Innovation",
+            "definition": "Introducing new or improved products, processes or methods."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why should an entrepreneur research market before launching a new drink?",
+            "steps": [
+              "Identify target customers and competitors.",
+              "Estimate demand and suitable price.",
+              "Avoid producing goods nobody wants."
+            ],
+            "answer": "Market research reduces risk of failure."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A key function of entrepreneur is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "avoiding all decisions"
+            },
+            {
+              "id": "b",
+              "text": "bearing business risk"
+            },
+            {
+              "id": "c",
+              "text": "eliminating competition by law"
+            },
+            {
+              "id": "d",
+              "text": "printing money"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Entrepreneurs bear uncertainty for profit."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Small businesses create many jobs in Nigeria.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "SMEs employ large share of workforce."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Startup costs are ₦850,000; owner has ₦520,000. How much additional finance is needed in naira?",
+          "answer_key": {
+            "value": 330000
+          },
+          "explanation": "₦850,000 − ₦520,000 = ₦330,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Trade associations and chambers of commerce",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Traders and manufacturers organise into associations and chambers to promote members' interests, set standards and dialogue with government. Collective voice is stronger than individual complaints.",
+        "learning_objectives": [
+          "Explain functions of trade associations.",
+          "Distinguish chambers of commerce from trade unions.",
+          "Evaluate benefits and limitations of business associations."
+        ],
+        "sections": [
+          {
+            "heading": "Trade associations",
+            "body": "Trade associations unite firms in same trade, such as market associations, manufacturers' association and transport unions. They protect members' interests, negotiate with government, provide information and training, settle disputes, promote standards and organise exhibitions. Market associations also regulate stall allocation and sanitation in Nigerian markets. Careful note-making on trade associations, with headings, examples and key terms, gives learners a reliable revision base for trade associations and chambers of commerce and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Chambers of commerce",
+            "body": "Chambers of commerce represent businesses across sectors in a city or region, promoting trade and investment, issuing certificates of origin, organising trade fairs and providing business information. Trade unions, by contrast, represent workers' interests in wages and conditions, negotiating with employers rather than promoting business ownership. When answering WAEC-style questions on chambers of commerce, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in trade associations and chambers of commerce."
+          },
+          {
+            "heading": "Benefits and limitations",
+            "body": "Associations give small firms collective bargaining power, networking, market intelligence and credibility. Limitations include domination by big members, politicisation, compulsory levies and occasional anti-competitive practices like price fixing. Transparent leadership and member participation keep associations useful and accountable. Teachers can deepen understanding of benefits and limitations through discussion, local case examples and short exercises that require students to apply trade associations and chambers of commerce rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Trade association",
+            "definition": "Organisation of firms in same trade promoting common interests."
+          },
+          {
+            "term": "Chamber of commerce",
+            "definition": "Association promoting business interests across sectors in an area."
+          },
+          {
+            "term": "Trade union",
+            "definition": "Organisation representing workers' interests."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why might market traders join an association before negotiating levies with local government?",
+            "steps": [
+              "Collective voice carries more weight.",
+              "Association provides representatives and information.",
+              "Negotiated outcome applies fairly to members."
+            ],
+            "answer": "Collective bargaining strengthens traders' position."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A chamber of commerce mainly promotes.",
+          "options": [
+            {
+              "id": "a",
+              "text": "workers' wages only"
+            },
+            {
+              "id": "b",
+              "text": "political party campaigns"
+            },
+            {
+              "id": "c",
+              "text": "business and trade interests"
+            },
+            {
+              "id": "d",
+              "text": "religious activities"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Chambers represent business community."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Trade unions represent employers rather than workers.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Trade unions represent workers."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Association has 340 members; 215 attend meeting. How many are absent?",
+          "answer_key": {
+            "value": 125
+          },
+          "explanation": "340 − 215 = 125 members."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Contract and sale of goods",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Every purchase is a contract, whether buying bread or machinery. Understanding offer, acceptance, consideration and buyer-seller duties prevents disputes in Nigerian commerce.",
+        "learning_objectives": [
+          "Explain elements of a valid contract.",
+          "Distinguish conditions, warranties and implied terms in sale of goods.",
+          "State remedies for breach of contract."
+        ],
+        "sections": [
+          {
+            "heading": "Elements of contract",
+            "body": "A valid contract requires offer, acceptance, consideration, intention to create legal relations, capacity of parties and legality of object. A trader offering yam at ₦1,000 and buyer accepting and paying forms contract. Agreements with minors or for illegal goods may be void or unenforceable. A useful revision approach for elements of contract is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of contract and sale of goods."
+          },
+          {
+            "heading": "Sale of goods terms",
+            "body": "In sale of goods, seller must have right to sell, goods should match description and sample, be of satisfactory quality and fit for purpose made known. Conditions are vital terms whose breach allows rejection; warranties are lesser terms whose breach allows damages only. Caveat emptor, let buyer beware, is limited by consumer protection laws."
+          },
+          {
+            "heading": "Breach and remedies",
+            "body": "Breach occurs when a party fails to perform obligations, such as non-delivery or non-payment. Remedies include damages for loss suffered, specific performance for unique goods, injunction to stop harmful act and rescission cancelling contract. Clear written agreements, receipts and communication reduce disputes and litigation costs. A useful revision approach for breach and remedies is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of contract and sale of goods."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Consideration",
+            "definition": "Value exchanged by each party to a contract."
+          },
+          {
+            "term": "Condition",
+            "definition": "Vital term of contract whose breach allows rejection."
+          },
+          {
+            "term": "Breach of contract",
+            "definition": "Failure to perform contractual obligations."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A seller supplies phones completely different from description ordered. What remedy may buyer seek?",
+            "steps": [
+              "Goods do not match description, breaching condition.",
+              "Buyer may reject goods.",
+              "Buyer may claim refund or damages."
+            ],
+            "answer": "Buyer may reject goods and claim refund or damages."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which element is essential for valid contract?",
+          "options": [
+            {
+              "id": "a",
+              "text": "advertising"
+            },
+            {
+              "id": "b",
+              "text": "insurance"
+            },
+            {
+              "id": "c",
+              "text": "warehousing"
+            },
+            {
+              "id": "d",
+              "text": "consideration"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Consideration is value exchanged by parties."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A warranty breach usually allows rejection of goods.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Warranty breach allows damages; condition breach allows rejection."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Buyer pays ₦180,000 for goods; seller refunds ₦45,000 for damaged items. How much net payment remains in naira?",
+          "answer_key": {
+            "value": 135000
+          },
+          "explanation": "₦180,000 − ₦45,000 = ₦135,000."
+        }
+      ]
+    }
+  ]
+}

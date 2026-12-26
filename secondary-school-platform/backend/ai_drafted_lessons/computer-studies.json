@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Computer Studies",
+  "subject_slug": "computer-studies",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction, history and generations of computers",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Computers evolved from mechanical calculators to powerful electronic devices transforming education, banking and communication in Nigeria. Understanding generations explains speed, size and reliability improvements.",
+        "learning_objectives": [
+          "Define computer and explain its characteristics.",
+          "Outline history and generations of computers.",
+          "State uses of computers in Nigerian society."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and characteristics",
+            "body": "Computer is electronic device that accepts data, processes it according to instructions, stores results and produces information. Characteristics include speed, accuracy, storage capacity, versatility, automation and diligence without fatigue. It follows instructions exactly, so wrong input or program produces wrong output: garbage in, garbage out. A useful revision approach for meaning and characteristics is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of introduction, history and generations of computers."
+          },
+          {
+            "heading": "History and generations",
+            "body": "Early devices included abacus, Pascal calculator and Babbage analytical engine. First generation used vacuum tubes, second transistors, third integrated circuits, fourth microprocessors and fifth artificial intelligence and parallel processing. Each generation became smaller, faster, cheaper and more reliable. Linking history and generations to current Nigerian experience makes introduction, history and generations of computers easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Uses in Nigeria",
+            "body": "Computers support education through e-learning, banking through transfers and ATMs, health records, government services, agriculture information, entertainment and communication. JAMB computer-based testing, online registration and mobile banking show dependence on computing. Digital literacy is essential for employment. A useful revision approach for uses in Nigeria is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of introduction, history and generations of computers."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Computer",
+            "definition": "Electronic device processing data into information under program control."
+          },
+          {
+            "term": "Data",
+            "definition": "Raw facts and figures input into computer."
+          },
+          {
+            "term": "Information",
+            "definition": "Processed data meaningful to user."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A computer calculates examination results quickly and accurately from scores entered. Identify data, processing and information.",
+            "steps": [
+              "Scores are data.",
+              "Calculation and grading are processing.",
+              "Result sheets are information."
+            ],
+            "answer": "Scores data, grading processing, results information."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Fourth generation computers use.",
+          "options": [
+            {
+              "id": "a",
+              "text": "microprocessors"
+            },
+            {
+              "id": "b",
+              "text": "vacuum tubes"
+            },
+            {
+              "id": "c",
+              "text": "transistors only"
+            },
+            {
+              "id": "d",
+              "text": "mechanical gears"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Microprocessors define fourth generation."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Computer can work without instructions.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It requires programs to direct operations."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Computer processes 2,500 records per minute. How many in 4 minutes?",
+          "answer_key": {
+            "value": 10000
+          },
+          "explanation": "2,500 × 4 = 10,000 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Computer hardware components",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Hardware comprises physical parts of computer system: input, processing, storage and output units working together. Knowing components helps users choose, maintain and troubleshoot systems.",
+        "learning_objectives": [
+          "Identify major hardware components and functions.",
+          "Distinguish system unit components including CPU and motherboard.",
+          "Explain ports and connectivity."
+        ],
+        "sections": [
+          {
+            "heading": "System unit",
+            "body": "System unit contains motherboard, central processing unit, memory, storage drives, power supply and expansion cards. Motherboard connects components; CPU executes instructions; RAM holds data temporarily; power supply converts electricity to required voltages. Proper ventilation prevents overheating. In Nigerian schools and workplaces, applying system unit carefully helps learners connect computer hardware components to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "CPU and memory",
+            "body": "CPU consists of control unit directing operations, arithmetic logic unit performing calculations and logic, and registers holding data temporarily. Clock speed and cores affect performance. Cache memory speeds access to frequently used data. RAM is volatile, losing contents when power off. In Nigerian schools and workplaces, applying cPU and memory carefully helps learners connect computer hardware components to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Ports and peripherals",
+            "body": "Ports connect peripherals: USB for flash drives and printers, HDMI for monitors, Ethernet for network, audio jacks for speakers. Wireless connections include Wi-Fi and Bluetooth. Correct connection and drivers ensure devices work properly. For everyday life in Nigeria, ports and peripherals matters because sound decisions about computer hardware components affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Central processing unit",
+            "definition": "Brain of computer executing instructions and calculations."
+          },
+          {
+            "term": "Motherboard",
+            "definition": "Main circuit board connecting computer components."
+          },
+          {
+            "term": "Random access memory",
+            "definition": "Volatile temporary storage for data in use."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A computer loses unsaved work when power fails but saved files remain. Explain using memory types.",
+            "steps": [
+              "Unsaved work in RAM is volatile.",
+              "Saved files on storage drive are non-volatile.",
+              "Regular saving protects work."
+            ],
+            "answer": "RAM volatility explains loss; storage retains saved files."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Arithmetic and logic operations are performed by.",
+          "options": [
+            {
+              "id": "a",
+              "text": "monitor"
+            },
+            {
+              "id": "b",
+              "text": "ALU"
+            },
+            {
+              "id": "c",
+              "text": "printer"
+            },
+            {
+              "id": "d",
+              "text": "keyboard"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "ALU calculates and compares."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: RAM retains data permanently after power off.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "RAM is volatile temporary memory."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "RAM is 8 GB and storage 512 GB. How many times larger is storage than RAM?",
+          "answer_key": {
+            "value": 64
+          },
+          "explanation": "512 ÷ 8 = 64 times."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Software: system and application",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Software instructions tell hardware what to do. System software manages computer, while application software helps users perform tasks like writing, calculating and browsing.",
+        "learning_objectives": [
+          "Distinguish system software from application software.",
+          "Explain operating systems, utilities and language translators.",
+          "Identify application software categories and licensing."
+        ],
+        "sections": [
+          {
+            "heading": "System software",
+            "body": "System software controls hardware and provides platform for applications. Operating systems like Windows, Linux, Android and macOS manage files, memory, devices and user interface. Utility programs perform maintenance: antivirus, disk cleanup, backup and compression. Language translators convert programming code to machine language. Students should note common misconceptions about system software, compare similar concepts carefully and practise explaining software: system and application with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Application software",
+            "body": "Application software helps users perform specific tasks: word processors for documents, spreadsheets for calculations, databases for records, presentation software, browsers, media players and educational apps. General-purpose and specialised applications serve different needs in schools, offices and industries. Students should note common misconceptions about application software, compare similar concepts carefully and practise explaining software: system and application with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Licensing and open source",
+            "body": "Proprietary software requires licence payment and restricts copying; open-source software allows use, study and modification under licence terms, such as Linux and LibreOffice. Using pirated software is illegal and risks malware. Nigerian schools can reduce cost with open-source alternatives. Linking licensing and open source to current Nigerian experience makes software: system and application easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Operating system",
+            "definition": "System software managing hardware and providing user interface."
+          },
+          {
+            "term": "Utility program",
+            "definition": "Software performing maintenance tasks like antivirus scanning."
+          },
+          {
+            "term": "Open-source software",
+            "definition": "Software whose source code is available for use and modification."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Classify Windows, Microsoft Word, antivirus and Chrome browser.",
+            "steps": [
+              "Windows is operating system software.",
+              "Word and Chrome are application software.",
+              "Antivirus is utility system software."
+            ],
+            "answer": "Windows OS, Word/Chrome applications, antivirus utility."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is application software?",
+          "options": [
+            {
+              "id": "a",
+              "text": "operating system"
+            },
+            {
+              "id": "b",
+              "text": "device driver"
+            },
+            {
+              "id": "c",
+              "text": "spreadsheet program"
+            },
+            {
+              "id": "d",
+              "text": "compiler"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Spreadsheet performs user tasks."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Open-source software can be legally used under its licence terms.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Licences permit use and modification."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "School installs software on 35 computers; licence covers 25. How many computers are unlicensed?",
+          "answer_key": {
+            "value": 10
+          },
+          "explanation": "35 − 25 = 10 computers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Data representation and number systems",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Computers represent all data using binary digits 0 and 1 because electronic circuits have two states. Understanding binary, octal, decimal and hexadecimal helps programming and memory concepts.",
+        "learning_objectives": [
+          "Explain binary system and bits and bytes.",
+          "Convert between binary and decimal numbers.",
+          "Explain character codes ASCII and Unicode."
+        ],
+        "sections": [
+          {
+            "heading": "Binary and units",
+            "body": "Binary number system uses base 2 digits 0 and 1, called bits. Eight bits form one byte representing a character. Larger units include kilobyte, megabyte, gigabyte and terabyte, each roughly 1,024 times previous. Storage capacity and file sizes are measured in these units. In Nigerian schools and workplaces, applying binary and units carefully helps learners connect data representation and number systems to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Conversion",
+            "body": "To convert binary to decimal, multiply each bit by power of two according to position and sum. Binary 1011 equals 8 plus 0 plus 2 plus 1, equal to 11 decimal. Decimal to binary uses repeated division by two, reading remainders upward. For everyday life in Nigeria, conversion matters because sound decisions about data representation and number systems affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Character codes",
+            "body": "ASCII assigns numeric codes to letters, digits and symbols, originally 7-bit for English characters. Unicode extends representation to world languages including Nigerian language characters with diacritics. Images, sound and video are also encoded as binary patterns. When answering WAEC-style questions on character codes, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in data representation and number systems."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bit",
+            "definition": "Smallest unit of data, either 0 or 1."
+          },
+          {
+            "term": "Byte",
+            "definition": "Group of eight bits."
+          },
+          {
+            "term": "ASCII",
+            "definition": "Character encoding standard for text."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Convert binary 1101 to decimal.",
+            "steps": [
+              "Positions values are 8, 4, 0 and 1.",
+              "Sum equals 13.",
+              "Decimal equivalent is 13."
+            ],
+            "answer": "Binary 1101 equals decimal 13."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "One byte consists of.",
+          "options": [
+            {
+              "id": "a",
+              "text": "2 bits"
+            },
+            {
+              "id": "b",
+              "text": "10 bits"
+            },
+            {
+              "id": "c",
+              "text": "16 bits"
+            },
+            {
+              "id": "d",
+              "text": "8 bits"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Eight bits make a byte."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Computers store text as binary codes.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Characters are encoded numerically in binary."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "File size is 2,048 kilobytes. How many megabytes using 1,024 kilobytes per megabyte?",
+          "answer_key": {
+            "value": 2
+          },
+          "explanation": "2,048 ÷ 1,024 = 2 megabytes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Input and output devices",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Input devices feed data and instructions into computer; output devices present processed information. Choosing suitable devices improves accessibility, speed and quality of work.",
+        "learning_objectives": [
+          "Identify input devices and their uses.",
+          "Identify output devices and compare printers and displays.",
+          "Explain accessibility devices for users with disabilities."
+        ],
+        "sections": [
+          {
+            "heading": "Input devices",
+            "body": "Keyboard inputs text and commands; mouse, touchpad and touchscreen control pointer and selection; scanner converts paper documents to digital images; microphone inputs sound; webcam captures video; barcode reader and biometric scanner input identification data. Choice depends on task and user ability. Teachers can deepen understanding of input devices through discussion, local case examples and short exercises that require students to apply input and output devices rather than merely memorise definitions."
+          },
+          {
+            "heading": "Output devices",
+            "body": "Monitor displays text, images and video; printer produces hard copy; speakers output sound; projector displays to large audience; plotter produces large drawings. Inkjet printers suit colour documents, laser printers suit fast text, thermal printers suit receipts. Resolution and speed affect quality and cost. For everyday life in Nigeria, output devices matters because sound decisions about input and output devices affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Accessibility",
+            "body": "Accessibility devices include screen readers for visually impaired, Braille displays, voice recognition, large-key keyboards, eye-tracking and switch controls. Inclusive design enables persons with disabilities to learn and work with computers, promoting equal opportunity in Nigerian schools and offices. Linking accessibility to current Nigerian experience makes input and output devices easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Input device",
+            "definition": "Hardware used to enter data and instructions into computer."
+          },
+          {
+            "term": "Output device",
+            "definition": "Hardware presenting processed information to user."
+          },
+          {
+            "term": "Hard copy",
+            "definition": "Printed output on paper."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A supermarket needs fast item identification at checkout and printed receipt. Suggest devices.",
+            "steps": [
+              "Barcode reader inputs product data quickly.",
+              "Thermal printer outputs receipt.",
+              "Both speed checkout process."
+            ],
+            "answer": "Barcode reader for input, thermal printer for output."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is output device?",
+          "options": [
+            {
+              "id": "a",
+              "text": "printer"
+            },
+            {
+              "id": "b",
+              "text": "keyboard"
+            },
+            {
+              "id": "c",
+              "text": "scanner"
+            },
+            {
+              "id": "d",
+              "text": "microphone"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Printer produces hard copy."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Touchscreen serves as both input and output device.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It displays and accepts touch input."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Printer prints 24 pages per minute. How many pages in 5 minutes?",
+          "answer_key": {
+            "value": 120
+          },
+          "explanation": "24 × 5 = 120 pages."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Storage devices and media",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Storage retains data and programs when power is off. Primary storage is fast and temporary; secondary storage is permanent and larger, from hard drives to cloud storage.",
+        "learning_objectives": [
+          "Distinguish primary and secondary storage.",
+          "Compare magnetic, optical, solid-state and cloud storage.",
+          "Explain storage capacity, speed and backup importance."
+        ],
+        "sections": [
+          {
+            "heading": "Primary and secondary",
+            "body": "Primary storage includes RAM and cache, directly accessed by CPU, fast but volatile or limited. Secondary storage includes hard disk drives, solid-state drives, flash drives, memory cards, optical discs and cloud storage, retaining data permanently with larger capacity but slower access than RAM. Linking primary and secondary to current Nigerian experience makes storage devices and media easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Storage technologies",
+            "body": "Magnetic storage uses magnetised surfaces in hard drives and tapes. Optical storage uses laser on CDs, DVDs and Blu-ray discs. Solid-state storage uses flash memory in SSDs and USB drives, faster and more shock-resistant. Cloud storage saves data on remote servers accessed via internet. Teachers can deepen understanding of storage technologies through discussion, local case examples and short exercises that require students to apply storage devices and media rather than merely memorise definitions."
+          },
+          {
+            "heading": "Choosing and backup",
+            "body": "Choice depends on capacity, speed, portability, durability and cost. Important files should be backed up following rule of multiple copies in different locations, protecting against theft, failure, virus and accidental deletion. Nigerian businesses use external drives and cloud backup. A useful revision approach for choosing and backup is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of storage devices and media."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Secondary storage",
+            "definition": "Permanent storage for data and programs when power is off."
+          },
+          {
+            "term": "Solid-state drive",
+            "definition": "Flash memory storage without moving parts."
+          },
+          {
+            "term": "Cloud storage",
+            "definition": "Storing data on remote servers accessed through internet."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why is SSD preferred over hard drive for laptop operating system?",
+            "steps": [
+              "SSD has faster access speed.",
+              "No moving parts improves durability.",
+              "Boot and program loading quicker."
+            ],
+            "answer": "Speed and durability favour SSD."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which storage is volatile?",
+          "options": [
+            {
+              "id": "a",
+              "text": "SSD"
+            },
+            {
+              "id": "b",
+              "text": "RAM"
+            },
+            {
+              "id": "c",
+              "text": "DVD"
+            },
+            {
+              "id": "d",
+              "text": "flash drive"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "RAM loses data without power."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Cloud storage requires internet access.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Remote servers are accessed online."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Drive capacity 1,000 GB, used 640 GB. How much free space in GB?",
+          "answer_key": {
+            "value": 360
+          },
+          "explanation": "1,000 − 640 = 360 GB."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Operating systems and file management",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Operating system manages hardware, files, users and security, providing interface between user and computer. Good file management prevents loss and confusion in school and office work.",
+        "learning_objectives": [
+          "Explain functions of operating system.",
+          "Distinguish graphical and command-line interfaces.",
+          "Organise files and folders and apply naming and backup practices."
+        ],
+        "sections": [
+          {
+            "heading": "OS functions",
+            "body": "Operating system manages processor scheduling, memory allocation, file storage, device drivers, user accounts, security and error handling. It loads applications, coordinates input/output and provides interface. Without OS, users would need to control hardware directly through complex machine instructions. Careful note-making on oS functions, with headings, examples and key terms, gives learners a reliable revision base for operating systems and file management and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "User interfaces",
+            "body": "Graphical user interface uses windows, icons, menus and pointer for ease of use, as in Windows and Android. Command-line interface uses typed commands, powerful for administrators and programmers. Touch and voice interfaces suit mobile devices and accessibility needs. Teachers can deepen understanding of user interfaces through discussion, local case examples and short exercises that require students to apply operating systems and file management rather than merely memorise definitions."
+          },
+          {
+            "heading": "File management",
+            "body": "Files are named collections of data; folders organise files hierarchically. Good naming, logical folder structure, file extensions indicating type, regular backup and antivirus scanning protect work. Deleting, copying, moving, searching and compressing files are essential skills. Careful note-making on file management, with headings, examples and key terms, gives learners a reliable revision base for operating systems and file management and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Graphical user interface",
+            "definition": "Interface using windows, icons, menus and pointer."
+          },
+          {
+            "term": "File extension",
+            "definition": "Suffix indicating file type, such as .docx or .pdf."
+          },
+          {
+            "term": "Folder",
+            "definition": "Container for organising files and subfolders."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student cannot find project among hundreds of unnamed files. Suggest file management improvements.",
+            "steps": [
+              "Create subject folders with clear names.",
+              "Rename files descriptively with dates.",
+              "Back up important project files."
+            ],
+            "answer": "Organise folders, rename files and back up."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which interface uses icons and windows?",
+          "options": [
+            {
+              "id": "a",
+              "text": "command-line interface"
+            },
+            {
+              "id": "b",
+              "text": "batch interface only"
+            },
+            {
+              "id": "c",
+              "text": "graphical user interface"
+            },
+            {
+              "id": "d",
+              "text": "machine interface"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "GUI uses visual elements."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: File extension helps identify file type.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Extensions indicate format and associated program."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Folder contains 128 files; 45 moved elsewhere. How many remain?",
+          "answer_key": {
+            "value": 83
+          },
+          "explanation": "128 − 45 = 83 files."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Word processing and presentation basics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Word processors create professional documents; presentation software communicates ideas visually. Nigerian students and workers need these skills for assignments, reports and business proposals.",
+        "learning_objectives": [
+          "Explain word processing features and formatting.",
+          "Create structured documents with styles, tables and images.",
+          "Design effective presentations with slides and visuals."
+        ],
+        "sections": [
+          {
+            "heading": "Word processing features",
+            "body": "Word processors allow typing, editing, formatting fonts and paragraphs, spellchecking, tables, images, headers, footers, page numbers and mail merge. Styles ensure consistent headings; templates speed document creation. Saving in PDF preserves layout for sharing and printing. For everyday life in Nigeria, word processing features matters because sound decisions about word processing and presentation basics affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Document structure",
+            "body": "Professional documents use clear title, headings, paragraphs, lists, tables and references, with appropriate margins and line spacing. Students should cite sources, avoid plagiarism and proofread before submission. File naming and version control prevent confusion. Teachers can deepen understanding of document structure through discussion, local case examples and short exercises that require students to apply word processing and presentation basics rather than merely memorise definitions."
+          },
+          {
+            "heading": "Presentations",
+            "body": "Presentation software organises ideas into slides with titles, bullet points, images, charts and speaker notes. Effective slides use large readable fonts, limited text, contrasting colours and relevant visuals. Presenter should practise, maintain eye contact and not read slides word for word. When answering WAEC-style questions on presentations, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in word processing and presentation basics."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Word processor",
+            "definition": "Application software for creating and formatting text documents."
+          },
+          {
+            "term": "Template",
+            "definition": "Pre-designed document format for consistent creation."
+          },
+          {
+            "term": "Slide",
+            "definition": "Single page of presentation containing content."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why should presentation slides contain limited text?",
+            "steps": [
+              "Audience reads and listens simultaneously with difficulty.",
+              "Visuals and key points aid understanding.",
+              "Presenter explains details verbally."
+            ],
+            "answer": "Limited text improves audience comprehension."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Spellcheck feature helps to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "increase storage"
+            },
+            {
+              "id": "b",
+              "text": "connect internet"
+            },
+            {
+              "id": "c",
+              "text": "print automatically"
+            },
+            {
+              "id": "d",
+              "text": "detect spelling errors"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "It flags misspelt words."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: PDF preserves document layout across devices.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "PDF format maintains formatting."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Document has 1,800 words; student deletes 250 and adds 120. How many words remain?",
+          "answer_key": {
+            "value": 1670
+          },
+          "explanation": "1,800 − 250 + 120 = 1,670 words."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Spreadsheet applications",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Spreadsheets organise data in rows and columns, perform calculations with formulas and analyse information through charts. They are essential for budgets, results and business records.",
+        "learning_objectives": [
+          "Explain spreadsheet structure and data types.",
+          "Use formulas, functions and cell references.",
+          "Create charts and sort and filter data."
+        ],
+        "sections": [
+          {
+            "heading": "Structure and data",
+            "body": "Spreadsheet consists of workbook with worksheets containing cells at intersection of rows and columns. Cells hold numbers, text, dates and formulas. Formatting improves readability through currency, percentages, borders and alignment. Nigerian schools use spreadsheets for result computation. Linking structure and data to current Nigerian experience makes spreadsheet applications easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Formulas and functions",
+            "body": "Formulas begin with equals sign and use operators and cell references, such as sum, average, maximum, minimum, count and if functions. Relative references adjust when copied; absolute references remain fixed with dollar signs. Correct formulas update automatically when data changes. A useful revision approach for formulas and functions is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of spreadsheet applications."
+          },
+          {
+            "heading": "Charts and analysis",
+            "body": "Charts visualise data: column charts compare categories, line charts show trends, pie charts show proportions. Sorting arranges data order; filtering displays subset meeting criteria. Pivot tables summarise large datasets for decision-making. Students should note common misconceptions about charts and analysis, compare similar concepts carefully and practise explaining spreadsheet applications with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cell",
+            "definition": "Intersection of row and column in spreadsheet."
+          },
+          {
+            "term": "Formula",
+            "definition": "Expression performing calculation in spreadsheet."
+          },
+          {
+            "term": "Absolute reference",
+            "definition": "Cell reference that does not change when formula is copied."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Scores in cells B2 to B6 need total and average. Write formulas.",
+            "steps": [
+              "Total uses SUM function over B2 to B6.",
+              "Average uses AVERAGE function over same range.",
+              "Formulas update when scores change."
+            ],
+            "answer": "SUM(B2:B6) for total; AVERAGE(B2:B6) for average."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Spreadsheet formula begins with.",
+          "options": [
+            {
+              "id": "a",
+              "text": "equals sign"
+            },
+            {
+              "id": "b",
+              "text": "hash sign"
+            },
+            {
+              "id": "c",
+              "text": "at sign"
+            },
+            {
+              "id": "d",
+              "text": "question mark"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Formulas start with equals."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Absolute reference remains fixed when copied.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Dollar signs lock row or column."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Values 12, 18, 25 and 15 sum to what?",
+          "answer_key": {
+            "value": 70
+          },
+          "explanation": "12 + 18 + 25 + 15 = 70."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Database concepts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Databases store structured records for efficient retrieval, updating and reporting. Schools, banks and hospitals rely on databases rather than scattered paper files.",
+        "learning_objectives": [
+          "Define database, table, record, field and key.",
+          "Distinguish flat-file and relational databases.",
+          "Explain data types, validation and queries."
+        ],
+        "sections": [
+          {
+            "heading": "Database structure",
+            "body": "Database is organised collection of related data. Table stores data about entity in rows called records and columns called fields. Primary key uniquely identifies each record, such as admission number. Foreign key links tables in relational database, reducing duplication. When answering WAEC-style questions on database structure, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in database concepts."
+          },
+          {
+            "heading": "Relational model",
+            "body": "Flat-file database stores data in single table causing duplication and inconsistency. Relational database stores data in linked tables, such as students, subjects and results, enforcing integrity through keys and relationships. Database management system creates, queries and secures database. Students should note common misconceptions about relational model, compare similar concepts carefully and practise explaining database concepts with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Validation and queries",
+            "body": "Data types restrict entries to text, number, date or boolean. Validation rules check range, format and required fields, reducing errors. Queries retrieve records meeting criteria, such as students scoring above 70 in Mathematics, for reports and decisions. Linking validation and queries to current Nigerian experience makes database concepts easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Primary key",
+            "definition": "Field uniquely identifying each record in table."
+          },
+          {
+            "term": "Record",
+            "definition": "Row in database table representing one entity."
+          },
+          {
+            "term": "Query",
+            "definition": "Request to retrieve data meeting specified criteria."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why should admission number be primary key rather than student name?",
+            "steps": [
+              "Admission numbers are unique.",
+              "Names may repeat among students.",
+              "Primary key must uniquely identify record."
+            ],
+            "answer": "Uniqueness makes admission number suitable primary key."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Row in database table is called.",
+          "options": [
+            {
+              "id": "a",
+              "text": "field"
+            },
+            {
+              "id": "b",
+              "text": "record"
+            },
+            {
+              "id": "c",
+              "text": "key"
+            },
+            {
+              "id": "d",
+              "text": "query"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Record represents one entity."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Relational database reduces data duplication.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Linked tables store data once."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Table has 450 records; query returns 128. How many records are not returned?",
+          "answer_key": {
+            "value": 322
+          },
+          "explanation": "450 − 128 = 322 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Internet and World Wide Web",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Internet connects networks worldwide; World Wide Web is service of linked pages accessed through browsers. Nigerians use internet for learning, business, banking and communication.",
+        "learning_objectives": [
+          "Distinguish internet from World Wide Web.",
+          "Explain browsers, search engines, URLs and protocols.",
+          "State benefits, risks and safe internet practices."
+        ],
+        "sections": [
+          {
+            "heading": "Internet versus web",
+            "body": "Internet is global network of interconnected computer networks using TCP/IP protocols. World Wide Web is system of hyperlinked documents and resources accessed via HTTP or HTTPS through browsers. Email, file transfer and messaging are other internet services beyond web. A useful revision approach for internet versus web is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of internet and World Wide Web."
+          },
+          {
+            "heading": "Browsers and search",
+            "body": "Web browser such as Chrome or Firefox retrieves and displays web pages. URL addresses resources; domain name identifies website; search engines index pages to find information by keywords. Evaluating source credibility prevents misinformation and plagiarism. Students should note common misconceptions about browsers and search, compare similar concepts carefully and practise explaining internet and World Wide Web with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Benefits and safety",
+            "body": "Benefits include instant communication, online learning, e-commerce, remote work and access to information. Risks include fraud, cyberbullying, malware, privacy loss and addiction. Safe practices include strong passwords, two-factor authentication, verifying links and respecting digital footprint. Students should note common misconceptions about benefits and safety, compare similar concepts carefully and practise explaining internet and World Wide Web with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Internet",
+            "definition": "Global network of interconnected computer networks."
+          },
+          {
+            "term": "World Wide Web",
+            "definition": "System of hyperlinked documents accessed via internet."
+          },
+          {
+            "term": "URL",
+            "definition": "Address identifying resource on web."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain difference between internet and web using road analogy.",
+            "steps": [
+              "Internet is road network infrastructure.",
+              "Web is vehicles and destinations using roads.",
+              "Email and messaging also travel on internet."
+            ],
+            "answer": "Internet is infrastructure; web is service using it."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "HTTPS indicates.",
+          "options": [
+            {
+              "id": "a",
+              "text": "fastest connection"
+            },
+            {
+              "id": "b",
+              "text": "free website"
+            },
+            {
+              "id": "c",
+              "text": "secure encrypted web connection"
+            },
+            {
+              "id": "d",
+              "text": "government website only"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "HTTPS encrypts data transfer."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Search engine helps find web information by keywords.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It indexes and ranks pages."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Website receives 12,000 visits; 3,600 from mobile. How many from other devices?",
+          "answer_key": {
+            "value": 8400
+          },
+          "explanation": "12,000 − 3,600 = 8,400 visits."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Computer networks",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Networks connect computers to share resources, communicate and access internet. Local networks serve schools and offices; wide networks connect cities and countries.",
+        "learning_objectives": [
+          "Define network and explain types LAN, WAN, MAN and PAN.",
+          "Identify network topologies and devices.",
+          "Explain client-server and peer-to-peer models."
+        ],
+        "sections": [
+          {
+            "heading": "Network types",
+            "body": "Local area network connects devices within building or campus; metropolitan area network covers city; wide area network covers large geographical area, internet being largest. Personal area network connects nearby personal devices via Bluetooth. Networks enable resource sharing and communication. Linking network types to current Nigerian experience makes computer networks easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Topologies and devices",
+            "body": "Bus, star, ring and mesh topologies describe device arrangement; star is common with central switch. Network devices include switch, router, modem, network interface card and access point. Router connects networks and directs traffic; switch connects devices within LAN. For everyday life in Nigeria, topologies and devices matters because sound decisions about computer networks affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Models",
+            "body": "Client-server model uses central server providing services to client computers, offering security and central management for schools and banks. Peer-to-peer model allows computers share resources directly without central server, suitable for small groups but harder to secure. When answering WAEC-style questions on models, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in computer networks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Local area network",
+            "definition": "Network connecting devices within limited area."
+          },
+          {
+            "term": "Router",
+            "definition": "Device connecting networks and directing data traffic."
+          },
+          {
+            "term": "Topology",
+            "definition": "Arrangement of devices and connections in network."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "School computer laboratory with 30 computers sharing printer and internet is which network type?",
+            "steps": [
+              "Devices within one building.",
+              "Local area network.",
+              "Switch and router connect them."
+            ],
+            "answer": "It is a local area network."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Device connecting LAN to internet is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "printer"
+            },
+            {
+              "id": "b",
+              "text": "monitor"
+            },
+            {
+              "id": "c",
+              "text": "scanner"
+            },
+            {
+              "id": "d",
+              "text": "router"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Router links networks."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Star topology uses central switch.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Devices connect to central point."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Network has 48 computers; 12 offline. How many are online?",
+          "answer_key": {
+            "value": 36
+          },
+          "explanation": "48 − 12 = 36 computers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Algorithms and flowcharts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Algorithms are step-by-step procedures for solving problems; flowcharts represent them visually. Clear algorithms precede coding and prevent logical errors.",
+        "learning_objectives": [
+          "Define algorithm and state its characteristics.",
+          "Use flowchart symbols correctly.",
+          "Design algorithms for simple problems using sequence, selection and iteration."
+        ],
+        "sections": [
+          {
+            "heading": "Algorithm characteristics",
+            "body": "Algorithm is finite, clear, ordered set of steps solving problem. It should have input, process and output, be unambiguous, effective and terminate. Pseudocode expresses algorithm in structured English-like statements before coding in programming language. A useful revision approach for algorithm characteristics is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of algorithms and flowcharts."
+          },
+          {
+            "heading": "Flowchart symbols",
+            "body": "Oval represents start or end; parallelogram input or output; rectangle process; diamond decision; arrows flow direction. Flowcharts visualise logic for communication and debugging. Complex flowcharts should be broken into modules. Careful note-making on flowchart symbols, with headings, examples and key terms, gives learners a reliable revision base for algorithms and flowcharts and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Control structures",
+            "body": "Sequence executes steps in order; selection chooses path based on condition using if-then-else; iteration repeats steps using loops while condition holds. Combining structures solves problems from grade calculation to searching lists. For everyday life in Nigeria, control structures matters because sound decisions about algorithms and flowcharts affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Algorithm",
+            "definition": "Finite step-by-step procedure for solving problem."
+          },
+          {
+            "term": "Flowchart",
+            "definition": "Diagram representing algorithm using standard symbols."
+          },
+          {
+            "term": "Iteration",
+            "definition": "Repetition of steps in algorithm or program."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Design algorithm to find larger of two numbers.",
+            "steps": [
+              "Input two numbers A and B.",
+              "Compare A with B using decision.",
+              "Output larger number."
+            ],
+            "answer": "Input, compare and output larger value."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Diamond symbol in flowchart represents.",
+          "options": [
+            {
+              "id": "a",
+              "text": "decision"
+            },
+            {
+              "id": "b",
+              "text": "process"
+            },
+            {
+              "id": "c",
+              "text": "input"
+            },
+            {
+              "id": "d",
+              "text": "start"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Decision branches on condition."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Algorithm must terminate after finite steps.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Infinite procedure is not algorithm."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Loop repeats 15 times adding 4 each time starting from 0. What is final total?",
+          "answer_key": {
+            "value": 60
+          },
+          "explanation": "15 × 4 = 60."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Programming languages and basics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Programming languages instruct computers through syntax and logic. High-level languages like Python and BASIC are human-readable and translated to machine code for execution.",
+        "learning_objectives": [
+          "Distinguish machine, assembly and high-level languages.",
+          "Explain variables, data types, operators and input-output.",
+          "Write simple programs using selection and loops."
+        ],
+        "sections": [
+          {
+            "heading": "Language levels",
+            "body": "Machine language uses binary instructions directly executed by CPU, fast but difficult. Assembly language uses mnemonics translated by assembler. High-level languages like Python, Java and C use English-like syntax, translated by compiler or interpreter, easier to write and maintain. Teachers can deepen understanding of language levels through discussion, local case examples and short exercises that require students to apply programming languages and basics rather than merely memorise definitions."
+          },
+          {
+            "heading": "Variables and operators",
+            "body": "Variable is named storage location holding value that can change. Data types include integer, float, string and boolean. Operators perform arithmetic, comparison and logic. Input statements receive data; output statements display results. Meaningful variable names improve readability. For everyday life in Nigeria, variables and operators matters because sound decisions about programming languages and basics affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Selection and loops",
+            "body": "Selection uses if statements to execute code conditionally; loops repeat code using for and while structures. Program to print numbers 1 to 10 uses loop counter. Testing with different inputs and debugging syntax and logic errors ensure correctness. For everyday life in Nigeria, selection and loops matters because sound decisions about programming languages and basics affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Variable",
+            "definition": "Named storage location holding changeable value."
+          },
+          {
+            "term": "Compiler",
+            "definition": "Translator converting whole high-level program to machine code."
+          },
+          {
+            "term": "Syntax",
+            "definition": "Rules governing structure of programming language statements."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write pseudocode to calculate area of rectangle from length and width.",
+            "steps": [
+              "Input length and width.",
+              "Area equals length multiplied by width.",
+              "Output area."
+            ],
+            "answer": "Input dimensions, multiply and output area."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Python is example of.",
+          "options": [
+            {
+              "id": "a",
+              "text": "machine language"
+            },
+            {
+              "id": "b",
+              "text": "high-level language"
+            },
+            {
+              "id": "c",
+              "text": "assembly language"
+            },
+            {
+              "id": "d",
+              "text": "hardware"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Python uses readable syntax."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Interpreter translates and executes program line by line.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Interpreters process statements sequentially."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Program loop adds numbers 1 to 5. What is sum?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "1 + 2 + 3 + 4 + 5 = 15."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Computer security, ethics and viruses",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Computers face viruses, hacking, fraud and data theft. Security measures, ethical behaviour and legal compliance protect individuals, schools and businesses in Nigeria.",
+        "learning_objectives": [
+          "Identify computer threats including malware and hacking.",
+          "Explain security measures passwords, antivirus, backup and encryption.",
+          "State ethical and legal responsibilities in computer use."
+        ],
+        "sections": [
+          {
+            "heading": "Threats",
+            "body": "Malware includes viruses, worms, trojan horses, spyware and ransomware damaging or stealing data. Hacking is unauthorised access; phishing deceives users into revealing credentials; denial-of-service attacks overwhelm systems. Threats spread through email attachments, downloads and infected flash drives. In Nigerian schools and workplaces, applying threats carefully helps learners connect computer security, ethics and viruses to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Security measures",
+            "body": "Strong unique passwords, two-factor authentication, antivirus updates, firewalls, regular backup, encryption, access control and user education protect systems. Software updates patch vulnerabilities. Physical security prevents theft of devices containing sensitive data. In Nigerian schools and workplaces, applying security measures carefully helps learners connect computer security, ethics and viruses to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Ethics and law",
+            "body": "Ethical computer use respects privacy, intellectual property, avoids plagiarism and piracy, and does not harm others through hacking or spreading false information. Nigeria Cybercrimes Act punishes online fraud and unauthorised access. Digital citizenship requires responsible online behaviour. For everyday life in Nigeria, ethics and law matters because sound decisions about computer security, ethics and viruses affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Malware",
+            "definition": "Malicious software designed to damage or gain unauthorised access."
+          },
+          {
+            "term": "Phishing",
+            "definition": "Fraudulent attempt to obtain sensitive information by deception."
+          },
+          {
+            "term": "Encryption",
+            "definition": "Converting data to coded form readable only with key."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An email claims bank account will close unless password entered via link. Identify threat and response.",
+            "steps": [
+              "Phishing attempt to steal credentials.",
+              "Do not click link or enter password.",
+              "Report and contact bank through official channel."
+            ],
+            "answer": "Phishing; ignore link and verify officially."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Ransomware mainly.",
+          "options": [
+            {
+              "id": "a",
+              "text": "speeds computer"
+            },
+            {
+              "id": "b",
+              "text": "backs up files"
+            },
+            {
+              "id": "c",
+              "text": "encrypts files demanding payment"
+            },
+            {
+              "id": "d",
+              "text": "removes viruses"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Ransomware extorts victims."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Two-factor authentication improves account security.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Second verification blocks stolen passwords."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Password policy requires change every 90 days. How many changes in 360 days?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "360 ÷ 90 = 4 changes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Data communication and cloud services",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Data communication transmits information between devices through wired and wireless media. Cloud services provide storage, software and computing power over internet on demand.",
+        "learning_objectives": [
+          "Explain data communication components and transmission media.",
+          "Distinguish bandwidth, broadband and latency.",
+          "Explain cloud service models and benefits and risks."
+        ],
+        "sections": [
+          {
+            "heading": "Communication components",
+            "body": "Data communication requires sender, receiver, message, transmission medium and protocol rules. Guided media include twisted pair, coaxial and fibre optic cables; unguided media include radio, microwave and satellite wireless transmission. Fibre optic offers high speed and immunity to interference. When answering WAEC-style questions on communication components, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in data communication and cloud services."
+          },
+          {
+            "heading": "Bandwidth and latency",
+            "body": "Bandwidth is maximum data transfer rate measured in bits per second; broadband is high-speed internet access; latency is delay before data transfer begins. Video calls need adequate bandwidth and low latency. Network congestion and distance increase delay. Students should note common misconceptions about bandwidth and latency, compare similar concepts carefully and practise explaining data communication and cloud services with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Cloud models",
+            "body": "Cloud service models include software as service like Google Docs, platform as service for developers and infrastructure as service providing virtual servers. Benefits include scalability, cost saving and access anywhere. Risks include internet dependence, privacy and vendor lock-in. In Nigerian schools and workplaces, applying cloud models carefully helps learners connect data communication and cloud services to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bandwidth",
+            "definition": "Maximum rate of data transfer over connection."
+          },
+          {
+            "term": "Fibre optic cable",
+            "definition": "Cable transmitting data as light signals through glass fibres."
+          },
+          {
+            "term": "Cloud computing",
+            "definition": "Delivering computing services over internet on demand."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why does fibre optic suit backbone internet connections?",
+            "steps": [
+              "Transmits light signals at high speed.",
+              "Large bandwidth capacity.",
+              "Resistant to electromagnetic interference."
+            ],
+            "answer": "Speed, capacity and reliability suit fibre backbone."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Software as service example is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "physical server"
+            },
+            {
+              "id": "b",
+              "text": "USB drive"
+            },
+            {
+              "id": "c",
+              "text": "printer"
+            },
+            {
+              "id": "d",
+              "text": "Google Docs"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Online software accessed via browser."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Latency means delay in data transmission.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Lower latency improves responsiveness."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Connection speed 50 megabits per second for 10 seconds transfers how many megabits?",
+          "answer_key": {
+            "value": 500
+          },
+          "explanation": "50 × 10 = 500 megabits."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Advanced programming and problem solving",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Advanced programming uses functions, arrays, strings and file handling to solve complex problems modularly. Testing and documentation ensure reliable software for real users.",
+        "learning_objectives": [
+          "Explain functions, parameters and return values.",
+          "Use arrays and strings to store and process collections.",
+          "Apply debugging, testing and documentation practices."
+        ],
+        "sections": [
+          {
+            "heading": "Functions and modularity",
+            "body": "Function is reusable block of code performing specific task, accepting parameters and returning value. Modular programming breaks large problem into manageable functions, easing testing, reuse and teamwork. Local variables exist within function; global variables accessible throughout program. Students should note common misconceptions about functions and modularity, compare similar concepts carefully and practise explaining advanced programming and problem solving with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Arrays and strings",
+            "body": "Array stores collection of same-type values under one name accessed by index, such as scores of 40 students. String is sequence of characters manipulated through length, substring, concatenation and searching operations. Loops process arrays efficiently for totals, averages and maximum values. In Nigerian schools and workplaces, applying arrays and strings carefully helps learners connect advanced programming and problem solving to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Testing and documentation",
+            "body": "Testing uses normal, boundary and invalid data to verify program behaviour. Debugging finds and fixes syntax, runtime and logic errors. Documentation includes comments, user manual and technical description, helping maintenance and future programmers understand code. For everyday life in Nigeria, testing and documentation matters because sound decisions about advanced programming and problem solving affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Function",
+            "definition": "Reusable code block performing specific task."
+          },
+          {
+            "term": "Array",
+            "definition": "Collection of same-type values accessed by index."
+          },
+          {
+            "term": "Debugging",
+            "definition": "Finding and correcting errors in program."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write algorithm using array to find average of 5 scores.",
+            "steps": [
+              "Store scores in array and initialise total to zero.",
+              "Loop through array adding each score.",
+              "Divide total by 5 and output average."
+            ],
+            "answer": "Sum array elements and divide by count."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Array elements are accessed by.",
+          "options": [
+            {
+              "id": "a",
+              "text": "index"
+            },
+            {
+              "id": "b",
+              "text": "password"
+            },
+            {
+              "id": "c",
+              "text": "file name"
+            },
+            {
+              "id": "d",
+              "text": "printer"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Index identifies position."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Functions promote code reuse.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Reusable blocks avoid repetition."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Scores 70, 80, 90 average to what?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "240 ÷ 3 = 80."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Database design and SQL basics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Good database design eliminates redundancy and ensures data integrity through normalisation and relationships. SQL retrieves and manipulates data in relational databases.",
+        "learning_objectives": [
+          "Explain entity-relationship modelling and normalisation basics.",
+          "Write SQL queries using SELECT, WHERE and ORDER BY.",
+          "Explain data integrity, security and backup in databases."
+        ],
+        "sections": [
+          {
+            "heading": "Design and normalisation",
+            "body": "Entity-relationship model identifies entities, attributes and relationships before creating tables. Normalisation organises data to reduce redundancy and update anomalies, progressing through first, second and third normal forms. Each table should store data about one entity with primary key. Students should note common misconceptions about design and normalisation, compare similar concepts carefully and practise explaining database design and SQL basics with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "SQL queries",
+            "body": "Structured Query Language manipulates relational databases. SELECT retrieves columns, FROM specifies table, WHERE filters rows, ORDER BY sorts results, INSERT adds records, UPDATE modifies and DELETE removes. Query selecting names of students with score above 70 filters and sorts meaningfully. A useful revision approach for sQL queries is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of database design and SQL basics."
+          },
+          {
+            "heading": "Integrity and security",
+            "body": "Data integrity ensures accuracy and consistency through keys, validation and referential integrity preventing orphan records. Security uses user accounts, permissions, encryption and backup. Regular backup and recovery planning protect against failure, theft and accidental deletion. A useful revision approach for integrity and security is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of database design and SQL basics."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Normalisation",
+            "definition": "Organising database to reduce redundancy and anomalies."
+          },
+          {
+            "term": "SQL",
+            "definition": "Language for querying and manipulating relational databases."
+          },
+          {
+            "term": "Referential integrity",
+            "definition": "Ensuring foreign key values match primary key in related table."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write SQL to list names and scores of students scoring at least 70, highest first.",
+            "steps": [
+              "Select name and score columns from students table.",
+              "Filter where score greater than or equal to 70.",
+              "Order by score descending."
+            ],
+            "answer": "SELECT name, score FROM students WHERE score >= 70 ORDER BY score DESC."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "SQL keyword filtering rows is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "SELECT"
+            },
+            {
+              "id": "b",
+              "text": "WHERE"
+            },
+            {
+              "id": "c",
+              "text": "FROM"
+            },
+            {
+              "id": "d",
+              "text": "ORDER BY"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "WHERE specifies conditions."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Normalisation reduces data redundancy.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It organises tables efficiently."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Database table has 1,200 rows; query returns 300. What percentage returned?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "300 ÷ 1,200 × 100 = 25 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Web design with HTML and CSS",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Websites combine HTML structure, CSS styling and JavaScript interactivity. Accessible, responsive design ensures Nigerian users on phones can access information easily.",
+        "learning_objectives": [
+          "Explain HTML structure and common tags.",
+          "Apply CSS for layout, colour and typography.",
+          "State principles of accessible responsive web design."
+        ],
+        "sections": [
+          {
+            "heading": "HTML structure",
+            "body": "HyperText Markup Language structures web content using tags for headings, paragraphs, links, images, lists and tables. Semantic tags like header, nav, main and footer improve accessibility and search understanding. HTML document includes head with metadata and body with visible content. Students should note common misconceptions about hTML structure, compare similar concepts carefully and practise explaining web design with HTML and CSS with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "CSS styling",
+            "body": "Cascading Style Sheets control presentation: colours, fonts, spacing, layout and responsiveness separate from content. Selectors target elements, classes and ids; properties set values. External stylesheet maintains consistent design across pages and eases updates. For everyday life in Nigeria, cSS styling matters because sound decisions about web design with HTML and CSS affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Accessibility and responsiveness",
+            "body": "Responsive design adapts layout to phone, tablet and desktop screen sizes using flexible grids and media queries. Accessibility requires alt text for images, sufficient contrast, keyboard navigation and clear headings. Fast loading matters where data costs and network speeds vary. A useful revision approach for accessibility and responsiveness is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of web design with HTML and CSS."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "HTML",
+            "definition": "Markup language structuring web page content."
+          },
+          {
+            "term": "CSS",
+            "definition": "Stylesheet language controlling web page presentation."
+          },
+          {
+            "term": "Responsive design",
+            "definition": "Design adapting layout to different screen sizes."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Create HTML structure for school homepage heading, paragraph and link.",
+            "steps": [
+              "Use heading tag for school name.",
+              "Paragraph tag for welcome message.",
+              "Anchor tag with href for link."
+            ],
+            "answer": "Heading, paragraph and anchor tags structure homepage."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "CSS is used for.",
+          "options": [
+            {
+              "id": "a",
+              "text": "storing database records"
+            },
+            {
+              "id": "b",
+              "text": "sending email"
+            },
+            {
+              "id": "c",
+              "text": "styling web pages"
+            },
+            {
+              "id": "d",
+              "text": "compiling programs"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "CSS controls presentation."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Alt text improves image accessibility.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Screen readers describe images."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Webpage loads in 2.5 seconds; optimisation reduces to 1.5 seconds. How many seconds saved?",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "2.5 − 1.5 = 1 second."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "System development life cycle",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Developing software systematically through analysis, design, implementation, testing and maintenance prevents costly failures. User involvement ensures system solves real problem.",
+        "learning_objectives": [
+          "Explain stages of system development life cycle.",
+          "Distinguish feasibility, analysis and design activities.",
+          "Evaluate waterfall and agile approaches."
+        ],
+        "sections": [
+          {
+            "heading": "SDLC stages",
+            "body": "System development life cycle stages include preliminary investigation, feasibility study, system analysis, design, development, testing, implementation and maintenance. Each stage produces deliverables and user approval before proceeding. Skipping analysis leads to system users reject. When answering WAEC-style questions on sDLC stages, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in system development life cycle."
+          },
+          {
+            "heading": "Feasibility and design",
+            "body": "Feasibility examines technical, economic, operational and schedule viability. Analysis gathers requirements through interviews, questionnaires and observation. Design specifies database, interface, processes and security through diagrams and prototypes. Good design simplifies coding and testing. Linking feasibility and design to current Nigerian experience makes system development life cycle easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Waterfall and agile",
+            "body": "Waterfall model completes stages sequentially, suitable for stable requirements. Agile model develops iteratively with frequent user feedback, adapting to changing needs. Nigerian startups often use agile for apps; government systems with fixed specifications may use waterfall with careful documentation. For everyday life in Nigeria, waterfall and agile matters because sound decisions about system development life cycle affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "System development life cycle",
+            "definition": "Structured process for planning, creating, testing and maintaining systems."
+          },
+          {
+            "term": "Feasibility study",
+            "definition": "Assessment of whether proposed system is viable."
+          },
+          {
+            "term": "Prototype",
+            "definition": "Preliminary model of system for user feedback."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A school wants result management system. Outline first three SDLC activities.",
+            "steps": [
+              "Investigate current result process and problems.",
+              "Study feasibility of computerised system.",
+              "Analyse requirements from teachers and administrators."
+            ],
+            "answer": "Investigation, feasibility and requirements analysis."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Feasibility study examines.",
+          "options": [
+            {
+              "id": "a",
+              "text": "final code only"
+            },
+            {
+              "id": "b",
+              "text": "user training only"
+            },
+            {
+              "id": "c",
+              "text": "hardware disposal"
+            },
+            {
+              "id": "d",
+              "text": "viability of proposed system"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "It assesses technical and economic viability."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Agile development welcomes changing requirements.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Iterative feedback adapts system."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Project estimated 120 days; analysis takes 30 days. What percentage is analysis?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "30 ÷ 120 × 100 = 25 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Artificial intelligence and emerging technologies",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Artificial intelligence enables machines to learn, reason and perceive, powering chatbots, recommendations and medical diagnosis. Emerging technologies raise opportunities and ethical concerns for Nigeria.",
+        "learning_objectives": [
+          "Define artificial intelligence and machine learning.",
+          "Identify applications of AI, IoT, blockchain and robotics.",
+          "Evaluate ethical, employment and bias concerns."
+        ],
+        "sections": [
+          {
+            "heading": "AI and machine learning",
+            "body": "Artificial intelligence is computer system performing tasks requiring human intelligence such as language understanding, image recognition and decision-making. Machine learning trains models on data to find patterns and make predictions. Deep learning uses neural networks for complex tasks. When answering WAEC-style questions on aI and machine learning, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in artificial intelligence and emerging technologies."
+          },
+          {
+            "heading": "Emerging technologies",
+            "body": "Internet of Things connects devices like smart meters and farm sensors. Blockchain provides tamper-resistant distributed records for transactions and credentials. Robotics automates manufacturing, surgery and logistics. Virtual and augmented reality enhance training and entertainment. When answering WAEC-style questions on emerging technologies, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in artificial intelligence and emerging technologies."
+          },
+          {
+            "heading": "Ethics and impact",
+            "body": "Concerns include job displacement, algorithmic bias, privacy invasion, misinformation through deepfakes and accountability for automated decisions. Nigeria needs digital skills, data protection, local language AI datasets and policies ensuring technology benefits inclusive development. Careful note-making on ethics and impact, with headings, examples and key terms, gives learners a reliable revision base for artificial intelligence and emerging technologies and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Artificial intelligence",
+            "definition": "Computer systems performing tasks requiring human intelligence."
+          },
+          {
+            "term": "Machine learning",
+            "definition": "AI approach learning patterns from data."
+          },
+          {
+            "term": "Internet of Things",
+            "definition": "Network of connected physical devices exchanging data."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A farm sensor sends soil moisture data to phone app recommending irrigation. Identify technologies involved.",
+            "steps": [
+              "IoT sensor collects and transmits data.",
+              "AI or analytics recommends action.",
+              "Mobile app delivers information to farmer."
+            ],
+            "answer": "IoT sensing with data analytics."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Machine learning models learn from.",
+          "options": [
+            {
+              "id": "a",
+              "text": "data patterns"
+            },
+            {
+              "id": "b",
+              "text": "manual instructions only"
+            },
+            {
+              "id": "c",
+              "text": "hardware colour"
+            },
+            {
+              "id": "d",
+              "text": "electricity only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Training data drives learning."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: AI systems can exhibit bias from training data.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Biased data produces biased outputs."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "AI model correctly classifies 920 of 1,000 images. What is accuracy in percent?",
+          "answer_key": {
+            "value": 92
+          },
+          "explanation": "920 ÷ 1,000 × 100 = 92 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Computer maintenance and troubleshooting",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Regular maintenance extends computer life and prevents data loss. Systematic troubleshooting identifies whether fault is hardware, software, network or user error.",
+        "learning_objectives": [
+          "Explain preventive maintenance practices.",
+          "Apply troubleshooting steps for common faults.",
+          "State safety precautions when handling computer hardware."
+        ],
+        "sections": [
+          {
+            "heading": "Preventive maintenance",
+            "body": "Preventive maintenance includes cleaning dust, updating software and antivirus, checking cables, managing storage, backing up data, using surge protectors and ensuring ventilation. In Nigerian environment, dust, heat and power fluctuations require particular attention to cooling and voltage protection. Students should note common misconceptions about preventive maintenance, compare similar concepts carefully and practise explaining computer maintenance and troubleshooting with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Troubleshooting process",
+            "body": "Troubleshooting identifies problem, gathers information, tests likely causes, implements solution, verifies fix and documents action. Common faults include no power, blank screen, slow performance, printer failure and network disconnection. Checking simplest causes first saves time. When answering WAEC-style questions on troubleshooting process, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in computer maintenance and troubleshooting."
+          },
+          {
+            "heading": "Safety precautions",
+            "body": "Safety includes switching off and unplugging before opening system unit, grounding against static electricity, avoiding liquids near electronics, using correct tools and not forcing connectors. Data backup precedes major repairs or operating system reinstallation. When answering WAEC-style questions on safety precautions, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in computer maintenance and troubleshooting."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Preventive maintenance",
+            "definition": "Regular care preventing computer failures."
+          },
+          {
+            "term": "Troubleshooting",
+            "definition": "Systematic process of diagnosing and fixing faults."
+          },
+          {
+            "term": "Surge protector",
+            "definition": "Device protecting equipment from voltage spikes."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Computer will not power on. Outline troubleshooting steps.",
+            "steps": [
+              "Check power cable, socket and switch.",
+              "Test with known working outlet or cable.",
+              "Inspect power supply and seek technician if needed."
+            ],
+            "answer": "Check simplest power causes before component replacement."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Static electricity can damage.",
+          "options": [
+            {
+              "id": "a",
+              "text": "paper documents"
+            },
+            {
+              "id": "b",
+              "text": "computer components"
+            },
+            {
+              "id": "c",
+              "text": "wooden desk"
+            },
+            {
+              "id": "d",
+              "text": "plastic chair"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "ESD harms sensitive circuits."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Backup should precede major repairs.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Protects data from loss."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Maintenance schedule every 3 months gives how many services yearly?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "12 ÷ 3 = 4 services."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Logic gates and Boolean algebra",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Logic gates implement Boolean operations in digital circuits forming basis of processors and memory. Truth tables show output for every input combination.",
+        "learning_objectives": [
+          "Identify AND, OR, NOT, NAND and NOR gates.",
+          "Construct truth tables for logic expressions.",
+          "Simplify simple Boolean expressions."
+        ],
+        "sections": [
+          {
+            "heading": "Basic gates",
+            "body": "AND gate output is 1 only when all inputs are 1. OR gate output is 1 when any input is 1. NOT gate inverts input. NAND is AND followed by NOT; NOR is OR followed by NOT; XOR outputs 1 when inputs differ. Linking basic gates to current Nigerian experience makes logic gates and Boolean algebra easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Truth tables",
+            "body": "Truth table lists all input combinations and corresponding output. Two-input gate has four combinations; three-input has eight. Truth tables verify circuit behaviour and help design logic for alarms, control systems and arithmetic circuits like adders. In Nigerian schools and workplaces, applying truth tables carefully helps learners connect logic gates and Boolean algebra to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Boolean simplification",
+            "body": "Boolean algebra rules simplify expressions reducing gate count and cost: A AND 1 equals A, A OR 0 equals A, A AND NOT A equals 0, A OR NOT A equals 1. De Morgan theorems relate NAND and NOR transformations. For everyday life in Nigeria, boolean simplification matters because sound decisions about logic gates and Boolean algebra affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Logic gate",
+            "definition": "Electronic circuit performing Boolean operation."
+          },
+          {
+            "term": "Truth table",
+            "definition": "Table showing output for all input combinations."
+          },
+          {
+            "term": "Boolean algebra",
+            "definition": "Mathematics of logic values true and false."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Inputs A equals 1, B equals 0. Find outputs of AND, OR and NOT A.",
+            "steps": [
+              "AND requires both 1, output 0.",
+              "OR requires any 1, output 1.",
+              "NOT A inverts 1 to 0."
+            ],
+            "answer": "AND 0, OR 1, NOT A 0."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "AND gate output is 1 when.",
+          "options": [
+            {
+              "id": "a",
+              "text": "any input is 1"
+            },
+            {
+              "id": "b",
+              "text": "inputs differ"
+            },
+            {
+              "id": "c",
+              "text": "all inputs are 1"
+            },
+            {
+              "id": "d",
+              "text": "input is inverted"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "AND requires all true."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: NOT gate inverts its input.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "1 becomes 0 and 0 becomes 1."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Three-input truth table has how many rows?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "2 to power 3 equals 8 rows."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "ICT careers and entrepreneurship",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "ICT careers span software development, networking, cybersecurity, data analysis, support and digital entrepreneurship. Continuous learning is essential as technologies evolve rapidly.",
+        "learning_objectives": [
+          "Identify ICT career paths and required skills.",
+          "Explain entrepreneurship opportunities in ICT.",
+          "State importance of certification, portfolio and ethics."
+        ],
+        "sections": [
+          {
+            "heading": "Career paths",
+            "body": "Careers include software developer, web designer, network administrator, cybersecurity analyst, data analyst, database administrator, IT support specialist, systems analyst and digital marketer. Each requires technical skills, problem-solving, communication and continuous updating. Linking career paths to current Nigerian experience makes iCT careers and entrepreneurship easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Entrepreneurship",
+            "body": "ICT entrepreneurship opportunities include app development, website design for small businesses, computer training, repair services, e-commerce, content creation, cybersecurity consulting and data services. Low entry cost for digital services suits Nigerian youths with skills and internet. When answering WAEC-style questions on entrepreneurship, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in iCT careers and entrepreneurship."
+          },
+          {
+            "heading": "Certification and portfolio",
+            "body": "Certifications validate skills, portfolio demonstrates practical projects, internships provide experience and professional networks open opportunities. Ethical conduct, client confidentiality and honest representation build reputation. Freelancing platforms connect Nigerian developers to global clients. Teachers can deepen understanding of certification and portfolio through discussion, local case examples and short exercises that require students to apply iCT careers and entrepreneurship rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cybersecurity analyst",
+            "definition": "Professional protecting systems and data from attacks."
+          },
+          {
+            "term": "Portfolio",
+            "definition": "Collection of work samples demonstrating skills."
+          },
+          {
+            "term": "Freelancing",
+            "definition": "Working independently for clients on project basis."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student wants web development career. Suggest preparation steps.",
+            "steps": [
+              "Learn HTML, CSS, JavaScript and frameworks.",
+              "Build portfolio projects for real clients.",
+              "Gain internship experience and relevant certification."
+            ],
+            "answer": "Skills, portfolio and experience prepare for career."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Data analyst mainly works with.",
+          "options": [
+            {
+              "id": "a",
+              "text": "hardware repair only"
+            },
+            {
+              "id": "b",
+              "text": "network cables only"
+            },
+            {
+              "id": "c",
+              "text": "printing"
+            },
+            {
+              "id": "d",
+              "text": "data to find insights"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Analysis informs decisions."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Portfolio helps demonstrate practical ICT skills.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Projects evidence ability beyond certificates."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Freelancer completes 14 projects; 11 receive five-star ratings. How many do not?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "14 − 11 = 3 projects."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in BECE style - not past questions",
+ "subject": "Physical and Health Education JSS",
+ "subject_slug": "jss-physical-health-education",
+ "questions": [
+  {
+   "id": "phe-bece-001",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Fitness",
+   "prompt": "Flexibility is",
+   "options": [
+    "heart strength",
+    "joint range of motion",
+    "speed",
+    "balance only"
+   ],
+   "answer_index": 1,
+   "explanation": "Flexibility is range of motion."
+  },
+  {
+   "id": "phe-bece-002",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Hygiene",
+   "prompt": "Brushing teeth helps prevent",
+   "options": [
+    "malaria",
+    "fracture",
+    "dental decay",
+    "asthma"
+   ],
+   "answer_index": 2,
+   "explanation": "Fluoride brushing prevents decay."
+  },
+  {
+   "id": "phe-bece-003",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Nutrition",
+   "prompt": "Energy-giving foods are mainly",
+   "options": [
+    "vitamins",
+    "water",
+    "minerals",
+    "carbohydrates"
+   ],
+   "answer_index": 3,
+   "explanation": "Carbohydrates supply energy."
+  },
+  {
+   "id": "phe-bece-004",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Warm-up",
+   "prompt": "Dynamic stretching involves",
+   "options": [
+    "movement",
+    "holding still long",
+    "sleeping",
+    "maximal sprint"
+   ],
+   "answer_index": 0,
+   "explanation": "Dynamic stretches move."
+  },
+  {
+   "id": "phe-bece-005",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Athletics",
+   "prompt": "Baton is used in",
+   "options": [
+    "long jump",
+    "relay",
+    "shot put",
+    "marathon only"
+   ],
+   "answer_index": 1,
+   "explanation": "Relay teams pass baton."
+  },
+  {
+   "id": "phe-bece-006",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Ball games",
+   "prompt": "Marking means",
+   "options": [
+    "scoring goal",
+    "passing ball",
+    "guarding opponent",
+    "kicking off"
+   ],
+   "answer_index": 2,
+   "explanation": "Marking limits opponent."
+  },
+  {
+   "id": "phe-bece-007",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Posture",
+   "prompt": "Safe lifting bends the",
+   "options": [
+    "back with twist",
+    "neck",
+    "wrists only",
+    "knees"
+   ],
+   "answer_index": 3,
+   "explanation": "Use legs."
+  },
+  {
+   "id": "phe-bece-008",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "First aid",
+   "prompt": "RICE treatment is for",
+   "options": [
+    "sprains",
+    "burns only",
+    "fracture only",
+    "fever"
+   ],
+   "answer_index": 0,
+   "explanation": "Rest ice compression elevation."
+  },
+  {
+   "id": "phe-bece-009",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Health determinants",
+   "prompt": "Sanitation affects",
+   "options": [
+    "eye colour",
+    "disease spread",
+    "height",
+    "blood group"
+   ],
+   "answer_index": 1,
+   "explanation": "Poor sanitation spreads disease."
+  },
+  {
+   "id": "phe-bece-010",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Diseases",
+   "prompt": "Cholera spreads mainly through",
+   "options": [
+    "mosquito",
+    "air only",
+    "contaminated water",
+    "touch only"
+   ],
+   "answer_index": 2,
+   "explanation": "Waterborne transmission."
+  },
+  {
+   "id": "phe-bece-011",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Puberty",
+   "prompt": "Hormones are",
+   "options": [
+    "bones",
+    "muscles",
+    "vitamins",
+    "chemical messengers"
+   ],
+   "answer_index": 3,
+   "explanation": "Hormones regulate functions."
+  },
+  {
+   "id": "phe-bece-012",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Training",
+   "prompt": "Specificity means training",
+   "options": [
+    "matches goal",
+    "is random",
+    "avoids rest",
+    "is maximal daily"
+   ],
+   "answer_index": 0,
+   "explanation": "Train for target."
+  },
+  {
+   "id": "phe-bece-013",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Netball",
+   "prompt": "Netball pass time limit is",
+   "options": [
+    "10 seconds",
+    "3 seconds",
+    "30 seconds",
+    "unlimited"
+   ],
+   "answer_index": 1,
+   "explanation": "Three-second rule."
+  },
+  {
+   "id": "phe-bece-014",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Gymnastics",
+   "prompt": "Spotting helps to",
+   "options": [
+    "score goals",
+    "mix colours",
+    "prevent injury",
+    "time race"
+   ],
+   "answer_index": 2,
+   "explanation": "Spotter assists safety."
+  },
+  {
+   "id": "phe-bece-015",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Recreation",
+   "prompt": "Sedentary means",
+   "options": [
+    "very active",
+    "outdoor",
+    "musical",
+    "little movement"
+   ],
+   "answer_index": 3,
+   "explanation": "Sedentary is sitting."
+  },
+  {
+   "id": "phe-bece-016",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Drugs",
+   "prompt": "Second-hand smoke harms",
+   "options": [
+    "bystanders",
+    "only smoker",
+    "no one",
+    "plants only"
+   ],
+   "answer_index": 0,
+   "explanation": "Passive smoking harms others."
+  },
+  {
+   "id": "phe-bece-017",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "NCDs",
+   "prompt": "Asthma affects the",
+   "options": [
+    "kidneys only",
+    "airways",
+    "bones",
+    "skin only"
+   ],
+   "answer_index": 1,
+   "explanation": "Airways narrow."
+  },
+  {
+   "id": "phe-bece-018",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Sexual health",
+   "prompt": "Abstinence prevents",
+   "options": [
+    "malaria",
+    "asthma",
+    "STIs from sex",
+    "fracture"
+   ],
+   "answer_index": 2,
+   "explanation": "No sex, no sexual transmission."
+  },
+  {
+   "id": "phe-bece-019",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Mental health",
+   "prompt": "Counselling provides",
+   "options": [
+    "medicine only",
+    "punishment",
+    "exams",
+    "professional guidance"
+   ],
+   "answer_index": 3,
+   "explanation": "Counsellors support coping."
+  },
+  {
+   "id": "phe-bece-020",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Training programme",
+   "prompt": "Recovery allows",
+   "options": [
+    "adaptation",
+    "injury",
+    "overtraining",
+    "weakness"
+   ],
+   "answer_index": 0,
+   "explanation": "Body adapts in rest."
+  },
+  {
+   "id": "phe-bece-021",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Field events",
+   "prompt": "Long jump landing is in",
+   "options": [
+    "water",
+    "sand pit",
+    "circle",
+    "track only"
+   ],
+   "answer_index": 1,
+   "explanation": "Pit cushions landing."
+  },
+  {
+   "id": "phe-bece-022",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Officiating",
+   "prompt": "Impartial means",
+   "options": [
+    "biased",
+    "late",
+    "fair to both sides",
+    "loud"
+   ],
+   "answer_index": 2,
+   "explanation": "Officials must be fair."
+  },
+  {
+   "id": "phe-bece-023",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Environmental health",
+   "prompt": "Waste segregation means",
+   "options": [
+    "burning all waste",
+    "dumping in drain",
+    "mixing chemicals",
+    "separating waste types"
+   ],
+   "answer_index": 3,
+   "explanation": "Separate for disposal/recycling."
+  },
+  {
+   "id": "phe-bece-024",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Careers",
+   "prompt": "Nutritionist advises on",
+   "options": [
+    "healthy eating",
+    "refereeing",
+    "pitch marking",
+    "ticketing"
+   ],
+   "answer_index": 0,
+   "explanation": "Nutrition expertise."
+  },
+  {
+   "id": "phe-bece-025",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Fitness",
+   "prompt": "Cardiovascular endurance involves",
+   "options": [
+    "joints only",
+    "heart and lungs",
+    "skin",
+    "bones only"
+   ],
+   "answer_index": 1,
+   "explanation": "Oxygen delivery system."
+  },
+  {
+   "id": "phe-bece-026",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Nutrition",
+   "prompt": "Fibre aids",
+   "options": [
+    "vision only",
+    "hearing",
+    "digestion",
+    "balance"
+   ],
+   "answer_index": 2,
+   "explanation": "Fibre helps gut movement."
+  },
+  {
+   "id": "phe-bece-027",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Diseases",
+   "prompt": "Vaccination builds",
+   "options": [
+    "muscle",
+    "height",
+    "appetite only",
+    "immunity"
+   ],
+   "answer_index": 3,
+   "explanation": "Vaccines train immune system."
+  },
+  {
+   "id": "phe-bece-028",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Training",
+   "prompt": "Overload means working",
+   "options": [
+    "harder than usual",
+    "less than usual",
+    "once a year",
+    "without goal"
+   ],
+   "answer_index": 0,
+   "explanation": "Overload stimulates adaptation."
+  },
+  {
+   "id": "phe-bece-029",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "First aid",
+   "prompt": "Firm pressure controls",
+   "options": [
+    "fever",
+    "bleeding",
+    "sprain swelling only",
+    "headache"
+   ],
+   "answer_index": 1,
+   "explanation": "Pressure aids clotting."
+  },
+  {
+   "id": "phe-bece-030",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Mental health",
+   "prompt": "Persistent sadness may indicate",
+   "options": [
+    "laziness",
+    "strength",
+    "depression needing support",
+    "fitness"
+   ],
+   "answer_index": 2,
+   "explanation": "Seek help."
+  }
+ ]
+}

@@ -1,0 +1,3996 @@
+{
+ "label": "Original practice questions in exam style — not past questions of any examination body",
+ "bank": "JAMB",
+ "questions": [
+  {
+   "id": "jamb-literature-in-english-x01",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Figures of speech",
+   "prompt": "In the line 'Her voice was like a bell in the quiet hall', the comparison is an example of",
+   "options": [
+    "Metaphor",
+    "Simile",
+    "Personification",
+    "Hyperbole"
+   ],
+   "answer_index": 1,
+   "explanation": "A simile compares two things using 'like' or 'as'.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x02",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Characterisation",
+   "prompt": "The main character around whom the central conflict of a novel revolves is the",
+   "options": [
+    "Antagonist",
+    "Narrator",
+    "Foil",
+    "Protagonist"
+   ],
+   "answer_index": 3,
+   "explanation": "The protagonist is the central character of the work.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x03",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Tragedy",
+   "prompt": "In classical tragedy, the hero's fatal flaw that leads to his downfall is called",
+   "options": [
+    "Hamartia",
+    "Catharsis",
+    "Hubris only",
+    "Peripeteia"
+   ],
+   "answer_index": 0,
+   "explanation": "Hamartia is the error or flaw that brings about the tragic hero's fall.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x04",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry forms",
+   "prompt": "A sonnet is a lyric poem made up of how many lines?",
+   "options": [
+    "Eight",
+    "Ten",
+    "Fourteen",
+    "Twelve"
+   ],
+   "answer_index": 2,
+   "explanation": "A sonnet traditionally has fourteen lines.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x05",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Narration",
+   "prompt": "A narrator who knows the thoughts and feelings of all the characters is described as",
+   "options": [
+    "First-person",
+    "Unreliable",
+    "Omniscient",
+    "Limited"
+   ],
+   "answer_index": 2,
+   "explanation": "An omniscient narrator has all-knowing access to characters' minds.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x06",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Drama",
+   "prompt": "When the audience knows something important that a character on stage does not know, this is",
+   "options": [
+    "Dramatic irony",
+    "Soliloquy",
+    "Aside",
+    "Flashback"
+   ],
+   "answer_index": 0,
+   "explanation": "Dramatic irony arises from the audience's superior knowledge.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x07",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Sound devices",
+   "prompt": "'Peter picked peppers by the port' best illustrates",
+   "options": [
+    "Assonance",
+    "Onomatopoeia",
+    "Enjambment",
+    "Alliteration"
+   ],
+   "answer_index": 3,
+   "explanation": "Alliteration repeats initial consonant sounds in nearby words.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x08",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Theme",
+   "prompt": "Which of the following best describes the theme of a literary work?",
+   "options": [
+    "The order of events",
+    "Its central idea or message",
+    "The setting of the story",
+    "The length of the chapters"
+   ],
+   "answer_index": 1,
+   "explanation": "Theme is the underlying central idea explored in a work.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x09",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry forms",
+   "prompt": "Verse that has no regular rhyme scheme or metre is called",
+   "options": [
+    "Free verse",
+    "Blank verse",
+    "Couplet",
+    "Ballad"
+   ],
+   "answer_index": 0,
+   "explanation": "Free verse is not bound by regular rhyme or metre.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-literature-in-english-x10",
+   "exam": "JAMB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Plot",
+   "prompt": "The turning point of highest tension in a story is the",
+   "options": [
+    "Exposition",
+    "Resolution",
+    "Climax",
+    "Denouement"
+   ],
+   "answer_index": 2,
+   "explanation": "The climax is the point of greatest tension and turning point.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x01",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Separation of powers",
+   "prompt": "The principle that the legislature, executive and judiciary should be distinct organs is known as",
+   "options": [
+    "Fusion of powers",
+    "Separation of powers",
+    "Delegated legislation",
+    "Collective responsibility"
+   ],
+   "answer_index": 1,
+   "explanation": "Separation of powers divides government functions among three arms.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x02",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Federalism",
+   "prompt": "Nigeria's system in which power is shared between the federal government and state governments is",
+   "options": [
+    "Unitary government",
+    "Confederalism in its pure form",
+    "Monarchy",
+    "Federalism"
+   ],
+   "answer_index": 3,
+   "explanation": "Federalism constitutionally divides powers between levels of government.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x03",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Rule of law",
+   "prompt": "The rule of law implies that",
+   "options": [
+    "Everyone, including leaders, is subject to the law",
+    "The president is above the law",
+    "Judges make all laws",
+    "Laws apply only to citizens"
+   ],
+   "answer_index": 0,
+   "explanation": "Rule of law means no one is above the law.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x04",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Elections",
+   "prompt": "The body constitutionally responsible for conducting general elections in Nigeria is",
+   "options": [
+    "EFCC",
+    "NPC",
+    "INEC",
+    "NASS"
+   ],
+   "answer_index": 2,
+   "explanation": "The Independent National Electoral Commission conducts general elections.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x05",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Legislature",
+   "prompt": "Nigeria's National Assembly is bicameral because it consists of",
+   "options": [
+    "The Senate and State Assemblies",
+    "The House of Representatives only",
+    "The Senate and the House of Representatives",
+    "The Council of State and the Senate"
+   ],
+   "answer_index": 2,
+   "explanation": "Bicameral means two chambers: Senate and House of Representatives.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x06",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Judiciary",
+   "prompt": "The power of courts to declare a law unconstitutional is called",
+   "options": [
+    "Judicial review",
+    "Judicial immunity",
+    "Prerogative of mercy",
+    "Impeachment"
+   ],
+   "answer_index": 0,
+   "explanation": "Judicial review allows courts to test laws against the constitution.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x07",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Pressure groups",
+   "prompt": "An organised group that seeks to influence government policy without contesting elections is a",
+   "options": [
+    "Political party",
+    "Cabinet",
+    "Electoral college",
+    "Pressure group"
+   ],
+   "answer_index": 3,
+   "explanation": "Pressure groups influence policy but do not seek to form government.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x08",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Constitution",
+   "prompt": "Under the 1999 Constitution of Nigeria, the constitution is",
+   "options": [
+    "Inferior to Acts of the National Assembly",
+    "Supreme over all other laws",
+    "Equal to state laws in all cases",
+    "Suspended during elections"
+   ],
+   "answer_index": 1,
+   "explanation": "Section 1 makes the constitution the supreme law.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x09",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Local government",
+   "prompt": "In Nigeria, local government is recognised as the",
+   "options": [
+    "Third tier of government",
+    "First tier of government",
+    "Judicial arm",
+    "Federal agency"
+   ],
+   "answer_index": 0,
+   "explanation": "Federal, state and local governments form three tiers.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-government-x10",
+   "exam": "JAMB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Franchise",
+   "prompt": "The minimum voting age in Nigerian general elections is",
+   "options": [
+    "16 years",
+    "21 years",
+    "18 years",
+    "25 years"
+   ],
+   "answer_index": 2,
+   "explanation": "Citizens aged 18 and above may vote.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x01",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Creation",
+   "prompt": "According to Genesis, human beings were created",
+   "options": [
+    "From dust only, with no divine likeness",
+    "In the image of God",
+    "On the first day",
+    "After the flood"
+   ],
+   "answer_index": 1,
+   "explanation": "Genesis 1:27 states God created man in His image.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x02",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Exodus",
+   "prompt": "Who led the Israelites out of slavery in Egypt?",
+   "options": [
+    "Joshua",
+    "Aaron alone",
+    "Samuel",
+    "Moses"
+   ],
+   "answer_index": 3,
+   "explanation": "Moses led the Exodus from Egypt.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x03",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Teachings of Jesus",
+   "prompt": "The Beatitudes are found in Jesus'",
+   "options": [
+    "Sermon on the Mount",
+    "Parable of the Sower",
+    "Sermon in the synagogue at Nazareth",
+    "Farewell discourse only"
+   ],
+   "answer_index": 0,
+   "explanation": "The Beatitudes open the Sermon on the Mount in Matthew 5.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x04",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Parables",
+   "prompt": "The Parable of the Good Samaritan mainly teaches",
+   "options": [
+    "The need for wealth",
+    "Revenge against enemies",
+    "Love for one's neighbour",
+    "Obedience to temple rituals"
+   ],
+   "answer_index": 2,
+   "explanation": "It teaches that a neighbour is anyone in need whom we help.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x05",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Early church",
+   "prompt": "The Holy Spirit descended on the apostles on the day of",
+   "options": [
+    "Passover",
+    "Ascension",
+    "Pentecost",
+    "Transfiguration"
+   ],
+   "answer_index": 2,
+   "explanation": "Acts 2 records the descent at Pentecost.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x06",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Kings of Israel",
+   "prompt": "Who succeeded Saul as king of Israel?",
+   "options": [
+    "David",
+    "Solomon",
+    "Jonathan",
+    "Rehoboam"
+   ],
+   "answer_index": 0,
+   "explanation": "David succeeded Saul; Solomon later succeeded David.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x07",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Paul",
+   "prompt": "Before his conversion, Paul was known for",
+   "options": [
+    "Building the temple",
+    "Leading Israel from Egypt",
+    "Writing the Psalms",
+    "Persecuting Christians"
+   ],
+   "answer_index": 3,
+   "explanation": "Saul of Tarsus persecuted the early church before conversion.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x08",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Joseph",
+   "prompt": "Joseph rose to prominence in Egypt chiefly because he",
+   "options": [
+    "Defeated the Philistines",
+    "Interpreted Pharaoh's dreams",
+    "Built the pyramids",
+    "Led an army against Babylon"
+   ],
+   "answer_index": 1,
+   "explanation": "His interpretation of Pharaoh's dreams led to his appointment.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x09",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Ten Commandments",
+   "prompt": "Moses received the Ten Commandments on Mount",
+   "options": [
+    "Sinai",
+    "Carmel",
+    "Zion",
+    "Nebo"
+   ],
+   "answer_index": 0,
+   "explanation": "The commandments were given on Mount Sinai.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-christian-religious-studies-x10",
+   "exam": "JAMB",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Baptism of Jesus",
+   "prompt": "Jesus was baptised by John in the River",
+   "options": [
+    "Nile",
+    "Euphrates",
+    "Jordan",
+    "Kishon"
+   ],
+   "answer_index": 2,
+   "explanation": "John baptised Jesus in the Jordan.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x01",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "The declaration that there is no god but Allah and Muhammad is His Messenger is the",
+   "options": [
+    "Zakat",
+    "Shahada",
+    "Sawm",
+    "Hajj"
+   ],
+   "answer_index": 1,
+   "explanation": "Shahada is the testimony of faith, the first pillar.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x02",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "The obligatory almsgiving from qualifying wealth to the needy is",
+   "options": [
+    "Sadaqah only",
+    "Jizya",
+    "Kharaj",
+    "Zakat"
+   ],
+   "answer_index": 3,
+   "explanation": "Zakat is the compulsory alms on qualifying wealth.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x03",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Hajj",
+   "prompt": "The standing at Arafat during Hajj takes place on the",
+   "options": [
+    "9th of Dhul-Hijjah",
+    "1st of Ramadan",
+    "10th of Muharram",
+    "27th of Rajab"
+   ],
+   "answer_index": 0,
+   "explanation": "Wuquf at Arafat is on 9 Dhul-Hijjah.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x04",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Revelation",
+   "prompt": "Prophet Muhammad (SAW) received the first revelation in Cave",
+   "options": [
+    "Thawr",
+    "Uhud",
+    "Hira",
+    "Badr"
+   ],
+   "answer_index": 2,
+   "explanation": "The first revelation came in Cave Hira.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x05",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Salat",
+   "prompt": "The first of the five daily prayers is",
+   "options": [
+    "Zuhr",
+    "Asr",
+    "Fajr",
+    "Isha"
+   ],
+   "answer_index": 2,
+   "explanation": "Fajr is the dawn prayer, first of the five.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x06",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Sawm",
+   "prompt": "Muslims fast from dawn to sunset during the month of",
+   "options": [
+    "Ramadan",
+    "Shawwal",
+    "Safar",
+    "Rabiul-Awwal"
+   ],
+   "answer_index": 0,
+   "explanation": "Sawm is observed in Ramadan.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x07",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Seerah",
+   "prompt": "Prophet Muhammad (SAW) was born in",
+   "options": [
+    "Madinah",
+    "Taif",
+    "Jerusalem",
+    "Makkah"
+   ],
+   "answer_index": 3,
+   "explanation": "He was born in Makkah.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x08",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Hadith",
+   "prompt": "Hadith refers to the",
+   "options": [
+    "Chapters of the Qur'an only",
+    "Sayings, actions and approvals of the Prophet (SAW)",
+    "Poems of pre-Islamic Arabia",
+    "Laws of the caliphs alone"
+   ],
+   "answer_index": 1,
+   "explanation": "Hadith records the Prophet's sayings, deeds and tacit approvals.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x09",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Caliphate",
+   "prompt": "The first caliph after the death of Prophet Muhammad (SAW) was",
+   "options": [
+    "Abu Bakr",
+    "Umar ibn al-Khattab",
+    "Uthman ibn Affan",
+    "Ali ibn Abi Talib"
+   ],
+   "answer_index": 0,
+   "explanation": "Abu Bakr was the first of the rightly guided caliphs.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-islamic-religious-studies-x10",
+   "exam": "JAMB",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Qur'an",
+   "prompt": "The opening chapter of the Qur'an is Surah",
+   "options": [
+    "Al-Baqarah",
+    "Ya-Sin",
+    "Al-Fatiha",
+    "Al-Ikhlas"
+   ],
+   "answer_index": 2,
+   "explanation": "Al-Fatiha is the first surah of the Qur'an.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x01",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Early Nigeria",
+   "prompt": "The Nok culture of the Jos Plateau is best known for its",
+   "options": [
+    "Bronze cannons",
+    "Terracotta figures",
+    "Written manuscripts",
+    "Glass beads only"
+   ],
+   "answer_index": 1,
+   "explanation": "Nok is famous for terracotta sculptures.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x02",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Benin Kingdom",
+   "prompt": "The traditional ruler of the Benin Kingdom bears the title",
+   "options": [
+    "Alaafin",
+    "Obi",
+    "Sultan",
+    "Oba"
+   ],
+   "answer_index": 3,
+   "explanation": "The Oba is the ruler of Benin.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x03",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Colonial Nigeria",
+   "prompt": "The Northern and Southern Protectorates of Nigeria were amalgamated in",
+   "options": [
+    "1914",
+    "1885",
+    "1900",
+    "1960"
+   ],
+   "answer_index": 0,
+   "explanation": "Lord Lugard amalgamated them in 1914.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x04",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Independence",
+   "prompt": "Nigeria gained independence from Britain on",
+   "options": [
+    "1 October 1963",
+    "15 January 1966",
+    "1 October 1960",
+    "29 May 1999"
+   ],
+   "answer_index": 2,
+   "explanation": "Independence was on 1 October 1960.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x05",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Resistance",
+   "prompt": "The Aba Women's protest against colonial taxation occurred in",
+   "options": [
+    "1914",
+    "1945",
+    "1929",
+    "1953"
+   ],
+   "answer_index": 2,
+   "explanation": "The protest took place in 1929.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x06",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Trans-Saharan trade",
+   "prompt": "The main commodities exchanged across the Sahara in the medieval period were",
+   "options": [
+    "Gold and salt",
+    "Cocoa and rubber",
+    "Petroleum and coal",
+    "Cotton and groundnuts only"
+   ],
+   "answer_index": 0,
+   "explanation": "Gold from the south and salt from the north dominated the trade.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x07",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Oyo Empire",
+   "prompt": "The ruler of the old Oyo Empire was the",
+   "options": [
+    "Oba of Benin",
+    "Etsu Nupe",
+    "Mai of Borno",
+    "Alaafin"
+   ],
+   "answer_index": 3,
+   "explanation": "Alaafin was the title of Oyo's ruler.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x08",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Scramble for Africa",
+   "prompt": "European powers partitioned Africa at the Berlin Conference of",
+   "options": [
+    "1789-1790",
+    "1884-1885",
+    "1914-1918",
+    "1945-1946"
+   ],
+   "answer_index": 1,
+   "explanation": "The Berlin Conference was held in 1884-85.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x09",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "First Republic",
+   "prompt": "Nigeria became a republic, with Dr Nnamdi Azikiwe as President, in",
+   "options": [
+    "1963",
+    "1960",
+    "1966",
+    "1979"
+   ],
+   "answer_index": 0,
+   "explanation": "Nigeria became a republic on 1 October 1963.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-history-x10",
+   "exam": "JAMB",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "ECOWAS",
+   "prompt": "ECOWAS was founded by the Treaty of Lagos in",
+   "options": [
+    "1963",
+    "1980",
+    "1975",
+    "1999"
+   ],
+   "answer_index": 2,
+   "explanation": "ECOWAS was established in Lagos in 1975.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x01",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Rivers",
+   "prompt": "The River Niger empties into the",
+   "options": [
+    "Lake Chad",
+    "Gulf of Guinea",
+    "Atlantic Ocean at Dakar",
+    "Red Sea"
+   ],
+   "answer_index": 1,
+   "explanation": "The Niger flows into the Gulf of Guinea through its delta.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x02",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Climate",
+   "prompt": "The dry, dusty wind that blows from the Sahara over Nigeria in the dry season is the",
+   "options": [
+    "Monsoon",
+    "Trade wind from the Atlantic",
+    "Sea breeze",
+    "Harmattan"
+   ],
+   "answer_index": 3,
+   "explanation": "Harmattan is the dry north-east wind from the Sahara.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x03",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Latitudes",
+   "prompt": "The line of latitude marked 0 degrees is the",
+   "options": [
+    "Equator",
+    "Tropic of Cancer",
+    "Tropic of Capricorn",
+    "Prime Meridian"
+   ],
+   "answer_index": 0,
+   "explanation": "The Equator is 0 degrees latitude.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x04",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Erosion",
+   "prompt": "Gully erosion is most severe in which part of Nigeria?",
+   "options": [
+    "North-western Nigeria",
+    "The Chad Basin",
+    "South-eastern Nigeria",
+    "The Niger Delta mangrove only"
+   ],
+   "answer_index": 2,
+   "explanation": "Deep gullies are a major problem in the south-east.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x05",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Maps",
+   "prompt": "On a map, a scale of 1:50,000 means 1 cm on the map represents",
+   "options": [
+    "50 metres on the ground",
+    "5 kilometres on the ground",
+    "500 metres on the ground",
+    "50 kilometres on the ground"
+   ],
+   "answer_index": 2,
+   "explanation": "50,000 cm equals 500 m.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x06",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Vegetation",
+   "prompt": "The vegetation belt across Nigeria's Middle Belt is mainly",
+   "options": [
+    "Guinea savanna",
+    "Mangrove swamp",
+    "Montane forest",
+    "Desert scrub"
+   ],
+   "answer_index": 0,
+   "explanation": "Guinea savanna dominates the Middle Belt.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x07",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Time",
+   "prompt": "A difference of 15 degrees of longitude corresponds to a time difference of",
+   "options": [
+    "Four minutes",
+    "Thirty minutes",
+    "Two hours",
+    "One hour"
+   ],
+   "answer_index": 3,
+   "explanation": "Earth rotates 15 degrees per hour.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x08",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Relief",
+   "prompt": "Jos is generally cooler than surrounding lowlands mainly because of its",
+   "options": [
+    "Coastal location",
+    "High altitude",
+    "Dense forest",
+    "Latitude on the Equator"
+   ],
+   "answer_index": 1,
+   "explanation": "Temperature falls with altitude on the Jos Plateau.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x09",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Niger Delta",
+   "prompt": "The natural vegetation of the Niger Delta creeks is mainly",
+   "options": [
+    "Mangrove swamp forest",
+    "Sahel savanna",
+    "Montane grassland",
+    "Sudan savanna"
+   ],
+   "answer_index": 0,
+   "explanation": "Mangroves thrive in the tidal creeks of the delta.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-geography-x10",
+   "exam": "JAMB",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Population",
+   "prompt": "Movement of people from villages to cities in search of jobs is called",
+   "options": [
+    "Urban-rural migration",
+    "International migration only",
+    "Rural-urban migration",
+    "Seasonal transhumance"
+   ],
+   "answer_index": 2,
+   "explanation": "Rural-urban migration is movement from countryside to towns/cities.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x01",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "Opportunity cost is best defined as the",
+   "options": [
+    "Money spent on a good",
+    "Next best alternative forgone",
+    "Total cost of production",
+    "Cost of raw materials only"
+   ],
+   "answer_index": 1,
+   "explanation": "Opportunity cost is the value of the best alternative given up.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x02",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand",
+   "prompt": "Other things being equal, when the price of a normal good rises, quantity demanded will",
+   "options": [
+    "Rise",
+    "Remain unchanged",
+    "Become infinite",
+    "Fall"
+   ],
+   "answer_index": 3,
+   "explanation": "The law of demand states an inverse price-quantity relationship.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x03",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Inflation",
+   "prompt": "Inflation refers to a sustained rise in the",
+   "options": [
+    "General level of prices",
+    "Price of one good only",
+    "Value of money",
+    "Rate of unemployment"
+   ],
+   "answer_index": 0,
+   "explanation": "Inflation is a general, sustained increase in prices.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x04",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "National income",
+   "prompt": "Gross Domestic Product measures the total value of",
+   "options": [
+    "Exports only",
+    "Government revenue",
+    "Goods and services produced within a country in a year",
+    "Money in circulation"
+   ],
+   "answer_index": 2,
+   "explanation": "GDP is the value of final output produced domestically in a period.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x05",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Market structures",
+   "prompt": "A market with only one seller of a product is a",
+   "options": [
+    "Perfect competition",
+    "Oligopoly",
+    "Monopoly",
+    "Monopolistic competition"
+   ],
+   "answer_index": 2,
+   "explanation": "A monopoly has a single seller.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x06",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Fiscal policy",
+   "prompt": "Fiscal policy is the use by government of",
+   "options": [
+    "Taxation and public expenditure",
+    "Interest rates only",
+    "Exchange controls only",
+    "Open market operations only"
+   ],
+   "answer_index": 0,
+   "explanation": "Fiscal policy works through government revenue and spending.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x07",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Elasticity",
+   "prompt": "If a small price change causes a large change in quantity demanded, demand is",
+   "options": [
+    "Inelastic",
+    "Perfectly inelastic",
+    "Unitary in all cases",
+    "Elastic"
+   ],
+   "answer_index": 3,
+   "explanation": "Elastic demand responds strongly to price changes.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x08",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Scarcity",
+   "prompt": "Scarcity in economics arises because",
+   "options": [
+    "Resources are unlimited",
+    "Human wants are unlimited while resources are limited",
+    "Wants are limited",
+    "Money is unlimited"
+   ],
+   "answer_index": 1,
+   "explanation": "Limited resources cannot satisfy unlimited wants.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x09",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Monetary policy",
+   "prompt": "In Nigeria, monetary policy is primarily conducted by the",
+   "options": [
+    "Central Bank of Nigeria",
+    "Ministry of Finance alone",
+    "Nigeria Customs Service",
+    "Stock Exchange"
+   ],
+   "answer_index": 0,
+   "explanation": "The CBN conducts monetary policy, e.g. via the policy rate.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-economics-x10",
+   "exam": "JAMB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Unemployment",
+   "prompt": "Unemployment caused by a fall in aggregate demand during a recession is",
+   "options": [
+    "Frictional unemployment",
+    "Seasonal unemployment",
+    "Cyclical unemployment",
+    "Structural unemployment only"
+   ],
+   "answer_index": 2,
+   "explanation": "Cyclical unemployment rises in economic downturns.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x01",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Wholesaling",
+   "prompt": "A wholesaler who buys in bulk and sells in smaller quantities to retailers performs the function of",
+   "options": [
+    "Advertising only",
+    "Bulk breaking",
+    "Manufacturing",
+    "Insuring goods"
+   ],
+   "answer_index": 1,
+   "explanation": "Bulk breaking divides large consignments into smaller lots.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x02",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Insurance",
+   "prompt": "The insurance principle that restores the insured to the former financial position, without profit, is",
+   "options": [
+    "Subrogation",
+    "Utmost good faith",
+    "Contribution",
+    "Indemnity"
+   ],
+   "answer_index": 3,
+   "explanation": "Indemnity compensates actual loss, no more.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x03",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Finance",
+   "prompt": "A written order by a creditor directing a debtor to pay a stated sum on a future date is a",
+   "options": [
+    "Bill of exchange",
+    "Promissory note only",
+    "Cheque book",
+    "Invoice"
+   ],
+   "answer_index": 0,
+   "explanation": "A bill of exchange orders payment at a future date.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x04",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "E-commerce",
+   "prompt": "Buying and selling goods through the internet is known as",
+   "options": [
+    "Barter",
+    "Hire purchase",
+    "E-commerce",
+    "Mail order only"
+   ],
+   "answer_index": 2,
+   "explanation": "E-commerce is trade conducted electronically online.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x05",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Discounts",
+   "prompt": "A discount given to a trader who buys goods in large quantities for resale is a",
+   "options": [
+    "Cash discount",
+    "Seasonal allowance only",
+    "Trade discount",
+    "Bad debt"
+   ],
+   "answer_index": 2,
+   "explanation": "Trade discount is allowed on bulk purchases for resale.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x06",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Warehousing",
+   "prompt": "Warehousing creates time utility by",
+   "options": [
+    "Storing goods until they are needed",
+    "Moving goods to another town",
+    "Changing the form of goods",
+    "Advertising goods"
+   ],
+   "answer_index": 0,
+   "explanation": "Storage makes goods available when demanded.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x07",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Business organisation",
+   "prompt": "The document that sets out the rights and duties of partners in a partnership is the",
+   "options": [
+    "Memorandum of association",
+    "Prospectus",
+    "Articles of association",
+    "Partnership deed"
+   ],
+   "answer_index": 3,
+   "explanation": "A partnership deed governs the partners' relationship.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x08",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Capital market",
+   "prompt": "Shares of public limited companies are bought and sold on the",
+   "options": [
+    "Commodity market only",
+    "Stock exchange",
+    "Money market only",
+    "Foreign exchange bureau"
+   ],
+   "answer_index": 1,
+   "explanation": "The stock exchange is the market for shares.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x09",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Transport",
+   "prompt": "The use of standard metal boxes for moving goods by ship, rail and road is",
+   "options": [
+    "Containerisation",
+    "Palletisation only",
+    "Warehousing",
+    "Freight forwarding only"
+   ],
+   "answer_index": 0,
+   "explanation": "Containerisation uses standard containers across transport modes.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-commerce-x10",
+   "exam": "JAMB",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Advertising",
+   "prompt": "Advertising that mainly gives facts about a product's features and price is",
+   "options": [
+    "Persuasive advertising only",
+    "Reminder advertising only",
+    "Informative advertising",
+    "Competitive advertising only"
+   ],
+   "answer_index": 2,
+   "explanation": "Informative advertising provides factual product information.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x01",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Double entry",
+   "prompt": "An increase in an asset account is recorded on the",
+   "options": [
+    "Credit side",
+    "Debit side",
+    "Credit side of capital only",
+    "Trial balance only"
+   ],
+   "answer_index": 1,
+   "explanation": "Assets increase with debits.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x02",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Trial balance",
+   "prompt": "The main purpose of a trial balance is to check the",
+   "options": [
+    "Profit for the year",
+    "Cash in hand",
+    "Value of closing stock",
+    "Arithmetical accuracy of ledger postings"
+   ],
+   "answer_index": 3,
+   "explanation": "Equal debit and credit totals suggest arithmetical accuracy.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x03",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Depreciation",
+   "prompt": "A machine costs N500,000, has residual value N50,000 and a life of 5 years. Annual straight-line depreciation is",
+   "options": [
+    "N90,000",
+    "N100,000",
+    "N110,000",
+    "N450,000"
+   ],
+   "answer_index": 0,
+   "explanation": "(500,000-50,000)/5 = 90,000 per year.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x04",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Trading account",
+   "prompt": "Sales are N800,000 and cost of goods sold is N520,000. Gross profit is",
+   "options": [
+    "N320,000",
+    "N1,320,000",
+    "N280,000",
+    "N520,000"
+   ],
+   "answer_index": 2,
+   "explanation": "Gross profit = 800,000 - 520,000 = 280,000.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x05",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Ratios",
+   "prompt": "Current assets of N300,000 and current liabilities of N150,000 give a current ratio of",
+   "options": [
+    "1:2",
+    "1:1",
+    "2:1",
+    "3:1"
+   ],
+   "answer_index": 2,
+   "explanation": "300,000/150,000 = 2, expressed as 2:1.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x06",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Accounting equation",
+   "prompt": "If assets total N1,200,000 and liabilities are N450,000, capital is",
+   "options": [
+    "N750,000",
+    "N1,650,000",
+    "N450,000",
+    "N1,200,000"
+   ],
+   "answer_index": 0,
+   "explanation": "Capital = Assets - Liabilities = 750,000.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x07",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Bank reconciliation",
+   "prompt": "A cheque issued and recorded in the cash book but not yet presented to the bank is an",
+   "options": [
+    "Uncredited cheque",
+    "Dishonoured cheque",
+    "Standing order",
+    "Unpresented cheque"
+   ],
+   "answer_index": 3,
+   "explanation": "Unpresented cheques have not yet cleared the bank account.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x08",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Bad debts",
+   "prompt": "When a debt is judged irrecoverable, it is written off by debiting",
+   "options": [
+    "Debtor's account",
+    "Bad debts account",
+    "Cash account",
+    "Capital account"
+   ],
+   "answer_index": 1,
+   "explanation": "Bad debts expense is debited and the debtor credited.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x09",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Ledger",
+   "prompt": "The book containing all the accounts of a business in classified form is the",
+   "options": [
+    "Ledger",
+    "Journal",
+    "Cash book",
+    "Petty cash book"
+   ],
+   "answer_index": 0,
+   "explanation": "The ledger holds the classified accounts.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-financial-accounting-x10",
+   "exam": "JAMB",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Accruals",
+   "prompt": "Rent due but unpaid at the year end is treated as a",
+   "options": [
+    "Current asset",
+    "Capital expenditure",
+    "Current liability",
+    "Prepayment"
+   ],
+   "answer_index": 2,
+   "explanation": "Accrued expenses are amounts owed, hence liabilities.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x01",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "The four Ps of marketing are product, price, place and",
+   "options": [
+    "People",
+    "Promotion",
+    "Process",
+    "Packaging only"
+   ],
+   "answer_index": 1,
+   "explanation": "The classic mix is product, price, place, promotion.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x02",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Segmentation",
+   "prompt": "Dividing a market into groups of consumers with similar needs is",
+   "options": [
+    "Market penetration",
+    "Diversification",
+    "Branding",
+    "Market segmentation"
+   ],
+   "answer_index": 3,
+   "explanation": "Segmentation groups consumers by shared characteristics.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x03",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Branding",
+   "prompt": "Consumers repeatedly buying the same brand because they trust it shows",
+   "options": [
+    "Brand loyalty",
+    "Brand switching",
+    "Impulse buying",
+    "Price elasticity"
+   ],
+   "answer_index": 0,
+   "explanation": "Brand loyalty is consistent preference for a brand.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x04",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Pricing",
+   "prompt": "Setting a low initial price to gain market share quickly is",
+   "options": [
+    "Skimming pricing",
+    "Premium pricing",
+    "Penetration pricing",
+    "Cost-plus pricing only"
+   ],
+   "answer_index": 2,
+   "explanation": "Penetration pricing uses low entry prices to win share.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x05",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Distribution",
+   "prompt": "The path goods take from producer to final consumer is the",
+   "options": [
+    "Supply chain audit",
+    "Market segment",
+    "Distribution channel",
+    "Promotional mix"
+   ],
+   "answer_index": 2,
+   "explanation": "A distribution channel moves goods to consumers.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x06",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Market research",
+   "prompt": "Data collected first-hand through questionnaires for a specific study is",
+   "options": [
+    "Primary data",
+    "Secondary data",
+    "Published statistics only",
+    "Internal sales records only"
+   ],
+   "answer_index": 0,
+   "explanation": "Primary data is gathered directly for the purpose.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x07",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Product life cycle",
+   "prompt": "At the maturity stage of a product's life cycle, sales growth typically",
+   "options": [
+    "Rises fastest",
+    "Has not yet begun",
+    "Falls to zero immediately",
+    "Slows down as the market becomes saturated"
+   ],
+   "answer_index": 3,
+   "explanation": "Maturity brings slowing growth and saturation.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x08",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Target market",
+   "prompt": "The specific group of consumers a firm aims its product at is its",
+   "options": [
+    "Mass market",
+    "Target market",
+    "Niche competitor",
+    "Distribution network"
+   ],
+   "answer_index": 1,
+   "explanation": "The target market is the intended customer group.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x09",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Promotion",
+   "prompt": "Short-term incentives such as 'buy one, get one free' are examples of",
+   "options": [
+    "Sales promotion",
+    "Personal selling",
+    "Public relations only",
+    "Advertising research"
+   ],
+   "answer_index": 0,
+   "explanation": "Sales promotion offers short-term buying incentives.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-marketing-x10",
+   "exam": "JAMB",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "SWOT analysis",
+   "prompt": "In SWOT analysis, a firm's skilled workforce is classified as a",
+   "options": [
+    "Weakness",
+    "Opportunity",
+    "Strength",
+    "Threat"
+   ],
+   "answer_index": 2,
+   "explanation": "Internal advantages are strengths.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x01",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Fundamental rights",
+   "prompt": "Fundamental rights of Nigerian citizens are contained in which chapter of the 1999 Constitution?",
+   "options": [
+    "Chapter I",
+    "Chapter IV",
+    "Chapter II",
+    "Chapter VII"
+   ],
+   "answer_index": 1,
+   "explanation": "Chapter IV provides for fundamental rights.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x02",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Citizenship duties",
+   "prompt": "Which of the following is a civic duty of a Nigerian citizen?",
+   "options": [
+    "Voting twice",
+    "Disobeying court orders",
+    "Evading military service records",
+    "Paying taxes"
+   ],
+   "answer_index": 3,
+   "explanation": "Paying tax is a duty of citizens.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x03",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "National symbols",
+   "prompt": "The Nigerian coat of arms features a black shield representing",
+   "options": [
+    "Fertile soil",
+    "The River Niger only",
+    "Military strength",
+    "Mineral oil"
+   ],
+   "answer_index": 0,
+   "explanation": "The black shield symbolises Nigeria's fertile soil.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x04",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Democracy",
+   "prompt": "Democracy is best described as government",
+   "options": [
+    "By a single ruler",
+    "By the military",
+    "By the people through elected representatives",
+    "By religious leaders only"
+   ],
+   "answer_index": 2,
+   "explanation": "Democracy rests on the people's mandate through elections.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x05",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Corruption",
+   "prompt": "One effect of corruption on national development is that it",
+   "options": [
+    "Improves public services",
+    "Attracts honest investors",
+    "Diverts funds meant for public projects",
+    "Strengthens institutions"
+   ],
+   "answer_index": 2,
+   "explanation": "Corruption diverts resources from development.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x06",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "A child born outside Nigeria to a Nigerian parent is a citizen by",
+   "options": [
+    "Descent",
+    "Naturalisation",
+    "Registration only",
+    "Conquest"
+   ],
+   "answer_index": 0,
+   "explanation": "Citizenship by descent applies to children of Nigerian parents.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x07",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Elections",
+   "prompt": "The card issued to registered Nigerian voters for accreditation is the",
+   "options": [
+    "National identity card only",
+    "Driver's licence",
+    "International passport",
+    "Permanent Voter's Card"
+   ],
+   "answer_index": 3,
+   "explanation": "The PVC is used for voter accreditation.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x08",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "National integration",
+   "prompt": "The NYSC scheme was established mainly to promote",
+   "options": [
+    "Military training",
+    "National unity and integration",
+    "Foreign trade",
+    "Party politics"
+   ],
+   "answer_index": 1,
+   "explanation": "NYSC fosters unity among Nigerian graduates.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x09",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Human rights",
+   "prompt": "Freedom of expression in Nigeria is guaranteed subject to",
+   "options": [
+    "Laws reasonably justifiable in a democratic society",
+    "No limitation at all",
+    "Approval of traditional rulers",
+    "Payment of a fee"
+   ],
+   "answer_index": 0,
+   "explanation": "Rights may be limited by justifiable laws.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-civic-education-x10",
+   "exam": "JAMB",
+   "subject_slug": "ss-civic-education",
+   "subject": "SS Civic Education",
+   "year_style": 2024,
+   "topic": "Rule of law",
+   "prompt": "Equality before the law means that",
+   "options": [
+    "Judges are above the law",
+    "Only the poor obey laws",
+    "The law applies equally to all persons",
+    "Leaders cannot be tried"
+   ],
+   "answer_index": 2,
+   "explanation": "All persons are equal before the law.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x01",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Hardware",
+   "prompt": "The component often called the brain of the computer is the",
+   "options": [
+    "Monitor",
+    "CPU",
+    "Printer",
+    "Hard disk"
+   ],
+   "answer_index": 1,
+   "explanation": "The Central Processing Unit processes instructions.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x02",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Memory",
+   "prompt": "Which memory loses its contents when power is switched off?",
+   "options": [
+    "ROM",
+    "Hard disk",
+    "Flash drive",
+    "RAM"
+   ],
+   "answer_index": 3,
+   "explanation": "RAM is volatile memory.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x03",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Number systems",
+   "prompt": "The binary number 1010 is equal to which decimal number?",
+   "options": [
+    "10",
+    "8",
+    "12",
+    "5"
+   ],
+   "answer_index": 0,
+   "explanation": "1010 in binary = 8+2 = 10.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x04",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Input devices",
+   "prompt": "Which of the following is an input device?",
+   "options": [
+    "Printer",
+    "Speaker",
+    "Scanner",
+    "Monitor"
+   ],
+   "answer_index": 2,
+   "explanation": "A scanner feeds data into the computer.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x05",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Software",
+   "prompt": "An operating system such as Windows or Linux mainly",
+   "options": [
+    "Types documents only",
+    "Browses the internet only",
+    "Manages hardware and software resources",
+    "Prints photographs"
+   ],
+   "answer_index": 2,
+   "explanation": "The OS manages resources and provides a user interface.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x06",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Computer ethics",
+   "prompt": "Fraudulent messages that trick users into revealing passwords are called",
+   "options": [
+    "Phishing",
+    "Spamming only",
+    "Hacking hardware",
+    "Formatting"
+   ],
+   "answer_index": 0,
+   "explanation": "Phishing uses deception to steal credentials.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x07",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Spreadsheets",
+   "prompt": "In a spreadsheet, the formula =SUM(A1:A5) will",
+   "options": [
+    "Multiply A1 by A5",
+    "Count empty cells only",
+    "Sort A1 to A5",
+    "Add the values in cells A1 to A5"
+   ],
+   "answer_index": 3,
+   "explanation": "SUM adds a range of values.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x08",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Networks",
+   "prompt": "A network covering computers within a single building is a",
+   "options": [
+    "WAN",
+    "LAN",
+    "MAN covering a whole country",
+    "Internet"
+   ],
+   "answer_index": 1,
+   "explanation": "A Local Area Network covers a small area.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x09",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Storage",
+   "prompt": "Which unit is the largest?",
+   "options": [
+    "Gigabyte",
+    "Kilobyte",
+    "Megabyte",
+    "Byte"
+   ],
+   "answer_index": 0,
+   "explanation": "A gigabyte exceeds megabyte, kilobyte and byte.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-computer-studies-x10",
+   "exam": "JAMB",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Programming",
+   "prompt": "A step-by-step set of instructions for solving a problem is an",
+   "options": [
+    "Compiler",
+    "Variable",
+    "Algorithm",
+    "Database"
+   ],
+   "answer_index": 2,
+   "explanation": "An algorithm is a precise sequence of steps.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x01",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "Raw, unprocessed facts and figures are called",
+   "options": [
+    "Information",
+    "Data",
+    "Reports",
+    "Knowledge only"
+   ],
+   "answer_index": 1,
+   "explanation": "Data becomes information after processing.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x02",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Databases",
+   "prompt": "In a database table, each row represents a",
+   "options": [
+    "Field",
+    "Query",
+    "Report",
+    "Record"
+   ],
+   "answer_index": 3,
+   "explanation": "Rows are records; columns are fields.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x03",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Sorting",
+   "prompt": "Arranging names from A to Z is sorting in",
+   "options": [
+    "Ascending order",
+    "Descending order",
+    "Random order",
+    "Numerical order only"
+   ],
+   "answer_index": 0,
+   "explanation": "A to Z is ascending alphabetical order.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x04",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data capture",
+   "prompt": "OMR is used to read",
+   "options": [
+    "Barcodes only",
+    "Fingerprints only",
+    "Pencil marks on specially designed forms",
+    "Voice commands"
+   ],
+   "answer_index": 2,
+   "explanation": "Optical Mark Recognition reads marked forms, e.g. objective answer sheets.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x05",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Validation",
+   "prompt": "Checking that an entered age falls within 0 and 120 is a",
+   "options": [
+    "Format check only",
+    "Presence check only",
+    "Range check",
+    "Checksum"
+   ],
+   "answer_index": 2,
+   "explanation": "A range check verifies values lie within limits.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x06",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data security",
+   "prompt": "Making a copy of files to restore them after loss is called",
+   "options": [
+    "Backup",
+    "Formatting",
+    "Defragmentation",
+    "Compression only"
+   ],
+   "answer_index": 0,
+   "explanation": "Backups protect against data loss.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x07",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Databases",
+   "prompt": "Microsoft Access and MySQL are examples of",
+   "options": [
+    "Word processors",
+    "Web browsers",
+    "Operating systems",
+    "Database management systems"
+   ],
+   "answer_index": 3,
+   "explanation": "They are DBMS software for creating and managing databases.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x08",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Processing cycle",
+   "prompt": "The correct order of the data processing cycle is",
+   "options": [
+    "Output - input - storage - processing",
+    "Input - processing - output - storage",
+    "Storage - output - input - processing",
+    "Processing - storage - input - output"
+   ],
+   "answer_index": 1,
+   "explanation": "Data is input, processed, output and stored.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x09",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Spreadsheets",
+   "prompt": "The intersection of a row and a column in a spreadsheet is a",
+   "options": [
+    "Cell",
+    "Range",
+    "Workbook",
+    "Formula"
+   ],
+   "answer_index": 0,
+   "explanation": "Cells are formed where rows and columns meet.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-data-processing-x10",
+   "exam": "JAMB",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data security",
+   "prompt": "Converting data into coded form so unauthorised persons cannot read it is",
+   "options": [
+    "Sorting",
+    "Indexing",
+    "Encryption",
+    "Merging"
+   ],
+   "answer_index": 2,
+   "explanation": "Encryption scrambles data for confidentiality.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x01",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Plant physiology",
+   "prompt": "The process by which green plants manufacture food using sunlight is",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Transpiration",
+    "Germination"
+   ],
+   "answer_index": 1,
+   "explanation": "Photosynthesis produces food in green leaves.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x02",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil fertility",
+   "prompt": "Leguminous crops improve soil nitrogen through bacteria called",
+   "options": [
+    "Nitrosomonas only",
+    "Azotobacter in leaves",
+    "Mycorrhiza only",
+    "Rhizobium"
+   ],
+   "answer_index": 3,
+   "explanation": "Rhizobium in root nodules fixes atmospheric nitrogen.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x03",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil management",
+   "prompt": "Acidic soil can be corrected by applying",
+   "options": [
+    "Lime",
+    "Urea only",
+    "Sulphur",
+    "Sawdust only"
+   ],
+   "answer_index": 0,
+   "explanation": "Lime raises soil pH.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x04",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal production",
+   "prompt": "Chickens reared mainly for meat production are called",
+   "options": [
+    "Layers",
+    "Pullets",
+    "Broilers",
+    "Cockerels for eggs"
+   ],
+   "answer_index": 2,
+   "explanation": "Broilers are meat-type chickens.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x05",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Irrigation",
+   "prompt": "Supplying water to crops artificially during the dry season is",
+   "options": [
+    "Drainage",
+    "Mulching",
+    "Irrigation",
+    "Terracing"
+   ],
+   "answer_index": 2,
+   "explanation": "Irrigation supplements rainfall.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x06",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Cropping systems",
+   "prompt": "Growing different crops in sequence on the same land to maintain fertility is",
+   "options": [
+    "Crop rotation",
+    "Monoculture",
+    "Mixed grazing",
+    "Shifting cultivation only"
+   ],
+   "answer_index": 0,
+   "explanation": "Crop rotation breaks pest cycles and restores fertility.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x07",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop propagation",
+   "prompt": "Cassava is commonly propagated vegetatively using",
+   "options": [
+    "Seeds",
+    "Tubers as true seed",
+    "Leaves",
+    "Stem cuttings"
+   ],
+   "answer_index": 3,
+   "explanation": "Cassava stem cuttings are planted.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x08",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Animal production",
+   "prompt": "Cattle are ruminants because they have a stomach with",
+   "options": [
+    "One compartment",
+    "Four compartments",
+    "Two compartments",
+    "No stomach"
+   ],
+   "answer_index": 1,
+   "explanation": "The ruminant stomach has four compartments.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x09",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil conservation",
+   "prompt": "Planting cover crops helps to",
+   "options": [
+    "Protect soil from erosion",
+    "Increase runoff",
+    "Remove soil nutrients",
+    "Compact the soil"
+   ],
+   "answer_index": 0,
+   "explanation": "Ground cover reduces raindrop impact and erosion.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-agricultural-science-x10",
+   "exam": "JAMB",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "SS Agricultural Science",
+   "year_style": 2024,
+   "topic": "Fertilisers",
+   "prompt": "The nutrient in NPK fertiliser mainly responsible for leafy vegetative growth is",
+   "options": [
+    "Phosphorus",
+    "Potassium",
+    "Nitrogen",
+    "Calcium"
+   ],
+   "answer_index": 2,
+   "explanation": "Nitrogen promotes leaf growth.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x01",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Balanced diet",
+   "prompt": "A balanced diet is one that",
+   "options": [
+    "Contains only carbohydrates",
+    "Contains all nutrients in correct proportions",
+    "Excludes fats completely",
+    "Is made up of one food group"
+   ],
+   "answer_index": 1,
+   "explanation": "It supplies all nutrients in appropriate amounts.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x02",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Vitamins",
+   "prompt": "Deficiency of vitamin C in the diet causes",
+   "options": [
+    "Rickets",
+    "Beriberi",
+    "Night blindness",
+    "Scurvy"
+   ],
+   "answer_index": 3,
+   "explanation": "Lack of vitamin C causes scurvy; citrus fruits are rich sources.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x03",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "The nutrient mainly needed for growth and repair of body tissues is",
+   "options": [
+    "Protein",
+    "Carbohydrate",
+    "Fat only",
+    "Water"
+   ],
+   "answer_index": 0,
+   "explanation": "Protein builds and repairs tissues.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x04",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Cooking methods",
+   "prompt": "Which cooking method best preserves water-soluble vitamins in vegetables?",
+   "options": [
+    "Boiling for a long time",
+    "Deep frying",
+    "Steaming",
+    "Roasting at high heat"
+   ],
+   "answer_index": 2,
+   "explanation": "Steaming limits leaching into cooking water.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x05",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food hygiene",
+   "prompt": "Using the same chopping board for raw meat and salad without washing risks",
+   "options": [
+    "Fermentation",
+    "Pasteurisation",
+    "Cross-contamination",
+    "Dehydration"
+   ],
+   "answer_index": 2,
+   "explanation": "Bacteria can transfer from raw meat to ready-to-eat food.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x06",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "Yam, rice and garri are rich sources of",
+   "options": [
+    "Carbohydrate",
+    "Protein",
+    "Vitamin D",
+    "Iron only"
+   ],
+   "answer_index": 0,
+   "explanation": "Starchy staples supply carbohydrate for energy.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x07",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Minerals",
+   "prompt": "Iron deficiency in the body commonly leads to",
+   "options": [
+    "Goitre",
+    "Scurvy",
+    "Rickets",
+    "Anaemia"
+   ],
+   "answer_index": 3,
+   "explanation": "Iron is needed for haemoglobin; deficiency causes anaemia.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x08",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food preservation",
+   "prompt": "Refrigeration preserves food mainly by",
+   "options": [
+    "Killing all bacteria permanently",
+    "Slowing the growth of micro-organisms",
+    "Removing all water",
+    "Adding preservatives"
+   ],
+   "answer_index": 1,
+   "explanation": "Cold temperatures slow microbial activity.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x09",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Minerals",
+   "prompt": "Milk is a good source of which mineral for strong bones and teeth?",
+   "options": [
+    "Calcium",
+    "Iron",
+    "Iodine",
+    "Zinc only"
+   ],
+   "answer_index": 0,
+   "explanation": "Calcium is essential for bones and teeth.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-food-and-nutrition-x10",
+   "exam": "JAMB",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Meal planning",
+   "prompt": "When planning meals for a family, the first consideration should be the",
+   "options": [
+    "Colour of plates",
+    "Cost of decorations",
+    "Nutritional needs of family members",
+    "Cook's favourite food only"
+   ],
+   "answer_index": 2,
+   "explanation": "Meals must meet members' nutritional needs.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x01",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Orthographic projection",
+   "prompt": "The three principal views in orthographic projection are front, top and",
+   "options": [
+    "Isometric view",
+    "Side view",
+    "Sectional view only",
+    "Perspective view"
+   ],
+   "answer_index": 1,
+   "explanation": "Front, plan (top) and side elevations are the principal views.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x02",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Scales",
+   "prompt": "A drawing scale of 1:50 means the drawing is",
+   "options": [
+    "Larger than the actual object",
+    "Same size as the object",
+    "Drawn freehand",
+    "Smaller than the actual object"
+   ],
+   "answer_index": 3,
+   "explanation": "1 unit represents 50 units, so the drawing is reduced.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x03",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Dimensioning",
+   "prompt": "Dimension lines on a drawing are used to show",
+   "options": [
+    "Sizes and distances",
+    "Hidden edges",
+    "Centre lines",
+    "Cutting planes"
+   ],
+   "answer_index": 0,
+   "explanation": "Dimensions state measurements of features.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x04",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Isometric drawing",
+   "prompt": "In isometric drawing, the three axes are drawn at angles of",
+   "options": [
+    "45 degrees each",
+    "90 degrees each",
+    "30 degrees to the horizontal (for the two receding axes)",
+    "15 degrees each"
+   ],
+   "answer_index": 2,
+   "explanation": "Isometric receding axes are at 30 degrees to the horizontal.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x05",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Geometry",
+   "prompt": "The distance from the centre of a circle to its circumference is the",
+   "options": [
+    "Diameter",
+    "Chord",
+    "Radius",
+    "Tangent"
+   ],
+   "answer_index": 2,
+   "explanation": "Radius is half the diameter.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x06",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Sectional views",
+   "prompt": "A sectional view is drawn mainly to show",
+   "options": [
+    "Internal details of an object",
+    "External colour",
+    "Surface texture",
+    "Shadow effects"
+   ],
+   "answer_index": 0,
+   "explanation": "Cutting the object reveals internal features.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x07",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Drawing instruments",
+   "prompt": "The instrument used with a drawing board to draw horizontal lines is the",
+   "options": [
+    "Protractor",
+    "Compass",
+    "French curve",
+    "T-square"
+   ],
+   "answer_index": 3,
+   "explanation": "A T-square guides horizontal lines.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x08",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Line types",
+   "prompt": "Hidden edges in a drawing are represented by",
+   "options": [
+    "Thick continuous lines",
+    "Dashed lines",
+    "Chain thin lines",
+    "Freehand lines"
+   ],
+   "answer_index": 1,
+   "explanation": "Dashed lines indicate edges not visible.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x09",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Construction",
+   "prompt": "The perpendicular bisector of a line segment can be constructed using",
+   "options": [
+    "Compasses and a straight edge",
+    "A protractor only",
+    "A set square only",
+    "Freehand sketching"
+   ],
+   "answer_index": 0,
+   "explanation": "Equal arcs from both ends locate the bisector.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-technical-drawing-x10",
+   "exam": "JAMB",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Title block",
+   "prompt": "The title block of a drawing sheet normally contains the",
+   "options": [
+    "List of materials only",
+    "Bill of quantities",
+    "Title, scale and name of the draughtsman",
+    "Site plan"
+   ],
+   "answer_index": 2,
+   "explanation": "Title blocks record drawing identification details.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x01",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Colour",
+   "prompt": "The three primary colours in pigment are red, blue and",
+   "options": [
+    "Green",
+    "Yellow",
+    "Orange",
+    "Purple"
+   ],
+   "answer_index": 1,
+   "explanation": "Red, blue and yellow cannot be mixed from other pigments.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x02",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Perspective",
+   "prompt": "The point on the horizon where parallel lines appear to meet is the",
+   "options": [
+    "Focal point only",
+    "Centre of interest",
+    "Picture plane",
+    "Vanishing point"
+   ],
+   "answer_index": 3,
+   "explanation": "Parallel lines converge at the vanishing point.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x03",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Sculpture",
+   "prompt": "Sculpture differs from painting mainly because it is",
+   "options": [
+    "Three-dimensional",
+    "Two-dimensional",
+    "Always coloured",
+    "Done on paper"
+   ],
+   "answer_index": 0,
+   "explanation": "Sculpture occupies real space in three dimensions.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x04",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Textile art",
+   "prompt": "The wax-resist dyeing technique widely practised in Nigeria is",
+   "options": [
+    "Tie-dye only",
+    "Weaving",
+    "Batik",
+    "Embroidery"
+   ],
+   "answer_index": 2,
+   "explanation": "Batik uses wax to resist dye on cloth.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x05",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Colour harmony",
+   "prompt": "Colours opposite each other on the colour wheel, such as blue and orange, are",
+   "options": [
+    "Analogous colours",
+    "Monochromatic colours",
+    "Complementary colours",
+    "Neutral colours"
+   ],
+   "answer_index": 2,
+   "explanation": "Complementary colours lie opposite on the wheel.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x06",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "The surface quality of an artwork, whether rough or smooth, is its",
+   "options": [
+    "Texture",
+    "Tone",
+    "Shape",
+    "Space"
+   ],
+   "answer_index": 0,
+   "explanation": "Texture describes surface quality.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x07",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Nigerian art",
+   "prompt": "The ancient bronze heads associated with royal art in Nigeria come from",
+   "options": [
+    "Nok only",
+    "Igbo-Ukwu glass",
+    "Calabar",
+    "Ife"
+   ],
+   "answer_index": 3,
+   "explanation": "Ife is renowned for naturalistic bronze and terracotta heads.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x08",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Printmaking",
+   "prompt": "A linocut is an example of which printmaking process?",
+   "options": [
+    "Intaglio printing",
+    "Relief printing",
+    "Planographic printing",
+    "Stencil printing only"
+   ],
+   "answer_index": 1,
+   "explanation": "The raised surface of the lino block is inked in relief printing.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x09",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Composition",
+   "prompt": "The arrangement of elements within an artwork is called",
+   "options": [
+    "Composition",
+    "Perspective",
+    "Modelling",
+    "Patina"
+   ],
+   "answer_index": 0,
+   "explanation": "Composition organises visual elements.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-visual-art-x10",
+   "exam": "JAMB",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Subject matter",
+   "prompt": "A painting of inanimate objects such as fruit and bottles is a",
+   "options": [
+    "Portrait",
+    "Landscape",
+    "Still life",
+    "Seascape"
+   ],
+   "answer_index": 2,
+   "explanation": "Still life depicts inanimate objects.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x01",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Notation",
+   "prompt": "The treble clef is also known as the",
+   "options": [
+    "F clef",
+    "G clef",
+    "C clef",
+    "Bass clef"
+   ],
+   "answer_index": 1,
+   "explanation": "The treble clef curls around the G line.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x02",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Note values",
+   "prompt": "In 4/4 time, a semibreve (whole note) lasts for",
+   "options": [
+    "Two beats",
+    "One beat",
+    "Half a beat",
+    "Four beats"
+   ],
+   "answer_index": 3,
+   "explanation": "A semibreve fills a 4/4 bar.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x03",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Scales",
+   "prompt": "The scale of C major has",
+   "options": [
+    "No sharps or flats",
+    "One sharp",
+    "One flat",
+    "Two sharps"
+   ],
+   "answer_index": 0,
+   "explanation": "C major uses only white notes.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x04",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Dynamics",
+   "prompt": "The dynamic marking 'forte' (f) means the music should be played",
+   "options": [
+    "Softly",
+    "Slowly",
+    "Loudly",
+    "Quickly"
+   ],
+   "answer_index": 2,
+   "explanation": "Forte means loud.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x05",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Nigerian music",
+   "prompt": "The Yoruba talking drum whose pitch is changed by squeezing its cords is the",
+   "options": [
+    "Shekere",
+    "Udu",
+    "Dundun",
+    "Kakaki"
+   ],
+   "answer_index": 2,
+   "explanation": "The dundun's tension cords alter pitch to mimic speech tones.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x06",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Voices",
+   "prompt": "The highest female singing voice in a choir is the",
+   "options": [
+    "Soprano",
+    "Alto",
+    "Tenor",
+    "Bass"
+   ],
+   "answer_index": 0,
+   "explanation": "Soprano is the highest voice part.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x07",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Tempo",
+   "prompt": "Tempo in music refers to the",
+   "options": [
+    "Loudness of the music",
+    "Pitch of notes",
+    "Number of instruments",
+    "Speed of the music"
+   ],
+   "answer_index": 3,
+   "explanation": "Tempo is the speed at which music is performed.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x08",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Harmony",
+   "prompt": "A triad consists of how many notes?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer_index": 1,
+   "explanation": "A triad has root, third and fifth.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x09",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Rhythm",
+   "prompt": "The pattern of long and short sounds in music is called",
+   "options": [
+    "Rhythm",
+    "Melody",
+    "Harmony",
+    "Timbre"
+   ],
+   "answer_index": 0,
+   "explanation": "Rhythm organises durations in time.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-music-x10",
+   "exam": "JAMB",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Intervals",
+   "prompt": "The interval from C up to the next C is an",
+   "options": [
+    "Fifth",
+    "Sixth",
+    "Octave",
+    "Seventh"
+   ],
+   "answer_index": 2,
+   "explanation": "Eight letter names span an octave.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x01",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Greetings",
+   "prompt": "'Bonjour' in French means",
+   "options": [
+    "Good night",
+    "Hello / good morning",
+    "Thank you",
+    "Goodbye"
+   ],
+   "answer_index": 1,
+   "explanation": "Bonjour is a daytime greeting.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x02",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Politeness",
+   "prompt": "How do you say 'thank you' in French?",
+   "options": [
+    "Pardon",
+    "S'il vous plaît",
+    "Au revoir",
+    "Merci"
+   ],
+   "answer_index": 3,
+   "explanation": "Merci means thank you.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x03",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Introductions",
+   "prompt": "'Je m'appelle Amina' means",
+   "options": [
+    "My name is Amina",
+    "I live in Amina",
+    "I am from Amina",
+    "I like Amina"
+   ],
+   "answer_index": 0,
+   "explanation": "Je m'appelle introduces one's name.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x04",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Questions",
+   "prompt": "'Où habites-tu ?' asks",
+   "options": [
+    "How old are you?",
+    "What is your name?",
+    "Where do you live?",
+    "Where are you going?"
+   ],
+   "answer_index": 2,
+   "explanation": "Où means where; habiter means to live.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x05",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Numbers",
+   "prompt": "The French number 'quinze' is",
+   "options": [
+    "5",
+    "50",
+    "15",
+    "25"
+   ],
+   "answer_index": 2,
+   "explanation": "Quinze means fifteen.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x06",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Colours",
+   "prompt": "'Rouge' is the French word for",
+   "options": [
+    "Red",
+    "Green",
+    "Blue",
+    "Yellow"
+   ],
+   "answer_index": 0,
+   "explanation": "Rouge means red.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x07",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The French word for 'school' is",
+   "options": [
+    "Maison",
+    "Marché",
+    "Église",
+    "École"
+   ],
+   "answer_index": 3,
+   "explanation": "École means school.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x08",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Verbs",
+   "prompt": "'Nous allons' means",
+   "options": [
+    "You are going",
+    "We are going",
+    "They are going",
+    "I am going"
+   ],
+   "answer_index": 1,
+   "explanation": "Nous is we; allons is from aller, to go.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x09",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Nouns and articles",
+   "prompt": "Which is correct for 'a girl' in French?",
+   "options": [
+    "Une fille",
+    "Un fille",
+    "Le fille",
+    "Des fille"
+   ],
+   "answer_index": 0,
+   "explanation": "Fille is feminine, so une fille.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-french-x10",
+   "exam": "JAMB",
+   "subject_slug": "ss-french",
+   "subject": "SS French",
+   "year_style": 2024,
+   "topic": "Time expressions",
+   "prompt": "'Demain' in French means",
+   "options": [
+    "Yesterday",
+    "Today",
+    "Tomorrow",
+    "Tonight"
+   ],
+   "answer_index": 2,
+   "explanation": "Demain means tomorrow.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x01",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Greetings",
+   "prompt": "'Bawo ni?' in Yoruba means",
+   "options": [
+    "What is your name?",
+    "How are you?",
+    "Where are you going?",
+    "Good night"
+   ],
+   "answer_index": 1,
+   "explanation": "Bawo ni is a greeting asking after wellbeing.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x02",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Politeness",
+   "prompt": "How do you say 'thank you' in Yoruba?",
+   "options": [
+    "E kaabo",
+    "O dabo",
+    "E pele",
+    "E se (Ẹ ṣé)"
+   ],
+   "answer_index": 3,
+   "explanation": "Ẹ ṣé expresses thanks.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x03",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The Yoruba word for 'water' is",
+   "options": [
+    "Omi",
+    "Ina",
+    "Ile",
+    "Ojo"
+   ],
+   "answer_index": 0,
+   "explanation": "Omi means water.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x04",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "'Ile' (ilé) in Yoruba means",
+   "options": [
+    "Road",
+    "Market",
+    "House / home",
+    "Farm"
+   ],
+   "answer_index": 2,
+   "explanation": "Ilé means house or home.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x05",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Tone and meaning",
+   "prompt": "With the tone marks shown, 'owó' means money, while 'ọwọ́' means",
+   "options": [
+    "Day",
+    "Rain",
+    "Hand",
+    "Child"
+   ],
+   "answer_index": 2,
+   "explanation": "Tone and vowel quality distinguish owó (money) from ọwọ́ (hand).",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x06",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "The Yoruba word for 'mother' is",
+   "options": [
+    "Iya (ìyá)",
+    "Baba",
+    "Omo",
+    "Aburo"
+   ],
+   "answer_index": 0,
+   "explanation": "Ìyá means mother.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x07",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "'Eko' (ẹ̀kọ́) in Yoruba, with low tones, means",
+   "options": [
+    "Lagos (Èkó)",
+    "Pap (èkọ)",
+    "A bag",
+    "Education / lesson"
+   ],
+   "answer_index": 3,
+   "explanation": "Ẹ̀kọ́ means education; Èkó is Lagos.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x08",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Proverbs",
+   "prompt": "The proverb 'Ile la ti n ko eso rode' teaches that",
+   "options": [
+    "Wealth is everything",
+    "Good character begins at home",
+    "Travel broadens the mind only",
+    "Silence is always best"
+   ],
+   "answer_index": 1,
+   "explanation": "It stresses home training before public conduct.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x09",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Pronouns",
+   "prompt": "The Yoruba pronoun 'emi' (èmi) means",
+   "options": [
+    "I",
+    "You (singular)",
+    "He/she",
+    "We"
+   ],
+   "answer_index": 0,
+   "explanation": "Èmi is the emphatic first-person singular pronoun.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-yoruba-language-x10",
+   "exam": "JAMB",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Numbers",
+   "prompt": "The Yoruba word for the number three is",
+   "options": [
+    "Meji (méjì)",
+    "Merin (mẹ́rin)",
+    "Meta (mẹ́ta)",
+    "Marun (márùn-ún)"
+   ],
+   "answer_index": 2,
+   "explanation": "Mẹ́ta means three.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x01",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness",
+   "prompt": "Warming up before exercise mainly helps to",
+   "options": [
+    "Increase body fat",
+    "Prepare muscles and reduce injury risk",
+    "Replace training",
+    "Lower heart rate to rest"
+   ],
+   "answer_index": 1,
+   "explanation": "Warm-ups raise muscle temperature and flexibility.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x02",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "Long-distance running mainly develops",
+   "options": [
+    "Explosive power only",
+    "Flexibility only",
+    "Balance only",
+    "Cardiovascular endurance"
+   ],
+   "answer_index": 3,
+   "explanation": "Sustained running trains heart and lungs.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x03",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Football",
+   "prompt": "How many players does a football team field at a time?",
+   "options": [
+    "11",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer_index": 0,
+   "explanation": "Each team fields eleven players including the goalkeeper.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x04",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health",
+   "prompt": "During prolonged exercise in hot weather, athletes should",
+   "options": [
+    "Avoid all fluids",
+    "Wear heavy clothing",
+    "Drink water regularly to prevent dehydration",
+    "Skip rest breaks"
+   ],
+   "answer_index": 2,
+   "explanation": "Fluid replacement prevents dehydration and heat illness.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x05",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "First aid",
+   "prompt": "For a sprained ankle, the RICE method stands for rest, ice, compression and",
+   "options": [
+    "Exercise",
+    "Exposure",
+    "Elevation",
+    "Examination only"
+   ],
+   "answer_index": 2,
+   "explanation": "Elevating the limb reduces swelling.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x06",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health measurement",
+   "prompt": "Body Mass Index is calculated from a person's",
+   "options": [
+    "Weight and height",
+    "Age and sex only",
+    "Blood pressure and pulse",
+    "Waist and hip only"
+   ],
+   "answer_index": 0,
+   "explanation": "BMI = weight in kg divided by height in metres squared.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x07",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Basketball",
+   "prompt": "How many players of a basketball team are on the court at a time?",
+   "options": [
+    "6",
+    "7",
+    "11",
+    "5"
+   ],
+   "answer_index": 3,
+   "explanation": "Basketball is played five against five on court.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x08",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Hygiene",
+   "prompt": "Regular handwashing with soap mainly helps to prevent",
+   "options": [
+    "Poor eyesight",
+    "Spread of infectious diseases",
+    "Bone fractures",
+    "Malnutrition"
+   ],
+   "answer_index": 1,
+   "explanation": "Hand hygiene breaks transmission of germs.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x09",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Fitness components",
+   "prompt": "Lifting weights against resistance mainly improves",
+   "options": [
+    "Muscular strength",
+    "Reaction time only",
+    "Agility only",
+    "Cardiovascular endurance only"
+   ],
+   "answer_index": 0,
+   "explanation": "Resistance training builds muscular strength.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  },
+  {
+   "id": "jamb-ss-physical-health-education-x10",
+   "exam": "JAMB",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "SS Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Olympic Games",
+   "prompt": "The five interlaced rings of the Olympic symbol represent",
+   "options": [
+    "Five founding athletes",
+    "Five original sports",
+    "The inhabited continents united by sport",
+    "Five host cities"
+   ],
+   "answer_index": 2,
+   "explanation": "The rings symbolise the continents joined in the Games.",
+   "source": "original_exam_style",
+   "label": "Original practice in JAMB style — not past questions"
+  }
+ ]
+}

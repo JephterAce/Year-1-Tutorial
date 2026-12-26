@@ -1,0 +1,2341 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Technical Drawing",
+ "subject_slug": "technical-drawing",
+ "lessons": [
+  {
+   "class_level": "SS1",
+   "title": "Drawing instruments, materials and care",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Technical drawing communicates exact size and shape; clean instruments and careful handling produce accurate, readable drawings.",
+    "learning_objectives": [
+     "Explain the main ideas in drawing instruments, materials and care using correct subject vocabulary.",
+     "Apply drawing instruments, materials and care to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on drawing instruments, materials and care with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Basic instruments",
+      "body": "Drawing board, T-square, set squares, compasses, dividers, pencils, eraser, ruler and protractor form the basic kit. Hard pencils suit construction lines; softer grades darken finished outlines. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Paper and preparation",
+      "body": "Fix paper squarely with tape, keep hands and instruments clean, and sharpen pencils to fine points. Plan layout so views, title block and dimensions fit without crowding. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Care and safety",
+      "body": "Store compass points safely, clean boards, and avoid using instruments as toys or levers. Replace worn erasers and damaged set-square edges that cause inaccurate lines. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "T-square",
+      "definition": "Instrument for drawing horizontal parallel lines."
+     },
+     {
+      "term": "Set square",
+      "definition": "Triangular instrument for angles and perpendiculars."
+     },
+     {
+      "term": "Compasses",
+      "definition": "Instrument for drawing circles and arcs."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Lines are smudged and T-square slips. Give two corrections.",
+      "steps": [
+       "Clean board, hands and instruments.",
+       "Fix paper firmly and hold T-square against board edge.",
+       "Use correct pencil grades."
+      ],
+      "answer": "Clean equipment and secure paper/T-square."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which instrument draws circles?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Divider"
+      },
+      {
+       "id": "b",
+       "text": "Compasses"
+      },
+      {
+       "id": "c",
+       "text": "Protractor"
+      },
+      {
+       "id": "d",
+       "text": "Set square"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Compasses draw circles and arcs."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Construction lines should be as dark as outlines.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Construction lines are light; outlines are bold."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A kit has 4 pencils, 2 set squares and 1 compass. Total items?",
+     "answer_key": {
+      "value": 7
+     },
+     "explanation": "4+2+1=7 items."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Lettering, line types and title blocks",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Standard lettering and line types make drawings understood by engineers, builders and manufacturers anywhere.",
+    "learning_objectives": [
+     "Explain the main ideas in lettering, line types and title blocks using correct subject vocabulary.",
+     "Apply lettering, line types and title blocks to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on lettering, line types and title blocks with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Lettering",
+      "body": "Use clear uppercase letters of uniform height, spaced evenly, usually with guidelines. Titles are larger than notes; avoid fancy styles that reduce legibility. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Line types",
+      "body": "Continuous thick lines show visible outlines; dashed lines show hidden edges; chain thin lines show centre lines; thin continuous lines show dimension and projection lines. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Title block and border",
+      "body": "Border frames the sheet; title block records title, scale, date, drawn by, checked by and drawing number. Complete it neatly on every sheet. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hidden line",
+      "definition": "Dashed line showing edges not visible."
+     },
+     {
+      "term": "Centre line",
+      "definition": "Chain line marking axes of symmetry."
+     },
+     {
+      "term": "Title block",
+      "definition": "Box giving drawing identification details."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A hole inside a block is invisible from front. Which line shows it?",
+      "steps": [
+       "Centre line",
+       "Hidden dashed line",
+       "Border line",
+       "Cutting plane"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Visible outlines are drawn with",
+     "options": [
+      {
+       "id": "a",
+       "text": "thick continuous"
+      },
+      {
+       "id": "b",
+       "text": "chain thin"
+      },
+      {
+       "id": "c",
+       "text": "dotted"
+      },
+      {
+       "id": "d",
+       "text": "thin dashed"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Outlines are thick and continuous."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Lettering should be fancy to impress examiners.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Clarity and uniformity matter most."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Title block has 6 entries and border 4 corners marked. Total marks?",
+     "answer_key": {
+      "value": 10
+     },
+     "explanation": "6+4=10."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Plane geometry constructions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Accurate constructions with compasses and straightedge underpin all later drawing: bisecting lines and angles, perpendiculars and parallels.",
+    "learning_objectives": [
+     "Explain the main ideas in plane geometry constructions using correct subject vocabulary.",
+     "Apply plane geometry constructions to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on plane geometry constructions with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Bisecting lines and angles",
+      "body": "To bisect a line, draw equal arcs from both ends and join intersections. Angle bisection uses arcs from vertex and from points on arms to find the bisector. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Perpendiculars and parallels",
+      "body": "Construct perpendiculars at a point on or off a line using equal arcs. Parallels are drawn with set squares sliding on a T-square or by construction. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Dividing lines",
+      "body": "Divide a line into equal parts by drawing an auxiliary line, marking equal spaces, joining last point, and drawing parallels. This avoids measuring errors. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Bisect",
+      "definition": "Divide into two equal parts."
+     },
+     {
+      "term": "Perpendicular",
+      "definition": "At 90 degrees to another line."
+     },
+     {
+      "term": "Auxiliary line",
+      "definition": "Helper line used in construction."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Divide 12 cm line into 3 equal parts without ruler measurement of thirds.",
+      "steps": [
+       "Draw auxiliary line at angle.",
+       "Mark 3 equal spaces, join last to line end.",
+       "Draw parallels through marks."
+      ],
+      "answer": "Use auxiliary line and parallels; each part 4 cm."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A perpendicular forms an angle of",
+     "options": [
+      {
+       "id": "a",
+       "text": "90 degrees"
+      },
+      {
+       "id": "b",
+       "text": "180 degrees"
+      },
+      {
+       "id": "c",
+       "text": "45 degrees"
+      },
+      {
+       "id": "d",
+       "text": "60 degrees"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Perpendicular means right angle."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Angle bisector divides angle into equal parts.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "That is its definition."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A 15 cm line bisected gives each part how many cm?",
+     "answer_key": {
+      "value": 7.5
+     },
+     "explanation": "15/2=7.5 cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Angles, triangles and their construction",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Triangles are rigid shapes used in roofs and bridges; constructing them from given sides and angles tests precision.",
+    "learning_objectives": [
+     "Explain the main ideas in angles, triangles and their construction using correct subject vocabulary.",
+     "Apply angles, triangles and their construction to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on angles, triangles and their construction with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types of triangles",
+      "body": "Equilateral has equal sides/angles, isosceles two equal sides, scalene none equal; right-angled, acute and obtuse describe angles. Angles in any triangle sum to 180 degrees. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Construction methods",
+      "body": "Given three sides, draw base and intersect arcs of other sides. Given two sides and included angle, or two angles and side, use protractor and compasses carefully. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Special lines",
+      "body": "Medians join vertex to midpoint, altitudes are perpendicular heights, angle bisectors and perpendicular bisectors meet at centres used for circles. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Equilateral triangle",
+      "definition": "Triangle with all sides equal."
+     },
+     {
+      "term": "Median",
+      "definition": "Line from vertex to midpoint of opposite side."
+     },
+     {
+      "term": "Hypotenuse",
+      "definition": "Longest side of right-angled triangle."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Construct triangle sides 6, 8, 10 cm and identify type by angles.",
+      "steps": [
+       "Draw 10 cm base.",
+       "Arcs radius 6 and 8 from ends intersect.",
+       "6-8-10 satisfies Pythagoras, right-angled."
+      ],
+      "answer": "Right-angled triangle."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Angles in a triangle sum to",
+     "options": [
+      {
+       "id": "a",
+       "text": "360"
+      },
+      {
+       "id": "b",
+       "text": "90"
+      },
+      {
+       "id": "c",
+       "text": "180"
+      },
+      {
+       "id": "d",
+       "text": "270"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Interior angles sum to 180 degrees."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Equilateral triangle angles are each 60 degrees.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "180/3=60 degrees."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Triangle angles are 50 and 60 degrees. Third angle in degrees?",
+     "answer_key": {
+      "value": 70
+     },
+     "explanation": "180-50-60=70 degrees."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Quadrilaterals and regular polygons",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Squares, rectangles, parallelograms, rhombuses, trapeziums and regular polygons appear in plans, tiles and machine parts.",
+    "learning_objectives": [
+     "Explain the main ideas in quadrilaterals and regular polygons using correct subject vocabulary.",
+     "Apply quadrilaterals and regular polygons to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on quadrilaterals and regular polygons with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Quadrilaterals",
+      "body": "Square: equal sides, right angles. Rectangle: opposite sides equal, right angles. Parallelogram: opposite sides parallel. Rhombus: equal sides, opposite angles equal. Trapezium: one pair parallel sides. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Regular polygons",
+      "body": "Regular polygons have equal sides and angles. Construct hexagon with compass radius equal to side; pentagon and octagon use specific constructions or division of circle. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Applications",
+      "body": "Polygon construction helps design nuts, tiles, pavilions and patterns. Check diagonals and symmetry to verify accuracy. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Rhombus",
+      "definition": "Quadrilateral with equal sides and opposite angles equal."
+     },
+     {
+      "term": "Regular polygon",
+      "definition": "Polygon with equal sides and angles."
+     },
+     {
+      "term": "Diagonal",
+      "definition": "Line joining non-adjacent vertices."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Construct regular hexagon inside circle radius 4 cm.",
+      "steps": [
+       "Draw circle radius 4 cm.",
+       "Step radius around circumference six times.",
+       "Join points; side equals radius."
+      ],
+      "answer": "Hexagon side 4 cm."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Regular hexagon has how many sides?",
+     "options": [
+      {
+       "id": "a",
+       "text": "5"
+      },
+      {
+       "id": "b",
+       "text": "6"
+      },
+      {
+       "id": "c",
+       "text": "7"
+      },
+      {
+       "id": "d",
+       "text": "8"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Hexagon means six sides."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: A square is also a rectangle in properties.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "It has right angles and opposite sides equal."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Interior angle sum of pentagon in degrees?",
+     "answer_key": {
+      "value": 540
+     },
+     "explanation": "(5-2)x180=540 degrees."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Circles, tangents and arcs",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Circles define wheels, pipes and holes; tangents and arcs are essential in cams, roads and machine design.",
+    "learning_objectives": [
+     "Explain the main ideas in circles, tangents and arcs using correct subject vocabulary.",
+     "Apply circles, tangents and arcs to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on circles, tangents and arcs with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Parts of circle",
+      "body": "Centre, radius, diameter, circumference, chord, arc, sector and segment describe circles. Diameter is twice radius; circumference equals pi times diameter. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Tangents",
+      "body": "Tangent touches circle at one point and is perpendicular to radius there. Construct tangent from external point using semicircle method. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Arcs and sectors",
+      "body": "Arc length and sector area depend on angle at centre. Drawing arcs tangent to lines/circles creates smooth transitions in designs. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Tangent",
+      "definition": "Line touching circle at exactly one point."
+     },
+     {
+      "term": "Chord",
+      "definition": "Line joining two points on circle."
+     },
+     {
+      "term": "Sector",
+      "definition": "Region bounded by two radii and arc."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Draw tangent from point 10 cm from centre of circle radius 6 cm; find tangent length.",
+      "steps": [
+       "Bisect centre-to-point line and draw semicircle.",
+       "Intersection with circle gives touch point.",
+       "Pythagoras: sqrt(10^2-6^2)=8."
+      ],
+      "answer": "Tangent length 8 cm."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which line joins two points on a circle?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Chord"
+      },
+      {
+       "id": "b",
+       "text": "Tangent"
+      },
+      {
+       "id": "c",
+       "text": "Diameter only"
+      },
+      {
+       "id": "d",
+       "text": "Radius"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "A chord joins two circumference points."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tangent touches circle at two points.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Tangent touches at exactly one point."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Circumference of circle diameter 10 cm using pi=3.14, in cm?",
+     "answer_key": {
+      "value": 31.4
+     },
+     "explanation": "3.14x10=31.4 cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Scales and dimensioning",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Scale lets large buildings and small parts fit on paper while dimensions give true sizes for manufacture and construction.",
+    "learning_objectives": [
+     "Explain the main ideas in scales and dimensioning using correct subject vocabulary.",
+     "Apply scales and dimensioning to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on scales and dimensioning with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Types of scale",
+      "body": "Full size 1:1, reduction 1:50 for buildings, enlargement 2:1 for small parts. State scale in title block and draw scale bar where needed. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Dimensioning rules",
+      "body": "Dimension lines have arrowheads, extension lines leave small gap, figures sit above line and read from bottom/right. Dimension true size, not scaled measurement. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Chain and datum dimensioning",
+      "body": "Chain dimensions link features in series; datum dimensions measure from common origin, reducing error accumulation in manufacture. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Scale",
+      "definition": "Ratio of drawing size to actual size."
+     },
+     {
+      "term": "Dimension line",
+      "definition": "Line with arrows showing measured distance."
+     },
+     {
+      "term": "Datum",
+      "definition": "Reference origin for measurements."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "At scale 1:50, drawing length 4 cm represents actual length?",
+      "steps": [
+       "Multiply by 50.",
+       "4x50=200 cm.",
+       "Equals 2 m."
+      ],
+      "answer": "Actual length 2 m."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Scale 1:100 means 1 cm represents",
+     "options": [
+      {
+       "id": "a",
+       "text": "100 cm"
+      },
+      {
+       "id": "b",
+       "text": "1000 cm"
+      },
+      {
+       "id": "c",
+       "text": "1 cm"
+      },
+      {
+       "id": "d",
+       "text": "10 cm"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "1 cm on paper = 100 cm actual."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Dimensions should be scaled off drawing with ruler.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Use written dimension figures, true size."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "At 1:20, 5 cm drawing represents how many cm actual?",
+     "answer_key": {
+      "value": 100
+     },
+     "explanation": "5x20=100 cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Orthographic projection: first and third angle",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Orthographic views show an object from front, top and side so its true shape can be manufactured.",
+    "learning_objectives": [
+     "Explain the main ideas in orthographic projection: first and third angle using correct subject vocabulary.",
+     "Apply orthographic projection: first and third angle to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on orthographic projection: first and third angle with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Principles",
+      "body": "Projectors are parallel and perpendicular to picture plane. Front view shows height/width, top view (plan) width/depth, side view height/depth. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "First and third angle",
+      "body": "In first angle, top view is below front view; in third angle, top view is above. State projection symbol used to avoid manufacturing errors. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Drawing views",
+      "body": "Align views with projection lines, show hidden detail dashed, centre lines for holes, and choose front view showing most detail. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Plan",
+      "definition": "Top view of object."
+     },
+     {
+      "term": "Elevation",
+      "definition": "Front or side view."
+     },
+     {
+      "term": "Projector",
+      "definition": "Line transferring points between views."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "In first angle projection, where is plan placed relative to front view?",
+      "steps": [
+       "Recall first angle rule.",
+       "Plan is below front view.",
+       "Side view opposite side viewed."
+      ],
+      "answer": "Plan below front elevation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Top view is also called",
+     "options": [
+      {
+       "id": "a",
+       "text": "isometric"
+      },
+      {
+       "id": "b",
+       "text": "elevation"
+      },
+      {
+       "id": "c",
+       "text": "plan"
+      },
+      {
+       "id": "d",
+       "text": "section"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Plan is view from above."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Third angle plan is placed below front view.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Third angle plan is above front view."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Object 80 mm wide drawn full size; width in drawing mm?",
+     "answer_key": {
+      "value": 80
+     },
+     "explanation": "Full size 1:1 gives 80 mm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Isometric drawing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Isometric pictorial drawing shows three faces at once, helping clients visualise objects before manufacture.",
+    "learning_objectives": [
+     "Explain the main ideas in isometric drawing using correct subject vocabulary.",
+     "Apply isometric drawing to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on isometric drawing with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Isometric axes",
+      "body": "Three axes 120 degrees apart: vertical and two at 30 degrees to horizontal. Lengths along axes use isometric scale or true length for sketching. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Drawing blocks and cylinders",
+      "body": "Start with enclosing box, mark features on faces, add circles as ellipses on isometric planes using four-centre method. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Uses and limits",
+      "body": "Isometric views aid presentation and assembly instructions but distort angles and hide internal detail, so working drawings still need orthographic views. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Isometric",
+      "definition": "Pictorial projection with axes 120 degrees apart."
+     },
+     {
+      "term": "Ellipse",
+      "definition": "Oval representing circle in isometric view."
+     },
+     {
+      "term": "Pictorial drawing",
+      "definition": "Drawing showing object in 3D-like view."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Draw isometric block 60x40x30 mm starting method?",
+      "steps": [
+       "Draw isometric axes.",
+       "Mark length/width on 30-degree axes, height vertical.",
+       "Complete enclosing box then details."
+      ],
+      "answer": "Begin with axes and enclosing box."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Isometric axes are separated by",
+     "options": [
+      {
+       "id": "a",
+       "text": "90"
+      },
+      {
+       "id": "b",
+       "text": "120"
+      },
+      {
+       "id": "c",
+       "text": "180"
+      },
+      {
+       "id": "d",
+       "text": "45"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Three axes divide circle into 120 degrees."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Circles appear as ellipses in isometric view.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Tilted planes distort circles to ellipses."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Block volume 6x4x3 cm in cubic cm?",
+     "answer_key": {
+      "value": 72
+     },
+     "explanation": "6x4x3=72 cubic cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Oblique projection",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Oblique drawing keeps front face true shape with depth drawn at an angle, useful for objects with circular front faces.",
+    "learning_objectives": [
+     "Explain the main ideas in oblique projection using correct subject vocabulary.",
+     "Apply oblique projection to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on oblique projection with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Principles",
+      "body": "Front face drawn true shape/size; receding axis usually 45 degrees, depth often half scale in cabinet projection to reduce distortion. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Drawing method",
+      "body": "Draw front view, project depth lines at chosen angle, join ends, remove hidden lines. Circles on front face remain circles. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Comparison",
+      "body": "Oblique is quick and clear for brackets and cabinets, but depth distortion makes it unsuitable as sole manufacturing drawing. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Oblique projection",
+      "definition": "Pictorial method with front face true shape."
+     },
+     {
+      "term": "Cabinet projection",
+      "definition": "Oblique with depth at half scale."
+     },
+     {
+      "term": "Receding axis",
+      "definition": "Axis showing depth at an angle."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cabinet projection depth scale is usually?",
+      "steps": [
+       "Full",
+       "Half",
+       "Double",
+       "Zero"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Front face in oblique projection shows",
+     "options": [
+      {
+       "id": "a",
+       "text": "ellipse only"
+      },
+      {
+       "id": "b",
+       "text": "plan"
+      },
+      {
+       "id": "c",
+       "text": "section"
+      },
+      {
+       "id": "d",
+       "text": "true shape"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Front face is undistorted."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Oblique receding lines are usually at 45 degrees.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Common angle is 45 degrees."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Depth 80 mm in cabinet projection drawn as how many mm?",
+     "answer_key": {
+      "value": 40
+     },
+     "explanation": "Half of 80 is 40 mm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Sectional views",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Sections imagine cutting an object to reveal internal features such as holes, ribs and hollow parts.",
+    "learning_objectives": [
+     "Explain the main ideas in sectional views using correct subject vocabulary.",
+     "Apply sectional views to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on sectional views with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Cutting plane",
+      "body": "Cutting plane line with arrows shows where cut is made and viewing direction. Material cut is hatched at 45 degrees with thin lines. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Full and half sections",
+      "body": "Full section cuts through whole object; half section shows quarter removed, combining external and internal views in symmetrical parts. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Section conventions",
+      "body": "Ribs, webs, shafts, bolts and nuts are not hatched when cut lengthwise. Adjacent parts hatch in different directions/spacing. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Section",
+      "definition": "View after imaginary cutting of object."
+     },
+     {
+      "term": "Hatching",
+      "definition": "Diagonal lines indicating cut material."
+     },
+     {
+      "term": "Cutting plane",
+      "definition": "Plane along which object is cut."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why is a shaft not hatched in longitudinal section?",
+      "steps": [
+       "Convention avoids suggesting solid flat part.",
+       "Shafts/ribs/bolts not sectioned lengthwise.",
+       "Outline still shows shape."
+      ],
+      "answer": "Standard convention: shafts not hatched lengthwise."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Cut material is shown by",
+     "options": [
+      {
+       "id": "a",
+       "text": "dots only"
+      },
+      {
+       "id": "b",
+       "text": "thick outline only"
+      },
+      {
+       "id": "c",
+       "text": "hatching"
+      },
+      {
+       "id": "d",
+       "text": "colour only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Hatching marks cut material."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Half section suits symmetrical objects.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "One quarter removed shows inside and outside."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Hatching lines are commonly at how many degrees?",
+     "answer_key": {
+      "value": 45
+     },
+     "explanation": "Standard hatch angle is 45 degrees."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Auxiliary views",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Auxiliary views show true shape of inclined surfaces that appear foreshortened in normal views.",
+    "learning_objectives": [
+     "Explain the main ideas in auxiliary views using correct subject vocabulary.",
+     "Apply auxiliary views to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on auxiliary views with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Need for auxiliary view",
+      "body": "Sloping faces on wedges and brackets appear shortened in front/top views. Projecting perpendicular to inclined surface gives true shape/size. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Construction",
+      "body": "Draw reference line parallel to inclined edge, project points perpendicularly, transfer depths from adjacent view, join points. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Applications",
+      "body": "Auxiliary views help manufacture inclined plates, holes on sloping faces and true lengths of lines. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Auxiliary view",
+      "definition": "View projected perpendicular to inclined surface."
+     },
+     {
+      "term": "Foreshortening",
+      "definition": "Apparent shortening of inclined surface."
+     },
+     {
+      "term": "True shape",
+      "definition": "Actual shape/size of surface."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Inclined face appears shortened in front view. How get true shape?",
+      "steps": [
+       "Project auxiliary view perpendicular to face.",
+       "Transfer depths from plan.",
+       "Join projected points."
+      ],
+      "answer": "Auxiliary projection gives true shape."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Auxiliary view is projected",
+     "options": [
+      {
+       "id": "a",
+       "text": "vertically only"
+      },
+      {
+       "id": "b",
+       "text": "parallel to surface"
+      },
+      {
+       "id": "c",
+       "text": "perpendicular to inclined surface"
+      },
+      {
+       "id": "d",
+       "text": "randomly"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Line of sight perpendicular to surface."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: True length of inclined line appears in normal views always.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It may be foreshortened unless parallel to plane."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Line 50 mm inclined; true length found 50 mm. Difference mm?",
+     "answer_key": {
+      "value": 0
+     },
+     "explanation": "True length equals actual 50 mm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Intersections and developments",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Developments unfold surfaces of prisms, cylinders and cones into flat patterns for sheet-metal work.",
+    "learning_objectives": [
+     "Explain the main ideas in intersections and developments using correct subject vocabulary.",
+     "Apply intersections and developments to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on intersections and developments with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Surface development",
+      "body": "Parallel-line development suits prisms/cylinders; radial-line suits cones/pyramids; triangulation suits irregular shapes. Add seam allowances for joining. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Intersections",
+      "body": "Where cylinders/pipes meet, intersection curves are found by projecting points from views. Accurate curves ensure tight joints in ducting. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Sheet metal applications",
+      "body": "Buckets, funnels, ducts and tanks are cut from flat sheet using developments, then folded/welded. Mark bend lines clearly. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Development",
+      "definition": "Flat pattern of a solid surface."
+     },
+     {
+      "term": "Intersection curve",
+      "definition": "Curve where two surfaces meet."
+     },
+     {
+      "term": "Seam allowance",
+      "definition": "Extra material for joining."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Development of a cone uses which method?",
+      "steps": [
+       "Parallel line",
+       "Radial line",
+       "Triangulation only",
+       "Oblique"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Cylinder development is a",
+     "options": [
+      {
+       "id": "a",
+       "text": "circle"
+      },
+      {
+       "id": "b",
+       "text": "rectangle"
+      },
+      {
+       "id": "c",
+       "text": "triangle"
+      },
+      {
+       "id": "d",
+       "text": "ellipse"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Unrolled cylinder side is rectangle."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Seam allowance is added for joining edges.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Extra material allows overlap/welding."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Cylinder circumference diameter 10 cm, pi 3.14, development width cm?",
+     "answer_key": {
+      "value": 31.4
+     },
+     "explanation": "Width equals circumference 31.4 cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Conic sections: ellipse, parabola, hyperbola",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Cutting a cone at different angles produces ellipse, parabola and hyperbola, used in arches, reflectors and orbits.",
+    "learning_objectives": [
+     "Explain the main ideas in conic sections: ellipse, parabola, hyperbola using correct subject vocabulary.",
+     "Apply conic sections: ellipse, parabola, hyperbola to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on conic sections: ellipse, parabola, hyperbola with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Ellipse",
+      "body": "Plane cuts cone obliquely through all generators. Ellipse has major/minor axes and two foci; draw by concentric circles or trammel method. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Parabola",
+      "body": "Plane parallel to cone generator gives parabola, used in satellite dishes and headlamp reflectors to focus parallel rays. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Hyperbola",
+      "body": "Plane steeper than generator, cutting both nappes, gives hyperbola with asymptotes. Cooling towers use hyperbolic shape for strength. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ellipse",
+      "definition": "Closed conic with major and minor axes."
+     },
+     {
+      "term": "Parabola",
+      "definition": "Conic from plane parallel to generator."
+     },
+     {
+      "term": "Focus",
+      "definition": "Point defining conic properties."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Satellite dish shape is based on which conic?",
+      "steps": [
+       "Ellipse",
+       "Parabola",
+       "Hyperbola",
+       "Circle"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ellipse has how many foci?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Two"
+      },
+      {
+       "id": "b",
+       "text": "Three"
+      },
+      {
+       "id": "c",
+       "text": "None"
+      },
+      {
+       "id": "d",
+       "text": "One"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Ellipse defined by two foci."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Parabola plane is parallel to cone generator.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "That cutting condition defines parabola."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Ellipse major axis 20 cm, semi-major axis cm?",
+     "answer_key": {
+      "value": 10
+     },
+     "explanation": "20/2=10 cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Loci: mechanisms and moving points",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A locus is path traced by a moving point under given conditions, used in cams, linkages and crank mechanisms.",
+    "learning_objectives": [
+     "Explain the main ideas in loci: mechanisms and moving points using correct subject vocabulary.",
+     "Apply loci: mechanisms and moving points to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on loci: mechanisms and moving points with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Simple loci",
+      "body": "Point at fixed distance from centre traces circle; equidistant from two points traces perpendicular bisector; equidistant from line traces parallel line. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Mechanism loci",
+      "body": "Crank pin traces circle, connecting rod points trace complex curves. Plot positions at equal angle intervals and join smoothly. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Cam profiles",
+      "body": "Cam shape controls follower motion: rise, dwell and fall. Plot displacement diagram then transfer to cam blank. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Locus",
+      "definition": "Path of point moving under conditions."
+     },
+     {
+      "term": "Cam",
+      "definition": "Rotating part imparting motion to follower."
+     },
+     {
+      "term": "Dwell",
+      "definition": "Period follower remains stationary."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Point moves keeping 5 cm from fixed centre. Locus?",
+      "steps": [
+       "Straight line",
+       "Circle radius 5 cm",
+       "Ellipse",
+       "Parabola"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Crank pin locus is a",
+     "options": [
+      {
+       "id": "a",
+       "text": "hyperbola"
+      },
+      {
+       "id": "b",
+       "text": "spiral"
+      },
+      {
+       "id": "c",
+       "text": "circle"
+      },
+      {
+       "id": "d",
+       "text": "square"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Crank rotates about fixed centre."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Cam dwell means follower moves rapidly.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Dwell is stationary period."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Crank radius 30 mm; stroke length mm?",
+     "answer_key": {
+      "value": 60
+     },
+     "explanation": "Stroke = 2 x radius = 60 mm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Building drawing: plans, symbols and elevations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Building drawings show floor plans, elevations, sections and details so builders can construct houses accurately and safely.",
+    "learning_objectives": [
+     "Explain the main ideas in building drawing: plans, symbols and elevations using correct subject vocabulary.",
+     "Apply building drawing: plans, symbols and elevations to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on building drawing: plans, symbols and elevations with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Floor plan",
+      "body": "Plan is horizontal section through building showing walls, doors, windows, rooms and dimensions at scale such as 1:100. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Symbols",
+      "body": "Standard symbols represent doors, windows, WC, bath, sink, electrical points and materials in section. A key/legend explains symbols used. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Elevations and sections",
+      "body": "Elevations show external appearance and heights; sections reveal foundations, floor levels, roof construction and stairs. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Floor plan",
+      "definition": "Horizontal section view of building."
+     },
+     {
+      "term": "Elevation",
+      "definition": "External view of building face."
+     },
+     {
+      "term": "Legend",
+      "definition": "Key explaining symbols."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "At 1:100, room width drawn 4 cm represents?",
+      "steps": [
+       "4x100=400 cm.",
+       "Equals 4 m.",
+       "State true dimension on plan."
+      ],
+      "answer": "Room width 4 m."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Floor plan is a",
+     "options": [
+      {
+       "id": "a",
+       "text": "map"
+      },
+      {
+       "id": "b",
+       "text": "vertical section"
+      },
+      {
+       "id": "c",
+       "text": "horizontal section"
+      },
+      {
+       "id": "d",
+       "text": "pictorial"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Plan cuts horizontally through building."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Door swing is shown on floor plans.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Arc shows door opening direction."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Wall length 9 m at 1:100 drawn how many cm?",
+     "answer_key": {
+      "value": 9
+     },
+     "explanation": "900 cm/100=9 cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Perspective drawing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Perspective shows objects as eye sees them, with vanishing points, for architectural presentation.",
+    "learning_objectives": [
+     "Explain the main ideas in perspective drawing using correct subject vocabulary.",
+     "Apply perspective drawing to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on perspective drawing with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "One-point perspective",
+      "body": "Lines parallel to viewing direction converge to one vanishing point on horizon; front face remains true shape. Suits interiors and road views. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Two-point perspective",
+      "body": "Two vanishing points for two sets of horizontal lines; verticals remain vertical. Common for building exteriors viewed from corner. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Elements",
+      "body": "Horizon line at eye level, picture plane, station point and vanishing points control perspective. Higher horizon shows more top surfaces. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Vanishing point",
+      "definition": "Point where parallel lines appear to meet."
+     },
+     {
+      "term": "Horizon line",
+      "definition": "Line at observer eye level."
+     },
+     {
+      "term": "Station point",
+      "definition": "Position of observer eye."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Building viewed from corner uses how many vanishing points mainly?",
+      "steps": [
+       "One",
+       "Two",
+       "Three always",
+       "None"
+      ],
+      "answer": 1
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Parallel lines in perspective appear to",
+     "options": [
+      {
+       "id": "a",
+       "text": "stay parallel always"
+      },
+      {
+       "id": "b",
+       "text": "converge to vanishing point"
+      },
+      {
+       "id": "c",
+       "text": "curve"
+      },
+      {
+       "id": "d",
+       "text": "vanish instantly"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They converge visually."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Horizon line is at eye level.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Horizon corresponds to observer height."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Drawing height 20 cm, horizon at half height: horizon from base cm?",
+     "answer_key": {
+      "value": 10
+     },
+     "explanation": "20/2=10 cm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Assembly and detail drawings",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Detail drawings show single parts fully dimensioned; assembly drawings show how parts fit together with part numbers.",
+    "learning_objectives": [
+     "Explain the main ideas in assembly and detail drawings using correct subject vocabulary.",
+     "Apply assembly and detail drawings to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on assembly and detail drawings with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Detail drawing",
+      "body": "Each component drawn with views, dimensions, material, finish and tolerances needed for manufacture. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Assembly drawing",
+      "body": "Shows assembled product, sectioned where needed, with balloons numbering parts and parts list giving quantity/material. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Tolerances and fits",
+      "body": "Tolerance is permitted variation in size; clearance fit allows movement, interference fit grips. Specify limits for mating parts. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Assembly drawing",
+      "definition": "Drawing showing parts fitted together."
+     },
+     {
+      "term": "Tolerance",
+      "definition": "Permitted variation in dimension."
+     },
+     {
+      "term": "Parts list",
+      "definition": "Table of components, quantity and material."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Shaft 20.00 mm, hole 20.05 mm: fit type?",
+      "steps": [
+       "Hole larger than shaft.",
+       "Clearance exists.",
+       "Shaft can rotate/slide."
+      ],
+      "answer": "Clearance fit."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Parts list gives",
+     "options": [
+      {
+       "id": "a",
+       "text": "weather"
+      },
+      {
+       "id": "b",
+       "text": "price of land"
+      },
+      {
+       "id": "c",
+       "text": "colours only"
+      },
+      {
+       "id": "d",
+       "text": "quantity and material"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It identifies components for manufacture."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tolerance allows variation in size.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "No manufacture is perfectly exact."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Dimension 50 plus/minus 0.1 mm; maximum size mm?",
+     "answer_key": {
+      "value": 50.1
+     },
+     "explanation": "50+0.1=50.1 mm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Screw threads, bolts and nuts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Threaded fasteners join parts detachably; drawing conventions represent threads symbolically rather than drawing every ridge.",
+    "learning_objectives": [
+     "Explain the main ideas in screw threads, bolts and nuts using correct subject vocabulary.",
+     "Apply screw threads, bolts and nuts to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on screw threads, bolts and nuts with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Thread terms",
+      "body": "Major/minor diameter, pitch, crest, root, external thread on bolt, internal thread in nut. Metric thread M10 x 1.5 means 10 mm diameter, 1.5 mm pitch. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Drawing representation",
+      "body": "Thick lines show major diameter, thin lines minor diameter, chamfer circles in end view. Section hatching stops at thread boundary conventions. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Bolts, nuts and washers",
+      "body": "Hexagonal bolt heads/nuts drawn across flats; washers spread load and protect surfaces. Lock nuts/spring washers resist loosening by vibration. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pitch",
+      "definition": "Distance between adjacent thread crests."
+     },
+     {
+      "term": "Major diameter",
+      "definition": "Largest diameter of thread."
+     },
+     {
+      "term": "Washer",
+      "definition": "Disc spreading load under nut/bolt."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "M12 x 1.75 thread: diameter and pitch?",
+      "steps": [
+       "M denotes metric.",
+       "Diameter 12 mm.",
+       "Pitch 1.75 mm."
+      ],
+      "answer": "12 mm diameter, 1.75 mm pitch."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Pitch is distance between",
+     "options": [
+      {
+       "id": "a",
+       "text": "washers"
+      },
+      {
+       "id": "b",
+       "text": "nuts"
+      },
+      {
+       "id": "c",
+       "text": "bolt heads"
+      },
+      {
+       "id": "d",
+       "text": "adjacent thread crests"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Pitch measures thread spacing."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Washers spread load under nuts.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "They distribute pressure."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Thread pitch 2 mm, 10 turns advance how many mm?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "10x2=20 mm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Gears, cams and linkages in drawing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Machine elements transmit motion and power; drawings show gear teeth symbolically and linkage positions accurately.",
+    "learning_objectives": [
+     "Explain the main ideas in gears, cams and linkages in drawing using correct subject vocabulary.",
+     "Apply gears, cams and linkages in drawing to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on gears, cams and linkages in drawing with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Gears",
+      "body": "Spur gears transmit between parallel shafts; bevel gears between intersecting shafts; worm gear gives large reduction. Module, pitch circle and teeth number define size. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Cams and followers",
+      "body": "Cam profile determines follower lift, dwell and fall. Knife-edge, roller and flat followers suit different speeds/loads. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Linkages",
+      "body": "Four-bar linkage converts rotary to oscillating motion; slider-crank converts rotary to reciprocating. Plot positions to check travel and clearance. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Module",
+      "definition": "Gear tooth size measure: pitch diameter/teeth."
+     },
+     {
+      "term": "Pitch circle",
+      "definition": "Imaginary circle where gears mesh."
+     },
+     {
+      "term": "Linkage",
+      "definition": "Connected bars transmitting motion."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Gear teeth 40, module 2: pitch diameter?",
+      "steps": [
+       "Pitch diameter = module x teeth.",
+       "2x40=80 mm.",
+       "State module and teeth on drawing."
+      ],
+      "answer": "80 mm pitch diameter."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Spur gears connect",
+     "options": [
+      {
+       "id": "a",
+       "text": "belts"
+      },
+      {
+       "id": "b",
+       "text": "parallel shafts"
+      },
+      {
+       "id": "c",
+       "text": "intersecting only"
+      },
+      {
+       "id": "d",
+       "text": "no shafts"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Spur gears mesh on parallel shafts."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Worm gear gives large speed reduction.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Worm drives wheel slowly with high ratio."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Driver 20 teeth, driven 60 teeth: speed ratio reduction factor?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "60/20=3, driven slower by factor 3."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Electrical and electronic symbols and circuit diagrams",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Standard symbols allow electricians and technicians to wire buildings and circuits safely from diagrams.",
+    "learning_objectives": [
+     "Explain the main ideas in electrical and electronic symbols and circuit diagrams using correct subject vocabulary.",
+     "Apply electrical and electronic symbols and circuit diagrams to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on electrical and electronic symbols and circuit diagrams with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Wiring symbols",
+      "body": "Switch, socket outlet, lamp, ceiling fan, distribution board and earth symbols appear on building electrical plans with circuit routes. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Circuit diagrams",
+      "body": "Battery, resistor, capacitor, diode, transistor, fuse and ammeter/voltmeter symbols show connections. Series/parallel arrangement affects current and voltage. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Safety",
+      "body": "Isolate supply before work, use correct fuse rating, earth metal cases, and never overload sockets. Diagrams must match installed wiring. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Fuse",
+      "definition": "Protective device melting under excess current."
+     },
+     {
+      "term": "Earth",
+      "definition": "Safety connection to ground."
+     },
+     {
+      "term": "Circuit diagram",
+      "definition": "Symbolic drawing of electrical connections."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Fuse repeatedly blows in a circuit. Likely causes?",
+      "steps": [
+       "Overload or short circuit.",
+       "Check appliances and wiring.",
+       "Never fit larger fuse blindly."
+      ],
+      "answer": "Overload/short; investigate, do not uprate blindly."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Fuse protects against",
+     "options": [
+      {
+       "id": "a",
+       "text": "excess current"
+      },
+      {
+       "id": "b",
+       "text": "low voltage"
+      },
+      {
+       "id": "c",
+       "text": "darkness"
+      },
+      {
+       "id": "d",
+       "text": "noise"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Fuse melts when current too high."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Earthing metal cases improves safety.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Fault current flows safely to earth."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Three 60 W lamps total power in watts?",
+     "answer_key": {
+      "value": 180
+     },
+     "explanation": "3x60=180 W."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Roof, foundation and structural details",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Structural details show how loads travel from roof through walls to foundations and ground safely.",
+    "learning_objectives": [
+     "Explain the main ideas in roof, foundation and structural details using correct subject vocabulary.",
+     "Apply roof, foundation and structural details to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on roof, foundation and structural details with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Foundations",
+      "body": "Strip foundations under walls, pad foundations under columns, raft for weak soils. Depth depends on soil bearing capacity and water table. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Roof construction",
+      "body": "Pitched roofs use rafters, purlins, wall plates and covering sheets/tiles; flat roofs need waterproofing and drainage falls. Eaves protect walls from rain. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Stairs and lintels",
+      "body": "Stairs need consistent riser/going and headroom; lintels span door/window openings carrying wall load above. Reinforced concrete details show bar positions. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Foundation",
+      "definition": "Structure transferring building load to ground."
+     },
+     {
+      "term": "Rafter",
+      "definition": "Sloping roof timber supporting covering."
+     },
+     {
+      "term": "Lintel",
+      "definition": "Beam over opening carrying load above."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Weak swampy soil for small building: suitable foundation?",
+      "steps": [
+       "Assess bearing capacity.",
+       "Raft spreads load over wide area.",
+       "Engineer design required."
+      ],
+      "answer": "Raft foundation, professionally designed."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Lintel is placed",
+     "options": [
+      {
+       "id": "a",
+       "text": "over door/window opening"
+      },
+      {
+       "id": "b",
+       "text": "on roof ridge"
+      },
+      {
+       "id": "c",
+       "text": "in drain"
+      },
+      {
+       "id": "d",
+       "text": "below floor"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Lintel spans openings."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Eaves protect walls from rain.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Overhang throws water clear."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Stair riser 175 mm, 16 risers: total rise mm?",
+     "answer_key": {
+      "value": 2800
+     },
+     "explanation": "175x16=2,800 mm."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Blueprint reading, estimating and setting out",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Reading working drawings and estimating quantities prevents waste and disputes on building and engineering projects.",
+    "learning_objectives": [
+     "Explain the main ideas in blueprint reading, estimating and setting out using correct subject vocabulary.",
+     "Apply blueprint reading, estimating and setting out to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on blueprint reading, estimating and setting out with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Reading drawings",
+      "body": "Check title block, scale, revisions, notes, symbols, dimensions and cross-references between plan, elevation, section and details before work. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Estimating quantities",
+      "body": "Measure lengths, areas and volumes from dimensions: concrete volume, blockwork area, paint area, roofing sheets. Add waste allowance. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Setting out",
+      "body": "Transfer building lines to ground with pegs, profiles, tape, square and level; check diagonals equal for rectangular layout. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Estimate",
+      "definition": "Calculated approximate quantity/cost."
+     },
+     {
+      "term": "Setting out",
+      "definition": "Marking building position/lines on ground."
+     },
+     {
+      "term": "Waste allowance",
+      "definition": "Extra material allowed for cutting/loss."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Rectangular foundation diagonals unequal during setting out. Meaning?",
+      "steps": [
+       "Corners not square.",
+       "Adjust pegs until diagonals equal.",
+       "Recheck side lengths."
+      ],
+      "answer": "Layout is out of square; adjust."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Equal diagonals indicate rectangle is",
+     "options": [
+      {
+       "id": "a",
+       "text": "sloping"
+      },
+      {
+       "id": "b",
+       "text": "finished"
+      },
+      {
+       "id": "c",
+       "text": "square-cornered"
+      },
+      {
+       "id": "d",
+       "text": "circular"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Equal diagonals confirm right angles."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Estimates should include waste allowance.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Cutting and breakage occur."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Concrete slab 5 m x 4 m x 0.15 m volume in cubic metres?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "5x4x0.15=3 cubic metres."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Design project: brief, sketches and presentation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A design project moves from brief through research, sketches, working drawings, model/prototype and evaluation.",
+    "learning_objectives": [
+     "Explain the main ideas in design project: brief, sketches and presentation using correct subject vocabulary.",
+     "Apply design project: brief, sketches and presentation to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on design project: brief, sketches and presentation with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Design brief and research",
+      "body": "Define user, function, size, materials, cost and safety constraints. Research existing solutions and sketch several ideas before selecting best. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Development and working drawings",
+      "body": "Refine chosen idea with orthographic views, dimensions, sections, pictorial view and materials list. Build model/prototype to test fit and function. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Presentation and evaluation",
+      "body": "Present neatly with title, scale and annotations; evaluate against brief, user feedback, cost and sustainability, suggesting improvements. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Brief",
+      "definition": "Statement of design requirements."
+     },
+     {
+      "term": "Prototype",
+      "definition": "First model to test design."
+     },
+     {
+      "term": "Specification",
+      "definition": "Detailed requirements product must meet."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Prototype stool wobbles. Evaluation action?",
+      "steps": [
+       "Identify cause: uneven legs/joints.",
+       "Modify design/dimensions.",
+       "Retest against brief."
+      ],
+      "answer": "Diagnose, redesign and retest."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Design brief defines",
+     "options": [
+      {
+       "id": "a",
+       "text": "exam date"
+      },
+      {
+       "id": "b",
+       "text": "requirements and constraints"
+      },
+      {
+       "id": "c",
+       "text": "final price only"
+      },
+      {
+       "id": "d",
+       "text": "colours only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Brief states what design must achieve."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Prototypes help test designs before production.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "They reveal faults early."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Project budget 20,000 naira, materials 14,500. Balance in naira?",
+     "answer_key": {
+      "value": 5500
+     },
+     "explanation": "20,000-14,500=5,500 naira."
+    }
+   ]
+  }
+ ]
+}

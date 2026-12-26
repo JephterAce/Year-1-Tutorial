@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Geography",
+  "subject_slug": "geography",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Meaning and branches of geography",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Geography explains where things are, why they are there and how people and environments affect each other, from Lagos flooding to Sahel farming.",
+        "learning_objectives": [
+          "Explain what geography studies.",
+          "Describe branches of geography.",
+          "Apply ideas from meaning and branches of geography to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "What geography studies",
+            "body": "Geography studies earth surface, places, environments and human activities in spatial terms. It asks where settlements, farms, industries and hazards occur and why patterns differ. A geographer investigating flooding in Lokoja examines rainfall, river level, relief, drainage, settlement location and government planning together, not one cause alone."
+          },
+          {
+            "heading": "Branches of geography",
+            "body": "Physical geography studies landforms, climate, rivers, soils and ecosystems. Human geography studies population, settlements, agriculture, industry, transport and politics. Regional geography integrates features of an area, while practical geography uses maps, statistics, fieldwork and GIS. Branches overlap because human decisions alter rivers, forests and climate."
+          },
+          {
+            "heading": "Importance to Nigeria",
+            "body": "Geography helps plan cities, locate schools and hospitals, manage floods and desertification, choose farm crops and routes, and understand neighbours. Students gain map skills, data interpretation and environmental responsibility. Careers include planning, surveying, meteorology, environmental management, teaching, tourism and geographic information systems."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Geography",
+            "definition": "Study of places, environments and spatial patterns."
+          },
+          {
+            "term": "Physical geography",
+            "definition": "Study of natural features and processes."
+          },
+          {
+            "term": "Human geography",
+            "definition": "Study of people, settlements and activities."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A study maps flood risk using rainfall, relief and settlement data. Which branches combine?",
+            "steps": [
+              "Natural processes studied",
+              "Human settlement studied",
+              "Name combination"
+            ],
+            "answer": "Physical and human geography together."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which belongs to physical geography?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Trade"
+            },
+            {
+              "id": "b",
+              "text": "Climate"
+            },
+            {
+              "id": "c",
+              "text": "Population migration"
+            },
+            {
+              "id": "d",
+              "text": "Industry location"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Climate is physical."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: GIS is used in practical geography.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Geographic information systems map data."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A class maps 4 physical and 5 human features. How many features in total?",
+          "answer_key": {
+            "value": 9
+          },
+          "explanation": "4 + 5 = 9 features."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Earth: shape, rotation, revolution and seasons",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Earth rotates daily and revolves yearly around the sun, producing day and night, time differences and seasons that affect Nigerian farming.",
+        "learning_objectives": [
+          "Explain shape and evidence.",
+          "Describe rotation and time.",
+          "Apply ideas from earth: shape, rotation, revolution and seasons to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Shape and evidence",
+            "body": "Earth is an oblate spheroid, slightly flattened at poles and bulging at equator. Evidence includes ships disappearing hull first, curved horizon, lunar eclipse shadow, circumnavigation and satellite images. Latitude measures distance north or south of equator; longitude measures east or west of Greenwich meridian, helping locate places precisely."
+          },
+          {
+            "heading": "Rotation and time",
+            "body": "Earth rotates west to east once in about twenty-four hours, causing day and night and apparent movement of sun. Places east experience sunrise earlier. Nigeria uses West Africa Time, one hour ahead of Greenwich. Rotation also deflects winds and ocean currents through Coriolis effect, influencing weather patterns."
+          },
+          {
+            "heading": "Revolution and seasons",
+            "body": "Earth revolves around sun in about 365 and a quarter days, with axis tilted. Tilt causes seasons, stronger in temperate regions. Nigeria near equator experiences wet and dry seasons mainly from movement of Inter-Tropical Convergence Zone, rather than four temperate seasons. Leap years correct calendar drift."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Rotation",
+            "definition": "Earth spinning on its axis."
+          },
+          {
+            "term": "Revolution",
+            "definition": "Earth orbiting the sun."
+          },
+          {
+            "term": "Latitude",
+            "definition": "Angular distance north or south of equator."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Lagos sunrise occurs before Accra sunrise. Why?",
+            "steps": [
+              "Earth rotates eastward",
+              "Lagos is east of Accra",
+              "Explain"
+            ],
+            "answer": "Eastern places meet sunrise earlier due to rotation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Earth rotation causes",
+          "options": [
+            {
+              "id": "a",
+              "text": "day and night"
+            },
+            {
+              "id": "b",
+              "text": "seasons only"
+            },
+            {
+              "id": "c",
+              "text": "leap years"
+            },
+            {
+              "id": "d",
+              "text": "tides only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Day and night."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nigeria is one hour ahead of Greenwich time.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "West Africa Time is UTC+1."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Earth rotates once in 24 hours. How many rotations occur in 7 days?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "One per day gives 7."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Maps: scale, direction, grid references and symbols",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Maps are scaled representations of places; reading scale, direction, grid references and symbols turns paper into useful geographic information.",
+        "learning_objectives": [
+          "Explain scale and distance.",
+          "Describe direction and bearing.",
+          "Apply ideas from maps: scale, direction, grid references and symbols to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Scale and distance",
+            "body": "Map scale shows ratio between map distance and ground distance. A scale of 1:50000 means one centimetre represents 50000 centimetres, or 500 metres. Large-scale maps show small areas in detail; small-scale maps show large areas with less detail. Students must measure carefully and convert units before calculating real distance."
+          },
+          {
+            "heading": "Direction and bearing",
+            "body": "Cardinal points are north, east, south and west, with intercardinal north-east, south-east, south-west and north-west. Bearing is angle measured clockwise from north, from 0 to 360 degrees. Giving direction from school to market requires reference point. Compass and GPS help, but magnetic north differs slightly from true north."
+          },
+          {
+            "heading": "Grid references and symbols",
+            "body": "Grid references locate places using eastings then northings: along corridor, then up stairs. Four-figure references identify squares; six-figure references pinpoint within squares. Conventional symbols represent roads, rivers, schools, relief and vegetation, explained in key or legend. Title, scale, north arrow and source make maps trustworthy."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Scale",
+            "definition": "Ratio of map distance to ground distance."
+          },
+          {
+            "term": "Bearing",
+            "definition": "Angle clockwise from north."
+          },
+          {
+            "term": "Grid reference",
+            "definition": "Coordinates locating place on map."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "On 1:50000 map, distance is 4 centimetres. What is ground distance?",
+            "steps": [
+              "1 cm represents 500 m",
+              "Multiply 4 by 500",
+              "State distance"
+            ],
+            "answer": "2000 metres, or 2 kilometres."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Bearing is measured clockwise from",
+          "options": [
+            {
+              "id": "a",
+              "text": "east"
+            },
+            {
+              "id": "b",
+              "text": "south"
+            },
+            {
+              "id": "c",
+              "text": "west"
+            },
+            {
+              "id": "d",
+              "text": "north"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "From north."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Six-figure grid reference is more precise than four-figure.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It locates within square."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Map distance 3 cm at 1 cm to 2 km represents how many kilometres?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "3 x 2 = 6 km."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Relief and landforms",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Relief describes height and shape of land, from Niger Delta plains to Jos Plateau, shaping drainage, farming, settlement and transport.",
+        "learning_objectives": [
+          "Explain meaning and measurement.",
+          "Describe major landforms.",
+          "Apply ideas from relief and landforms to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and measurement",
+            "body": "Relief is variation in land height and slope. Contour lines join places of equal height; close contours show steep slope, wide spacing gentle slope. Spot heights, trigonometrical stations and shading also show relief. Cross-sections drawn from contours reveal valleys, ridges, plateaus and escarpments for interpretation questions."
+          },
+          {
+            "heading": "Major landforms",
+            "body": "Mountains are high rugged land, hills lower, plateaus elevated flat areas, plains low flat land and valleys depressions often with rivers. Nigeria includes Jos Plateau, Adamawa highlands, Niger-Benue trough and coastal plains. Landforms result from folding, faulting, volcanic activity, erosion and deposition over long periods."
+          },
+          {
+            "heading": "Effects on human activities",
+            "body": "Steep relief hinders roads and mechanised farming but may attract tourism, minerals and cooler climate, as on Jos Plateau. Flat fertile plains support farming and cities but flood easily in delta. Relief influences rainfall through orographic uplift, river speed, hydroelectric potential and settlement defence historically."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Relief",
+            "definition": "Height and shape of land surface."
+          },
+          {
+            "term": "Contour line",
+            "definition": "Line joining places of equal height."
+          },
+          {
+            "term": "Plateau",
+            "definition": "Elevated flat-topped land."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Contours are very close together on a slope. What does this show?",
+            "steps": [
+              "Height changes rapidly",
+              "Slope is steep",
+              "State meaning"
+            ],
+            "answer": "Steep slope."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jos is an example of a",
+          "options": [
+            {
+              "id": "a",
+              "text": "plain"
+            },
+            {
+              "id": "b",
+              "text": "valley"
+            },
+            {
+              "id": "c",
+              "text": "plateau"
+            },
+            {
+              "id": "d",
+              "text": "delta"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Jos Plateau."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Close contours indicate steep slope.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Height changes over short distance."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Contour interval is 20 metres. Crossing 5 intervals rises how many metres?",
+          "answer_key": {
+            "value": 100
+          },
+          "explanation": "5 x 20 = 100 metres."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Weather and climate: elements and instruments",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Weather changes daily while climate describes long-term patterns; measuring temperature, rainfall, wind and pressure helps farmers, pilots and planners.",
+        "learning_objectives": [
+          "Explain weather versus climate.",
+          "Describe elements and instruments.",
+          "Apply ideas from weather and climate: elements and instruments to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Weather versus climate",
+            "body": "Weather is atmospheric condition over short period, such as rainy afternoon in Ibadan. Climate is average pattern over many years, such as wet and dry seasons in Nigeria. Confusing one hot day with climate change is error; climate conclusions require long records and comparison across stations."
+          },
+          {
+            "heading": "Elements and instruments",
+            "body": "Temperature is measured by thermometer, rainfall by rain gauge, wind direction by wind vane, wind speed by anemometer, pressure by barometer and humidity by hygrometer. Stevenson screen protects instruments from direct sun and rain while allowing air flow. Accurate siting and regular readings at standard times ensure comparable data."
+          },
+          {
+            "heading": "Factors affecting climate",
+            "body": "Latitude, altitude, distance from sea, ocean currents, prevailing winds, relief and vegetation influence climate. Coastal Lagos is humid, Jos cooler due altitude, and Sokoto hotter and drier inland. Human activities, deforestation and greenhouse gases modify local and global climate, increasing heat and extreme rainfall risks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Weather",
+            "definition": "Short-term atmospheric condition."
+          },
+          {
+            "term": "Climate",
+            "definition": "Long-term average weather pattern."
+          },
+          {
+            "term": "Rain gauge",
+            "definition": "Instrument measuring rainfall."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Jos is cooler than surrounding lowlands. Which factor explains this?",
+            "steps": [
+              "Higher altitude",
+              "Temperature falls with height",
+              "Name factor"
+            ],
+            "answer": "Altitude."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Rainfall is measured by",
+          "options": [
+            {
+              "id": "a",
+              "text": "anemometer"
+            },
+            {
+              "id": "b",
+              "text": "wind vane"
+            },
+            {
+              "id": "c",
+              "text": "rain gauge"
+            },
+            {
+              "id": "d",
+              "text": "barometer"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Rain gauge."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Climate is based on long-term records.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Averages over many years."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Rainfall records are 120, 80 and 100 millimetres over 3 months. What is total rainfall?",
+          "answer_key": {
+            "value": 300
+          },
+          "explanation": "120 + 80 + 100 = 300 mm."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Rocks: types, formation and uses",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Rocks beneath Nigerian farms, roads and buildings formed through cooling magma, sediment deposition and heat-pressure transformation over geological time.",
+        "learning_objectives": [
+          "Explain igneous rocks.",
+          "Describe sedimentary rocks.",
+          "Apply ideas from rocks: types, formation and uses to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Igneous rocks",
+            "body": "Igneous rocks form when magma or lava cools and solidifies. Intrusive rocks such as granite cool slowly underground, forming large crystals. Extrusive rocks such as basalt cool quickly at surface with small crystals. Jos Plateau granites and volcanic features show igneous activity, providing building stone and mineral deposits."
+          },
+          {
+            "heading": "Sedimentary rocks",
+            "body": "Sedimentary rocks form from layers of sand, mud, shells and organic matter compacted and cemented. Sandstone, shale, limestone and coal are examples. Fossils occur mainly in sedimentary rocks. Niger Delta sediments contain oil and gas, while limestone at Ewekoro and Obajana supports cement manufacture."
+          },
+          {
+            "heading": "Metamorphic rocks and uses",
+            "body": "Metamorphic rocks form when existing rocks change under heat and pressure: limestone becomes marble, shale becomes slate, granite may become gneiss. Rocks provide building materials, road aggregate, cement, ceramics, minerals and fertile soils after weathering. Quarrying must control dust, blasting, land degradation and community health impacts."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Igneous rock",
+            "definition": "Rock formed from cooled magma or lava."
+          },
+          {
+            "term": "Sedimentary rock",
+            "definition": "Rock formed from compacted sediments."
+          },
+          {
+            "term": "Metamorphic rock",
+            "definition": "Rock changed by heat and pressure."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Limestone changes to marble under heat and pressure. Which rock type is marble?",
+            "steps": [
+              "Existing rock transformed",
+              "Heat and pressure act",
+              "Classify"
+            ],
+            "answer": "Metamorphic rock."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Granite is an",
+          "options": [
+            {
+              "id": "a",
+              "text": "fossil"
+            },
+            {
+              "id": "b",
+              "text": "igneous rock"
+            },
+            {
+              "id": "c",
+              "text": "sedimentary rock"
+            },
+            {
+              "id": "d",
+              "text": "metamorphic rock"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Intrusive igneous."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fossils occur mainly in sedimentary rocks.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Sediments bury remains."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A quarry produces 250 tonnes daily for 6 days. How many tonnes are produced?",
+          "answer_key": {
+            "value": 1500
+          },
+          "explanation": "250 x 6 = 1500 tonnes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Rivers: erosion, transportation and deposition",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Rivers carve valleys, carry sediment and build floodplains and deltas, giving Nigeria water, transport, fish and fertile land.",
+        "learning_objectives": [
+          "Explain river processes.",
+          "Describe erosional and depositional landforms.",
+          "Apply ideas from rivers: erosion, transportation and deposition to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "River processes",
+            "body": "Rivers erode by hydraulic action, abrasion, attrition and solution. They transport load by traction, saltation, suspension and solution. Deposition occurs when velocity falls, dropping coarse material first. Discharge, gradient, rock type and vegetation determine energy and landforms along upper, middle and lower courses."
+          },
+          {
+            "heading": "Erosional and depositional landforms",
+            "body": "Upper course features include V-shaped valleys, waterfalls, rapids and gorges. Middle course meanders and floodplains develop. Lower course features oxbow lakes, levees, alluvial plains and deltas such as Niger Delta. Meander migration can threaten farms and settlements, requiring setback and bank protection."
+          },
+          {
+            "heading": "Importance and management",
+            "body": "Rivers supply domestic water, irrigation, fishing, transport, hydroelectric power at Kainji and tourism. Pollution from sewage, oil, mining and plastic harms health and ecosystems. River basin management, dams with environmental assessment, flood forecasting and protecting wetlands balance development with safety for downstream communities."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Erosion",
+            "definition": "Wearing away of land by water, wind or ice."
+          },
+          {
+            "term": "Deposition",
+            "definition": "Laying down of transported material."
+          },
+          {
+            "term": "Delta",
+            "definition": "Depositional landform at river mouth."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A river drops sediment where it enters sea and builds land. Which landform forms?",
+            "steps": [
+              "Velocity falls",
+              "Sediment deposited at mouth",
+              "Name landform"
+            ],
+            "answer": "A delta."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Waterfalls are common in river",
+          "options": [
+            {
+              "id": "a",
+              "text": "upper course"
+            },
+            {
+              "id": "b",
+              "text": "lower course"
+            },
+            {
+              "id": "c",
+              "text": "delta"
+            },
+            {
+              "id": "d",
+              "text": "estuary only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Upper course."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Deposition occurs when river velocity falls.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Energy to carry load reduces."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A river flows 8 kilometres per hour for 5 hours. How far does water travel?",
+          "answer_key": {
+            "value": 40
+          },
+          "explanation": "8 x 5 = 40 kilometres."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Population distribution and density in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria's population is unevenly distributed, dense in Lagos and Kano, sparse in some dry or swampy areas, due to physical and human factors.",
+        "learning_objectives": [
+          "Explain distribution and density.",
+          "Describe factors affecting distribution.",
+          "Apply ideas from population distribution and density in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Distribution and density",
+            "body": "Population distribution describes where people live; density is number per square kilometre. Nigeria is Africa's most populous country, with high densities in Lagos, Kano, Onitsha and Ibadan. Sparse areas include parts of north-east drylands and Niger Delta swamps, though resources and towns create local concentrations."
+          },
+          {
+            "heading": "Factors affecting distribution",
+            "body": "Fertile soil, reliable rainfall, water, minerals, transport, industry, education and security attract settlement. Harsh climate, steep relief, disease, conflict and poor infrastructure repel people. Historical factors include slave trade, colonial ports, railways and state creation. Government policy can redistribute through new towns and services."
+          },
+          {
+            "heading": "Problems and planning",
+            "body": "Rapid growth strains housing, water, schools, transport, waste and jobs, especially in informal settlements. Accurate census, family planning education, rural development and urban planning help match services to people. Population can be asset when educated and employed, producing labour, markets and innovation for national development."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Population density",
+            "definition": "Number of people per unit area."
+          },
+          {
+            "term": "Distribution",
+            "definition": "Pattern of where people live."
+          },
+          {
+            "term": "Informal settlement",
+            "definition": "Unplanned housing often lacking services."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A town has 50000 people on 25 square kilometres. What is density?",
+            "steps": [
+              "Divide population by area",
+              "50000 divided by 25",
+              "State density"
+            ],
+            "answer": "2000 people per square kilometre."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "High population density is found in",
+          "options": [
+            {
+              "id": "a",
+              "text": "remote desert"
+            },
+            {
+              "id": "b",
+              "text": "swamp forest only"
+            },
+            {
+              "id": "c",
+              "text": "mountain summit"
+            },
+            {
+              "id": "d",
+              "text": "Lagos"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Lagos is dense."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fertile soil attracts settlement.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Farming supports population."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Population 90000 on 30 square kilometres gives density of how many per square kilometre?",
+          "answer_key": {
+            "value": 3000
+          },
+          "explanation": "90000 divided by 30 = 3000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Climate types and seasons in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria's climate varies from humid equatorial south to hot semi-arid north, controlled by rain-bearing and dry harmattan air masses.",
+        "learning_objectives": [
+          "Explain air masses and itcz.",
+          "Describe climatic regions.",
+          "Apply ideas from climate types and seasons in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Air masses and ITCZ",
+            "body": "South-west monsoon winds bring moist air and rain from Atlantic, while north-east trade winds bring dry harmattan dust from Sahara. Inter-Tropical Convergence Zone moves north and south seasonally, determining wet season length. Southern Nigeria has longer rains; northern areas have shorter rainy season and long dry season."
+          },
+          {
+            "heading": "Climatic regions",
+            "body": "Equatorial climate in Niger Delta has high rainfall, humidity and small temperature range. Tropical continental climate in middle belt and north has marked wet and dry seasons, higher temperature range. Semi-arid climate in far north has low rainfall, drought risk and desertification. Jos highlands are cooler due altitude."
+          },
+          {
+            "heading": "Effects on agriculture and life",
+            "body": "Climate determines crops: cocoa and oil palm in humid south, yam and cassava in middle belt, millet, sorghum, groundnuts and cotton in north. Rainfall variability affects food prices, water supply, disease and migration. Weather forecasts, drought-resistant seeds, irrigation and tree planting help adaptation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Monsoon",
+            "definition": "Seasonal wind bringing rain to West Africa."
+          },
+          {
+            "term": "Harmattan",
+            "definition": "Dry dusty north-east wind from Sahara."
+          },
+          {
+            "term": "ITCZ",
+            "definition": "Zone where trade winds converge, bringing rain."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Dry dusty wind blows from Sahara in December. What is it called?",
+            "steps": [
+              "North-east dry wind",
+              "Dust from Sahara",
+              "Name wind"
+            ],
+            "answer": "Harmattan."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Oil palm thrives mainly in",
+          "options": [
+            {
+              "id": "a",
+              "text": "semi-arid north"
+            },
+            {
+              "id": "b",
+              "text": "desert"
+            },
+            {
+              "id": "c",
+              "text": "high mountains"
+            },
+            {
+              "id": "d",
+              "text": "humid south"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Humid southern climate."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Northern Nigeria has shorter rainy season than south.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "ITCZ reaches north briefly."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Rainfall is 1800 mm in south and 600 mm in north. What is difference?",
+          "answer_key": {
+            "value": 1200
+          },
+          "explanation": "1800 - 600 = 1200 mm."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Vegetation zones of Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Vegetation changes from mangrove swamp and rainforest in south to savanna and semi-desert in north, reflecting rainfall and human activity.",
+        "learning_objectives": [
+          "Explain forest zones.",
+          "Describe savanna zones.",
+          "Apply ideas from vegetation zones of nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Forest zones",
+            "body": "Mangrove swamp along coast tolerates salt water and protects shores, nurseries for fish. Freshwater swamp and tropical rainforest inland have tall trees, dense canopy and high biodiversity, supporting timber, cocoa and wildlife. Deforestation for farming, logging and fuelwood threatens species and increases flooding and carbon emissions."
+          },
+          {
+            "heading": "Savanna zones",
+            "body": "Guinea savanna in middle belt has tall grasses and scattered trees, suitable for yam, maize and grazing. Sudan savanna further north has shorter grasses, acacia and baobab, with millet and sorghum farming. Sahel savanna near desert has sparse shrubs and grasses, vulnerable to overgrazing and desertification."
+          },
+          {
+            "heading": "Human influence and conservation",
+            "body": "Bush burning, overgrazing, farming, urbanisation and fuelwood collection modify vegetation, while reserves, reforestation and agroforestry restore it. Yankari, Cross River and other protected areas conserve wildlife and tourism income. Communities need alternative energy and livelihoods so conservation does not deepen poverty for forest and savanna communities."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Mangrove",
+            "definition": "Salt-tolerant coastal tree or shrub."
+          },
+          {
+            "term": "Savanna",
+            "definition": "Grassland with scattered trees."
+          },
+          {
+            "term": "Deforestation",
+            "definition": "Clearing of forest."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Salt-tolerant trees protect Niger Delta coast. Which vegetation is this?",
+            "steps": [
+              "Coastal salt water",
+              "Trees protect shore",
+              "Name vegetation"
+            ],
+            "answer": "Mangrove swamp forest."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Guinea savanna is found mainly in",
+          "options": [
+            {
+              "id": "a",
+              "text": "far north desert"
+            },
+            {
+              "id": "b",
+              "text": "mountain peaks"
+            },
+            {
+              "id": "c",
+              "text": "middle belt"
+            },
+            {
+              "id": "d",
+              "text": "coastal delta"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Middle belt."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Overgrazing can degrade savanna.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It removes grass cover."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A reserve plants 400 trees and 300 survive. How many trees die?",
+          "answer_key": {
+            "value": 100
+          },
+          "explanation": "400 - 300 = 100 trees."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Soil formation, types and erosion",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Soil supports Nigerian farms and forests; its formation, fertility and erosion determine food production and land degradation.",
+        "learning_objectives": [
+          "Explain soil formation.",
+          "Describe soil types.",
+          "Apply ideas from soil formation, types and erosion to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Soil formation",
+            "body": "Soil forms through weathering of parent rock, influenced by climate, organisms, relief and time. Rainfall leaches nutrients in humid south; dry north accumulates salts and carbonates. Earthworms, termites, roots and microbes mix organic matter. Topsoil rich in humus is most fertile and must be protected from erosion."
+          },
+          {
+            "heading": "Soil types",
+            "body": "Ferrallitic soils in humid south are deep, red and leached, needing organic matter and fertiliser. Tropical ferruginous soils in savanna support grains but erode easily. Alluvial soils along rivers and deltas are fertile for rice and vegetables. Volcanic soils around Jos can be fertile. Soil testing guides fertiliser use."
+          },
+          {
+            "heading": "Soil erosion and conservation",
+            "body": "Water and wind erosion remove topsoil, create gullies in south-east and sheet erosion in north. Causes include deforestation, overgrazing, bush burning, poor farming and intense rain. Conservation uses contour ploughing, terraces, cover crops, mulching, tree planting, controlled grazing and drainage channels to keep soil productive."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Weathering",
+            "definition": "Breaking down of rocks by physical, chemical or biological processes."
+          },
+          {
+            "term": "Leaching",
+            "definition": "Washing nutrients down through soil by water."
+          },
+          {
+            "term": "Humus",
+            "definition": "Decayed organic matter in soil."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Farmers plant across slope to slow runoff. Which conservation method is used?",
+            "steps": [
+              "Planting follows contours",
+              "Runoff slowed",
+              "Name method"
+            ],
+            "answer": "Contour ploughing or planting."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Alluvial soil is deposited by",
+          "options": [
+            {
+              "id": "a",
+              "text": "glaciers"
+            },
+            {
+              "id": "b",
+              "text": "rivers"
+            },
+            {
+              "id": "c",
+              "text": "wind only"
+            },
+            {
+              "id": "d",
+              "text": "volcanoes"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "River deposition."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Topsoil is usually most fertile.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It contains humus and nutrients."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Erosion removes 2 centimetres of soil yearly for 5 years. How many centimetres are lost?",
+          "answer_key": {
+            "value": 10
+          },
+          "explanation": "2 x 5 = 10 centimetres."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Agriculture in Nigeria: types, problems and prospects",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Agriculture employs many Nigerians and supplies food and exports, but low mechanisation, climate change and poor infrastructure limit productivity.",
+        "learning_objectives": [
+          "Explain types of agriculture.",
+          "Describe problems facing agriculture.",
+          "Apply ideas from agriculture in nigeria: types, problems and prospects to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Types of agriculture",
+            "body": "Subsistence farming grows food mainly for family using simple tools and small plots. Commercial farming produces for market, including cocoa, oil palm, rubber, poultry and cattle ranching. Shifting cultivation, mixed farming, irrigation farming and plantation agriculture occur in different zones. Nomadic herding moves livestock seeking pasture and water."
+          },
+          {
+            "heading": "Problems facing agriculture",
+            "body": "Problems include small fragmented farms, poor seeds, low fertiliser use, pests, drought, flooding, inadequate storage, bad roads, limited credit and farmer-herder conflict. Youth migration to cities reduces labour, while climate change shifts rainfall. Post-harvest losses waste tomatoes, yam and fish before reaching urban markets."
+          },
+          {
+            "heading": "Prospects and solutions",
+            "body": "Improved seeds, mechanisation hire services, irrigation, extension advice, cooperatives, agro-processing and digital market information can raise incomes. Land tenure reform and ranching reduce conflict. Government and private investment in storage, rural roads and research help Nigeria feed population and export processed goods rather than raw produce."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Subsistence farming",
+            "definition": "Farming mainly for family consumption."
+          },
+          {
+            "term": "Commercial farming",
+            "definition": "Farming mainly for sale."
+          },
+          {
+            "term": "Irrigation",
+            "definition": "Artificial supply of water to crops."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A farmer grows cassava mainly to feed family. Which type is this?",
+            "steps": [
+              "Produce for home use",
+              "Small scale",
+              "Classify"
+            ],
+            "answer": "Subsistence farming."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Cocoa is mainly grown in",
+          "options": [
+            {
+              "id": "a",
+              "text": "south-west humid zone"
+            },
+            {
+              "id": "b",
+              "text": "semi-arid north"
+            },
+            {
+              "id": "c",
+              "text": "mangrove swamp"
+            },
+            {
+              "id": "d",
+              "text": "desert"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Humid south-west."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Post-harvest losses reduce food availability.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Storage and transport matter."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A farm harvests 60 bags and loses 15 after harvest. How many bags remain?",
+          "answer_key": {
+            "value": 45
+          },
+          "explanation": "60 - 15 = 45 bags."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Mineral and energy resources of Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria's oil, gas, coal, tin, limestone and solar potential can fund development if managed transparently and with environmental care.",
+        "learning_objectives": [
+          "Explain petroleum and gas.",
+          "Describe solid minerals.",
+          "Apply ideas from mineral and energy resources of nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Petroleum and gas",
+            "body": "Crude oil and natural gas in Niger Delta and offshore provide major export earnings and government revenue. Refineries, petrochemicals and gas power can add value, but oil spills, gas flaring and theft harm communities and climate. Diversification and cleanup are essential as global energy transition reduces fossil fuel demand."
+          },
+          {
+            "heading": "Solid minerals",
+            "body": "Nigeria has coal in Enugu, tin and columbite on Jos Plateau, iron ore at Itakpe, limestone for cement, gold, lead-zinc and gemstones. Artisanal mining provides jobs but causes mercury pollution, child labour and land degradation. Formal licensing, safety, local processing and community consent improve benefits."
+          },
+          {
+            "heading": "Renewable energy",
+            "body": "Solar radiation is abundant, especially north; hydroelectric power from Niger and Benue, wind in some areas and biomass offer alternatives. Renewable energy can power rural schools, clinics, irrigation and small businesses without diesel cost. Investment, storage batteries and maintenance training determine success beyond installation ceremonies."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Petroleum",
+            "definition": "Crude oil and natural gas resources."
+          },
+          {
+            "term": "Artisanal mining",
+            "definition": "Small-scale informal mining."
+          },
+          {
+            "term": "Renewable energy",
+            "definition": "Energy from sources naturally replenished."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Solar panels power a rural clinic. Which energy type is used?",
+            "steps": [
+              "Sunlight replenished daily",
+              "No fuel burned",
+              "Classify"
+            ],
+            "answer": "Renewable energy."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Tin was historically mined on",
+          "options": [
+            {
+              "id": "a",
+              "text": "Jos Plateau"
+            },
+            {
+              "id": "b",
+              "text": "Niger Delta"
+            },
+            {
+              "id": "c",
+              "text": "Lagos coast"
+            },
+            {
+              "id": "d",
+              "text": "Sokoto plains"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Jos Plateau."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Oil spills harm Niger Delta communities.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Pollution affects water and farms."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A solar system produces 5 kilowatts for 6 hours. How many kilowatt-hours are produced?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "5 x 6 = 30 kWh."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Industries and industrial location in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Industries transform raw materials into goods and jobs; location depends on materials, power, labour, transport, market and government policy.",
+        "learning_objectives": [
+          "Explain types of industry.",
+          "Describe factors of location.",
+          "Apply ideas from industries and industrial location in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Types of industry",
+            "body": "Primary industries extract resources, secondary manufacturing processes them, tertiary provides services and quaternary involves knowledge and technology. Nigeria has cement, food processing, textiles, steel, petrochemicals, pharmaceuticals, film and fintech. Small and medium enterprises employ many people but face power and finance constraints."
+          },
+          {
+            "heading": "Factors of location",
+            "body": "Industries locate near raw materials if bulky, near markets if products perishable, near ports and roads for transport, and where power, water, labour and security are reliable. Lagos attracts industry due port and market; Kano for textiles and agro-processing; Port Harcourt for oil-related industry; cement near limestone."
+          },
+          {
+            "heading": "Problems and prospects",
+            "body": "Problems include unreliable electricity, poor transport, imported inputs, smuggling, policy inconsistency and environmental pollution. Industrial parks, local content, technical education, credit and stable power can expand manufacturing. Agro-processing near farms reduces losses and creates rural jobs, while environmental regulation protects host communities."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Manufacturing",
+            "definition": "Processing raw materials into finished goods."
+          },
+          {
+            "term": "Industrial location",
+            "definition": "Choice of place for industry based on factors."
+          },
+          {
+            "term": "Raw material",
+            "definition": "Unprocessed input for industry."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Cement factory locates near limestone quarry. Which factor dominates?",
+            "steps": [
+              "Bulky raw material nearby",
+              "Transport cost reduced",
+              "Name factor"
+            ],
+            "answer": "Proximity to raw material."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Lagos attracts industries mainly due to",
+          "options": [
+            {
+              "id": "a",
+              "text": "desert climate"
+            },
+            {
+              "id": "b",
+              "text": "coal mines"
+            },
+            {
+              "id": "c",
+              "text": "low population"
+            },
+            {
+              "id": "d",
+              "text": "port and large market"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Port and market."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Unreliable power hinders Nigerian industry.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Generators raise costs."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A factory employs 120 workers in 3 shifts equally. How many workers per shift?",
+          "answer_key": {
+            "value": 40
+          },
+          "explanation": "120 divided by 3 = 40 workers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Transport and trade in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Roads, railways, ports, airports and pipelines move people and goods, linking farms to markets and Nigeria to West Africa and world.",
+        "learning_objectives": [
+          "Explain modes of transport.",
+          "Describe trade patterns.",
+          "Apply ideas from transport and trade in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Modes of transport",
+            "body": "Road transport dominates passenger and freight movement, flexible but affected by congestion, accidents and bad surfaces. Railways carry bulk goods between Lagos, Ibadan, Abuja, Kaduna and Kano, with modernisation ongoing. Water transport uses ports at Lagos, Onne and Calabar and inland rivers; air transport serves major cities quickly at higher cost."
+          },
+          {
+            "heading": "Trade patterns",
+            "body": "Internal trade moves food from north and middle belt to southern cities and manufactured goods reverse. External trade exports crude oil, gas, cocoa, sesame and manufactured goods, imports machinery, fuel products, food and electronics. ECOWAS trade should expand regional markets but border delays, smuggling and standards hinder integration."
+          },
+          {
+            "heading": "Problems and improvements",
+            "body": "Problems include poor maintenance, insecurity, port congestion, high logistics cost and accidents. Improvements require road safety, rail expansion, dredging, digital customs, pipeline protection and public transport in cities. Efficient transport lowers food prices, connects farmers to buyers and reduces regional inequality between cities, farming areas and remote communities."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Freight",
+            "definition": "Goods transported commercially."
+          },
+          {
+            "term": "Port",
+            "definition": "Harbour where ships load and unload."
+          },
+          {
+            "term": "Logistics",
+            "definition": "Organisation of movement and storage of goods."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Bulk cement moves long distance cheaply by rail. Which advantage is shown?",
+            "steps": [
+              "Rail carries bulk",
+              "Lower cost per tonne",
+              "State advantage"
+            ],
+            "answer": "Economy for bulky goods over distance."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria's busiest seaport complex is in",
+          "options": [
+            {
+              "id": "a",
+              "text": "Jos"
+            },
+            {
+              "id": "b",
+              "text": "Maiduguri"
+            },
+            {
+              "id": "c",
+              "text": "Lagos"
+            },
+            {
+              "id": "d",
+              "text": "Kano"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Lagos ports."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Road transport dominates Nigerian movement.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Most passengers and freight use roads."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A truck travels 360 kilometres in 6 hours. What is average speed?",
+          "answer_key": {
+            "value": 60
+          },
+          "explanation": "360 divided by 6 = 60 km per hour."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Settlements and urbanisation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Settlements range from hamlets to megacities; rapid urbanisation in Nigeria creates opportunity and strain on housing, transport and services.",
+        "learning_objectives": [
+          "Explain types and patterns of settlement.",
+          "Describe urbanisation causes.",
+          "Apply ideas from settlements and urbanisation to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Types and patterns of settlement",
+            "body": "Rural settlements include hamlets and villages, often farming based. Urban settlements include towns and cities with non-farming jobs and services. Patterns may be nucleated around market or palace, linear along road or river, or dispersed farmsteads. Site factors include water, defence, fertile land and transport routes."
+          },
+          {
+            "heading": "Urbanisation causes",
+            "body": "Urbanisation is increasing proportion living in towns and cities, driven by rural-urban migration for jobs, education and services, plus natural increase. Lagos, Abuja, Kano, Ibadan and Port Harcourt grow rapidly. Pull factors attract migrants; push factors include rural poverty, drought, conflict and lack of amenities."
+          },
+          {
+            "heading": "Urban problems and planning",
+            "body": "Problems include housing shortage, slums, traffic congestion, waste, flooding, crime and unemployment. Planning requires land-use zoning, affordable housing, public transport, drainage, water, sanitation and green spaces. Upgrading informal settlements with tenure and services is often better than demolition that destroys livelihoods and community networks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Urbanisation",
+            "definition": "Growth in proportion of people living in urban areas."
+          },
+          {
+            "term": "Nucleated settlement",
+            "definition": "Settlement clustered around central point."
+          },
+          {
+            "term": "Slum",
+            "definition": "Overcrowded housing lacking basic services."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Houses line both sides of a highway. Which settlement pattern is shown?",
+            "steps": [
+              "Buildings along route",
+              "Shape is elongated",
+              "Name pattern"
+            ],
+            "answer": "Linear settlement."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Rural-urban migration is driven by search for",
+          "options": [
+            {
+              "id": "a",
+              "text": "lower population"
+            },
+            {
+              "id": "b",
+              "text": "jobs and services"
+            },
+            {
+              "id": "c",
+              "text": "farmland only"
+            },
+            {
+              "id": "d",
+              "text": "isolation"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Jobs, education and services."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Lagos is a megacity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Population exceeds ten million."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A city grows from 800000 to 1000000 people. By how many people does it grow?",
+          "answer_key": {
+            "value": 200000
+          },
+          "explanation": "1000000 - 800000 = 200000 people."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Environmental hazards: desertification, flooding and erosion",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria faces desertification in north, flooding in riverine and coastal areas, and gully erosion in south-east, threatening lives and livelihoods.",
+        "learning_objectives": [
+          "Explain desertification.",
+          "Describe flooding.",
+          "Apply ideas from environmental hazards: desertification, flooding and erosion to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Desertification",
+            "body": "Desertification is land degradation in dry areas from drought, overgrazing, deforestation, bush burning and poor farming. In Sokoto, Katsina, Jigawa, Yobe and Borno, sand encroachment buries farms and wells. Solutions include shelterbelts, agroforestry, controlled grazing, alternative energy, water management and Great Green Wall restoration."
+          },
+          {
+            "heading": "Flooding",
+            "body": "Flooding occurs when rivers overflow, heavy rain overwhelms drainage, dams release water or coastal storms push sea inland. Lokoja, Niger Delta, Lagos and Makurdi experience recurrent floods. Building on floodplains, blocked drains and deforestation worsen impact. Early warning, embankments, drainage, relocation support and wetland protection reduce losses."
+          },
+          {
+            "heading": "Erosion and landslides",
+            "body": "Gully erosion in Anambra, Imo and Enugu destroys homes, roads and farms, driven by intense rain, loose soils, deforestation and poor drainage. Coastal erosion threatens Lagos and delta communities. Control uses vegetation, terraces, check dams, proper road drainage and land-use planning, with community maintenance after projects."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Desertification",
+            "definition": "Land degradation in dry areas becoming desert-like."
+          },
+          {
+            "term": "Floodplain",
+            "definition": "Flat land beside river liable to flooding."
+          },
+          {
+            "term": "Gully erosion",
+            "definition": "Deep channels cut by running water."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Sand buries farms in Yobe after trees are cut and overgrazing. Which hazard is this?",
+            "steps": [
+              "Dry land degrades",
+              "Sand encroaches",
+              "Name hazard"
+            ],
+            "answer": "Desertification."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Gully erosion is severe in parts of",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lagos lagoon"
+            },
+            {
+              "id": "b",
+              "text": "south-east Nigeria"
+            },
+            {
+              "id": "c",
+              "text": "Sahara"
+            },
+            {
+              "id": "d",
+              "text": "Jos Plateau only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "South-east gullies."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Building on floodplains increases flood risk.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Exposure to overflow rises."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Flood affects 300 houses in each of 4 communities. How many houses are affected?",
+          "answer_key": {
+            "value": 1200
+          },
+          "explanation": "300 x 4 = 1200 houses."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Climate change impacts and adaptation in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Climate change intensifies heat, rainfall extremes, sea-level rise and drought, requiring Nigerian adaptation and cleaner energy choices.",
+        "learning_objectives": [
+          "Explain causes and evidence.",
+          "Describe impacts on nigeria.",
+          "Apply ideas from climate change impacts and adaptation in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Causes and evidence",
+            "body": "Burning fossil fuels, deforestation, agriculture and waste release greenhouse gases trapping heat. Evidence includes rising temperatures, changing rainfall, sea-level rise, shrinking Lake Chad from combined climate and human use, and more intense floods and heatwaves. Nigeria contributes relatively little historically but suffers severe impacts."
+          },
+          {
+            "heading": "Impacts on Nigeria",
+            "body": "Northern farmers face drought and desertification; southern coastal cities face flooding, erosion and saltwater intrusion. Health risks rise from heat, malaria and waterborne disease. Food prices, migration and farmer-herder conflict can worsen when resources shrink. Poor households, women, children and elderly are most vulnerable."
+          },
+          {
+            "heading": "Adaptation and mitigation",
+            "body": "Adaptation includes drought-resistant crops, irrigation efficiency, flood defences, early warning, climate-smart agriculture and resilient housing. Mitigation reduces emissions through solar energy, efficient transport, reforestation and ending gas flaring. Students can plant trees, save energy, reduce waste and demand climate education and accountable policy."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Greenhouse gas",
+            "definition": "Gas trapping heat in atmosphere."
+          },
+          {
+            "term": "Adaptation",
+            "definition": "Adjusting to climate impacts."
+          },
+          {
+            "term": "Mitigation",
+            "definition": "Reducing causes of climate change."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Farmers plant drought-resistant millet as rainfall declines. Is this adaptation or mitigation?",
+            "steps": [
+              "Response to impact",
+              "Crop adjusted to drought",
+              "Classify"
+            ],
+            "answer": "Adaptation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Gas flaring contributes to",
+          "options": [
+            {
+              "id": "a",
+              "text": "greenhouse emissions"
+            },
+            {
+              "id": "b",
+              "text": "rainfall only"
+            },
+            {
+              "id": "c",
+              "text": "soil fertility"
+            },
+            {
+              "id": "d",
+              "text": "ocean cooling"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "It releases greenhouse gases."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Sea-level rise threatens Lagos coast.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Low-lying coast is vulnerable."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Temperature rises from 30 to 33 degrees. By how many degrees does it rise?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "33 - 30 = 3 degrees."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Map interpretation: relief, drainage and settlement",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Examination map questions require extracting evidence on relief, drainage, settlement, transport and land use from topographical maps.",
+        "learning_objectives": [
+          "Explain reading relief and drainage.",
+          "Describe settlement and transport evidence.",
+          "Apply ideas from map interpretation: relief, drainage and settlement to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Reading relief and drainage",
+            "body": "Use contours, spot heights and river patterns to describe relief: highland, valley, ridge, slope direction and gradient. Rivers flow from high to low, tributaries join main stream, and dendritic drainage resembles tree branches. Watershed separates drainage basins. Always quote heights, directions and named features as evidence."
+          },
+          {
+            "heading": "Settlement and transport evidence",
+            "body": "Settlement location relates to water, relief, roads, resources and defence. Nucleated villages cluster near junctions or rivers; linear settlements follow roads. Roads, railways, bridges and ports show accessibility and trade. Absence of settlement may indicate swamp, steep relief, forest reserve or hazard, requiring careful inference."
+          },
+          {
+            "heading": "Answering map questions",
+            "body": "Read title, scale, key and north arrow first. Measure distances, calculate gradient and area, give grid references and use compass directions. Answers should be specific: not 'many people live here' but 'dense nucleated settlement around road junction at grid reference'. Practice under timed conditions improves accuracy."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Drainage basin",
+            "definition": "Area drained by river and tributaries."
+          },
+          {
+            "term": "Gradient",
+            "definition": "Steepness of slope, rise over distance."
+          },
+          {
+            "term": "Watershed",
+            "definition": "Boundary separating drainage basins."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Contours form V shapes pointing uphill where river flows. What feature is shown?",
+            "steps": [
+              "V points upstream",
+              "Valley cut by river",
+              "Name feature"
+            ],
+            "answer": "River valley."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Rivers flow from",
+          "options": [
+            {
+              "id": "a",
+              "text": "low to high land"
+            },
+            {
+              "id": "b",
+              "text": "sea to mountain"
+            },
+            {
+              "id": "c",
+              "text": "north only"
+            },
+            {
+              "id": "d",
+              "text": "high to low land"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Gravity drives flow downhill."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Grid references should be given in map answers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They provide precise evidence."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Height rises 100 metres over 2 kilometres. Gradient is 1 in how many?",
+          "answer_key": {
+            "value": 20
+          },
+          "explanation": "2000 divided by 100 = 20, so 1 in 20."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Statistical diagrams and population data",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Geographers use graphs, charts and population pyramids to reveal patterns, compare places and support planning decisions.",
+        "learning_objectives": [
+          "Explain types of diagrams.",
+          "Describe population pyramids.",
+          "Apply ideas from statistical diagrams and population data to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Types of diagrams",
+            "body": "Bar charts compare categories, line graphs show change over time, pie charts show proportions, and choropleth maps shade areas by value. Scatter graphs test relationships, such as rainfall and crop yield. Choosing wrong diagram hides pattern; axes, titles, units and sources must be labelled clearly."
+          },
+          {
+            "heading": "Population pyramids",
+            "body": "Population pyramid shows age and sex structure. Wide base indicates many children and high birth rate; narrow top indicates few elderly. Bulges may show migration of working-age adults. Nigeria's youthful pyramid implies demand for schools, jobs and family planning services, and future labour force if educated."
+          },
+          {
+            "heading": "Interpreting data critically",
+            "body": "Describe pattern, quote figures, compare extremes and suggest reasons. Check data source, census year, definitions and possible undercount. Correlation does not prove causation: rainfall and yield may both relate to soil or fertiliser. Students should avoid copying numbers without interpretation in examination answers."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Choropleth map",
+            "definition": "Map shading areas according to data values."
+          },
+          {
+            "term": "Population pyramid",
+            "definition": "Graph showing age-sex structure."
+          },
+          {
+            "term": "Correlation",
+            "definition": "Relationship between two variables."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A pyramid has very wide base. What does it indicate?",
+            "steps": [
+              "Many children",
+              "High birth rate",
+              "State meaning"
+            ],
+            "answer": "Youthful population with high fertility."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Line graph best shows",
+          "options": [
+            {
+              "id": "a",
+              "text": "location"
+            },
+            {
+              "id": "b",
+              "text": "relief"
+            },
+            {
+              "id": "c",
+              "text": "change over time"
+            },
+            {
+              "id": "d",
+              "text": "proportion only"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Trends over time."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Correlation always proves causation.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Other factors may explain relationship."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A pie chart sector is 90 degrees. What percentage of total is it?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "90 divided by 360 x 100 = 25 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Regional geography: Niger Delta and Middle Belt",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Comparing Niger Delta and Middle Belt shows how relief, climate, resources and culture create different opportunities and challenges within Nigeria.",
+        "learning_objectives": [
+          "Explain niger delta region.",
+          "Describe middle belt region.",
+          "Apply ideas from regional geography: niger delta and middle belt to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Niger Delta region",
+            "body": "Niger Delta is low-lying coastal plain with mangrove, creeks, heavy rainfall, fishing, farming and oil and gas production. Port Harcourt, Warri and Yenagoa grew around petroleum and trade. Pollution, flooding, coastal erosion and youth unemployment create grievances despite national wealth derived from region."
+          },
+          {
+            "heading": "Middle Belt region",
+            "body": "Middle Belt includes Jos Plateau, Benue valley and states such as Plateau, Benue, Nasarawa, Kogi and Kwara, with Guinea savanna, diverse ethnic groups and farming of yam, maize, rice and fruits. Jos mining and tourism, river transport and hydroelectric potential matter. Farmer-herder conflict and land disputes require justice and planning."
+          },
+          {
+            "heading": "Comparison and national unity",
+            "body": "Delta is humid, coastal and oil-based; Middle Belt is inland, savanna and agricultural with cooler highlands. Both supply food, energy and labour to Nigeria and face environmental and security challenges. Regional geography promotes empathy: development policy must fit local ecology and culture, not one template for all."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Region",
+            "definition": "Area with distinctive characteristics."
+          },
+          {
+            "term": "Creek",
+            "definition": "Small tidal channel in coastal area."
+          },
+          {
+            "term": "Resource control",
+            "definition": "Demand for local benefit from resources."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Oil pollution damages fishing in creeks. Which region is described?",
+            "steps": [
+              "Coastal creeks",
+              "Oil production",
+              "Name region"
+            ],
+            "answer": "Niger Delta."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jos Plateau is in Nigeria's",
+          "options": [
+            {
+              "id": "a",
+              "text": "far north desert"
+            },
+            {
+              "id": "b",
+              "text": "coastal plain"
+            },
+            {
+              "id": "c",
+              "text": "Middle Belt"
+            },
+            {
+              "id": "d",
+              "text": "Niger Delta"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Middle Belt."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Middle Belt is important for yam and maize farming.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Savanna agriculture thrives."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Rainfall is 2400 mm in Delta and 1200 mm in Middle Belt town. Difference is how many mm?",
+          "answer_key": {
+            "value": 1200
+          },
+          "explanation": "2400 - 1200 = 1200 mm."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "World climates and biomes",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "World climates range from equatorial rainforest to polar ice, shaping biomes, agriculture and settlement across continents.",
+        "learning_objectives": [
+          "Explain tropical climates.",
+          "Describe temperate and polar climates.",
+          "Apply ideas from world climates and biomes to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Tropical climates",
+            "body": "Equatorial climate near equator has hot, wet conditions and rainforest. Tropical savanna has wet and dry seasons and grassland. Desert climate has low rainfall, high temperature range and sparse vegetation. Monsoon climate in South Asia brings seasonal heavy rain supporting rice farming and dense population."
+          },
+          {
+            "heading": "Temperate and polar climates",
+            "body": "Mediterranean climate has hot dry summers and mild wet winters, suited to olives and grapes. Temperate continental interiors have cold winters and warm summers. Tundra and polar climates have low temperatures, permafrost or ice, short growing season and sparse population. Ocean currents and altitude modify latitude effects."
+          },
+          {
+            "heading": "Biomes and human adaptation",
+            "body": "Biomes are large ecosystems such as rainforest, savanna, desert, grassland, coniferous forest and tundra. People adapt through housing, clothing, farming and migration, but climate change shifts biome boundaries and threatens species. Comparing Nigeria's savanna with East African savanna or Australian desert deepens geographic understanding."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Biome",
+            "definition": "Large ecosystem with characteristic climate and life."
+          },
+          {
+            "term": "Permafrost",
+            "definition": "Permanently frozen ground."
+          },
+          {
+            "term": "Mediterranean climate",
+            "definition": "Hot dry summer, mild wet winter climate."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Hot dry summers and mild wet winters describe which climate?",
+            "steps": [
+              "Seasonal pattern given",
+              "Olives thrive",
+              "Name climate"
+            ],
+            "answer": "Mediterranean climate."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Equatorial climate is",
+          "options": [
+            {
+              "id": "a",
+              "text": "polar"
+            },
+            {
+              "id": "b",
+              "text": "hot and wet"
+            },
+            {
+              "id": "c",
+              "text": "cold and dry"
+            },
+            {
+              "id": "d",
+              "text": "mild only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Hot and wet year-round."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Altitude can modify climate within tropics.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Highlands are cooler."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Desert rainfall is 200 mm and rainforest 2400 mm. Difference is how many mm?",
+          "answer_key": {
+            "value": 2200
+          },
+          "explanation": "2400 - 200 = 2200 mm."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "International trade, ECOWAS and globalisation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Trade connects Nigeria to West Africa and world markets; ECOWAS integration and globalisation bring opportunities and competition.",
+        "learning_objectives": [
+          "Explain international trade basics.",
+          "Describe ecowas integration.",
+          "Apply ideas from international trade, ecowas and globalisation to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "International trade basics",
+            "body": "Countries export goods and services they produce efficiently and import what they lack. Nigeria exports crude oil, gas, cocoa, sesame and entertainment, imports machinery, vehicles, food and pharmaceuticals. Balance of trade compares exports and imports; overdependence on oil exports makes earnings unstable when prices fall."
+          },
+          {
+            "heading": "ECOWAS integration",
+            "body": "ECOWAS promotes free movement, common external tariff, regional infrastructure and peace. Nigerian traders sell in Ghana, Benin, Niger and Cameroon, while goods enter through Lagos ports for landlocked neighbours. Border closures, smuggling, differing standards and coups hinder integration. Regional value chains can process farm produce across borders."
+          },
+          {
+            "heading": "Globalisation effects",
+            "body": "Globalisation spreads technology, brands, finance, culture and diseases rapidly. Nigerian youths access online work, education and markets, but local industries face foreign competition and cultural influence. Policy should build skills, infrastructure, quality standards and digital access so Nigeria exports value-added goods and services, not only raw materials."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Export",
+            "definition": "Goods or services sold abroad."
+          },
+          {
+            "term": "Import",
+            "definition": "Goods or services bought from abroad."
+          },
+          {
+            "term": "Balance of trade",
+            "definition": "Difference between export and import values."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Nigeria sells cocoa abroad and buys machinery. Which flows are these?",
+            "steps": [
+              "Cocoa sold out is export",
+              "Machinery bought in is import",
+              "Name both"
+            ],
+            "answer": "Export and import respectively."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "ECOWAS promotes",
+          "options": [
+            {
+              "id": "a",
+              "text": "West African integration"
+            },
+            {
+              "id": "b",
+              "text": "colonial rule"
+            },
+            {
+              "id": "c",
+              "text": "closed borders only"
+            },
+            {
+              "id": "d",
+              "text": "one currency already everywhere"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Regional integration."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Overdependence on oil makes export earnings unstable.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Prices fluctuate."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Exports are 500 units and imports 350 units. Trade surplus is how many units?",
+          "answer_key": {
+            "value": 150
+          },
+          "explanation": "500 - 350 = 150 units."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Fieldwork, GIS and remote sensing",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Fieldwork and digital mapping let geographers collect real data on markets, traffic, erosion and land use to solve local problems.",
+        "learning_objectives": [
+          "Explain planning fieldwork.",
+          "Describe gis and remote sensing.",
+          "Apply ideas from fieldwork, gis and remote sensing to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Planning fieldwork",
+            "body": "Fieldwork begins with aim, hypothesis, study area, sampling method and data collection tools such as questionnaires, interviews, observation, measurements and photographs. Safety, permission and ethics matter, especially interviewing people. A study of school waste, market traffic or stream pollution should define variables and record locations accurately."
+          },
+          {
+            "heading": "GIS and remote sensing",
+            "body": "Geographic Information Systems store, analyse and map spatial data in layers: roads, rivers, schools, flood zones. Remote sensing uses satellite or drone images to monitor deforestation, urban growth, crops and disasters. GPS gives coordinates. Nigerian agencies use these tools for planning, elections, agriculture and emergency response."
+          },
+          {
+            "heading": "Analysis and presentation",
+            "body": "Data are tabulated, graphed, mapped and interpreted against hypothesis. Conclusions must follow evidence, note limitations such as small sample or weather on survey day, and suggest solutions. Fieldwork reports with maps, photographs and recommendations show geography as practical science serving communities, not only textbook memorisation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Fieldwork",
+            "definition": "Collecting data outside classroom in study area."
+          },
+          {
+            "term": "GIS",
+            "definition": "System for storing and analysing spatial data."
+          },
+          {
+            "term": "Remote sensing",
+            "definition": "Collecting earth data from satellites or aircraft."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Satellite images show forest loss over ten years. Which technique is used?",
+            "steps": [
+              "Images from space",
+              "Change monitored",
+              "Name technique"
+            ],
+            "answer": "Remote sensing."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "GIS maps data in",
+          "options": [
+            {
+              "id": "a",
+              "text": "chapters"
+            },
+            {
+              "id": "b",
+              "text": "verses"
+            },
+            {
+              "id": "c",
+              "text": "timetables"
+            },
+            {
+              "id": "d",
+              "text": "layers"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Spatial layers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fieldwork requires permission and safety planning.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Ethics and safety are essential."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A survey interviews 25 people in each of 8 streets. How many people are interviewed?",
+          "answer_key": {
+            "value": 200
+          },
+          "explanation": "25 x 8 = 200 people."
+        }
+      ]
+    }
+  ]
+}

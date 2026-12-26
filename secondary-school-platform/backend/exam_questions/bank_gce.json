@@ -1,0 +1,4376 @@
+{
+ "label": "Original practice questions in exam style — not past questions of any examination body",
+ "bank": "GCE",
+ "questions": [
+  {
+   "id": "gce-english-language-001",
+   "exam": "GCE",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "Which of the following is best described as a word that names a person, place, thing or idea?",
+   "options": [
+    "Pronoun",
+    "Noun",
+    "Adverb",
+    "Preposition"
+   ],
+   "answer_index": 1,
+   "explanation": "Noun: a word that names a person, place, thing or idea. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-english-language-002",
+   "exam": "GCE",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "The term that refers to a word used in place of a noun is",
+   "options": [
+    "Adjective",
+    "Conjunction",
+    "Subject-verb agreement",
+    "Pronoun"
+   ],
+   "answer_index": 3,
+   "explanation": "Pronoun: a word used in place of a noun. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-english-language-003",
+   "exam": "GCE",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "Which concept means a word that describes or qualifies a noun?",
+   "options": [
+    "Adjective",
+    "Adverb",
+    "Preposition",
+    "Past tense"
+   ],
+   "answer_index": 0,
+   "explanation": "Adjective: a word that describes or qualifies a noun. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-english-language-004",
+   "exam": "GCE",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "The best definition of 'noun' is",
+   "options": [
+    "A word used in place of a noun",
+    "A word that modifies a verb, adjective or another adverb",
+    "A word that names a person, place, thing or idea",
+    "A word that shows the relationship between a noun or pronoun and another word"
+   ],
+   "answer_index": 2,
+   "explanation": "Noun: a word that names a person, place, thing or idea. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-english-language-005",
+   "exam": "GCE",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "What does the term 'pronoun' mean?",
+   "options": [
+    "A word that describes or qualifies a noun",
+    "A word used in place of a noun",
+    "A word that joins words, phrases or clauses",
+    "The matching of a verb in number with its subject"
+   ],
+   "answer_index": 1,
+   "explanation": "Pronoun: a word used in place of a noun. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-general-mathematics-001",
+   "exam": "GCE",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Arithmetic",
+   "prompt": "What is 3 + 5 x 4?",
+   "options": [
+    "19",
+    "27",
+    "23",
+    "28"
+   ],
+   "answer_index": 2,
+   "explanation": "Multiply first: 5 x 4 = 20; then add 3 to get 23.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-general-mathematics-002",
+   "exam": "GCE",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Algebra",
+   "prompt": "If x + 4 = 16, what is the value of x?",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "16"
+   ],
+   "answer_index": 1,
+   "explanation": "Subtract 4 from both sides: x = 16 - 4 = 12.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-general-mathematics-003",
+   "exam": "GCE",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Algebra",
+   "prompt": "If 5x = 35, what is the value of x?",
+   "options": [
+    "6",
+    "8",
+    "12",
+    "7"
+   ],
+   "answer_index": 3,
+   "explanation": "Divide both sides by 5: x = 35/5 = 7.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-general-mathematics-004",
+   "exam": "GCE",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Percentages",
+   "prompt": "What is 25% of 200?",
+   "options": [
+    "50",
+    "40",
+    "60",
+    "70"
+   ],
+   "answer_index": 0,
+   "explanation": "25% of 200 = 25/100 x 200 = 50.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-general-mathematics-005",
+   "exam": "GCE",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Indices and roots",
+   "prompt": "What is 8 squared?",
+   "options": [
+    "56",
+    "72",
+    "64",
+    "16"
+   ],
+   "answer_index": 2,
+   "explanation": "8 squared = 8 x 8 = 64.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-biology-001",
+   "exam": "GCE",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "Which of the following is best described as the organelle where most aerobic respiration and ATP production occur?",
+   "options": [
+    "Mitochondrion",
+    "Chloroplast",
+    "Nucleus",
+    "Osmosis"
+   ],
+   "answer_index": 0,
+   "explanation": "Mitochondrion: the organelle where most aerobic respiration and ATP production occur. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-biology-002",
+   "exam": "GCE",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "The term that refers to the organelle in plant cells where photosynthesis takes place is",
+   "options": [
+    "Ribosome",
+    "Cell membrane",
+    "Chloroplast",
+    "Diffusion"
+   ],
+   "answer_index": 2,
+   "explanation": "Chloroplast: the organelle in plant cells where photosynthesis takes place. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-biology-003",
+   "exam": "GCE",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "Which concept means the cell structure where proteins are synthesised?",
+   "options": [
+    "Nucleus",
+    "Ribosome",
+    "Osmosis",
+    "Photosynthesis"
+   ],
+   "answer_index": 1,
+   "explanation": "Ribosome: the cell structure where proteins are synthesised. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-biology-004",
+   "exam": "GCE",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "The best definition of 'mitochondrion' is",
+   "options": [
+    "The organelle in plant cells where photosynthesis takes place",
+    "The cell structure that contains most of the genetic material and controls cell activities",
+    "The movement of water molecules from a dilute solution to a more concentrated solution through a selectively permeable membrane",
+    "The organelle where most aerobic respiration and ATP production occur"
+   ],
+   "answer_index": 3,
+   "explanation": "Mitochondrion: the organelle where most aerobic respiration and ATP production occur. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-biology-005",
+   "exam": "GCE",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell biology",
+   "prompt": "What does the term 'chloroplast' mean?",
+   "options": [
+    "The organelle in plant cells where photosynthesis takes place",
+    "The cell structure where proteins are synthesised",
+    "The selectively permeable boundary that controls movement of substances into and out of a cell",
+    "The net movement of particles from a region of higher concentration to a region of lower concentration"
+   ],
+   "answer_index": 0,
+   "explanation": "Chloroplast: the organelle in plant cells where photosynthesis takes place. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-chemistry-001",
+   "exam": "GCE",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Atomic structure",
+   "prompt": "Which of the following is best described as the smallest particle of an element that retains the chemical properties of that element?",
+   "options": [
+    "Molecule",
+    "Isotope",
+    "Alkali",
+    "Atom"
+   ],
+   "answer_index": 3,
+   "explanation": "Atom: the smallest particle of an element that retains the chemical properties of that element. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-chemistry-002",
+   "exam": "GCE",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Atomic structure",
+   "prompt": "The term that refers to two or more atoms chemically joined together is",
+   "options": [
+    "Molecule",
+    "Ion",
+    "Acid",
+    "PH"
+   ],
+   "answer_index": 0,
+   "explanation": "Molecule: two or more atoms chemically joined together. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-chemistry-003",
+   "exam": "GCE",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Atomic structure",
+   "prompt": "Which concept means an atom or group of atoms with an overall electric charge?",
+   "options": [
+    "Isotope",
+    "Alkali",
+    "Ion",
+    "Oxidation"
+   ],
+   "answer_index": 2,
+   "explanation": "Ion: an atom or group of atoms with an overall electric charge. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-chemistry-004",
+   "exam": "GCE",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Atomic structure",
+   "prompt": "The best definition of 'atom' is",
+   "options": [
+    "Two or more atoms chemically joined together",
+    "The smallest particle of an element that retains the chemical properties of that element",
+    "Atoms of the same element with the same proton number but different neutron numbers",
+    "A soluble base that produces hydroxide ions in aqueous solution and has a pH above 7"
+   ],
+   "answer_index": 1,
+   "explanation": "Atom: the smallest particle of an element that retains the chemical properties of that element. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-chemistry-005",
+   "exam": "GCE",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Atomic structure",
+   "prompt": "What does the term 'molecule' mean?",
+   "options": [
+    "An atom or group of atoms with an overall electric charge",
+    "A substance that produces hydrogen ions in aqueous solution and has a pH below 7",
+    "A scale used to measure how acidic or alkaline a solution is",
+    "Two or more atoms chemically joined together"
+   ],
+   "answer_index": 3,
+   "explanation": "Molecule: two or more atoms chemically joined together. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-physics-001",
+   "exam": "GCE",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Motion",
+   "prompt": "Which of the following is best described as the rate of change of displacement in a given direction?",
+   "options": [
+    "Acceleration",
+    "Velocity",
+    "Momentum",
+    "Gravitational potential energy"
+   ],
+   "answer_index": 1,
+   "explanation": "Velocity: the rate of change of displacement in a given direction. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-physics-002",
+   "exam": "GCE",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Motion",
+   "prompt": "The term that refers to the rate of change of velocity with time is",
+   "options": [
+    "Force",
+    "Kinetic energy",
+    "Power",
+    "Acceleration"
+   ],
+   "answer_index": 3,
+   "explanation": "Acceleration: the rate of change of velocity with time. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-physics-003",
+   "exam": "GCE",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Forces",
+   "prompt": "Which concept means a push or pull that can change the motion or shape of an object?",
+   "options": [
+    "Force",
+    "Momentum",
+    "Gravitational potential energy",
+    "Pressure"
+   ],
+   "answer_index": 0,
+   "explanation": "Force: a push or pull that can change the motion or shape of an object. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-physics-004",
+   "exam": "GCE",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Motion",
+   "prompt": "The best definition of 'velocity' is",
+   "options": [
+    "The rate of change of velocity with time",
+    "The product of the mass and velocity of a moving object",
+    "The rate of change of displacement in a given direction",
+    "The energy stored in an object because of its height above a reference level"
+   ],
+   "answer_index": 2,
+   "explanation": "Velocity: the rate of change of displacement in a given direction. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-physics-005",
+   "exam": "GCE",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Motion",
+   "prompt": "What does the term 'acceleration' mean?",
+   "options": [
+    "A push or pull that can change the motion or shape of an object",
+    "The rate of change of velocity with time",
+    "The energy possessed by an object because of its motion",
+    "The rate at which work is done or energy is transferred"
+   ],
+   "answer_index": 1,
+   "explanation": "Acceleration: the rate of change of velocity with time. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-government-001",
+   "exam": "GCE",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Constitution",
+   "prompt": "Which of the following is best described as the fundamental body of rules that governs how a state is organised and run?",
+   "options": [
+    "Democracy",
+    "Unitary system",
+    "Constitution",
+    "Rule of law"
+   ],
+   "answer_index": 2,
+   "explanation": "Constitution: the fundamental body of rules that governs how a state is organised and run. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-government-002",
+   "exam": "GCE",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Democracy",
+   "prompt": "The term that refers to a system of government in which citizens choose their leaders through elections is",
+   "options": [
+    "Federalism",
+    "Democracy",
+    "Separation of powers",
+    "Sovereignty"
+   ],
+   "answer_index": 1,
+   "explanation": "Democracy: a system of government in which citizens choose their leaders through elections. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-government-003",
+   "exam": "GCE",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Federalism",
+   "prompt": "Which concept means a system in which power is shared between a central government and regional units?",
+   "options": [
+    "Unitary system",
+    "Rule of law",
+    "Legislature",
+    "Federalism"
+   ],
+   "answer_index": 3,
+   "explanation": "Federalism: a system in which power is shared between a central government and regional units. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-government-004",
+   "exam": "GCE",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Constitution",
+   "prompt": "The best definition of 'constitution' is",
+   "options": [
+    "The fundamental body of rules that governs how a state is organised and run",
+    "A system of government in which citizens choose their leaders through elections",
+    "A system in which most governmental power is concentrated in the central government",
+    "The principle that everyone, including leaders, is subject to the law"
+   ],
+   "answer_index": 0,
+   "explanation": "Constitution: the fundamental body of rules that governs how a state is organised and run. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-government-005",
+   "exam": "GCE",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Democracy",
+   "prompt": "What does the term 'democracy' mean?",
+   "options": [
+    "A system in which power is shared between a central government and regional units",
+    "The division of governmental authority among the legislature, executive and judiciary",
+    "A system of government in which citizens choose their leaders through elections",
+    "The supreme authority of a state to govern itself without external control"
+   ],
+   "answer_index": 2,
+   "explanation": "Democracy: a system of government in which citizens choose their leaders through elections. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-economics-001",
+   "exam": "GCE",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand and supply",
+   "prompt": "Which of the following is best described as the quantity of a good consumers are willing and able to buy at each price over a period?",
+   "options": [
+    "Demand",
+    "Supply",
+    "Price elasticity of demand",
+    "Deflation"
+   ],
+   "answer_index": 0,
+   "explanation": "Demand: the quantity of a good consumers are willing and able to buy at each price over a period. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-economics-002",
+   "exam": "GCE",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand and supply",
+   "prompt": "The term that refers to the quantity of a good producers are willing and able to offer for sale at each price over a period is",
+   "options": [
+    "Equilibrium price",
+    "Inflation",
+    "Supply",
+    "Gross domestic product"
+   ],
+   "answer_index": 2,
+   "explanation": "Supply: the quantity of a good producers are willing and able to offer for sale at each price over a period. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-economics-003",
+   "exam": "GCE",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand and supply",
+   "prompt": "Which concept means the price at which quantity demanded equals quantity supplied?",
+   "options": [
+    "Price elasticity of demand",
+    "Equilibrium price",
+    "Deflation",
+    "Unemployment"
+   ],
+   "answer_index": 1,
+   "explanation": "Equilibrium price: the price at which quantity demanded equals quantity supplied. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-economics-004",
+   "exam": "GCE",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand and supply",
+   "prompt": "The best definition of 'demand' is",
+   "options": [
+    "The quantity of a good producers are willing and able to offer for sale at each price over a period",
+    "The responsiveness of quantity demanded to a change in price",
+    "A sustained general fall in the prices of goods and services",
+    "The quantity of a good consumers are willing and able to buy at each price over a period"
+   ],
+   "answer_index": 3,
+   "explanation": "Demand: the quantity of a good consumers are willing and able to buy at each price over a period. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-economics-005",
+   "exam": "GCE",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Demand and supply",
+   "prompt": "What does the term 'supply' mean?",
+   "options": [
+    "The quantity of a good producers are willing and able to offer for sale at each price over a period",
+    "The price at which quantity demanded equals quantity supplied",
+    "A sustained general rise in the prices of goods and services",
+    "The total value of final goods and services produced within a country in a year"
+   ],
+   "answer_index": 0,
+   "explanation": "Supply: the quantity of a good producers are willing and able to offer for sale at each price over a period. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-literature-in-english-001",
+   "exam": "GCE",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Prose",
+   "prompt": "Which of the following is best described as the main character around whom the central action of a story revolves?",
+   "options": [
+    "Antagonist",
+    "Setting",
+    "Conflict",
+    "Protagonist"
+   ],
+   "answer_index": 3,
+   "explanation": "Protagonist: the main character around whom the central action of a story revolves. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-literature-in-english-002",
+   "exam": "GCE",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Prose",
+   "prompt": "The term that refers to the character or force that opposes the protagonist is",
+   "options": [
+    "Antagonist",
+    "Plot",
+    "Theme",
+    "Climax"
+   ],
+   "answer_index": 0,
+   "explanation": "Antagonist: the character or force that opposes the protagonist. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-literature-in-english-003",
+   "exam": "GCE",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Prose",
+   "prompt": "Which concept means the organised sequence of events in a story or play?",
+   "options": [
+    "Setting",
+    "Conflict",
+    "Plot",
+    "Denouement"
+   ],
+   "answer_index": 2,
+   "explanation": "Plot: the organised sequence of events in a story or play. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-literature-in-english-004",
+   "exam": "GCE",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Prose",
+   "prompt": "The best definition of 'protagonist' is",
+   "options": [
+    "The character or force that opposes the protagonist",
+    "The main character around whom the central action of a story revolves",
+    "The time and place in which the events of a work occur",
+    "The struggle between opposing forces or characters in a work"
+   ],
+   "answer_index": 1,
+   "explanation": "Protagonist: the main character around whom the central action of a story revolves. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-literature-in-english-005",
+   "exam": "GCE",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Prose",
+   "prompt": "What does the term 'antagonist' mean?",
+   "options": [
+    "The organised sequence of events in a story or play",
+    "The central idea or message explored in a literary work",
+    "The turning point of highest tension in a story or play",
+    "The character or force that opposes the protagonist"
+   ],
+   "answer_index": 3,
+   "explanation": "Antagonist: the character or force that opposes the protagonist. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-001",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Differentiation",
+   "prompt": "What is the derivative of 3x^2 with respect to x?",
+   "options": [
+    "3x",
+    "6x",
+    "6x^2",
+    "x^3"
+   ],
+   "answer_index": 1,
+   "explanation": "d/dx(3x^2) = 2 x 3x = 6x.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-002",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Integration",
+   "prompt": "What is the integral of 2x with respect to x?",
+   "options": [
+    "2 + c",
+    "2x^2 + c",
+    "x + c",
+    "x^2 + c"
+   ],
+   "answer_index": 3,
+   "explanation": "Integrating 2x gives 2x^2/2 + c = x^2 + c.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-003",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Matrices",
+   "prompt": "What is the determinant of the matrix [[2, 3], [1, 4]]?",
+   "options": [
+    "5",
+    "8",
+    "11",
+    "-5"
+   ],
+   "answer_index": 0,
+   "explanation": "Determinant = 2x4 - 3x1 = 8 - 3 = 5.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-004",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Vectors",
+   "prompt": "What is the magnitude of the vector (3, 4)?",
+   "options": [
+    "7",
+    "12",
+    "5",
+    "25"
+   ],
+   "answer_index": 2,
+   "explanation": "Magnitude = sqrt(3^2 + 4^2) = sqrt(25) = 5.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-005",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Logarithms",
+   "prompt": "What is log2(32)?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "16"
+   ],
+   "answer_index": 1,
+   "explanation": "2^5 = 32, so log2(32) = 5.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-006",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Binomial expansion",
+   "prompt": "What is the binomial coefficient C(5, 2)?",
+   "options": [
+    "5",
+    "20",
+    "25",
+    "10"
+   ],
+   "answer_index": 3,
+   "explanation": "C(5,2) = 5!/(2!3!) = 10.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-007",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Complex numbers",
+   "prompt": "What is the modulus of the complex number 3 + 4i?",
+   "options": [
+    "5",
+    "7",
+    "1",
+    "25"
+   ],
+   "answer_index": 0,
+   "explanation": "Modulus = sqrt(3^2 + 4^2) = 5.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-008",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Sequences",
+   "prompt": "The first term of an arithmetic sequence is 4 and the common difference is 3. What is the 10th term?",
+   "options": [
+    "30",
+    "34",
+    "31",
+    "40"
+   ],
+   "answer_index": 2,
+   "explanation": "10th term = 4 + 9x3 = 31.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-009",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Sequences",
+   "prompt": "What is the sum of the geometric series 2 + 4 + 8 + 16?",
+   "options": [
+    "28",
+    "30",
+    "32",
+    "26"
+   ],
+   "answer_index": 1,
+   "explanation": "2 + 4 + 8 + 16 = 30.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-further-mathematics-010",
+   "exam": "GCE",
+   "subject_slug": "further-mathematics",
+   "subject": "Further Mathematics",
+   "year_style": 2024,
+   "topic": "Trigonometry",
+   "prompt": "What is the derivative of sin x with respect to x?",
+   "options": [
+    "-cos x",
+    "sin x",
+    "tan x",
+    "cos x"
+   ],
+   "answer_index": 3,
+   "explanation": "The derivative of sin x is cos x.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-001",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Teachings of Jesus",
+   "prompt": "Which of the following is best described as a short story told by Jesus to teach a moral or spiritual lesson?",
+   "options": [
+    "Parable",
+    "Disciple",
+    "Gospel",
+    "Prophet"
+   ],
+   "answer_index": 0,
+   "explanation": "Parable: a short story told by Jesus to teach a moral or spiritual lesson. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-002",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Early church",
+   "prompt": "The term that refers to a follower and learner of Jesus is",
+   "options": [
+    "Apostle",
+    "Covenant",
+    "Disciple",
+    "Baptism"
+   ],
+   "answer_index": 2,
+   "explanation": "Disciple: a follower and learner of Jesus. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-003",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Early church",
+   "prompt": "Which concept means one of the twelve men chosen by Jesus and sent out to preach?",
+   "options": [
+    "Gospel",
+    "Apostle",
+    "Prophet",
+    "Parable"
+   ],
+   "answer_index": 1,
+   "explanation": "Apostle: one of the twelve men chosen by Jesus and sent out to preach. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-004",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "New Testament",
+   "prompt": "Which option correctly matches this description: an account of the life, death and resurrection of Jesus Christ?",
+   "options": [
+    "Covenant",
+    "Baptism",
+    "Disciple",
+    "Gospel"
+   ],
+   "answer_index": 3,
+   "explanation": "Gospel: an account of the life, death and resurrection of Jesus Christ. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-005",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Old Testament",
+   "prompt": "Which of the following is best described as a solemn agreement between God and His people?",
+   "options": [
+    "Covenant",
+    "Prophet",
+    "Parable",
+    "Apostle"
+   ],
+   "answer_index": 0,
+   "explanation": "Covenant: a solemn agreement between God and His people. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-006",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Old Testament",
+   "prompt": "The term that refers to a person chosen by God to deliver His message to the people is",
+   "options": [
+    "Baptism",
+    "Disciple",
+    "Prophet",
+    "Gospel"
+   ],
+   "answer_index": 2,
+   "explanation": "Prophet: a person chosen by God to deliver His message to the people. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-007",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Christian practice",
+   "prompt": "Which concept means the Christian rite of initiation with water symbolising cleansing and new life?",
+   "options": [
+    "Parable",
+    "Baptism",
+    "Apostle",
+    "Covenant"
+   ],
+   "answer_index": 1,
+   "explanation": "Baptism: the Christian rite of initiation with water symbolising cleansing and new life. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-008",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Teachings of Jesus",
+   "prompt": "The best definition of 'parable' is",
+   "options": [
+    "A follower and learner of Jesus",
+    "An account of the life, death and resurrection of Jesus Christ",
+    "A person chosen by God to deliver His message to the people",
+    "A short story told by Jesus to teach a moral or spiritual lesson"
+   ],
+   "answer_index": 3,
+   "explanation": "Parable: a short story told by Jesus to teach a moral or spiritual lesson. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-009",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Early church",
+   "prompt": "What does the term 'disciple' mean?",
+   "options": [
+    "A follower and learner of Jesus",
+    "One of the twelve men chosen by Jesus and sent out to preach",
+    "A solemn agreement between God and His people",
+    "The Christian rite of initiation with water symbolising cleansing and new life"
+   ],
+   "answer_index": 0,
+   "explanation": "Disciple: a follower and learner of Jesus. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-christian-religious-studies-010",
+   "exam": "GCE",
+   "subject_slug": "christian-religious-studies",
+   "subject": "Christian Religious Studies",
+   "year_style": 2024,
+   "topic": "Early church",
+   "prompt": "Which statement best defines 'apostle'?",
+   "options": [
+    "An account of the life, death and resurrection of Jesus Christ",
+    "A person chosen by God to deliver His message to the people",
+    "One of the twelve men chosen by Jesus and sent out to preach",
+    "A short story told by Jesus to teach a moral or spiritual lesson"
+   ],
+   "answer_index": 2,
+   "explanation": "Apostle: one of the twelve men chosen by Jesus and sent out to preach. The other options describe different Christian Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-001",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Quranic studies",
+   "prompt": "Which of the following is best described as the holy book of Islam revealed to Prophet Muhammad?",
+   "options": [
+    "Hadith",
+    "Qur'an",
+    "Zakat",
+    "Hajj"
+   ],
+   "answer_index": 1,
+   "explanation": "Qur'an: the holy book of Islam revealed to Prophet Muhammad. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-002",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Hadith",
+   "prompt": "The term that refers to the recorded sayings and actions of Prophet Muhammad is",
+   "options": [
+    "Salah",
+    "Sawm",
+    "Mosque",
+    "Hadith"
+   ],
+   "answer_index": 3,
+   "explanation": "Hadith: the recorded sayings and actions of Prophet Muhammad. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-003",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "Which concept means the obligatory prayer performed five times daily by Muslims?",
+   "options": [
+    "Salah",
+    "Zakat",
+    "Hajj",
+    "Qur'an"
+   ],
+   "answer_index": 0,
+   "explanation": "Salah: the obligatory prayer performed five times daily by Muslims. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-004",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "Which option correctly matches this description: the obligatory giving of a portion of wealth to the poor?",
+   "options": [
+    "Sawm",
+    "Mosque",
+    "Zakat",
+    "Hadith"
+   ],
+   "answer_index": 2,
+   "explanation": "Zakat: the obligatory giving of a portion of wealth to the poor. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-005",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "Which of the following is best described as fasting from dawn to sunset during the month of Ramadan?",
+   "options": [
+    "Hajj",
+    "Sawm",
+    "Qur'an",
+    "Salah"
+   ],
+   "answer_index": 1,
+   "explanation": "Sawm: fasting from dawn to sunset during the month of Ramadan. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-006",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "The term that refers to the pilgrimage to Makkah required once in a lifetime for those who are able is",
+   "options": [
+    "Mosque",
+    "Hadith",
+    "Zakat",
+    "Hajj"
+   ],
+   "answer_index": 3,
+   "explanation": "Hajj: the pilgrimage to Makkah required once in a lifetime for those who are able. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-007",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Places of worship",
+   "prompt": "Which concept means a place of worship for Muslims?",
+   "options": [
+    "Mosque",
+    "Qur'an",
+    "Salah",
+    "Sawm"
+   ],
+   "answer_index": 0,
+   "explanation": "Mosque: a place of worship for Muslims. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-008",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Quranic studies",
+   "prompt": "The best definition of 'Qur'an' is",
+   "options": [
+    "The recorded sayings and actions of Prophet Muhammad",
+    "The obligatory giving of a portion of wealth to the poor",
+    "The holy book of Islam revealed to Prophet Muhammad",
+    "The pilgrimage to Makkah required once in a lifetime for those who are able"
+   ],
+   "answer_index": 2,
+   "explanation": "Qur'an: the holy book of Islam revealed to Prophet Muhammad. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-009",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Hadith",
+   "prompt": "What does the term 'Hadith' mean?",
+   "options": [
+    "The obligatory prayer performed five times daily by Muslims",
+    "The recorded sayings and actions of Prophet Muhammad",
+    "Fasting from dawn to sunset during the month of Ramadan",
+    "A place of worship for Muslims"
+   ],
+   "answer_index": 1,
+   "explanation": "Hadith: the recorded sayings and actions of Prophet Muhammad. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-islamic-religious-studies-010",
+   "exam": "GCE",
+   "subject_slug": "islamic-religious-studies",
+   "subject": "Islamic Religious Studies",
+   "year_style": 2024,
+   "topic": "Pillars of Islam",
+   "prompt": "Which statement best defines 'Salah'?",
+   "options": [
+    "The obligatory giving of a portion of wealth to the poor",
+    "The pilgrimage to Makkah required once in a lifetime for those who are able",
+    "The holy book of Islam revealed to Prophet Muhammad",
+    "The obligatory prayer performed five times daily by Muslims"
+   ],
+   "answer_index": 3,
+   "explanation": "Salah: the obligatory prayer performed five times daily by Muslims. The other options describe different Islamic Religious Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-001",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical evidence",
+   "prompt": "Which of the following is best described as a first-hand account or record created at the time of an event?",
+   "options": [
+    "Primary source",
+    "Secondary source",
+    "Independence",
+    "Oral tradition"
+   ],
+   "answer_index": 0,
+   "explanation": "Primary source: a first-hand account or record created at the time of an event. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-002",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical evidence",
+   "prompt": "The term that refers to an account produced later by someone who did not witness the event is",
+   "options": [
+    "Colonialism",
+    "Artefact",
+    "Secondary source",
+    "Empire"
+   ],
+   "answer_index": 2,
+   "explanation": "Secondary source: an account produced later by someone who did not witness the event. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-003",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Colonial history",
+   "prompt": "Which concept means the practice of one country taking control of another territory and its people?",
+   "options": [
+    "Independence",
+    "Colonialism",
+    "Oral tradition",
+    "Primary source"
+   ],
+   "answer_index": 1,
+   "explanation": "Colonialism: the practice of one country taking control of another territory and its people. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-004",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Nationalism",
+   "prompt": "Which option correctly matches this description: freedom of a country from foreign rule and control?",
+   "options": [
+    "Artefact",
+    "Empire",
+    "Secondary source",
+    "Independence"
+   ],
+   "answer_index": 3,
+   "explanation": "Independence: freedom of a country from foreign rule and control. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-005",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical evidence",
+   "prompt": "Which of the following is best described as an object made by humans that provides evidence about the past?",
+   "options": [
+    "Artefact",
+    "Oral tradition",
+    "Primary source",
+    "Colonialism"
+   ],
+   "answer_index": 0,
+   "explanation": "Artefact: an object made by humans that provides evidence about the past. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-006",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical evidence",
+   "prompt": "The term that refers to history passed down by word of mouth from generation to generation is",
+   "options": [
+    "Empire",
+    "Secondary source",
+    "Oral tradition",
+    "Independence"
+   ],
+   "answer_index": 2,
+   "explanation": "Oral tradition: history passed down by word of mouth from generation to generation. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-007",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Pre-colonial states",
+   "prompt": "Which concept means a large group of states or territories ruled by a single authority?",
+   "options": [
+    "Primary source",
+    "Empire",
+    "Colonialism",
+    "Artefact"
+   ],
+   "answer_index": 1,
+   "explanation": "Empire: a large group of states or territories ruled by a single authority. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-008",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical evidence",
+   "prompt": "The best definition of 'primary source' is",
+   "options": [
+    "An account produced later by someone who did not witness the event",
+    "Freedom of a country from foreign rule and control",
+    "History passed down by word of mouth from generation to generation",
+    "A first-hand account or record created at the time of an event"
+   ],
+   "answer_index": 3,
+   "explanation": "Primary source: a first-hand account or record created at the time of an event. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-009",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Historical evidence",
+   "prompt": "What does the term 'secondary source' mean?",
+   "options": [
+    "An account produced later by someone who did not witness the event",
+    "The practice of one country taking control of another territory and its people",
+    "An object made by humans that provides evidence about the past",
+    "A large group of states or territories ruled by a single authority"
+   ],
+   "answer_index": 0,
+   "explanation": "Secondary source: an account produced later by someone who did not witness the event. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-history-010",
+   "exam": "GCE",
+   "subject_slug": "history",
+   "subject": "History",
+   "year_style": 2024,
+   "topic": "Colonial history",
+   "prompt": "Which statement best defines 'colonialism'?",
+   "options": [
+    "Freedom of a country from foreign rule and control",
+    "History passed down by word of mouth from generation to generation",
+    "The practice of one country taking control of another territory and its people",
+    "A first-hand account or record created at the time of an event"
+   ],
+   "answer_index": 2,
+   "explanation": "Colonialism: the practice of one country taking control of another territory and its people. The other options describe different History concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-001",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "Which of the following is best described as the angular distance of a place north or south of the Equator?",
+   "options": [
+    "Longitude",
+    "Latitude",
+    "Weathering",
+    "Weather"
+   ],
+   "answer_index": 1,
+   "explanation": "Latitude: the angular distance of a place north or south of the Equator. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-002",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "The term that refers to the angular distance of a place east or west of the Prime Meridian is",
+   "options": [
+    "Erosion",
+    "Climate",
+    "Population density",
+    "Longitude"
+   ],
+   "answer_index": 3,
+   "explanation": "Longitude: the angular distance of a place east or west of the Prime Meridian. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-003",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Landforms",
+   "prompt": "Which concept means the wearing away and removal of rock and soil by water, wind or ice?",
+   "options": [
+    "Erosion",
+    "Weathering",
+    "Weather",
+    "Latitude"
+   ],
+   "answer_index": 0,
+   "explanation": "Erosion: the wearing away and removal of rock and soil by water, wind or ice. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-004",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Landforms",
+   "prompt": "Which option correctly matches this description: the breakdown of rocks in place by physical, chemical or biological action?",
+   "options": [
+    "Climate",
+    "Population density",
+    "Weathering",
+    "Longitude"
+   ],
+   "answer_index": 2,
+   "explanation": "Weathering: the breakdown of rocks in place by physical, chemical or biological action. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-005",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Climate",
+   "prompt": "Which of the following is best described as the average weather conditions of a place over a long period?",
+   "options": [
+    "Weather",
+    "Climate",
+    "Latitude",
+    "Erosion"
+   ],
+   "answer_index": 1,
+   "explanation": "Climate: the average weather conditions of a place over a long period. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-006",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Climate",
+   "prompt": "The term that refers to the day-to-day condition of the atmosphere at a place is",
+   "options": [
+    "Population density",
+    "Longitude",
+    "Weathering",
+    "Weather"
+   ],
+   "answer_index": 3,
+   "explanation": "Weather: the day-to-day condition of the atmosphere at a place. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-007",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Population",
+   "prompt": "Which concept means the average number of people living in a given area?",
+   "options": [
+    "Population density",
+    "Latitude",
+    "Erosion",
+    "Climate"
+   ],
+   "answer_index": 0,
+   "explanation": "Population density: the average number of people living in a given area. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-008",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "The best definition of 'latitude' is",
+   "options": [
+    "The angular distance of a place east or west of the Prime Meridian",
+    "The breakdown of rocks in place by physical, chemical or biological action",
+    "The angular distance of a place north or south of the Equator",
+    "The day-to-day condition of the atmosphere at a place"
+   ],
+   "answer_index": 2,
+   "explanation": "Latitude: the angular distance of a place north or south of the Equator. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-009",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Map work",
+   "prompt": "What does the term 'longitude' mean?",
+   "options": [
+    "The wearing away and removal of rock and soil by water, wind or ice",
+    "The angular distance of a place east or west of the Prime Meridian",
+    "The average weather conditions of a place over a long period",
+    "The average number of people living in a given area"
+   ],
+   "answer_index": 1,
+   "explanation": "Longitude: the angular distance of a place east or west of the Prime Meridian. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-geography-010",
+   "exam": "GCE",
+   "subject_slug": "geography",
+   "subject": "Geography",
+   "year_style": 2024,
+   "topic": "Landforms",
+   "prompt": "Which statement best defines 'erosion'?",
+   "options": [
+    "The breakdown of rocks in place by physical, chemical or biological action",
+    "The day-to-day condition of the atmosphere at a place",
+    "The angular distance of a place north or south of the Equator",
+    "The wearing away and removal of rock and soil by water, wind or ice"
+   ],
+   "answer_index": 3,
+   "explanation": "Erosion: the wearing away and removal of rock and soil by water, wind or ice. The other options describe different Geography concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-001",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "Which of the following is best described as a trader who buys goods in bulk from producers and sells to retailers?",
+   "options": [
+    "Wholesaler",
+    "Retailer",
+    "Export",
+    "Banking"
+   ],
+   "answer_index": 0,
+   "explanation": "Wholesaler: a trader who buys goods in bulk from producers and sells to retailers. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-002",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "The term that refers to a trader who sells goods in small quantities directly to final consumers is",
+   "options": [
+    "Import",
+    "Insurance",
+    "Retailer",
+    "Advertising"
+   ],
+   "answer_index": 2,
+   "explanation": "Retailer: a trader who sells goods in small quantities directly to final consumers. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-003",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "International trade",
+   "prompt": "Which concept means goods or services brought into a country from another country?",
+   "options": [
+    "Export",
+    "Import",
+    "Banking",
+    "Wholesaler"
+   ],
+   "answer_index": 1,
+   "explanation": "Import: goods or services brought into a country from another country. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-004",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "International trade",
+   "prompt": "Which option correctly matches this description: goods or services sold by a country to another country?",
+   "options": [
+    "Insurance",
+    "Advertising",
+    "Retailer",
+    "Export"
+   ],
+   "answer_index": 3,
+   "explanation": "Export: goods or services sold by a country to another country. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-005",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "Which of the following is best described as a contract that provides compensation for specified losses in return for a premium?",
+   "options": [
+    "Insurance",
+    "Banking",
+    "Wholesaler",
+    "Import"
+   ],
+   "answer_index": 0,
+   "explanation": "Insurance: a contract that provides compensation for specified losses in return for a premium. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-006",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "The term that refers to the business of keeping money safely, lending and providing payment services is",
+   "options": [
+    "Advertising",
+    "Retailer",
+    "Banking",
+    "Export"
+   ],
+   "answer_index": 2,
+   "explanation": "Banking: the business of keeping money safely, lending and providing payment services. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-007",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Aids to trade",
+   "prompt": "Which concept means paid communication used to inform and persuade buyers about goods or services?",
+   "options": [
+    "Wholesaler",
+    "Advertising",
+    "Import",
+    "Insurance"
+   ],
+   "answer_index": 1,
+   "explanation": "Advertising: paid communication used to inform and persuade buyers about goods or services. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-008",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "The best definition of 'wholesaler' is",
+   "options": [
+    "A trader who sells goods in small quantities directly to final consumers",
+    "Goods or services sold by a country to another country",
+    "The business of keeping money safely, lending and providing payment services",
+    "A trader who buys goods in bulk from producers and sells to retailers"
+   ],
+   "answer_index": 3,
+   "explanation": "Wholesaler: a trader who buys goods in bulk from producers and sells to retailers. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-009",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "What does the term 'retailer' mean?",
+   "options": [
+    "A trader who sells goods in small quantities directly to final consumers",
+    "Goods or services brought into a country from another country",
+    "A contract that provides compensation for specified losses in return for a premium",
+    "Paid communication used to inform and persuade buyers about goods or services"
+   ],
+   "answer_index": 0,
+   "explanation": "Retailer: a trader who sells goods in small quantities directly to final consumers. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-commerce-010",
+   "exam": "GCE",
+   "subject_slug": "commerce",
+   "subject": "Commerce",
+   "year_style": 2024,
+   "topic": "International trade",
+   "prompt": "Which statement best defines 'import'?",
+   "options": [
+    "Goods or services sold by a country to another country",
+    "The business of keeping money safely, lending and providing payment services",
+    "Goods or services brought into a country from another country",
+    "A trader who buys goods in bulk from producers and sells to retailers"
+   ],
+   "answer_index": 2,
+   "explanation": "Import: goods or services brought into a country from another country. The other options describe different Commerce concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-001",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Double entry",
+   "prompt": "Which of the following is best described as an entry on the left side of an account recording increases in assets or expenses?",
+   "options": [
+    "Credit",
+    "Debit",
+    "Trial balance",
+    "Asset"
+   ],
+   "answer_index": 1,
+   "explanation": "Debit: an entry on the left side of an account recording increases in assets or expenses. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-002",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Double entry",
+   "prompt": "The term that refers to an entry on the right side of an account recording increases in liabilities, capital or income is",
+   "options": [
+    "Ledger",
+    "Statement of financial position",
+    "Liability",
+    "Credit"
+   ],
+   "answer_index": 3,
+   "explanation": "Credit: an entry on the right side of an account recording increases in liabilities, capital or income. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-003",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Books of account",
+   "prompt": "Which concept means the principal book of account containing all the accounts of a business?",
+   "options": [
+    "Ledger",
+    "Trial balance",
+    "Asset",
+    "Debit"
+   ],
+   "answer_index": 0,
+   "explanation": "Ledger: the principal book of account containing all the accounts of a business. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-004",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Final accounts",
+   "prompt": "Which option correctly matches this description: a list of ledger balances used to check the arithmetic accuracy of double entry?",
+   "options": [
+    "Statement of financial position",
+    "Liability",
+    "Trial balance",
+    "Credit"
+   ],
+   "answer_index": 2,
+   "explanation": "Trial balance: a list of ledger balances used to check the arithmetic accuracy of double entry. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-005",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Final accounts",
+   "prompt": "Which of the following is best described as a statement showing the assets, liabilities and capital of a business at a date?",
+   "options": [
+    "Asset",
+    "Statement of financial position",
+    "Debit",
+    "Ledger"
+   ],
+   "answer_index": 1,
+   "explanation": "Statement of financial position: a statement showing the assets, liabilities and capital of a business at a date. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-006",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Accounting equation",
+   "prompt": "The term that refers to a resource owned or controlled by a business that has economic value is",
+   "options": [
+    "Liability",
+    "Credit",
+    "Trial balance",
+    "Asset"
+   ],
+   "answer_index": 3,
+   "explanation": "Asset: a resource owned or controlled by a business that has economic value. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-007",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Accounting equation",
+   "prompt": "Which concept means an amount owed by a business to outsiders?",
+   "options": [
+    "Liability",
+    "Debit",
+    "Ledger",
+    "Statement of financial position"
+   ],
+   "answer_index": 0,
+   "explanation": "Liability: an amount owed by a business to outsiders. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-008",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Double entry",
+   "prompt": "The best definition of 'debit' is",
+   "options": [
+    "An entry on the right side of an account recording increases in liabilities, capital or income",
+    "A list of ledger balances used to check the arithmetic accuracy of double entry",
+    "An entry on the left side of an account recording increases in assets or expenses",
+    "A resource owned or controlled by a business that has economic value"
+   ],
+   "answer_index": 2,
+   "explanation": "Debit: an entry on the left side of an account recording increases in assets or expenses. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-009",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Double entry",
+   "prompt": "What does the term 'credit' mean?",
+   "options": [
+    "The principal book of account containing all the accounts of a business",
+    "An entry on the right side of an account recording increases in liabilities, capital or income",
+    "A statement showing the assets, liabilities and capital of a business at a date",
+    "An amount owed by a business to outsiders"
+   ],
+   "answer_index": 1,
+   "explanation": "Credit: an entry on the right side of an account recording increases in liabilities, capital or income. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-financial-accounting-010",
+   "exam": "GCE",
+   "subject_slug": "financial-accounting",
+   "subject": "Financial Accounting",
+   "year_style": 2024,
+   "topic": "Books of account",
+   "prompt": "Which statement best defines 'ledger'?",
+   "options": [
+    "A list of ledger balances used to check the arithmetic accuracy of double entry",
+    "A resource owned or controlled by a business that has economic value",
+    "An entry on the left side of an account recording increases in assets or expenses",
+    "The principal book of account containing all the accounts of a business"
+   ],
+   "answer_index": 3,
+   "explanation": "Ledger: the principal book of account containing all the accounts of a business. The other options describe different Financial Accounting concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-001",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "Which of the following is best described as the good or service offered to satisfy a customer need?",
+   "options": [
+    "Product",
+    "Price",
+    "Place",
+    "Target market"
+   ],
+   "answer_index": 0,
+   "explanation": "Product: the good or service offered to satisfy a customer need. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-002",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "The term that refers to the amount of money charged for a product or service is",
+   "options": [
+    "Promotion",
+    "Market segmentation",
+    "Price",
+    "Brand"
+   ],
+   "answer_index": 2,
+   "explanation": "Price: the amount of money charged for a product or service. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-003",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "Which concept means activities used to communicate with and persuade target customers?",
+   "options": [
+    "Place",
+    "Promotion",
+    "Target market",
+    "Product"
+   ],
+   "answer_index": 1,
+   "explanation": "Promotion: activities used to communicate with and persuade target customers. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-004",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "Which option correctly matches this description: the distribution channels through which a product reaches customers?",
+   "options": [
+    "Market segmentation",
+    "Brand",
+    "Price",
+    "Place"
+   ],
+   "answer_index": 3,
+   "explanation": "Place: the distribution channels through which a product reaches customers. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-005",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Market research",
+   "prompt": "Which of the following is best described as dividing a market into groups of buyers with similar characteristics?",
+   "options": [
+    "Market segmentation",
+    "Target market",
+    "Product",
+    "Promotion"
+   ],
+   "answer_index": 0,
+   "explanation": "Market segmentation: dividing a market into groups of buyers with similar characteristics. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-006",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Market research",
+   "prompt": "The term that refers to the specific group of customers a business aims to serve is",
+   "options": [
+    "Brand",
+    "Price",
+    "Target market",
+    "Place"
+   ],
+   "answer_index": 2,
+   "explanation": "Target market: the specific group of customers a business aims to serve. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-007",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Branding",
+   "prompt": "Which concept means a name, symbol or design that identifies a seller's product and distinguishes it from competitors?",
+   "options": [
+    "Product",
+    "Brand",
+    "Promotion",
+    "Market segmentation"
+   ],
+   "answer_index": 1,
+   "explanation": "Brand: a name, symbol or design that identifies a seller's product and distinguishes it from competitors. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-008",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "The best definition of 'product' is",
+   "options": [
+    "The amount of money charged for a product or service",
+    "The distribution channels through which a product reaches customers",
+    "The specific group of customers a business aims to serve",
+    "The good or service offered to satisfy a customer need"
+   ],
+   "answer_index": 3,
+   "explanation": "Product: the good or service offered to satisfy a customer need. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-009",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "What does the term 'price' mean?",
+   "options": [
+    "The amount of money charged for a product or service",
+    "Activities used to communicate with and persuade target customers",
+    "Dividing a market into groups of buyers with similar characteristics",
+    "A name, symbol or design that identifies a seller's product and distinguishes it from competitors"
+   ],
+   "answer_index": 0,
+   "explanation": "Price: the amount of money charged for a product or service. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-marketing-010",
+   "exam": "GCE",
+   "subject_slug": "marketing",
+   "subject": "Marketing",
+   "year_style": 2024,
+   "topic": "Marketing mix",
+   "prompt": "Which statement best defines 'promotion'?",
+   "options": [
+    "The distribution channels through which a product reaches customers",
+    "The specific group of customers a business aims to serve",
+    "Activities used to communicate with and persuade target customers",
+    "The good or service offered to satisfy a customer need"
+   ],
+   "answer_index": 2,
+   "explanation": "Promotion: activities used to communicate with and persuade target customers. The other options describe different Marketing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-001",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "Which of the following is best described as a responsibility expected of citizens, such as obeying laws and paying taxes?",
+   "options": [
+    "Voter registration",
+    "Civic duty",
+    "Coat of arms",
+    "Integrity"
+   ],
+   "answer_index": 1,
+   "explanation": "Civic duty: a responsibility expected of citizens, such as obeying laws and paying taxes. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-002",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Democracy",
+   "prompt": "The term that refers to the process of enrolling eligible citizens on the electoral roll is",
+   "options": [
+    "National anthem",
+    "Tolerance",
+    "Community service",
+    "Voter registration"
+   ],
+   "answer_index": 3,
+   "explanation": "Voter registration: the process of enrolling eligible citizens on the electoral roll. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-003",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "National symbols",
+   "prompt": "Which concept means the official song that expresses loyalty and pride in a country?",
+   "options": [
+    "National anthem",
+    "Coat of arms",
+    "Integrity",
+    "Civic duty"
+   ],
+   "answer_index": 0,
+   "explanation": "National anthem: the official song that expresses loyalty and pride in a country. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-004",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "National symbols",
+   "prompt": "Which option correctly matches this description: the official emblem representing the authority and identity of a country?",
+   "options": [
+    "Tolerance",
+    "Community service",
+    "Coat of arms",
+    "Voter registration"
+   ],
+   "answer_index": 2,
+   "explanation": "Coat of arms: the official emblem representing the authority and identity of a country. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-005",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Values",
+   "prompt": "Which of the following is best described as respecting and accepting the beliefs and practices of others?",
+   "options": [
+    "Integrity",
+    "Tolerance",
+    "Civic duty",
+    "National anthem"
+   ],
+   "answer_index": 1,
+   "explanation": "Tolerance: respecting and accepting the beliefs and practices of others. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-006",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Values",
+   "prompt": "The term that refers to being honest and consistent in upholding moral principles is",
+   "options": [
+    "Community service",
+    "Voter registration",
+    "Coat of arms",
+    "Integrity"
+   ],
+   "answer_index": 3,
+   "explanation": "Integrity: being honest and consistent in upholding moral principles. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-007",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Community",
+   "prompt": "Which concept means voluntary work done to improve the welfare of a community?",
+   "options": [
+    "Community service",
+    "Civic duty",
+    "National anthem",
+    "Tolerance"
+   ],
+   "answer_index": 0,
+   "explanation": "Community service: voluntary work done to improve the welfare of a community. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-008",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "The best definition of 'civic duty' is",
+   "options": [
+    "The process of enrolling eligible citizens on the electoral roll",
+    "The official emblem representing the authority and identity of a country",
+    "A responsibility expected of citizens, such as obeying laws and paying taxes",
+    "Being honest and consistent in upholding moral principles"
+   ],
+   "answer_index": 2,
+   "explanation": "Civic duty: a responsibility expected of citizens, such as obeying laws and paying taxes. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-009",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "Democracy",
+   "prompt": "What does the term 'voter registration' mean?",
+   "options": [
+    "The official song that expresses loyalty and pride in a country",
+    "The process of enrolling eligible citizens on the electoral roll",
+    "Respecting and accepting the beliefs and practices of others",
+    "Voluntary work done to improve the welfare of a community"
+   ],
+   "answer_index": 1,
+   "explanation": "Voter registration: the process of enrolling eligible citizens on the electoral roll. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-civic-education-010",
+   "exam": "GCE",
+   "subject_slug": "ss-civic-education",
+   "subject": "Civic Education",
+   "year_style": 2024,
+   "topic": "National symbols",
+   "prompt": "Which statement best defines 'national anthem'?",
+   "options": [
+    "The official emblem representing the authority and identity of a country",
+    "Being honest and consistent in upholding moral principles",
+    "A responsibility expected of citizens, such as obeying laws and paying taxes",
+    "The official song that expresses loyalty and pride in a country"
+   ],
+   "answer_index": 3,
+   "explanation": "National anthem: the official song that expresses loyalty and pride in a country. The other options describe different Civic Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-001",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Hardware",
+   "prompt": "Which of the following is best described as the part of a computer that executes instructions and processes data?",
+   "options": [
+    "Central processing unit",
+    "RAM",
+    "Input device",
+    "Operating system"
+   ],
+   "answer_index": 0,
+   "explanation": "Central processing unit: the part of a computer that executes instructions and processes data. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-002",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Memory",
+   "prompt": "The term that refers to volatile memory that temporarily holds data and programs in use is",
+   "options": [
+    "ROM",
+    "Output device",
+    "RAM",
+    "Application software"
+   ],
+   "answer_index": 2,
+   "explanation": "RAM: volatile memory that temporarily holds data and programs in use. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-003",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Memory",
+   "prompt": "Which concept means non-volatile memory that permanently holds start-up instructions?",
+   "options": [
+    "Input device",
+    "ROM",
+    "Operating system",
+    "Central processing unit"
+   ],
+   "answer_index": 1,
+   "explanation": "ROM: non-volatile memory that permanently holds start-up instructions. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-004",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Hardware",
+   "prompt": "Which option correctly matches this description: a device used to enter data into a computer, such as a keyboard?",
+   "options": [
+    "Output device",
+    "Application software",
+    "RAM",
+    "Input device"
+   ],
+   "answer_index": 3,
+   "explanation": "Input device: a device used to enter data into a computer, such as a keyboard. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-005",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Hardware",
+   "prompt": "Which of the following is best described as a device that presents processed information, such as a monitor or printer?",
+   "options": [
+    "Output device",
+    "Operating system",
+    "Central processing unit",
+    "ROM"
+   ],
+   "answer_index": 0,
+   "explanation": "Output device: a device that presents processed information, such as a monitor or printer. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-006",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Software",
+   "prompt": "The term that refers to software that manages computer hardware and provides services for other programs is",
+   "options": [
+    "Application software",
+    "RAM",
+    "Operating system",
+    "Input device"
+   ],
+   "answer_index": 2,
+   "explanation": "Operating system: software that manages computer hardware and provides services for other programs. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-007",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Software",
+   "prompt": "Which concept means programs designed to perform specific tasks for users, such as word processing?",
+   "options": [
+    "Central processing unit",
+    "Application software",
+    "ROM",
+    "Output device"
+   ],
+   "answer_index": 1,
+   "explanation": "Application software: programs designed to perform specific tasks for users, such as word processing. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-008",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Hardware",
+   "prompt": "The best definition of 'central processing unit' is",
+   "options": [
+    "Volatile memory that temporarily holds data and programs in use",
+    "A device used to enter data into a computer, such as a keyboard",
+    "Software that manages computer hardware and provides services for other programs",
+    "The part of a computer that executes instructions and processes data"
+   ],
+   "answer_index": 3,
+   "explanation": "Central processing unit: the part of a computer that executes instructions and processes data. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-009",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Memory",
+   "prompt": "What does the term 'RAM' mean?",
+   "options": [
+    "Volatile memory that temporarily holds data and programs in use",
+    "Non-volatile memory that permanently holds start-up instructions",
+    "A device that presents processed information, such as a monitor or printer",
+    "Programs designed to perform specific tasks for users, such as word processing"
+   ],
+   "answer_index": 0,
+   "explanation": "RAM: volatile memory that temporarily holds data and programs in use. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-computer-studies-010",
+   "exam": "GCE",
+   "subject_slug": "computer-studies",
+   "subject": "Computer Studies",
+   "year_style": 2024,
+   "topic": "Memory",
+   "prompt": "Which statement best defines 'ROM'?",
+   "options": [
+    "A device used to enter data into a computer, such as a keyboard",
+    "Software that manages computer hardware and provides services for other programs",
+    "Non-volatile memory that permanently holds start-up instructions",
+    "The part of a computer that executes instructions and processes data"
+   ],
+   "answer_index": 2,
+   "explanation": "ROM: non-volatile memory that permanently holds start-up instructions. The other options describe different Computer Studies concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-001",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "Which of the following is best described as raw facts and figures that have not yet been processed?",
+   "options": [
+    "Information",
+    "Data",
+    "Record",
+    "Spreadsheet"
+   ],
+   "answer_index": 1,
+   "explanation": "Data: raw facts and figures that have not yet been processed. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-002",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "The term that refers to data that has been processed into a meaningful and useful form is",
+   "options": [
+    "Database",
+    "Field",
+    "Sorting",
+    "Information"
+   ],
+   "answer_index": 3,
+   "explanation": "Information: data that has been processed into a meaningful and useful form. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-003",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Databases",
+   "prompt": "Which concept means an organised collection of related data stored electronically?",
+   "options": [
+    "Database",
+    "Record",
+    "Spreadsheet",
+    "Data"
+   ],
+   "answer_index": 0,
+   "explanation": "Database: an organised collection of related data stored electronically. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-004",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Databases",
+   "prompt": "Which option correctly matches this description: a complete set of related fields about one item in a database?",
+   "options": [
+    "Field",
+    "Sorting",
+    "Record",
+    "Information"
+   ],
+   "answer_index": 2,
+   "explanation": "Record: a complete set of related fields about one item in a database. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-005",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Databases",
+   "prompt": "Which of the following is best described as a single item of data within a record, such as a name or age?",
+   "options": [
+    "Spreadsheet",
+    "Field",
+    "Data",
+    "Database"
+   ],
+   "answer_index": 1,
+   "explanation": "Field: a single item of data within a record, such as a name or age. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-006",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Spreadsheets",
+   "prompt": "The term that refers to software used to organise, calculate and analyse data in rows and columns is",
+   "options": [
+    "Sorting",
+    "Information",
+    "Record",
+    "Spreadsheet"
+   ],
+   "answer_index": 3,
+   "explanation": "Spreadsheet: software used to organise, calculate and analyse data in rows and columns. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-007",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Data handling",
+   "prompt": "Which concept means arranging data in a specified order, such as alphabetical or numerical?",
+   "options": [
+    "Sorting",
+    "Data",
+    "Database",
+    "Field"
+   ],
+   "answer_index": 0,
+   "explanation": "Sorting: arranging data in a specified order, such as alphabetical or numerical. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-008",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "The best definition of 'data' is",
+   "options": [
+    "Data that has been processed into a meaningful and useful form",
+    "A complete set of related fields about one item in a database",
+    "Raw facts and figures that have not yet been processed",
+    "Software used to organise, calculate and analyse data in rows and columns"
+   ],
+   "answer_index": 2,
+   "explanation": "Data: raw facts and figures that have not yet been processed. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-009",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "What does the term 'information' mean?",
+   "options": [
+    "An organised collection of related data stored electronically",
+    "Data that has been processed into a meaningful and useful form",
+    "A single item of data within a record, such as a name or age",
+    "Arranging data in a specified order, such as alphabetical or numerical"
+   ],
+   "answer_index": 1,
+   "explanation": "Information: data that has been processed into a meaningful and useful form. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-data-processing-010",
+   "exam": "GCE",
+   "subject_slug": "data-processing",
+   "subject": "Data Processing",
+   "year_style": 2024,
+   "topic": "Databases",
+   "prompt": "Which statement best defines 'database'?",
+   "options": [
+    "A complete set of related fields about one item in a database",
+    "Software used to organise, calculate and analyse data in rows and columns",
+    "Raw facts and figures that have not yet been processed",
+    "An organised collection of related data stored electronically"
+   ],
+   "answer_index": 3,
+   "explanation": "Database: an organised collection of related data stored electronically. The other options describe different Data Processing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-001",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop production",
+   "prompt": "Which of the following is best described as growing different crops in succession on the same land to maintain soil fertility?",
+   "options": [
+    "Crop rotation",
+    "Irrigation",
+    "Pest",
+    "Soil erosion"
+   ],
+   "answer_index": 0,
+   "explanation": "Crop rotation: growing different crops in succession on the same land to maintain soil fertility. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-002",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop production",
+   "prompt": "The term that refers to the artificial supply of water to crops is",
+   "options": [
+    "Fertiliser",
+    "Weed",
+    "Irrigation",
+    "Germination"
+   ],
+   "answer_index": 2,
+   "explanation": "Irrigation: the artificial supply of water to crops. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-003",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil fertility",
+   "prompt": "Which concept means a substance added to soil to supply nutrients needed for plant growth?",
+   "options": [
+    "Pest",
+    "Fertiliser",
+    "Soil erosion",
+    "Crop rotation"
+   ],
+   "answer_index": 1,
+   "explanation": "Fertiliser: a substance added to soil to supply nutrients needed for plant growth. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-004",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop protection",
+   "prompt": "Which option correctly matches this description: an organism that damages crops or livestock and reduces yield?",
+   "options": [
+    "Weed",
+    "Germination",
+    "Irrigation",
+    "Pest"
+   ],
+   "answer_index": 3,
+   "explanation": "Pest: an organism that damages crops or livestock and reduces yield. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-005",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop protection",
+   "prompt": "Which of the following is best described as an unwanted plant growing where it is not desired and competing with crops?",
+   "options": [
+    "Weed",
+    "Soil erosion",
+    "Crop rotation",
+    "Fertiliser"
+   ],
+   "answer_index": 0,
+   "explanation": "Weed: an unwanted plant growing where it is not desired and competing with crops. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-006",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil",
+   "prompt": "The term that refers to the removal of topsoil by water or wind is",
+   "options": [
+    "Germination",
+    "Irrigation",
+    "Soil erosion",
+    "Pest"
+   ],
+   "answer_index": 2,
+   "explanation": "Soil erosion: the removal of topsoil by water or wind. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-007",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop production",
+   "prompt": "Which concept means the process by which a seed begins to grow into a seedling?",
+   "options": [
+    "Crop rotation",
+    "Germination",
+    "Fertiliser",
+    "Weed"
+   ],
+   "answer_index": 1,
+   "explanation": "Germination: the process by which a seed begins to grow into a seedling. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-008",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop production",
+   "prompt": "The best definition of 'crop rotation' is",
+   "options": [
+    "The artificial supply of water to crops",
+    "An organism that damages crops or livestock and reduces yield",
+    "The removal of topsoil by water or wind",
+    "Growing different crops in succession on the same land to maintain soil fertility"
+   ],
+   "answer_index": 3,
+   "explanation": "Crop rotation: growing different crops in succession on the same land to maintain soil fertility. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-009",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Crop production",
+   "prompt": "What does the term 'irrigation' mean?",
+   "options": [
+    "The artificial supply of water to crops",
+    "A substance added to soil to supply nutrients needed for plant growth",
+    "An unwanted plant growing where it is not desired and competing with crops",
+    "The process by which a seed begins to grow into a seedling"
+   ],
+   "answer_index": 0,
+   "explanation": "Irrigation: the artificial supply of water to crops. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-agricultural-science-010",
+   "exam": "GCE",
+   "subject_slug": "ss-agricultural-science",
+   "subject": "Agricultural Science",
+   "year_style": 2024,
+   "topic": "Soil fertility",
+   "prompt": "Which statement best defines 'fertiliser'?",
+   "options": [
+    "An organism that damages crops or livestock and reduces yield",
+    "The removal of topsoil by water or wind",
+    "A substance added to soil to supply nutrients needed for plant growth",
+    "Growing different crops in succession on the same land to maintain soil fertility"
+   ],
+   "answer_index": 2,
+   "explanation": "Fertiliser: a substance added to soil to supply nutrients needed for plant growth. The other options describe different Agricultural Science concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-001",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "Which of the following is best described as the nutrient mainly needed for growth and repair of body tissues?",
+   "options": [
+    "Carbohydrate",
+    "Protein",
+    "Mineral salt",
+    "Food preservation"
+   ],
+   "answer_index": 1,
+   "explanation": "Protein: the nutrient mainly needed for growth and repair of body tissues. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-002",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "The term that refers to the nutrient that is the body's main source of energy is",
+   "options": [
+    "Vitamin",
+    "Balanced diet",
+    "Malnutrition",
+    "Carbohydrate"
+   ],
+   "answer_index": 3,
+   "explanation": "Carbohydrate: the nutrient that is the body's main source of energy. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-003",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "Which concept means an organic nutrient needed in small amounts to regulate body processes?",
+   "options": [
+    "Vitamin",
+    "Mineral salt",
+    "Food preservation",
+    "Protein"
+   ],
+   "answer_index": 0,
+   "explanation": "Vitamin: an organic nutrient needed in small amounts to regulate body processes. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-004",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "Which option correctly matches this description: an inorganic nutrient needed for functions such as bone formation and blood health?",
+   "options": [
+    "Balanced diet",
+    "Malnutrition",
+    "Mineral salt",
+    "Carbohydrate"
+   ],
+   "answer_index": 2,
+   "explanation": "Mineral salt: an inorganic nutrient needed for functions such as bone formation and blood health. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-005",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Balanced diet",
+   "prompt": "Which of the following is best described as a diet containing all nutrients in the correct proportions for health?",
+   "options": [
+    "Food preservation",
+    "Balanced diet",
+    "Protein",
+    "Vitamin"
+   ],
+   "answer_index": 1,
+   "explanation": "Balanced diet: a diet containing all nutrients in the correct proportions for health. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-006",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Food preservation",
+   "prompt": "The term that refers to methods used to prevent spoilage and extend the storage life of food is",
+   "options": [
+    "Malnutrition",
+    "Carbohydrate",
+    "Mineral salt",
+    "Food preservation"
+   ],
+   "answer_index": 3,
+   "explanation": "Food preservation: methods used to prevent spoilage and extend the storage life of food. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-007",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrition disorders",
+   "prompt": "Which concept means ill health resulting from an unbalanced diet with too much or too little of nutrients?",
+   "options": [
+    "Malnutrition",
+    "Protein",
+    "Vitamin",
+    "Balanced diet"
+   ],
+   "answer_index": 0,
+   "explanation": "Malnutrition: ill health resulting from an unbalanced diet with too much or too little of nutrients. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-008",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "The best definition of 'protein' is",
+   "options": [
+    "The nutrient that is the body's main source of energy",
+    "An inorganic nutrient needed for functions such as bone formation and blood health",
+    "The nutrient mainly needed for growth and repair of body tissues",
+    "Methods used to prevent spoilage and extend the storage life of food"
+   ],
+   "answer_index": 2,
+   "explanation": "Protein: the nutrient mainly needed for growth and repair of body tissues. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-009",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "What does the term 'carbohydrate' mean?",
+   "options": [
+    "An organic nutrient needed in small amounts to regulate body processes",
+    "The nutrient that is the body's main source of energy",
+    "A diet containing all nutrients in the correct proportions for health",
+    "Ill health resulting from an unbalanced diet with too much or too little of nutrients"
+   ],
+   "answer_index": 1,
+   "explanation": "Carbohydrate: the nutrient that is the body's main source of energy. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-food-and-nutrition-010",
+   "exam": "GCE",
+   "subject_slug": "food-and-nutrition",
+   "subject": "Food and Nutrition",
+   "year_style": 2024,
+   "topic": "Nutrients",
+   "prompt": "Which statement best defines 'vitamin'?",
+   "options": [
+    "An inorganic nutrient needed for functions such as bone formation and blood health",
+    "Methods used to prevent spoilage and extend the storage life of food",
+    "The nutrient mainly needed for growth and repair of body tissues",
+    "An organic nutrient needed in small amounts to regulate body processes"
+   ],
+   "answer_index": 3,
+   "explanation": "Vitamin: an organic nutrient needed in small amounts to regulate body processes. The other options describe different Food and Nutrition concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-001",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Projection",
+   "prompt": "Which of the following is best described as a method of representing an object using views projected at right angles onto planes?",
+   "options": [
+    "Orthographic projection",
+    "Isometric drawing",
+    "Dimension line",
+    "Plan view"
+   ],
+   "answer_index": 0,
+   "explanation": "Orthographic projection: a method of representing an object using views projected at right angles onto planes. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-002",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Projection",
+   "prompt": "The term that refers to a pictorial drawing showing three sides of an object with axes at 120 degrees is",
+   "options": [
+    "Scale",
+    "Centre line",
+    "Isometric drawing",
+    "Elevation"
+   ],
+   "answer_index": 2,
+   "explanation": "Isometric drawing: a pictorial drawing showing three sides of an object with axes at 120 degrees. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-003",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Drawing practice",
+   "prompt": "Which concept means the ratio between the size of a drawing and the actual size of the object?",
+   "options": [
+    "Dimension line",
+    "Scale",
+    "Plan view",
+    "Orthographic projection"
+   ],
+   "answer_index": 1,
+   "explanation": "Scale: the ratio between the size of a drawing and the actual size of the object. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-004",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Dimensioning",
+   "prompt": "Which option correctly matches this description: a line with arrowheads showing the measurement between two points?",
+   "options": [
+    "Centre line",
+    "Elevation",
+    "Isometric drawing",
+    "Dimension line"
+   ],
+   "answer_index": 3,
+   "explanation": "Dimension line: a line with arrowheads showing the measurement between two points. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-005",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Drawing practice",
+   "prompt": "Which of the following is best described as a long-and-short dashed line marking the centre or axis of a feature?",
+   "options": [
+    "Centre line",
+    "Plan view",
+    "Orthographic projection",
+    "Scale"
+   ],
+   "answer_index": 0,
+   "explanation": "Centre line: a long-and-short dashed line marking the centre or axis of a feature. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-006",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Views",
+   "prompt": "The term that refers to the view of an object as seen from directly above is",
+   "options": [
+    "Elevation",
+    "Isometric drawing",
+    "Plan view",
+    "Dimension line"
+   ],
+   "answer_index": 2,
+   "explanation": "Plan view: the view of an object as seen from directly above. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-007",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Views",
+   "prompt": "Which concept means the view of an object as seen from the front or side?",
+   "options": [
+    "Orthographic projection",
+    "Elevation",
+    "Scale",
+    "Centre line"
+   ],
+   "answer_index": 1,
+   "explanation": "Elevation: the view of an object as seen from the front or side. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-008",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Projection",
+   "prompt": "The best definition of 'orthographic projection' is",
+   "options": [
+    "A pictorial drawing showing three sides of an object with axes at 120 degrees",
+    "A line with arrowheads showing the measurement between two points",
+    "The view of an object as seen from directly above",
+    "A method of representing an object using views projected at right angles onto planes"
+   ],
+   "answer_index": 3,
+   "explanation": "Orthographic projection: a method of representing an object using views projected at right angles onto planes. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-009",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Projection",
+   "prompt": "What does the term 'isometric drawing' mean?",
+   "options": [
+    "A pictorial drawing showing three sides of an object with axes at 120 degrees",
+    "The ratio between the size of a drawing and the actual size of the object",
+    "A long-and-short dashed line marking the centre or axis of a feature",
+    "The view of an object as seen from the front or side"
+   ],
+   "answer_index": 0,
+   "explanation": "Isometric drawing: a pictorial drawing showing three sides of an object with axes at 120 degrees. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-technical-drawing-010",
+   "exam": "GCE",
+   "subject_slug": "technical-drawing",
+   "subject": "Technical Drawing",
+   "year_style": 2024,
+   "topic": "Drawing practice",
+   "prompt": "Which statement best defines 'scale'?",
+   "options": [
+    "A line with arrowheads showing the measurement between two points",
+    "The view of an object as seen from directly above",
+    "The ratio between the size of a drawing and the actual size of the object",
+    "A method of representing an object using views projected at right angles onto planes"
+   ],
+   "answer_index": 2,
+   "explanation": "Scale: the ratio between the size of a drawing and the actual size of the object. The other options describe different Technical Drawing concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-001",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "Which of the following is best described as the surface quality of an artwork, how it feels or appears to feel?",
+   "options": [
+    "Perspective",
+    "Texture",
+    "Primary colours",
+    "Portrait"
+   ],
+   "answer_index": 1,
+   "explanation": "Texture: the surface quality of an artwork, how it feels or appears to feel. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-002",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "The term that refers to a technique for representing three-dimensional space on a flat surface is",
+   "options": [
+    "Composition",
+    "Sculpture",
+    "Landscape",
+    "Perspective"
+   ],
+   "answer_index": 3,
+   "explanation": "Perspective: a technique for representing three-dimensional space on a flat surface. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-003",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Principles of art",
+   "prompt": "Which concept means the arrangement of elements within an artwork?",
+   "options": [
+    "Composition",
+    "Primary colours",
+    "Portrait",
+    "Texture"
+   ],
+   "answer_index": 0,
+   "explanation": "Composition: the arrangement of elements within an artwork. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-004",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Colour",
+   "prompt": "Which option correctly matches this description: red, blue and yellow, which cannot be made by mixing other colours?",
+   "options": [
+    "Sculpture",
+    "Landscape",
+    "Primary colours",
+    "Perspective"
+   ],
+   "answer_index": 2,
+   "explanation": "Primary colours: red, blue and yellow, which cannot be made by mixing other colours. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-005",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "Which of the following is best described as three-dimensional artwork made by carving, modelling or assembling materials?",
+   "options": [
+    "Portrait",
+    "Sculpture",
+    "Texture",
+    "Composition"
+   ],
+   "answer_index": 1,
+   "explanation": "Sculpture: three-dimensional artwork made by carving, modelling or assembling materials. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-006",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "The term that refers to an artwork that represents a particular person is",
+   "options": [
+    "Landscape",
+    "Perspective",
+    "Primary colours",
+    "Portrait"
+   ],
+   "answer_index": 3,
+   "explanation": "Portrait: an artwork that represents a particular person. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-007",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Art forms",
+   "prompt": "Which concept means an artwork that depicts natural scenery?",
+   "options": [
+    "Landscape",
+    "Texture",
+    "Composition",
+    "Sculpture"
+   ],
+   "answer_index": 0,
+   "explanation": "Landscape: an artwork that depicts natural scenery. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-008",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "The best definition of 'texture' is",
+   "options": [
+    "A technique for representing three-dimensional space on a flat surface",
+    "Red, blue and yellow, which cannot be made by mixing other colours",
+    "The surface quality of an artwork, how it feels or appears to feel",
+    "An artwork that represents a particular person"
+   ],
+   "answer_index": 2,
+   "explanation": "Texture: the surface quality of an artwork, how it feels or appears to feel. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-009",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Elements of art",
+   "prompt": "What does the term 'perspective' mean?",
+   "options": [
+    "The arrangement of elements within an artwork",
+    "A technique for representing three-dimensional space on a flat surface",
+    "Three-dimensional artwork made by carving, modelling or assembling materials",
+    "An artwork that depicts natural scenery"
+   ],
+   "answer_index": 1,
+   "explanation": "Perspective: a technique for representing three-dimensional space on a flat surface. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-visual-art-010",
+   "exam": "GCE",
+   "subject_slug": "visual-art",
+   "subject": "Visual Art",
+   "year_style": 2024,
+   "topic": "Principles of art",
+   "prompt": "Which statement best defines 'composition'?",
+   "options": [
+    "Red, blue and yellow, which cannot be made by mixing other colours",
+    "An artwork that represents a particular person",
+    "The surface quality of an artwork, how it feels or appears to feel",
+    "The arrangement of elements within an artwork"
+   ],
+   "answer_index": 3,
+   "explanation": "Composition: the arrangement of elements within an artwork. The other options describe different Visual Art concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-001",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Which of the following is best described as the speed at which a piece of music is performed?",
+   "options": [
+    "Tempo",
+    "Rhythm",
+    "Harmony",
+    "Dynamics"
+   ],
+   "answer_index": 0,
+   "explanation": "Tempo: the speed at which a piece of music is performed. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-002",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "The term that refers to the pattern of long and short sounds and silences in music is",
+   "options": [
+    "Melody",
+    "Pitch",
+    "Rhythm",
+    "Treble clef"
+   ],
+   "answer_index": 2,
+   "explanation": "Rhythm: the pattern of long and short sounds and silences in music. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-003",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Which concept means a sequence of single notes that forms a recognisable tune?",
+   "options": [
+    "Harmony",
+    "Melody",
+    "Dynamics",
+    "Tempo"
+   ],
+   "answer_index": 1,
+   "explanation": "Melody: a sequence of single notes that forms a recognisable tune. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-004",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Which option correctly matches this description: the combination of notes sounded together to support a melody?",
+   "options": [
+    "Pitch",
+    "Treble clef",
+    "Rhythm",
+    "Harmony"
+   ],
+   "answer_index": 3,
+   "explanation": "Harmony: the combination of notes sounded together to support a melody. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-005",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Which of the following is best described as how high or low a musical sound is?",
+   "options": [
+    "Pitch",
+    "Dynamics",
+    "Tempo",
+    "Melody"
+   ],
+   "answer_index": 0,
+   "explanation": "Pitch: how high or low a musical sound is. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-006",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "The term that refers to the loudness or softness of music is",
+   "options": [
+    "Treble clef",
+    "Rhythm",
+    "Dynamics",
+    "Harmony"
+   ],
+   "answer_index": 2,
+   "explanation": "Dynamics: the loudness or softness of music. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-007",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Notation",
+   "prompt": "Which concept means the symbol placed at the beginning of a staff to indicate higher-pitched notes?",
+   "options": [
+    "Tempo",
+    "Treble clef",
+    "Melody",
+    "Pitch"
+   ],
+   "answer_index": 1,
+   "explanation": "Treble clef: the symbol placed at the beginning of a staff to indicate higher-pitched notes. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-008",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "The best definition of 'tempo' is",
+   "options": [
+    "The pattern of long and short sounds and silences in music",
+    "The combination of notes sounded together to support a melody",
+    "The loudness or softness of music",
+    "The speed at which a piece of music is performed"
+   ],
+   "answer_index": 3,
+   "explanation": "Tempo: the speed at which a piece of music is performed. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-009",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "What does the term 'rhythm' mean?",
+   "options": [
+    "The pattern of long and short sounds and silences in music",
+    "A sequence of single notes that forms a recognisable tune",
+    "How high or low a musical sound is",
+    "The symbol placed at the beginning of a staff to indicate higher-pitched notes"
+   ],
+   "answer_index": 0,
+   "explanation": "Rhythm: the pattern of long and short sounds and silences in music. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-music-010",
+   "exam": "GCE",
+   "subject_slug": "music",
+   "subject": "Music",
+   "year_style": 2024,
+   "topic": "Elements of music",
+   "prompt": "Which statement best defines 'melody'?",
+   "options": [
+    "The combination of notes sounded together to support a melody",
+    "The loudness or softness of music",
+    "A sequence of single notes that forms a recognisable tune",
+    "The speed at which a piece of music is performed"
+   ],
+   "answer_index": 2,
+   "explanation": "Melody: a sequence of single notes that forms a recognisable tune. The other options describe different Music concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-001",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which of the following is best described as the French greeting meaning hello or good day?",
+   "options": [
+    "Merci",
+    "Bonjour",
+    "Eau",
+    "École"
+   ],
+   "answer_index": 1,
+   "explanation": "Bonjour: the French greeting meaning hello or good day. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-002",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The term that refers to the French word meaning thank you is",
+   "options": [
+    "Maison",
+    "Livre",
+    "Ami",
+    "Merci"
+   ],
+   "answer_index": 3,
+   "explanation": "Merci: the French word meaning thank you. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-003",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which concept means the French word meaning house?",
+   "options": [
+    "Maison",
+    "Eau",
+    "École",
+    "Bonjour"
+   ],
+   "answer_index": 0,
+   "explanation": "Maison: the French word meaning house. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-004",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which option correctly matches this description: the French word meaning water?",
+   "options": [
+    "Livre",
+    "Ami",
+    "Eau",
+    "Merci"
+   ],
+   "answer_index": 2,
+   "explanation": "Eau: the French word meaning water. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-005",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which of the following is best described as the French word meaning book?",
+   "options": [
+    "École",
+    "Livre",
+    "Bonjour",
+    "Maison"
+   ],
+   "answer_index": 1,
+   "explanation": "Livre: the French word meaning book. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-006",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The term that refers to the French word meaning school is",
+   "options": [
+    "Ami",
+    "Merci",
+    "Eau",
+    "École"
+   ],
+   "answer_index": 3,
+   "explanation": "École: the French word meaning school. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-007",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which concept means the French word meaning friend (male)?",
+   "options": [
+    "Ami",
+    "Bonjour",
+    "Maison",
+    "Livre"
+   ],
+   "answer_index": 0,
+   "explanation": "Ami: the French word meaning friend (male). The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-008",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The best definition of 'bonjour' is",
+   "options": [
+    "The French word meaning thank you",
+    "The French word meaning water",
+    "The French greeting meaning hello or good day",
+    "The French word meaning school"
+   ],
+   "answer_index": 2,
+   "explanation": "Bonjour: the French greeting meaning hello or good day. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-009",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "What does the term 'merci' mean?",
+   "options": [
+    "The French word meaning house",
+    "The French word meaning thank you",
+    "The French word meaning book",
+    "The French word meaning friend (male)"
+   ],
+   "answer_index": 1,
+   "explanation": "Merci: the French word meaning thank you. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-french-010",
+   "exam": "GCE",
+   "subject_slug": "ss-french",
+   "subject": "French",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which statement best defines 'maison'?",
+   "options": [
+    "The French word meaning water",
+    "The French word meaning school",
+    "The French greeting meaning hello or good day",
+    "The French word meaning house"
+   ],
+   "answer_index": 3,
+   "explanation": "Maison: the French word meaning house. The other options describe different French concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-001",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which of the following is best described as the Yoruba greeting meaning how are you?",
+   "options": [
+    "Báwo ni",
+    "Ẹ ṣé",
+    "Omi",
+    "Ọmọ"
+   ],
+   "answer_index": 0,
+   "explanation": "Báwo ni: the Yoruba greeting meaning how are you. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-002",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The term that refers to the Yoruba expression meaning thank you is",
+   "options": [
+    "Káàbọ̀",
+    "Ilé",
+    "Ẹ ṣé",
+    "Ìwé"
+   ],
+   "answer_index": 2,
+   "explanation": "Ẹ ṣé: the Yoruba expression meaning thank you. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-003",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which concept means the Yoruba word meaning welcome?",
+   "options": [
+    "Omi",
+    "Káàbọ̀",
+    "Ọmọ",
+    "Báwo ni"
+   ],
+   "answer_index": 1,
+   "explanation": "Káàbọ̀: the Yoruba word meaning welcome. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-004",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which option correctly matches this description: the Yoruba word meaning water?",
+   "options": [
+    "Ilé",
+    "Ìwé",
+    "Ẹ ṣé",
+    "Omi"
+   ],
+   "answer_index": 3,
+   "explanation": "Omi: the Yoruba word meaning water. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-005",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which of the following is best described as the Yoruba word meaning house?",
+   "options": [
+    "Ilé",
+    "Ọmọ",
+    "Báwo ni",
+    "Káàbọ̀"
+   ],
+   "answer_index": 0,
+   "explanation": "Ilé: the Yoruba word meaning house. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-006",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The term that refers to the Yoruba word meaning child is",
+   "options": [
+    "Ìwé",
+    "Ẹ ṣé",
+    "Ọmọ",
+    "Omi"
+   ],
+   "answer_index": 2,
+   "explanation": "Ọmọ: the Yoruba word meaning child. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-007",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which concept means the Yoruba word meaning book?",
+   "options": [
+    "Báwo ni",
+    "Ìwé",
+    "Káàbọ̀",
+    "Ilé"
+   ],
+   "answer_index": 1,
+   "explanation": "Ìwé: the Yoruba word meaning book. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-008",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The best definition of 'Báwo ni' is",
+   "options": [
+    "The Yoruba expression meaning thank you",
+    "The Yoruba word meaning water",
+    "The Yoruba word meaning child",
+    "The Yoruba greeting meaning how are you"
+   ],
+   "answer_index": 3,
+   "explanation": "Báwo ni: the Yoruba greeting meaning how are you. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-009",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "What does the term 'Ẹ ṣé' mean?",
+   "options": [
+    "The Yoruba expression meaning thank you",
+    "The Yoruba word meaning welcome",
+    "The Yoruba word meaning house",
+    "The Yoruba word meaning book"
+   ],
+   "answer_index": 0,
+   "explanation": "Ẹ ṣé: the Yoruba expression meaning thank you. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-yoruba-language-010",
+   "exam": "GCE",
+   "subject_slug": "yoruba-language",
+   "subject": "Yoruba Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "Which statement best defines 'Káàbọ̀'?",
+   "options": [
+    "The Yoruba word meaning water",
+    "The Yoruba word meaning child",
+    "The Yoruba word meaning welcome",
+    "The Yoruba greeting meaning how are you"
+   ],
+   "answer_index": 2,
+   "explanation": "Káàbọ̀: the Yoruba word meaning welcome. The other options describe different Yoruba Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-001",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Physical fitness",
+   "prompt": "Which of the following is best described as the ability of the heart and lungs to supply oxygen during sustained activity?",
+   "options": [
+    "Flexibility",
+    "Cardiovascular endurance",
+    "Personal hygiene",
+    "Warm-up"
+   ],
+   "answer_index": 1,
+   "explanation": "Cardiovascular endurance: the ability of the heart and lungs to supply oxygen during sustained activity. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-002",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Physical fitness",
+   "prompt": "The term that refers to the range of motion available at a joint is",
+   "options": [
+    "Muscular strength",
+    "Balanced diet",
+    "First aid",
+    "Flexibility"
+   ],
+   "answer_index": 3,
+   "explanation": "Flexibility: the range of motion available at a joint. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-003",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Physical fitness",
+   "prompt": "Which concept means the maximum force a muscle or group of muscles can exert?",
+   "options": [
+    "Muscular strength",
+    "Personal hygiene",
+    "Warm-up",
+    "Cardiovascular endurance"
+   ],
+   "answer_index": 0,
+   "explanation": "Muscular strength: the maximum force a muscle or group of muscles can exert. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-004",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health",
+   "prompt": "Which option correctly matches this description: practices that keep the body clean and prevent disease?",
+   "options": [
+    "Balanced diet",
+    "First aid",
+    "Personal hygiene",
+    "Flexibility"
+   ],
+   "answer_index": 2,
+   "explanation": "Personal hygiene: practices that keep the body clean and prevent disease. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-005",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health",
+   "prompt": "Which of the following is best described as eating foods containing all nutrients in correct proportions for health?",
+   "options": [
+    "Warm-up",
+    "Balanced diet",
+    "Cardiovascular endurance",
+    "Muscular strength"
+   ],
+   "answer_index": 1,
+   "explanation": "Balanced diet: eating foods containing all nutrients in correct proportions for health. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-006",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Sports",
+   "prompt": "The term that refers to gentle exercises done before vigorous activity to prepare the body and reduce injury risk is",
+   "options": [
+    "First aid",
+    "Flexibility",
+    "Personal hygiene",
+    "Warm-up"
+   ],
+   "answer_index": 3,
+   "explanation": "Warm-up: gentle exercises done before vigorous activity to prepare the body and reduce injury risk. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-007",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Health",
+   "prompt": "Which concept means the immediate care given to an injured or ill person before professional help arrives?",
+   "options": [
+    "First aid",
+    "Cardiovascular endurance",
+    "Muscular strength",
+    "Balanced diet"
+   ],
+   "answer_index": 0,
+   "explanation": "First aid: the immediate care given to an injured or ill person before professional help arrives. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-008",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Physical fitness",
+   "prompt": "The best definition of 'cardiovascular endurance' is",
+   "options": [
+    "The range of motion available at a joint",
+    "Practices that keep the body clean and prevent disease",
+    "The ability of the heart and lungs to supply oxygen during sustained activity",
+    "Gentle exercises done before vigorous activity to prepare the body and reduce injury risk"
+   ],
+   "answer_index": 2,
+   "explanation": "Cardiovascular endurance: the ability of the heart and lungs to supply oxygen during sustained activity. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-009",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Physical fitness",
+   "prompt": "What does the term 'flexibility' mean?",
+   "options": [
+    "The maximum force a muscle or group of muscles can exert",
+    "The range of motion available at a joint",
+    "Eating foods containing all nutrients in correct proportions for health",
+    "The immediate care given to an injured or ill person before professional help arrives"
+   ],
+   "answer_index": 1,
+   "explanation": "Flexibility: the range of motion available at a joint. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "gce-ss-physical-health-education-010",
+   "exam": "GCE",
+   "subject_slug": "ss-physical-health-education",
+   "subject": "Physical and Health Education",
+   "year_style": 2024,
+   "topic": "Physical fitness",
+   "prompt": "Which statement best defines 'muscular strength'?",
+   "options": [
+    "Practices that keep the body clean and prevent disease",
+    "Gentle exercises done before vigorous activity to prepare the body and reduce injury risk",
+    "The ability of the heart and lungs to supply oxygen during sustained activity",
+    "The maximum force a muscle or group of muscles can exert"
+   ],
+   "answer_index": 3,
+   "explanation": "Muscular strength: the maximum force a muscle or group of muscles can exert. The other options describe different Physical and Health Education concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  }
+ ]
+}

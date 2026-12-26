@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Financial Accounting",
+  "subject_slug": "financial-accounting",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction to bookkeeping and accounting",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Accounting records, classifies and summarises business transactions so owners, banks and government can judge performance. A Lagos trader who keeps proper records knows profit, debts and tax obligations.",
+        "learning_objectives": [
+          "Define bookkeeping and accounting and distinguish them.",
+          "Explain users of accounting information and accounting concepts.",
+          "State qualities of good accounting information."
+        ],
+        "sections": [
+          {
+            "heading": "Bookkeeping versus accounting",
+            "body": "Bookkeeping is systematic recording of daily transactions in books of account, while accounting is broader: recording, classifying, summarising, analysing and interpreting financial information for decision-making. Bookkeeping is the foundation; accounting turns records into financial statements such as income statement and statement of financial position. Teachers can deepen understanding of bookkeeping versus accounting through discussion, local case examples and short exercises that require students to apply introduction to bookkeeping and accounting rather than merely memorise definitions."
+          },
+          {
+            "heading": "Users and concepts",
+            "body": "Users include owners assessing profit, managers planning, banks judging loan safety, government assessing tax, investors deciding shares and employees seeking job security. Concepts include business entity, money measurement, going concern, accruals, consistency, prudence and materiality. Business entity separates owner's personal spending from business transactions. Teachers can deepen understanding of users and concepts through discussion, local case examples and short exercises that require students to apply introduction to bookkeeping and accounting rather than merely memorise definitions."
+          },
+          {
+            "heading": "Qualities of information",
+            "body": "Good accounting information is relevant, reliable, comparable, understandable and timely. Records must be accurate, complete and supported by source documents. In Nigeria, proper accounts help small businesses obtain bank loans, pay correct tax and detect theft or waste early. Students should note common misconceptions about qualities of information, compare similar concepts carefully and practise explaining introduction to bookkeeping and accounting with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bookkeeping",
+            "definition": "Systematic recording of business transactions."
+          },
+          {
+            "term": "Business entity concept",
+            "definition": "Business is separate from its owner for accounting purposes."
+          },
+          {
+            "term": "Going concern",
+            "definition": "Assumption that business will continue operating for foreseeable future."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Owner takes ₦20,000 cash from shop for family feeding. How should this be treated?",
+            "steps": [
+              "Business entity separates owner from business.",
+              "Cash taken is drawings, not business expense.",
+              "Record drawings reducing capital."
+            ],
+            "answer": "Record as drawings by owner, not as business expense."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which concept separates owner from business?",
+          "options": [
+            {
+              "id": "a",
+              "text": "business entity"
+            },
+            {
+              "id": "b",
+              "text": "money measurement"
+            },
+            {
+              "id": "c",
+              "text": "consistency"
+            },
+            {
+              "id": "d",
+              "text": "materiality"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Business entity treats them as separate."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Bookkeeping and accounting are exactly the same.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Accounting includes analysis and interpretation beyond recording."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Capital is ₦500,000, profit ₦80,000, drawings ₦30,000. What is closing capital in naira?",
+          "answer_key": {
+            "value": 550000
+          },
+          "explanation": "500,000 + 80,000 − 30,000 = ₦550,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Source documents and books of original entry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Invoices, receipts and cheque counterfoils prove transactions occurred. Books of original entry record them first before posting to ledger accounts.",
+        "learning_objectives": [
+          "Identify source documents and their uses.",
+          "Explain subsidiary books and transactions recorded in each.",
+          "Record transactions in appropriate day books."
+        ],
+        "sections": [
+          {
+            "heading": "Source documents",
+            "body": "Source documents provide evidence for entries: invoice for credit sales and purchases, receipt for cash received, payment voucher for expenses, cheque counterfoil for bank payments, debit and credit notes for adjustments. Without evidence, entries may be fraudulent or mistaken, so documents are filed systematically. Students should note common misconceptions about source documents, compare similar concepts carefully and practise explaining source documents and books of original entry with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Subsidiary books",
+            "body": "Books of original entry include sales day book for credit sales, purchases day book for credit purchases, returns inwards and outwards books, cash book for receipts and payments, petty cash book for small expenses and journal proper for non-routine entries. Cash sales go to cash book, not sales day book."
+          },
+          {
+            "heading": "Recording process",
+            "body": "Transactions are first entered in subsidiary books from source documents, totals posted to ledger control accounts and individual entries to personal accounts. This division of work allows several clerks to record simultaneously and provides totals for checking. Modern accounting software performs same logic electronically. Linking recording process to current Nigerian experience makes source documents and books of original entry easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Source document",
+            "definition": "Written evidence that a transaction occurred."
+          },
+          {
+            "term": "Sales day book",
+            "definition": "Book recording credit sales of goods."
+          },
+          {
+            "term": "Journal proper",
+            "definition": "Book for transactions not recorded in other subsidiary books."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A trader sells goods on credit to Bello for ₦45,000 with invoice issued. Where is it first recorded?",
+            "steps": [
+              "Sale is on credit, not cash.",
+              "Credit sales go to sales day book.",
+              "Later posted to Bello's account in sales ledger."
+            ],
+            "answer": "Record first in sales day book."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Credit purchases are first recorded in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sales day book"
+            },
+            {
+              "id": "b",
+              "text": "purchases day book"
+            },
+            {
+              "id": "c",
+              "text": "cash book"
+            },
+            {
+              "id": "d",
+              "text": "petty cash book"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Purchases day book records credit purchases."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Cash sales are recorded in sales day book.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Cash sales go to cash book; sales day book is for credit sales."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Sales day book entries are ₦12,000, ₦18,500 and ₦9,500. What is total in naira?",
+          "answer_key": {
+            "value": 40000
+          },
+          "explanation": "12,000 + 18,500 + 9,500 = ₦40,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Double entry and ledger accounts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Every transaction has two aspects: receiving and giving value. Double entry records both, keeping accounting equation in balance and revealing errors.",
+        "learning_objectives": [
+          "Explain double entry principle and accounting equation.",
+          "Distinguish real, personal and nominal accounts.",
+          "Post transactions to ledger and balance accounts."
+        ],
+        "sections": [
+          {
+            "heading": "Principle and equation",
+            "body": "Double entry states every debit entry has corresponding credit entry of equal amount. Assets equal capital plus liabilities: resources owned are financed by owner and creditors. Buying equipment for cash increases equipment asset and decreases cash asset, leaving total assets unchanged but composition changed. Students should note common misconceptions about principle and equation, compare similar concepts carefully and practise explaining double entry and ledger accounts with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Types of accounts",
+            "body": "Personal accounts record persons and firms, such as debtors and creditors. Real accounts record assets like cash, machinery and buildings. Nominal accounts record expenses, incomes, gains and losses like rent, salaries and commission received. Rules: debit receiver, credit giver; debit what comes in, credit what goes out; debit expenses, credit incomes."
+          },
+          {
+            "heading": "Ledger and balancing",
+            "body": "Ledger is principal book containing all accounts. Entries from subsidiary books are posted to ledger, then accounts balanced by finding difference between debit and credit sides. Balance carried down becomes opening balance next period. Trial balance later lists all ledger balances to check arithmetical accuracy. Linking ledger and balancing to current Nigerian experience makes double entry and ledger accounts easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Double entry",
+            "definition": "Recording both debit and credit aspects of every transaction."
+          },
+          {
+            "term": "Ledger",
+            "definition": "Principal book containing all accounts of a business."
+          },
+          {
+            "term": "Nominal account",
+            "definition": "Account recording expenses, incomes, gains and losses."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Business buys furniture for ₦150,000 paying by cheque. State double entry.",
+            "steps": [
+              "Furniture asset comes in, debit furniture account.",
+              "Bank asset goes out, credit bank account.",
+              "Amounts are equal at ₦150,000."
+            ],
+            "answer": "Debit furniture ₦150,000; credit bank ₦150,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Rent paid is debited to rent account because it is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "personal account"
+            },
+            {
+              "id": "b",
+              "text": "real account"
+            },
+            {
+              "id": "c",
+              "text": "nominal account expense"
+            },
+            {
+              "id": "d",
+              "text": "capital account"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Expenses are debited in nominal accounts."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Assets equal capital plus liabilities.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "This is the accounting equation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Assets are ₦900,000 and liabilities ₦250,000. What is capital in naira?",
+          "answer_key": {
+            "value": 650000
+          },
+          "explanation": "900,000 − 250,000 = ₦650,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Trial balance and errors",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Trial balance lists ledger balances to check that total debits equal total credits. Agreement does not prove complete accuracy, as some errors remain hidden.",
+        "learning_objectives": [
+          "Explain purpose and preparation of trial balance.",
+          "Identify errors revealed and not revealed by trial balance.",
+          "Correct simple errors using journal entries."
+        ],
+        "sections": [
+          {
+            "heading": "Purpose and preparation",
+            "body": "Trial balance is list of debit and credit balances extracted from ledger at a date, prepared to check arithmetical accuracy and provide basis for final accounts. Debit balances include assets, expenses and drawings; credit balances include capital, liabilities and incomes. Totals should agree if double entry is complete."
+          },
+          {
+            "heading": "Errors revealed",
+            "body": "Trial balance disagreement reveals errors such as posting to wrong side, omitting one entry, wrong addition in subsidiary book, transposition of figures and posting different amounts. Suspense account may temporarily hold difference while errors are investigated, but must be cleared before final accounts are reliable. Linking errors revealed to current Nigerian experience makes trial balance and errors easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Errors not revealed",
+            "body": "Errors not affecting agreement include complete omission, commission (wrong person's account), principle (capital treated as revenue), compensating errors, original entry error and complete reversal. For example, buying machinery debited to purchases account still balances but distorts profit and assets, requiring correction. When answering WAEC-style questions on errors not revealed, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in trial balance and errors."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Trial balance",
+            "definition": "List of ledger balances checking debit and credit totals agree."
+          },
+          {
+            "term": "Error of principle",
+            "definition": "Treating capital expenditure as revenue or vice versa."
+          },
+          {
+            "term": "Suspense account",
+            "definition": "Temporary account holding trial balance difference pending correction."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Machinery bought for ₦200,000 was debited to purchases account. What type of error is this and correction?",
+            "steps": [
+              "Capital expenditure treated as revenue expense.",
+              "Error of principle.",
+              "Debit machinery and credit purchases with ₦200,000."
+            ],
+            "answer": "Error of principle; debit machinery, credit purchases ₦200,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which error is not revealed by trial balance?",
+          "options": [
+            {
+              "id": "a",
+              "text": "one-sided posting"
+            },
+            {
+              "id": "b",
+              "text": "wrong addition"
+            },
+            {
+              "id": "c",
+              "text": "transposition"
+            },
+            {
+              "id": "d",
+              "text": "complete omission"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Omitting both entries keeps totals equal."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Trial balance agreement proves accounts are completely correct.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Some errors do not affect agreement."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Debit total is ₦1,240,000 and credit total ₦1,215,000. What is difference in naira?",
+          "answer_key": {
+            "value": 25000
+          },
+          "explanation": "1,240,000 − 1,215,000 = ₦25,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Cash book",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cash book records all cash and bank receipts and payments and serves as both subsidiary book and ledger account. Discounts allowed and received are recorded in memorandum columns.",
+        "learning_objectives": [
+          "Explain types and columns of cash book.",
+          "Record transactions in two and three column cash books.",
+          "Balance cash book and interpret balances."
+        ],
+        "sections": [
+          {
+            "heading": "Types of cash book",
+            "body": "Single column cash book records cash only; two-column records cash and bank; three-column adds discount allowed and discount received columns. Discount columns are memorandum, totalled and posted to discount accounts, not balanced. Contra entries occur when cash is deposited into bank or withdrawn for office use. For everyday life in Nigeria, types of cash book matters because sound decisions about cash book affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Recording transactions",
+            "body": "Receipts are debited, payments credited. Cash sales, receipts from debtors and capital introduced are receipts; purchases, expenses and payments to creditors are payments. Cheques received go to bank column, cash payments to cash column. Discount allowed is expense for prompt payment by debtors; discount received is income from paying creditors promptly."
+          },
+          {
+            "heading": "Balancing",
+            "body": "Cash column balance is always debit or zero, representing cash in hand. Bank column may be debit, meaning money at bank, or credit, meaning overdraft. Balancing involves totalling columns, inserting balance carried down on smaller side and bringing it down next period. Regular balancing helps detect theft and errors."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cash book",
+            "definition": "Book recording cash and bank receipts and payments."
+          },
+          {
+            "term": "Discount allowed",
+            "definition": "Reduction given to debtors for prompt payment."
+          },
+          {
+            "term": "Contra entry",
+            "definition": "Entry appearing on both sides of cash book, such as cash paid into bank."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Debtor owing ₦50,000 pays ₦47,500 in full settlement by cheque. Record in cash book.",
+            "steps": [
+              "Debit bank column ₦47,500 received.",
+              "Enter discount allowed ₦2,500 in discount column.",
+              "Credit debtor account ₦50,000 total."
+            ],
+            "answer": "Debit bank ₦47,500 and discount allowed ₦2,500."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Discount received is recorded on which side of cash book?",
+          "options": [
+            {
+              "id": "a",
+              "text": "credit side discount column"
+            },
+            {
+              "id": "b",
+              "text": "debit side discount column"
+            },
+            {
+              "id": "c",
+              "text": "cash column debit"
+            },
+            {
+              "id": "d",
+              "text": "bank column credit"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Discount received appears with payments to creditors."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Cash column of cash book can have credit balance.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Cash in hand cannot be negative; bank column can show overdraft."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Cash receipts total ₦320,000 and payments ₦275,000 with opening balance ₦15,000. What is closing cash in naira?",
+          "answer_key": {
+            "value": 60000
+          },
+          "explanation": "15,000 + 320,000 − 275,000 = ₦60,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Petty cash book and imprest system",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Small daily expenses like transport, stationery and refreshments are recorded in petty cash book to relieve main cash book. Imprest system controls petty cash through fixed float.",
+        "learning_objectives": [
+          "Explain imprest system and petty cash book format.",
+          "Record and analyse petty cash payments.",
+          "State advantages of petty cash system."
+        ],
+        "sections": [
+          {
+            "heading": "Imprest system",
+            "body": "Under imprest system, petty cashier receives fixed float, say ₦20,000, spends on small items supported by vouchers, and is reimbursed exact amount spent to restore float. Chief cashier checks vouchers before reimbursement, ensuring control and that petty cash balance plus vouchers equals float at any time. A useful revision approach for imprest system is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of petty cash book and imprest system."
+          },
+          {
+            "heading": "Recording and analysis",
+            "body": "Petty cash book has receipt column and analysis columns for expenses such as postage, transport, stationery and cleaning. Each payment is entered with voucher number and analysed; column totals posted to respective expense accounts in ledger. This summarises small expenses efficiently without cluttering main cash book. Linking recording and analysis to current Nigerian experience makes petty cash book and imprest system easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Advantages",
+            "body": "Petty cash book saves time, provides control over small payments, reduces errors and fraud through vouchers and reimbursement checks, and trains junior staff. Without control, small leakages accumulate into large losses in Nigerian businesses where cash transactions are frequent. When answering WAEC-style questions on advantages, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in petty cash book and imprest system."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Imprest",
+            "definition": "Fixed float restored by reimbursing amount spent."
+          },
+          {
+            "term": "Petty cash",
+            "definition": "Small fund for minor daily expenses."
+          },
+          {
+            "term": "Voucher",
+            "definition": "Document evidencing and authorising a payment."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Float is ₦25,000. Petty cashier spends ₦18,400. How much reimbursement restores imprest and what balance remained before reimbursement?",
+            "steps": [
+              "Balance before reimbursement is ₦25,000 minus ₦18,400, equal to ₦6,600.",
+              "Reimbursement equals amount spent, ₦18,400.",
+              "Float restored to ₦25,000."
+            ],
+            "answer": "Reimburse ₦18,400; balance before was ₦6,600."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Under imprest system, reimbursement equals.",
+          "options": [
+            {
+              "id": "a",
+              "text": "original float always"
+            },
+            {
+              "id": "b",
+              "text": "amount spent"
+            },
+            {
+              "id": "c",
+              "text": "double amount spent"
+            },
+            {
+              "id": "d",
+              "text": "nothing"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Reimbursement restores float by replacing spending."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Petty cash payments should be supported by vouchers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Vouchers evidence and control small payments."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Float ₦30,000, spending ₦22,750. What cash remains before reimbursement in naira?",
+          "answer_key": {
+            "value": 7250
+          },
+          "explanation": "30,000 − 22,750 = ₦7,250."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Trading and profit and loss account",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Trading account finds gross profit from buying and selling goods; profit and loss account deducts expenses and adds other income to find net profit of sole trader.",
+        "learning_objectives": [
+          "Prepare trading account and calculate gross profit.",
+          "Prepare profit and loss account and calculate net profit.",
+          "Explain treatment of returns, carriage and closing stock."
+        ],
+        "sections": [
+          {
+            "heading": "Trading account",
+            "body": "Trading account compares sales less returns inwards with cost of goods sold: opening stock plus purchases less returns outwards plus carriage inwards minus closing stock. Difference is gross profit or loss. Carriage inwards is cost of bringing goods in, included in cost of sales; carriage outwards is selling expense in profit and loss account."
+          },
+          {
+            "heading": "Profit and loss account",
+            "body": "Profit and loss account starts with gross profit, adds other incomes like discount received and commission, deducts expenses such as rent, salaries, insurance, depreciation and bad debts to obtain net profit or loss. Net profit increases capital; net loss and drawings reduce capital in statement of financial position."
+          },
+          {
+            "heading": "Adjustments in final accounts",
+            "body": "Closing stock is valued at lower of cost and net realisable value under prudence. Goods taken by owner for personal use are drawings at cost, deducted from purchases. Goods given as samples or donations are expenses. Correct classification ensures profit is not overstated. Linking adjustments in final accounts to current Nigerian experience makes trading and profit and loss account easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Gross profit",
+            "definition": "Sales less cost of goods sold."
+          },
+          {
+            "term": "Cost of goods sold",
+            "definition": "Opening stock plus purchases and carriage inwards minus closing stock."
+          },
+          {
+            "term": "Net profit",
+            "definition": "Gross profit plus other income minus expenses."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Opening stock ₦40,000, purchases ₦300,000, carriage inwards ₦10,000, closing stock ₦50,000, sales ₦420,000. Find gross profit.",
+            "steps": [
+              "Cost of goods sold equals 40,000 plus 300,000 plus 10,000 minus 50,000, equal to ₦300,000.",
+              "Gross profit equals sales minus cost.",
+              "₦420,000 minus ₦300,000 equals ₦120,000."
+            ],
+            "answer": "Gross profit is ₦120,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Carriage inwards is included in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "profit and loss expenses"
+            },
+            {
+              "id": "b",
+              "text": "balance sheet assets"
+            },
+            {
+              "id": "c",
+              "text": "trading account cost of sales"
+            },
+            {
+              "id": "d",
+              "text": "capital account"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "It is cost of bringing goods into business."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Closing stock is valued at higher of cost and net realisable value.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Prudence requires lower of cost and net realisable value."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Gross profit ₦180,000, expenses ₦110,000, other income ₦15,000. What is net profit in naira?",
+          "answer_key": {
+            "value": 85000
+          },
+          "explanation": "180,000 + 15,000 − 110,000 = ₦85,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Balance sheet (statement of financial position)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Balance sheet shows assets, liabilities and capital at a point in time, revealing financial strength of business. It must balance because accounting equation holds.",
+        "learning_objectives": [
+          "Classify assets and liabilities as current and non-current.",
+          "Prepare balance sheet of sole trader.",
+          "Interpret working capital and liquidity."
+        ],
+        "sections": [
+          {
+            "heading": "Classification",
+            "body": "Non-current assets are long-term resources like land, buildings, machinery and vehicles. Current assets are stock, debtors, cash and bank expected to convert to cash within year. Non-current liabilities are long-term loans; current liabilities are creditors, overdraft and accrued expenses due within year. Capital is owner's claim. When answering WAEC-style questions on classification, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in balance sheet (statement of financial position)."
+          },
+          {
+            "heading": "Preparation",
+            "body": "Balance sheet lists capital plus net profit less drawings, plus liabilities, equalling assets. Vertical format shows non-current assets plus working capital financed by capital and long-term liabilities. Figures come from trial balance after preparing trading and profit and loss account, with closing stock as current asset. In Nigerian schools and workplaces, applying preparation carefully helps learners connect balance sheet (statement of financial position) to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Working capital",
+            "body": "Working capital is current assets minus current liabilities, measuring short-term liquidity. Positive working capital means business can pay immediate debts; negative suggests cash-flow danger even if profitable. Excess stock and slow debtors tie up cash, a common problem for Nigerian traders granting long credit. When answering WAEC-style questions on working capital, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in balance sheet (statement of financial position)."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Current asset",
+            "definition": "Asset expected to convert to cash within one year."
+          },
+          {
+            "term": "Working capital",
+            "definition": "Current assets minus current liabilities."
+          },
+          {
+            "term": "Non-current liability",
+            "definition": "Debt payable after more than one year."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Current assets ₦450,000, current liabilities ₦280,000. Calculate working capital and comment.",
+            "steps": [
+              "Subtract current liabilities from current assets.",
+              "Working capital is ₦170,000.",
+              "Positive figure suggests ability to meet short-term debts."
+            ],
+            "answer": "Working capital is ₦170,000, indicating short-term liquidity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a current liability?",
+          "options": [
+            {
+              "id": "a",
+              "text": "land"
+            },
+            {
+              "id": "b",
+              "text": "machinery"
+            },
+            {
+              "id": "c",
+              "text": "capital"
+            },
+            {
+              "id": "d",
+              "text": "trade creditors"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Creditors are due within short period."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Balance sheet shows profit for the year only.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It shows financial position at a date; profit is in income statement."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Capital ₦700,000, profit ₦120,000, drawings ₦70,000, liabilities ₦150,000. What are total assets in naira?",
+          "answer_key": {
+            "value": 900000
+          },
+          "explanation": "700,000 + 120,000 − 70,000 + 150,000 = ₦900,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Bank reconciliation statement",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cash book bank balance often differs from bank statement due to unpresented cheques, uncredited deposits and bank charges. Reconciliation explains differences and detects errors or fraud.",
+        "learning_objectives": [
+          "Explain reasons for differences between cash book and bank statement.",
+          "Prepare bank reconciliation statement.",
+          "Update cash book for bank charges, interest and direct payments."
+        ],
+        "sections": [
+          {
+            "heading": "Reasons for differences",
+            "body": "Differences arise from unpresented cheques issued but not yet debited by bank, uncredited cheques paid in but not yet credited, bank charges and interest not yet recorded in cash book, standing orders and direct debits paid by bank, dishonoured cheques and errors by bank or business. Teachers can deepen understanding of reasons for differences through discussion, local case examples and short exercises that require students to apply bank reconciliation statement rather than merely memorise definitions."
+          },
+          {
+            "heading": "Updating cash book",
+            "body": "Before reconciliation, cash book is updated for items appearing in bank statement but not cash book: bank charges, interest received or paid, standing orders, direct credits and dishonoured cheques. Adjusted cash book balance should then reconcile with bank statement through timing differences only. Linking updating cash book to current Nigerian experience makes bank reconciliation statement easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Preparing statement",
+            "body": "Reconciliation starts with bank statement balance, adds unpresented cheques, deducts uncredited deposits, arriving at adjusted cash book balance, or vice versa depending format. Regular monthly reconciliation detects fraud, errors and stale cheques, and ensures accurate cash position for decisions. Linking preparing statement to current Nigerian experience makes bank reconciliation statement easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Unpresented cheque",
+            "definition": "Cheque issued but not yet presented to bank for payment."
+          },
+          {
+            "term": "Uncredited cheque",
+            "definition": "Cheque paid in but not yet credited by bank."
+          },
+          {
+            "term": "Standing order",
+            "definition": "Instruction for bank to pay fixed amounts regularly."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Bank statement balance ₦180,000, unpresented cheques ₦35,000, uncredited deposits ₦20,000. Find adjusted cash book balance.",
+            "steps": [
+              "Start with bank statement ₦180,000.",
+              "Add unpresented cheques ₦35,000 because cash book already deducted them.",
+              "Deduct uncredited deposits ₦20,000 to get ₦195,000."
+            ],
+            "answer": "Adjusted cash book balance is ₦195,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Bank charges appearing in statement but not cash book should be.",
+          "options": [
+            {
+              "id": "a",
+              "text": "entered in cash book"
+            },
+            {
+              "id": "b",
+              "text": "ignored"
+            },
+            {
+              "id": "c",
+              "text": "added to sales"
+            },
+            {
+              "id": "d",
+              "text": "treated as capital"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Cash book must be updated for bank charges."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Unpresented cheques cause cash book balance to be lower than bank statement.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Cash book deducts cheques bank has not yet paid."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Cash book balance ₦95,000, bank charges ₦4,500 not recorded, interest received ₦1,500 not recorded. What is adjusted balance in naira?",
+          "answer_key": {
+            "value": 92000
+          },
+          "explanation": "95,000 − 4,500 + 1,500 = ₦92,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Correction of errors and suspense account",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Errors distort profit and financial position and must be corrected through journal entries. Suspense account temporarily holds unexplained trial balance difference until errors are found.",
+        "learning_objectives": [
+          "Correct errors through journal entries.",
+          "Explain use and clearance of suspense account.",
+          "State effects of errors on profit."
+        ],
+        "sections": [
+          {
+            "heading": "Journal corrections",
+            "body": "Errors are corrected by journal entries debiting account that should have been debited and crediting account wrongly debited, with narration explaining correction. For commission error, debit correct personal account and credit wrong personal account. For principle error, debit asset and credit expense account wrongly used. In Nigerian schools and workplaces, applying journal corrections carefully helps learners connect correction of errors and suspense account to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Suspense account",
+            "body": "When trial balance disagrees, difference is placed in suspense account to make totals agree temporarily while investigation continues. As one-sided errors are found, suspense account is debited or credited accordingly until cleared to zero. Suspense balance in final accounts indicates unresolved errors and unreliable statements. When answering WAEC-style questions on suspense account, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in correction of errors and suspense account."
+          },
+          {
+            "heading": "Effect on profit",
+            "body": "Errors affecting nominal accounts alter profit: overstated expenses understate profit, omitted income understates profit. Correction after final accounts may require profit adjustment statement. Errors in personal or real accounts affect balance sheet but not profit directly, though they mislead decisions. Teachers can deepen understanding of effect on profit through discussion, local case examples and short exercises that require students to apply correction of errors and suspense account rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Suspense account",
+            "definition": "Temporary account for trial balance difference pending investigation."
+          },
+          {
+            "term": "Error of commission",
+            "definition": "Posting to wrong account of same class."
+          },
+          {
+            "term": "Journal entry",
+            "definition": "Record of correction or non-routine transaction with debit, credit and narration."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Sales of ₦60,000 to Musa were credited to Musa's account instead of debited. Correct the error.",
+            "steps": [
+              "Musa should be debited as debtor.",
+              "Wrong credit must be cancelled and correct debit made.",
+              "Debit Musa ₦120,000 and credit suspense or sales correction accordingly."
+            ],
+            "answer": "Debit Musa ₦120,000 to cancel wrong credit and record correct debit, crediting suspense/sales correction."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Suspense account is opened when.",
+          "options": [
+            {
+              "id": "a",
+              "text": "profit is made"
+            },
+            {
+              "id": "b",
+              "text": "trial balance disagrees"
+            },
+            {
+              "id": "c",
+              "text": "goods are sold"
+            },
+            {
+              "id": "d",
+              "text": "capital increases"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It holds unexplained difference temporarily."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Error of commission affects trial balance agreement.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Posting to wrong personal account keeps totals equal."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Trial balance debit total exceeds credit by ₦18,000. What suspense balance is needed on credit side in naira?",
+          "answer_key": {
+            "value": 18000
+          },
+          "explanation": "Suspense credit of ₦18,000 balances totals."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Depreciation of fixed assets",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Machines, vehicles and buildings lose value through wear, obsolescence and time. Depreciation spreads cost over useful life, matching expense against revenue earned.",
+        "learning_objectives": [
+          "Explain causes and need for depreciation.",
+          "Calculate depreciation by straight line and reducing balance methods.",
+          "Record depreciation and disposal of fixed assets."
+        ],
+        "sections": [
+          {
+            "heading": "Causes and need",
+            "body": "Depreciation is allocation of asset cost over useful life due to wear and tear, obsolescence, passage of time, depletion and inadequacy. Charging depreciation matches cost against revenue, shows true profit, presents assets at realistic book value and provides funds conceptually for replacement, though cash must be retained separately."
+          },
+          {
+            "heading": "Methods",
+            "body": "Straight line method charges equal amount yearly: cost minus scrap value divided by useful life. Reducing balance method charges fixed percentage on book value, giving higher charges early when repairs are low. Choice depends on asset usage pattern; vehicles often use reducing balance, buildings straight line. Linking methods to current Nigerian experience makes depreciation of fixed assets easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Recording and disposal",
+            "body": "Depreciation is debited to profit and loss account and credited to provision for depreciation account, deducted from asset cost in balance sheet. On disposal, asset cost and accumulated depreciation are transferred to disposal account, proceeds credited, and profit or loss on disposal transferred to profit and loss account."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Depreciation",
+            "definition": "Allocation of fixed asset cost over its useful life."
+          },
+          {
+            "term": "Book value",
+            "definition": "Asset cost minus accumulated depreciation."
+          },
+          {
+            "term": "Scrap value",
+            "definition": "Estimated residual value at end of useful life."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Machine costs ₦500,000, scrap value ₦50,000, life 9 years. Calculate annual straight line depreciation.",
+            "steps": [
+              "Depreciable amount is ₦450,000.",
+              "Divide by 9 years.",
+              "Annual charge is ₦50,000."
+            ],
+            "answer": "Annual depreciation is ₦50,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Reducing balance depreciation charges are.",
+          "options": [
+            {
+              "id": "a",
+              "text": "equal every year"
+            },
+            {
+              "id": "b",
+              "text": "higher in later years"
+            },
+            {
+              "id": "c",
+              "text": "higher in early years"
+            },
+            {
+              "id": "d",
+              "text": "zero until disposal"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Percentage of falling book value gives declining charges."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Depreciation is charged to show true profit and realistic asset value.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Matching cost against revenue requires depreciation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Vehicle cost ₦800,000, depreciation rate 25 percent reducing balance. What is first year depreciation in naira?",
+          "answer_key": {
+            "value": 200000
+          },
+          "explanation": "25 percent of ₦800,000 is ₦200,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Bad debts and provision for doubtful debts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Some debtors fail to pay, and prudent accounting anticipates losses. Writing off bad debts and providing for doubtful debts prevents overstating assets and profit.",
+        "learning_objectives": [
+          "Distinguish bad debts from doubtful debts.",
+          "Record bad debts written off and recovered.",
+          "Calculate and adjust provision for doubtful debts."
+        ],
+        "sections": [
+          {
+            "heading": "Bad debts",
+            "body": "Bad debts are amounts definitely irrecoverable due to debtor death, bankruptcy or disappearance, written off by debiting bad debts account and crediting debtor account. Bad debts recovered later are credited to bad debts recovered account as income. Credit control, references and prompt follow-up reduce bad debts. For everyday life in Nigeria, bad debts matters because sound decisions about bad debts and provision for doubtful debts affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Provision for doubtful debts",
+            "body": "Provision for doubtful debts estimates likely losses among remaining debtors, based on percentage of debtors or specific doubtful accounts. Increasing provision is expense in profit and loss account; decreasing provision is income. Provision is deducted from debtors in balance sheet to show realisable value. A useful revision approach for provision for doubtful debts is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of bad debts and provision for doubtful debts."
+          },
+          {
+            "heading": "Prudence and presentation",
+            "body": "Prudence requires anticipating losses but not profits, so doubtful debts are provided for before certainty. Debtors in balance sheet appear net of provision. Excessive provisions understate profit and assets, so estimates must be reasonable and reviewed yearly based on payment experience. When answering WAEC-style questions on prudence and presentation, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in bad debts and provision for doubtful debts."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bad debt",
+            "definition": "Debt definitely irrecoverable and written off."
+          },
+          {
+            "term": "Provision for doubtful debts",
+            "definition": "Estimate of likely losses from debtors."
+          },
+          {
+            "term": "Prudence",
+            "definition": "Anticipating losses but not profits in accounting."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Debtors ₦400,000, provision required 5 percent, existing provision ₦12,000. Calculate adjustment.",
+            "steps": [
+              "Required provision is ₦20,000.",
+              "Existing provision is ₦12,000.",
+              "Increase of ₦8,000 charged to profit and loss account."
+            ],
+            "answer": "Charge additional ₦8,000 to profit and loss account."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Bad debts written off are debited to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "debtor account"
+            },
+            {
+              "id": "b",
+              "text": "capital account"
+            },
+            {
+              "id": "c",
+              "text": "sales account"
+            },
+            {
+              "id": "d",
+              "text": "bad debts account"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Expense is debited, debtor credited."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Provision for doubtful debts is deducted from debtors in balance sheet.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It shows net realisable value of debtors."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Debtors ₦600,000 with 4 percent provision. What is provision in naira?",
+          "answer_key": {
+            "value": 24000
+          },
+          "explanation": "4 percent of ₦600,000 is ₦24,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Accruals, prepayments and adjustments",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Accruals concept matches income and expenses to period they relate to, not when cash moves. Adjustments ensure profit and financial position are accurate at year end.",
+        "learning_objectives": [
+          "Explain accruals and prepayments for expenses and income.",
+          "Adjust expense and income accounts for final accounts.",
+          "State balance sheet treatment of accruals and prepayments."
+        ],
+        "sections": [
+          {
+            "heading": "Accrued and prepaid expenses",
+            "body": "Accrued expenses are incurred but unpaid at year end, added to expense in profit and loss account and shown as current liability. Prepaid expenses are paid in advance, deducted from expense and shown as current asset. Rent paid ₦120,000 for 15 months when year covers 12 months means ₦24,000 prepaid."
+          },
+          {
+            "heading": "Accrued and prepaid income",
+            "body": "Accrued income is earned but not received, added to income and shown as current asset. Income received in advance is deducted from income and shown as current liability until earned. Commission receivable and rent received in advance are common Nigerian business examples. When answering WAEC-style questions on accrued and prepaid income, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in accruals, prepayments and adjustments."
+          },
+          {
+            "heading": "Importance",
+            "body": "Adjustments apply accruals and matching concepts, preventing profit distortion by timing of payments. Without them, a business paying next year's rent early would understate current profit, while unpaid wages would overstate profit and hide liabilities owed to workers. Careful note-making on importance, with headings, examples and key terms, gives learners a reliable revision base for accruals, prepayments and adjustments and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Accrual",
+            "definition": "Expense incurred or income earned but not yet paid or received."
+          },
+          {
+            "term": "Prepayment",
+            "definition": "Expense paid or income received in advance of period."
+          },
+          {
+            "term": "Matching concept",
+            "definition": "Matching revenues with expenses incurred to earn them."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Insurance paid ₦90,000 covers 18 months; accounting year is 12 months. Calculate expense and prepayment.",
+            "steps": [
+              "Monthly cost is ₦5,000.",
+              "12 months expense is ₦60,000.",
+              "Prepayment for 6 months is ₦30,000."
+            ],
+            "answer": "Expense ₦60,000; prepayment ₦30,000 current asset."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Accrued wages at year end are shown in balance sheet as.",
+          "options": [
+            {
+              "id": "a",
+              "text": "current liability"
+            },
+            {
+              "id": "b",
+              "text": "current asset"
+            },
+            {
+              "id": "c",
+              "text": "capital"
+            },
+            {
+              "id": "d",
+              "text": "non-current asset"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Unpaid wages are owed within short period."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Prepaid rent is current asset.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Benefit will be received in future period."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Rent expense before adjustment ₦150,000, accrued rent ₦20,000, prepaid rent ₦10,000. What is profit and loss charge in naira?",
+          "answer_key": {
+            "value": 160000
+          },
+          "explanation": "150,000 + 20,000 − 10,000 = ₦160,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Control accounts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Control accounts summarise sales and purchases ledgers, providing checks against fraud and errors. They help locate errors and provide total debtors and creditors quickly.",
+        "learning_objectives": [
+          "Explain purpose of sales and purchases ledger control accounts.",
+          "Prepare control accounts from given information.",
+          "Identify items excluded from control accounts."
+        ],
+        "sections": [
+          {
+            "heading": "Purpose",
+            "body": "Sales ledger control account records total debtors transactions: credit sales, receipts, returns, discounts, bad debts and contra settlements. Purchases ledger control account records total creditors: credit purchases, payments, returns and discounts received. Balances should agree with sum of individual ledger balances, detecting errors and fraud. Students should note common misconceptions about purpose, compare similar concepts carefully and practise explaining control accounts with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Preparation",
+            "body": "Sales control account debits opening debtors, credit sales, dishonoured cheques and interest charged; credits receipts, returns inwards, discount allowed, bad debts and closing debtors balance. Purchases control account credits opening creditors and credit purchases; debits payments, returns outwards, discount received and closing creditors. When answering WAEC-style questions on preparation, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in control accounts."
+          },
+          {
+            "heading": "Exclusions",
+            "body": "Cash sales and cash purchases are excluded because they do not affect debtors or creditors. Provision for doubtful debts is excluded from sales control account. Contra entries where person is both debtor and creditor appear in both control accounts, reducing both balances. Teachers can deepen understanding of exclusions through discussion, local case examples and short exercises that require students to apply control accounts rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Control account",
+            "definition": "Summary account checking accuracy of a ledger."
+          },
+          {
+            "term": "Sales ledger",
+            "definition": "Ledger containing individual debtor accounts."
+          },
+          {
+            "term": "Contra settlement",
+            "definition": "Offsetting amounts owed by and to same person."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Opening debtors ₦80,000, credit sales ₦420,000, receipts ₦380,000, returns inwards ₦15,000, discount allowed ₦5,000. Find closing debtors.",
+            "steps": [
+              "Total debits equal ₦500,000.",
+              "Credits excluding closing balance equal ₦400,000.",
+              "Closing debtors equal ₦100,000."
+            ],
+            "answer": "Closing debtors balance is ₦100,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which item appears in purchases ledger control account?",
+          "options": [
+            {
+              "id": "a",
+              "text": "cash purchases"
+            },
+            {
+              "id": "b",
+              "text": "credit purchases"
+            },
+            {
+              "id": "c",
+              "text": "sales returns"
+            },
+            {
+              "id": "d",
+              "text": "bad debts"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Credit purchases increase creditors."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Cash sales are included in sales ledger control account.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Only credit sales affect debtors."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Opening creditors ₦60,000, credit purchases ₦300,000, payments ₦280,000, returns outwards ₦10,000. What are closing creditors in naira?",
+          "answer_key": {
+            "value": 70000
+          },
+          "explanation": "60,000 + 300,000 − 280,000 − 10,000 = ₦70,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Incomplete records and single entry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Many small traders keep incomplete records, yet profit and financial position can still be estimated using statements of affairs and cash analysis. Proper records remain preferable for loans and tax.",
+        "learning_objectives": [
+          "Explain single entry and incomplete records.",
+          "Prepare statement of affairs to find capital and profit.",
+          "Calculate missing figures using control and cash accounts."
+        ],
+        "sections": [
+          {
+            "heading": "Single entry nature",
+            "body": "Single entry records only one aspect of some transactions, usually personal accounts and cash book, without complete double entry. Trial balance cannot be extracted, errors and fraud are hard to detect and profit calculation is approximate. It is common among small Nigerian traders lacking accounting knowledge. Teachers can deepen understanding of single entry nature through discussion, local case examples and short exercises that require students to apply incomplete records and single entry rather than merely memorise definitions."
+          },
+          {
+            "heading": "Statement of affairs",
+            "body": "Statement of affairs lists assets and liabilities at a date to estimate capital: assets minus liabilities. Profit equals closing capital minus opening capital, plus drawings, minus additional capital introduced. This capital comparison method estimates profit when income statement cannot be prepared fully. Careful note-making on statement of affairs, with headings, examples and key terms, gives learners a reliable revision base for incomplete records and single entry and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Missing figures",
+            "body": "Missing sales, purchases, debtors or creditors can be found using control accounts, cash book analysis and mark-up or margin percentages. Total debtors account finds credit sales from receipts and balances; total creditors account finds credit purchases. Estimates depend on accuracy of available information. For everyday life in Nigeria, missing figures matters because sound decisions about incomplete records and single entry affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Single entry",
+            "definition": "Incomplete recording of transactions without full double entry."
+          },
+          {
+            "term": "Statement of affairs",
+            "definition": "Statement of assets and liabilities to estimate capital."
+          },
+          {
+            "term": "Mark-up",
+            "definition": "Gross profit expressed as percentage of cost."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Opening capital ₦300,000, closing capital ₦420,000, drawings ₦80,000, additional capital ₦50,000. Find profit.",
+            "steps": [
+              "Profit equals closing minus opening capital plus drawings minus additional capital.",
+              "420,000 minus 300,000 plus 80,000 minus 50,000.",
+              "Profit equals ₦150,000."
+            ],
+            "answer": "Estimated profit is ₦150,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Statement of affairs is used to estimate.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sales only"
+            },
+            {
+              "id": "b",
+              "text": "depreciation"
+            },
+            {
+              "id": "c",
+              "text": "capital"
+            },
+            {
+              "id": "d",
+              "text": "tax only"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Assets minus liabilities gives capital."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Single entry provides complete check on accuracy.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Incomplete records cannot produce trial balance check."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Assets ₦750,000, liabilities ₦210,000. What is capital in naira?",
+          "answer_key": {
+            "value": 540000
+          },
+          "explanation": "750,000 − 210,000 = ₦540,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Partnership accounts: appropriation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Partners share profits according to agreement after salaries, interest on capital and drawings are considered. Appropriation account shows distribution of net profit among partners.",
+        "learning_objectives": [
+          "Explain partnership agreement and appropriation account.",
+          "Calculate interest on capital, drawings and partner salaries.",
+          "Prepare partners' capital and current accounts."
+        ],
+        "sections": [
+          {
+            "heading": "Appropriation account",
+            "body": "Partnership profit and loss appropriation account distributes net profit: partners' salaries, interest on capital and share of residual profit are debited; net profit and interest on drawings are credited. In absence of agreement, profits shared equally, no salaries or interest on capital, and interest on loans is 5 percent under partnership law principles."
+          },
+          {
+            "heading": "Interest calculations",
+            "body": "Interest on capital rewards partners for funds invested, calculated on opening or average capital as agreed. Interest on drawings penalises excessive withdrawals, calculated from drawing date to year end. Partners' salaries reward active partners managing business, separate from profit share. When answering WAEC-style questions on interest calculations, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in partnership accounts: appropriation."
+          },
+          {
+            "heading": "Capital and current accounts",
+            "body": "Fixed capital accounts record permanent capital contributions, while current accounts record salaries, interest, profit shares and drawings, showing amounts partners may withdraw. Fluctuating capital accounts combine all entries in one account. Debit current account balance means partner owes firm; credit means firm owes partner. Careful note-making on capital and current accounts, with headings, examples and key terms, gives learners a reliable revision base for partnership accounts: appropriation and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Appropriation account",
+            "definition": "Account distributing partnership profit among partners."
+          },
+          {
+            "term": "Interest on drawings",
+            "definition": "Charge to partners for cash withdrawn from firm."
+          },
+          {
+            "term": "Current account",
+            "definition": "Account recording partners' salaries, interest, profits and drawings."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Net profit ₦600,000. Partner salaries total ₦120,000, interest on capital ₦80,000, interest on drawings ₦20,000. Find residual profit.",
+            "steps": [
+              "Total credits equal profit plus interest on drawings, ₦620,000.",
+              "Deduct salaries and interest on capital totalling ₦200,000.",
+              "Residual profit is ₦420,000."
+            ],
+            "answer": "Residual profit for sharing is ₦420,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Interest on drawings is credited to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "capital account only"
+            },
+            {
+              "id": "b",
+              "text": "drawings account"
+            },
+            {
+              "id": "c",
+              "text": "bank account"
+            },
+            {
+              "id": "d",
+              "text": "appropriation account"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "It increases profit available for appropriation."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: In absence of agreement, partnership profits are shared equally.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Default rule is equal sharing."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Capital ₦800,000 earns interest at 10 percent yearly. How much interest in naira?",
+          "answer_key": {
+            "value": 80000
+          },
+          "explanation": "10 percent of ₦800,000 is ₦80,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Partnership goodwill, admission and dissolution",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "When partners join, retire or dissolve firm, goodwill and asset revaluations must be shared fairly. Proper accounting prevents disputes among Nigerian family and professional partnerships.",
+        "learning_objectives": [
+          "Explain goodwill and its valuation.",
+          "Account for admission or retirement of partner and revaluation.",
+          "Prepare dissolution accounts and realisation account."
+        ],
+        "sections": [
+          {
+            "heading": "Goodwill",
+            "body": "Goodwill is value of business reputation, customer loyalty, location and skilled staff enabling above-normal profits. It may be valued by years' purchase of average profit or super profit method. On admission, new partner compensates old partners for goodwill share; adjustments go through capital accounts in sacrificing ratio. In Nigerian schools and workplaces, applying goodwill carefully helps learners connect partnership goodwill, admission and dissolution to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Admission and revaluation",
+            "body": "On admission or retirement, assets and liabilities are revalued to current values, gains or losses shared by old partners in old profit ratio through revaluation account. New partner introduces capital, profit-sharing ratio changes, and goodwill adjustments ensure fairness. Retirement requires paying outgoing partner capital, share of goodwill and reserves."
+          },
+          {
+            "heading": "Dissolution",
+            "body": "On dissolution, assets sold, liabilities paid, expenses met and remaining cash distributed according to capital balances after realisation profit or loss shared in profit ratio. Realisation account records asset disposals and settlement. Insolvent partner deficiency may be borne by solvent partners according to law and agreement. Linking dissolution to current Nigerian experience makes partnership goodwill, admission and dissolution easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Goodwill",
+            "definition": "Value of business reputation enabling above-normal profits."
+          },
+          {
+            "term": "Revaluation account",
+            "definition": "Account recording gains and losses on asset revaluation."
+          },
+          {
+            "term": "Realisation account",
+            "definition": "Account recording sale of assets and settlement on dissolution."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Average profit ₦300,000, goodwill valued at 3 years purchase. Calculate goodwill.",
+            "steps": [
+              "Multiply average profit by years purchase.",
+              "300,000 multiplied by 3.",
+              "Goodwill is ₦900,000."
+            ],
+            "answer": "Goodwill is ₦900,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "On dissolution, realisation profit is shared in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "profit-sharing ratio"
+            },
+            {
+              "id": "b",
+              "text": "capital ratio only"
+            },
+            {
+              "id": "c",
+              "text": "equal ratio always"
+            },
+            {
+              "id": "d",
+              "text": "drawings ratio"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Realisation result follows profit ratio."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Goodwill arises from reputation and customer loyalty.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "These intangibles enable extra profits."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Assets realise ₦1,200,000, book value ₦1,050,000, dissolution expenses ₦30,000. What is realisation profit in naira?",
+          "answer_key": {
+            "value": 120000
+          },
+          "explanation": "1,200,000 − 1,050,000 − 30,000 = ₦120,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Limited company accounts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Companies issue shares and debentures to raise capital, prepare income statements and statements of financial position, and distribute dividends according to law and articles.",
+        "learning_objectives": [
+          "Distinguish share capital types and reserves.",
+          "Prepare company income statement and statement of financial position.",
+          "Explain dividends, debenture interest and taxation treatment."
+        ],
+        "sections": [
+          {
+            "heading": "Share capital and reserves",
+            "body": "Authorised capital is maximum shares company may issue; issued capital is shares actually issued; paid-up capital is amount received. Reserves include share premium, revaluation reserve and retained earnings. Ordinary shareholders bear greatest risk and receive variable dividends; preference shareholders receive fixed dividends first. When answering WAEC-style questions on share capital and reserves, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in limited company accounts."
+          },
+          {
+            "heading": "Company final accounts",
+            "body": "Company income statement shows revenue, cost of sales, gross profit, operating expenses, finance costs, profit before tax, taxation and profit after tax. Statement of financial position shows non-current and current assets, equity comprising share capital and reserves, and non-current and current liabilities. Notes explain accounting policies. Careful note-making on company final accounts, with headings, examples and key terms, gives learners a reliable revision base for limited company accounts and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Dividends and debentures",
+            "body": "Dividends are appropriation of profit paid to shareholders when declared, not expense in income statement. Debenture interest is finance cost charged before profit, payable whether profit made or not. Taxation is expense based on taxable profit. Interim dividends are paid during year, final dividends after year end approval."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Share premium",
+            "definition": "Excess of share issue price over nominal value."
+          },
+          {
+            "term": "Debenture",
+            "definition": "Long-term loan stock issued by company."
+          },
+          {
+            "term": "Retained earnings",
+            "definition": "Accumulated profits not distributed as dividends."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Company issues 100,000 shares of ₦1 each at ₦1.50. Calculate share capital and premium.",
+            "steps": [
+              "Share capital is 100,000 multiplied by ₦1, equal to ₦100,000.",
+              "Premium per share is ₦0.50.",
+              "Total premium is ₦50,000."
+            ],
+            "answer": "Share capital ₦100,000; share premium ₦50,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Debenture interest is treated as.",
+          "options": [
+            {
+              "id": "a",
+              "text": "dividend"
+            },
+            {
+              "id": "b",
+              "text": "finance cost expense"
+            },
+            {
+              "id": "c",
+              "text": "reserve"
+            },
+            {
+              "id": "d",
+              "text": "capital"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Interest is charged before profit."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Dividends are expense in income statement.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Dividends are appropriation of profit."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Profit after tax ₦2,000,000, dividends ₦800,000. How much is retained in naira?",
+          "answer_key": {
+            "value": 1200000
+          },
+          "explanation": "2,000,000 − 800,000 = ₦1,200,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Manufacturing accounts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Manufacturers convert raw materials into finished goods, incurring prime cost and factory overheads. Manufacturing account finds cost of production for transfer to trading account.",
+        "learning_objectives": [
+          "Distinguish direct and indirect costs in manufacturing.",
+          "Prepare manufacturing account and calculate prime cost and production cost.",
+          "Explain work-in-progress and factory profit adjustments."
+        ],
+        "sections": [
+          {
+            "heading": "Cost elements",
+            "body": "Direct materials, direct labour and direct expenses form prime cost. Indirect factory costs such as factory rent, power, depreciation and supervisor salaries are factory overheads. Office and selling expenses are excluded from manufacturing account and charged to profit and loss account. Students should note common misconceptions about cost elements, compare similar concepts carefully and practise explaining manufacturing accounts with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Manufacturing account",
+            "body": "Manufacturing account debits opening raw materials, purchases, carriage inwards, direct labour and factory overheads, credits closing raw materials and work-in-progress adjustments, to find cost of goods manufactured. This cost transfers to trading account as purchases figure for calculating gross profit on sales. In Nigerian schools and workplaces, applying manufacturing account carefully helps learners connect manufacturing accounts to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Work-in-progress and factory profit",
+            "body": "Work-in-progress is partly completed goods at start and end of period, adjusting production cost. Some firms transfer goods to trading account at market price, creating factory profit requiring provision for unrealised profit on closing stock to avoid overstating profit. When answering WAEC-style questions on work-in-progress and factory profit, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in manufacturing accounts."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Prime cost",
+            "definition": "Direct materials plus direct labour plus direct expenses."
+          },
+          {
+            "term": "Factory overhead",
+            "definition": "Indirect costs of running factory."
+          },
+          {
+            "term": "Work-in-progress",
+            "definition": "Partly completed goods in production process."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Direct materials ₦400,000, direct labour ₦150,000, direct expenses ₦20,000, factory overhead ₦90,000. Find prime cost and production cost ignoring work-in-progress.",
+            "steps": [
+              "Prime cost sums direct costs, equal to ₦570,000.",
+              "Add factory overhead ₦90,000.",
+              "Production cost is ₦660,000."
+            ],
+            "answer": "Prime cost ₦570,000; production cost ₦660,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Factory supervisor salary is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "direct labour"
+            },
+            {
+              "id": "b",
+              "text": "office expense"
+            },
+            {
+              "id": "c",
+              "text": "factory overhead"
+            },
+            {
+              "id": "d",
+              "text": "selling expense"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Supervision is indirect factory cost."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Office rent is included in manufacturing account.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Office expenses go to profit and loss account."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Raw materials used ₦520,000, direct labour ₦180,000, factory overhead ₦100,000. What is production cost in naira?",
+          "answer_key": {
+            "value": 800000
+          },
+          "explanation": "520,000 + 180,000 + 100,000 = ₦800,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Departmental and branch accounts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Businesses with departments or branches need separate profit figures to judge performance. Apportioning shared expenses fairly is key to useful departmental accounts.",
+        "learning_objectives": [
+          "Prepare departmental trading and profit and loss accounts.",
+          "Explain bases for apportioning shared expenses.",
+          "Account for branch stock, cash and head office transactions."
+        ],
+        "sections": [
+          {
+            "heading": "Departmental accounts",
+            "body": "Departmental accounts show gross and net profit for each department, such as provisions, clothing and electronics in a store. Direct expenses charged to departments; shared expenses apportioned on suitable bases: rent by floor area, lighting by meter or area, insurance by asset value, salaries by time spent. When answering WAEC-style questions on departmental accounts, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in departmental and branch accounts."
+          },
+          {
+            "heading": "Apportionment bases",
+            "body": "Fair apportionment uses basis reflecting benefit received: rent and rates by floor space, power by consumption, depreciation by asset value, advertising by sales, canteen by number of employees. Arbitrary apportionment distorts departmental profit and may cause wrong closure decisions. A useful revision approach for apportionment bases is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of departmental and branch accounts."
+          },
+          {
+            "heading": "Branch accounts",
+            "body": "Branch accounts record stock sent by head office, sales, expenses and remittances. Head office may keep branch stock account at cost or selling price with provision for unrealised profit. Branch profit is determined after adjusting opening and closing stock, debtors and cash balances. For everyday life in Nigeria, branch accounts matters because sound decisions about departmental and branch accounts affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Departmental account",
+            "definition": "Account showing profit of each department separately."
+          },
+          {
+            "term": "Apportionment",
+            "definition": "Sharing common expenses among departments on fair bases."
+          },
+          {
+            "term": "Branch account",
+            "definition": "Account recording transactions between head office and branch."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Rent ₦300,000 apportioned by floor area: Dept A 60 percent, Dept B 40 percent. Calculate each share.",
+            "steps": [
+              "Dept A share is 60 percent of ₦300,000, equal to ₦180,000.",
+              "Dept B share is 40 percent, equal to ₦120,000.",
+              "Total equals ₦300,000."
+            ],
+            "answer": "Dept A ₦180,000; Dept B ₦120,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Rent is apportioned between departments based on.",
+          "options": [
+            {
+              "id": "a",
+              "text": "sales only"
+            },
+            {
+              "id": "b",
+              "text": "number of customers"
+            },
+            {
+              "id": "c",
+              "text": "capital only"
+            },
+            {
+              "id": "d",
+              "text": "floor area occupied"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Floor area reflects benefit from premises."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Departmental accounts help identify unprofitable departments.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Separate profit figures guide decisions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Shared lighting ₦90,000 split equally among 3 departments. How much each in naira?",
+          "answer_key": {
+            "value": 30000
+          },
+          "explanation": "₦90,000 ÷ 3 = ₦30,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Not-for-profit organisations",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Clubs, societies and charities aim to serve members or community, not make profit. Their accounts show receipts, payments, surplus or deficit and accumulated fund.",
+        "learning_objectives": [
+          "Distinguish receipts and payments from income and expenditure account.",
+          "Prepare income and expenditure account with adjustments.",
+          "Explain accumulated fund and subscription adjustments."
+        ],
+        "sections": [
+          {
+            "heading": "Receipts and payments",
+            "body": "Receipts and payments account summarises cash and bank transactions during period, including capital and revenue items, opening and closing balances. It is similar to cash book summary and does not show profit. Income and expenditure account is like profit and loss account, showing revenue income and expenses on accrual basis."
+          },
+          {
+            "heading": "Income and expenditure",
+            "body": "Income and expenditure account credits subscriptions earned, donations for revenue purposes, rent and fundraising income; debits expenses, depreciation and losses. Excess income over expenditure is surplus added to accumulated fund; excess expenditure is deficit deducted. Capital receipts like building fund donations go to balance sheet funds. Careful note-making on income and expenditure, with headings, examples and key terms, gives learners a reliable revision base for not-for-profit organisations and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Accumulated fund and subscriptions",
+            "body": "Accumulated fund is capital equivalent for non-profit organisations: assets minus liabilities at start. Subscriptions adjustments consider arrears and advance payments to find income earned. Life membership fees may be spread over years or credited to accumulated fund according to policy. Teachers can deepen understanding of accumulated fund and subscriptions through discussion, local case examples and short exercises that require students to apply not-for-profit organisations rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Accumulated fund",
+            "definition": "Capital equivalent of not-for-profit organisation."
+          },
+          {
+            "term": "Surplus",
+            "definition": "Excess of income over expenditure in non-profit organisation."
+          },
+          {
+            "term": "Subscription",
+            "definition": "Regular contribution paid by members of a club or society."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Subscriptions received ₦240,000, arrears at start ₦15,000, arrears at end ₦25,000, advance at end ₦10,000. Find subscription income.",
+            "steps": [
+              "Add closing arrears and deduct opening arrears.",
+              "Deduct advance received for next year.",
+              "Income equals 240,000 plus 25,000 minus 15,000 minus 10,000, equal to ₦240,000."
+            ],
+            "answer": "Subscription income is ₦240,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Excess income over expenditure in a club is called.",
+          "options": [
+            {
+              "id": "a",
+              "text": "surplus"
+            },
+            {
+              "id": "b",
+              "text": "net profit"
+            },
+            {
+              "id": "c",
+              "text": "gross profit"
+            },
+            {
+              "id": "d",
+              "text": "dividend"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Non-profit organisations earn surplus, not profit."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Receipts and payments account includes capital items.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It records all cash transactions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Income ₦500,000, expenditure ₦430,000. What is surplus in naira?",
+          "answer_key": {
+            "value": 70000
+          },
+          "explanation": "500,000 − 430,000 = ₦70,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Ratio analysis and interpretation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Ratios turn financial statements into meaningful comparisons of profitability, liquidity, efficiency and gearing. Nigerian banks and investors use them to judge business health.",
+        "learning_objectives": [
+          "Calculate profitability and liquidity ratios.",
+          "Calculate efficiency and gearing ratios.",
+          "Interpret ratios with limitations and comparisons."
+        ],
+        "sections": [
+          {
+            "heading": "Profitability and liquidity",
+            "body": "Gross profit margin is gross profit divided by sales; net profit margin is net profit divided by sales; return on capital employed is profit before interest and tax divided by capital employed. Current ratio is current assets divided by current liabilities; acid test excludes stock to measure immediate liquidity."
+          },
+          {
+            "heading": "Efficiency and gearing",
+            "body": "Stock turnover measures how fast stock sells; debtors collection period shows days to collect debts; creditors payment period shows days taken to pay suppliers. Gearing compares long-term debt with equity or capital employed; high gearing means greater financial risk but potential higher shareholder returns. Teachers can deepen understanding of efficiency and gearing through discussion, local case examples and short exercises that require students to apply ratio analysis and interpretation rather than merely memorise definitions."
+          },
+          {
+            "heading": "Interpretation and limitations",
+            "body": "Ratios must be compared with previous years, industry averages and competitors, considering inflation, accounting policies and window dressing. Single ratio misleads: high current ratio may mean excess stock, low gearing may mean missed growth opportunities. Qualitative factors like management quality also matter. A useful revision approach for interpretation and limitations is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of ratio analysis and interpretation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Current ratio",
+            "definition": "Current assets divided by current liabilities."
+          },
+          {
+            "term": "Return on capital employed",
+            "definition": "Profit before interest and tax as percentage of capital employed."
+          },
+          {
+            "term": "Gearing",
+            "definition": "Proportion of long-term debt in capital structure."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Current assets ₦600,000 including stock ₦250,000, current liabilities ₦300,000. Calculate current and acid test ratios.",
+            "steps": [
+              "Current ratio equals 600,000 divided by 300,000, equal to 2 to 1.",
+              "Acid test excludes stock, liquid assets ₦350,000.",
+              "Acid test ratio equals 350,000 divided by 300,000, about 1.17 to 1."
+            ],
+            "answer": "Current ratio 2:1; acid test about 1.17:1."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Acid test ratio excludes.",
+          "options": [
+            {
+              "id": "a",
+              "text": "debtors"
+            },
+            {
+              "id": "b",
+              "text": "stock"
+            },
+            {
+              "id": "c",
+              "text": "cash"
+            },
+            {
+              "id": "d",
+              "text": "bank"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Stock is least liquid current asset."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Ratios should be compared with industry averages.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Comparison gives meaning to ratio values."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Sales ₦2,000,000, gross profit ₦500,000. What is gross profit margin in percent?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "500,000 ÷ 2,000,000 × 100 = 25 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Cash flow statement",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Profit does not equal cash: a profitable Nigerian business can fail if customers delay payment. Cash flow statement explains movement in cash from operations, investing and financing.",
+        "learning_objectives": [
+          "Distinguish profit from cash flow.",
+          "Classify cash flows into operating, investing and financing.",
+          "Prepare simple cash flow statement and interpret it."
+        ],
+        "sections": [
+          {
+            "heading": "Profit versus cash",
+            "body": "Profit is calculated on accrual basis including credit sales and non-cash expenses like depreciation, while cash flow tracks actual receipts and payments. Buying machinery is cash outflow but not immediate expense; selling on credit increases profit before cash arrives. Cash pays wages, suppliers and loans. Linking profit versus cash to current Nigerian experience makes cash flow statement easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Classification",
+            "body": "Operating activities include receipts from customers and payments to suppliers, employees and tax authorities. Investing activities include buying or selling non-current assets. Financing activities include issuing shares, borrowing, repaying loans and paying dividends. Classification shows whether operations generate cash to fund investment and debt. Careful note-making on classification, with headings, examples and key terms, gives learners a reliable revision base for cash flow statement and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Preparation and interpretation",
+            "body": "Cash flow statement starts with profit before tax, adjusts for depreciation, working capital changes in stock, debtors and creditors, then shows investing and financing flows and net change in cash. Positive operating cash flow with prudent investment indicates healthy business; persistent negative operating flow warns of trouble. When answering WAEC-style questions on preparation and interpretation, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in cash flow statement."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Operating activities",
+            "definition": "Cash flows from main revenue-generating business activities."
+          },
+          {
+            "term": "Investing activities",
+            "definition": "Cash flows from buying and selling long-term assets."
+          },
+          {
+            "term": "Financing activities",
+            "definition": "Cash flows from shares, borrowing and dividends."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Profit before tax ₦400,000, depreciation ₦60,000, increase in debtors ₦50,000, increase in creditors ₦30,000. Estimate operating cash flow before tax.",
+            "steps": [
+              "Add back non-cash depreciation.",
+              "Deduct increase in debtors, add increase in creditors.",
+              "Cash flow equals 400,000 plus 60,000 minus 50,000 plus 30,000, equal to ₦440,000."
+            ],
+            "answer": "Operating cash flow before tax is ₦440,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Depreciation is added back in cash flow because it is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "cash payment"
+            },
+            {
+              "id": "b",
+              "text": "income"
+            },
+            {
+              "id": "c",
+              "text": "non-cash expense"
+            },
+            {
+              "id": "d",
+              "text": "liability"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Depreciation does not involve cash outflow."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Buying machinery is financing activity.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It is investing activity."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Opening cash ₦120,000, net cash inflow ₦85,000. What is closing cash in naira?",
+          "answer_key": {
+            "value": 205000
+          },
+          "explanation": "120,000 + 85,000 = ₦205,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Consignment and joint venture accounts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Consignment sends goods to agent to sell on owner's behalf, while joint venture is temporary partnership for specific project. Both require careful sharing of profit and expenses.",
+        "learning_objectives": [
+          "Explain consignment and roles of consignor and consignee.",
+          "Prepare consignment account and calculate commission.",
+          "Account for joint venture profit sharing."
+        ],
+        "sections": [
+          {
+            "heading": "Consignment meaning",
+            "body": "Consignment is sending goods by consignor to consignee agent to sell on consignor's behalf; ownership remains with consignor until sale. Consignee receives commission, often ordinary commission plus del credere commission for guaranteeing debtors pay. Unsold stock belongs to consignor and is valued at cost plus proportionate expenses. Teachers can deepen understanding of consignment meaning through discussion, local case examples and short exercises that require students to apply consignment and joint venture accounts rather than merely memorise definitions."
+          },
+          {
+            "heading": "Consignment account",
+            "body": "Consignment account debits goods sent, consignor expenses, consignee expenses and commission; credits sales proceeds and closing stock. Balance is profit or loss on consignment transferred to profit and loss account. Account sales from consignee details sales, expenses, commission and amount remitted. A useful revision approach for consignment account is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of consignment and joint venture accounts."
+          },
+          {
+            "heading": "Joint venture",
+            "body": "Joint venture is temporary association of persons for specific business venture, such as buying and selling a plot or executing contract, sharing profit in agreed ratio. Memorandum joint venture account records contributions, expenses and sales without separate books, or separate joint venture account is kept. Venture ends when project completes."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Consignor",
+            "definition": "Owner who sends goods to agent for sale on consignment."
+          },
+          {
+            "term": "Del credere commission",
+            "definition": "Extra commission for guaranteeing payment by debtors."
+          },
+          {
+            "term": "Joint venture",
+            "definition": "Temporary partnership for a specific business project."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Goods consigned cost ₦500,000, expenses ₦40,000, sales ₦700,000, commission 10 percent of sales, all goods sold. Find consignment profit.",
+            "steps": [
+              "Commission equals ₦70,000.",
+              "Total costs equal 500,000 plus 40,000 plus 70,000, equal to ₦610,000.",
+              "Profit equals 700,000 minus 610,000, equal to ₦90,000."
+            ],
+            "answer": "Consignment profit is ₦90,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Ownership of consigned goods remains with.",
+          "options": [
+            {
+              "id": "a",
+              "text": "consignee"
+            },
+            {
+              "id": "b",
+              "text": "buyer before sale"
+            },
+            {
+              "id": "c",
+              "text": "transporter"
+            },
+            {
+              "id": "d",
+              "text": "consignor"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Consignee is agent, not owner."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Del credere commission guarantees payment by debtors.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Agent bears bad debt risk for extra commission."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Joint venture profit ₦360,000 shared 2 to 1. How much does larger partner receive in naira?",
+          "answer_key": {
+            "value": 240000
+          },
+          "explanation": "Two-thirds of ₦360,000 is ₦240,000."
+        }
+      ]
+    }
+  ]
+}

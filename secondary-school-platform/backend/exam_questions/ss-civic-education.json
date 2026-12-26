@@ -1,0 +1,457 @@
+{
+  "label": "Original practice questions in WAEC style - not past questions",
+  "subject": "Civic Education",
+  "subject_slug": "ss-civic-education",
+  "questions": [
+    {
+      "id": "ss-civic-education-waec-001",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Citizenship",
+      "prompt": "Citizenship by birth in Nigeria is based mainly on.",
+      "options": [
+        "wealth",
+        "Nigerian parentage",
+        "religion",
+        "place of work"
+      ],
+      "answer_index": 1,
+      "explanation": "Descent determines birth citizenship."
+    },
+    {
+      "id": "ss-civic-education-waec-002",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Rights",
+      "prompt": "Freedom of expression does not permit.",
+      "options": [
+        "defamation",
+        "peaceful criticism",
+        "press freedom",
+        "debate"
+      ],
+      "answer_index": 0,
+      "explanation": "Defamation harms reputation unlawfully."
+    },
+    {
+      "id": "ss-civic-education-waec-003",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Constitution",
+      "prompt": "Supreme law of Nigeria is.",
+      "options": [
+        "customary law",
+        "party manifesto",
+        "executive order",
+        "constitution"
+      ],
+      "answer_index": 3,
+      "explanation": "Constitution overrides inconsistent laws."
+    },
+    {
+      "id": "ss-civic-education-waec-004",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Democracy",
+      "prompt": "Universal adult suffrage means.",
+      "options": [
+        "only men vote",
+        "only educated vote",
+        "all adults can vote",
+        "only rich vote"
+      ],
+      "answer_index": 2,
+      "explanation": "Voting right for adults."
+    },
+    {
+      "id": "ss-civic-education-waec-005",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Human rights",
+      "prompt": "NHRC stands for National Human Rights.",
+      "options": [
+        "Council",
+        "Commission",
+        "Committee",
+        "Congress"
+      ],
+      "answer_index": 1,
+      "explanation": "Commission protects rights."
+    },
+    {
+      "id": "ss-civic-education-waec-006",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Values",
+      "prompt": "Integrity is best shown by doing right.",
+      "options": [
+        "even when nobody watches",
+        "only for reward",
+        "only in public",
+        "when forced"
+      ],
+      "answer_index": 0,
+      "explanation": "Internal consistency."
+    },
+    {
+      "id": "ss-civic-education-waec-007",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Cultism",
+      "prompt": "Cultism in schools causes.",
+      "options": [
+        "better grades",
+        "unity",
+        "discipline",
+        "violence and insecurity"
+      ],
+      "answer_index": 3,
+      "explanation": "Cultism endangers safety."
+    },
+    {
+      "id": "ss-civic-education-waec-008",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Drug abuse",
+      "prompt": "NDLEA combats.",
+      "options": [
+        "elections",
+        "corruption only",
+        "drug trafficking and abuse",
+        "road accidents"
+      ],
+      "answer_index": 2,
+      "explanation": "Drug law enforcement."
+    },
+    {
+      "id": "ss-civic-education-waec-009",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Elections",
+      "prompt": "INEC conducts.",
+      "options": [
+        "court trials",
+        "elections",
+        "tax collection",
+        "military operations"
+      ],
+      "answer_index": 1,
+      "explanation": "Electoral commission role."
+    },
+    {
+      "id": "ss-civic-education-waec-010",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Parties",
+      "prompt": "Pressure groups influence policy without.",
+      "options": [
+        "contesting elections",
+        "organising members",
+        "lobbying",
+        "campaigning"
+      ],
+      "answer_index": 0,
+      "explanation": "They do not seek power directly."
+    },
+    {
+      "id": "ss-civic-education-waec-011",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Government",
+      "prompt": "Legislature mainly.",
+      "options": [
+        "interprets laws",
+        "implements laws",
+        "conducts elections",
+        "makes laws"
+      ],
+      "answer_index": 3,
+      "explanation": "Law-making arm."
+    },
+    {
+      "id": "ss-civic-education-waec-012",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Public service",
+      "prompt": "Civil servants should be.",
+      "options": [
+        "party campaigners",
+        "above law",
+        "politically neutral",
+        "temporary appointees"
+      ],
+      "answer_index": 2,
+      "explanation": "Neutrality principle."
+    },
+    {
+      "id": "ss-civic-education-waec-013",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Conflict",
+      "prompt": "Mediation uses.",
+      "options": [
+        "force",
+        "neutral third party",
+        "violence",
+        "secrecy"
+      ],
+      "answer_index": 1,
+      "explanation": "Facilitated agreement."
+    },
+    {
+      "id": "ss-civic-education-waec-014",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Youth",
+      "prompt": "NYSC promotes.",
+      "options": [
+        "national unity",
+        "party politics",
+        "cultism",
+        "drug abuse"
+      ],
+      "answer_index": 0,
+      "explanation": "Service fosters unity."
+    },
+    {
+      "id": "ss-civic-education-waec-015",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Environment",
+      "prompt": "Blocked drains cause.",
+      "options": [
+        "clean water",
+        "better health",
+        "less mosquitoes",
+        "flooding"
+      ],
+      "answer_index": 3,
+      "explanation": "Water cannot flow."
+    },
+    {
+      "id": "ss-civic-education-waec-016",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Road safety",
+      "prompt": "FRSC promotes.",
+      "options": [
+        "elections",
+        "human rights",
+        "road safety",
+        "drug control"
+      ],
+      "answer_index": 2,
+      "explanation": "Road safety corps."
+    },
+    {
+      "id": "ss-civic-education-waec-017",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Constitutional development",
+      "prompt": "Nigeria became a republic in the year.",
+      "options": [
+        "1960",
+        "1963",
+        "1954",
+        "1999"
+      ],
+      "answer_index": 1,
+      "explanation": "Republican constitution year."
+    },
+    {
+      "id": "ss-civic-education-waec-018",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Federalism",
+      "prompt": "Derivation principle benefits.",
+      "options": [
+        "resource-producing areas",
+        "all areas equally only",
+        "foreign states",
+        "capital only"
+      ],
+      "answer_index": 0,
+      "explanation": "Origin recognition."
+    },
+    {
+      "id": "ss-civic-education-waec-019",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Trafficking",
+      "prompt": "NAPTIP combats.",
+      "options": [
+        "corruption",
+        "elections",
+        "pollution",
+        "human trafficking"
+      ],
+      "answer_index": 3,
+      "explanation": "Anti-trafficking agency."
+    },
+    {
+      "id": "ss-civic-education-waec-020",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Corruption",
+      "prompt": "EFCC investigates.",
+      "options": [
+        "road crashes",
+        "elections",
+        "financial crimes",
+        "examinations"
+      ],
+      "answer_index": 2,
+      "explanation": "Financial crimes commission."
+    },
+    {
+      "id": "ss-civic-education-waec-021",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "International organisations",
+      "prompt": "UNICEF focuses on.",
+      "options": [
+        "trade",
+        "children",
+        "military",
+        "oil"
+      ],
+      "answer_index": 1,
+      "explanation": "Child welfare agency."
+    },
+    {
+      "id": "ss-civic-education-waec-022",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Unity",
+      "prompt": "Hate speech threatens.",
+      "options": [
+        "national unity",
+        "education only",
+        "trade only",
+        "sports only"
+      ],
+      "answer_index": 0,
+      "explanation": "Incites division."
+    },
+    {
+      "id": "ss-civic-education-waec-023",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Inclusion",
+      "prompt": "Gender equality means equal.",
+      "options": [
+        "domination",
+        "roles always",
+        "exclusion",
+        "rights and opportunities"
+      ],
+      "answer_index": 3,
+      "explanation": "Equality principle."
+    },
+    {
+      "id": "ss-civic-education-waec-024",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Participation",
+      "prompt": "Political apathy causes.",
+      "options": [
+        "accountability",
+        "credible elections",
+        "low turnout",
+        "active citizenship"
+      ],
+      "answer_index": 2,
+      "explanation": "Indifference reduces participation."
+    },
+    {
+      "id": "ss-civic-education-waec-025",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Rights",
+      "prompt": "Fair hearing means.",
+      "options": [
+        "free education",
+        "impartial hearing before decision",
+        "right to vote",
+        "freedom of movement"
+      ],
+      "answer_index": 1,
+      "explanation": "Due process protection."
+    },
+    {
+      "id": "ss-civic-education-waec-026",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Democracy",
+      "prompt": "Opposition tolerance promotes.",
+      "options": [
+        "accountability",
+        "violence",
+        "dictatorship",
+        "apathy"
+      ],
+      "answer_index": 0,
+      "explanation": "Checks government."
+    },
+    {
+      "id": "ss-civic-education-waec-027",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Federalism",
+      "prompt": "Exclusive list matters are handled by.",
+      "options": [
+        "state governments",
+        "local governments",
+        "traditional rulers",
+        "federal government"
+      ],
+      "answer_index": 3,
+      "explanation": "Federal-only matters."
+    },
+    {
+      "id": "ss-civic-education-waec-028",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Values",
+      "prompt": "Examination malpractice violates.",
+      "options": [
+        "patriotism only",
+        "tolerance only",
+        "honesty and discipline",
+        "unity only"
+      ],
+      "answer_index": 2,
+      "explanation": "Dishonest conduct."
+    },
+    {
+      "id": "ss-civic-education-waec-029",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Elections",
+      "prompt": "Secret ballot protects voters from.",
+      "options": [
+        "education",
+        "intimidation",
+        "registration",
+        "counting"
+      ],
+      "answer_index": 1,
+      "explanation": "Privacy of choice."
+    },
+    {
+      "id": "ss-civic-education-waec-030",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Human rights",
+      "prompt": "Discrimination is unfair treatment based on.",
+      "options": [
+        "personal characteristics",
+        "merit",
+        "qualification",
+        "performance"
+      ],
+      "answer_index": 0,
+      "explanation": "Biased treatment."
+    }
+  ]
+}

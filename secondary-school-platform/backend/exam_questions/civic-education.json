@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Civic Education",
+  "subject_slug": "civic-education",
+  "questions": [
+    {
+      "id": "civ-bece-001",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Meaning and Importance of Civic Education",
+      "prompt": "A student who queues, cares for school property and respects others is showing",
+      "options": [
+        "civic responsibility",
+        "apathy",
+        "intolerance",
+        "corruption"
+      ],
+      "answer_index": 0,
+      "explanation": "Responsible conduct toward community is civic responsibility."
+    },
+    {
+      "id": "civ-bece-002",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Citizenship and How It Is Acquired",
+      "prompt": "A child born abroad to a Nigerian father may acquire citizenship by",
+      "options": [
+        "naturalisation",
+        "descent",
+        "registration only",
+        "adoption only"
+      ],
+      "answer_index": 1,
+      "explanation": "Descent is through a Nigerian parent."
+    },
+    {
+      "id": "civ-bece-003",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Fundamental Human Rights",
+      "prompt": "Which right protects an accused person from punishment without trial?",
+      "options": [
+        "Freedom of movement",
+        "Right to property",
+        "Fair hearing",
+        "Freedom of association"
+      ],
+      "answer_index": 2,
+      "explanation": "Fair hearing requires impartial trial."
+    },
+    {
+      "id": "civ-bece-004",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Duties and Obligations of Citizens",
+      "prompt": "Which of these is NOT a duty of a citizen?",
+      "options": [
+        "Paying tax",
+        "Obeying laws",
+        "Protecting public property",
+        "Selling one's vote"
+      ],
+      "answer_index": 3,
+      "explanation": "Vote selling is an offence, not duty."
+    },
+    {
+      "id": "civ-bece-005",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "National Symbols and Identity",
+      "prompt": "The eagle on Nigeria's coat of arms represents",
+      "options": [
+        "strength",
+        "fertile soil",
+        "rivers",
+        "peace"
+      ],
+      "answer_index": 0,
+      "explanation": "Eagle symbolises strength."
+    },
+    {
+      "id": "civ-bece-006",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Values for Responsible Citizenship",
+      "prompt": "Refusing a bribe to hide wrongdoing demonstrates",
+      "options": [
+        "tolerance",
+        "integrity",
+        "patriotism only",
+        "discipline only"
+      ],
+      "answer_index": 1,
+      "explanation": "Consistent honesty is integrity."
+    },
+    {
+      "id": "civ-bece-007",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "The Family as a Social Unit",
+      "prompt": "The family teaches children values mainly through",
+      "options": [
+        "legislation",
+        "elections",
+        "socialisation",
+        "taxation"
+      ],
+      "answer_index": 2,
+      "explanation": "Early value learning is socialisation."
+    },
+    {
+      "id": "civ-bece-008",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Community Development and Self-Help",
+      "prompt": "Transparency in a community borehole project means",
+      "options": [
+        "secret spending",
+        "excluding youths",
+        "no maintenance",
+        "open records of money"
+      ],
+      "answer_index": 3,
+      "explanation": "Openness builds trust."
+    },
+    {
+      "id": "civ-bece-009",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Road Safety and Responsible Behaviour",
+      "prompt": "A pedestrian should cross a road by looking",
+      "options": [
+        "right, left and right again",
+        "only at phones",
+        "downward",
+        "backward"
+      ],
+      "answer_index": 0,
+      "explanation": "Checking both directions reduces risk."
+    },
+    {
+      "id": "civ-bece-010",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Preventing Drug Abuse and Social Vices",
+      "prompt": "Taking tramadol without medical prescription is an example of",
+      "options": [
+        "treatment",
+        "drug abuse",
+        "nutrition",
+        "immunisation"
+      ],
+      "answer_index": 1,
+      "explanation": "Non-medical harmful use is abuse."
+    },
+    {
+      "id": "civ-bece-011",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "The Constitution and Its Importance",
+      "prompt": "Any law inconsistent with the Nigerian Constitution is",
+      "options": [
+        "superior to Constitution",
+        "automatically amended",
+        "invalid to extent of inconsistency",
+        "binding on courts"
+      ],
+      "answer_index": 2,
+      "explanation": "Constitution is supreme."
+    },
+    {
+      "id": "civ-bece-012",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Democracy and Democratic Values",
+      "prompt": "Democracy is weakened most directly by",
+      "options": [
+        "free press",
+        "tolerance",
+        "accountability",
+        "vote buying"
+      ],
+      "answer_index": 3,
+      "explanation": "Vote buying distorts choice."
+    },
+    {
+      "id": "civ-bece-013",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Arms of Government",
+      "prompt": "Which arm of government interprets laws?",
+      "options": [
+        "Judiciary",
+        "Legislature",
+        "Executive",
+        "Civil service"
+      ],
+      "answer_index": 0,
+      "explanation": "Courts interpret laws."
+    },
+    {
+      "id": "civ-bece-014",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Rule of Law",
+      "prompt": "Jungle justice violates rule of law because it denies",
+      "options": [
+        "tax payment",
+        "due process",
+        "voting",
+        "patriotism"
+      ],
+      "answer_index": 1,
+      "explanation": "Punishment without fair trial."
+    },
+    {
+      "id": "civ-bece-015",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Human Rights Protection and Agencies",
+      "prompt": "Complaints of human rights abuse in Nigeria may be taken to",
+      "options": [
+        "INEC",
+        "FRSC",
+        "National Human Rights Commission",
+        "SON"
+      ],
+      "answer_index": 2,
+      "explanation": "Commission protects rights."
+    },
+    {
+      "id": "civ-bece-016",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Elections and the Electoral Process",
+      "prompt": "Accreditation during elections is to",
+      "options": [
+        "count money",
+        "campaign",
+        "announce results",
+        "confirm voter eligibility"
+      ],
+      "answer_index": 3,
+      "explanation": "Identity/eligibility checked."
+    },
+    {
+      "id": "civ-bece-017",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Political Parties and Campaigns",
+      "prompt": "A party manifesto is useful to voters because it states",
+      "options": [
+        "plans and promises",
+        "secret ballots",
+        "court judgments",
+        "tax rates"
+      ],
+      "answer_index": 0,
+      "explanation": "Voters compare policies."
+    },
+    {
+      "id": "civ-bece-018",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Local Government and Grassroots Governance",
+      "prompt": "Bye-laws are made by",
+      "options": [
+        "National Assembly",
+        "local government councils",
+        "Supreme Court",
+        "INEC"
+      ],
+      "answer_index": 1,
+      "explanation": "Councillors legislate locally."
+    },
+    {
+      "id": "civ-bece-019",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "National Unity and Diversity",
+      "prompt": "NYSC promotes national unity by",
+      "options": [
+        "banning cultures",
+        "teaching one religion",
+        "posting graduates across states",
+        "closing universities"
+      ],
+      "answer_index": 2,
+      "explanation": "Exposure builds understanding."
+    },
+    {
+      "id": "civ-bece-020",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Peace, Conflict Resolution and Tolerance",
+      "prompt": "A neutral person helping disputants agree is a",
+      "options": [
+        "judge only",
+        "campaigner",
+        "witness only",
+        "mediator"
+      ],
+      "answer_index": 3,
+      "explanation": "Mediation uses neutral third party."
+    },
+    {
+      "id": "civ-bece-021",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Federalism and the Nigerian State",
+      "prompt": "Defence and currency are on which legislative list?",
+      "options": [
+        "Exclusive",
+        "Concurrent",
+        "Residual",
+        "Local"
+      ],
+      "answer_index": 0,
+      "explanation": "Only federal legislature handles them."
+    },
+    {
+      "id": "civ-bece-022",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Electoral Malpractice and Credible Elections",
+      "prompt": "Impersonation during voting is",
+      "options": [
+        "accreditation",
+        "electoral malpractice",
+        "observation",
+        "campaigning"
+      ],
+      "answer_index": 1,
+      "explanation": "Pretending to be another voter."
+    },
+    {
+      "id": "civ-bece-023",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Corruption and Anti-Corruption Agencies",
+      "prompt": "ICPC focuses mainly on corruption in",
+      "options": [
+        "football",
+        "private families",
+        "public service",
+        "foreign trade"
+      ],
+      "answer_index": 2,
+      "explanation": "It tackles public-sector corruption/prevention."
+    },
+    {
+      "id": "civ-bece-024",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Human Trafficking and Child Protection",
+      "prompt": "NAPTIP is responsible for combating",
+      "options": [
+        "tax evasion",
+        "traffic offences",
+        "drug manufacture only",
+        "human trafficking"
+      ],
+      "answer_index": 3,
+      "explanation": "Anti-trafficking agency."
+    },
+    {
+      "id": "civ-bece-025",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Leadership and Followership",
+      "prompt": "Responsible followers should",
+      "options": [
+        "question wrongdoing respectfully",
+        "hide corruption",
+        "obey unlawful orders",
+        "spread rumours"
+      ],
+      "answer_index": 0,
+      "explanation": "Accountability is followership duty."
+    },
+    {
+      "id": "civ-bece-026",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Public Service and Accountability",
+      "prompt": "A public servant demanding bribe for a free service is guilty of",
+      "options": [
+        "accountability",
+        "corruption",
+        "neutrality",
+        "transparency"
+      ],
+      "answer_index": 1,
+      "explanation": "Bribery is corrupt."
+    },
+    {
+      "id": "civ-bece-027",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Consumer Rights and Responsibilities",
+      "prompt": "Consumer redress means",
+      "options": [
+        "higher prices",
+        "false advertising",
+        "correction/compensation for loss",
+        "expired goods"
+      ],
+      "answer_index": 2,
+      "explanation": "Remedy for harm."
+    },
+    {
+      "id": "civ-bece-028",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Nigeria and International Organisations",
+      "prompt": "ECOWAS promotes integration among",
+      "options": [
+        "European states",
+        "Asian states",
+        "American states",
+        "West African states"
+      ],
+      "answer_index": 3,
+      "explanation": "Regional West African body."
+    },
+    {
+      "id": "civ-bece-029",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Media Literacy and Freedom of the Press",
+      "prompt": "Before forwarding a viral claim, a media-literate student should",
+      "options": [
+        "verify source and evidence",
+        "add insults",
+        "share quickly",
+        "delete school apps"
+      ],
+      "answer_index": 0,
+      "explanation": "Verification prevents misinformation."
+    },
+    {
+      "id": "civ-bece-030",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Environmental Civic Responsibility",
+      "prompt": "Dumping refuse in drains leads to",
+      "options": [
+        "clean water",
+        "flooding and disease",
+        "erosion control",
+        "more trees"
+      ],
+      "answer_index": 1,
+      "explanation": "Blocked drains flood/spread illness."
+    }
+  ]
+}

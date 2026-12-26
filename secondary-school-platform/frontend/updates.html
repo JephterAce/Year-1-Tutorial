@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest School Updates - Think Tank</title>
+<meta name="description" content="Daily JAMB, WAEC, NECO, BECE and school news, exam tips and deadlines - verified against official sources.">
+<link rel="icon" href="/favicon.png">
+<style>
+body{font-family:system-ui,sans-serif;background:#fff;color:#223;margin:0}
+main{max-width:860px;margin:0 auto;padding:20px 16px 90px}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header img{height:34px}
+h1{font-size:26px;margin:14px 0 4px;color:#2f4a12}
+.sub{color:#556;margin:0 0 16px}
+.tip{background:#f4fae8;border:1px solid #d7ecba;border-radius:12px;padding:14px 16px;margin:14px 0}
+.tip b{color:#4c7a10}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.filters button{border:1px solid #cfe6ae;background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:14px}
+.filters button.on{background:#73c219;color:#fff;border-color:#73c219}
+input[type=search]{width:100%;padding:10px 12px;border:1px solid #ccd;border-radius:10px;font-size:15px}
+.card{border:1px solid #e3ecd6;border-radius:12px;padding:14px 16px;margin:12px 0}
+.tag{display:inline-block;background:#eaf6d8;color:#3c610c;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;text-transform:uppercase}
+.pin{background:#73c219;color:#fff}
+.card h3{margin:8px 0 6px;font-size:18px}
+.card p{margin:6px 0;line-height:1.55;white-space:pre-wrap}
+.meta{color:#667;font-size:13px}
+.deadline{color:#9a4b00;font-weight:600}
+a{color:#4c7a10}
+.sources{margin-top:26px;border-top:1px solid #e3ecd6;padding-top:14px}
+.sources li{margin:6px 0}
+.note{color:#667;font-size:13px;margin-top:18px}
+@media(prefers-color-scheme:dark){body{background:#14200e;color:#e8f2dc}.card{border-color:#2c421c;background:#1a2a12}input[type=search]{background:#1a2a12;color:#e8f2dc;border-color:#2c421c}.filters button{background:#1a2a12;color:#e8f2dc}.tip{background:#1d3013;border-color:#2c421c}h1{color:#b7e38a}}
+</style></head><body><main>
+<header><a href="/"><img src="/assets/think-tank-logo.png" alt="Think Tank"></a>
+<a href="/modules">Modules</a><a href="/test-centre">TEST DRILLER</a><a href="/fun">Fun Zone</a></header>
+<h1>Latest School Updates</h1>
+<p class="sub">Good news travels fast here. JAMB, WAEC, NECO, BECE, NABTEB, school news, tips and deadlines - checked against official sources, updated daily.</p>
+<div class="tip" id="tip">Loading today's tip...</div>
+<input type="search" id="q" placeholder="Search updates, e.g. JAMB registration" aria-label="Search updates">
+<div class="filters" id="filters"></div>
+<section id="deadlines"></section>
+<section id="list"><p>Loading updates...</p></section>
+<section class="sources"><h2>Official sources - verify here</h2><ul id="sources"></ul></section>
+<p class="note" id="disclaimer"></p>
+</main>
+<script>
+var CATS=[["","All"],["jamb","JAMB"],["waec","WAEC"],["neco","NECO"],["bece","BECE"],["nabteb","NABTEB"],["gce","GCE"],["post_utme","Post-UTME"],["school_news","School News"],["tips","Tips"],["deadlines","Deadlines"]];
+var cat="",timer=null;
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function renderFilters(){document.getElementById("filters").innerHTML=CATS.map(function(c){
+ return '<button type="button" data-cat="'+c[0]+'" class="'+(cat===c[0]?"on":"")+'">'+c[1]+"</button>"}).join("");
+ Array.prototype.forEach.call(document.querySelectorAll("#filters button"),function(b){
+  b.onclick=function(){cat=b.getAttribute("data-cat");renderFilters();load()}})}
+function load(){
+ var q=document.getElementById("q").value.trim();
+ var url="/api/v1/school-updates?limit=30"+(cat?"&category="+encodeURIComponent(cat):"")+(q?"&search="+encodeURIComponent(q):"");
+ fetch(url).then(function(r){return r.json()}).then(function(d){
+  if(d.daily_tip)document.getElementById("tip").innerHTML="<b>Tip of the day:</b> "+esc(d.daily_tip.tip);
+  document.getElementById("disclaimer").textContent=d.disclaimer||"";
+  document.getElementById("sources").innerHTML=(d.official_sources||[]).map(function(s){
+   return '<li><a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+"</a> - "+esc(s.covers)+"</li>"}).join("");
+  var dl=d.deadlines||[];
+  document.getElementById("deadlines").innerHTML=dl.length?("<h2>Upcoming deadlines</h2>"+dl.map(function(x){
+   return '<div class="card"><span class="tag">'+esc(x.category)+'</span> <b>'+esc(x.title)+'</b><p class="deadline">Deadline: '+esc(x.deadline_date)+" ("+x.days_left+" day"+(x.days_left===1?"":"s")+' left)</p>'+(x.source_url?'<p class="meta">Source: <a href="'+esc(x.source_url)+'" target="_blank" rel="noopener">'+esc(x.source_name||"official source")+"</a></p>":"")+"</div>"}).join("")):"";
+  var items=d.items||[];
+  document.getElementById("list").innerHTML=items.length?items.map(function(x){
+   return '<article class="card"><span class="tag">'+esc(x.category)+"</span>"+(x.pinned?' <span class="tag pin">Pinned</span>':"")+
+   "<h3>"+esc(x.title)+"</h3><p>"+esc(x.body)+"</p>"+
+   (x.deadline_date?'<p class="deadline">Deadline: '+esc(x.deadline_date)+"</p>":"")+
+   '<p class="meta">'+esc((x.published_at||x.created_at||"").slice(0,10))+
+   (x.source_url?' &middot; Source: <a href="'+esc(x.source_url)+'" target="_blank" rel="noopener">'+esc(x.source_name||"official source")+"</a>":"")+"</p></article>"}).join("")
+   :"<p>No updates here yet. Check the official sources below, and check back tomorrow - fresh updates land daily.</p>";
+ }).catch(function(){document.getElementById("list").innerHTML="<p>Updates are unavailable right now. Check your network and try again.</p>"});
+}
+document.getElementById("q").addEventListener("input",function(){clearTimeout(timer);timer=setTimeout(load,350)});
+renderFilters();load();
+</script>
+<script src="/assets/think-tank-features.js" defer></script>
+</body></html>

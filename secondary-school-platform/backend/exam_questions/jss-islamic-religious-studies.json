@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in BECE style - not past questions",
+ "subject": "Islamic Religious Studies JSS",
+ "subject_slug": "jss-islamic-religious-studies",
+ "questions": [
+  {
+   "id": "irs-bece-001",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Faith",
+   "prompt": "The first article of faith is belief in",
+   "options": [
+    "angels",
+    "Allah",
+    "books",
+    "decree"
+   ],
+   "answer_index": 1,
+   "explanation": "Belief in Allah is foundational."
+  },
+  {
+   "id": "irs-bece-002",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Qur'an",
+   "prompt": "The Qur'an was revealed over about",
+   "options": [
+    "3 years",
+    "40 years",
+    "23 years",
+    "1 year"
+   ],
+   "answer_index": 2,
+   "explanation": "Makkan and Madinan periods total about 23 years."
+  },
+  {
+   "id": "irs-bece-003",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Seerah",
+   "prompt": "The Prophet's grandfather was",
+   "options": [
+    "Abu Talib",
+    "Hamzah",
+    "Abbas",
+    "Abdul Muttalib"
+   ],
+   "answer_index": 3,
+   "explanation": "Abdul Muttalib cared for him after Aminah's death."
+  },
+  {
+   "id": "irs-bece-004",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Pillars",
+   "prompt": "Shahadah declares Allah's oneness and Muhammad as His",
+   "options": [
+    "messenger",
+    "son",
+    "angel",
+    "king"
+   ],
+   "answer_index": 0,
+   "explanation": "The second part affirms prophethood."
+  },
+  {
+   "id": "irs-bece-005",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Salah",
+   "prompt": "The dawn prayer is",
+   "options": [
+    "Isha",
+    "Fajr",
+    "Asr",
+    "Maghrib"
+   ],
+   "answer_index": 1,
+   "explanation": "Fajr is prayed at dawn."
+  },
+  {
+   "id": "irs-bece-006",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Sawm",
+   "prompt": "Suhur is eaten",
+   "options": [
+    "at sunset",
+    "at noon",
+    "before dawn",
+    "after Isha only"
+   ],
+   "answer_index": 2,
+   "explanation": "Suhur precedes the fast."
+  },
+  {
+   "id": "irs-bece-007",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Zakat",
+   "prompt": "Nisab is the",
+   "options": [
+    "rate",
+    "recipient",
+    "month",
+    "minimum threshold"
+   ],
+   "answer_index": 3,
+   "explanation": "Zakat applies above nisab."
+  },
+  {
+   "id": "irs-bece-008",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Akhlaq",
+   "prompt": "Ghibah means",
+   "options": [
+    "backbiting",
+    "patience",
+    "charity",
+    "greeting"
+   ],
+   "answer_index": 0,
+   "explanation": "Backbiting is condemned."
+  },
+  {
+   "id": "irs-bece-009",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Hadith",
+   "prompt": "Isnad is the",
+   "options": [
+    "text only",
+    "chain of narrators",
+    "chapter",
+    "commentary"
+   ],
+   "answer_index": 1,
+   "explanation": "Scholars examine isnad for authenticity."
+  },
+  {
+   "id": "irs-bece-010",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Hijrah",
+   "prompt": "The Ansar were helpers from",
+   "options": [
+    "Makkah",
+    "Taif",
+    "Madinah",
+    "Abyssinia"
+   ],
+   "answer_index": 2,
+   "explanation": "Ansar means helpers of Madinah."
+  },
+  {
+   "id": "irs-bece-011",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Treaties",
+   "prompt": "Hudaybiyyah truce lasted in agreement for",
+   "options": [
+    "one month",
+    "fifty years",
+    "one day",
+    "ten years"
+   ],
+   "answer_index": 3,
+   "explanation": "The agreed truce was ten years."
+  },
+  {
+   "id": "irs-bece-012",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "Kindness to parents is called",
+   "options": [
+    "birr al-walidayn",
+    "zakat",
+    "sawm",
+    "tawaf"
+   ],
+   "answer_index": 0,
+   "explanation": "Birr means dutiful kindness."
+  },
+  {
+   "id": "irs-bece-013",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Hajj",
+   "prompt": "Tawaf is circling the",
+   "options": [
+    "Mount Arafat",
+    "Kaaba",
+    "Prophet's mosque",
+    "Safa"
+   ],
+   "answer_index": 1,
+   "explanation": "Tawaf is around the Kaaba."
+  },
+  {
+   "id": "irs-bece-014",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Halal",
+   "prompt": "Riba refers to",
+   "options": [
+    "honest profit",
+    "charity",
+    "prohibited interest",
+    "wages"
+   ],
+   "answer_index": 2,
+   "explanation": "Riba is forbidden usury."
+  },
+  {
+   "id": "irs-bece-015",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Ummah",
+   "prompt": "Qur'an 49:13 makes honour depend on",
+   "options": [
+    "tribe",
+    "wealth",
+    "language",
+    "taqwa"
+   ],
+   "answer_index": 3,
+   "explanation": "The most noble is most God-conscious."
+  },
+  {
+   "id": "irs-bece-016",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Prophets",
+   "prompt": "Musa confronted",
+   "options": [
+    "Pharaoh",
+    "Nimrod",
+    "Qarun only",
+    "Abu Jahl"
+   ],
+   "answer_index": 0,
+   "explanation": "Musa called Pharaoh to release Israel."
+  },
+  {
+   "id": "irs-bece-017",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Shariah",
+   "prompt": "Protecting intellect is a reason for prohibiting",
+   "options": [
+    "learning",
+    "intoxicants",
+    "trade",
+    "marriage"
+   ],
+   "answer_index": 1,
+   "explanation": "Intoxicants cloud the mind."
+  },
+  {
+   "id": "irs-bece-018",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Marriage",
+   "prompt": "Nikah is a",
+   "options": [
+    "feast",
+    "gift",
+    "marriage contract",
+    "witness"
+   ],
+   "answer_index": 2,
+   "explanation": "Nikah is the contract."
+  },
+  {
+   "id": "irs-bece-019",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Trade",
+   "prompt": "Full measure is commanded to ensure",
+   "options": [
+    "profit only",
+    "speed",
+    "competition",
+    "justice"
+   ],
+   "answer_index": 3,
+   "explanation": "Fair measure protects buyers."
+  },
+  {
+   "id": "irs-bece-020",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Environment",
+   "prompt": "Khalifah means",
+   "options": [
+    "steward",
+    "owner without limits",
+    "destroyer",
+    "king only"
+   ],
+   "answer_index": 0,
+   "explanation": "Humans are accountable stewards."
+  },
+  {
+   "id": "irs-bece-021",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Tolerance",
+   "prompt": "Dialogue should be conducted with",
+   "options": [
+    "insults",
+    "wisdom and good manners",
+    "force",
+    "mockery"
+   ],
+   "answer_index": 1,
+   "explanation": "Qur'an 16:125."
+  },
+  {
+   "id": "irs-bece-022",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Civilisation",
+   "prompt": "Ibn al-Haytham advanced",
+   "options": [
+    "algebra only",
+    "geography only",
+    "optics",
+    "poetry"
+   ],
+   "answer_index": 2,
+   "explanation": "He pioneered optics and experiment."
+  },
+  {
+   "id": "irs-bece-023",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Akhirah",
+   "prompt": "Barzakh is the stage",
+   "options": [
+    "of childhood",
+    "of Hajj",
+    "before birth",
+    "between death and resurrection"
+   ],
+   "answer_index": 3,
+   "explanation": "It follows death."
+  },
+  {
+   "id": "irs-bece-024",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Media",
+   "prompt": "Tabayyun means",
+   "options": [
+    "verification",
+    "sharing",
+    "hiding",
+    "commenting"
+   ],
+   "answer_index": 0,
+   "explanation": "Verify news before acting."
+  },
+  {
+   "id": "irs-bece-025",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Salah",
+   "prompt": "Sujud means",
+   "options": [
+    "bowing",
+    "prostration",
+    "standing",
+    "sitting"
+   ],
+   "answer_index": 1,
+   "explanation": "Sujud is prostration."
+  },
+  {
+   "id": "irs-bece-026",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Sawm",
+   "prompt": "Eid al-Fitr marks the end of",
+   "options": [
+    "Hajj",
+    "Muharram",
+    "Ramadan",
+    "Sha'ban"
+   ],
+   "answer_index": 2,
+   "explanation": "It follows Ramadan fasting."
+  },
+  {
+   "id": "irs-bece-027",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Hajj",
+   "prompt": "Eid al-Adha recalls the obedience of",
+   "options": [
+    "Nuh",
+    "Yusuf",
+    "Ayyub",
+    "Ibrahim"
+   ],
+   "answer_index": 3,
+   "explanation": "Ibrahim was willing to sacrifice his son."
+  },
+  {
+   "id": "irs-bece-028",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Qur'an",
+   "prompt": "Al-Fatihah is also called the",
+   "options": [
+    "Opening",
+    "Cow",
+    "Family of Imran",
+    "Light"
+   ],
+   "answer_index": 0,
+   "explanation": "Al-Fatihah means the Opening."
+  },
+  {
+   "id": "irs-bece-029",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Akhlaq",
+   "prompt": "Sabr means",
+   "options": [
+    "anger",
+    "patience",
+    "haste",
+    "pride"
+   ],
+   "answer_index": 1,
+   "explanation": "Sabr is patient perseverance."
+  },
+  {
+   "id": "irs-bece-030",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Family",
+   "prompt": "Silat ar-rahim means",
+   "options": [
+    "paying zakat",
+    "fasting",
+    "maintaining family ties",
+    "pilgrimage"
+   ],
+   "answer_index": 2,
+   "explanation": "It keeps kinship bonds."
+  }
+ ]
+}

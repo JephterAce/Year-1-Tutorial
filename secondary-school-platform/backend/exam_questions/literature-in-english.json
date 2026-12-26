@@ -1,0 +1,487 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised. Original practice questions in WAEC style - not past questions",
+  "subject": "Literature in English",
+  "subject_slug": "literature-in-english",
+  "questions": [
+    {
+      "id": "lit-waec-001",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2015,
+      "topic": "Genres",
+      "prompt": "Which genre is written mainly in dialogue for performance?",
+      "options": [
+        "Poetry",
+        "Drama",
+        "Essay",
+        "Prose"
+      ],
+      "answer_index": 1,
+      "explanation": "Drama is performed through dialogue and action."
+    },
+    {
+      "id": "lit-waec-002",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2016,
+      "topic": "Devices",
+      "prompt": "'Her smile was like sunrise' contains a",
+      "options": [
+        "simile",
+        "soliloquy",
+        "climax",
+        "metaphor"
+      ],
+      "answer_index": 0,
+      "explanation": "Like signals a simile."
+    },
+    {
+      "id": "lit-waec-003",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2017,
+      "topic": "Devices",
+      "prompt": "Giving human qualities to the wind is",
+      "options": [
+        "rhyme",
+        "setting",
+        "narration",
+        "personification"
+      ],
+      "answer_index": 3,
+      "explanation": "Human qualities given to nature is personification."
+    },
+    {
+      "id": "lit-waec-004",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2018,
+      "topic": "Plot",
+      "prompt": "The turning point of highest tension is the",
+      "options": [
+        "refrain",
+        "exposition",
+        "climax",
+        "prologue"
+      ],
+      "answer_index": 2,
+      "explanation": "The climax is the point of highest tension."
+    },
+    {
+      "id": "lit-waec-005",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2019,
+      "topic": "Poetry",
+      "prompt": "A poem of mourning is an",
+      "options": [
+        "sonnet",
+        "ode",
+        "elegy",
+        "ballad"
+      ],
+      "answer_index": 2,
+      "explanation": "An elegy mourns the dead."
+    },
+    {
+      "id": "lit-waec-006",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2020,
+      "topic": "Prose",
+      "prompt": "A narrator who knows all characters' thoughts is",
+      "options": [
+        "unreliable",
+        "omniscient",
+        "first-person only",
+        "limited"
+      ],
+      "answer_index": 1,
+      "explanation": "Omniscient means all-knowing."
+    },
+    {
+      "id": "lit-waec-007",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2021,
+      "topic": "Drama",
+      "prompt": "A speech by a character alone revealing thoughts is a",
+      "options": [
+        "soliloquy",
+        "chorus",
+        "epilogue",
+        "aside"
+      ],
+      "answer_index": 0,
+      "explanation": "A soliloquy reveals inner thoughts."
+    },
+    {
+      "id": "lit-waec-008",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2022,
+      "topic": "Oral literature",
+      "prompt": "A short saying expressing communal wisdom is a",
+      "options": [
+        "myth",
+        "legend",
+        "riddle",
+        "proverb"
+      ],
+      "answer_index": 3,
+      "explanation": "Proverbs compress wisdom."
+    },
+    {
+      "id": "lit-waec-009",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2023,
+      "topic": "Unseen passage",
+      "prompt": "Inference must be based on",
+      "options": [
+        "the author's age",
+        "other books",
+        "guesses",
+        "clues in the text"
+      ],
+      "answer_index": 3,
+      "explanation": "Inference uses textual clues."
+    },
+    {
+      "id": "lit-waec-010",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2024,
+      "topic": "Theme",
+      "prompt": "Which is a theme?",
+      "options": [
+        "Money",
+        "A market",
+        "Greed destroys trust",
+        "A trader"
+      ],
+      "answer_index": 2,
+      "explanation": "It states an insight about life."
+    },
+    {
+      "id": "lit-waec-011",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2025,
+      "topic": "African prose",
+      "prompt": "Proverbs in African novels mainly carry",
+      "options": [
+        "stage directions",
+        "communal wisdom",
+        "page numbers",
+        "foreign law"
+      ],
+      "answer_index": 1,
+      "explanation": "Proverbs carry worldview and values."
+    },
+    {
+      "id": "lit-waec-012",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2026,
+      "topic": "Poetic forms",
+      "prompt": "A sonnet has how many lines?",
+      "options": [
+        "14",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer_index": 0,
+      "explanation": "A sonnet has fourteen lines."
+    },
+    {
+      "id": "lit-waec-013",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2015,
+      "topic": "Irony",
+      "prompt": "When the audience knows what a character does not, it is",
+      "options": [
+        "dramatic irony",
+        "satire",
+        "allegory",
+        "verbal irony"
+      ],
+      "answer_index": 0,
+      "explanation": "That is dramatic irony."
+    },
+    {
+      "id": "lit-waec-014",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2016,
+      "topic": "Satire",
+      "prompt": "Satire ridicules folly mainly to",
+      "options": [
+        "record history",
+        "praise power",
+        "entertain only",
+        "provoke reform"
+      ],
+      "answer_index": 3,
+      "explanation": "Satire seeks reform through ridicule."
+    },
+    {
+      "id": "lit-waec-015",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2017,
+      "topic": "Tragedy",
+      "prompt": "A tragic hero is brought down partly by",
+      "options": [
+        "comedy",
+        "a refrain",
+        "a flaw",
+        "good luck only"
+      ],
+      "answer_index": 2,
+      "explanation": "A flaw combines with circumstances."
+    },
+    {
+      "id": "lit-waec-016",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2018,
+      "topic": "Characterisation",
+      "prompt": "A character who changes through experience is",
+      "options": [
+        "static",
+        "dynamic",
+        "minor",
+        "flat"
+      ],
+      "answer_index": 1,
+      "explanation": "Dynamic characters change."
+    },
+    {
+      "id": "lit-waec-017",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2019,
+      "topic": "Poetry appreciation",
+      "prompt": "Diction means",
+      "options": [
+        "title",
+        "word choice",
+        "line count",
+        "rhyme only"
+      ],
+      "answer_index": 1,
+      "explanation": "Diction is word choice."
+    },
+    {
+      "id": "lit-waec-018",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2020,
+      "topic": "Tone and mood",
+      "prompt": "Mood is the feeling created in the",
+      "options": [
+        "reader",
+        "printer",
+        "actor",
+        "speaker"
+      ],
+      "answer_index": 0,
+      "explanation": "Mood is the reader's response."
+    },
+    {
+      "id": "lit-waec-019",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2021,
+      "topic": "Symbolism",
+      "prompt": "A symbol is something that",
+      "options": [
+        "rhymes",
+        "ends a play",
+        "names a chapter",
+        "represents a larger idea"
+      ],
+      "answer_index": 3,
+      "explanation": "Symbols stand for larger ideas."
+    },
+    {
+      "id": "lit-waec-020",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2022,
+      "topic": "Ballad",
+      "prompt": "A ballad is best described as a",
+      "options": [
+        "praise poem",
+        "mourning poem",
+        "narrative song-like poem",
+        "fourteen-line argument"
+      ],
+      "answer_index": 2,
+      "explanation": "Ballads tell stories in stanzas."
+    },
+    {
+      "id": "lit-waec-021",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2023,
+      "topic": "Comparison",
+      "prompt": "Comparative essays should be organised by",
+      "options": [
+        "author dates",
+        "quotations only",
+        "points of comparison",
+        "one text fully first"
+      ],
+      "answer_index": 2,
+      "explanation": "Point-by-point comparison is clearest."
+    },
+    {
+      "id": "lit-waec-022",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2024,
+      "topic": "Satire",
+      "prompt": "Parody is",
+      "options": [
+        "a narrator",
+        "imitation to ridicule",
+        "a praise song",
+        "a stage direction"
+      ],
+      "answer_index": 1,
+      "explanation": "Parody imitates to mock."
+    },
+    {
+      "id": "lit-waec-023",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2025,
+      "topic": "Tragedy",
+      "prompt": "Hubris means",
+      "options": [
+        "excessive pride",
+        "recognition",
+        "reversal",
+        "pity"
+      ],
+      "answer_index": 0,
+      "explanation": "Hubris is excessive pride."
+    },
+    {
+      "id": "lit-waec-024",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2026,
+      "topic": "Tragedy",
+      "prompt": "Anagnorisis is",
+      "options": [
+        "comic relief",
+        "exposition",
+        "reversal",
+        "recognition of truth"
+      ],
+      "answer_index": 3,
+      "explanation": "It is recognition."
+    },
+    {
+      "id": "lit-waec-025",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2015,
+      "topic": "Gender",
+      "prompt": "Feminist criticism examines",
+      "options": [
+        "rhyme schemes",
+        "printing",
+        "geography",
+        "gender and power"
+      ],
+      "answer_index": 3,
+      "explanation": "It studies gender, power and representation."
+    },
+    {
+      "id": "lit-waec-026",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2016,
+      "topic": "Postcolonial",
+      "prompt": "Hybridity refers to",
+      "options": [
+        "migration bans",
+        "cultural purity",
+        "mixing of cultures",
+        "colonial law"
+      ],
+      "answer_index": 2,
+      "explanation": "Hybridity blends cultural influences."
+    },
+    {
+      "id": "lit-waec-027",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2017,
+      "topic": "Diaspora",
+      "prompt": "Diaspora communities are formed by",
+      "options": [
+        "trade fairs",
+        "dispersal from a homeland",
+        "farming only",
+        "schooling"
+      ],
+      "answer_index": 1,
+      "explanation": "Diaspora means dispersal from home."
+    },
+    {
+      "id": "lit-waec-028",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2018,
+      "topic": "Essay writing",
+      "prompt": "Short quotations in essays should be",
+      "options": [
+        "explained and linked to the point",
+        "invented",
+        "avoided always",
+        "copied without comment"
+      ],
+      "answer_index": 0,
+      "explanation": "Evidence must be explained."
+    },
+    {
+      "id": "lit-waec-029",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2019,
+      "topic": "Imagery",
+      "prompt": "Repeated images often signal",
+      "options": [
+        "symbolic importance",
+        "printing errors",
+        "a new genre",
+        "comedy"
+      ],
+      "answer_index": 0,
+      "explanation": "Repetition gathers meaning."
+    },
+    {
+      "id": "lit-waec-030",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2020,
+      "topic": "Revision",
+      "prompt": "Literary terms earn marks when",
+      "options": [
+        "capitalised",
+        "memorised only",
+        "listed",
+        "linked to effect with evidence"
+      ],
+      "answer_index": 3,
+      "explanation": "Terms must support interpretation."
+    }
+  ]
+}

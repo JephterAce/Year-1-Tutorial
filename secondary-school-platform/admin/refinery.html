@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REFINERY — Think Tank Admin</title>
+<style>
+:root{--green:#73c219;--ink:#172033;--muted:#69768b;--line:#e5eaf2;--bg:#f7faf3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--green);
+padding:14px 16px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+header b{font-size:22px;letter-spacing:2px}header a{color:var(--ink);font-size:14px}
+main{max-width:760px;margin:auto;padding:16px 14px 110px}
+.msg{background:#fff;border:1px solid var(--line);border-radius:16px;
+padding:13px 15px;margin:10px 0;white-space:pre-wrap;word-break:break-word}
+.msg.me{background:#eef7df;margin-left:12%}
+.btns{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}
+button{min-height:52px;border:1px solid var(--line);background:#fff;color:var(--ink);
+border-radius:14px;padding:12px 16px;font:inherit;font-weight:700;cursor:pointer;flex:1 1 44%}
+button.primary{background:var(--green);border-color:var(--green);color:#fff}
+button.danger{background:#b3261e;border-color:#b3261e;color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);
+padding:10px;display:flex;gap:9px;max-width:760px;margin:auto}
+.bar input{flex:1;min-height:52px;border:1px solid var(--line);border-radius:14px;
+padding:12px;font:inherit}.bar button{flex:0 0 92px}
+small{color:var(--muted)}
+</style></head><body>
+<header><b>REFINERY</b><a href="/admin">Admin home</a></header>
+<main id="chat" aria-live="polite"></main>
+<form class="bar" id="form"><input id="text" autocomplete="off"
+ placeholder="Type plain English, e.g. give free access to a@b.com for 30 days">
+<button class="primary" type="submit">Send</button></form>
+<script>
+const chat=document.getElementById('chat'),form=document.getElementById('form'),
+input=document.getElementById('text');
+let S={step:'menu',action:null,student:null,package:null,days:null,class_level:null,
+title:'',body:'',audience:'in_app'};
+const PACKAGES=[['all_access','All Access (Study Partners + Exam Plan)'],
+['study_partners','Study Partners'],['exam_plan','Exam Plan'],
+['jamb_test','TEST DRILLER - JAMB'],['waec_test','TEST DRILLER - WAEC'],
+['bece_test','TEST DRILLER - BECE'],['neco_test','TEST DRILLER - NECO'],
+['class_normal','All topics in a class - Normal audio'],
+['class_podcast','All topics in a class - Podcast audio']];
+function say(t,me){const d=document.createElement('div');d.className='msg'+(me?' me':'');
+d.textContent=t;chat.append(d);window.scrollTo(0,document.body.scrollHeight);return d}
+function buttons(list){const w=document.createElement('div');w.className='btns';
+list.forEach(([label,fn,cls])=>{const b=document.createElement('button');b.type='button';
+b.textContent=label;if(cls)b.className=cls;b.onclick=()=>{w.remove();fn()};w.append(b)});
+chat.append(w);window.scrollTo(0,document.body.scrollHeight)}
+function cookie(n){return document.cookie.split('; ').find(c=>c.startsWith(n+'='))?.split('=')[1]||''}
+async function api(path,body){const h={};let opt={credentials:'same-origin',headers:h};
+if(body!==undefined){opt.method='POST';h['Content-Type']='application/json';
+h['X-CSRF-Token']=decodeURIComponent(cookie('learnwise_admin_csrf'));opt.body=JSON.stringify(body)}
+const r=await fetch(path,opt);const d=await r.json().catch(()=>({}));
+if(r.status===401){location.href='/admin/login';throw new Error('Sign in first')}
+if(!r.ok&&!d.message)throw new Error(d.error||'Something went wrong. Try again.');
+return d}
+function menu(){S={step:'menu',action:null,student:null,package:null,days:null,class_level:null,title:'',body:'',audience:'in_app'};
+say('Welcome to REFINERY, Emmanuel. Tap what you want to do, or type it in plain English below.');
+buttons([['Give free access',()=>start('grant')],['Remove access',()=>start('revoke')],
+['Find a person',()=>start('find')],['Stats and money',stats],['Students',members],
+['Expiring soon',expiring],['Message students',broadcastStart],
+['Suggestions',suggestions],['Export database',exportDb]])}
+function start(action){S.action=action;S.step='who';
+say(action==='grant'?'Who should get free access? Type their name or email.'
+:action==='revoke'?'Whose access should I remove? Type their name or email.'
+:'Who should I find? Type a name, email or student ID.');input.focus()}
+async function search(q){say('Searching for '+q+'...');const d=await api('/api/v1/admin/refinery/search?q='+encodeURIComponent(q));
+if(!d.items.length){say(d.message);buttons([['Try another name',()=>{S.step='who';input.focus()}],['Back to REFINERY menu',menu]]);return}
+say('Tap the right person:');
+buttons(d.items.map(i=>[i.display_name+' · '+i.class_level+'\n'+i.email,()=>pickStudent(i)]))}
+async function pickStudent(i){S.student=i;
+if(S.action==='find'){const d=await api('/api/v1/admin/refinery/student/'+i.id);
+say(i.display_name+' · '+i.class_level+'\n'+i.email+'\nStatus: '+i.account_status+
+'\nTopic access: '+d.topic_entitlements+' topic(s)\nActive services: '+
+(d.active_services.length?d.active_services.map(s=>s.label+' until '+s.expires_at).join('; '):'none'));
+buttons([['Give free access',()=>{S.action='grant';choosePackage()}],
+['Remove access',()=>{S.action='revoke';choosePackage()}],['Back to REFINERY menu',menu]]);return}
+if(S.package){afterPackage()}else choosePackage()}
+function choosePackage(){S.step='package';
+say((S.action==='grant'?'What should ':'What should I remove from ')+S.student.display_name+'?');
+let list=PACKAGES.map(([code,label])=>[label,()=>{S.package=code;afterPackage()}]);
+if(S.action==='revoke')list.unshift(['All weekly services',()=>{S.package='all_services';confirmAction()}]);
+buttons(list)}
+function afterPackage(){const topic=S.package.startsWith('class_');
+if(topic&&S.action==='grant'){if(S.class_level){confirmAction();return}S.step='class';say('Which class topics?');
+buttons(['JSS1','JSS2','JSS3','SS1','SS2','SS3'].map(c=>[c,()=>{S.class_level=c;confirmAction()}]));return}
+if(S.action==='grant'){if(S.days){confirmAction();return}S.step='days';say('For how many days?');
+buttons([[ '7 days',()=>{S.days=7;confirmAction()}],['30 days',()=>{S.days=30;confirmAction()}],
+['120 days (semester)',()=>{S.days=120;confirmAction()}],['365 days',()=>{S.days=365;confirmAction()}],
+['Type custom days',()=>{S.step='customdays';say('Type the number of days, e.g. 14');input.focus()}]]);return}
+confirmAction()}
+function pkgLabel(){return S.package==='all_services'?'All weekly services':
+(PACKAGES.find(p=>p[0]===S.package)||[])[1]}
+function confirmAction(){S.step='confirm';
+const topic=S.package&&S.package.startsWith('class_');
+say('Please confirm:\n'+(S.action==='grant'?'Give ':'Remove ')+pkgLabel()+
+(S.class_level?' ('+S.class_level+')':'')+(S.action==='grant'&&!topic?' for '+S.days+' days':'')+
+(S.action==='grant'?' to ':' from ')+S.student.display_name+' ('+S.student.email+').'+
+(topic&&S.action==='grant'?'\nTopic access does not expire; you can remove it here anytime.':''));
+buttons([['Yes, do it',doAction,'primary'],['Cancel',menu]])}
+async function doAction(){try{const d=await api('/api/v1/admin/refinery/'+S.action,
+{student_id:S.student.id,package:S.package,days:S.days,class_level:S.class_level});
+say(d.message||'Done.')}catch(e){say(e.message)}
+buttons([['Back to REFINERY menu',menu]])}
+async function stats(){const d=await api('/api/v1/admin/refinery/stats');const f=d.finance||{};
+say('Students: '+d.counts.students+' of '+d.pilot_cap+' pilot places\n'+
+'Students with active services: '+d.counts.active_services+'\n'+
+'Expiring in 7 days: '+d.counts.expiring_7d+'\n'+
+'Money (last 30 days): ₦'+Number(f.total_naira||0).toLocaleString()+
+' from '+(f.paid_count||0)+' paid payment(s)');
+buttons([['Full finance page',()=>location.href='/admin/finance'],['Back to REFINERY menu',menu]])}
+async function members(){const d=await api('/api/v1/admin/students?limit=50');
+say(d.items.length?d.items.map(i=>i.display_name+' · '+i.class_level+' · '+i.email).join('\n')
+:'No students registered yet.');
+buttons([['Find a person',()=>start('find')],['Back to REFINERY menu',menu]])}
+async function expiring(){const d=await api('/api/v1/admin/refinery/expiring?days=7');
+say(d.items.length?d.items.map(i=>i.display_name+' · '+i.service+' · ends '+i.expires_at).join('\n')
+:'Nobody expires in the next 7 days.');
+buttons([['Back to REFINERY menu',menu]])}
+function broadcastStart(){S.action='broadcast';S.step='btitle';
+say('Message students. First type a short title.');input.focus()}
+async function broadcastPreview(){const d=await api('/api/v1/admin/refinery/broadcast-preview');
+say('Title: '+S.title+'\nMessage: '+S.body+'\n\nIn-app notification will reach '+
+d.in_app_recipients+' of '+d.active_students+' active student(s).\n'+d.email_note);
+buttons([['Send in-app now',()=>sendBroadcast('in_app'),'primary'],
+['Prepare email only (not sent)',()=>sendBroadcast('email')],['Cancel',menu]])}
+async function sendBroadcast(audience){const d=await api('/api/v1/admin/refinery/broadcast',
+{title:S.title,body:S.body,audience});say(d.message);
+buttons([['Back to REFINERY menu',menu]])}
+async function suggestions(){const d=await api('/api/v1/admin/suggestions/summary?days=30');
+say(d.digest||d.brief||'No suggestions yet.');
+buttons([['Full suggestions page',()=>location.href='/admin/suggestions'],['Back to REFINERY menu',menu]])}
+function exportDb(){say('Download the full student database to your phone:');
+buttons([['Excel (.xlsx)',()=>location.href='/api/v1/admin/student-database-export?format=xlsx'],
+['CSV',()=>location.href='/api/v1/admin/student-database-export?format=csv'],
+['Back to REFINERY menu',menu]])}
+form.onsubmit=async e=>{e.preventDefault();const t=input.value.trim();if(!t)return;
+input.value='';say(t,true);
+try{
+if(S.step==='who'){await search(t);return}
+if(S.step==='customdays'){const n=parseInt(t,10);
+if(!(n>=1&&n<=730)){say('Type a number between 1 and 730.');return}S.days=n;confirmAction();return}
+if(S.step==='btitle'){S.title=t;S.step='bbody';say('Now type the message.');return}
+if(S.step==='bbody'){S.body=t;await broadcastPreview();return}
+const d=await api('/api/v1/admin/refinery/command',{text:t});const p=d.parsed;
+if(p.action==='menu'){say(d.reply);menu();return}
+if(p.action==='stats')return stats();if(p.action==='members')return members();
+if(p.action==='expiring')return expiring();if(p.action==='suggestions')return suggestions();
+if(p.action==='export')return exportDb();if(p.action==='broadcast')return broadcastStart();
+S.action=p.action;S.package=p.package;S.days=p.days;S.class_level=p.class_level;
+say(d.reply);
+if(p.query){S.step='who';await search(p.query)}else{S.step='who';input.focus()}
+}catch(err){say(err.message);buttons([['Back to REFINERY menu',menu]])}};
+menu();
+</script></body></html>

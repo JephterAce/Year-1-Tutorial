@@ -1,0 +1,487 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised. Original practice questions in WAEC style - not past questions",
+  "subject": "Christian Religious Studies",
+  "subject_slug": "christian-religious-studies",
+  "questions": [
+    {
+      "id": "crs-waec-001",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2015,
+      "topic": "Bible",
+      "prompt": "The Bible's two main divisions are",
+      "options": [
+        "Law and Gospels",
+        "Psalms and Proverbs",
+        "Acts and Revelation",
+        "Old and New Testaments"
+      ],
+      "answer_index": 3,
+      "explanation": "Old and New Testaments."
+    },
+    {
+      "id": "crs-waec-002",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2016,
+      "topic": "Creation",
+      "prompt": "Humans are made in the",
+      "options": [
+        "likeness of animals",
+        "form of idols",
+        "image of God",
+        "image of angels"
+      ],
+      "answer_index": 2,
+      "explanation": "Genesis teaches image of God."
+    },
+    {
+      "id": "crs-waec-003",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2017,
+      "topic": "Abraham",
+      "prompt": "God promised Abraham land and",
+      "options": [
+        "freedom from trials",
+        "descendants",
+        "a throne in Egypt",
+        "immortality"
+      ],
+      "answer_index": 1,
+      "explanation": "Land and descendants were promised."
+    },
+    {
+      "id": "crs-waec-004",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2018,
+      "topic": "Moses",
+      "prompt": "The Ten Commandments were given at",
+      "options": [
+        "Sinai",
+        "Carmel",
+        "Bethlehem",
+        "Jericho"
+      ],
+      "answer_index": 0,
+      "explanation": "Mount Sinai."
+    },
+    {
+      "id": "crs-waec-005",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2019,
+      "topic": "Kings",
+      "prompt": "Israel's first king was",
+      "options": [
+        "Saul",
+        "David",
+        "Solomon",
+        "Samuel"
+      ],
+      "answer_index": 0,
+      "explanation": "Saul was first."
+    },
+    {
+      "id": "crs-waec-006",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2020,
+      "topic": "Prophets",
+      "prompt": "Elijah confronted Baal prophets on",
+      "options": [
+        "Mount Sinai",
+        "Mount Nebo",
+        "Mount Zion",
+        "Mount Carmel"
+      ],
+      "answer_index": 3,
+      "explanation": "Mount Carmel."
+    },
+    {
+      "id": "crs-waec-007",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2021,
+      "topic": "Jesus birth",
+      "prompt": "Jesus was born in",
+      "options": [
+        "Egypt",
+        "Jerusalem",
+        "Bethlehem",
+        "Nazareth"
+      ],
+      "answer_index": 2,
+      "explanation": "Bethlehem."
+    },
+    {
+      "id": "crs-waec-008",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2022,
+      "topic": "Parables",
+      "prompt": "The Good Samaritan teaches love of",
+      "options": [
+        "enemies of God only",
+        "neighbour across boundaries",
+        "wealth",
+        "family only"
+      ],
+      "answer_index": 1,
+      "explanation": "Neighbour love crosses boundaries."
+    },
+    {
+      "id": "crs-waec-009",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2023,
+      "topic": "Exodus",
+      "prompt": "Passover remembers deliverance from",
+      "options": [
+        "Assyria",
+        "Egypt",
+        "Babylon",
+        "Rome"
+      ],
+      "answer_index": 1,
+      "explanation": "Deliverance from Egypt."
+    },
+    {
+      "id": "crs-waec-010",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2024,
+      "topic": "Fall",
+      "prompt": "The Fall resulted from",
+      "options": [
+        "disobedience",
+        "flood",
+        "war",
+        "famine"
+      ],
+      "answer_index": 0,
+      "explanation": "Adam and Eve disobeyed."
+    },
+    {
+      "id": "crs-waec-011",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2025,
+      "topic": "Miracles",
+      "prompt": "Jesus fed five thousand with",
+      "options": [
+        "seven loaves only",
+        "manna",
+        "one fish",
+        "five loaves and two fish"
+      ],
+      "answer_index": 3,
+      "explanation": "Five loaves and two fish."
+    },
+    {
+      "id": "crs-waec-012",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2026,
+      "topic": "Sermon on Mount",
+      "prompt": "Blessed are the peacemakers, for they shall be called",
+      "options": [
+        "kings",
+        "priests",
+        "children of God",
+        "rich"
+      ],
+      "answer_index": 2,
+      "explanation": "Children of God."
+    },
+    {
+      "id": "crs-waec-013",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2015,
+      "topic": "Discipleship",
+      "prompt": "Matthew was a",
+      "options": [
+        "soldier",
+        "priest",
+        "tax collector",
+        "fisherman"
+      ],
+      "answer_index": 2,
+      "explanation": "Tax collector."
+    },
+    {
+      "id": "crs-waec-014",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2016,
+      "topic": "Passion",
+      "prompt": "Jesus was crucified under",
+      "options": [
+        "Festus",
+        "Pilate",
+        "Herod Agrippa",
+        "Felix"
+      ],
+      "answer_index": 1,
+      "explanation": "Pontius Pilate."
+    },
+    {
+      "id": "crs-waec-015",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2017,
+      "topic": "Pentecost",
+      "prompt": "The Holy Spirit came at",
+      "options": [
+        "Pentecost",
+        "Passover",
+        "Christmas",
+        "Easter Monday"
+      ],
+      "answer_index": 0,
+      "explanation": "Pentecost."
+    },
+    {
+      "id": "crs-waec-016",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2018,
+      "topic": "Paul",
+      "prompt": "Saul was converted on the road to",
+      "options": [
+        "Rome",
+        "Athens",
+        "Corinth",
+        "Damascus"
+      ],
+      "answer_index": 3,
+      "explanation": "Damascus road."
+    },
+    {
+      "id": "crs-waec-017",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2019,
+      "topic": "Christian living",
+      "prompt": "Jesus summed up law as love of God and",
+      "options": [
+        "money",
+        "power",
+        "fame",
+        "neighbour"
+      ],
+      "answer_index": 3,
+      "explanation": "Love neighbour."
+    },
+    {
+      "id": "crs-waec-018",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2020,
+      "topic": "Family",
+      "prompt": "Christian marriage is a",
+      "options": [
+        "business",
+        "tribal contest",
+        "covenant",
+        "temporary deal"
+      ],
+      "answer_index": 2,
+      "explanation": "Covenant union."
+    },
+    {
+      "id": "crs-waec-019",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2021,
+      "topic": "Resurrection",
+      "prompt": "Jesus rose on the",
+      "options": [
+        "fortieth day",
+        "third day",
+        "seventh day",
+        "same evening"
+      ],
+      "answer_index": 1,
+      "explanation": "Third day."
+    },
+    {
+      "id": "crs-waec-020",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2022,
+      "topic": "Early church",
+      "prompt": "Stephen was stoned for his",
+      "options": [
+        "witness",
+        "theft",
+        "taxes",
+        "silence"
+      ],
+      "answer_index": 0,
+      "explanation": "Bold witness."
+    },
+    {
+      "id": "crs-waec-021",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2023,
+      "topic": "Nigerian church",
+      "prompt": "Samuel Ajayi Crowther was",
+      "options": [
+        "first African Anglican bishop",
+        "first president",
+        "a colonial governor",
+        "a Muslim scholar"
+      ],
+      "answer_index": 0,
+      "explanation": "First African Anglican bishop."
+    },
+    {
+      "id": "crs-waec-022",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2024,
+      "topic": "Ecumenism",
+      "prompt": "Ecumenism seeks",
+      "options": [
+        "one political party",
+        "abolition of worship",
+        "tribal churches",
+        "Christian unity and cooperation"
+      ],
+      "answer_index": 3,
+      "explanation": "Unity and cooperation."
+    },
+    {
+      "id": "crs-waec-023",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2025,
+      "topic": "Justice",
+      "prompt": "Zacchaeus showed repentance by",
+      "options": [
+        "leaving town",
+        "building barns",
+        "restitution",
+        "hiding money"
+      ],
+      "answer_index": 2,
+      "explanation": "He made restitution."
+    },
+    {
+      "id": "crs-waec-024",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2026,
+      "topic": "Prayer",
+      "prompt": "ACTS includes adoration, confession, thanksgiving and",
+      "options": [
+        "silence",
+        "supplication",
+        "singing",
+        "sacrifice"
+      ],
+      "answer_index": 1,
+      "explanation": "Supplication."
+    },
+    {
+      "id": "crs-waec-025",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2015,
+      "topic": "Ethics",
+      "prompt": "Christian employers should pay",
+      "options": [
+        "bribes",
+        "fair wages promptly",
+        "nothing",
+        "only relatives"
+      ],
+      "answer_index": 1,
+      "explanation": "Fair and prompt wages."
+    },
+    {
+      "id": "crs-waec-026",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2016,
+      "topic": "Hope",
+      "prompt": "Jesus wept at tomb of",
+      "options": [
+        "Lazarus",
+        "Stephen",
+        "Peter",
+        "John"
+      ],
+      "answer_index": 0,
+      "explanation": "Lazarus."
+    },
+    {
+      "id": "crs-waec-027",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2017,
+      "topic": "Tolerance",
+      "prompt": "Peacemaking requires",
+      "options": [
+        "abandoning conviction",
+        "violence",
+        "rumours",
+        "justice and love"
+      ],
+      "answer_index": 3,
+      "explanation": "Justice and neighbour love."
+    },
+    {
+      "id": "crs-waec-028",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2018,
+      "topic": "Leadership",
+      "prompt": "Jesus taught greatness through",
+      "options": [
+        "titles",
+        "wealth",
+        "service",
+        "domination"
+      ],
+      "answer_index": 2,
+      "explanation": "Servant leadership."
+    },
+    {
+      "id": "crs-waec-029",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2019,
+      "topic": "Worship",
+      "prompt": "True worship is in spirit and",
+      "options": [
+        "noise only",
+        "secrecy",
+        "truth",
+        "wealth"
+      ],
+      "answer_index": 2,
+      "explanation": "Spirit and truth."
+    },
+    {
+      "id": "crs-waec-030",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2020,
+      "topic": "Corruption",
+      "prompt": "Corruption is abuse of entrusted power for",
+      "options": [
+        "education",
+        "private gain",
+        "public good",
+        "worship"
+      ],
+      "answer_index": 1,
+      "explanation": "Private gain."
+    }
+  ]
+}

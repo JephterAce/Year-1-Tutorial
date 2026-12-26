@@ -1,0 +1,2335 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "French",
+ "subject_slug": "ss-french",
+ "lessons": [
+  {
+   "class_level": "SS1",
+   "title": "Se présenter: greetings and introductions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "French opens doors in West Africa; introducing yourself politely with name, age, origin and occupation is the first step to conversation.",
+    "learning_objectives": [
+     "Explain the main ideas in se présenter: greetings and introductions using correct subject vocabulary.",
+     "Apply se présenter: greetings and introductions to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on se présenter: greetings and introductions with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Greetings",
+      "body": "Bonjour (good day), bonsoir (good evening), salut (hi), comment allez-vous? (how are you, formal), ça va? (informal). Use vous for elders/strangers, tu for friends and age-mates. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Introducing yourself",
+      "body": "Je m'appelle... (my name is), j'ai quinze ans (I am fifteen), je viens du Nigeria, j'habite à Lagos, je suis élève. Ask: Comment tu t'appelles? Quel âge as-tu? A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Politeness",
+      "body": "S'il vous plaît, merci, de rien, excusez-moi, enchanté(e) show respect. French speakers value greetings before business, as in Nigerian culture. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Bonjour",
+      "definition": "Good day / hello (formal daytime)."
+     },
+     {
+      "term": "Je m'appelle",
+      "definition": "My name is..."
+     },
+     {
+      "term": "Enchanté",
+      "definition": "Pleased to meet you."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Introduce yourself to a visitor from Cotonou.",
+      "steps": [
+       "Bonjour, je m'appelle Amina.",
+       "J'ai seize ans, je viens du Nigeria.",
+       "Enchantée!"
+      ],
+      "answer": "Bonjour, je m'appelle Amina, j'ai seize ans, je viens du Nigeria. Enchantée!"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Je m'appelle» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "I am called / my name is"
+      },
+      {
+       "id": "b",
+       "text": "I am hungry"
+      },
+      {
+       "id": "c",
+       "text": "I live"
+      },
+      {
+       "id": "d",
+       "text": "I go"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "S'appeler means to be called."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «Tu» is used for elders and strangers formally.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Use vous formally; tu is informal."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A class greets 5 visitors in French each morning for 4 days. Total greetings?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "5x4=20 greetings."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "La famille et les descriptions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Talking about family and describing people uses possessives, adjectives agreeing in gender/number, and être/avoir.",
+    "learning_objectives": [
+     "Explain the main ideas in la famille et les descriptions using correct subject vocabulary.",
+     "Apply la famille et les descriptions to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on la famille et les descriptions with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Family members",
+      "body": "Le père, la mère, le frère, la sœur, les parents, le fils, la fille, le grand-père, la grand-mère, l'oncle, la tante, le cousin. Mon/ma/mes show possession. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Describing people",
+      "body": "Il est grand et gentil; elle est petite et intelligente. Adjectives agree: grand/grande, petit/petite, heureux/heureuse. Hair/eyes: les cheveux noirs, les yeux marron. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Family life",
+      "body": "Ma famille est grande; nous habitons ensemble; mon père est enseignant. Compare Nigerian extended family with French family vocabulary respectfully. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "La sœur",
+      "definition": "The sister."
+     },
+     {
+      "term": "Mon / ma / mes",
+      "definition": "My (masculine / feminine / plural)."
+     },
+     {
+      "term": "Gentil",
+      "definition": "Kind (masculine)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Describe your sister: tall and kind.",
+      "steps": [
+       "Elle est grande (feminine).",
+       "Elle est gentille.",
+       "Ma sœur est grande et gentille."
+      ],
+      "answer": "Ma sœur est grande et gentille."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Ma mère» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "my father"
+      },
+      {
+       "id": "b",
+       "text": "my sister"
+      },
+      {
+       "id": "c",
+       "text": "my grandmother"
+      },
+      {
+       "id": "d",
+       "text": "my mother"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Mère is mother."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Adjectives in French agree in gender and number.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Grande for feminine singular."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Family has 2 parents, 3 brothers, 2 sisters and you. Total people?",
+     "answer_key": {
+      "value": 8
+     },
+     "explanation": "2+3+2+1=8 people."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Les nombres, les dates et l'heure",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Numbers, dates and time are essential for prices, birthdays, timetables and appointments in French.",
+    "learning_objectives": [
+     "Explain the main ideas in les nombres, les dates et l'heure using correct subject vocabulary.",
+     "Apply les nombres, les dates et l'heure to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on les nombres, les dates et l'heure with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Numbers",
+      "body": "Un, deux, trois... dix, vingt, trente, quarante, cinquante, soixante, soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90), cent. Practise phone numbers and prices. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Dates",
+      "body": "Days lundi-dimanche, months janvier-décembre; le premier janvier, le vingt-cinq décembre. Quelle est la date aujourd'hui? C'est le... For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Time",
+      "body": "Quelle heure est-il? Il est huit heures et demie (8:30), moins le quart (quarter to), midi/minuit. School timetable: le cours commence à neuf heures. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Soixante-dix",
+      "definition": "Seventy."
+     },
+     {
+      "term": "Il est midi",
+      "definition": "It is midday/noon."
+     },
+     {
+      "term": "Et demie",
+      "definition": "Half past (the hour)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say 8:30 in French.",
+      "steps": [
+       "Huit heures = 8 o'clock.",
+       "Et demie = half past.",
+       "Il est huit heures et demie."
+      ],
+      "answer": "Il est huit heures et demie."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Quatre-vingts» is number",
+     "options": [
+      {
+       "id": "a",
+       "text": "80"
+      },
+      {
+       "id": "b",
+       "text": "90"
+      },
+      {
+       "id": "c",
+       "text": "60"
+      },
+      {
+       "id": "d",
+       "text": "70"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Quatre-vingts = 80."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: French months are capitalised like English.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Months/days are lower case in French."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Lesson from 9:00 to 9:45 lasts how many minutes?",
+     "answer_key": {
+      "value": 45
+     },
+     "explanation": "45 minutes."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "L'école et la classe",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "School vocabulary helps describe subjects, timetable, classroom objects and daily routine.",
+    "learning_objectives": [
+     "Explain the main ideas in l'école et la classe using correct subject vocabulary.",
+     "Apply l'école et la classe to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on l'école et la classe with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Subjects and timetable",
+      "body": "Les mathématiques, le français, l'anglais, la biologie, l'histoire, la géographie. L'emploi du temps shows lessons; la récréation is break. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Classroom objects",
+      "body": "Le cahier, le stylo, le livre, le tableau, la chaise, la table, le sac, la règle. Il y a trente élèves dans la classe. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "School life",
+      "body": "Je vais à l'école en bus; les cours commencent à huit heures; mon professeur est patient. Compare school systems in Nigeria and francophone countries. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "L'emploi du temps",
+      "definition": "The timetable."
+     },
+     {
+      "term": "Le cahier",
+      "definition": "The exercise book/notebook."
+     },
+     {
+      "term": "La récréation",
+      "definition": "Break/recess."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: There are 30 pupils in class.",
+      "steps": [
+       "Il y a = there are.",
+       "Trente élèves.",
+       "Dans la classe."
+      ],
+      "answer": "Il y a trente élèves dans la classe."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Le tableau» in classroom is",
+     "options": [
+      {
+       "id": "a",
+       "text": "bag"
+      },
+      {
+       "id": "b",
+       "text": "board"
+      },
+      {
+       "id": "c",
+       "text": "table"
+      },
+      {
+       "id": "d",
+       "text": "book"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Tableau is board."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «La récréation» means examination.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It means break/recess."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Class has 6 rows of 5 pupils. Total pupils?",
+     "answer_key": {
+      "value": 30
+     },
+     "explanation": "6x5=30 pupils."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Le présent: être, avoir et verbes en -er",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Present tense describes habits and facts; être (to be), avoir (to have) and regular -er verbs are foundations.",
+    "learning_objectives": [
+     "Explain the main ideas in le présent: être, avoir et verbes en -er using correct subject vocabulary.",
+     "Apply le présent: être, avoir et verbes en -er to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le présent: être, avoir et verbes en -er with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Être and avoir",
+      "body": "Je suis, tu es, il/elle est, nous sommes, vous êtes, ils sont. J'ai, tu as, il a, nous avons, vous avez, ils ont. Age uses avoir: j'ai quinze ans. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "-er verbs",
+      "body": "Parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Remove -er, add endings; écouter, regarder, étudier follow pattern. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Negation and questions",
+      "body": "Ne...pas negates: je ne parle pas. Questions with est-ce que, inversion, or intonation: Tu parles français? Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Je suis",
+      "definition": "I am."
+     },
+     {
+      "term": "Nous avons",
+      "definition": "We have."
+     },
+     {
+      "term": "Ne... pas",
+      "definition": "Not (negation)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Conjugate parler with nous.",
+      "steps": [
+       "Remove -er: parl-.",
+       "Nous ending -ons.",
+       "Nous parlons."
+      ],
+      "answer": "Nous parlons."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Ils sont» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "they are"
+      },
+      {
+       "id": "b",
+       "text": "they have"
+      },
+      {
+       "id": "c",
+       "text": "we are"
+      },
+      {
+       "id": "d",
+       "text": "you are"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Être: ils sont."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Age in French uses être: je suis quinze ans.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Use avoir: j'ai quinze ans."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Verb endings listed for -er verbs in lesson count?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "je, tu, il, nous, vous, ils = 6 forms."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Articles, gender and plurals",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Every French noun is masculine or feminine; articles and adjectives must agree, and plurals usually add -s.",
+    "learning_objectives": [
+     "Explain the main ideas in articles, gender and plurals using correct subject vocabulary.",
+     "Apply articles, gender and plurals to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on articles, gender and plurals with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Definite/indefinite articles",
+      "body": "Le/la/les = the; un/une/des = a/some. Le livre, la table, les élèves; un garçon, une fille. Partitive du/de la for some food/drink. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Gender clues",
+      "body": "Endings -tion, -ette often feminine; -age, -ment often masculine, but learn noun with article. L' before vowel: l'école, l'ami. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Plurals",
+      "body": "Most add -s: livres, tables. -eau becomes -eaux, -al becomes -aux: chevaux. Adjectives also pluralise: les grandes maisons. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Le / la / les",
+      "definition": "The (masculine/feminine/plural)."
+     },
+     {
+      "term": "Une",
+      "definition": "A (feminine)."
+     },
+     {
+      "term": "Des",
+      "definition": "Some / plural indefinite article."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Give article for école (feminine, vowel start).",
+      "steps": [
+       "École feminine.",
+       "Before vowel use l'.",
+       "L'école."
+      ],
+      "answer": "L'école."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Plural of cheval is",
+     "options": [
+      {
+       "id": "a",
+       "text": "chevaux"
+      },
+      {
+       "id": "b",
+       "text": "chevales"
+      },
+      {
+       "id": "c",
+       "text": "cheveux"
+      },
+      {
+       "id": "d",
+       "text": "chevals"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "-al becomes -aux."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: All French nouns ending in -e are feminine.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Many exceptions, e.g. le livre."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Articles le, la, les, un, une, des count?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "Six articles listed."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "La maison et les pièces",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Describing home, rooms, furniture and location uses prepositions and il y a.",
+    "learning_objectives": [
+     "Explain the main ideas in la maison et les pièces using correct subject vocabulary.",
+     "Apply la maison et les pièces to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on la maison et les pièces with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Rooms",
+      "body": "La cuisine, la chambre, le salon, la salle de bain, les toilettes, le jardin, le balcon. Ma maison a quatre pièces. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Furniture and prepositions",
+      "body": "Le lit, la table, la chaise, l'armoire, le canapé. Sur, sous, dans, devant, derrière, à côté de, entre describe position. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Describing home",
+      "body": "J'habite dans un appartement/une maison à...; ma chambre est petite mais confortable. Renting vocabulary: louer, le loyer. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "La cuisine",
+      "definition": "The kitchen."
+     },
+     {
+      "term": "À côté de",
+      "definition": "Next to / beside."
+     },
+     {
+      "term": "Le salon",
+      "definition": "The living room."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: The book is on the table.",
+      "steps": [
+       "Le livre est...",
+       "Sur = on.",
+       "La table."
+      ],
+      "answer": "Le livre est sur la table."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«La chambre» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "garden"
+      },
+      {
+       "id": "b",
+       "text": "bathroom"
+      },
+      {
+       "id": "c",
+       "text": "bedroom"
+      },
+      {
+       "id": "d",
+       "text": "kitchen"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Chambre is bedroom."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «Sous» means on top of.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Sous means under."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "House has 3 bedrooms, 1 kitchen, 1 salon, 2 bathrooms. Total rooms counted?",
+     "answer_key": {
+      "value": 7
+     },
+     "explanation": "3+1+1+2=7 rooms."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Les loisirs, les sports et les goûts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Expressing likes, hobbies and sports uses aimer, adorer, détester + noun/infinitive and jouer à/faire de.",
+    "learning_objectives": [
+     "Explain the main ideas in les loisirs, les sports et les goûts using correct subject vocabulary.",
+     "Apply les loisirs, les sports et les goûts to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on les loisirs, les sports et les goûts with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Likes and dislikes",
+      "body": "J'aime le football, j'adore la musique, je déteste me lever tôt. Aimer + infinitive: j'aime lire, danser, nager. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Sports",
+      "body": "Jouer au football/tennis/basket; faire de la natation, du vélo, de l'athlétisme. Le week-end, je joue avec mes amis. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Free time",
+      "body": "Regarder la télévision, écouter de la musique, lire, dessiner, aller au cinéma, rendre visite à la famille. Frequency: souvent, parfois, jamais. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "J'adore",
+      "definition": "I love / adore."
+     },
+     {
+      "term": "Jouer au football",
+      "definition": "To play football."
+     },
+     {
+      "term": "Souvent",
+      "definition": "Often."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: I love swimming.",
+      "steps": [
+       "J'adore + infinitive/noun.",
+       "La natation = swimming.",
+       "J'adore la natation / nager."
+      ],
+      "answer": "J'adore la natation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Je déteste» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "I want"
+      },
+      {
+       "id": "b",
+       "text": "I love"
+      },
+      {
+       "id": "c",
+       "text": "I hate"
+      },
+      {
+       "id": "d",
+       "text": "I like"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Détester is to hate/dislike strongly."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Faire de la natation means to swim.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Faire de + sport activity."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Hobbies listed: reading, music, football, drawing, cinema. Count?",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "Five hobbies."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Le passé composé",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Passé composé narrates completed past events with avoir/être + past participle, essential for stories and recounts.",
+    "learning_objectives": [
+     "Explain the main ideas in le passé composé using correct subject vocabulary.",
+     "Apply le passé composé to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le passé composé with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Formation with avoir",
+      "body": "J'ai mangé, nous avons regardé, ils ont fini. -er verbs participle -é, -ir -i, -re -u; irregulars eu, été, fait, vu, pris. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Verbs with être",
+      "body": "Movement/change verbs aller, venir, arriver, partir, naître, mourir, rester take être; participle agrees: elle est allée, ils sont partis. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Time expressions",
+      "body": "Hier, la semaine dernière, d'abord, ensuite, enfin sequence recounts. Negation wraps auxiliary: je n'ai pas mangé. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Passé composé",
+      "definition": "Compound past tense for completed actions."
+     },
+     {
+      "term": "Hier",
+      "definition": "Yesterday."
+     },
+     {
+      "term": "Participe passé",
+      "definition": "Past participle."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: She went to school yesterday.",
+      "steps": [
+       "Aller takes être.",
+       "Elle est allée (agreement).",
+       "À l'école hier."
+      ],
+      "answer": "Elle est allée à l'école hier."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Past participle of manger is",
+     "options": [
+      {
+       "id": "a",
+       "text": "mangé"
+      },
+      {
+       "id": "b",
+       "text": "mangeant"
+      },
+      {
+       "id": "c",
+       "text": "mange"
+      },
+      {
+       "id": "d",
+       "text": "mangerai"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "-er verbs form -é."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Aller uses avoir in passé composé.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Aller uses être."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Auxiliaries avoir and être count?",
+     "answer_key": {
+      "value": 2
+     },
+     "explanation": "Two auxiliaries."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Le futur proche et le futur simple",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Future forms express plans and predictions: aller + infinitive for near future, futur simple for formal/distant future.",
+    "learning_objectives": [
+     "Explain the main ideas in le futur proche et le futur simple using correct subject vocabulary.",
+     "Apply le futur proche et le futur simple to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le futur proche et le futur simple with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Futur proche",
+      "body": "Je vais étudier, nous allons voyager: present of aller + infinitive. Common in speech for imminent plans. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Futur simple",
+      "body": "Infinitive + endings -ai, -as, -a, -ons, -ez, -ont: je parlerai, tu finiras. Irregular stems: ser-, aur-, ir-, fer-, viendr-. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Uses",
+      "body": "Demain, la semaine prochaine, plus tard; weather forecasts, promises, predictions: il fera beau demain. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Je vais",
+      "definition": "I am going to..."
+     },
+     {
+      "term": "Demain",
+      "definition": "Tomorrow."
+     },
+     {
+      "term": "Il fera beau",
+      "definition": "The weather will be fine."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: We are going to travel tomorrow.",
+      "steps": [
+       "Nous allons + infinitive.",
+       "Voyager = to travel.",
+       "Demain."
+      ],
+      "answer": "Nous allons voyager demain."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Futur simple ending for je is",
+     "options": [
+      {
+       "id": "a",
+       "text": "-as"
+      },
+      {
+       "id": "b",
+       "text": "-a"
+      },
+      {
+       "id": "c",
+       "text": "-ons"
+      },
+      {
+       "id": "d",
+       "text": "-ai"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Je parlerai."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Futur proche uses aller + infinitive.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Je vais manger."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Future endings listed count?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "ai, as, a, ons, ez, ont."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "L'imparfait et la description au passé",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Imparfait describes background, habits and feelings in past, contrasting completed events in passé composé.",
+    "learning_objectives": [
+     "Explain the main ideas in l'imparfait et la description au passé using correct subject vocabulary.",
+     "Apply l'imparfait et la description au passé to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on l'imparfait et la description au passé with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Formation",
+      "body": "Stem from nous present + endings -ais, -ais, -ait, -ions, -iez, -aient: je parlais, nous finissions. Être irregular: j'étais. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Uses",
+      "body": "Habitual: quand j'étais enfant, je jouais dehors. Description/weather: il faisait beau, elle était fatiguée. Ongoing interrupted action. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Contrast with passé composé",
+      "body": "Imparfait sets scene, passé composé advances plot: Je dormais quand le téléphone a sonné. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Imparfait",
+      "definition": "Imperfect tense for description/habit in past."
+     },
+     {
+      "term": "Quand j'étais enfant",
+      "definition": "When I was a child."
+     },
+     {
+      "term": "Il faisait beau",
+      "definition": "The weather was fine."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Choose tense: Quand j'___ enfant, je jouais dehors.",
+      "steps": [
+       "Habitual background.",
+       "Imparfait of être: étais.",
+       "Quand j'étais enfant..."
+      ],
+      "answer": "Étais."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Imparfait ending for nous is",
+     "options": [
+      {
+       "id": "a",
+       "text": "-ez"
+      },
+      {
+       "id": "b",
+       "text": "-aient"
+      },
+      {
+       "id": "c",
+       "text": "-ions"
+      },
+      {
+       "id": "d",
+       "text": "-ons"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Nous parlions."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Imparfait narrates single completed event mainly.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Passé composé does that; imparfait describes/habit."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Imparfait endings listed count?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "ais, ais, ait, ions, iez, aient."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Les pronoms COD et COI",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Object pronouns replace nouns to avoid repetition: le/la/les direct, lui/leur indirect, placed before verb.",
+    "learning_objectives": [
+     "Explain the main ideas in les pronoms cod et coi using correct subject vocabulary.",
+     "Apply les pronoms cod et coi to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on les pronoms cod et coi with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Direct object pronouns",
+      "body": "Je vois Marie → je la vois. Me, te, le/la, nous, vous, les before verb; in passé composé before auxiliary, participle agreement with preceding COD. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Indirect object pronouns",
+      "body": "Je parle à Paul → je lui parle; je téléphone à mes parents → je leur téléphone. Lui singular, leur plural. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Y and en",
+      "body": "Y replaces à + place/thing: j'y vais. En replaces de + quantity: j'en veux deux. Order of pronouns before verb follows rules. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "La (pronom)",
+      "definition": "Her/it (direct object feminine)."
+     },
+     {
+      "term": "Lui",
+      "definition": "To him/her (indirect)."
+     },
+     {
+      "term": "En",
+      "definition": "Of it/them, some."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Replace: Je vois les élèves.",
+      "steps": [
+       "Les élèves plural direct object.",
+       "Pronoun les before verb.",
+       "Je les vois."
+      ],
+      "answer": "Je les vois."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Je lui parle» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "I call them"
+      },
+      {
+       "id": "b",
+       "text": "I speak to him/her"
+      },
+      {
+       "id": "c",
+       "text": "I see him"
+      },
+      {
+       "id": "d",
+       "text": "I speak French"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Lui is indirect object."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Object pronouns go after conjugated verb in French.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "They precede the verb."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Pronouns me, te, le, la, nous, vous, les count?",
+     "answer_key": {
+      "value": 7
+     },
+     "explanation": "Seven COD forms listed."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Le comparatif et le superlatif",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Comparisons describe people, places and things: plus...que, moins...que, aussi...que, le plus, le moins.",
+    "learning_objectives": [
+     "Explain the main ideas in le comparatif et le superlatif using correct subject vocabulary.",
+     "Apply le comparatif et le superlatif to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le comparatif et le superlatif with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Comparative adjectives",
+      "body": "Plus grand que, moins cher que, aussi intelligent que. Irregular: bon → meilleur, bien → mieux. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Superlative",
+      "body": "Le/la/les plus grand(e), le moins cher; agreement and placement follow adjective. C'est la plus grande ville du Nigeria. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Adverbs and quantity",
+      "body": "Plus vite que, moins souvent; plus de, moins de, autant de with nouns: plus de livres que moi. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Plus... que",
+      "definition": "More... than."
+     },
+     {
+      "term": "Meilleur",
+      "definition": "Better (adjective)."
+     },
+     {
+      "term": "Le plus grand",
+      "definition": "The biggest/tallest."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: Lagos is bigger than Abuja (plus grand).",
+      "steps": [
+       "Lagos est plus grande (ville feminine implied).",
+       "Que Abuja.",
+       "Plus...que structure."
+      ],
+      "answer": "Lagos est plus grande qu'Abuja."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Comparative of bon is",
+     "options": [
+      {
+       "id": "a",
+       "text": "plus bon"
+      },
+      {
+       "id": "b",
+       "text": "meilleur"
+      },
+      {
+       "id": "c",
+       "text": "mieux"
+      },
+      {
+       "id": "d",
+       "text": "le bon"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Bon becomes meilleur."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Superlative uses le/la/les plus adjective.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "La plus grande."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Comparative forms plus, moins, aussi count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three comparative types."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Au marché: nourriture et achats",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Shopping for food uses quantities, partitives, prices, polite requests and bargaining language.",
+    "learning_objectives": [
+     "Explain the main ideas in au marché: nourriture et achats using correct subject vocabulary.",
+     "Apply au marché: nourriture et achats to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on au marché: nourriture et achats with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Food vocabulary",
+      "body": "Le pain, le riz, les légumes, les fruits, la viande, le poisson, le lait, les œufs. Du riz, de la viande, des légumes (partitive). A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Quantities and prices",
+      "body": "Un kilo de tomates, une bouteille d'eau, une douzaine d'œufs. Combien coûte...? C'est combien? Ça fait mille francs. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Polite shopping",
+      "body": "Je voudrais..., s'il vous plaît, merci, c'est trop cher, vous pouvez baisser le prix? Bargaining respectfully in markets. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Je voudrais",
+      "definition": "I would like."
+     },
+     {
+      "term": "Combien coûte...?",
+      "definition": "How much does... cost?"
+     },
+     {
+      "term": "Un kilo de",
+      "definition": "A kilogram of."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Ask price of tomatoes politely.",
+      "steps": [
+       "Bonjour, je voudrais un kilo de tomates.",
+       "Combien ça coûte?",
+       "Merci."
+      ],
+      "answer": "Bonjour, je voudrais un kilo de tomates. Combien ça coûte?"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Je voudrais» is polite form of",
+     "options": [
+      {
+       "id": "a",
+       "text": "I must"
+      },
+      {
+       "id": "b",
+       "text": "I hate"
+      },
+      {
+       "id": "c",
+       "text": "I sell"
+      },
+      {
+       "id": "d",
+       "text": "I would like"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Conditional polite request."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Partitive article for viande is de la.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Feminine partitive de la."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Eggs in une douzaine count?",
+     "answer_key": {
+      "value": 12
+     },
+     "explanation": "Dozen equals 12."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "La santé et le corps humain",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Health vocabulary describes body parts, symptoms, advice with il faut/devoir, and visiting doctor/pharmacy.",
+    "learning_objectives": [
+     "Explain the main ideas in la santé et le corps humain using correct subject vocabulary.",
+     "Apply la santé et le corps humain to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on la santé et le corps humain with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Body parts",
+      "body": "La tête, les yeux, la bouche, le bras, la jambe, le ventre, le dos, le cœur. J'ai mal à la tête/au ventre/aux dents. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Symptoms and illness",
+      "body": "La fièvre, la toux, le rhume, être malade/fatigué, avoir mal. Aller chez le médecin, à la pharmacie, prendre un médicament. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Advice",
+      "body": "Il faut boire de l'eau, se reposer, manger équilibré, faire du sport. Tu dois dormir tôt; ne fume pas. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "J'ai mal à la tête",
+      "definition": "I have a headache."
+     },
+     {
+      "term": "La fièvre",
+      "definition": "Fever."
+     },
+     {
+      "term": "Il faut",
+      "definition": "It is necessary / you must."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: I have stomach ache and fever.",
+      "steps": [
+       "J'ai mal au ventre.",
+       "Et j'ai de la fièvre.",
+       "Consulter un médecin."
+      ],
+      "answer": "J'ai mal au ventre et j'ai de la fièvre."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«La toux» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "head"
+      },
+      {
+       "id": "b",
+       "text": "medicine"
+      },
+      {
+       "id": "c",
+       "text": "cough"
+      },
+      {
+       "id": "d",
+       "text": "fever"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Toux is cough."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «Il faut» expresses obligation/necessity.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Il faut + infinitive."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Body parts listed tête, yeux, bouche, bras, jambe, ventre, dos, cœur count?",
+     "answer_key": {
+      "value": 8
+     },
+     "explanation": "Eight parts."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Voyages, transports et directions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Travel French covers transport, tickets, directions, hotels and describing journeys in francophone West Africa.",
+    "learning_objectives": [
+     "Explain the main ideas in voyages, transports et directions using correct subject vocabulary.",
+     "Apply voyages, transports et directions to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on voyages, transports et directions with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Transport",
+      "body": "Le bus, le train, l'avion, la voiture, le bateau, à pied, à vélo. Prendre le bus, aller en train, arriver/partir. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Directions",
+      "body": "À gauche, à droite, tout droit, près de, loin de, en face de, au coin de. Où se trouve la gare? In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Hotel and journey",
+      "body": "Réserver une chambre, la clé, le petit-déjeuner, l'addition. Voyage récit with passé composé and sequence words. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "La gare",
+      "definition": "The train station."
+     },
+     {
+      "term": "Tout droit",
+      "definition": "Straight ahead."
+     },
+     {
+      "term": "Réserver",
+      "definition": "To book/reserve."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Ask where station is.",
+      "steps": [
+       "Excusez-moi, où se trouve...?",
+       "La gare.",
+       "S'il vous plaît."
+      ],
+      "answer": "Excusez-moi, où se trouve la gare, s'il vous plaît?"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«À gauche» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "near"
+      },
+      {
+       "id": "b",
+       "text": "to the left"
+      },
+      {
+       "id": "c",
+       "text": "to the right"
+      },
+      {
+       "id": "d",
+       "text": "straight"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Gauche is left."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «En avion» means by plane.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "En + transport."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Directions gauche, droite, tout droit count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three directions."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Le subjonctif: introduction",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Subjunctive expresses necessity, emotion, doubt and wish after que, common in formal and examination French.",
+    "learning_objectives": [
+     "Explain the main ideas in le subjonctif: introduction using correct subject vocabulary.",
+     "Apply le subjonctif: introduction to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le subjonctif: introduction with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Formation",
+      "body": "Stem from ils present + endings -e, -es, -e, -ions, -iez, -ent: que je parle, que nous finissions. Irregulars: sois, aie, aille, fasse, puisse. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Triggers",
+      "body": "Il faut que, je veux que, bien que, avant que, pour que, je suis content que, je doute que + subjunctive. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Contrast indicative",
+      "body": "Certainty/fact uses indicative: je sais qu'il vient. Emotion/necessity uses subjunctive: il faut qu'il vienne. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Il faut que",
+      "definition": "It is necessary that... (+ subjunctive)."
+     },
+     {
+      "term": "Bien que",
+      "definition": "Although (+ subjunctive)."
+     },
+     {
+      "term": "Que je sois",
+      "definition": "That I be (subjunctive of être)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: Il faut que tu ___ (venir).",
+      "steps": [
+       "Trigger il faut que.",
+       "Subjunctive of venir: viennes.",
+       "Il faut que tu viennes."
+      ],
+      "answer": "Viennes."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Subjunctive follows «il faut que».",
+     "options": [
+      {
+       "id": "a",
+       "text": "True statement"
+      },
+      {
+       "id": "b",
+       "text": "False statement"
+      },
+      {
+       "id": "c",
+       "text": "Sometimes noun"
+      },
+      {
+       "id": "d",
+       "text": "Never"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Necessity triggers subjunctive."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «Je sais que» normally takes indicative.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Certainty uses indicative."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Subjunctive endings listed count?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "e, es, e, ions, iez, ent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Le conditionnel et les hypothèses",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Conditional expresses polite requests, wishes and hypothetical results with si clauses.",
+    "learning_objectives": [
+     "Explain the main ideas in le conditionnel et les hypothèses using correct subject vocabulary.",
+     "Apply le conditionnel et les hypothèses to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le conditionnel et les hypothèses with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Formation",
+      "body": "Futur stem + imparfait endings: je parlerais, tu finirais, nous irions. Irregular stems ser-, aur-, fer-, viendr-. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Uses",
+      "body": "Politeness je voudrais, suggestion on pourrait, wish j'aimerais, news reported unconfirmed. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Si clauses",
+      "body": "Si + présent → futur: si tu étudies, tu réussiras. Si + imparfait → conditionnel: si j'avais de l'argent, je voyagerais. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Je voudrais",
+      "definition": "I would like."
+     },
+     {
+      "term": "Si j'avais",
+      "definition": "If I had..."
+     },
+     {
+      "term": "Je voyagerais",
+      "definition": "I would travel."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: Si j'avais de l'argent, je ___ (voyager).",
+      "steps": [
+       "Si + imparfait.",
+       "Result conditional.",
+       "Je voyagerais."
+      ],
+      "answer": "Voyagerais."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Conditional ending for nous is",
+     "options": [
+      {
+       "id": "a",
+       "text": "-ons"
+      },
+      {
+       "id": "b",
+       "text": "-ez"
+      },
+      {
+       "id": "c",
+       "text": "-aient"
+      },
+      {
+       "id": "d",
+       "text": "-ions"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Nous parlerions."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Si + imparfait pairs with conditional.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Hypothetical pattern."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Si clause patterns taught count?",
+     "answer_key": {
+      "value": 2
+     },
+     "explanation": "Present-future and imperfect-conditional."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Les pronoms relatifs: qui, que, où, dont",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Relative pronouns link clauses elegantly: qui subject, que object, où place/time, dont de-complement.",
+    "learning_objectives": [
+     "Explain the main ideas in les pronoms relatifs: qui, que, où, dont using correct subject vocabulary.",
+     "Apply les pronoms relatifs: qui, que, où, dont to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on les pronoms relatifs: qui, que, où, dont with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Qui and que",
+      "body": "L'homme qui parle (subject), le livre que je lis (object). Que becomes qu' before vowel; participle agreement with preceding que. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Où and dont",
+      "body": "La ville où j'habite, le jour où il est arrivé. Le livre dont je parle (parler de), l'ami dont le père est médecin. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Ce qui / ce que",
+      "body": "Ce qui m'intéresse, ce que je veux: indefinite relatives common in essays and oral argument. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Qui",
+      "definition": "Who/which (subject relative)."
+     },
+     {
+      "term": "Dont",
+      "definition": "Whose / of which / about which."
+     },
+     {
+      "term": "Où",
+      "definition": "Where / when (relative)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Join: C'est le livre. Je lis le livre.",
+      "steps": [
+       "Livre object of lis.",
+       "Use que.",
+       "C'est le livre que je lis."
+      ],
+      "answer": "C'est le livre que je lis."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Relative pronoun for place is",
+     "options": [
+      {
+       "id": "a",
+       "text": "que"
+      },
+      {
+       "id": "b",
+       "text": "qui only"
+      },
+      {
+       "id": "c",
+       "text": "où"
+      },
+      {
+       "id": "d",
+       "text": "dont"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Où for place/time."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Dont replaces de + noun phrase.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Parler de → dont."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Relatives qui, que, où, dont count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four relatives."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Le discours rapporté",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Reported speech relays statements, questions and commands with tense and pronoun changes.",
+    "learning_objectives": [
+     "Explain the main ideas in le discours rapporté using correct subject vocabulary.",
+     "Apply le discours rapporté to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le discours rapporté with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Statements",
+      "body": "Il dit qu'il est fatigué; il a dit qu'il était fatigué. Present → imparfait, passé composé → plus-que-parfait, futur → conditionnel after past reporting verb. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Questions",
+      "body": "Elle demande si tu viens; où tu habites; ce que tu veux. No inversion/question mark in indirect question. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Commands",
+      "body": "Il me dit de partir; elle demande de ne pas fumer. Dire/demander à quelqu'un de + infinitive. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Il a dit que",
+      "definition": "He said that..."
+     },
+     {
+      "term": "Elle demande si",
+      "definition": "She asks whether/if..."
+     },
+     {
+      "term": "Dire de + infinitif",
+      "definition": "To tell (someone) to do something."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Report: «Je suis fatigué», dit Paul (past).",
+      "steps": [
+       "Paul a dit que...",
+       "Present suis → étais.",
+       "Il était fatigué."
+      ],
+      "answer": "Paul a dit qu'il était fatigué."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Indirect yes/no question uses",
+     "options": [
+      {
+       "id": "a",
+       "text": "dont"
+      },
+      {
+       "id": "b",
+       "text": "si"
+      },
+      {
+       "id": "c",
+       "text": "que"
+      },
+      {
+       "id": "d",
+       "text": "où"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Demander si..."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Indirect questions keep question mark.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "No question mark/inversion."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Tense shifts present, passé composé, futur count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three shifts listed."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "L'environnement et les problèmes sociaux",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Environmental and social topics require opinion, cause/consequence and solution vocabulary for essays and debates.",
+    "learning_objectives": [
+     "Explain the main ideas in l'environnement et les problèmes sociaux using correct subject vocabulary.",
+     "Apply l'environnement et les problèmes sociaux to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on l'environnement et les problèmes sociaux with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Environment",
+      "body": "La pollution, le changement climatique, la déforestation, les déchets, recycler, protéger la nature, les énergies renouvelables. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Social issues",
+      "body": "Le chômage, la pauvreté, l'éducation, la santé, l'égalité, la sécurité routière. Causes: à cause de, grâce à; consequences: donc, par conséquent. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Expressing opinion",
+      "body": "À mon avis, je pense que, il est important de, nous devons, le gouvernement devrait + infinitive for solutions. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "La pollution",
+      "definition": "Pollution."
+     },
+     {
+      "term": "À mon avis",
+      "definition": "In my opinion."
+     },
+     {
+      "term": "Recycler",
+      "definition": "To recycle."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Give opinion: We must protect nature.",
+      "steps": [
+       "À mon avis...",
+       "Nous devons protéger la nature.",
+       "Parce que..."
+      ],
+      "answer": "À mon avis, nous devons protéger la nature."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Le chômage» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "unemployment"
+      },
+      {
+       "id": "b",
+       "text": "pollution"
+      },
+      {
+       "id": "c",
+       "text": "education"
+      },
+      {
+       "id": "d",
+       "text": "health"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Chômage is unemployment."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: «À cause de» introduces cause.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Because of."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Opinion phrases à mon avis, je pense que count?",
+     "answer_key": {
+      "value": 2
+     },
+     "explanation": "Two phrases."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Le travail, les métiers et l'avenir",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Careers vocabulary, future plans, CV and interview language prepare students for work in francophone contexts.",
+    "learning_objectives": [
+     "Explain the main ideas in le travail, les métiers et l'avenir using correct subject vocabulary.",
+     "Apply le travail, les métiers et l'avenir to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on le travail, les métiers et l'avenir with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Professions",
+      "body": "Enseignant, médecin, ingénieur, commerçant, agriculteur, journaliste, informaticien, infirmier. Feminine forms: enseignante, infirmière. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Future plans",
+      "body": "Je voudrais devenir..., j'espère étudier..., mon ambition est de... Use futur/conditionnel and parce que for reasons. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "CV and interview",
+      "body": "Expérience, compétences, langues, qualités: sérieux, ponctuel, travailleur. Polite formal vous, prepared answers. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Devenir",
+      "definition": "To become."
+     },
+     {
+      "term": "Les compétences",
+      "definition": "Skills/competencies."
+     },
+     {
+      "term": "Ponctuel",
+      "definition": "Punctual."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Say: I would like to become a teacher.",
+      "steps": [
+       "Je voudrais devenir...",
+       "Enseignant/enseignante.",
+       "Parce que j'aime aider les élèves."
+      ],
+      "answer": "Je voudrais devenir enseignant(e)."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«Infirmière» is female",
+     "options": [
+      {
+       "id": "a",
+       "text": "teacher"
+      },
+      {
+       "id": "b",
+       "text": "doctor"
+      },
+      {
+       "id": "c",
+       "text": "farmer"
+      },
+      {
+       "id": "d",
+       "text": "nurse"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Infirmière = nurse (female)."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: CV lists skills and experience.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Compétences et expérience."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Qualities sérieux, ponctuel, travailleur count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three qualities."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Culture francophone et littérature",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Francophone culture spans West Africa, Maghreb, Caribbean, Canada and France; literature reflects identity, history and language creativity.",
+    "learning_objectives": [
+     "Explain the main ideas in culture francophone et littérature using correct subject vocabulary.",
+     "Apply culture francophone et littérature to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on culture francophone et littérature with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Francophonie",
+      "body": "French official/working language in Senegal, Côte d'Ivoire, Cameroon, Benin, Niger and others; Organisation internationale de la Francophonie promotes cooperation. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Literature themes",
+      "body": "Negritude poets Senghor, Césaire; novels of colonialism, identity, migration, women's voices. Read extracts with context and vocabulary support. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Cultural practices",
+      "body": "Music, cinema, festivals, cuisine, greeting customs vary by country; avoid stereotypes, compare respectfully with Nigerian cultures. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Francophonie",
+      "definition": "Community of French-speaking peoples/countries."
+     },
+     {
+      "term": "Négritude",
+      "definition": "Literary movement affirming Black culture/identity."
+     },
+     {
+      "term": "Senghor",
+      "definition": "Senegalese poet and former president."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why is French useful for Nigerian student?",
+      "steps": [
+       "Neighbours Benin/Niger/Cameroon francophone.",
+       "Trade, diplomacy, study opportunities.",
+       "Regional ECOWAS communication."
+      ],
+      "answer": "Regional communication and opportunities."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Senghor associated with",
+     "options": [
+      {
+       "id": "a",
+       "text": "existentialism"
+      },
+      {
+       "id": "b",
+       "text": "romanticism"
+      },
+      {
+       "id": "c",
+       "text": "Négritude"
+      },
+      {
+       "id": "d",
+       "text": "surrealism only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Senghor co-founded Négritude."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: French is spoken only in France.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Many countries use French."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Francophone neighbours listed Benin, Niger, Cameroon count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Three neighbours."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Rédaction, compréhension et préparation à l'examen",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Examination success combines reading strategies, essay structure, grammar accuracy and oral fluency practice.",
+    "learning_objectives": [
+     "Explain the main ideas in rédaction, compréhension et préparation à l'examen using correct subject vocabulary.",
+     "Apply rédaction, compréhension et préparation à l'examen to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on rédaction, compréhension et préparation à l'examen with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Comprehension strategies",
+      "body": "Skim title/questions, scan keywords, infer vocabulary from context, answer in own words, watch negation and pronouns. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Essay writing",
+      "body": "Plan introduction, développement with connecteurs d'abord, ensuite, cependant, enfin, conclusion. Vary tenses, agreements, paragraphing. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Oral and revision",
+      "body": "Practise dialogues, pronunciation, liaison, intonation; revise verb tables, vocabulary themes, past papers under timed conditions. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cependant",
+      "definition": "However."
+     },
+     {
+      "term": "D'abord",
+      "definition": "First of all."
+     },
+     {
+      "term": "En conclusion",
+      "definition": "In conclusion."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Essay connector for contrast?",
+      "steps": [
+       "Cependant = however.",
+       "Use between opposing ideas.",
+       "Follow with argument."
+      ],
+      "answer": "Cependant."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "«D'abord» means",
+     "options": [
+      {
+       "id": "a",
+       "text": "because"
+      },
+      {
+       "id": "b",
+       "text": "first"
+      },
+      {
+       "id": "c",
+       "text": "finally"
+      },
+      {
+       "id": "d",
+       "text": "however"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "D'abord introduces first point."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Planning essay before writing improves structure.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Plan organises ideas."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Connectors d'abord, ensuite, cependant, enfin count?",
+     "answer_key": {
+      "value": 4
+     },
+     "explanation": "Four connectors."
+    }
+   ]
+  }
+ ]
+}

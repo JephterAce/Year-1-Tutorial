@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "History",
+  "subject_slug": "history",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Meaning, sources and importance of history",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "History helps Nigerians understand how present borders, languages, cities and conflicts emerged, using evidence rather than rumour or myth alone.",
+        "learning_objectives": [
+          "Explain what history is.",
+          "Describe sources of history.",
+          "Apply ideas from meaning, sources and importance of history to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "What history is",
+            "body": "History is the study of past human activities through evidence, interpretation and argument. It is not mere memorising dates: historians ask why events happened, who benefited, whose voices are missing and how change occurred. A market, palace, song or scar can become evidence when questioned carefully and compared with other sources."
+          },
+          {
+            "heading": "Sources of history",
+            "body": "Primary sources are created during the period studied: artefacts, buildings, photographs, letters, oral testimonies and official records. Secondary sources are later accounts by historians, textbooks and documentaries. Oral tradition is vital in Nigeria where elders preserve genealogies and praise poetry, but memory must be cross-checked like written colonial records."
+          },
+          {
+            "heading": "Importance and bias",
+            "body": "History builds identity, teaches lessons for governance, preserves heritage and promotes tolerance by showing shared pasts. Every source has perspective: a colonial officer, trader, queen mother and farmer may describe same event differently. Students should identify author, purpose, audience and corroboration before accepting claims, especially on social media."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "History",
+            "definition": "Study of past human activities through evidence."
+          },
+          {
+            "term": "Primary source",
+            "definition": "Evidence created during period studied."
+          },
+          {
+            "term": "Bias",
+            "definition": "Perspective or prejudice shaping an account."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An elder's testimony and a colonial report disagree on a tax protest. What should historian do?",
+            "steps": [
+              "Compare both sources",
+              "Check author purpose",
+              "Seek corroboration"
+            ],
+            "answer": "Cross-check both, examine bias and seek other evidence."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a primary source?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A letter written during an event"
+            },
+            {
+              "id": "b",
+              "text": "A textbook written later"
+            },
+            {
+              "id": "c",
+              "text": "A modern documentary"
+            },
+            {
+              "id": "d",
+              "text": "A novel about past"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Created during period."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Oral tradition can be a historical source.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It preserves memory and genealogy."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A class examines 6 primary and 4 secondary sources. How many sources in total?",
+          "answer_key": {
+            "value": 10
+          },
+          "explanation": "6 + 4 = 10 sources."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Early humans and the Stone Age in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Stone tools, rock shelters and early farming show that people in present Nigeria adapted to forests, savannas and rivers over thousands of years.",
+        "learning_objectives": [
+          "Explain stone age periods.",
+          "Describe from hunting to farming.",
+          "Apply ideas from early humans and the stone age in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Stone Age periods",
+            "body": "The Stone Age is divided into Early, Middle and Late periods based on tool technology. Early humans used crude stone tools for hunting and gathering. Later, finer blades, bows and pottery improved food processing. Sites such as Iwo Eleru in south-western Nigeria provide evidence of early human occupation and burial."
+          },
+          {
+            "heading": "From hunting to farming",
+            "body": "As climate changed, people domesticated plants such as yam and oil palm and animals, settled in villages and stored food. Farming supported larger populations, crafts and trade, but also land disputes and disease from crowded settlements. Nigerian agriculture developed partly independently, not simply imported from outside Africa."
+          },
+          {
+            "heading": "Evidence and interpretation",
+            "body": "Archaeologists excavate layers, date charcoal and analyse bones, seeds and tools. Absence of writing does not mean absence of history. Students should avoid calling early people primitive as insult; their knowledge of plants, seasons and materials was sophisticated. Protecting sites from looting preserves evidence for future generations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Archaeology",
+            "definition": "Study of past through material remains."
+          },
+          {
+            "term": "Domestication",
+            "definition": "Taming plants or animals for human use."
+          },
+          {
+            "term": "Artefact",
+            "definition": "Object made or used by humans."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Charcoal and stone tools are found in layers at a shelter. Which specialist studies them?",
+            "steps": [
+              "Material remains examined",
+              "Layers dated",
+              "Name specialist"
+            ],
+            "answer": "An archaeologist."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Iwo Eleru is evidence of",
+          "options": [
+            {
+              "id": "a",
+              "text": "oil refining"
+            },
+            {
+              "id": "b",
+              "text": "colonial rule"
+            },
+            {
+              "id": "c",
+              "text": "printing"
+            },
+            {
+              "id": "d",
+              "text": "early human occupation"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Early occupation in south-west Nigeria."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Farming supported larger settled populations.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Food storage enabled villages."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A site has 5 layers and each yields 20 tools. How many tools are found?",
+          "answer_key": {
+            "value": 100
+          },
+          "explanation": "5 x 20 = 100 tools."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Ancient Nok, Ife and Benin civilisations",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nok terracottas, Ife naturalistic heads and Benin bronzes reveal artistic and political achievements long before European colonisation.",
+        "learning_objectives": [
+          "Explain nok culture.",
+          "Describe ife and yoruba origins.",
+          "Apply ideas from ancient nok, ife and benin civilisations to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Nok culture",
+            "body": "Nok culture flourished in central Nigeria roughly from 1500 BCE to 500 CE, known for terracotta heads and early iron smelting. Figures show elaborate hairstyles and ornaments, suggesting complex society. Looting of Nok artefacts for foreign markets destroys context, so Nigerian law and community vigilance must protect heritage sites."
+          },
+          {
+            "heading": "Ife and Yoruba origins",
+            "body": "Ile-Ife, regarded as Yoruba spiritual homeland, produced naturalistic bronze, brass and terracotta heads between twelfth and fifteenth centuries. Pavements, shrines and oral traditions of Oduduwa link kingship and religion. Ife art challenges claims that Africans lacked technical skill; lost-wax casting required metallurgy, observation and patronage."
+          },
+          {
+            "heading": "Benin kingdom and bronzes",
+            "body": "Benin kingdom developed powerful kingship, guilds and bronze plaques recording court life, warfare and trade. After British punitive expedition in 1897, thousands of bronzes were looted to museums abroad. Restitution debates ask how stolen heritage should return and be preserved, teaching students about colonial violence and cultural rights."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Terracotta",
+            "definition": "Fired clay used for sculpture and pottery."
+          },
+          {
+            "term": "Lost-wax casting",
+            "definition": "Metal casting using wax model melted from mould."
+          },
+          {
+            "term": "Restitution",
+            "definition": "Return of looted cultural property."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Bronze plaques looted in 1897 are in foreign museums. What demand is made?",
+            "steps": [
+              "Objects were stolen",
+              "Return sought",
+              "Name demand"
+            ],
+            "answer": "Restitution to Nigeria or Benin custodians."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nok is famous for",
+          "options": [
+            {
+              "id": "a",
+              "text": "railways"
+            },
+            {
+              "id": "b",
+              "text": "printing presses"
+            },
+            {
+              "id": "c",
+              "text": "terracotta heads"
+            },
+            {
+              "id": "d",
+              "text": "oil wells"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Terracotta sculpture."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Benin bronzes were looted after 1897 expedition.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Thousands were taken abroad."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1897 to 2022 is how many years?",
+          "answer_key": {
+            "value": 125
+          },
+          "explanation": "2022 - 1897 = 125 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Hausa states and Kanem-Bornu",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Hausa city-states and Kanem-Bornu connected Nigeria to trans-Saharan trade, Islamic scholarship and cavalry warfare over many centuries.",
+        "learning_objectives": [
+          "Explain hausa city-states.",
+          "Describe kanem-bornu empire.",
+          "Apply ideas from hausa states and kanem-bornu to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Hausa city-states",
+            "body": "Hausa states such as Kano, Katsina, Zaria, Daura and Gobir developed walled cities, markets, dye pits, leather work and Islamic learning. Bayajidda legend explains origins and links with Daura. Rivalry among states encouraged trade and military innovation but prevented permanent unity before Sokoto Caliphate in nineteenth century."
+          },
+          {
+            "heading": "Kanem-Bornu empire",
+            "body": "Kanem, later Bornu around Lake Chad, grew through trade in slaves, ivory, salt and horses, with Islam adopted by rulers from eleventh century. Mai Idris Alooma strengthened army, administration and diplomacy in sixteenth century. Bornu's longevity shows adaptation to desert trade, drought and neighbouring powers."
+          },
+          {
+            "heading": "Trade, Islam and society",
+            "body": "Caravans linked these states to Tripoli, Egypt and Sudan, bringing books, horses, salt and ideas, while exporting leather, kola and gold. Islam influenced law, education and architecture, coexisting with local customs. Urban crafts, women traders and scholars shaped society beyond kings and wars remembered in chronicles."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "City-state",
+            "definition": "Independent state centred on a city."
+          },
+          {
+            "term": "Caravan",
+            "definition": "Group travelling together, often with camels, for trade."
+          },
+          {
+            "term": "Chronicle",
+            "definition": "Historical record of events in order."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Kano exports leather and imports salt by caravan. Which trade network is shown?",
+            "steps": [
+              "Desert routes used",
+              "Goods exchanged north-south",
+              "Name network"
+            ],
+            "answer": "Trans-Saharan trade."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Mai Idris Alooma ruled",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ife"
+            },
+            {
+              "id": "b",
+              "text": "Bornu"
+            },
+            {
+              "id": "c",
+              "text": "Benin"
+            },
+            {
+              "id": "d",
+              "text": "Oyo"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Bornu empire."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Hausa states were always united under one king.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They were rival city-states."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A caravan has 40 camels each carrying 2 loads. How many loads are carried?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "40 x 2 = 80 loads."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Yoruba kingdoms: Oyo, Ife and Ijebu",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Yoruba kingdoms combined kingship, councils, religion, trade and military power, with Oyo empire dominating much of south-western Nigeria.",
+        "learning_objectives": [
+          "Explain ife and oyo origins.",
+          "Describe administration and checks.",
+          "Apply ideas from yoruba kingdoms: oyo, ife and ijebu to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Ife and Oyo origins",
+            "body": "Ile-Ife is spiritual source of Yoruba kingship, while Oyo developed northward with cavalry suited to savanna warfare. Alaafin ruled with Oyo Mesi council and Ogboni society checks. Oyo expanded through tribute, trade routes to coast and diplomacy, influencing Dahomey and neighbouring peoples."
+          },
+          {
+            "heading": "Administration and checks",
+            "body": "Yoruba government balanced oba, chiefs, age grades, guilds and town assemblies. In Oyo, Bashorun led Oyo Mesi and could reject tyrannical Alaafin. Such checks show African political thought valued accountability, though succession disputes and military chiefs could destabilise kingdoms, especially during nineteenth-century wars."
+          },
+          {
+            "heading": "Ijebu, trade and decline of Oyo",
+            "body": "Ijebu controlled trade between interior and coast, resisting foreign penetration until British invasion in 1892. Oyo declined through internal revolts, Fulani jihad pressures, Dahomey independence and slave trade disruptions. Refugees founded Ibadan and Abeokuta, reshaping Yorubaland. History shows adaptation amid war, commerce and new religions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Alaafin",
+            "definition": "King of Oyo."
+          },
+          {
+            "term": "Oyo Mesi",
+            "definition": "Council checking Alaafin's power."
+          },
+          {
+            "term": "Tribute",
+            "definition": "Payment by subordinate state to overlord."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Council rejects a tyrannical king. What political principle is shown?",
+            "steps": [
+              "King checked by council",
+              "Power limited",
+              "Name principle"
+            ],
+            "answer": "Checks and balances."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The Alaafin ruled",
+          "options": [
+            {
+              "id": "a",
+              "text": "Kano"
+            },
+            {
+              "id": "b",
+              "text": "Oyo"
+            },
+            {
+              "id": "c",
+              "text": "Benin"
+            },
+            {
+              "id": "d",
+              "text": "Bornu"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Oyo kingdom."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Ijebu controlled important coastal trade routes.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It mediated interior-coast trade."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Oyo had a council of 7 chiefs in Oyo Mesi tradition. If each advises for 3 minutes, how many minutes total?",
+          "answer_key": {
+            "value": 21
+          },
+          "explanation": "7 x 3 = 21 minutes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Igbo society, Nri and Arochukwu",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Many Igbo communities governed through assemblies and title societies, while Nri priesthood and Aro trade networks linked wide regions.",
+        "learning_objectives": [
+          "Explain decentralised igbo society.",
+          "Describe nri kingdom.",
+          "Apply ideas from igbo society, nri and arochukwu to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Decentralised Igbo society",
+            "body": "Igbo political organisation often centred on village groups, elders, age grades, women's associations and title holders such as ozo. Decisions sought consensus, and no single king ruled all Igboland. This participation encouraged accountability but made unified resistance to colonial invasion difficult, leading British to impose warrant chiefs."
+          },
+          {
+            "heading": "Nri kingdom",
+            "body": "Nri, associated with Eri tradition, exercised ritual and moral influence across Igboland through priests, cleansing ceremonies and taboos, rather than large army. Nri agents travelled, settled disputes and spread symbols of authority. Its power shows religion and diplomacy could organise society without centralised monarchy."
+          },
+          {
+            "heading": "Arochukwu and trade",
+            "body": "Arochukwu became commercial and religious centre, with Aro traders and Ibini Ukpabi oracle attracting clients. Aro networks traded palm produce, slaves and goods between coast and interior. British destruction of Arochukwu in 1901-02 aimed to break its influence. History requires examining both enterprise and harm of slave trading."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Age grade",
+            "definition": "Group of people of similar age performing communal duties."
+          },
+          {
+            "term": "Consensus",
+            "definition": "General agreement in decision-making."
+          },
+          {
+            "term": "Oracle",
+            "definition": "Shrine or priest consulted for divine judgement."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Village elders and age grades decide by consensus without a king. What system is shown?",
+            "steps": [
+              "No single king",
+              "Assembly decides",
+              "Classify"
+            ],
+            "answer": "Decentralised government."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nri influence was mainly",
+          "options": [
+            {
+              "id": "a",
+              "text": "ritual and moral"
+            },
+            {
+              "id": "b",
+              "text": "naval"
+            },
+            {
+              "id": "c",
+              "text": "industrial"
+            },
+            {
+              "id": "d",
+              "text": "colonial"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Priesthood and diplomacy."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: All Igbo communities had one king.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Many were decentralised."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An age grade has 28 members and another has 32. How many members in total?",
+          "answer_key": {
+            "value": 60
+          },
+          "explanation": "28 + 32 = 60 members."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Trans-Saharan trade and West African commerce",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "For centuries caravans crossed the Sahara carrying salt, gold, books, horses and kola, linking Nigerian states to North Africa and Mediterranean.",
+        "learning_objectives": [
+          "Explain goods and routes.",
+          "Describe effects on states.",
+          "Apply ideas from trans-saharan trade and west african commerce to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Goods and routes",
+            "body": "Gold from Bambuk and Bure, salt from Taghaza and Taoudenni, slaves, ivory, leather and kola moved along routes through Timbuktu, Kano and Bornu. Camels, guides, wells and caravanserais made desert crossing possible. Trade profits built cities, mosques, universities and armies, but drought and warfare could divert routes."
+          },
+          {
+            "heading": "Effects on states",
+            "body": "Trade encouraged urbanisation, craft specialisation, Islamic scholarship and diplomacy. Rulers taxed caravans and protected merchants. Hausa leather, dyed cloth and metalwork reached distant markets. Dependence on slave exports caused suffering and insecurity, reminding students that commerce can enrich elites while harming vulnerable communities."
+          },
+          {
+            "heading": "Decline and continuity",
+            "body": "Atlantic coastal trade, colonial railways and motor roads reduced caravan importance, though desert trade continues in salt and goods. Modern ECOWAS trade and proposed trans-Saharan roads revive old links. Protecting caravan heritage and manuscripts helps Nigerians see globalisation has African roots older than European ships."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Trans-Saharan",
+            "definition": "Across the Sahara desert."
+          },
+          {
+            "term": "Caravanserai",
+            "definition": "Inn for caravan travellers and animals."
+          },
+          {
+            "term": "Urbanisation",
+            "definition": "Growth of towns and cities."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Salt moves south and gold north by camel. Which trade is described?",
+            "steps": [
+              "Desert crossing",
+              "Salt-gold exchange",
+              "Name trade"
+            ],
+            "answer": "Trans-Saharan trade."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Camels were important because they",
+          "options": [
+            {
+              "id": "a",
+              "text": "swim oceans"
+            },
+            {
+              "id": "b",
+              "text": "fly"
+            },
+            {
+              "id": "c",
+              "text": "dig mines"
+            },
+            {
+              "id": "d",
+              "text": "endure desert travel"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "They withstand heat and scarce water."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Trans-Saharan trade spread Islamic scholarship.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Books and scholars travelled routes."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A caravan travels 25 kilometres daily for 20 days. How far does it travel?",
+          "answer_key": {
+            "value": 500
+          },
+          "explanation": "25 x 20 = 500 kilometres."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Trans-Atlantic slave trade and its impact",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Millions of Africans were forcibly transported across Atlantic, enriching European and American economies while devastating African societies including Nigeria.",
+        "learning_objectives": [
+          "Explain origins and operation.",
+          "Describe impact on nigeria.",
+          "Apply ideas from trans-atlantic slave trade and its impact to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Origins and operation",
+            "body": "From fifteenth century, Portuguese, British, French, Dutch and other traders bought captives from African middlemen, exchanged for guns, cloth, alcohol and metal goods. Captives marched to coastal forts, endured Middle Passage in chains and were sold for plantation labour in Americas. Resistance occurred at capture, on ships and plantations."
+          },
+          {
+            "heading": "Impact on Nigeria",
+            "body": "Slave trade depopulated communities, increased warfare and kidnapping, distorted economies toward human export and weakened trust. Coastal states such as Bonny, Calabar and Lagos grew wealthy from trade, while interior peoples suffered raids. Guns imported intensified conflicts. Abolition by Britain in 1807 and later suppression shifted trade to palm oil."
+          },
+          {
+            "heading": "Memory and legacy",
+            "body": "Descendants in Americas preserved African cultures in music, religion, food and language despite slavery. Nigeria remembers through museums in Badagry and Calabar, memorials and education. Legacy includes racism, underdevelopment debates and diaspora connections. Students should reject modern human trafficking and honour victims with truthful history."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Middle Passage",
+            "definition": "Forced Atlantic voyage of enslaved Africans."
+          },
+          {
+            "term": "Abolition",
+            "definition": "Ending of slave trade or slavery by law."
+          },
+          {
+            "term": "Diaspora",
+            "definition": "Dispersed people and descendants outside homeland."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Captives are shipped in chains to plantations. Which leg of journey is this?",
+            "steps": [
+              "Atlantic crossing",
+              "Forced transport",
+              "Name it"
+            ],
+            "answer": "Middle Passage."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Britain abolished its slave trade in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1960"
+            },
+            {
+              "id": "b",
+              "text": "1885"
+            },
+            {
+              "id": "c",
+              "text": "1807"
+            },
+            {
+              "id": "d",
+              "text": "1914"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "1807."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Slave trade enriched some coastal middlemen while harming many communities.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Effects were uneven and destructive."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1807 to 1888 is how many years?",
+          "answer_key": {
+            "value": 81
+          },
+          "explanation": "1888 - 1807 = 81 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "European contact, missions and legitimate trade",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "After slave trade abolition, European traders, missionaries and explorers expanded influence through palm oil, schools, churches and treaties.",
+        "learning_objectives": [
+          "Explain exploration and trade.",
+          "Describe missionary activity.",
+          "Apply ideas from european contact, missions and legitimate trade to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Exploration and trade",
+            "body": "Explorers mapped Niger and Benue rivers seeking trade routes. Palm oil, kernels, rubber and timber replaced slaves as exports, called legitimate trade, though coercion and unequal prices persisted. Liverpool and other firms established stations, while African merchants such as Jaja of Opobo negotiated and resisted monopoly."
+          },
+          {
+            "heading": "Missionary activity",
+            "body": "Christian missions built schools, hospitals, printing presses and churches, translating Bible into Nigerian languages. Education created clerks, teachers and nationalist elites, but missions sometimes condemned African customs and supported colonial order. Islam also expanded through scholarship and trade, especially in north and Yorubaland, shaping religious geography."
+          },
+          {
+            "heading": "Treaties and growing control",
+            "body": "European powers signed treaties with chiefs, often misunderstood or manipulated, establishing protectorates and trading rights. Consuls, gunboats and chartered companies such as Royal Niger Company extended control. Competition among Britain, France and Germany led to partition of Africa and eventual conquest of Nigerian territories."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Legitimate trade",
+            "definition": "Trade in goods such as palm oil after slave trade abolition."
+          },
+          {
+            "term": "Protectorate",
+            "definition": "Territory controlled and protected by stronger power."
+          },
+          {
+            "term": "Chartered company",
+            "definition": "Company granted government powers by charter."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Palm oil replaces slaves as main export. What trade is this?",
+            "steps": [
+              "Goods replace human export",
+              "After abolition",
+              "Name trade"
+            ],
+            "answer": "Legitimate trade."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jaja of Opobo was known for",
+          "options": [
+            {
+              "id": "a",
+              "text": "leading Sokoto"
+            },
+            {
+              "id": "b",
+              "text": "founding UN"
+            },
+            {
+              "id": "c",
+              "text": "resisting trade monopoly"
+            },
+            {
+              "id": "d",
+              "text": "building railways"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "He defended African trade interests."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Mission schools helped produce nationalist elites.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Education created new leaders."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A trader exports 120 barrels monthly for 6 months. How many barrels are exported?",
+          "answer_key": {
+            "value": 720
+          },
+          "explanation": "120 x 6 = 720 barrels."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Colonial conquest and amalgamation of Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "British conquest assembled diverse peoples into Nigeria through treaties, wars and administration, culminating in amalgamation in 1914.",
+        "learning_objectives": [
+          "Explain conquest of territories.",
+          "Describe amalgamation.",
+          "Apply ideas from colonial conquest and amalgamation of nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Conquest of territories",
+            "body": "Lagos was annexed in 1861, Oil Rivers Protectorate declared, Benin invaded in 1897, Ijebu in 1892, Arochukwu in 1901 and Sokoto Caliphate defeated in 1903. Resistance by Nana Olomu, Jaja, Benin and Sokoto forces shows Africans did not passively accept colonisation. Superior weapons and divisions aided British victory."
+          },
+          {
+            "heading": "Amalgamation",
+            "body": "In 1914 Lord Lugard amalgamated Northern and Southern Protectorates into Nigeria, largely for administrative convenience and to use southern revenues for northern administration. Different legal, educational and political systems persisted. Amalgamation created a large state but also regional competition and questions of unity still debated today."
+          },
+          {
+            "heading": "Colonial administration",
+            "body": "Governors, residents, district officers and indirect rule through chiefs governed with limited Nigerian representation. Taxation, forced labour, cash crop production and railways served imperial economy. Education expanded unevenly, more in south, creating regional imbalance. Nationalist movements later used newspapers, unions and parties to demand self-government."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Amalgamation",
+            "definition": "Union of Northern and Southern Protectorates in 1914."
+          },
+          {
+            "term": "Annexation",
+            "definition": "Formal taking of territory by a state."
+          },
+          {
+            "term": "Indirect rule",
+            "definition": "Governing through traditional authorities."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Northern and Southern Protectorates unite in 1914. What event is this?",
+            "steps": [
+              "Two protectorates joined",
+              "Lugard responsible",
+              "Name event"
+            ],
+            "answer": "Amalgamation of Nigeria."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Lagos was annexed by Britain in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1807"
+            },
+            {
+              "id": "b",
+              "text": "1861"
+            },
+            {
+              "id": "c",
+              "text": "1914"
+            },
+            {
+              "id": "d",
+              "text": "1960"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "1861."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Africans resisted colonial conquest in many places.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Resistance was widespread."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1861 to 1914 is how many years?",
+          "answer_key": {
+            "value": 53
+          },
+          "explanation": "1914 - 1861 = 53 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Indirect rule and colonial economy",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Indirect rule governed through chiefs while colonial economy extracted cash crops and minerals, reshaping Nigerian work, land and trade.",
+        "learning_objectives": [
+          "Explain indirect rule in practice.",
+          "Describe cash crops and infrastructure.",
+          "Apply ideas from indirect rule and colonial economy to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Indirect rule in practice",
+            "body": "Lord Lugard's indirect rule used emirs in north, obas in south-west and warrant chiefs in south-east under British supervision. It reduced administrative cost and preserved some institutions, but chiefs became tax collectors and judges accountable upward to colonial officers, weakening traditional checks and causing resentment."
+          },
+          {
+            "heading": "Cash crops and infrastructure",
+            "body": "Colonial policy promoted cocoa, palm oil, groundnuts, cotton and tin for export. Railways and ports moved produce to coast rather than linking Nigerian regions for internal development. Marketing boards later controlled prices. Farmers gained income sometimes, but food production, land rights and local industries suffered from forced cultivation and imports."
+          },
+          {
+            "heading": "Taxation and resistance",
+            "body": "Direct taxation, especially on women in south-east, sparked Aba Women's War in 1929, where women protested warrant chiefs and taxation and many were killed. Workers struck, farmers resisted crop rules and educated elites criticised colonial policy. Resistance forced reforms and fed nationalism leading to independence."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cash crop",
+            "definition": "Crop grown mainly for sale or export."
+          },
+          {
+            "term": "Marketing board",
+            "definition": "Body controlling purchase and export of produce."
+          },
+          {
+            "term": "Warrant chief",
+            "definition": "Colonial-appointed chief."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Women protest taxation and warrant chiefs in 1929. Which event is this?",
+            "steps": [
+              "Women-led protest",
+              "South-east Nigeria",
+              "Name event"
+            ],
+            "answer": "Aba Women's War."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Indirect rule was associated with",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lord Lugard"
+            },
+            {
+              "id": "b",
+              "text": "Nnamdi Azikiwe"
+            },
+            {
+              "id": "c",
+              "text": "Usman dan Fodio"
+            },
+            {
+              "id": "d",
+              "text": "Kwame Nkrumah"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Lugard promoted it."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Colonial railways mainly served export of produce.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Lines ran to ports."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A farmer sells 40 bags of cocoa at 5000 naira each. How much is received?",
+          "answer_key": {
+            "value": 200000
+          },
+          "explanation": "40 x 5000 = 200000 naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Nationalism and independence movements",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigerian nationalists used newspapers, unions, parties and conferences to win self-government and independence in 1960.",
+        "learning_objectives": [
+          "Explain causes of nationalism.",
+          "Describe leaders and parties.",
+          "Apply ideas from nationalism and independence movements to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Causes of nationalism",
+            "body": "Colonial discrimination, taxation, limited representation, economic exploitation and racial insult fuelled nationalism. Education, urbanisation, returning soldiers and global ideas of self-determination inspired demands. Women, workers, students and farmers joined elites, showing independence struggle was broader than a few politicians in Lagos or regional capitals."
+          },
+          {
+            "heading": "Leaders and parties",
+            "body": "Herbert Macaulay, Nnamdi Azikiwe, Obafemi Awolowo, Ahmadu Bello, Funmilayo Ransome-Kuti and others built parties and movements. NCNC, Action Group and NPC mobilised regions, negotiated constitutions and contested elections. Regional rivalry and ethnic mobilisation complicated unity, but constitutional conferences steadily expanded Nigerian ministerial responsibility."
+          },
+          {
+            "heading": "Road to independence",
+            "body": "Macpherson and Lyttleton constitutions, regional self-government in 1950s and 1959 federal elections prepared independence. On 1 October 1960 Nigeria became sovereign, with Azikiwe as governor-general and Tafawa Balewa prime minister. Independence raised hopes for development, unity and honest leadership that later crises would test."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Nationalism",
+            "definition": "Desire for self-government and loyalty to nation."
+          },
+          {
+            "term": "Self-government",
+            "definition": "Rule by a people's own representatives."
+          },
+          {
+            "term": "Constitutional conference",
+            "definition": "Meeting negotiating constitutional change."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Newspapers and unions demand self-government. What movement is growing?",
+            "steps": [
+              "Demand for self-rule",
+              "Anti-colonial mobilisation",
+              "Name movement"
+            ],
+            "answer": "Nationalism."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria became independent in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1963"
+            },
+            {
+              "id": "b",
+              "text": "1954"
+            },
+            {
+              "id": "c",
+              "text": "1999"
+            },
+            {
+              "id": "d",
+              "text": "1960"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "1960."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Women participated in nationalist struggle.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Funmilayo Ransome-Kuti and others led."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1944 to 1960 is how many years?",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "1960 - 1944 = 16 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "First Republic, crises and military intervention",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The First Republic collapsed amid regional rivalry, disputed elections, corruption allegations and coups, opening long military involvement in politics.",
+        "learning_objectives": [
+          "Explain first republic politics.",
+          "Describe 1966 coups.",
+          "Apply ideas from first republic, crises and military intervention to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "First Republic politics",
+            "body": "Parliamentary government under Prime Minister Tafawa Balewa faced regional parties NPC, NCNC and Action Group. Census disputes, 1964 election crisis, Western Region violence and corruption allegations weakened trust. Politicians used ethnic appeals and state resources, while opposition was suppressed, creating conditions for military intervention."
+          },
+          {
+            "heading": "1966 coups",
+            "body": "In January 1966 young officers killed political and military leaders, claiming to end corruption; perceptions of ethnic bias followed. General Ironsi's unitary decree alarmed northern leaders, and July counter-coup brought General Gowon. Pogroms against Igbo in north and refugee crisis pushed Eastern Region toward secession."
+          },
+          {
+            "heading": "Lessons",
+            "body": "Democracy requires credible elections, census integrity, federal balance, opposition rights and leaders who accept loss. Military intervention did not solve corruption or unity and introduced decree rule. Students should examine evidence and multiple perspectives, avoiding ethnic blame that repeats propaganda from crisis period."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "First Republic",
+            "definition": "Nigeria's civilian government 1960 to 1966."
+          },
+          {
+            "term": "Coup",
+            "definition": "Sudden seizure of government by military."
+          },
+          {
+            "term": "Secession",
+            "definition": "Withdrawal of region to form separate state."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Disputed elections and regional violence precede soldiers seizing power. What is this seizure called?",
+            "steps": [
+              "Soldiers take government suddenly",
+              "Constitution suspended",
+              "Name it"
+            ],
+            "answer": "A military coup."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria's first prime minister was",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nnamdi Azikiwe"
+            },
+            {
+              "id": "b",
+              "text": "Obafemi Awolowo"
+            },
+            {
+              "id": "c",
+              "text": "Ahmadu Bello"
+            },
+            {
+              "id": "d",
+              "text": "Tafawa Balewa"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Tafawa Balewa."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: First Republic ended in 1966.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Coups ended it."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "First Republic from 1960 to 1966 lasted how many years?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "1966 - 1960 = 6 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Nigerian Civil War 1967 to 1970",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The civil war between federal government and Biafra caused immense suffering and remains central to Nigerian memory, unity and justice debates.",
+        "learning_objectives": [
+          "Explain causes.",
+          "Describe course and suffering.",
+          "Apply ideas from nigerian civil war 1967 to 1970 to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Causes",
+            "body": "Causes included 1966 coups, killings of Igbo in north, failure of Aburi Accord, creation of states, control of oil and Eastern Region secession as Biafra in May 1967 under Odumegwu Ojukwu. Federal government under Gowon insisted on unity. Mistrust, propaganda and external arms supplies deepened conflict."
+          },
+          {
+            "heading": "Course and suffering",
+            "body": "War lasted from July 1967 to January 1970, with battles, blockade, famine in Biafra and deaths of soldiers and civilians, especially children. Relief flights and international attention highlighted humanitarian crisis. Mid-West invasion, fall of Enugu and final surrender followed exhaustion and military pressure."
+          },
+          {
+            "heading": "Reconciliation and memory",
+            "body": "Gowon declared no victor, no vanquished; policies of reconciliation, reconstruction and rehabilitation followed, though abandoned property and reintegration grievances persisted. National Youth Service Corps later promoted unity. Honest teaching, memorials and justice for victims help prevent recurrence and counter hate speech among new generations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Biafra",
+            "definition": "Secessionist Eastern Region state 1967 to 1970."
+          },
+          {
+            "term": "Blockade",
+            "definition": "Preventing supplies entering an area during war."
+          },
+          {
+            "term": "Reconciliation",
+            "definition": "Restoring peaceful relations after conflict."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "After war, policy declares no victor, no vanquished. What aim is pursued?",
+            "steps": [
+              "Unity restored",
+              "Revenge avoided",
+              "Name aim"
+            ],
+            "answer": "Reconciliation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Biafra was led by",
+          "options": [
+            {
+              "id": "a",
+              "text": "Murtala Muhammed"
+            },
+            {
+              "id": "b",
+              "text": "Olusegun Obasanjo"
+            },
+            {
+              "id": "c",
+              "text": "Odumegwu Ojukwu"
+            },
+            {
+              "id": "d",
+              "text": "Yakubu Gowon"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Ojukwu led Biafra."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Civil war ended in 1970.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Surrender in January 1970."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "War from 1967 to 1970 lasted about how many years?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "1970 - 1967 = 3 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Military regimes and transition programmes",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Military rulers governed Nigeria for many years, creating states and infrastructure but weakening democracy, rights and accountable institutions.",
+        "learning_objectives": [
+          "Explain gowon to murtala and obasanjo.",
+          "Describe buhari, babangida and abacha.",
+          "Apply ideas from military regimes and transition programmes to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Gowon to Murtala and Obasanjo",
+            "body": "Gowon created twelve states, managed civil war and oil boom, but postponed civilian return and was overthrown in 1975. Murtala Muhammed pursued anti-corruption and new capital Abuja planning, was assassinated in 1976, and Obasanjo handed over to elected government in 1979 under presidential constitution."
+          },
+          {
+            "heading": "Buhari, Babangida and Abacha",
+            "body": "Second Republic fell in 1983. Buhari's regime emphasised discipline and anti-corruption but restricted press. Babangida's transition annulled 12 June 1993 election won by Moshood Abiola. Abacha's rule saw repression, executions of Ken Saro-Wiwa and others, and international isolation, ending with his death in 1998."
+          },
+          {
+            "heading": "Return to democracy",
+            "body": "Abdulsalami Abubakar organised transition to Fourth Republic in 1999. Military rule left habits of decree, corruption networks and weak parties. Democratic consolidation requires civilian control of military, respect for courts, electoral reform and leaders who never invite soldiers back. History warns that quick fixes by force create deeper problems."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Transition programme",
+            "definition": "Planned process returning military rule to civilians."
+          },
+          {
+            "term": "Annulment",
+            "definition": "Cancellation of election result."
+          },
+          {
+            "term": "Repression",
+            "definition": "Use of force to suppress dissent."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Election result is cancelled by military ruler. What act is this?",
+            "steps": [
+              "Result nullified",
+              "Democratic mandate denied",
+              "Name act"
+            ],
+            "answer": "Annulment."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The annulled election was on",
+          "options": [
+            {
+              "id": "a",
+              "text": "15 January 1966"
+            },
+            {
+              "id": "b",
+              "text": "12 June 1993"
+            },
+            {
+              "id": "c",
+              "text": "1 October 1960"
+            },
+            {
+              "id": "d",
+              "text": "29 May 1999"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "12 June 1993."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Obasanjo handed over to civilians in 1979.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Second Republic began."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Military rule from 1983 to 1999 lasted how many years?",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "1999 - 1983 = 16 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Fourth Republic and democratic development since 1999",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Since 1999 Nigeria has maintained civilian rule, with elections, courts, media and civil society testing and strengthening democracy.",
+        "learning_objectives": [
+          "Explain return to civilian rule.",
+          "Describe achievements and challenges.",
+          "Apply ideas from fourth republic and democratic development since 1999 to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Return to civilian rule",
+            "body": "Olusegun Obasanjo became president in 1999, followed by Yar'Adua, Jonathan, Buhari and Tinubu through elections. Power transferred between parties in 2015 when incumbent Jonathan conceded to Buhari, a milestone. State governments, National Assembly and judiciary operate, though executive dominance and corruption remain challenges."
+          },
+          {
+            "heading": "Achievements and challenges",
+            "body": "Telecommunications, banking, entertainment and private education expanded; electoral technology and freedom of information improved transparency. Challenges include insecurity, poverty, unemployment, electoral violence, vote buying and weak local government. Democracy is judged by delivery of security, jobs, health and education, not only holding elections every four years."
+          },
+          {
+            "heading": "Citizens and future",
+            "body": "Youth movements, journalists, unions and community groups demand accountability, as during protests against police brutality. Voters should register, reject inducements, verify information and participate in local governance. Historical awareness helps citizens defend institutions, remember military rule costs and insist leaders serve public interest."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Fourth Republic",
+            "definition": "Civilian democratic period beginning 1999."
+          },
+          {
+            "term": "Incumbent",
+            "definition": "Current holder of office."
+          },
+          {
+            "term": "Civil society",
+            "definition": "Voluntary organisations outside government."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Incumbent president concedes defeat and hands over. Why is it milestone?",
+            "steps": [
+              "Power alternates peacefully",
+              "Election result accepted",
+              "State significance"
+            ],
+            "answer": "Democratic consolidation through peaceful transfer."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Fourth Republic began in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1999"
+            },
+            {
+              "id": "b",
+              "text": "1979"
+            },
+            {
+              "id": "c",
+              "text": "1963"
+            },
+            {
+              "id": "d",
+              "text": "2015"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "1999."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Power transferred between parties in 2015.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "APC defeated PDP incumbent."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1999 to 2023 is how many years?",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "2023 - 1999 = 24 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "West African empires: Ghana, Mali and Songhai",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Ghana, Mali and Songhai controlled gold and salt trade, built cities and universities, and shaped West African political history.",
+        "learning_objectives": [
+          "Explain ghana empire.",
+          "Describe mali empire.",
+          "Apply ideas from west african empires: ghana, mali and songhai to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Ghana empire",
+            "body": "Ancient Ghana, centred between Senegal and Niger rivers, grew rich taxing gold and salt trade from about eighth to eleventh centuries. Kings, cavalry and merchants linked forest goldfields to desert salt. Almoravid pressure, drought and trade shifts weakened Ghana, but its model influenced later empires."
+          },
+          {
+            "heading": "Mali empire",
+            "body": "Mali rose under Sundiata Keita after Battle of Kirina, expanded under Mansa Musa, whose 1324 pilgrimage displayed immense gold wealth. Timbuktu and Djenne became centres of Islamic scholarship and trade. Mali's administration, provinces and law supported security, though succession disputes and Tuareg pressure caused decline."
+          },
+          {
+            "heading": "Songhai empire",
+            "body": "Songhai under Sunni Ali and Askia Muhammad became largest West African empire, controlling Niger bend, trade and scholarship. Askia organised administration, weights, courts and pilgrimage. Moroccan invasion with firearms in 1591 defeated Songhai at Tondibi, fragmenting region. Empires show African statecraft, learning and global connections."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Empire",
+            "definition": "Large state ruling many peoples and territories."
+          },
+          {
+            "term": "Pilgrimage",
+            "definition": "Religious journey, such as Hajj to Makkah."
+          },
+          {
+            "term": "Province",
+            "definition": "Administrative region of a state."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Mansa Musa's pilgrimage displays gold wealth. Which empire did he rule?",
+            "steps": [
+              "Gold wealth and Timbuktu",
+              "Fourteenth century",
+              "Name empire"
+            ],
+            "answer": "Mali empire."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Askia Muhammad ruled",
+          "options": [
+            {
+              "id": "a",
+              "text": "Songhai"
+            },
+            {
+              "id": "b",
+              "text": "Ghana"
+            },
+            {
+              "id": "c",
+              "text": "Benin"
+            },
+            {
+              "id": "d",
+              "text": "Bornu"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Songhai."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Timbuktu was centre of scholarship under Mali and Songhai.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Universities and manuscripts flourished."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Mansa Musa pilgrimage was in 1324. How many years before 2024 was that?",
+          "answer_key": {
+            "value": 700
+          },
+          "explanation": "2024 - 1324 = 700 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Ancient Egypt, Axum and African civilisations",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Egypt and Axum demonstrate early African achievements in writing, architecture, trade, religion and state organisation over millennia.",
+        "learning_objectives": [
+          "Explain ancient egypt.",
+          "Describe nubia and axum.",
+          "Apply ideas from ancient egypt, axum and african civilisations to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Ancient Egypt",
+            "body": "Along Nile, Egyptian civilisation developed pharaohs, hieroglyphic writing, pyramids, temples, mathematics, medicine and irrigation from about 3100 BCE. Society included farmers, scribes, priests and artisans. Egypt traded with Nubia and Mediterranean, and its history is African history, not separate from continent as older textbooks sometimes implied."
+          },
+          {
+            "heading": "Nubia and Axum",
+            "body": "Nubian kingdoms south of Egypt built pyramids, traded gold and ivory and at times ruled Egypt as Twenty-fifth Dynasty. Axum in Ethiopia and Eritrea controlled Red Sea trade, minted coins, erected stelae and adopted Christianity in fourth century. These states connected Africa to Arabia, India and Mediterranean."
+          },
+          {
+            "heading": "Lessons and heritage",
+            "body": "African civilisations developed writing, astronomy, engineering and law in varied environments. Heritage preservation, museum education and restitution of looted objects matter. Students should avoid romanticising past or ranking cultures; evidence shows innovation, hierarchy, slavery and conflict existed, requiring balanced historical judgement from Nigerian students studying their continent's past."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Hieroglyphics",
+            "definition": "Ancient Egyptian picture writing."
+          },
+          {
+            "term": "Pharaoh",
+            "definition": "King of ancient Egypt."
+          },
+          {
+            "term": "Stela",
+            "definition": "Upright stone slab with inscription or carving."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Pyramids and hieroglyphics along Nile indicate which civilisation?",
+            "steps": [
+              "Nile valley",
+              "Pharaohs and writing",
+              "Name it"
+            ],
+            "answer": "Ancient Egypt."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Axum was located in present",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nigeria"
+            },
+            {
+              "id": "b",
+              "text": "Ghana"
+            },
+            {
+              "id": "c",
+              "text": "Morocco"
+            },
+            {
+              "id": "d",
+              "text": "Ethiopia and Eritrea"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Horn of Africa."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nubian rulers once ruled Egypt.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Twenty-fifth Dynasty."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Egyptian civilisation from 3100 BCE to 2025 CE spans about how many years?",
+          "answer_key": {
+            "value": 5125
+          },
+          "explanation": "3100 + 2025 = 5125 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Partition of Africa and Berlin Conference",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "European powers divided Africa at Berlin Conference without African representation, accelerating colonisation and creating artificial borders.",
+        "learning_objectives": [
+          "Explain causes of scramble.",
+          "Describe berlin conference 1884 to 1885.",
+          "Apply ideas from partition of africa and berlin conference to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Causes of scramble",
+            "body": "Industrial Europe sought raw materials, markets, strategic routes and prestige. Explorers, missionaries and traders opened interior, while quinine and steamships reduced barriers. Rivalry among Britain, France, Germany, Belgium, Portugal and Italy made conflict possible, prompting rules for claiming African territory without consulting the peoples who lived there."
+          },
+          {
+            "heading": "Berlin Conference 1884 to 1885",
+            "body": "Chancellor Bismarck hosted Berlin Conference, where European powers recognised Congo Free State, set rules of effective occupation and free trade on Congo and Niger rivers. No African rulers were invited. Claims required notification and administration, encouraging rapid treaties and conquest across continent by early twentieth century."
+          },
+          {
+            "heading": "Consequences",
+            "body": "Borders split ethnic groups and united rivals, shaping modern states including Nigeria. Colonial economies extracted resources, forced labour and taxation caused suffering, while infrastructure served exports. Resistance and nationalism eventually ended formal empire, but border disputes, language divisions and economic dependence remain legacies requiring African cooperation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Partition",
+            "definition": "Division of Africa among European powers."
+          },
+          {
+            "term": "Effective occupation",
+            "definition": "Rule requiring actual administration to claim territory."
+          },
+          {
+            "term": "Scramble for Africa",
+            "definition": "Rapid European colonisation in late nineteenth century."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "European powers meet without Africans to set colonial rules. Which conference is this?",
+            "steps": [
+              "Berlin 1884 to 1885",
+              "Partition rules",
+              "Name conference"
+            ],
+            "answer": "Berlin Conference."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Berlin Conference was held in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1960"
+            },
+            {
+              "id": "b",
+              "text": "1807"
+            },
+            {
+              "id": "c",
+              "text": "1884 to 1885"
+            },
+            {
+              "id": "d",
+              "text": "1914"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "1884-85."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: African rulers were invited to Berlin Conference.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "No African representation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1885 to 1960 is how many years?",
+          "answer_key": {
+            "value": 75
+          },
+          "explanation": "1960 - 1885 = 75 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Decolonisation of Africa",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "African nationalism, world wars, United Nations pressure and armed struggle ended formal colonial empires, though liberation came unevenly and violently.",
+        "learning_objectives": [
+          "Explain causes of decolonisation.",
+          "Describe paths to independence.",
+          "Apply ideas from decolonisation of africa to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Causes of decolonisation",
+            "body": "Second World War weakened Britain and France, exposed racist hypocrisy and trained African soldiers. Education, unions, parties and Pan-African ideas spread. United Nations affirmed self-determination, while superpowers sometimes supported independence for strategic reasons. Colonial development promises failed to satisfy demands for political power."
+          },
+          {
+            "heading": "Paths to independence",
+            "body": "Ghana under Kwame Nkrumah gained independence in 1957, inspiring others; Nigeria followed in 1960. Some settler colonies such as Kenya, Algeria, Angola and Mozambique required armed struggle. French territories voted in referendums, Guinea rejecting continued union. Dates differ, but African agency was central in every path."
+          },
+          {
+            "heading": "Challenges after independence",
+            "body": "New states faced borders, ethnic competition, weak economies, military coups and neo-colonial influence through trade, debt and foreign bases. Leaders such as Nkrumah, Nyerere and Azikiwe debated socialism, African unity and development. Decolonisation continues in economic sovereignty, language policy, curriculum and return of looted heritage."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Decolonisation",
+            "definition": "Process of ending colonial rule."
+          },
+          {
+            "term": "Self-determination",
+            "definition": "Right of peoples to govern themselves."
+          },
+          {
+            "term": "Neo-colonialism",
+            "definition": "Continued external domination after formal independence."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Ghana gains independence in 1957 under Nkrumah. What process is advancing?",
+            "steps": [
+              "Colonial rule ending",
+              "African self-government",
+              "Name process"
+            ],
+            "answer": "Decolonisation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Ghana became independent in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1975"
+            },
+            {
+              "id": "b",
+              "text": "1957"
+            },
+            {
+              "id": "c",
+              "text": "1960"
+            },
+            {
+              "id": "d",
+              "text": "1945"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "1957."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: All African independence was peaceful.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Some required armed struggle."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From Ghana independence 1957 to Nigeria 1960 is how many years?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "1960 - 1957 = 3 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Pan-Africanism and the African Union",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Pan-Africanism unites people of African descent for liberation and development, institutionalised in OAU and now African Union.",
+        "learning_objectives": [
+          "Explain origins and ideas.",
+          "Describe oau to au.",
+          "Apply ideas from pan-africanism and the african union to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Origins and ideas",
+            "body": "Pan-Africanism emerged among diaspora intellectuals such as W.E.B. Du Bois and Marcus Garvey, responding to slavery, racism and colonisation. Congresses demanded rights and self-government. Kwame Nkrumah, George Padmore and others linked African independence to continental unity and economic planning beyond colonial borders."
+          },
+          {
+            "heading": "OAU to AU",
+            "body": "Organisation of African Unity founded in 1963 supported liberation, non-interference and border respect, but struggled with dictators and conflicts. African Union launched in 2002 with broader mandate on peace, democracy, development and integration, including Peace and Security Council and African Continental Free Trade Area."
+          },
+          {
+            "heading": "Achievements and challenges",
+            "body": "AU mediates conflicts, observes elections, coordinates disease control and promotes trade. Challenges include coups, funding dependence, weak enforcement and member states ignoring decisions. Nigerian students can practise Pan-Africanism through learning African languages, supporting continental trade, rejecting xenophobia and demanding leaders implement agreements."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Pan-Africanism",
+            "definition": "Movement for unity and liberation of Africans and diaspora."
+          },
+          {
+            "term": "African Union",
+            "definition": "Continental organisation succeeding OAU."
+          },
+          {
+            "term": "Integration",
+            "definition": "Closer economic and political cooperation among states."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "African states create free trade area to integrate economies. Which body promotes it?",
+            "steps": [
+              "Continental body",
+              "Trade integration",
+              "Name body"
+            ],
+            "answer": "African Union."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "OAU was founded in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1975"
+            },
+            {
+              "id": "b",
+              "text": "1963"
+            },
+            {
+              "id": "c",
+              "text": "2002"
+            },
+            {
+              "id": "d",
+              "text": "1945"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "1963."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: African Union replaced OAU.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Launched 2002."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From OAU 1963 to AU 2002 is how many years?",
+          "answer_key": {
+            "value": 39
+          },
+          "explanation": "2002 - 1963 = 39 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Cold War and Africa",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The Cold War rivalry between United States and Soviet Union drew African states into proxy conflicts, aid dependence and ideological struggles.",
+        "learning_objectives": [
+          "Explain cold war context.",
+          "Describe proxy conflicts.",
+          "Apply ideas from cold war and africa to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Cold War context",
+            "body": "After Second World War, capitalist United States and communist Soviet Union competed globally without direct war. New African states sought aid, arms and development models, some joining Non-Aligned Movement to avoid blocs. Superpowers backed governments or rebels according to strategic interest, often ignoring democracy and human rights."
+          },
+          {
+            "heading": "Proxy conflicts",
+            "body": "Angola, Mozambique, Ethiopia, Somalia and Congo experienced Cold War intervention. Cuban troops, Soviet arms, American support and South African apartheid aggression prolonged wars. Nigeria's civil war also involved foreign arms and oil interests, though primarily Nigerian causes. External support could decide battles but left debt, weapons and trauma."
+          },
+          {
+            "heading": "End and lessons",
+            "body": "Soviet collapse in 1991 ended Cold War, reduced some conflicts and increased pressure for multiparty democracy, but also cut aid. Africa learned dependence on patrons is risky; regional cooperation, diversified trade and accountable governance protect sovereignty. Current rivalry among global powers requires similar strategic caution."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cold War",
+            "definition": "Rivalry between US and Soviet blocs after 1945."
+          },
+          {
+            "term": "Proxy war",
+            "definition": "Conflict where powers support opposing local sides."
+          },
+          {
+            "term": "Non-alignment",
+            "definition": "Not formally joining rival blocs."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Superpowers arm opposing sides in Angola. What type of conflict is this?",
+            "steps": [
+              "External powers support locals",
+              "Ideological rivalry",
+              "Name type"
+            ],
+            "answer": "Proxy war."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Cold War rivals were United States and",
+          "options": [
+            {
+              "id": "a",
+              "text": "Soviet Union"
+            },
+            {
+              "id": "b",
+              "text": "Britain"
+            },
+            {
+              "id": "c",
+              "text": "China only"
+            },
+            {
+              "id": "d",
+              "text": "France"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "USSR."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Non-Aligned Movement sought to avoid Cold War blocs.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It promoted independence."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Cold War from 1947 to 1991 lasted how many years?",
+          "answer_key": {
+            "value": 44
+          },
+          "explanation": "1991 - 1947 = 44 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Globalisation, oil economy and modern Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Oil wealth, technology and global trade transformed Nigeria, creating opportunities alongside inequality, environmental damage and dependence on crude prices.",
+        "learning_objectives": [
+          "Explain oil discovery and boom.",
+          "Describe globalisation and technology.",
+          "Apply ideas from globalisation, oil economy and modern nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Oil discovery and boom",
+            "body": "Oil was discovered at Oloibiri in 1956 and became dominant export by 1970s. Revenue funded states, universities, infrastructure and imports, but agriculture and manufacturing declined, corruption grew and budgets depended on volatile prices. Niger Delta communities suffered pollution while demanding resource control and development."
+          },
+          {
+            "heading": "Globalisation and technology",
+            "body": "Mobile phones, internet, Nollywood, Afrobeats, fintech and diaspora remittances connect Nigeria globally. Young entrepreneurs create jobs, but foreign platforms, imported goods and brain drain raise concerns. Globalisation rewards skills, infrastructure and stable policy; without them, inequality widens between connected cities and neglected rural communities."
+          },
+          {
+            "heading": "Diversification and future",
+            "body": "Nigeria seeks diversification into agriculture, manufacturing, gas, technology, tourism and creative industries. History teaches dependence on one commodity is dangerous, as with palm oil and groundnuts before crude. Transparent resource management, environmental cleanup, education and regional trade can turn global connection into broad prosperity."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Globalisation",
+            "definition": "Increasing worldwide economic and cultural connection."
+          },
+          {
+            "term": "Diversification",
+            "definition": "Expanding economy beyond one product or sector."
+          },
+          {
+            "term": "Remittance",
+            "definition": "Money sent home by migrants."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Budget collapses when crude price falls. What economic weakness is shown?",
+            "steps": [
+              "Dependence on oil",
+              "Revenue volatile",
+              "Name weakness"
+            ],
+            "answer": "Overdependence on single commodity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Oil was discovered at Oloibiri in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1960"
+            },
+            {
+              "id": "b",
+              "text": "1970"
+            },
+            {
+              "id": "c",
+              "text": "1914"
+            },
+            {
+              "id": "d",
+              "text": "1956"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "1956."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Diaspora remittances connect Nigeria to global economy.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Migrants send money home."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From oil discovery 1956 to independence 1960 is how many years?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "1960 - 1956 = 4 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Historical heritage, museums and research skills",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Protecting Nigeria's heritage and practising research skills turn history from examination subject into civic responsibility and career foundation.",
+        "learning_objectives": [
+          "Explain heritage sites and museums.",
+          "Describe research skills.",
+          "Apply ideas from historical heritage, museums and research skills to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Heritage sites and museums",
+            "body": "Nigeria has heritage sites such as Sukur, Osun-Osogbo Sacred Grove, Benin earthworks, Kano walls and slave trade memorials. Museums preserve artefacts, photographs and oral histories. Looting, development without archaeology and neglect destroy evidence. Communities should be partners in preservation and benefit from tourism revenue fairly."
+          },
+          {
+            "heading": "Research skills",
+            "body": "Historical research begins with question, searches primary and secondary sources, evaluates bias, organises evidence and cites references. Interviews require consent, recording accuracy and respect for sensitive memories. Digital archives expand access but need verification. Students can research school, family or town history, presenting findings with maps and photographs."
+          },
+          {
+            "heading": "Careers and civic value",
+            "body": "History supports careers in law, journalism, teaching, archives, museums, diplomacy, tourism, politics and research. It trains critical thinking against propaganda, ethnic myths and manipulated videos. Citizens who know how institutions evolved can reform them wisely, honour victims and celebrate achievements without repeating past errors."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Heritage",
+            "definition": "Inherited sites, objects, traditions and memories."
+          },
+          {
+            "term": "Archive",
+            "definition": "Collection of historical records."
+          },
+          {
+            "term": "Citation",
+            "definition": "Acknowledging sources used in research."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student interviews elders with consent and checks documents. Which skill is practised?",
+            "steps": [
+              "Oral evidence gathered",
+              "Sources cross-checked",
+              "Name skill"
+            ],
+            "answer": "Historical research."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Osun-Osogbo Sacred Grove is a",
+          "options": [
+            {
+              "id": "a",
+              "text": "colonial fort only"
+            },
+            {
+              "id": "b",
+              "text": "market"
+            },
+            {
+              "id": "c",
+              "text": "heritage site"
+            },
+            {
+              "id": "d",
+              "text": "oil field"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Cultural heritage site."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Interviews for history require consent.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Ethical research respects participants."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A museum catalogues 35 artefacts daily for 12 days. How many are catalogued?",
+          "answer_key": {
+            "value": 420
+          },
+          "explanation": "35 x 12 = 420 artefacts."
+        }
+      ]
+    }
+  ]
+}

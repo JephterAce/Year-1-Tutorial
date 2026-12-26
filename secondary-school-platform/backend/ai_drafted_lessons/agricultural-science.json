@@ -1,0 +1,3977 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Agricultural Science",
+ "subject_slug": "agricultural-science",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Meaning and Importance of Agricultural Science",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Agricultural Science applies biology, chemistry and economics to producing food, fibre and income. It is central to Nigerian livelihoods from cassava farms to cattle ranches.",
+    "learning_objectives": [
+     "Explain what agriculture includes.",
+     "Describe importance to Nigeria.",
+     "Discuss agriculture and science."
+    ],
+    "sections": [
+     {
+      "heading": "What agriculture includes",
+      "body": "Agriculture covers crop production, animal husbandry, fisheries, forestry and processing of farm produce. Agricultural Science studies how to improve yield and quality while protecting soil, water and health. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Importance to Nigeria",
+      "body": "Farming provides food, jobs, raw materials for industries and foreign exchange from exports such as cocoa, sesame and cashew. Rural communities depend on it, and cities depend on farmers for affordable food. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Agriculture and science",
+      "body": "Farmers use weather forecasts, improved seeds, soil tests, vaccines and records. Science helps decide fertiliser rates, control pests safely and store produce. Traditional knowledge remains valuable when tested and combined with research. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Agriculture",
+      "definition": "Production of crops and animals for human use."
+     },
+     {
+      "term": "Yield",
+      "definition": "Amount of produce obtained from land or animals."
+     },
+     {
+      "term": "Raw material",
+      "definition": "Basic material used to make products."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why is agriculture important to a city family that does not farm?",
+      "steps": [
+       "Farmers supply food.",
+       "Agro-industries provide jobs/products.",
+       "Food prices affect family budget."
+      ],
+      "answer": "Urban life depends on farm production."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Agriculture includes",
+     "options": [
+      {
+       "id": "a",
+       "text": "crop and animal production"
+      },
+      {
+       "id": "b",
+       "text": "only banking"
+      },
+      {
+       "id": "c",
+       "text": "only mining"
+      },
+      {
+       "id": "d",
+       "text": "only transport"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It covers plants, animals, fish and forests."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cocoa exports earn Nigeria",
+     "options": [
+      {
+       "id": "a",
+       "text": "rainfall"
+      },
+      {
+       "id": "b",
+       "text": "foreign exchange"
+      },
+      {
+       "id": "c",
+       "text": "soil"
+      },
+      {
+       "id": "d",
+       "text": "electricity"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Exports bring foreign currency."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Soil testing helps farmers decide",
+     "options": [
+      {
+       "id": "a",
+       "text": "market gossip"
+      },
+      {
+       "id": "b",
+       "text": "school fees"
+      },
+      {
+       "id": "c",
+       "text": "fertiliser needs"
+      },
+      {
+       "id": "d",
+       "text": "bus routes"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It guides nutrient application."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Branches of Agriculture",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Agriculture has specialised branches that work together. A poultry farmer, fish farmer, forester and crop farmer all contribute to food and income.",
+    "learning_objectives": [
+     "Explain crop and animal branches.",
+     "Describe fisheries, forestry and wildlife.",
+     "Discuss agricultural economics and extension."
+    ],
+    "sections": [
+     {
+      "heading": "Crop and animal branches",
+      "body": "Agronomy studies field crops, horticulture fruits and vegetables, and animal husbandry rearing livestock. Soil science supports all plant production by studying fertility and conservation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Fisheries, forestry and wildlife",
+      "body": "Aquaculture raises fish in ponds or tanks; capture fisheries harvest wild fish. Forestry manages trees for timber, fuel and environment. Wildlife conservation protects animals and habitats for tourism and ecological balance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Agricultural economics and extension",
+      "body": "Agricultural economics studies costs, prices, marketing and farm management. Extension workers teach farmers new methods and carry farmers' problems back to researchers. Engineering provides tools, irrigation and processing machines. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Agronomy",
+      "definition": "Science of field crop production and soil management."
+     },
+     {
+      "term": "Horticulture",
+      "definition": "Cultivation of fruits, vegetables and ornamental plants."
+     },
+     {
+      "term": "Aquaculture",
+      "definition": "Rearing aquatic organisms such as fish in controlled conditions."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer raises tilapia in a pond. Which branch is this?",
+      "steps": [
+       "Fish are reared in controlled water.",
+       "It is aquaculture."
+      ],
+      "answer": "Pond fish farming is aquaculture."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Horticulture deals mainly with",
+     "options": [
+      {
+       "id": "a",
+       "text": "cattle only"
+      },
+      {
+       "id": "b",
+       "text": "fruits and vegetables"
+      },
+      {
+       "id": "c",
+       "text": "timber only"
+      },
+      {
+       "id": "d",
+       "text": "banking"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It covers garden crops."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Extension workers mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "collect taxes"
+      },
+      {
+       "id": "b",
+       "text": "sell land"
+      },
+      {
+       "id": "c",
+       "text": "teach farmers new methods"
+      },
+      {
+       "id": "d",
+       "text": "repair roads"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "They link research and farmers."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Forestry manages",
+     "options": [
+      {
+       "id": "a",
+       "text": "fish ponds only"
+      },
+      {
+       "id": "b",
+       "text": "poultry"
+      },
+      {
+       "id": "c",
+       "text": "markets"
+      },
+      {
+       "id": "d",
+       "text": "trees"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It concerns forests and trees."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Farm Tools and Equipment",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Simple farm tools make work easier and safer. Choosing, using and maintaining the right tool improves efficiency on small Nigerian farms.",
+    "learning_objectives": [
+     "Explain hand tools.",
+     "Describe measuring and planting tools.",
+     "Discuss care and safety."
+    ],
+    "sections": [
+     {
+      "heading": "Hand tools",
+      "body": "Cutlasses clear bush, hoes till soil and make ridges, rakes level soil, shovels dig and move soil, and watering cans apply water. Sickles harvest grasses or grains. Tools should fit the user's strength and task. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Measuring and planting tools",
+      "body": "Tapes and ropes measure spacing, pegs mark rows, dibbers make planting holes and knapsack sprayers apply chemicals. Accurate spacing reduces competition among crops and makes weeding easier. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Care and safety",
+      "body": "Clean tools after use, sharpen blades, oil metal parts and store in a dry shed. Carry cutlasses safely, wear boots and gloves, and never leave sharp tools where children or animals can step on them. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hoe",
+      "definition": "Hand tool for tilling soil and weeding."
+     },
+     {
+      "term": "Dibber",
+      "definition": "Tool for making planting holes."
+     },
+     {
+      "term": "Knapsack sprayer",
+      "definition": "Portable sprayer carried on the back."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer wants straight rows with equal spacing. Which tools help?",
+      "steps": [
+       "Use tape/rope and pegs.",
+       "Mark rows before planting."
+      ],
+      "answer": "Measurement ensures spacing."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A cutlass is mainly used for",
+     "options": [
+      {
+       "id": "a",
+       "text": "measuring rainfall"
+      },
+      {
+       "id": "b",
+       "text": "milking cows"
+      },
+      {
+       "id": "c",
+       "text": "clearing bush"
+      },
+      {
+       "id": "d",
+       "text": "storing grain"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It cuts vegetation."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Tools should be stored",
+     "options": [
+      {
+       "id": "a",
+       "text": "in rain"
+      },
+      {
+       "id": "b",
+       "text": "on paths"
+      },
+      {
+       "id": "c",
+       "text": "with children playing"
+      },
+      {
+       "id": "d",
+       "text": "dry and safely"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Dry storage prevents rust and injury."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A dibber is used to",
+     "options": [
+      {
+       "id": "a",
+       "text": "make planting holes"
+      },
+      {
+       "id": "b",
+       "text": "harvest fish"
+      },
+      {
+       "id": "c",
+       "text": "spray chemicals"
+      },
+      {
+       "id": "d",
+       "text": "measure temperature"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It holes soil for seeds."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Soil Formation and Types",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Soil supports plants by providing anchorage, water and nutrients. Nigerian soils vary from sandy coastal soils to clay-rich floodplains.",
+    "learning_objectives": [
+     "Explain how soil forms.",
+     "Describe sandy, clay and loamy soils.",
+     "Discuss soil profile."
+    ],
+    "sections": [
+     {
+      "heading": "How soil forms",
+      "body": "Soil forms when rocks weather through heat, water, wind and organisms over long periods. Dead plants and animals add humus. Parent rock, climate, relief, organisms and time influence soil properties. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sandy, clay and loamy soils",
+      "body": "Sandy soil drains quickly and is easy to till but holds few nutrients. Clay holds water and nutrients but can waterlog and crack. Loam, a balanced mixture, is generally best for many crops. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Soil profile",
+      "body": "Topsoil is dark and rich in humus; subsoil contains minerals and roots; parent material lies below. Farmers should protect topsoil from erosion because it takes many years to form. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Weathering",
+      "definition": "Breaking down rocks into smaller particles."
+     },
+     {
+      "term": "Humus",
+      "definition": "Decayed organic matter in soil."
+     },
+     {
+      "term": "Loam",
+      "definition": "Balanced soil containing sand, silt and clay."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A soil drains too fast and crops wilt quickly. What type is likely?",
+      "steps": [
+       "Fast drainage suggests sand.",
+       "Sandy soil holds little water."
+      ],
+      "answer": "It is probably sandy."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Loam is good for crops because it is",
+     "options": [
+      {
+       "id": "a",
+       "text": "pure sand"
+      },
+      {
+       "id": "b",
+       "text": "pure clay"
+      },
+      {
+       "id": "c",
+       "text": "rocky"
+      },
+      {
+       "id": "d",
+       "text": "balanced"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It holds water and drains reasonably."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Humus comes from",
+     "options": [
+      {
+       "id": "a",
+       "text": "decayed organic matter"
+      },
+      {
+       "id": "b",
+       "text": "plastic"
+      },
+      {
+       "id": "c",
+       "text": "cement"
+      },
+      {
+       "id": "d",
+       "text": "glass"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Plant/animal remains decay."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Topsoil should be protected because it is",
+     "options": [
+      {
+       "id": "a",
+       "text": "useless"
+      },
+      {
+       "id": "b",
+       "text": "fertile and slow to form"
+      },
+      {
+       "id": "c",
+       "text": "always dry"
+      },
+      {
+       "id": "d",
+       "text": "made of metal"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It contains humus and nutrients."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Classification of Crops",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Crops are grouped by use, life cycle and plant family. Classification helps farmers choose planting time, spacing and management.",
+    "learning_objectives": [
+     "Explain by use.",
+     "Describe by life cycle.",
+     "Discuss by season and water need."
+    ],
+    "sections": [
+     {
+      "heading": "By use",
+      "body": "Cereals such as maize, rice and sorghum provide grains; legumes such as beans and groundnut provide protein and fix nitrogen; roots and tubers include yam and cassava. Vegetables, fruits, fibres and beverage crops serve other needs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "By life cycle",
+      "body": "Annual crops complete life in one season, biennials in two, and perennials live many years. Maize is annual, while cocoa and oil palm are perennial. Life cycle affects land planning and investment. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "By season and water need",
+      "body": "Some crops suit rainy season, others dry-season irrigation. Rice tolerates flooded fields, millet suits drier northern areas, and vegetables need regular water. Matching crop to climate reduces failure. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cereal",
+      "definition": "Grass crop grown for edible grains."
+     },
+     {
+      "term": "Legume",
+      "definition": "Plant whose roots often fix nitrogen, such as beans."
+     },
+     {
+      "term": "Perennial",
+      "definition": "Plant living for more than two years."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Classify maize by use and life cycle.",
+      "steps": [
+       "Maize produces grain: cereal.",
+       "It completes life in one season: annual."
+      ],
+      "answer": "Maize is an annual cereal."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Beans are classified as",
+     "options": [
+      {
+       "id": "a",
+       "text": "legumes"
+      },
+      {
+       "id": "b",
+       "text": "cereals"
+      },
+      {
+       "id": "c",
+       "text": "tubers"
+      },
+      {
+       "id": "d",
+       "text": "fibres"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Beans fix nitrogen and give protein."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Oil palm is a",
+     "options": [
+      {
+       "id": "a",
+       "text": "annual"
+      },
+      {
+       "id": "b",
+       "text": "perennial"
+      },
+      {
+       "id": "c",
+       "text": "biennial vegetable"
+      },
+      {
+       "id": "d",
+       "text": "cereal"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It lives many years."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Millet suits",
+     "options": [
+      {
+       "id": "a",
+       "text": "flooded swamps only"
+      },
+      {
+       "id": "b",
+       "text": "snow"
+      },
+      {
+       "id": "c",
+       "text": "drier areas"
+      },
+      {
+       "id": "d",
+       "text": "deep sea"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It tolerates low rainfall."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Land Preparation for Planting",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good land preparation gives seeds a fine, weed-free seedbed. Methods depend on crop, soil, slope and available labour or machines.",
+    "learning_objectives": [
+     "Explain clearing and stumping.",
+     "Describe tilling, ridging and beds.",
+     "Discuss timing and soil moisture."
+    ],
+    "sections": [
+     {
+      "heading": "Clearing and stumping",
+      "body": "Bush is cut, debris removed and stumps taken out where necessary. Burning should be controlled because it destroys organic matter and can cause wildfire. Leaving some mulch protects soil from rain impact. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Tilling, ridging and beds",
+      "body": "Ploughing loosens soil, harrowing breaks clods and levelling prepares seedbeds. Ridges suit yam and cassava in wet areas; raised beds suit vegetables. On slopes, contour ridges reduce erosion. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Timing and soil moisture",
+      "body": "Prepare land before rains so planting is timely. Working very wet clay compacts soil; very dry soil is hard and dusty. Early preparation allows weeds to germinate and be controlled before planting. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Seedbed",
+      "definition": "Prepared soil surface for planting seeds."
+     },
+     {
+      "term": "Ridging",
+      "definition": "Making raised rows of soil for planting."
+     },
+     {
+      "term": "Mulch",
+      "definition": "Material covering soil to conserve moisture and suppress weeds."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A vegetable farmer on wet land wants good drainage. What preparation helps?",
+      "steps": [
+       "Make raised beds.",
+       "Add organic matter.",
+       "Ensure drainage channels."
+      ],
+      "answer": "Raised beds reduce waterlogging."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Contour ridges on slopes reduce",
+     "options": [
+      {
+       "id": "a",
+       "text": "rainfall"
+      },
+      {
+       "id": "b",
+       "text": "erosion"
+      },
+      {
+       "id": "c",
+       "text": "seed size"
+      },
+      {
+       "id": "d",
+       "text": "sunlight"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They slow runoff."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Burning bush excessively destroys",
+     "options": [
+      {
+       "id": "a",
+       "text": "weeds only"
+      },
+      {
+       "id": "b",
+       "text": "stones"
+      },
+      {
+       "id": "c",
+       "text": "organic matter"
+      },
+      {
+       "id": "d",
+       "text": "tools"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It loses humus and nutrients."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Land should be prepared",
+     "options": [
+      {
+       "id": "a",
+       "text": "after harvest only"
+      },
+      {
+       "id": "b",
+       "text": "during exams"
+      },
+      {
+       "id": "c",
+       "text": "never"
+      },
+      {
+       "id": "d",
+       "text": "before planting season"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Timely preparation enables early planting."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Planting Methods and Seed Selection",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Healthy seeds and correct planting depth, spacing and time determine crop stand. Poor seed cannot produce a good harvest even with fertiliser.",
+    "learning_objectives": [
+     "Explain selecting seeds.",
+     "Describe planting methods.",
+     "Discuss depth, spacing and thinning."
+    ],
+    "sections": [
+     {
+      "heading": "Selecting seeds",
+      "body": "Choose seeds that are mature, undamaged, free from pests and true to variety. Germination tests on wet cloth show viability. Certified improved seeds may yield more and resist disease but must suit local conditions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Planting methods",
+      "body": "Broadcasting scatters seeds, drilling places them in rows, and dibbling puts seeds in holes. Transplanting moves seedlings from nursery to field, common for tomato and pepper. Vegetative planting uses stem cuttings, suckers or tubers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Depth, spacing and thinning",
+      "body": "Small seeds are planted shallowly; larger seeds deeper. Correct spacing reduces competition for light, water and nutrients. Thinning removes extra seedlings, while supplying fills gaps where seeds failed. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Viability",
+      "definition": "Ability of a seed to germinate."
+     },
+     {
+      "term": "Transplanting",
+      "definition": "Moving seedlings from nursery to field."
+     },
+     {
+      "term": "Thinning",
+      "definition": "Removing excess seedlings to reduce competition."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Out of 100 seeds tested, 85 germinate. What is germination percentage?",
+      "steps": [
+       "85/100 x 100.",
+       "Equals 85%."
+      ],
+      "answer": "Germination is 85 percent."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Transplanting is common for",
+     "options": [
+      {
+       "id": "a",
+       "text": "yam tubers"
+      },
+      {
+       "id": "b",
+       "text": "cocoa trees"
+      },
+      {
+       "id": "c",
+       "text": "tomato seedlings"
+      },
+      {
+       "id": "d",
+       "text": "maize grain only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Nursery seedlings are moved."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Thinning reduces",
+     "options": [
+      {
+       "id": "a",
+       "text": "rainfall"
+      },
+      {
+       "id": "b",
+       "text": "soil depth"
+      },
+      {
+       "id": "c",
+       "text": "seed viability"
+      },
+      {
+       "id": "d",
+       "text": "competition"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Fewer plants share resources."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Certified seed should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "healthy and true to variety"
+      },
+      {
+       "id": "b",
+       "text": "mixed with stones"
+      },
+      {
+       "id": "c",
+       "text": "mouldy"
+      },
+      {
+       "id": "d",
+       "text": "broken"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Quality seed improves stand."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Introduction to Farm Animals",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Farm animals provide meat, milk, eggs, manure, labour and income. Common Nigerian livestock include cattle, goats, sheep, pigs and poultry.",
+    "learning_objectives": [
+     "Explain types of farm animals.",
+     "Describe products and uses.",
+     "Discuss basic care."
+    ],
+    "sections": [
+     {
+      "heading": "Types of farm animals",
+      "body": "Ruminants such as cattle, sheep and goats chew cud and digest grass. Non-ruminants include pigs and poultry. Rabbits, snails and bees are also farmed. Choice depends on feed, housing, market and culture. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Products and uses",
+      "body": "Animals supply protein, hides, wool, manure and draught power. Poultry manure fertilises crops, while cattle may pull ploughs in some areas. Livestock act as savings that can be sold during emergencies. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Basic care",
+      "body": "Animals need clean water, suitable feed, shelter, vaccination and protection from predators. Overcrowding spreads disease. Records of births, deaths, feeding and treatment help management. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ruminant",
+      "definition": "Animal with multi-chambered stomach that chews cud."
+     },
+     {
+      "term": "Livestock",
+      "definition": "Animals kept for production or profit."
+     },
+     {
+      "term": "Draught power",
+      "definition": "Animal power used for pulling loads or ploughs."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why is a goat called a ruminant?",
+      "steps": [
+       "It chews cud.",
+       "It has a multi-chambered stomach."
+      ],
+      "answer": "Cud chewing defines ruminants."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which animal is a ruminant?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Pig"
+      },
+      {
+       "id": "b",
+       "text": "Chicken"
+      },
+      {
+       "id": "c",
+       "text": "Duck"
+      },
+      {
+       "id": "d",
+       "text": "Goat"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Goats chew cud."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Poultry manure is useful as",
+     "options": [
+      {
+       "id": "a",
+       "text": "fertiliser"
+      },
+      {
+       "id": "b",
+       "text": "fuel only"
+      },
+      {
+       "id": "c",
+       "text": "medicine"
+      },
+      {
+       "id": "d",
+       "text": "building block"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It adds nutrients to soil."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Overcrowding animals spreads",
+     "options": [
+      {
+       "id": "a",
+       "text": "profit"
+      },
+      {
+       "id": "b",
+       "text": "disease"
+      },
+      {
+       "id": "c",
+       "text": "feed"
+      },
+      {
+       "id": "d",
+       "text": "water"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Close contact transmits infections."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Weather, Climate and Farming",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Rainfall, temperature, sunlight and wind affect planting dates and crop choice. Nigerian farmers plan around rainy and dry seasons, including harmattan.",
+    "learning_objectives": [
+     "Explain weather elements.",
+     "Describe seasons in Nigeria.",
+     "Discuss adapting to weather."
+    ],
+    "sections": [
+     {
+      "heading": "Weather elements",
+      "body": "Weather is short-term atmospheric condition; climate is long-term pattern. Rain gauges measure rainfall, thermometers temperature and anemometers wind speed. Forecasts help decide planting, spraying and harvesting. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Seasons in Nigeria",
+      "body": "Southern Nigeria has longer rainy season; the north has shorter rains and longer dry season. Harmattan brings dry dusty winds. Planting too early risks dry spells; planting too late reduces yield. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Adapting to weather",
+      "body": "Farmers use early-maturing varieties, mulching, irrigation, drainage and tree planting. Storing harvested produce dry prevents mould. Climate information from NiMet and extension workers supports decisions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Climate",
+      "definition": "Long-term average weather pattern of a place."
+     },
+     {
+      "term": "Harmattan",
+      "definition": "Dry dusty wind from the Sahara in West Africa."
+     },
+     {
+      "term": "Forecast",
+      "definition": "Prediction of future weather."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer hears heavy rain is forecast tomorrow. Should she spray pesticide today?",
+      "steps": [
+       "Rain may wash chemical away.",
+       "Delay spraying until suitable weather."
+      ],
+      "answer": "Spraying before heavy rain wastes chemical."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Climate differs from weather because climate is",
+     "options": [
+      {
+       "id": "a",
+       "text": "long-term pattern"
+      },
+      {
+       "id": "b",
+       "text": "daily condition"
+      },
+      {
+       "id": "c",
+       "text": "one rainfall"
+      },
+      {
+       "id": "d",
+       "text": "wind gust"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Climate averages over years."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Harmattan is associated with",
+     "options": [
+      {
+       "id": "a",
+       "text": "heavy floods"
+      },
+      {
+       "id": "b",
+       "text": "dry dusty winds"
+      },
+      {
+       "id": "c",
+       "text": "snow"
+      },
+      {
+       "id": "d",
+       "text": "ocean tides"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It comes from Sahara."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rain gauge measures",
+     "options": [
+      {
+       "id": "a",
+       "text": "temperature"
+      },
+      {
+       "id": "b",
+       "text": "wind speed"
+      },
+      {
+       "id": "c",
+       "text": "rainfall"
+      },
+      {
+       "id": "d",
+       "text": "humidity"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It collects rain amount."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Safety and Health on the Farm",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Farms contain sharp tools, chemicals, animals and sun heat. Safety habits prevent injuries and poisoning.",
+    "learning_objectives": [
+     "Explain tool and machinery safety.",
+     "Describe chemical safety.",
+     "Discuss health and environment."
+    ],
+    "sections": [
+     {
+      "heading": "Tool and machinery safety",
+      "body": "Use tools for intended purposes, wear boots and gloves, and keep guards on machines. Switch off engines before repairs. Children should not operate dangerous equipment or ride on tractors. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Chemical safety",
+      "body": "Read pesticide labels, wear protective clothing, mix outdoors and never use food containers for chemicals. Wash hands after spraying and store chemicals locked away from children and food. Observe waiting periods before harvest. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Health and environment",
+      "body": "Drink clean water, rest in shade and seek treatment for cuts, snake bites or heat illness. Dispose of chemical containers safely; do not throw them into streams. Healthy farmers work more effectively. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pesticide",
+      "definition": "Chemical used to control pests."
+     },
+     {
+      "term": "Protective clothing",
+      "definition": "Clothing worn to reduce exposure to hazards."
+     },
+     {
+      "term": "Waiting period",
+      "definition": "Time between spraying and safe harvest."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer mixes pesticide in a soft-drink bottle. Why is this dangerous?",
+      "steps": [
+       "Someone may drink it mistakenly.",
+       "Use labelled original container and lock away."
+      ],
+      "answer": "Food containers cause poisoning."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "After spraying pesticide, a farmer should",
+     "options": [
+      {
+       "id": "a",
+       "text": "eat immediately"
+      },
+      {
+       "id": "b",
+       "text": "wash hands"
+      },
+      {
+       "id": "c",
+       "text": "store chemical in kitchen"
+      },
+      {
+       "id": "d",
+       "text": "ignore label"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Washing reduces exposure."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Waiting period before harvest protects consumers from",
+     "options": [
+      {
+       "id": "a",
+       "text": "rain"
+      },
+      {
+       "id": "b",
+       "text": "weeds"
+      },
+      {
+       "id": "c",
+       "text": "chemical residues"
+      },
+      {
+       "id": "d",
+       "text": "sunlight"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Residues decline over time."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sharp tools should be carried",
+     "options": [
+      {
+       "id": "a",
+       "text": "swinging"
+      },
+      {
+       "id": "b",
+       "text": "by children running"
+      },
+      {
+       "id": "c",
+       "text": "in pockets"
+      },
+      {
+       "id": "d",
+       "text": "safely with blade protected"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Safe carrying prevents cuts."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Soil Fertility, Manures and Fertilisers",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Fertile soil supplies nutrients for healthy crops. Manures and fertilisers replace nutrients removed by harvests, but excess harms water and wastes money.",
+    "learning_objectives": [
+     "Explain plant nutrients.",
+     "Describe organic manures.",
+     "Discuss inorganic fertilisers."
+    ],
+    "sections": [
+     {
+      "heading": "Plant nutrients",
+      "body": "Nitrogen promotes leafy growth, phosphorus roots and flowering, potassium disease resistance and quality. Calcium, magnesium and micronutrients are also needed. Yellowing leaves may indicate nitrogen deficiency, but soil tests confirm. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Organic manures",
+      "body": "Farmyard manure, compost, poultry droppings and green manure improve soil structure and water holding. They release nutrients slowly and must be well-rotted to avoid burning crops and spreading weed seeds. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Inorganic fertilisers",
+      "body": "NPK, urea and superphosphate supply concentrated nutrients quickly. Apply correct type, rate, time and placement; avoid touching seeds directly. Overuse can acidify soil and pollute streams through runoff. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Fertility",
+      "definition": "Ability of soil to supply plant nutrients."
+     },
+     {
+      "term": "Compost",
+      "definition": "Decayed organic materials used as manure."
+     },
+     {
+      "term": "NPK",
+      "definition": "Fertiliser containing nitrogen, phosphorus and potassium."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Maize leaves are pale and growth is poor. Which nutrient may be lacking?",
+      "steps": [
+       "Pale leaves suggest nitrogen deficiency.",
+       "Confirm with soil test."
+      ],
+      "answer": "Nitrogen supports green leafy growth."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Nitrogen mainly promotes",
+     "options": [
+      {
+       "id": "a",
+       "text": "leafy growth"
+      },
+      {
+       "id": "b",
+       "text": "fruit colour only"
+      },
+      {
+       "id": "c",
+       "text": "root anchorage only"
+      },
+      {
+       "id": "d",
+       "text": "seed storage"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It builds chlorophyll/proteins."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Compost improves soil by adding",
+     "options": [
+      {
+       "id": "a",
+       "text": "plastic"
+      },
+      {
+       "id": "b",
+       "text": "organic matter"
+      },
+      {
+       "id": "c",
+       "text": "salt"
+      },
+      {
+       "id": "d",
+       "text": "sand only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It improves structure."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Excess fertiliser can pollute",
+     "options": [
+      {
+       "id": "a",
+       "text": "tools"
+      },
+      {
+       "id": "b",
+       "text": "seeds in store"
+      },
+      {
+       "id": "c",
+       "text": "streams"
+      },
+      {
+       "id": "d",
+       "text": "clouds"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Runoff carries nutrients."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Irrigation and Drainage",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Water management allows dry-season farming and prevents waterlogging. Irrigation adds water; drainage removes excess.",
+    "learning_objectives": [
+     "Explain irrigation methods.",
+     "Describe dry-season farming.",
+     "Discuss drainage."
+    ],
+    "sections": [
+     {
+      "heading": "Irrigation methods",
+      "body": "Surface irrigation floods furrows or basins; sprinkler sprays water like rain; drip delivers drops to roots and saves water. Choice depends on crop, slope, water source, cost and labour. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Dry-season farming",
+      "body": "Vegetables, maize and rice can be grown with irrigation near rivers, dams and boreholes. Fadama lands are valuable but need careful sharing and protection from pollution. Water scheduling prevents waste. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Drainage",
+      "body": "Open ditches, ridges and underground drains remove excess water from roots. Poor drainage causes yellowing, root rot and mosquito breeding. Drains must lead water safely without eroding neighbours' farms. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Irrigation",
+      "definition": "Artificial supply of water to crops."
+     },
+     {
+      "term": "Drip irrigation",
+      "definition": "Delivering water slowly to plant roots."
+     },
+     {
+      "term": "Drainage",
+      "definition": "Removal of excess water from land."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer has little water for tomatoes. Which irrigation is most efficient?",
+      "steps": [
+       "Drip delivers to roots.",
+       "Less evaporation/runoff."
+      ],
+      "answer": "Drip irrigation saves water."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Drip irrigation saves water by delivering to",
+     "options": [
+      {
+       "id": "a",
+       "text": "leaves only"
+      },
+      {
+       "id": "b",
+       "text": "roots"
+      },
+      {
+       "id": "c",
+       "text": "paths"
+      },
+      {
+       "id": "d",
+       "text": "air"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It targets root zone."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Poor drainage causes",
+     "options": [
+      {
+       "id": "a",
+       "text": "better aeration"
+      },
+      {
+       "id": "b",
+       "text": "more nutrients"
+      },
+      {
+       "id": "c",
+       "text": "root rot"
+      },
+      {
+       "id": "d",
+       "text": "dry soil"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Waterlogged roots decay."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Fadama land is valued for",
+     "options": [
+      {
+       "id": "a",
+       "text": "mining"
+      },
+      {
+       "id": "b",
+       "text": "building only"
+      },
+      {
+       "id": "c",
+       "text": "fishing only"
+      },
+      {
+       "id": "d",
+       "text": "dry-season farming"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Moist lowland supports irrigation."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Crop Pests, Diseases and Weeds",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Pests, diseases and weeds reduce yield and quality. Integrated management combines prevention, monitoring and safe control.",
+    "learning_objectives": [
+     "Explain common pests and diseases.",
+     "Describe weeds and competition.",
+     "Discuss integrated pest management."
+    ],
+    "sections": [
+     {
+      "heading": "Common pests and diseases",
+      "body": "Insects such as armyworms and aphids eat or suck plants; rodents damage stored grain; fungi cause leaf spots and rots; viruses cause mosaic patterns. Early identification prevents spread. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Weeds and competition",
+      "body": "Weeds compete for light, water and nutrients and harbour pests. Control by hand weeding, mulching, crop rotation, spacing and herbicides where appropriate. Weed early before crops are overwhelmed. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Integrated pest management",
+      "body": "IPM uses resistant varieties, sanitation, biological control, traps and chemicals only when needed. Follow label instructions, protect bees and water, and rotate chemicals to prevent resistance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pest",
+      "definition": "Organism that damages crops or stored produce."
+     },
+     {
+      "term": "Weed",
+      "definition": "Unwanted plant growing where not needed."
+     },
+     {
+      "term": "IPM",
+      "definition": "Integrated Pest Management combining several control methods."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Aphids cluster on pepper leaves. Suggest IPM steps.",
+      "steps": [
+       "Inspect and remove heavily infested leaves.",
+       "Encourage ladybirds/use soap spray where advised.",
+       "Use approved pesticide only if threshold exceeded."
+      ],
+      "answer": "Combined methods reduce chemical dependence."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Weeds harm crops by competing for",
+     "options": [
+      {
+       "id": "a",
+       "text": "tools"
+      },
+      {
+       "id": "b",
+       "text": "market space"
+      },
+      {
+       "id": "c",
+       "text": "light, water and nutrients"
+      },
+      {
+       "id": "d",
+       "text": "rain clouds"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Competition reduces growth."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "IPM means using",
+     "options": [
+      {
+       "id": "a",
+       "text": "only chemicals"
+      },
+      {
+       "id": "b",
+       "text": "no control"
+      },
+      {
+       "id": "c",
+       "text": "burning always"
+      },
+      {
+       "id": "d",
+       "text": "several methods together"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Integration is safer."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Armyworms are",
+     "options": [
+      {
+       "id": "a",
+       "text": "insect pests"
+      },
+      {
+       "id": "b",
+       "text": "fertilisers"
+      },
+      {
+       "id": "c",
+       "text": "weeds"
+      },
+      {
+       "id": "d",
+       "text": "diseases"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Larvae eat leaves."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Cultural Practices in Crop Production",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Cultural practices are routine operations that help crops grow: weeding, thinning, mulching, staking, pruning and harvesting at right time.",
+    "learning_objectives": [
+     "Explain weeding, thinning and supplying.",
+     "Describe mulching, staking and pruning.",
+     "Discuss harvesting and handling."
+    ],
+    "sections": [
+     {
+      "heading": "Weeding, thinning and supplying",
+      "body": "Weeding removes competition; thinning leaves correct plant population; supplying replaces missing stands. Operations should be timely and careful not to damage roots. Earthing up supports maize and yam. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Mulching, staking and pruning",
+      "body": "Mulch conserves moisture and suppresses weeds. Staking supports yam vines and tomato plants, improving light and reducing fruit rot. Pruning removes diseased or excess branches in fruit trees. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Harvesting and handling",
+      "body": "Harvest when mature but before over-ripening, using clean tools and containers. Avoid bruising, sort damaged produce and dry grains properly. Good handling reduces post-harvest losses and improves price. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mulching",
+      "definition": "Covering soil around plants with material."
+     },
+     {
+      "term": "Staking",
+      "definition": "Supporting plants with sticks or structures."
+     },
+     {
+      "term": "Post-harvest loss",
+      "definition": "Loss of produce after harvesting."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Tomato fruits rot on wet soil. Which practice helps?",
+      "steps": [
+       "Stake plants.",
+       "Mulch soil surface.",
+       "Harvest promptly."
+      ],
+      "answer": "Staking lifts fruits from wet soil."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Mulching mainly conserves",
+     "options": [
+      {
+       "id": "a",
+       "text": "electricity"
+      },
+      {
+       "id": "b",
+       "text": "seeds"
+      },
+      {
+       "id": "c",
+       "text": "tools"
+      },
+      {
+       "id": "d",
+       "text": "soil moisture"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It reduces evaporation."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Staking yam vines improves",
+     "options": [
+      {
+       "id": "a",
+       "text": "light exposure"
+      },
+      {
+       "id": "b",
+       "text": "soil acidity"
+      },
+      {
+       "id": "c",
+       "text": "rainfall"
+      },
+      {
+       "id": "d",
+       "text": "seed size"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Vines climb and photosynthesise."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bruising produce increases",
+     "options": [
+      {
+       "id": "a",
+       "text": "price"
+      },
+      {
+       "id": "b",
+       "text": "post-harvest loss"
+      },
+      {
+       "id": "c",
+       "text": "shelf life"
+      },
+      {
+       "id": "d",
+       "text": "nutrition"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Damage invites rot."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Livestock Housing and Feeding",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good housing and balanced feeding keep animals healthy and productive. Requirements differ for poultry, goats, pigs and cattle.",
+    "learning_objectives": [
+     "Explain housing principles.",
+     "Describe feed types.",
+     "Discuss feeding management."
+    ],
+    "sections": [
+     {
+      "heading": "Housing principles",
+      "body": "Houses should be dry, ventilated, secure and easy to clean, with enough space per animal. Poultry houses need perches/nests; pig pens need strong floors; goat houses may be raised to keep animals dry. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Feed types",
+      "body": "Roughages such as grass and hay suit ruminants; concentrates such as maize and groundnut cake supply energy/protein. Poultry need formulated mash with calcium for layers. Clean water must always be available. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Feeding management",
+      "body": "Feed according to age, production and body condition; avoid sudden changes and mouldy feed. Pasture rotation prevents overgrazing. Records of feed cost help determine profit. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Roughage",
+      "definition": "Fibrous feed such as grass or hay."
+     },
+     {
+      "term": "Concentrate",
+      "definition": "Feed rich in energy or protein."
+     },
+     {
+      "term": "Ventilation",
+      "definition": "Movement of fresh air through a building."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Layers produce thin-shelled eggs. Which nutrient may be lacking?",
+      "steps": [
+       "Shells need calcium.",
+       "Provide limestone/oyster shell in diet."
+      ],
+      "answer": "Calcium deficiency weakens shells."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ruminants mainly eat",
+     "options": [
+      {
+       "id": "a",
+       "text": "roughages"
+      },
+      {
+       "id": "b",
+       "text": "only fishmeal"
+      },
+      {
+       "id": "c",
+       "text": "only maize"
+      },
+      {
+       "id": "d",
+       "text": "plastic"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Grass/hay suit ruminants."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Good animal housing should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "dark and wet"
+      },
+      {
+       "id": "b",
+       "text": "dry and ventilated"
+      },
+      {
+       "id": "c",
+       "text": "overcrowded"
+      },
+      {
+       "id": "d",
+       "text": "insecure"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Dry air reduces disease."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mouldy feed can cause",
+     "options": [
+      {
+       "id": "a",
+       "text": "faster growth"
+      },
+      {
+       "id": "b",
+       "text": "more eggs"
+      },
+      {
+       "id": "c",
+       "text": "illness"
+      },
+      {
+       "id": "d",
+       "text": "better milk"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Toxins harm animals."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Poultry Production",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Poultry farming produces eggs and meat quickly but needs careful brooding, feeding, vaccination and hygiene.",
+    "learning_objectives": [
+     "Explain types and systems.",
+     "Describe brooding and feeding.",
+     "Discuss health and records."
+    ],
+    "sections": [
+     {
+      "heading": "Types and systems",
+      "body": "Layers produce eggs, broilers meat, and dual-purpose birds both. Systems include deep litter, battery cage and free range. Choice depends on capital, space, disease control and market. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Brooding and feeding",
+      "body": "Chicks need warmth, clean water, starter feed and protection from predators. Grower and layer/broiler finisher feeds follow stages. Feeders and drinkers should be cleaned and adjusted to reduce waste. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Health and records",
+      "body": "Vaccinate against diseases such as Newcastle disease according to veterinary schedule. Isolate sick birds, control visitors and dispose dead birds safely. Record mortality, feed use and egg production. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Broiler",
+      "definition": "Chicken reared for meat."
+     },
+     {
+      "term": "Layer",
+      "definition": "Hen kept for egg production."
+     },
+     {
+      "term": "Brooding",
+      "definition": "Caring for young chicks with warmth and protection."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Day-old chicks huddle and chirp loudly. What may be wrong?",
+      "steps": [
+       "Huddling suggests cold.",
+       "Provide proper brooder heat and check temperature."
+      ],
+      "answer": "Chicks need warmth."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Broilers are kept mainly for",
+     "options": [
+      {
+       "id": "a",
+       "text": "eggs"
+      },
+      {
+       "id": "b",
+       "text": "meat"
+      },
+      {
+       "id": "c",
+       "text": "feathers only"
+      },
+      {
+       "id": "d",
+       "text": "manure only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They grow fast for meat."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Newcastle disease is prevented mainly by",
+     "options": [
+      {
+       "id": "a",
+       "text": "overcrowding"
+      },
+      {
+       "id": "b",
+       "text": "dirty water"
+      },
+      {
+       "id": "c",
+       "text": "vaccination"
+      },
+      {
+       "id": "d",
+       "text": "no feed"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Vaccines protect poultry."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Deep litter system uses",
+     "options": [
+      {
+       "id": "a",
+       "text": "cages only"
+      },
+      {
+       "id": "b",
+       "text": "river water"
+      },
+      {
+       "id": "c",
+       "text": "trees"
+      },
+      {
+       "id": "d",
+       "text": "bedding on floor"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Birds move on litter."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Fish Farming and Fisheries",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Fish provides protein and income. Pond management, quality fingerlings and feeding determine success in Nigerian aquaculture.",
+    "learning_objectives": [
+     "Explain pond preparation.",
+     "Describe stocking and feeding.",
+     "Discuss water quality and harvest."
+    ],
+    "sections": [
+     {
+      "heading": "Pond preparation",
+      "body": "Earthen or concrete ponds need reliable water, inlet/outlet screens and protection from flooding. Lime may correct acidity; fertilisation encourages plankton. Ponds should be drained and dried between cycles where possible. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Stocking and feeding",
+      "body": "Stock healthy fingerlings of suitable species such as catfish or tilapia at correct density. Feed balanced pellets according to size and avoid overfeeding, which pollutes water. Monitor growth by sampling. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Water quality and harvest",
+      "body": "Low oxygen causes fish to gasp at surface; exchange water and reduce feeding. Harvest with nets, sort by size and keep fish fresh with ice. Records guide profit and restocking. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Fingerling",
+      "definition": "Young fish used for stocking ponds."
+     },
+     {
+      "term": "Plankton",
+      "definition": "Tiny organisms in water eaten by fish."
+     },
+     {
+      "term": "Stocking density",
+      "definition": "Number of fish per unit area/volume."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Fish gasp at pond surface early morning. What is likely problem?",
+      "steps": [
+       "Low dissolved oxygen.",
+       "Exchange/aerate water and reduce feed."
+      ],
+      "answer": "Oxygen shortage causes gasping."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Catfish and tilapia are common",
+     "options": [
+      {
+       "id": "a",
+       "text": "poultry"
+      },
+      {
+       "id": "b",
+       "text": "cattle"
+      },
+      {
+       "id": "c",
+       "text": "farmed fish"
+      },
+      {
+       "id": "d",
+       "text": "crops"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "They suit Nigerian ponds."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Overfeeding fish pollutes water and wastes",
+     "options": [
+      {
+       "id": "a",
+       "text": "oxygen only"
+      },
+      {
+       "id": "b",
+       "text": "nets"
+      },
+      {
+       "id": "c",
+       "text": "fingerlings"
+      },
+      {
+       "id": "d",
+       "text": "money"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Uneaten feed decays."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Fingerlings are",
+     "options": [
+      {
+       "id": "a",
+       "text": "young fish"
+      },
+      {
+       "id": "b",
+       "text": "fish feed"
+      },
+      {
+       "id": "c",
+       "text": "pond nets"
+      },
+      {
+       "id": "d",
+       "text": "adult cattle"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "They are stocked to grow."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Farm Records and Accounts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Records show whether a farm is making profit. Simple notebooks or spreadsheets track inputs, outputs, labour and sales.",
+    "learning_objectives": [
+     "Explain types of records.",
+     "Describe keeping good records.",
+     "Discuss using records."
+    ],
+    "sections": [
+     {
+      "heading": "Types of records",
+      "body": "Production records note planting dates, varieties and yields; livestock records births, deaths and treatments; financial records income and expenditure. Inventory records tools, feed and chemicals. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Keeping good records",
+      "body": "Record immediately, accurately and in same units. Keep receipts and separate farm money from household money. A simple table with date, item, quantity, cost and remarks is enough to start. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Using records",
+      "body": "Records reveal profitable crops, wasteful spending and disease patterns. They support loan applications and planning next season. Without records, a farmer may think sales are profit while costs exceed income. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Inventory",
+      "definition": "List of items owned or in stock."
+     },
+     {
+      "term": "Expenditure",
+      "definition": "Money spent."
+     },
+     {
+      "term": "Profit",
+      "definition": "Income remaining after costs are deducted."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer sells yams for N200,000 after spending N150,000. What is profit before other costs?",
+      "steps": [
+       "Profit = income - cost.",
+       "200,000-150,000=50,000."
+      ],
+      "answer": "Profit is N50,000."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Records help farmers know",
+     "options": [
+      {
+       "id": "a",
+       "text": "rainfall only"
+      },
+      {
+       "id": "b",
+       "text": "soil colour"
+      },
+      {
+       "id": "c",
+       "text": "market gossip"
+      },
+      {
+       "id": "d",
+       "text": "profit or loss"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Costs and income are compared."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Farm money should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "separated from household money"
+      },
+      {
+       "id": "b",
+       "text": "mixed always"
+      },
+      {
+       "id": "c",
+       "text": "hidden"
+      },
+      {
+       "id": "d",
+       "text": "spent without receipts"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Separation improves accounting."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Inventory records list",
+     "options": [
+      {
+       "id": "a",
+       "text": "weather"
+      },
+      {
+       "id": "b",
+       "text": "tools and stock"
+      },
+      {
+       "id": "c",
+       "text": "songs"
+      },
+      {
+       "id": "d",
+       "text": "visitors"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They track assets."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Agricultural Marketing and Pricing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Marketing moves produce from farm to consumers. Good grading, packaging, transport and information improve farmers' prices.",
+    "learning_objectives": [
+     "Explain marketing functions.",
+     "Describe price determination.",
+     "Discuss market information and standards."
+    ],
+    "sections": [
+     {
+      "heading": "Marketing functions",
+      "body": "Buying, assembling, grading, packaging, transporting, storing, processing and selling are marketing functions. Middlemen perform services but may take large margins where farmers lack transport or information. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Price determination",
+      "body": "Prices depend on supply, demand, quality, season and transport cost. Gluts after harvest lower prices; scarcity raises them. Farmers can store, process or sell cooperatively to improve bargaining power. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Market information and standards",
+      "body": "Radio, phones and extension workers provide price information. Clean, graded and well-packaged produce attracts buyers and export markets. Weights and measures must be honest. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Grading",
+      "definition": "Sorting produce by quality or size."
+     },
+     {
+      "term": "Glut",
+      "definition": "Excess supply causing low prices."
+     },
+     {
+      "term": "Middleman",
+      "definition": "Trader between producer and consumer."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Tomato prices crash at peak harvest. Why?",
+      "steps": [
+       "Supply exceeds demand.",
+       "Glut lowers price; processing/storage helps."
+      ],
+      "answer": "Excess supply reduces price."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Grading produce helps obtain",
+     "options": [
+      {
+       "id": "a",
+       "text": "better prices"
+      },
+      {
+       "id": "b",
+       "text": "more pests"
+      },
+      {
+       "id": "c",
+       "text": "less demand"
+      },
+      {
+       "id": "d",
+       "text": "spoilt goods"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Quality sorting attracts buyers."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A glut occurs when supply is",
+     "options": [
+      {
+       "id": "a",
+       "text": "scarce"
+      },
+      {
+       "id": "b",
+       "text": "excessive"
+      },
+      {
+       "id": "c",
+       "text": "zero"
+      },
+      {
+       "id": "d",
+       "text": "exported only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Too much produce lowers prices."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Honest weights build",
+     "options": [
+      {
+       "id": "a",
+       "text": "conflict"
+      },
+      {
+       "id": "b",
+       "text": "losses"
+      },
+      {
+       "id": "c",
+       "text": "trust"
+      },
+      {
+       "id": "d",
+       "text": "spoilage"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Fair trade sustains markets."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Soil Erosion and Conservation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Erosion removes fertile topsoil by water and wind. Conservation protects farms, roads and waterways, especially on slopes and bare land.",
+    "learning_objectives": [
+     "Explain causes of erosion.",
+     "Describe conservation methods.",
+     "Discuss benefits."
+    ],
+    "sections": [
+     {
+      "heading": "Causes of erosion",
+      "body": "Heavy rain on bare slopes, overgrazing, bush burning, deforestation and poor drainage accelerate erosion. Gullies in parts of southeastern Nigeria show severe damage when runoff is uncontrolled. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Conservation methods",
+      "body": "Plant cover crops and trees, mulch, make contour ridges/terraces, grass waterways and check dams. Avoid cultivating steep slopes and keep vegetation along streams. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Benefits",
+      "body": "Conservation retains nutrients and moisture, reduces flooding and sediment in rivers, and sustains yields. Community action is needed because runoff crosses farm boundaries. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Erosion",
+      "definition": "Wearing away of soil by water or wind."
+     },
+     {
+      "term": "Terrace",
+      "definition": "Level step made on a slope to reduce erosion."
+     },
+     {
+      "term": "Cover crop",
+      "definition": "Crop grown to protect soil surface."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A sloping farm loses topsoil each rain. Suggest controls.",
+      "steps": [
+       "Contour ridges/terraces.",
+       "Plant cover crops/trees.",
+       "Mulch and grass waterways."
+      ],
+      "answer": "Slowing runoff protects soil."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Erosion mainly removes",
+     "options": [
+      {
+       "id": "a",
+       "text": "subsoil only"
+      },
+      {
+       "id": "b",
+       "text": "topsoil"
+      },
+      {
+       "id": "c",
+       "text": "rocks only"
+      },
+      {
+       "id": "d",
+       "text": "tools"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Fertile surface is washed away."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cover crops protect soil from",
+     "options": [
+      {
+       "id": "a",
+       "text": "harvest"
+      },
+      {
+       "id": "b",
+       "text": "markets"
+      },
+      {
+       "id": "c",
+       "text": "rain impact"
+      },
+      {
+       "id": "d",
+       "text": "vaccination"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Leaves shield surface."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Deforestation increases erosion by removing",
+     "options": [
+      {
+       "id": "a",
+       "text": "rain"
+      },
+      {
+       "id": "b",
+       "text": "soil"
+      },
+      {
+       "id": "c",
+       "text": "sunlight"
+      },
+      {
+       "id": "d",
+       "text": "tree cover"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Roots and canopy are lost."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Production of Maize and Cassava",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Maize and cassava are major Nigerian staples. Good variety, timely planting, weed control and processing determine income.",
+    "learning_objectives": [
+     "Explain maize production.",
+     "Describe cassava production.",
+     "Discuss processing and value addition."
+    ],
+    "sections": [
+     {
+      "heading": "Maize production",
+      "body": "Plant improved maize at start of rains with correct spacing, apply fertiliser in split doses and weed early. Control armyworms and stem borers. Harvest when husks dry, shell and store grain dry to prevent weevils and aflatoxin. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cassava production",
+      "body": "Plant healthy stem cuttings of improved varieties on ridges or mounds, weed during early months and harvest roots after maturity. Cassava tolerates poor soil but responds to potassium and organic matter. Avoid diseased cuttings with mosaic symptoms. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Processing and value addition",
+      "body": "Maize becomes flour, pap and animal feed; cassava becomes garri, fufu, starch and chips. Proper processing removes cyanide from bitter cassava and reduces losses. Packaging improves market value. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Aflatoxin",
+      "definition": "Toxin produced by moulds on poorly stored grain."
+     },
+     {
+      "term": "Cutting",
+      "definition": "Plant part used for vegetative propagation."
+     },
+     {
+      "term": "Value addition",
+      "definition": "Processing produce to increase worth."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why must bitter cassava be properly processed before eating?",
+      "steps": [
+       "It contains cyanide compounds.",
+       "Processing reduces poison to safe levels."
+      ],
+      "answer": "Proper processing makes it safe."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Maize should be stored",
+     "options": [
+      {
+       "id": "a",
+       "text": "dry"
+      },
+      {
+       "id": "b",
+       "text": "wet"
+      },
+      {
+       "id": "c",
+       "text": "in rain"
+      },
+      {
+       "id": "d",
+       "text": "with mould"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Dry storage prevents aflatoxin/weevils."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cassava is propagated mainly by",
+     "options": [
+      {
+       "id": "a",
+       "text": "seeds"
+      },
+      {
+       "id": "b",
+       "text": "stem cuttings"
+      },
+      {
+       "id": "c",
+       "text": "suckers only"
+      },
+      {
+       "id": "d",
+       "text": "grafting"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Cuttings produce new plants."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Garri is processed from",
+     "options": [
+      {
+       "id": "a",
+       "text": "maize"
+      },
+      {
+       "id": "b",
+       "text": "yam"
+      },
+      {
+       "id": "c",
+       "text": "cassava"
+      },
+      {
+       "id": "d",
+       "text": "rice"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Cassava roots make garri."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Animal Health and Disease Control",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Healthy animals grow, reproduce and produce better. Prevention through hygiene, vaccination and quarantine is cheaper than treatment.",
+    "learning_objectives": [
+     "Explain signs of ill health.",
+     "Describe prevention.",
+     "Discuss treatment and drug use."
+    ],
+    "sections": [
+     {
+      "heading": "Signs of ill health",
+      "body": "Sick animals may stop eating, isolate themselves, cough, scour, lose weight or produce less milk/eggs. Early isolation and veterinary advice prevent spread. Do not sell sick animals to unsuspecting buyers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Prevention",
+      "body": "Vaccinate, deworm, control ticks, provide clean water/feed and disinfect houses. Quarantine new animals before mixing. Foot-and-mouth disease, Newcastle disease and African swine fever require strict biosecurity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Treatment and drug use",
+      "body": "Use medicines only as directed by veterinary professionals and observe withdrawal periods before selling milk, eggs or meat. Misuse causes resistance and residues. Record treatments. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Quarantine",
+      "definition": "Isolating animals to prevent disease spread."
+     },
+     {
+      "term": "Biosecurity",
+      "definition": "Measures preventing disease entry/spread."
+     },
+     {
+      "term": "Withdrawal period",
+      "definition": "Time after treatment before products are safe to sell."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer buys goats from market. What should happen before mixing with herd?",
+      "steps": [
+       "Quarantine and observe.",
+       "Check vaccination/deworming.",
+       "Introduce only if healthy."
+      ],
+      "answer": "Quarantine prevents disease introduction."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Vaccination mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "cures all illness"
+      },
+      {
+       "id": "b",
+       "text": "prevents disease"
+      },
+      {
+       "id": "c",
+       "text": "increases feed"
+      },
+      {
+       "id": "d",
+       "text": "replaces hygiene"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It builds immunity."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Withdrawal period protects consumers from",
+     "options": [
+      {
+       "id": "a",
+       "text": "ticks"
+      },
+      {
+       "id": "b",
+       "text": "rain"
+      },
+      {
+       "id": "c",
+       "text": "drug residues"
+      },
+      {
+       "id": "d",
+       "text": "overfeeding"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Products become safe after time."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sick animals should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "sold quickly"
+      },
+      {
+       "id": "b",
+       "text": "mixed with healthy"
+      },
+      {
+       "id": "c",
+       "text": "starved"
+      },
+      {
+       "id": "d",
+       "text": "isolated"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Isolation limits spread."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Farm Machinery and Mechanisation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Mechanisation uses machines to reduce drudgery and increase timeliness. Tractors, planters, harvesters and processors must suit farm size and maintenance capacity.",
+    "learning_objectives": [
+     "Explain types of machinery.",
+     "Describe advantages and limitations.",
+     "Discuss hiring and maintenance."
+    ],
+    "sections": [
+     {
+      "heading": "Types of machinery",
+      "body": "Tractors pull ploughs, harrows, planters and trailers. Combine harvesters cut and thresh grains; threshers, mills and dryers process produce. Small machines such as power tillers suit small farms. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Advantages and limitations",
+      "body": "Machines prepare large areas quickly, improve planting timeliness and reduce labour shortages. Limitations include high cost, fuel, spare parts, operator skill and soil compaction when used on wet land. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Hiring and maintenance",
+      "body": "Farmers can hire tractor services or form cooperatives to own machines. Regular servicing, correct fuel/oil, safe operation and secure storage prolong life. Training prevents accidents. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mechanisation",
+      "definition": "Use of machines in farming operations."
+     },
+     {
+      "term": "Power tiller",
+      "definition": "Small engine-powered machine for tilling."
+     },
+     {
+      "term": "Soil compaction",
+      "definition": "Pressing soil particles together, reducing air/water movement."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A small farmer cannot buy a tractor. How can she mechanise land preparation?",
+      "steps": [
+       "Hire tractor service.",
+       "Join cooperative.",
+       "Use power tiller if suitable."
+      ],
+      "answer": "Shared/hired machines reduce cost."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Tractors are used to pull",
+     "options": [
+      {
+       "id": "a",
+       "text": "fish nets"
+      },
+      {
+       "id": "b",
+       "text": "milk cans only"
+      },
+      {
+       "id": "c",
+       "text": "ploughs and trailers"
+      },
+      {
+       "id": "d",
+       "text": "school bags"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "They power implements."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mechanisation can cause soil compaction when soil is",
+     "options": [
+      {
+       "id": "a",
+       "text": "dry and loose"
+      },
+      {
+       "id": "b",
+       "text": "mulched"
+      },
+      {
+       "id": "c",
+       "text": "fertile"
+      },
+      {
+       "id": "d",
+       "text": "wet"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Heavy machines press wet soil."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Machine maintenance includes",
+     "options": [
+      {
+       "id": "a",
+       "text": "regular servicing"
+      },
+      {
+       "id": "b",
+       "text": "ignoring oil"
+      },
+      {
+       "id": "c",
+       "text": "unsafe operation"
+      },
+      {
+       "id": "d",
+       "text": "leaving in rain"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Servicing prolongs life."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Agricultural Extension and Rural Development",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Extension connects research to farmers and improves rural livelihoods. It uses demonstrations, visits, radio, phones and farmer groups.",
+    "learning_objectives": [
+     "Explain role of extension.",
+     "Describe extension methods.",
+     "Discuss rural development."
+    ],
+    "sections": [
+     {
+      "heading": "Role of extension",
+      "body": "Extension agents teach improved seeds, pest control, record keeping and marketing. They also learn farmers' constraints and report to researchers and government. Two-way communication is essential. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Extension methods",
+      "body": "Methods include farm/home visits, result demonstrations, field days, group meetings, radio programmes and mobile messages. Demonstrations convince farmers because they see results under local conditions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Rural development",
+      "body": "Roads, water, electricity, schools, health centres and credit support farming communities. When rural areas develop, youth migration pressure reduces and food production improves. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Extension",
+      "definition": "Education service helping farmers improve practices."
+     },
+     {
+      "term": "Demonstration",
+      "definition": "Practical showing of a method or result."
+     },
+     {
+      "term": "Rural development",
+      "definition": "Improving living conditions in rural areas."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why are result demonstrations effective for farmers?",
+      "steps": [
+       "Farmers see outcomes locally.",
+       "Comparison builds confidence."
+      ],
+      "answer": "Visible proof encourages adoption."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Extension agents link farmers with",
+     "options": [
+      {
+       "id": "a",
+       "text": "only markets"
+      },
+      {
+       "id": "b",
+       "text": "foreign armies"
+      },
+      {
+       "id": "c",
+       "text": "banks only"
+      },
+      {
+       "id": "d",
+       "text": "research"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "They transfer knowledge both ways."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Field days allow farmers to",
+     "options": [
+      {
+       "id": "a",
+       "text": "observe practices"
+      },
+      {
+       "id": "b",
+       "text": "avoid learning"
+      },
+      {
+       "id": "c",
+       "text": "sell land"
+      },
+      {
+       "id": "d",
+       "text": "hide problems"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Observation supports adoption."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rural roads help farmers",
+     "options": [
+      {
+       "id": "a",
+       "text": "increase spoilage"
+      },
+      {
+       "id": "b",
+       "text": "transport produce"
+      },
+      {
+       "id": "c",
+       "text": "reduce prices always"
+      },
+      {
+       "id": "d",
+       "text": "stop rain"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Access improves marketing."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Agricultural Credit and Co-operatives",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Farmers need credit for seeds, fertiliser, livestock and equipment. Co-operatives help members save, borrow, buy inputs and sell produce together.",
+    "learning_objectives": [
+     "Explain sources of credit.",
+     "Describe co-operative societies.",
+     "Discuss repaying loans."
+    ],
+    "sections": [
+     {
+      "heading": "Sources of credit",
+      "body": "Sources include personal savings, family, co-operatives, microfinance banks, commercial banks and government schemes. Loans should match farm cash flow; borrowing for consumption can cause debt distress. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Co-operative societies",
+      "body": "Members pool savings, elect leaders, keep records and share benefits according to rules. Cooperatives bulk-buy inputs cheaper and negotiate better produce prices. Transparency prevents mismanagement. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Repaying loans",
+      "body": "Use loans for planned productive purposes, keep records and repay promptly to build credit history. Crop insurance and diversified income reduce risk from drought or disease. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Credit",
+      "definition": "Money borrowed to be repaid later, often with interest."
+     },
+     {
+      "term": "Co-operative",
+      "definition": "Member-owned organisation for mutual benefit."
+     },
+     {
+      "term": "Interest",
+      "definition": "Extra money paid for borrowing."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why can a cooperative buy fertiliser cheaper than one farmer?",
+      "steps": [
+       "Bulk buying reduces unit cost.",
+       "Members negotiate together."
+      ],
+      "answer": "Collective bargaining lowers prices."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Farm loans should be used for",
+     "options": [
+      {
+       "id": "a",
+       "text": "planned production"
+      },
+      {
+       "id": "b",
+       "text": "parties"
+      },
+      {
+       "id": "c",
+       "text": "gambling"
+      },
+      {
+       "id": "d",
+       "text": "hiding records"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Productive use enables repayment."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Co-operatives are owned by",
+     "options": [
+      {
+       "id": "a",
+       "text": "one trader"
+      },
+      {
+       "id": "b",
+       "text": "members"
+      },
+      {
+       "id": "c",
+       "text": "foreign government"
+      },
+      {
+       "id": "d",
+       "text": "customers only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Members pool resources."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Prompt repayment builds",
+     "options": [
+      {
+       "id": "a",
+       "text": "debt"
+      },
+      {
+       "id": "b",
+       "text": "spoilage"
+      },
+      {
+       "id": "c",
+       "text": "credit history"
+      },
+      {
+       "id": "d",
+       "text": "erosion"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Lenders trust reliable borrowers."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Agro-Processing, Storage and Preservation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Processing and storage reduce post-harvest losses and add value. Drying, milling, smoking, refrigeration and packaging extend shelf life.",
+    "learning_objectives": [
+     "Explain storage methods.",
+     "Describe processing methods.",
+     "Discuss packaging and labelling."
+    ],
+    "sections": [
+     {
+      "heading": "Storage methods",
+      "body": "Grains need dry, ventilated stores, hermetic bags or silos and pest control. Roots/tubers may be stored in barns or processed. Cold rooms preserve vegetables, meat and fish but need reliable power. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Processing methods",
+      "body": "Cassava is grated, fermented, pressed and fried into garri; oil palm fruits produce palm oil; tomatoes become paste; fish is smoked or dried. Hygiene and quality control determine market acceptance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Packaging and labelling",
+      "body": "Clean packaging protects produce and attracts buyers. Labels should show product name, weight, producer, production/expiry dates where required. Standard weights build trust. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hermetic storage",
+      "definition": "Airtight storage that controls insects by limiting oxygen."
+     },
+     {
+      "term": "Shelf life",
+      "definition": "Period a product remains safe/acceptable."
+     },
+     {
+      "term": "Processing",
+      "definition": "Transforming raw produce into other products."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Maize stored damp becomes mouldy. How can loss be prevented?",
+      "steps": [
+       "Dry grain properly.",
+       "Store in hermetic/ventilated containers.",
+       "Inspect for pests."
+      ],
+      "answer": "Moisture control prevents mould."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Hermetic bags help control",
+     "options": [
+      {
+       "id": "a",
+       "text": "rainfall"
+      },
+      {
+       "id": "b",
+       "text": "storage insects"
+      },
+      {
+       "id": "c",
+       "text": "soil erosion"
+      },
+      {
+       "id": "d",
+       "text": "animal disease"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Airtight conditions limit pests."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Smoking fish mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "increases water"
+      },
+      {
+       "id": "b",
+       "text": "makes it raw"
+      },
+      {
+       "id": "c",
+       "text": "preserves it"
+      },
+      {
+       "id": "d",
+       "text": "reduces value always"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Smoke/drying extends shelf life."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Labels should show",
+     "options": [
+      {
+       "id": "a",
+       "text": "false claims"
+      },
+      {
+       "id": "b",
+       "text": "secret ingredients"
+      },
+      {
+       "id": "c",
+       "text": "no producer"
+      },
+      {
+       "id": "d",
+       "text": "weight and dates"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Information builds trust."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Forestry and Agroforestry",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Forests provide timber, fuel, medicine, wildlife habitat and climate protection. Agroforestry combines trees with crops or livestock.",
+    "learning_objectives": [
+     "Explain importance of forests.",
+     "Describe tree planting and management.",
+     "Discuss agroforestry systems."
+    ],
+    "sections": [
+     {
+      "heading": "Importance of forests",
+      "body": "Trees absorb carbon dioxide, protect watersheds, prevent erosion and support biodiversity. Forest products include timber, poles, honey, fruits and medicinal plants. Deforestation worsens climate change and flooding. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Tree planting and management",
+      "body": "Choose species suited to site and purpose, plant at rainy season, protect seedlings from fire/grazing and prune/thin as needed. Fast-growing trees for fuelwood reduce pressure on natural forests. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Agroforestry systems",
+      "body": "Farmers grow crops between trees, use alley cropping with leguminous hedges, or keep bees under trees. Trees provide shade, fodder, nitrogen and income while crops grow. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Agroforestry",
+      "definition": "Combining trees with crops or livestock on same land."
+     },
+     {
+      "term": "Biodiversity",
+      "definition": "Variety of living organisms in an area."
+     },
+     {
+      "term": "Watershed",
+      "definition": "Land area draining into a river or stream."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farmer plants leguminous hedges between maize rows. What system is this?",
+      "steps": [
+       "Trees/shrubs with crops.",
+       "Alley cropping, a form of agroforestry."
+      ],
+      "answer": "It combines woody plants and crops."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Forests help climate by absorbing",
+     "options": [
+      {
+       "id": "a",
+       "text": "oxygen"
+      },
+      {
+       "id": "b",
+       "text": "soil"
+      },
+      {
+       "id": "c",
+       "text": "carbon dioxide"
+      },
+      {
+       "id": "d",
+       "text": "plastic"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Trees store carbon."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Agroforestry combines trees with",
+     "options": [
+      {
+       "id": "a",
+       "text": "only buildings"
+      },
+      {
+       "id": "b",
+       "text": "mining"
+      },
+      {
+       "id": "c",
+       "text": "roads"
+      },
+      {
+       "id": "d",
+       "text": "crops or livestock"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Integrated land use."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Seedlings need protection from",
+     "options": [
+      {
+       "id": "a",
+       "text": "fire and grazing"
+      },
+      {
+       "id": "b",
+       "text": "rain only"
+      },
+      {
+       "id": "c",
+       "text": "shade only"
+      },
+      {
+       "id": "d",
+       "text": "mulch"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Young trees are vulnerable."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Bee Keeping, Snail and Rabbit Farming",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Small livestock enterprises can generate income with limited land. Bees, snails and rabbits need specialised housing, feeding and hygiene.",
+    "learning_objectives": [
+     "Explain bee keeping.",
+     "Describe snail farming.",
+     "Discuss rabbit farming."
+    ],
+    "sections": [
+     {
+      "heading": "Bee keeping",
+      "body": "Hives placed near flowering plants produce honey and beeswax and pollinate crops. Beekeepers wear protective clothing, use smokers and harvest carefully without destroying colonies. Avoid pesticide spraying during flowering where possible. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Snail farming",
+      "body": "Snails need moist, shaded pens with soil, leaves, calcium sources and protection from predators. They feed on vegetables and formulated feed. Hygiene and moisture control improve growth and reproduction. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Rabbit farming",
+      "body": "Rabbits in hutches need grasses, pellets, clean water and protection from heat/predators. They reproduce quickly and provide lean meat and manure. Separate breeding records prevent inbreeding. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Apiary",
+      "definition": "Place where bee hives are kept."
+     },
+     {
+      "term": "Hutch",
+      "definition": "Cage/house for rabbits."
+     },
+     {
+      "term": "Pollination",
+      "definition": "Transfer of pollen enabling plant fertilisation."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why are bees important beyond honey production?",
+      "steps": [
+       "They pollinate crops.",
+       "Pollination improves fruit/seed set."
+      ],
+      "answer": "Bees support crop yields."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "An apiary is where",
+     "options": [
+      {
+       "id": "a",
+       "text": "snails are fed"
+      },
+      {
+       "id": "b",
+       "text": "rabbits breed"
+      },
+      {
+       "id": "c",
+       "text": "fish spawn"
+      },
+      {
+       "id": "d",
+       "text": "bee hives are kept"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It houses colonies."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Snails need pens that are",
+     "options": [
+      {
+       "id": "a",
+       "text": "moist and shaded"
+      },
+      {
+       "id": "b",
+       "text": "hot and dry"
+      },
+      {
+       "id": "c",
+       "text": "flooded with salt"
+      },
+      {
+       "id": "d",
+       "text": "bare concrete only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Moisture/shade suit snails."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rabbit hutches protect from",
+     "options": [
+      {
+       "id": "a",
+       "text": "feed"
+      },
+      {
+       "id": "b",
+       "text": "predators and heat"
+      },
+      {
+       "id": "c",
+       "text": "water"
+      },
+      {
+       "id": "d",
+       "text": "breeding"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Housing ensures safety."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Climate Change and Sustainable Agriculture",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Climate change brings hotter temperatures, erratic rainfall and flooding. Sustainable agriculture adapts while protecting soil, water and biodiversity.",
+    "learning_objectives": [
+     "Explain effects on Nigerian farming.",
+     "Describe adaptation strategies.",
+     "Discuss sustainable practices."
+    ],
+    "sections": [
+     {
+      "heading": "Effects on Nigerian farming",
+      "body": "Drought in the north, flooding in riverine areas, pest outbreaks and heat stress reduce yields. Planting calendars become uncertain. Poor farmers are most vulnerable because they lack irrigation, insurance and savings. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Adaptation strategies",
+      "body": "Use drought-tolerant/early-maturing varieties, diversify crops/livestock, harvest rainwater, irrigate efficiently, plant trees and follow weather forecasts. Crop insurance and savings help recovery. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sustainable practices",
+      "body": "Rotate crops, use organic matter, minimise burning, protect waterways and apply chemicals responsibly. Sustainable farming meets present food needs without destroying future productivity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Climate change",
+      "definition": "Long-term shifts in temperature and weather patterns."
+     },
+     {
+      "term": "Adaptation",
+      "definition": "Adjusting practices to reduce climate harm."
+     },
+     {
+      "term": "Sustainability",
+      "definition": "Meeting present needs without harming future ability."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Rainfall becomes erratic in a maize area. Suggest adaptations.",
+      "steps": [
+       "Plant early-maturing/drought-tolerant maize.",
+       "Mulch and harvest rainwater.",
+       "Diversify crops and use forecasts."
+      ],
+      "answer": "Adaptation reduces climate risk."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Climate change can cause",
+     "options": [
+      {
+       "id": "a",
+       "text": "erratic rainfall and flooding"
+      },
+      {
+       "id": "b",
+       "text": "stable seasons always"
+      },
+      {
+       "id": "c",
+       "text": "more topsoil"
+      },
+      {
+       "id": "d",
+       "text": "no pests"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Weather extremes increase."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Diversifying crops reduces risk because",
+     "options": [
+      {
+       "id": "a",
+       "text": "prices always rise"
+      },
+      {
+       "id": "b",
+       "text": "not all fail together"
+      },
+      {
+       "id": "c",
+       "text": "rain stops"
+      },
+      {
+       "id": "d",
+       "text": "soil disappears"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Different crops respond differently."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sustainable agriculture protects",
+     "options": [
+      {
+       "id": "a",
+       "text": "only present profit"
+      },
+      {
+       "id": "b",
+       "text": "chemical misuse"
+      },
+      {
+       "id": "c",
+       "text": "future productivity"
+      },
+      {
+       "id": "d",
+       "text": "deforestation"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It balances present/future."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Agribusiness Planning and Careers",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Agriculture offers careers from farming and processing to research, banking and digital services. A business plan turns an idea into organised action.",
+    "learning_objectives": [
+     "Explain careers in agriculture.",
+     "Describe business plan basics.",
+     "Discuss entrepreneurship qualities."
+    ],
+    "sections": [
+     {
+      "heading": "Careers in agriculture",
+      "body": "Careers include agronomist, veterinarian, extension officer, food technologist, agricultural economist, farm manager, input dealer and agro-processor. Science, mathematics, communication and practical skills are valuable. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Business plan basics",
+      "body": "A plan states product, target customers, production method, costs, price, marketing, risks and expected profit. Market research prevents producing what nobody wants. Start small and keep records. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Entrepreneurship qualities",
+      "body": "Successful agripreneurs are observant, disciplined, honest and willing to learn. They manage risk, maintain quality and treat workers/customers fairly. Digital tools help pricing, advertising and payments. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Agribusiness",
+      "definition": "Business activities related to agriculture."
+     },
+     {
+      "term": "Market research",
+      "definition": "Gathering information about customers and demand."
+     },
+     {
+      "term": "Veterinarian",
+      "definition": "Animal health professional."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student wants to sell packaged garri. What should the plan include?",
+      "steps": [
+       "Customers and competitors.",
+       "Costs, price and packaging.",
+       "Marketing and risks."
+      ],
+      "answer": "Planning links production to market."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A veterinarian cares for",
+     "options": [
+      {
+       "id": "a",
+       "text": "soil only"
+      },
+      {
+       "id": "b",
+       "text": "animal health"
+      },
+      {
+       "id": "c",
+       "text": "machines only"
+      },
+      {
+       "id": "d",
+       "text": "markets only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Animal doctors treat livestock."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Market research helps avoid producing",
+     "options": [
+      {
+       "id": "a",
+       "text": "quality goods"
+      },
+      {
+       "id": "b",
+       "text": "profit"
+      },
+      {
+       "id": "c",
+       "text": "unwanted goods"
+      },
+      {
+       "id": "d",
+       "text": "records"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Demand guides production."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Agribusiness includes",
+     "options": [
+      {
+       "id": "a",
+       "text": "only planting"
+      },
+      {
+       "id": "b",
+       "text": "only research"
+      },
+      {
+       "id": "c",
+       "text": "only transport"
+      },
+      {
+       "id": "d",
+       "text": "processing and marketing"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Whole value chain counts."
+    }
+   ]
+  }
+ ]
+}

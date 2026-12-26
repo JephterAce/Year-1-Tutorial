@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Christian Religious Studies",
+  "subject_slug": "christian-religious-studies",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "The Bible: origin, divisions and authority",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "For Christians in Nigeria and worldwide, the Bible is the sacred book through which God speaks, guiding worship, conduct and hope.",
+        "learning_objectives": [
+          "Explain origin and inspiration.",
+          "Describe divisions of the bible.",
+          "Apply ideas from the bible: origin, divisions and authority to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Origin and inspiration",
+            "body": "Christians believe the Bible was written by human authors inspired by the Holy Spirit over many centuries, in Hebrew, Aramaic and Greek. It was copied, translated and preserved by Jewish and Christian communities. Translation into Yoruba, Igbo, Hausa and other Nigerian languages helped ordinary people read Scripture and test preaching for themselves."
+          },
+          {
+            "heading": "Divisions of the Bible",
+            "body": "The Bible contains the Old Testament, with Law, History, Poetry and Prophecy, and the New Testament, with Gospels, Acts, Letters and Revelation. The Old Testament tells of creation, Israel and promise; the New Testament centres on Jesus Christ and the early church. Knowing divisions helps students locate passages quickly in examinations."
+          },
+          {
+            "heading": "Authority and use",
+            "body": "Christians regard the Bible as authoritative for faith and conduct, read in church, family devotion and personal study. Interpretation should consider context, genre and the whole message, not isolated verses used to justify greed or hatred. In a religiously diverse Nigeria, Christians should share their faith respectfully and live its teachings."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bible",
+            "definition": "Sacred book of Christianity containing Old and New Testaments."
+          },
+          {
+            "term": "Inspiration",
+            "definition": "Belief that Scripture was guided by the Holy Spirit."
+          },
+          {
+            "term": "Gospel",
+            "definition": "Account of the life and teaching of Jesus; also good news."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student looks for a psalm and a letter of Paul. Which testaments contain them?",
+            "steps": [
+              "Psalms are Old Testament poetry",
+              "Paul's letters are New Testament",
+              "State both"
+            ],
+            "answer": "Psalms in the Old Testament; Paul's letters in the New Testament."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The first five books of the Bible are called the",
+          "options": [
+            {
+              "id": "a",
+              "text": "Letters"
+            },
+            {
+              "id": "b",
+              "text": "Gospels"
+            },
+            {
+              "id": "c",
+              "text": "Law or Pentateuch"
+            },
+            {
+              "id": "d",
+              "text": "Prophets"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "They are the Law, or Pentateuch."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The New Testament centres on Jesus Christ and the early church.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It contains Gospels, Acts and letters."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "The Old Testament has 39 books and the New Testament 27 in Protestant canon. How many books in total?",
+          "answer_key": {
+            "value": 66
+          },
+          "explanation": "39 + 27 = 66 books."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Creation and God's purpose for humanity",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The creation accounts teach that the world is God's good gift and that human beings, made in God's image, must care for it.",
+        "learning_objectives": [
+          "Explain god the creator.",
+          "Describe humanity in god's image.",
+          "Apply ideas from creation and god's purpose for humanity to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "God the Creator",
+            "body": "Genesis presents God creating heaven and earth by His word, ordering light, land, plants, animals and human beings, and declaring creation good. Christians therefore reject the idea that matter is evil or that humans are accidents without purpose. Nigerian farmers, fishers and miners should use resources gratefully and sustainably."
+          },
+          {
+            "heading": "Humanity in God's image",
+            "body": "Human beings are made in the image of God, giving every person dignity regardless of tribe, gender, wealth or disability. Dominion means stewardship: ruling creation as God's representatives, not destroying forests, polluting rivers or exploiting workers. Sabbath rest also teaches limits to work and trust in God's provision."
+          },
+          {
+            "heading": "Purpose and responsibility",
+            "body": "Human purpose includes worship, fruitful work, family life, justice and care for neighbours. Creation theology challenges deforestation, oil pollution in the Niger Delta, and wasteful consumption. Students can practise stewardship by planting trees, keeping school compounds clean, conserving water and respecting classmates as bearers of God's image."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Creation",
+            "definition": "God's making of the universe and all life."
+          },
+          {
+            "term": "Image of God",
+            "definition": "Human dignity and likeness to God."
+          },
+          {
+            "term": "Stewardship",
+            "definition": "Responsible care of what belongs to God."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A company pollutes a river and calls it dominion. How should Christians respond?",
+            "steps": [
+              "Dominion means stewardship",
+              "Pollution harms neighbours and creation",
+              "State response"
+            ],
+            "answer": "Reject the claim: dominion requires care, not destruction of God's creation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Being made in God's image gives humans",
+          "options": [
+            {
+              "id": "a",
+              "text": "freedom from work"
+            },
+            {
+              "id": "b",
+              "text": "dignity and responsibility"
+            },
+            {
+              "id": "c",
+              "text": "right to destroy nature"
+            },
+            {
+              "id": "d",
+              "text": "superiority of one tribe"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It gives dignity and stewardship."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Creation is declared good in Genesis.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "God saw that it was good."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Genesis creation is told over 6 days of work and 1 day of rest. How many days in total?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "6 + 1 = 7 days."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "The Fall, God's promise and Abraham",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The story of disobedience in Eden and God's covenant with Abraham shows both human sin and God's patient plan of salvation.",
+        "learning_objectives": [
+          "Explain the fall.",
+          "Describe god's promise.",
+          "Apply ideas from the fall, god's promise and abraham to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "The Fall",
+            "body": "Adam and Eve disobey God's command, eat the forbidden fruit and experience shame, blame, pain and exile from Eden. Christians call this the Fall: human nature and relationships are broken, and death enters human experience. The story explains why even good intentions fail and why people need forgiveness and renewal."
+          },
+          {
+            "heading": "God's promise",
+            "body": "Even in judgement, God promises that the offspring of the woman will crush the serpent, pointing Christians toward Christ's victory over evil. God clothes Adam and Eve, showing mercy. The pattern continues: God judges sin but preserves a people through Noah, Abraham and Israel, preparing salvation for all nations."
+          },
+          {
+            "heading": "Abraham and covenant",
+            "body": "God calls Abraham to leave his country, promising land, descendants and blessing to all families of the earth. Abraham believes, though he and Sarah are old, and Isaac is born. Covenant means a solemn relationship initiated by God. Abraham's faith and obedience, including willingness to offer Isaac, model trust for believers."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Fall",
+            "definition": "Human disobedience and its consequences in Eden."
+          },
+          {
+            "term": "Covenant",
+            "definition": "Solemn relationship or agreement initiated by God."
+          },
+          {
+            "term": "Faith",
+            "definition": "Trust in God and His promises."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Abraham leaves home trusting God's promise of descendants. What quality is shown?",
+            "steps": [
+              "He obeys without seeing outcome",
+              "He trusts God's word",
+              "Name quality"
+            ],
+            "answer": "Faith and obedience."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "God's covenant with Abraham promised",
+          "options": [
+            {
+              "id": "a",
+              "text": "land and descendants"
+            },
+            {
+              "id": "b",
+              "text": "a palace in Egypt"
+            },
+            {
+              "id": "c",
+              "text": "immediate kingship"
+            },
+            {
+              "id": "d",
+              "text": "freedom from trials"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Land, descendants and blessing were promised."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The Fall involved disobedience to God's command.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Adam and Eve ate the forbidden fruit."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Abraham had sons Ishmael and Isaac named in Genesis. How many sons are named here?",
+          "answer_key": {
+            "value": 2
+          },
+          "explanation": "Ishmael and Isaac make 2."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Moses, the Exodus and the Ten Commandments",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "God rescued Israel from slavery in Egypt through Moses, teaching that He hears the oppressed and gives law for a just community.",
+        "learning_objectives": [
+          "Explain call of moses.",
+          "Describe passover and exodus.",
+          "Apply ideas from moses, the exodus and the ten commandments to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Call of Moses",
+            "body": "Moses, raised in Pharaoh's house after being rescued from the Nile, flees to Midian after killing an Egyptian. At the burning bush God calls him to lead Israel out of slavery, promising His presence. Moses feels inadequate, but God provides Aaron as spokesman. Leadership in God's service depends on obedience, not self-confidence."
+          },
+          {
+            "heading": "Passover and Exodus",
+            "body": "After plagues expose Pharaoh's stubbornness, Israel celebrates Passover, marking homes with lamb's blood, and leaves Egypt. God parts the Red Sea, provides manna and water in the wilderness, and defeats Amalek. Exodus becomes Israel's founding memory of liberation, shaping laws protecting strangers, widows and the poor from oppression."
+          },
+          {
+            "heading": "Ten Commandments",
+            "body": "At Sinai God gives the Ten Commandments: worship God alone, avoid idols, honour His name and Sabbath, honour parents, and do not murder, commit adultery, steal, lie or covet. The law guides worship and neighbourly justice. Christians see Jesus summarising the law as love of God and neighbour."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Exodus",
+            "definition": "Israel's departure from slavery in Egypt."
+          },
+          {
+            "term": "Passover",
+            "definition": "Festival remembering God's deliverance from Egypt."
+          },
+          {
+            "term": "Commandments",
+            "definition": "God's laws given through Moses at Sinai."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student refuses to join examination cheating because of the commandments. Which commands apply?",
+            "steps": [
+              "Cheating is dishonest and stealing advantage",
+              "False witness and stealing are forbidden",
+              "Name them"
+            ],
+            "answer": "Do not steal and do not bear false witness."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Moses received the Ten Commandments at",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bethlehem"
+            },
+            {
+              "id": "b",
+              "text": "Jericho"
+            },
+            {
+              "id": "c",
+              "text": "Nineveh"
+            },
+            {
+              "id": "d",
+              "text": "Mount Sinai"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "They were given at Sinai."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Passover remembers deliverance from Egypt.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It commemorates the Exodus."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "There are 10 commandments. A class memorises 2 each day. How many days are needed?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "10 divided by 2 = 5 days."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Kings of Israel: Samuel, Saul, David and Solomon",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Israel's move from judges to kings shows that leadership brings blessing when obedient and disaster when power becomes proud or corrupt.",
+        "learning_objectives": [
+          "Explain samuel and saul.",
+          "Describe david the king.",
+          "Apply ideas from kings of israel: samuel, saul, david and solomon to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Samuel and Saul",
+            "body": "Samuel, prophet and judge, anoints Saul as first king after Israel demands a king like other nations. Saul begins humbly but disobeys God by offering sacrifice unlawfully and sparing Amalek's king and livestock. Rejected by God, he becomes jealous of David. Partial obedience, Samuel teaches, is still disobedience."
+          },
+          {
+            "heading": "David the king",
+            "body": "David, shepherd and musician, defeats Goliath, becomes king, unites Israel and makes Jerusalem capital. He receives God's promise of an enduring house, pointing Christians to Jesus as Son of David. Yet David sins with Bathsheba and arranges Uriah's death; Nathan confronts him and David repents, showing accountability even for kings."
+          },
+          {
+            "heading": "Solomon and division",
+            "body": "Solomon asks for wisdom, builds the Temple and becomes famed for wealth and judgement. But heavy taxation, forced labour and many foreign wives turn his heart to idols. After his death, the kingdom divides into Israel in the north and Judah in the south. Wisdom without obedience cannot sustain a nation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Anoint",
+            "definition": "To set apart with oil for God's service."
+          },
+          {
+            "term": "Prophet",
+            "definition": "Person who speaks God's message to people."
+          },
+          {
+            "term": "Repentance",
+            "definition": "Turning from sin to God with sorrow and change."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Nathan confronts David over Bathsheba and David repents. What lesson follows?",
+            "steps": [
+              "Even kings are accountable",
+              "Repentance follows confrontation",
+              "State lesson"
+            ],
+            "answer": "Leaders must accept correction and repent of sin."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Israel's first king was",
+          "options": [
+            {
+              "id": "a",
+              "text": "Solomon"
+            },
+            {
+              "id": "b",
+              "text": "Samuel"
+            },
+            {
+              "id": "c",
+              "text": "David"
+            },
+            {
+              "id": "d",
+              "text": "Saul"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Saul was first king."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Solomon built the Temple in Jerusalem.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "He built the first Temple."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "David, Saul and Solomon are 3 kings. If each is studied for 2 lessons, how many lessons are used?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "3 x 2 = 6 lessons."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Prophets Elijah and Elisha",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Elijah and Elisha confronted idolatry and royal injustice, proving that God's word cannot be silenced by palace power.",
+        "learning_objectives": [
+          "Explain elijah and baal worship.",
+          "Describe naboth's vineyard.",
+          "Apply ideas from prophets elijah and elisha to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Elijah and Baal worship",
+            "body": "During Ahab's reign, Queen Jezebel promotes Baal worship. Elijah announces drought, is fed by ravens and a widow at Zarephath, then challenges Baal's prophets on Mount Carmel. God answers by fire, rain returns, and Israel confesses the Lord is God. Courageous witness may require standing alone against popular error."
+          },
+          {
+            "heading": "Naboth's vineyard",
+            "body": "Ahab covets Naboth's vineyard; Jezebel arranges false witnesses and Naboth is stoned. Elijah condemns the king for murder and theft, announcing judgement. The story defends property rights of the poor against state power, a message relevant where land is seized unjustly in Nigeria. God sees hidden crimes arranged by elites."
+          },
+          {
+            "heading": "Elisha's ministry",
+            "body": "Elisha succeeds Elijah, receiving a double portion of his spirit. He purifies water, multiplies a widow's oil, raises the Shunammite's son and heals Naaman the Syrian leper, who must wash in the Jordan. Miracles show God's compassion beyond Israel and teach humility: Naaman is healed through simple obedience, not payment."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Baal",
+            "definition": "Canaanite fertility god worshipped in Israel's apostasy."
+          },
+          {
+            "term": "Miracle",
+            "definition": "Extraordinary act showing God's power."
+          },
+          {
+            "term": "Idolatry",
+            "definition": "Worship of false gods or created things."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A governor seizes a farmer's land through false charges. Which story speaks to this?",
+            "steps": [
+              "Land seized by royal power",
+              "False witnesses used",
+              "Name story"
+            ],
+            "answer": "Naboth's vineyard, condemned by Elijah."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Elijah challenged Baal's prophets on",
+          "options": [
+            {
+              "id": "a",
+              "text": "Mount Nebo"
+            },
+            {
+              "id": "b",
+              "text": "Mount Zion"
+            },
+            {
+              "id": "c",
+              "text": "Mount Carmel"
+            },
+            {
+              "id": "d",
+              "text": "Mount Sinai"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "The contest was on Carmel."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Naaman was healed after washing in the Jordan.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "He obeyed Elisha's instruction."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Elijah and Elisha are 2 prophets. A class reads 4 stories about each. How many stories are read?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "2 x 4 = 8 stories."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Birth and early life of Jesus",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christians celebrate Jesus' birth as God entering human history in humility, born to Mary in Bethlehem and raised in Nazareth.",
+        "learning_objectives": [
+          "Explain annunciation and birth.",
+          "Describe flight, childhood and baptism.",
+          "Apply ideas from birth and early life of jesus to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Annunciation and birth",
+            "body": "The angel Gabriel announces to Mary that she will conceive by the Holy Spirit and bear Jesus, Son of God. Joseph accepts God's message in a dream. Jesus is born in Bethlehem during a census, laid in a manger, and announced to shepherds. Wise men from the east worship Him, while Herod seeks to kill Him."
+          },
+          {
+            "heading": "Flight, childhood and baptism",
+            "body": "Joseph flees with Mary and Jesus to Egypt until Herod dies, then settles in Nazareth. At twelve, Jesus is found in the Temple listening and asking questions, aware of His Father's house. As an adult He is baptised by John in the Jordan, the Spirit descends, and the Father declares Him beloved Son."
+          },
+          {
+            "heading": "Temptation",
+            "body": "In the wilderness Satan tempts Jesus to turn stones to bread, throw Himself from the Temple and worship for worldly kingdoms. Jesus resists with Scripture, choosing obedience over appetite, spectacle and power. Students facing pressure for money, popularity or examination fraud learn that identity in God strengthens resistance to temptation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Incarnation",
+            "definition": "God becoming human in Jesus Christ."
+          },
+          {
+            "term": "Annunciation",
+            "definition": "Angel Gabriel's announcement to Mary."
+          },
+          {
+            "term": "Temptation",
+            "definition": "Enticement to disobey God."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Jesus refuses to worship Satan for kingdoms. What does He choose instead?",
+            "steps": [
+              "He quotes Scripture",
+              "He chooses obedience over power",
+              "State choice"
+            ],
+            "answer": "Obedience to God rather than worldly power."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jesus was born in",
+          "options": [
+            {
+              "id": "a",
+              "text": "Nazareth"
+            },
+            {
+              "id": "b",
+              "text": "Bethlehem"
+            },
+            {
+              "id": "c",
+              "text": "Jerusalem"
+            },
+            {
+              "id": "d",
+              "text": "Egypt"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "He was born in Bethlehem."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: John baptised Jesus in the Jordan.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Jesus was baptised by John."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Jesus faced 3 temptations in the wilderness account. If a class discusses each for 10 minutes, how many minutes are used?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "3 x 10 = 30 minutes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Parables of Jesus",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Jesus taught in parables, earthly stories with heavenly meaning, using farming, family and money images familiar to His hearers.",
+        "learning_objectives": [
+          "Explain what parables are.",
+          "Describe parables of mercy and growth.",
+          "Apply ideas from parables of jesus to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "What parables are",
+            "body": "A parable is a short story illustrating a spiritual truth, often beginning with comparison to the kingdom of God. Hearers must think and respond; parables reveal truth to seekers and expose hardness in those who refuse. Nigerian proverbs work similarly, teaching through images of tortoise, farm, market or river."
+          },
+          {
+            "heading": "Parables of mercy and growth",
+            "body": "The Good Samaritan teaches love of neighbour across ethnic and religious boundaries, as a despised Samaritan helps a wounded Jew. The Prodigal Son shows a father welcoming a repentant child and challenging an elder brother's resentment. The Sower shows different responses to God's word: hardened, shallow, choked or fruitful hearts."
+          },
+          {
+            "heading": "Parables of judgement and readiness",
+            "body": "The Rich Fool builds bigger barns but dies that night, warning against greed and false security. The Ten Virgins teach readiness for Christ's return. Talents parable urges faithful use of gifts and resources. Students should identify main point, characters' choices and personal application rather than forcing meaning into every detail."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Parable",
+            "definition": "Story illustrating a spiritual truth."
+          },
+          {
+            "term": "Kingdom of God",
+            "definition": "God's reign in hearts and ultimately over all creation."
+          },
+          {
+            "term": "Mercy",
+            "definition": "Compassion shown to those in need or guilt."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student helps an injured classmate from another ethnic group. Which parable applies?",
+            "steps": [
+              "Help crosses group boundaries",
+              "Neighbour love is shown",
+              "Name parable"
+            ],
+            "answer": "The Good Samaritan."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The Prodigal Son mainly teaches",
+          "options": [
+            {
+              "id": "a",
+              "text": "God's welcome for the repentant"
+            },
+            {
+              "id": "b",
+              "text": "farming methods"
+            },
+            {
+              "id": "c",
+              "text": "how to build barns"
+            },
+            {
+              "id": "d",
+              "text": "royal succession"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "The father welcomes the returning son."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Parables use familiar images to teach spiritual truth.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They are earthly stories with heavenly meaning."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A class studies 3 parables each week for 4 weeks. How many parables are studied?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "3 x 4 = 12 parables."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Miracles of Jesus",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Jesus' miracles healed the sick, fed crowds and calmed storms, revealing God's kingdom and compassion for suffering people.",
+        "learning_objectives": [
+          "Explain healing miracles.",
+          "Describe nature miracles.",
+          "Apply ideas from miracles of jesus to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Healing miracles",
+            "body": "Jesus heals lepers, blind men, paralytics and a woman with bleeding, often responding to faith and restoring people to community. Healing the paralytic also declares forgiveness of sins, showing authority beyond physical cure. Christians should combine prayer with responsible medical care, rejecting stigma against people with illness or disability."
+          },
+          {
+            "heading": "Nature miracles",
+            "body": "Jesus calms a storm, walks on water, feeds five thousand with five loaves and two fish, and turns water into wine at Cana. These signs show authority over nature and God's abundant provision. Feeding the crowd also teaches sharing: small resources placed in Jesus' hands, organised well, can meet great need."
+          },
+          {
+            "heading": "Raising the dead and meaning",
+            "body": "Jesus raises Jairus's daughter, a widow's son at Nain and Lazarus after four days, declaring Himself resurrection and life. Miracles are signs pointing to His identity, not entertainment or proof for manipulation. Faith trusts Jesus' character even when healing is delayed, while the church supports grieving families practically."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Miracle",
+            "definition": "Extraordinary act revealing God's power."
+          },
+          {
+            "term": "Faith",
+            "definition": "Trust in Jesus and God's promises."
+          },
+          {
+            "term": "Resurrection",
+            "definition": "Rising from death to life."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A small school lunch programme feeds many through sharing. Which miracle does it echo?",
+            "steps": [
+              "Small food shared widely",
+              "Crowd fed by Jesus",
+              "Name miracle"
+            ],
+            "answer": "Feeding of the five thousand."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jesus turned water into wine at",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cana"
+            },
+            {
+              "id": "b",
+              "text": "Bethany"
+            },
+            {
+              "id": "c",
+              "text": "Nazareth"
+            },
+            {
+              "id": "d",
+              "text": "Jericho"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "The wedding at Cana."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Miracles are signs pointing to Jesus' identity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They reveal who He is."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Five loaves and 2 fish make how many items of food?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "5 + 2 = 7 items."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Sermon on the Mount",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "In the Sermon on the Mount, Jesus describes kingdom character: humility, mercy, purity, peacemaking and trust in the Father.",
+        "learning_objectives": [
+          "Explain beatitudes.",
+          "Describe law fulfilled and inner righteousness.",
+          "Apply ideas from sermon on the mount to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Beatitudes",
+            "body": "Jesus blesses the poor in spirit, mourners, meek, hungry for righteousness, merciful, pure in heart, peacemakers and persecuted. These blessings reverse worldly values that honour wealth, pride and revenge. Nigerian Christians in conflict zones are called to peacemaking, while students learn that gentleness is strength under God's control, not weakness."
+          },
+          {
+            "heading": "Law fulfilled and inner righteousness",
+            "body": "Jesus deepens commands: anger is judged like murder, lust like adultery, and enemies must be loved. He teaches secret giving, prayer and fasting without show, and the Lord's Prayer. Righteousness must exceed outward religion; God sees motives. Examination honesty, sexual purity and forgiveness flow from a transformed heart."
+          },
+          {
+            "heading": "Trust, judgement and foundations",
+            "body": "Jesus warns against storing treasures on earth, anxious worry, judging others hypocritically and false prophets known by fruit. The wise builder hears and obeys, founding life on rock; the foolish builder collapses in storms. Students facing economic pressure learn contentment, generosity and obedience as security deeper than possessions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Beatitudes",
+            "definition": "Blessings pronounced by Jesus in Matthew 5."
+          },
+          {
+            "term": "Meekness",
+            "definition": "Gentle strength under God's control."
+          },
+          {
+            "term": "Hypocrisy",
+            "definition": "Pretending righteousness while acting otherwise."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student forgives a rival and seeks peace after a quarrel. Which beatitude applies?",
+            "steps": [
+              "Peace is actively made",
+              "Blessing on peacemakers",
+              "Name it"
+            ],
+            "answer": "Blessed are the peacemakers."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jesus teaches love for",
+          "options": [
+            {
+              "id": "a",
+              "text": "only family"
+            },
+            {
+              "id": "b",
+              "text": "only church members"
+            },
+            {
+              "id": "c",
+              "text": "only friends"
+            },
+            {
+              "id": "d",
+              "text": "enemies also"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "He commands love of enemies."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The wise builder hears Jesus' words and obeys them.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Obedience is building on rock."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "The Sermon is in Matthew chapters 5, 6 and 7. How many chapters is that?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Chapters 5, 6 and 7 make 3."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Discipleship and the call of the apostles",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Jesus called ordinary fishermen, a tax collector and others to follow Him, learn His way and carry the gospel to nations.",
+        "learning_objectives": [
+          "Explain call of the disciples.",
+          "Describe training and mission.",
+          "Apply ideas from discipleship and the call of the apostles to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Call of the disciples",
+            "body": "Jesus calls Simon Peter, Andrew, James and John from fishing nets, Matthew from tax booth, and others, saying follow me. They leave livelihoods and family expectations to learn from Him. Discipleship begins with response to Jesus, not perfection. Nigerian students are called to follow Christ amid school, family and career ambitions."
+          },
+          {
+            "heading": "Training and mission",
+            "body": "Jesus teaches disciples through parables, prayer, example and correction, then sends them to preach, heal and cast out demons. They fail, argue about greatness and flee at the cross, yet Jesus restores Peter and commissions them after resurrection. Growth takes time, accountability and dependence on the Holy Spirit."
+          },
+          {
+            "heading": "Cost of discipleship",
+            "body": "Following Jesus may cost popularity, wealth or safety. He warns against putting hand to plough and looking back, and calls disciples to deny self and take up cross daily. Cost does not mean seeking suffering, but refusing sinful gain. Christian students may lose friends by rejecting cultism, cheating or sexual immorality."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Disciple",
+            "definition": "Follower and learner of Jesus."
+          },
+          {
+            "term": "Apostle",
+            "definition": "One sent out, especially the Twelve and Paul."
+          },
+          {
+            "term": "Commission",
+            "definition": "Charge given by Jesus to make disciples."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student refuses cult membership despite losing friends. What discipleship cost is shown?",
+            "steps": [
+              "Following Jesus costs popularity",
+              "Sinful gain refused",
+              "Name cost"
+            ],
+            "answer": "Loss of friends for obedience to Christ."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Matthew was called from work as a",
+          "options": [
+            {
+              "id": "a",
+              "text": "priest"
+            },
+            {
+              "id": "b",
+              "text": "fisherman"
+            },
+            {
+              "id": "c",
+              "text": "tax collector"
+            },
+            {
+              "id": "d",
+              "text": "soldier"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Matthew was a tax collector."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Discipleship involves learning from Jesus over time.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Disciples are trained and corrected."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Jesus chose 12 apostles. If they go out in pairs, how many pairs are there?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "12 divided by 2 = 6 pairs."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Passion, death and resurrection of Jesus",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christians believe Jesus' suffering, crucifixion and resurrection achieve forgiveness, defeat death and open new life for believers.",
+        "learning_objectives": [
+          "Explain last supper and gethsemane.",
+          "Describe crucifixion.",
+          "Apply ideas from passion, death and resurrection of jesus to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Last Supper and Gethsemane",
+            "body": "At the Last Supper Jesus shares bread and cup as His body and blood, washes disciples' feet and commands love. In Gethsemane He prays in anguish yet submits to the Father's will. Judas betrays Him, Peter denies Him, and religious leaders seek false testimony. Human failure surrounds divine purpose."
+          },
+          {
+            "heading": "Crucifixion",
+            "body": "Jesus is tried before Pilate, mocked, beaten and crucified between criminals. He forgives His executioners, cares for His mother, cries out in abandonment and declares it is finished. Christians believe His death atones for sin, reconciling humanity to God. The cross also exposes violence and injustice used by powerful systems."
+          },
+          {
+            "heading": "Resurrection and appearances",
+            "body": "On the third day women find the tomb empty; angels announce Jesus risen. He appears to Mary Magdalene, disciples on Emmaus road, Thomas and many others, eats with them and commissions witness. Resurrection validates Jesus' claims, guarantees believers' future resurrection and transforms frightened disciples into bold witnesses despite persecution."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Passion",
+            "definition": "Suffering of Jesus leading to crucifixion."
+          },
+          {
+            "term": "Atonement",
+            "definition": "Reconciliation of humanity to God through Christ's death."
+          },
+          {
+            "term": "Resurrection",
+            "definition": "Jesus rising from death on third day."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Peter denies Jesus but is later restored. What does this teach about failure?",
+            "steps": [
+              "Failure is real",
+              "Jesus restores repentant disciples",
+              "State lesson"
+            ],
+            "answer": "Repentant failure can be forgiven and restored to service."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jesus was crucified under the Roman governor",
+          "options": [
+            {
+              "id": "a",
+              "text": "Herod"
+            },
+            {
+              "id": "b",
+              "text": "Pilate"
+            },
+            {
+              "id": "c",
+              "text": "Caesar Augustus"
+            },
+            {
+              "id": "d",
+              "text": "Felix"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Pontius Pilate governed Judea."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Women were first witnesses of the empty tomb in Gospel accounts.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Women discovered the empty tomb."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Jesus rose on the third day. If Friday is day 1, Sunday is which day number?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Friday 1, Saturday 2, Sunday 3."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Holy Spirit, Pentecost and the early church",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "At Pentecost the Holy Spirit empowered a frightened group to witness boldly, share resources and cross ethnic boundaries.",
+        "learning_objectives": [
+          "Explain promise and pentecost.",
+          "Describe life of the early church.",
+          "Apply ideas from holy spirit, pentecost and the early church to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Promise and Pentecost",
+            "body": "Jesus promises the Holy Spirit as Helper. At Pentecost, wind, fire and speaking in other languages mark the Spirit's coming; Peter preaches and about three thousand believe. Nigerian Pentecostal and mainline churches alike confess the Spirit's work in conversion, holiness, gifts and mission, though practices and emphases differ."
+          },
+          {
+            "heading": "Life of the early church",
+            "body": "Believers devote themselves to apostles' teaching, fellowship, breaking bread and prayer. They share possessions so none lacks, meet in temple and homes, and gain favour. Ananias and Sapphira's deceit warns against hypocrisy. Church growth requires truth, generosity and care for widows, orphans and strangers, not only large crowds."
+          },
+          {
+            "heading": "Persecution and spread",
+            "body": "Stephen is stoned after bold witness, Saul persecutes the church, and believers scatter, spreading the gospel to Samaria and beyond. Philip explains Scripture to an Ethiopian official. Persecution cannot stop God's mission, but Christians should also seek justice and protection under Nigerian law while refusing revenge against attackers."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Holy Spirit",
+            "definition": "Third person of the Trinity, God's presence and power."
+          },
+          {
+            "term": "Pentecost",
+            "definition": "Festival when Holy Spirit came on disciples."
+          },
+          {
+            "term": "Fellowship",
+            "definition": "Shared life and partnership among believers."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A church shares food so no member lacks. Which early church practice is followed?",
+            "steps": [
+              "Believers shared possessions",
+              "Needs were met",
+              "Name practice"
+            ],
+            "answer": "Communal sharing and care in Acts."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The Holy Spirit came on disciples at",
+          "options": [
+            {
+              "id": "a",
+              "text": "Passover"
+            },
+            {
+              "id": "b",
+              "text": "Pentecost"
+            },
+            {
+              "id": "c",
+              "text": "Christmas"
+            },
+            {
+              "id": "d",
+              "text": "Tabernacles"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Pentecost in Acts 2."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Stephen was the first Christian martyr in Acts.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "He was stoned for his witness."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "About 3000 believed at Pentecost. If they met in groups of 100, how many groups would there be?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "3000 divided by 100 = 30 groups."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Paul's conversion and missionary journeys",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Saul the persecutor became Paul the apostle, carrying the gospel across cities of the Roman world through preaching, letters and suffering.",
+        "learning_objectives": [
+          "Explain conversion of saul.",
+          "Describe missionary journeys.",
+          "Apply ideas from paul's conversion and missionary journeys to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Conversion of Saul",
+            "body": "On the Damascus road, the risen Jesus confronts Saul, who is blinded and led into the city. Ananias prays for him, he is baptised and begins preaching Christ. Conversion shows God's grace can transform enemies. Nigerian testimonies of changed lives should be tested by fruit: humility, restitution and obedience over time."
+          },
+          {
+            "heading": "Missionary journeys",
+            "body": "Paul travels with Barnabas, Silas, Timothy and Luke through Cyprus, Asia Minor, Greece and toward Rome, planting churches in synagogues, marketplaces and homes. He adapts presentation to audiences, works as tentmaker, endures beatings, shipwreck and imprisonment. Mission requires courage, cultural sensitivity and partnership, not lone heroism."
+          },
+          {
+            "heading": "Letters and teaching",
+            "body": "Paul's letters address faith and works, grace, church unity, spiritual gifts, marriage, resurrection and conduct. He teaches justification by faith, life in the Spirit and love as fulfilment of law. Students should read letters in context of each church's problems rather than using single verses to support prejudice or prosperity claims."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Conversion",
+            "definition": "Turning from sin and unbelief to faith in Christ."
+          },
+          {
+            "term": "Missionary",
+            "definition": "Person sent to spread the gospel."
+          },
+          {
+            "term": "Justification",
+            "definition": "Being declared righteous by God through faith."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A former gang member now mentors youths and makes restitution. Which pattern does this echo?",
+            "steps": [
+              "Persecutor transformed",
+              "New life bears fruit",
+              "Name pattern"
+            ],
+            "answer": "Paul's conversion and changed life."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Paul was converted on the road to",
+          "options": [
+            {
+              "id": "a",
+              "text": "Damascus"
+            },
+            {
+              "id": "b",
+              "text": "Athens"
+            },
+            {
+              "id": "c",
+              "text": "Corinth"
+            },
+            {
+              "id": "d",
+              "text": "Rome"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "The Damascus road."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Paul worked as a tentmaker during missions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "He supported himself by tentmaking."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Paul made 3 major missionary journeys in Acts. If each lasted 2 years in a study plan, how many years total?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "3 x 2 = 6 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Christian living: love, forgiveness and honesty",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christian faith must show in daily conduct at home, school, market and office, especially love, forgiveness and truthfulness.",
+        "learning_objectives": [
+          "Explain love of god and neighbour.",
+          "Describe forgiveness and reconciliation.",
+          "Apply ideas from christian living: love, forgiveness and honesty to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Love of God and neighbour",
+            "body": "Jesus sums up the law as loving God wholly and neighbour as self. Love is practical: feeding hungry people, visiting prisoners, defending widows and refusing ethnic hatred. In Nigeria, Christian love crosses tribe and religion in acts of mercy, while still holding convictions respectfully. Sentiment without action is incomplete."
+          },
+          {
+            "heading": "Forgiveness and reconciliation",
+            "body": "Christians forgive because God forgives them in Christ. Forgiveness releases revenge but does not deny wrong, remove consequences or force unsafe reunion. Reconciliation requires truth, repentance and restitution where possible. Families and churches should mediate conflicts early, protect victims and avoid using forgiveness language to silence abuse survivors."
+          },
+          {
+            "heading": "Honesty and integrity",
+            "body": "Scripture condemns lying, false weights, bribery and stealing. Christian traders should give correct measure, students refuse examination malpractice, and officials reject kickbacks. Integrity may cost contracts or grades in corrupt systems, but builds trust and witness. Churches should honour honest members publicly, not only wealthy donors with doubtful income."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Integrity",
+            "definition": "Consistent honesty and moral uprightness."
+          },
+          {
+            "term": "Reconciliation",
+            "definition": "Restoration of broken relationship through truth and forgiveness."
+          },
+          {
+            "term": "Restitution",
+            "definition": "Making amends or repaying what was taken."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A trader returns excess change to a customer. Which virtue is shown?",
+            "steps": [
+              "Money returned honestly",
+              "No exploitation",
+              "Name virtue"
+            ],
+            "answer": "Honesty and integrity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jesus summed up the law as love of God and",
+          "options": [
+            {
+              "id": "a",
+              "text": "power"
+            },
+            {
+              "id": "b",
+              "text": "fame"
+            },
+            {
+              "id": "c",
+              "text": "wealth"
+            },
+            {
+              "id": "d",
+              "text": "neighbour"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Love God and neighbour."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Forgiveness means pretending wrong never happened.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It releases revenge while facing truth."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student forgives 2 offences a week for 6 weeks in a journal exercise. How many offences are recorded?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "2 x 6 = 12 offences."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Christian view of family, marriage and citizenship",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christian teaching honours marriage and family as gifts from God and calls believers to be responsible citizens who seek the common good.",
+        "learning_objectives": [
+          "Explain marriage and family.",
+          "Describe singleness, youth and purity.",
+          "Apply ideas from christian view of family, marriage and citizenship to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Marriage and family",
+            "body": "Christians view marriage as covenant union of man and woman, marked by fidelity, mutual submission, love and openness to children where God gives them. Parents nurture children in faith and discipline without provoking them; children honour parents. Domestic violence, neglect and polygamy raise pastoral challenges churches must address with Scripture, protection and counsel."
+          },
+          {
+            "heading": "Singleness, youth and purity",
+            "body": "Singleness is honourable, as Jesus and Paul show, and youth should pursue education, vocation and sexual purity. Courtship should be transparent and respectful, avoiding exploitation. Churches should teach consent, safety from abuse and responsible use of phones and social media, rather than shame alone, so young people make wise choices."
+          },
+          {
+            "heading": "Citizenship and authority",
+            "body": "Christians obey lawful authority, pay taxes, vote responsibly and pray for leaders, while obeying God above human commands that require sin. Citizenship includes community service, environmental care and peaceful advocacy for justice. In Nigeria, believers should reject vote buying, political thuggery and hate speech, modelling public integrity."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Covenant",
+            "definition": "Solemn binding relationship, as in marriage."
+          },
+          {
+            "term": "Fidelity",
+            "definition": "Faithfulness in marriage and commitments."
+          },
+          {
+            "term": "Citizenship",
+            "definition": "Rights and duties of belonging to a country."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A Christian refuses to sell her vote despite poverty. Which duty is shown?",
+            "steps": [
+              "Vote is public trust",
+              "Bribe refused",
+              "Name duty"
+            ],
+            "answer": "Responsible citizenship and integrity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Christian marriage is viewed as a",
+          "options": [
+            {
+              "id": "a",
+              "text": "tribal rite only"
+            },
+            {
+              "id": "b",
+              "text": "temporary contract only"
+            },
+            {
+              "id": "c",
+              "text": "covenant"
+            },
+            {
+              "id": "d",
+              "text": "business merger"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "It is a covenant union."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Christians should obey human commands that require sin.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "God's authority is higher."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A family prays together 5 evenings a week for 4 weeks. How many evenings is that?",
+          "answer_key": {
+            "value": 20
+          },
+          "explanation": "5 x 4 = 20 evenings."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Christianity in Nigeria: missions and indigenous churches",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christianity spread in Nigeria through missionaries, freed slaves, traders and Nigerian evangelists, producing diverse churches that shape national life.",
+        "learning_objectives": [
+          "Explain early missions.",
+          "Describe indigenous and pentecostal churches.",
+          "Apply ideas from christianity in nigeria: missions and indigenous churches to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Early missions",
+            "body": "Portuguese contacts reached Benin in the fifteenth century, but sustained missions grew in the nineteenth century through Anglican, Methodist, Baptist, Presbyterian and Catholic workers, often with Sierra Leonean and Nigerian agents. Samuel Ajayi Crowther, freed slave and first African Anglican bishop, translated Scripture and led Niger missions. Education and health accompanied evangelism."
+          },
+          {
+            "heading": "Indigenous and Pentecostal churches",
+            "body": "African Initiated Churches such as Aladura movements arose seeking prayer, healing and cultural expression independent of mission control. Later Pentecostal and charismatic churches emphasised Holy Spirit gifts, prosperity or holiness and media outreach. Diversity brings vitality but also risks of false prophecy, exploitation and disunity requiring biblical discernment."
+          },
+          {
+            "heading": "Church and society",
+            "body": "Nigerian churches run schools, hospitals, universities and relief programmes, mediate conflicts and speak on corruption and elections. The Christian Association of Nigeria coordinates many bodies. Churches must avoid partisan capture, ethnic favouritism and silence before injustice, while serving neighbours of all faiths as witness to Christ's love."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Missionary",
+            "definition": "Person sent to spread faith and serve communities."
+          },
+          {
+            "term": "Indigenous church",
+            "definition": "Church founded and led by local people."
+          },
+          {
+            "term": "Discernment",
+            "definition": "Judging truth and spirits by Scripture and fruit."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A Nigerian-led church emphasises prayer and healing in local language. Which movement does it resemble?",
+            "steps": [
+              "Local leadership",
+              "Prayer and healing emphasis",
+              "Classify"
+            ],
+            "answer": "African Initiated or Aladura-type church."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Samuel Ajayi Crowther was known as",
+          "options": [
+            {
+              "id": "a",
+              "text": "a Muslim scholar"
+            },
+            {
+              "id": "b",
+              "text": "a colonial governor"
+            },
+            {
+              "id": "c",
+              "text": "first African Anglican bishop"
+            },
+            {
+              "id": "d",
+              "text": "first president"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "He was first African Anglican bishop."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nigerian agents played major roles in spreading Christianity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Local evangelists were central."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1842 to 2022 is how many years?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "2022 - 1842 = 80 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Church denominations, worship and ecumenism",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christians differ on baptism, church government and worship style, yet share core faith in Christ and are called to unity.",
+        "learning_objectives": [
+          "Explain major traditions.",
+          "Describe worship and sacraments.",
+          "Apply ideas from church denominations, worship and ecumenism to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Major traditions",
+            "body": "Catholic, Orthodox, Anglican, Methodist, Baptist, Presbyterian, Pentecostal and independent churches differ in authority, sacraments and worship. Catholics recognise the Pope and seven sacraments; many Protestants emphasise Scripture alone and two ordinances, baptism and Lord's Supper. Students should describe differences accurately without caricature or claiming only their church is Christian."
+          },
+          {
+            "heading": "Worship and sacraments",
+            "body": "Worship includes Scripture reading, preaching, prayer, singing, giving and fellowship. Baptism signifies union with Christ and new life; Holy Communion remembers Christ's death and nourishes faith. Nigerian worship often features vibrant music, dance and testimony. Order and reverence should serve edification, not performance for offerings or social status."
+          },
+          {
+            "heading": "Ecumenism",
+            "body": "Ecumenism seeks unity and cooperation among Christians through dialogue, joint prayer, Bible translation and social action. The World Council of Churches and national bodies promote it. Unity does not require pretending differences vanish; it requires charity, truth and common witness against poverty, violence and corruption in Nigerian society."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Denomination",
+            "definition": "Organised branch of the Christian church."
+          },
+          {
+            "term": "Sacrament",
+            "definition": "Sacred rite instituted by Christ, such as baptism."
+          },
+          {
+            "term": "Ecumenism",
+            "definition": "Movement toward Christian unity and cooperation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Churches jointly run a relief programme despite different baptism views. What is shown?",
+            "steps": [
+              "Cooperation across traditions",
+              "Common witness in service",
+              "Name it"
+            ],
+            "answer": "Ecumenism in social action."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Baptism and Holy Communion are central",
+          "options": [
+            {
+              "id": "a",
+              "text": "sacraments of Islam"
+            },
+            {
+              "id": "b",
+              "text": "sacraments or ordinances"
+            },
+            {
+              "id": "c",
+              "text": "political parties"
+            },
+            {
+              "id": "d",
+              "text": "festivals only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "They are Christian rites."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Ecumenism requires pretending all differences vanish.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It pursues unity with charity and truth."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Four churches each send 15 volunteers to a relief project. How many volunteers are sent?",
+          "answer_key": {
+            "value": 60
+          },
+          "explanation": "4 x 15 = 60 volunteers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Christian response to corruption, poverty and injustice",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Prophets and Jesus condemn exploitation of the poor, so Christian faith must confront corruption and build just, generous communities.",
+        "learning_objectives": [
+          "Explain biblical basis for justice.",
+          "Describe corruption in nigeria.",
+          "Apply ideas from christian response to corruption, poverty and injustice to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Biblical basis for justice",
+            "body": "Exodus law protects strangers and widows, prophets denounce bribery and land grabbing, and Jesus announces good news to the poor. Zacchaeus responds to salvation with restitution. Christianity is not only private spirituality; it demands honest scales, fair wages, protection of vulnerable people and truth in courts and public office."
+          },
+          {
+            "heading": "Corruption in Nigeria",
+            "body": "Corruption diverts school, hospital and road funds, deepening poverty and insecurity. Christians in civil service, business and politics face pressure for kickbacks and inflated contracts. Churches should teach contentment, discipline members who steal publicly, support whistleblowers lawfully and refuse donations known to be proceeds of crime without repentance."
+          },
+          {
+            "heading": "Poverty alleviation",
+            "body": "Churches and believers can provide education, skills, microfinance with accountability, health care and advocacy for fair policy. Charity should preserve dignity and address causes, not create dependence or photo opportunities. Students can volunteer tutoring, donate books, support widows and learn trades, seeing service as worship and neighbour love."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Justice",
+            "definition": "Fair treatment and protection of rights, especially for vulnerable people."
+          },
+          {
+            "term": "Corruption",
+            "definition": "Abuse of entrusted power for private gain."
+          },
+          {
+            "term": "Whistleblower",
+            "definition": "Person who exposes wrongdoing."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An official refuses a kickback and reports inflated contract. Which response is shown?",
+            "steps": [
+              "Bribe refused",
+              "Wrongdoing exposed",
+              "Name response"
+            ],
+            "answer": "Christian integrity and anti-corruption witness."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Zacchaeus responded to Jesus by",
+          "options": [
+            {
+              "id": "a",
+              "text": "making restitution"
+            },
+            {
+              "id": "b",
+              "text": "leaving Jericho"
+            },
+            {
+              "id": "c",
+              "text": "building a temple"
+            },
+            {
+              "id": "d",
+              "text": "hiding money"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "He repaid those he cheated."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Christianity concerns only private spirituality.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It demands public justice and neighbour love."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A church skills centre trains 30 youths in each of 4 batches. How many youths are trained?",
+          "answer_key": {
+            "value": 120
+          },
+          "explanation": "30 x 4 = 120 youths."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Prayer, worship and spiritual disciplines",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Prayer is communion with God, not magic for controlling outcomes, and disciplines train Christians in holiness, gratitude and perseverance.",
+        "learning_objectives": [
+          "Explain meaning and types of prayer.",
+          "Describe fasting, bible study and fellowship.",
+          "Apply ideas from prayer, worship and spiritual disciplines to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and types of prayer",
+            "body": "Prayer includes adoration, confession, thanksgiving and supplication, remembered by ACTS. Jesus teaches persistent, trusting prayer in the Father's will, and Paul urges praying without ceasing. Nigerian Christians pray in homes, churches, vigils and hospitals. Prayer should accompany action: praying for examination success while refusing to study is presumption."
+          },
+          {
+            "heading": "Fasting, Bible study and fellowship",
+            "body": "Fasting humbles believers, sharpens prayer and frees resources for the poor, as Isaiah teaches. Bible study, memorisation, fellowship, accountability and service form character. Spiritual disciplines are means of grace, not ways to earn salvation or display superiority. Balanced rest protects health and family from religious exhaustion."
+          },
+          {
+            "heading": "Worship in spirit and truth",
+            "body": "Jesus tells the Samaritan woman true worshippers worship in spirit and truth, not tied to one mountain. Music, dance, liturgy and silence can all honour God if centred on Christ and edifying community. Worship that ignores justice, reconciliation or care for poor members contradicts the God it claims to praise."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Prayer",
+            "definition": "Communion with God through adoration, confession, thanks and requests."
+          },
+          {
+            "term": "Fasting",
+            "definition": "Abstaining from food for spiritual purposes."
+          },
+          {
+            "term": "Discipline",
+            "definition": "Practice training believers in holiness."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student prays for success, studies hard and refuses cheating. What balance is shown?",
+            "steps": [
+              "Prayer with action",
+              "Trust without presumption",
+              "State balance"
+            ],
+            "answer": "Faith expressed through prayer, work and integrity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "ACTS in prayer stands for adoration, confession, thanksgiving and",
+          "options": [
+            {
+              "id": "a",
+              "text": "singing only"
+            },
+            {
+              "id": "b",
+              "text": "sacrifice"
+            },
+            {
+              "id": "c",
+              "text": "silence"
+            },
+            {
+              "id": "d",
+              "text": "supplication"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Supplication is making requests."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fasting should free resources for the poor.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Isaiah links fasting with justice."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student reads 3 Bible chapters daily for 30 days. How many chapters are read?",
+          "answer_key": {
+            "value": 90
+          },
+          "explanation": "3 x 30 = 90 chapters."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Christian ethics: work, honesty and sexual morality",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christian ethics applies biblical principles to work, money, sex and technology, forming character that honours God and neighbour.",
+        "learning_objectives": [
+          "Explain work and money.",
+          "Describe honesty and speech.",
+          "Apply ideas from christian ethics: work, honesty and sexual morality to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Work and money",
+            "body": "Work is God's gift and calling, whether farming, teaching, trading, coding or caring for home. Christians should work diligently, pay fair wages, avoid laziness and treat wealth as stewardship. Prosperity teaching that guarantees riches for donations distorts Scripture; contentment, generosity and honest enterprise better reflect kingdom values."
+          },
+          {
+            "heading": "Honesty and speech",
+            "body": "Believers must speak truth, keep promises, avoid gossip, slander and online falsehood. Social media requires verification before sharing accusations that can destroy reputations or inflame religious conflict. Repentance includes correcting false posts and apologising. Churches should model transparent accounts and fair discipline, beginning with leaders."
+          },
+          {
+            "heading": "Sexual morality and respect",
+            "body": "Christian teaching reserves sexual intimacy for marriage, condemns adultery, exploitation, rape and abuse, and calls for purity and self-control. Victims of abuse need protection and justice, never blame. Young people should set boundaries, avoid pornography addiction, seek counsel and respect consent and dignity in relationships, reflecting bodies as God's temple."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Ethics",
+            "definition": "Principles guiding right and wrong conduct."
+          },
+          {
+            "term": "Stewardship",
+            "definition": "Responsible management of God's gifts."
+          },
+          {
+            "term": "Slander",
+            "definition": "False speech damaging a person's reputation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A Christian employer pays workers promptly and fairly. Which ethic is shown?",
+            "steps": [
+              "Fair wages paid",
+              "Workers treated justly",
+              "Name ethic"
+            ],
+            "answer": "Justice and stewardship in work."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Christian teaching reserves sexual intimacy for",
+          "options": [
+            {
+              "id": "a",
+              "text": "any consenting adults"
+            },
+            {
+              "id": "b",
+              "text": "engagement parties"
+            },
+            {
+              "id": "c",
+              "text": "online relationships"
+            },
+            {
+              "id": "d",
+              "text": "marriage"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "It is reserved for marriage."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Sharing unverified accusations online can be sinful slander.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "False speech harms neighbours."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A worker saves 5000 naira monthly for 12 months. How much is saved?",
+          "answer_key": {
+            "value": 60000
+          },
+          "explanation": "5000 x 12 = 60000 naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Death, judgement and Christian hope",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christian hope faces death honestly, trusting Christ's resurrection, God's judgement and the promise of renewed creation.",
+        "learning_objectives": [
+          "Explain death and grief.",
+          "Describe judgement and accountability.",
+          "Apply ideas from death, judgement and christian hope to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Death and grief",
+            "body": "Death is an enemy resulting from the Fall, and grief is natural; Jesus wept at Lazarus's tomb. Christians should comfort mourners, support burial costs fairly and avoid exploiting widows through harmful customs. Funeral practices should honour the dead, respect family resources and proclaim hope without denying pain or rushing grief."
+          },
+          {
+            "heading": "Judgement and accountability",
+            "body": "Scripture teaches judgement where deeds, words and treatment of the least are exposed. Judgement warns oppressors and assures victims that evil will not have final word. Believers trust Christ's righteousness while living accountable lives. Fear of judgement should produce repentance and justice, not terror or speculation about dates."
+          },
+          {
+            "heading": "Resurrection and new creation",
+            "body": "Christians hope for resurrection of the body, reunion with God and new heaven and earth where death, mourning and pain end. This hope motivates present care for creation, bodies and communities. Students facing bereavement or insecurity find courage not in denial, but in Christ who conquered death and will renew all things."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Judgement",
+            "definition": "God's final evaluation of human deeds."
+          },
+          {
+            "term": "Resurrection",
+            "definition": "Rising of the dead to new life."
+          },
+          {
+            "term": "New creation",
+            "definition": "Renewed heaven and earth promised by God."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A church supports a widow after burial and challenges property seizure. Which hope is practised?",
+            "steps": [
+              "Grief supported",
+              "Widow protected",
+              "Link to hope"
+            ],
+            "answer": "Resurrection hope expressed through justice and comfort."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jesus wept at the tomb of",
+          "options": [
+            {
+              "id": "a",
+              "text": "John"
+            },
+            {
+              "id": "b",
+              "text": "Peter"
+            },
+            {
+              "id": "c",
+              "text": "Lazarus"
+            },
+            {
+              "id": "d",
+              "text": "Stephen"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "He wept for Lazarus."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Christian hope denies grief.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Grief is natural and acknowledged."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A comfort group visits 4 families each week for 9 weeks. How many visits are made?",
+          "answer_key": {
+            "value": 36
+          },
+          "explanation": "4 x 9 = 36 visits."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Religious tolerance and peaceful coexistence",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria's Christians, Muslims and traditional worshippers share markets, schools and neighbourhoods; peace requires justice, respect and truthful speech.",
+        "learning_objectives": [
+          "Explain biblical basis for peace.",
+          "Describe causes of religious conflict.",
+          "Apply ideas from religious tolerance and peaceful coexistence to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Biblical basis for peace",
+            "body": "Christians are commanded to love neighbours and enemies, seek peace and overcome evil with good. Paul urges living peaceably with all where possible. Peacemaking does not require abandoning conviction or calling all religions identical; it requires refusing violence, protecting others' worship and speaking truth without hatred or mockery."
+          },
+          {
+            "heading": "Causes of religious conflict",
+            "body": "Conflict grows from political manipulation, land and resource disputes, hate preaching, misinformation, poverty and impunity for attackers. Rumours on social media can trigger reprisals before facts are known. Leaders must verify reports, condemn violence by their own group and cooperate with lawful security while demanding justice for victims."
+          },
+          {
+            "heading": "Building coexistence",
+            "body": "Practical steps include interfaith dialogue, joint community projects, shared disaster relief, school curricula teaching respect and early-warning mediation by traditional and religious leaders. Christians can defend a mosque from attack and Muslims a church, witnessing that neighbour love is stronger than fear. Peace built on justice lasts longer than silence."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Tolerance",
+            "definition": "Respect for others' beliefs and rights despite disagreement."
+          },
+          {
+            "term": "Peacemaking",
+            "definition": "Active work to resolve conflict justly."
+          },
+          {
+            "term": "Impunity",
+            "definition": "Freedom from punishment for wrongdoing."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Christian youths guard a mosque during tension and reject rumours. What is shown?",
+            "steps": [
+              "Neighbours protected",
+              "Rumours rejected",
+              "Name virtue"
+            ],
+            "answer": "Peacemaking and religious tolerance."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Religious conflict is often worsened by",
+          "options": [
+            {
+              "id": "a",
+              "text": "relief work"
+            },
+            {
+              "id": "b",
+              "text": "misinformation"
+            },
+            {
+              "id": "c",
+              "text": "dialogue"
+            },
+            {
+              "id": "d",
+              "text": "justice"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Rumours inflame violence."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Peacemaking requires abandoning Christian conviction.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It requires love and justice while holding conviction."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An interfaith project involves 40 Christians and 40 Muslims. How many people are involved?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "40 + 40 = 80 people."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Christian leadership, service and contemporary issues",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Christian leadership follows Jesus the servant, addressing technology, environment, health and youth pressures with wisdom and compassion.",
+        "learning_objectives": [
+          "Explain servant leadership.",
+          "Describe contemporary issues.",
+          "Apply ideas from christian leadership, service and contemporary issues to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Servant leadership",
+            "body": "Jesus washes disciples' feet and teaches that greatness is service, contrasting rulers who lord it over others. Christian leaders in church, school and politics should be accountable, transparent with money, protect the vulnerable and train successors. Titles without character damage witness; humility, competence and prayer sustain trustworthy leadership."
+          },
+          {
+            "heading": "Contemporary issues",
+            "body": "Churches must respond to climate change, flooding, drug abuse, unemployment, artificial intelligence, online fraud and mental health. Biblical principles of stewardship, truth, dignity and compassion guide policy and pastoral care. Young Christians should use technology for learning and enterprise, reject internet fraud, and seek help for depression without shame."
+          },
+          {
+            "heading": "Mission and social responsibility",
+            "body": "Mission includes evangelism, discipleship and social action: preaching Christ, teaching obedience, feeding hungry people and advocating justice. Separating soul from body ignores Jesus' ministry. Nigerian churches can partner with communities on water, sanitation, education and peacebuilding, measuring success by transformed lives rather than crowd size or building projects alone."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Servant leadership",
+            "definition": "Leading by serving others as Jesus did."
+          },
+          {
+            "term": "Accountability",
+            "definition": "Being answerable for actions and resources."
+          },
+          {
+            "term": "Mission",
+            "definition": "Sending of church to proclaim Christ and serve society."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A pastor publishes church accounts and trains youth leaders. Which leadership qualities appear?",
+            "steps": [
+              "Accounts show transparency",
+              "Training shows succession",
+              "Name qualities"
+            ],
+            "answer": "Accountability and servant leadership."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Jesus taught greatness through",
+          "options": [
+            {
+              "id": "a",
+              "text": "service"
+            },
+            {
+              "id": "b",
+              "text": "wealth display"
+            },
+            {
+              "id": "c",
+              "text": "titles"
+            },
+            {
+              "id": "d",
+              "text": "domination"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Greatness is service."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Mission includes social action as well as evangelism.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Jesus ministered to whole persons."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A youth programme mentors 12 students in each of 8 groups. How many students are mentored?",
+          "answer_key": {
+            "value": 96
+          },
+          "explanation": "12 x 8 = 96 students."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,907 @@
+{
+  "label": "Original practice questions in JAMB/WAEC style - not past questions",
+  "subject": "Biology",
+  "subject_slug": "biology",
+  "questions": [
+    {
+      "id": "bio-jamb-001",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Cell biology",
+      "prompt": "Which organelle is the main site of aerobic respiration in a eukaryotic cell?",
+      "options": [
+        "Ribosome",
+        "Mitochondrion",
+        "Golgi body",
+        "Vacuole"
+      ],
+      "answer_index": 1,
+      "explanation": "Mitochondria produce most ATP during aerobic respiration."
+    },
+    {
+      "id": "bio-jamb-002",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Cell biology",
+      "prompt": "A plant cell placed in a strongly hypertonic salt solution will most likely",
+      "options": [
+        "become turgid",
+        "undergo plasmolysis",
+        "burst immediately",
+        "divide rapidly"
+      ],
+      "answer_index": 1,
+      "explanation": "Water leaves by osmosis, so the protoplast shrinks from the cell wall: plasmolysis."
+    },
+    {
+      "id": "bio-jamb-003",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Classification",
+      "prompt": "Which group consists entirely of organisms without a true nucleus?",
+      "options": [
+        "Fungi",
+        "Bacteria",
+        "Algae",
+        "Protozoa"
+      ],
+      "answer_index": 1,
+      "explanation": "Bacteria are prokaryotes and lack a membrane-bound nucleus."
+    },
+    {
+      "id": "bio-jamb-004",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Nutrition in plants",
+      "prompt": "The raw materials for photosynthesis are",
+      "options": [
+        "glucose and oxygen",
+        "carbon dioxide and water",
+        "oxygen and water",
+        "carbon dioxide and glucose"
+      ],
+      "answer_index": 1,
+      "explanation": "Photosynthesis uses carbon dioxide and water to make glucose and oxygen."
+    },
+    {
+      "id": "bio-jamb-005",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Nutrition in animals",
+      "prompt": "Bile aids fat digestion mainly by",
+      "options": [
+        "hydrolysing fats to fatty acids",
+        "emulsifying large fat droplets",
+        "activating pepsin",
+        "absorbing fatty acids"
+      ],
+      "answer_index": 1,
+      "explanation": "Bile salts emulsify fats, increasing surface area for lipase."
+    },
+    {
+      "id": "bio-jamb-006",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Transport in plants",
+      "prompt": "Water moves up a tall tree mainly because of",
+      "options": [
+        "root pressure alone",
+        "transpiration pull and cohesion of water",
+        "active transport in xylem vessels",
+        "osmosis in phloem"
+      ],
+      "answer_index": 1,
+      "explanation": "Evaporation from leaves creates tension; cohesion and adhesion draw water up xylem."
+    },
+    {
+      "id": "bio-jamb-007",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Transport in animals",
+      "prompt": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+      "options": [
+        "Pulmonary artery",
+        "Pulmonary vein",
+        "Aorta",
+        "Vena cava"
+      ],
+      "answer_index": 1,
+      "explanation": "Pulmonary veins return oxygenated blood to the left atrium."
+    },
+    {
+      "id": "bio-jamb-008",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Respiration",
+      "prompt": "The net gain of ATP from glycolysis of one glucose molecule is",
+      "options": [
+        "2 ATP",
+        "4 ATP",
+        "8 ATP",
+        "36 ATP"
+      ],
+      "answer_index": 0,
+      "explanation": "Glycolysis makes 4 ATP gross and uses 2, giving a net gain of 2 ATP."
+    },
+    {
+      "id": "bio-jamb-009",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Excretion",
+      "prompt": "In mammals, urea is formed mainly in the",
+      "options": [
+        "kidney",
+        "liver",
+        "spleen",
+        "pancreas"
+      ],
+      "answer_index": 1,
+      "explanation": "The liver converts excess amino acids to urea, which kidneys excrete."
+    },
+    {
+      "id": "bio-jamb-010",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Homeostasis",
+      "prompt": "When blood glucose rises after a meal, the pancreas secretes more",
+      "options": [
+        "glucagon",
+        "insulin",
+        "adrenaline",
+        "thyroxine"
+      ],
+      "answer_index": 1,
+      "explanation": "Insulin promotes glucose uptake and glycogen formation, lowering blood glucose."
+    },
+    {
+      "id": "bio-jamb-011",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Nervous system",
+      "prompt": "The gap between two neurones across which a chemical transmitter passes is the",
+      "options": [
+        "axon",
+        "synapse",
+        "myelin sheath",
+        "dendrite"
+      ],
+      "answer_index": 1,
+      "explanation": "Neurotransmitters diffuse across the synaptic cleft."
+    },
+    {
+      "id": "bio-jamb-012",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Reproduction in plants",
+      "prompt": "Double fertilisation is a characteristic feature of",
+      "options": [
+        "ferns",
+        "mosses",
+        "flowering plants",
+        "conifers only"
+      ],
+      "answer_index": 2,
+      "explanation": "In angiosperms one male nucleus fertilises the egg and another fuses with polar nuclei."
+    },
+    {
+      "id": "bio-jamb-013",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Reproduction in animals",
+      "prompt": "Fertilisation in humans normally occurs in the",
+      "options": [
+        "uterus",
+        "ovary",
+        "fallopian tube",
+        "vagina"
+      ],
+      "answer_index": 2,
+      "explanation": "The egg is usually fertilised in the oviduct/fallopian tube."
+    },
+    {
+      "id": "bio-jamb-014",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Genetics",
+      "prompt": "A cross between two heterozygous tall plants (Tt x Tt), where T is dominant, gives dwarf offspring in the ratio",
+      "options": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "all"
+      ],
+      "answer_index": 0,
+      "explanation": "Genotypes are 1 TT : 2 Tt : 1 tt, so 1/4 are tt dwarf."
+    },
+    {
+      "id": "bio-jamb-015",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Genetics",
+      "prompt": "A person with blood group O has genotype",
+      "options": [
+        "I^A I^A",
+        "I^B I^B",
+        "I^A I^B",
+        "ii"
+      ],
+      "answer_index": 3,
+      "explanation": "Group O is recessive homozygous ii."
+    },
+    {
+      "id": "bio-jamb-016",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Genetics",
+      "prompt": "Which base pairs with adenine in DNA?",
+      "options": [
+        "Cytosine",
+        "Guanine",
+        "Thymine",
+        "Uracil"
+      ],
+      "answer_index": 2,
+      "explanation": "In DNA adenine pairs with thymine; uracil occurs in RNA."
+    },
+    {
+      "id": "bio-jamb-017",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Ecology",
+      "prompt": "In a food chain grass -> grasshopper -> frog -> snake, the frog is a",
+      "options": [
+        "producer",
+        "primary consumer",
+        "secondary consumer",
+        "decomposer"
+      ],
+      "answer_index": 2,
+      "explanation": "The frog eats the primary consumer, so it is a secondary consumer."
+    },
+    {
+      "id": "bio-jamb-018",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Ecology",
+      "prompt": "Which gas is the main contributor to the enhanced greenhouse effect from burning fossil fuels?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "answer_index": 1,
+      "explanation": "Combustion releases carbon dioxide, a greenhouse gas."
+    },
+    {
+      "id": "bio-jamb-019",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Ecology",
+      "prompt": "The maximum number of individuals an environment can sustain indefinitely is its",
+      "options": [
+        "birth rate",
+        "carrying capacity",
+        "population density",
+        "succession"
+      ],
+      "answer_index": 1,
+      "explanation": "Carrying capacity is set by limiting resources."
+    },
+    {
+      "id": "bio-jamb-020",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Evolution",
+      "prompt": "Homologous structures in different vertebrates provide evidence for",
+      "options": [
+        "convergent evolution only",
+        "common ancestry",
+        "acquired inheritance",
+        "spontaneous generation"
+      ],
+      "answer_index": 1,
+      "explanation": "Similar bone patterns with different functions suggest descent from a common ancestor."
+    },
+    {
+      "id": "bio-jamb-021",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Microbiology",
+      "prompt": "The vector that transmits malaria parasites to humans is the",
+      "options": [
+        "tsetse fly",
+        "female Anopheles mosquito",
+        "housefly",
+        "tick"
+      ],
+      "answer_index": 1,
+      "explanation": "Plasmodium is transmitted by female Anopheles mosquitoes."
+    },
+    {
+      "id": "bio-jamb-022",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Plant physiology",
+      "prompt": "Which hormone promotes stem elongation and bending towards light?",
+      "options": [
+        "Abscisic acid",
+        "Auxin",
+        "Ethylene",
+        "Gibberellin only in seeds"
+      ],
+      "answer_index": 1,
+      "explanation": "Auxins accumulate on the shaded side and promote elongation there."
+    },
+    {
+      "id": "bio-jamb-023",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Animal physiology",
+      "prompt": "The functional unit of the kidney is the",
+      "options": [
+        "alveolus",
+        "nephron",
+        "villus",
+        "neuron"
+      ],
+      "answer_index": 1,
+      "explanation": "Nephrons filter blood and form urine."
+    },
+    {
+      "id": "bio-jamb-024",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Animal physiology",
+      "prompt": "Exchange of gases in human lungs occurs mainly in the",
+      "options": [
+        "bronchi",
+        "trachea",
+        "alveoli",
+        "pleura"
+      ],
+      "answer_index": 2,
+      "explanation": "Alveoli have thin walls and a rich capillary network for diffusion."
+    },
+    {
+      "id": "bio-jamb-025",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Cell division",
+      "prompt": "Crossing over occurs during",
+      "options": [
+        "mitosis",
+        "meiosis I",
+        "binary fission",
+        "fertilisation"
+      ],
+      "answer_index": 1,
+      "explanation": "Homologous chromosomes exchange segments in prophase I of meiosis."
+    },
+    {
+      "id": "bio-jamb-026",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Cell division",
+      "prompt": "A human somatic cell contains 46 chromosomes. After mitosis each daughter cell contains",
+      "options": [
+        "23",
+        "46",
+        "69",
+        "92"
+      ],
+      "answer_index": 1,
+      "explanation": "Mitosis produces genetically identical diploid daughter cells."
+    },
+    {
+      "id": "bio-jamb-027",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Adaptation",
+      "prompt": "The streamlined body and fins of a fish are adaptations for",
+      "options": [
+        "flight",
+        "swimming",
+        "burrowing",
+        "climbing"
+      ],
+      "answer_index": 1,
+      "explanation": "Streamlining reduces water resistance during swimming."
+    },
+    {
+      "id": "bio-jamb-028",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Enzymes",
+      "prompt": "Increasing temperature far above the optimum reduces enzyme activity because the enzyme",
+      "options": [
+        "is used up",
+        "becomes denatured",
+        "turns into substrate",
+        "produces more product"
+      ],
+      "answer_index": 1,
+      "explanation": "Heat disrupts the active site shape: denaturation."
+    },
+    {
+      "id": "bio-jamb-029",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Nutrition",
+      "prompt": "Deficiency of vitamin C in the diet causes",
+      "options": [
+        "rickets",
+        "scurvy",
+        "beriberi",
+        "night blindness"
+      ],
+      "answer_index": 1,
+      "explanation": "Vitamin C deficiency causes scurvy."
+    },
+    {
+      "id": "bio-jamb-030",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Reproduction",
+      "prompt": "Vegetative propagation in cassava is commonly by",
+      "options": [
+        "seeds",
+        "stem cuttings",
+        "tubers only",
+        "spores"
+      ],
+      "answer_index": 1,
+      "explanation": "Cassava is propagated from stem cuttings."
+    },
+    {
+      "id": "bio-waec-031",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Cell biology",
+      "prompt": "Which structure controls entry and exit of substances in all living cells?",
+      "options": [
+        "Cell wall",
+        "Cell membrane",
+        "Nucleus",
+        "Chloroplast"
+      ],
+      "answer_index": 1,
+      "explanation": "The selectively permeable cell membrane controls movement in and out."
+    },
+    {
+      "id": "bio-waec-032",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Classification",
+      "prompt": "Amoeba moves and feeds using",
+      "options": [
+        "cilia",
+        "flagella",
+        "pseudopodia",
+        "tentacles"
+      ],
+      "answer_index": 2,
+      "explanation": "Amoeba extends pseudopodia for locomotion and engulfing food."
+    },
+    {
+      "id": "bio-waec-033",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Classification",
+      "prompt": "Which of these is a characteristic of mammals?",
+      "options": [
+        "Feathers",
+        "Mammary glands",
+        "Scales and gills",
+        "External fertilisation in all"
+      ],
+      "answer_index": 1,
+      "explanation": "Mammals have mammary glands and usually hair/fur."
+    },
+    {
+      "id": "bio-waec-034",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Photosynthesis",
+      "prompt": "A leaf tested for starch after decolourising with alcohol is treated with iodine. A blue-black colour shows",
+      "options": [
+        "protein present",
+        "starch present",
+        "fat present",
+        "no starch"
+      ],
+      "answer_index": 1,
+      "explanation": "Iodine turns blue-black in the presence of starch."
+    },
+    {
+      "id": "bio-waec-035",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Digestion",
+      "prompt": "Pepsin works best in the stomach because the stomach contents are",
+      "options": [
+        "alkaline",
+        "acidic",
+        "neutral",
+        "salty"
+      ],
+      "answer_index": 1,
+      "explanation": "Pepsin has an acidic optimum pH."
+    },
+    {
+      "id": "bio-waec-036",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Digestion",
+      "prompt": "Absorption of digested food occurs mainly in the",
+      "options": [
+        "stomach",
+        "oesophagus",
+        "small intestine",
+        "large intestine"
+      ],
+      "answer_index": 2,
+      "explanation": "Villi in the ileum provide a large surface for absorption."
+    },
+    {
+      "id": "bio-waec-037",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Transport",
+      "prompt": "Which component of blood transports oxygen?",
+      "options": [
+        "Plasma",
+        "Platelets",
+        "Red blood cells",
+        "White blood cells"
+      ],
+      "answer_index": 2,
+      "explanation": "Haemoglobin in red blood cells carries oxygen."
+    },
+    {
+      "id": "bio-waec-038",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Transport",
+      "prompt": "The heart chamber that pumps blood to the whole body is the",
+      "options": [
+        "right atrium",
+        "right ventricle",
+        "left atrium",
+        "left ventricle"
+      ],
+      "answer_index": 3,
+      "explanation": "The left ventricle pumps into the aorta to the body."
+    },
+    {
+      "id": "bio-waec-039",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Respiration",
+      "prompt": "Anaerobic respiration in yeast produces",
+      "options": [
+        "lactic acid only",
+        "ethanol and carbon dioxide",
+        "water and oxygen",
+        "glucose"
+      ],
+      "answer_index": 1,
+      "explanation": "Yeast fermentation yields ethanol and carbon dioxide."
+    },
+    {
+      "id": "bio-waec-040",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Excretion",
+      "prompt": "The main excretory product of birds is",
+      "options": [
+        "urea",
+        "ammonia",
+        "uric acid",
+        "sweat"
+      ],
+      "answer_index": 2,
+      "explanation": "Birds excrete nitrogen mainly as uric acid, conserving water."
+    },
+    {
+      "id": "bio-waec-041",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Sense organs",
+      "prompt": "The part of the eye that controls the size of the pupil is the",
+      "options": [
+        "lens",
+        "iris",
+        "retina",
+        "cornea"
+      ],
+      "answer_index": 1,
+      "explanation": "Iris muscles adjust pupil diameter."
+    },
+    {
+      "id": "bio-waec-042",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Sense organs",
+      "prompt": "Sound vibrations are detected by receptors in the",
+      "options": [
+        "pinna",
+        "eardrum",
+        "cochlea",
+        "Eustachian tube"
+      ],
+      "answer_index": 2,
+      "explanation": "Hair cells in the cochlea convert vibrations to nerve impulses."
+    },
+    {
+      "id": "bio-waec-043",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Reproduction in plants",
+      "prompt": "Pollination by insects is favoured by flowers that are",
+      "options": [
+        "small, green and scentless",
+        "brightly coloured with nectar",
+        "hanging with feathery stigmas",
+        "without petals"
+      ],
+      "answer_index": 1,
+      "explanation": "Colour, scent and nectar attract insect pollinators."
+    },
+    {
+      "id": "bio-waec-044",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Reproduction in animals",
+      "prompt": "The placenta functions to",
+      "options": [
+        "produce eggs",
+        "exchange materials between mother and foetus",
+        "store urine",
+        "make sperm"
+      ],
+      "answer_index": 1,
+      "explanation": "The placenta allows exchange of nutrients, gases and wastes."
+    },
+    {
+      "id": "bio-waec-045",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Genetics",
+      "prompt": "Variation that is influenced by the environment and is not inherited is",
+      "options": [
+        "mutation",
+        "acquired variation",
+        "continuous genetic variation",
+        "sex-linked variation"
+      ],
+      "answer_index": 1,
+      "explanation": "Acquired characteristics are not passed through genes."
+    },
+    {
+      "id": "bio-waec-046",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Genetics",
+      "prompt": "If a red-flowered plant (RR) is crossed with a white-flowered plant (rr), all F1 offspring will be",
+      "options": [
+        "white",
+        "red",
+        "pink if incomplete dominance is absent",
+        "half red half white"
+      ],
+      "answer_index": 1,
+      "explanation": "All offspring are Rr and red if R is fully dominant."
+    },
+    {
+      "id": "bio-waec-047",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Ecology",
+      "prompt": "Decomposers are important in an ecosystem because they",
+      "options": [
+        "make food by photosynthesis",
+        "recycle nutrients from dead organisms",
+        "eat only living prey",
+        "produce oxygen"
+      ],
+      "answer_index": 1,
+      "explanation": "Bacteria and fungi break down dead matter, releasing nutrients."
+    },
+    {
+      "id": "bio-waec-048",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Ecology",
+      "prompt": "A symbiotic relationship in which both organisms benefit is",
+      "options": [
+        "parasitism",
+        "mutualism",
+        "commensalism",
+        "predation"
+      ],
+      "answer_index": 1,
+      "explanation": "In mutualism both partners gain."
+    },
+    {
+      "id": "bio-waec-049",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Ecology",
+      "prompt": "Which practice helps conserve soil in farming?",
+      "options": [
+        "Overgrazing",
+        "Contour ploughing",
+        "Burning all vegetation",
+        "Removing windbreaks"
+      ],
+      "answer_index": 1,
+      "explanation": "Contour ploughing reduces runoff and erosion on slopes."
+    },
+    {
+      "id": "bio-waec-050",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Health",
+      "prompt": "Cholera is mainly spread through",
+      "options": [
+        "mosquito bites",
+        "contaminated water and food",
+        "airborne droplets only",
+        "sexual contact"
+      ],
+      "answer_index": 1,
+      "explanation": "Vibrio cholerae spreads via faecally contaminated water/food."
+    },
+    {
+      "id": "bio-waec-051",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Health",
+      "prompt": "Which disease is caused by a virus?",
+      "options": [
+        "Tuberculosis",
+        "Measles",
+        "Cholera",
+        "Malaria"
+      ],
+      "answer_index": 1,
+      "explanation": "Measles is viral; TB and cholera are bacterial, malaria is protozoan."
+    },
+    {
+      "id": "bio-waec-052",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Plant physiology",
+      "prompt": "Transpiration rate increases when",
+      "options": [
+        "humidity is very high",
+        "temperature rises and air is dry",
+        "stomata close",
+        "wind stops completely"
+      ],
+      "answer_index": 1,
+      "explanation": "Warm, dry, moving air increases evaporation from leaves."
+    },
+    {
+      "id": "bio-waec-053",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Animal physiology",
+      "prompt": "The hormone that prepares the body for emergency action is",
+      "options": [
+        "insulin",
+        "adrenaline",
+        "oestrogen",
+        "progesterone"
+      ],
+      "answer_index": 1,
+      "explanation": "Adrenaline increases heart rate and glucose release in emergencies."
+    },
+    {
+      "id": "bio-waec-054",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Growth",
+      "prompt": "Growth in plants occurs mainly at",
+      "options": [
+        "mature xylem",
+        "apical meristems",
+        "bark",
+        "flower petals"
+      ],
+      "answer_index": 1,
+      "explanation": "Meristems at shoot and root tips produce new cells."
+    },
+    {
+      "id": "bio-waec-055",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Cell division",
+      "prompt": "Meiosis is important because it",
+      "options": [
+        "doubles chromosome number",
+        "halves chromosome number and creates variation",
+        "produces identical cells",
+        "occurs in skin cells"
+      ],
+      "answer_index": 1,
+      "explanation": "Meiosis makes haploid gametes with new gene combinations."
+    },
+    {
+      "id": "bio-waec-056",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Adaptation",
+      "prompt": "Cactus spines help the plant by",
+      "options": [
+        "increasing transpiration",
+        "reducing water loss and deterring herbivores",
+        "absorbing soil water",
+        "making seeds"
+      ],
+      "answer_index": 1,
+      "explanation": "Leaves reduced to spines cut water loss and protect the plant."
+    },
+    {
+      "id": "bio-waec-057",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Enzymes",
+      "prompt": "Amylase digests starch to",
+      "options": [
+        "amino acids",
+        "maltose",
+        "fatty acids",
+        "glycerol"
+      ],
+      "answer_index": 1,
+      "explanation": "Amylase breaks starch into maltose."
+    },
+    {
+      "id": "bio-waec-058",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Nutrition",
+      "prompt": "The food test that gives a purple/violet colour with Biuret reagent indicates",
+      "options": [
+        "starch",
+        "protein",
+        "reducing sugar",
+        "fat"
+      ],
+      "answer_index": 1,
+      "explanation": "Biuret reagent tests for protein."
+    },
+    {
+      "id": "bio-waec-059",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Ecology",
+      "prompt": "In a pond, algae are best described as",
+      "options": [
+        "consumers",
+        "producers",
+        "decomposers",
+        "parasites"
+      ],
+      "answer_index": 1,
+      "explanation": "Algae photosynthesise and form the base of the food chain."
+    },
+    {
+      "id": "bio-waec-060",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Evolution",
+      "prompt": "Fossils are most commonly formed in",
+      "options": [
+        "igneous rocks",
+        "sedimentary rocks",
+        "metamorphic rocks",
+        "molten lava"
+      ],
+      "answer_index": 1,
+      "explanation": "Sediments bury remains and harden into sedimentary rock."
+    }
+  ]
+}

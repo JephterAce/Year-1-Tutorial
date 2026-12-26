@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "Music",
+ "subject_slug": "music",
+ "questions": [
+  {
+   "id": "mus-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Elements",
+   "prompt": "Timbre refers to",
+   "options": [
+    "tone colour",
+    "speed",
+    "loudness",
+    "pitch"
+   ],
+   "answer_index": 0,
+   "explanation": "Timbre distinguishes instruments."
+  },
+  {
+   "id": "mus-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Notation",
+   "prompt": "Treble clef is also called",
+   "options": [
+    "F clef",
+    "C clef",
+    "alto clef",
+    "G clef"
+   ],
+   "answer_index": 3,
+   "explanation": "It circles G line."
+  },
+  {
+   "id": "mus-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Rhythm",
+   "prompt": "Semibreve equals how many crotchets?",
+   "options": [
+    "4",
+    "8",
+    "2",
+    "3"
+   ],
+   "answer_index": 0,
+   "explanation": "Whole note four quarters."
+  },
+  {
+   "id": "mus-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Scales",
+   "prompt": "G major key signature has",
+   "options": [
+    "no accidental",
+    "F sharp",
+    "B flat",
+    "C sharp only"
+   ],
+   "answer_index": 1,
+   "explanation": "One sharp F#."
+  },
+  {
+   "id": "mus-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Intervals",
+   "prompt": "C to G is perfect",
+   "options": [
+    "fourth",
+    "fifth",
+    "sixth",
+    "octave"
+   ],
+   "answer_index": 1,
+   "explanation": "Seven semitones."
+  },
+  {
+   "id": "mus-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Instruments",
+   "prompt": "Dundun is a",
+   "options": [
+    "flute",
+    "lute",
+    "gong",
+    "talking drum"
+   ],
+   "answer_index": 3,
+   "explanation": "Hourglass talking drum."
+  },
+  {
+   "id": "mus-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Voice",
+   "prompt": "Alto is",
+   "options": [
+    "child only",
+    "instrument",
+    "lower female voice",
+    "highest male"
+   ],
+   "answer_index": 2,
+   "explanation": "Alto below soprano."
+  },
+  {
+   "id": "mus-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Listening",
+   "prompt": "Texture means",
+   "options": [
+    "form",
+    "layers of sound",
+    "tempo",
+    "dynamics"
+   ],
+   "answer_index": 1,
+   "explanation": "Layering of parts."
+  },
+  {
+   "id": "mus-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Minor scales",
+   "prompt": "Relative minor of C major is",
+   "options": [
+    "A minor",
+    "E minor",
+    "D minor",
+    "G minor"
+   ],
+   "answer_index": 0,
+   "explanation": "A minor shares signature."
+  },
+  {
+   "id": "mus-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Chords",
+   "prompt": "Primary chords in major key are",
+   "options": [
+    "ii iii vi",
+    "I ii iii",
+    "V vi vii",
+    "I IV V"
+   ],
+   "answer_index": 3,
+   "explanation": "Tonic subdominant dominant."
+  },
+  {
+   "id": "mus-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Melody",
+   "prompt": "Motif is",
+   "options": [
+    "chord",
+    "scale",
+    "short musical idea",
+    "full symphony"
+   ],
+   "answer_index": 2,
+   "explanation": "Brief recurring idea."
+  },
+  {
+   "id": "mus-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Cadences",
+   "prompt": "Plagal cadence is",
+   "options": [
+    "I-V",
+    "IV-I",
+    "V-I",
+    "V-vi"
+   ],
+   "answer_index": 1,
+   "explanation": "Amen cadence."
+  },
+  {
+   "id": "mus-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Form",
+   "prompt": "Rondo form pattern is",
+   "options": [
+    "ABACA",
+    "ABA",
+    "AB",
+    "AAAA"
+   ],
+   "answer_index": 0,
+   "explanation": "Refrain returns."
+  },
+  {
+   "id": "mus-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Popular music",
+   "prompt": "Afrobeat was pioneered by",
+   "options": [
+    "King Sunny Ade only",
+    "Burna Boy",
+    "2Baba",
+    "Fela Kuti"
+   ],
+   "answer_index": 3,
+   "explanation": "Fela created Afrobeat."
+  },
+  {
+   "id": "mus-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Ensembles",
+   "prompt": "String quartet includes",
+   "options": [
+    "violin piano",
+    "2 cellos",
+    "2 violins viola cello",
+    "4 violins"
+   ],
+   "answer_index": 2,
+   "explanation": "Standard quartet."
+  },
+  {
+   "id": "mus-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Technology",
+   "prompt": "DAW stands for digital audio",
+   "options": [
+    "writer",
+    "workstation",
+    "waveform",
+    "wireless"
+   ],
+   "answer_index": 1,
+   "explanation": "Recording software."
+  },
+  {
+   "id": "mus-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Modulation",
+   "prompt": "Pivot chord is common to",
+   "options": [
+    "both keys",
+    "no key",
+    "rhythm",
+    "form"
+   ],
+   "answer_index": 0,
+   "explanation": "Links old/new key."
+  },
+  {
+   "id": "mus-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Counterpoint",
+   "prompt": "Canon uses strict",
+   "options": [
+    "harmony",
+    "dynamics",
+    "tempo",
+    "imitation"
+   ],
+   "answer_index": 3,
+   "explanation": "Exact voice imitation."
+  },
+  {
+   "id": "mus-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Composition",
+   "prompt": "Augmentation lengthens",
+   "options": [
+    "staff",
+    "lyrics",
+    "note values",
+    "tempo"
+   ],
+   "answer_index": 2,
+   "explanation": "Motif in longer values."
+  },
+  {
+   "id": "mus-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "History",
+   "prompt": "Baroque bass accompaniment is",
+   "options": [
+    "silence",
+    "basso continuo",
+    "ostinato only",
+    "drone"
+   ],
+   "answer_index": 1,
+   "explanation": "Continuous bass."
+  },
+  {
+   "id": "mus-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Nigerian composers",
+   "prompt": "Fela Sowande was a Nigerian",
+   "options": [
+    "composer",
+    "painter",
+    "sculptor",
+    "actor"
+   ],
+   "answer_index": 0,
+   "explanation": "Composer/organist."
+  },
+  {
+   "id": "mus-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Conducting",
+   "prompt": "Preparatory beat sets",
+   "options": [
+    "key",
+    "dynamics only",
+    "form",
+    "tempo and entry"
+   ],
+   "answer_index": 3,
+   "explanation": "Upbeat cues ensemble."
+  },
+  {
+   "id": "mus-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Business",
+   "prompt": "Sync licence is for music with",
+   "options": [
+    "practice",
+    "exams",
+    "visuals",
+    "live dance"
+   ],
+   "answer_index": 2,
+   "explanation": "Film/advert use."
+  },
+  {
+   "id": "mus-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Aural",
+   "prompt": "Sight singing means singing",
+   "options": [
+    "lyrics",
+    "unseen music",
+    "memorised song",
+    "scale only"
+   ],
+   "answer_index": 1,
+   "explanation": "First-sight performance."
+  },
+  {
+   "id": "mus-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Rhythm",
+   "prompt": "Syncopation accents",
+   "options": [
+    "off-beats",
+    "first beat only",
+    "silence",
+    "downbeat"
+   ],
+   "answer_index": 0,
+   "explanation": "Weak beat emphasis."
+  },
+  {
+   "id": "mus-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Scales",
+   "prompt": "Leading note is degree",
+   "options": [
+    "1",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer_index": 3,
+   "explanation": "Seventh pulls to tonic."
+  },
+  {
+   "id": "mus-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Chords",
+   "prompt": "First inversion bass note is chord",
+   "options": [
+    "fifth",
+    "seventh",
+    "third",
+    "root"
+   ],
+   "answer_index": 2,
+   "explanation": "Third in bass."
+  },
+  {
+   "id": "mus-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Form",
+   "prompt": "Ternary form is",
+   "options": [
+    "ABC",
+    "ABA",
+    "AB",
+    "ABACA"
+   ],
+   "answer_index": 1,
+   "explanation": "Return of A."
+  },
+  {
+   "id": "mus-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Voice",
+   "prompt": "Soprano is",
+   "options": [
+    "highest female voice",
+    "lowest male",
+    "alto",
+    "tenor"
+   ],
+   "answer_index": 0,
+   "explanation": "Top female range."
+  },
+  {
+   "id": "mus-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Notation",
+   "prompt": "Flat sign lowers pitch by",
+   "options": [
+    "tone",
+    "octave",
+    "fourth",
+    "semitone"
+   ],
+   "answer_index": 3,
+   "explanation": "Semitone lowering."
+  }
+ ]
+}

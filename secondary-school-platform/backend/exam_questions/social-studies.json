@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Social Studies",
+  "subject_slug": "social-studies",
+  "questions": [
+    {
+      "id": "ss-bece-001",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS1",
+      "topic": "Meaning and Scope of Social Studies",
+      "prompt": "Questionnaire collects ___.",
+      "options": [
+        "Opinions data",
+        "Rain",
+        "Soil",
+        "Electricity"
+      ],
+      "answer_index": 0,
+      "explanation": "Survey responses."
+    },
+    {
+      "id": "ss-bece-002",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS1",
+      "topic": "Family and Kinship",
+      "prompt": "Parents responsibility includes ___.",
+      "options": [
+        "Neglect",
+        "Protection education",
+        "Child labour",
+        "Abuse"
+      ],
+      "answer_index": 1,
+      "explanation": "Care duties."
+    },
+    {
+      "id": "ss-bece-003",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS1",
+      "topic": "Culture and Cultural Diversity in Nigeria",
+      "prompt": "Stereotype means ___.",
+      "options": [
+        "Fair judgement",
+        "Oversimplified belief group",
+        "Festival",
+        "Language"
+      ],
+      "answer_index": 1,
+      "explanation": "Prejudiced generalisation."
+    },
+    {
+      "id": "ss-bece-004",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS1",
+      "topic": "Socialisation and Its Agents",
+      "prompt": "Media influence includes ___.",
+      "options": [
+        "Information models",
+        "Only harm",
+        "No effect",
+        "Genetics"
+      ],
+      "answer_index": 0,
+      "explanation": "Shapes attitudes."
+    },
+    {
+      "id": "ss-bece-005",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS1",
+      "topic": "Citizenship: Rights and Responsibilities",
+      "prompt": "Voting age Nigeria generally ___.",
+      "options": [
+        "16",
+        "18",
+        "21",
+        "25"
+      ],
+      "answer_index": 1,
+      "explanation": "18 years."
+    },
+    {
+      "id": "ss-bece-006",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS1",
+      "topic": "Nigerian Peoples and Early History",
+      "prompt": "Archaeology studies past through ___.",
+      "options": [
+        "Artefacts remains",
+        "Weather",
+        "Dreams",
+        "Maps only"
+      ],
+      "answer_index": 0,
+      "explanation": "Material evidence."
+    },
+    {
+      "id": "ss-bece-007",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS1",
+      "topic": "Environment and Human Activities",
+      "prompt": "Overgrazing causes ___.",
+      "options": [
+        "Vegetation loss",
+        "Fertility increase",
+        "Rain",
+        "Forest growth"
+      ],
+      "answer_index": 0,
+      "explanation": "Land degradation."
+    },
+    {
+      "id": "ss-bece-008",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS1",
+      "topic": "Maps, Globes and Direction",
+      "prompt": "Equator latitude is ___.",
+      "options": [
+        "90",
+        "0",
+        "23.5",
+        "180"
+      ],
+      "answer_index": 1,
+      "explanation": "Zero degrees."
+    },
+    {
+      "id": "ss-bece-009",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS1",
+      "topic": "Community Development",
+      "prompt": "Maintenance ensures projects ___.",
+      "options": [
+        "Last longer",
+        "Fail quickly",
+        "Cost more always",
+        "Unused"
+      ],
+      "answer_index": 0,
+      "explanation": "Durability."
+    },
+    {
+      "id": "ss-bece-010",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS1",
+      "topic": "Values: Honesty, Discipline and Hard Work",
+      "prompt": "Hard work leads ___.",
+      "options": [
+        "Skill success",
+        "Guaranteed wealth instantly",
+        "Laziness",
+        "Failure always"
+      ],
+      "answer_index": 0,
+      "explanation": "Improves outcomes."
+    },
+    {
+      "id": "ss-bece-011",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS2",
+      "topic": "Government: Arms and Levels in Nigeria",
+      "prompt": "President heads ___ executive.",
+      "options": [
+        "State",
+        "Federal",
+        "Local",
+        "Traditional"
+      ],
+      "answer_index": 1,
+      "explanation": "Federal executive."
+    },
+    {
+      "id": "ss-bece-012",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS2",
+      "topic": "Democracy and Elections",
+      "prompt": "Election dispute settled ___.",
+      "options": [
+        "Violence",
+        "Tribunal court",
+        "Market",
+        "Palace only"
+      ],
+      "answer_index": 1,
+      "explanation": "Legal process."
+    },
+    {
+      "id": "ss-bece-013",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS2",
+      "topic": "Constitution and Rule of Law",
+      "prompt": "Presumption innocence means accused ___.",
+      "options": [
+        "Guilty until proven",
+        "Innocent until proven guilty",
+        "No trial",
+        "Punished first"
+      ],
+      "answer_index": 1,
+      "explanation": "Fair hearing."
+    },
+    {
+      "id": "ss-bece-014",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS2",
+      "topic": "Human Rights and Child Rights",
+      "prompt": "Report abuse to ___.",
+      "options": [
+        "Trusted adult authorities",
+        "Abuser only",
+        "Friends hide",
+        "Nobody"
+      ],
+      "answer_index": 0,
+      "explanation": "Seek protection."
+    },
+    {
+      "id": "ss-bece-015",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS2",
+      "topic": "Population, Distribution and Migration",
+      "prompt": "Brain drain loss of ___.",
+      "options": [
+        "Skilled professionals",
+        "Rain",
+        "Land",
+        "Children"
+      ],
+      "answer_index": 0,
+      "explanation": "Skilled emigration."
+    },
+    {
+      "id": "ss-bece-016",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS2",
+      "topic": "Urbanisation and Rural Development",
+      "prompt": "Agro-processing adds ___.",
+      "options": [
+        "Value farm produce",
+        "Waste",
+        "Imports only",
+        "Land loss"
+      ],
+      "answer_index": 0,
+      "explanation": "Processing value."
+    },
+    {
+      "id": "ss-bece-017",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS2",
+      "topic": "Resources and Agriculture in Nigeria",
+      "prompt": "Diversification reduces dependence ___.",
+      "options": [
+        "Oil",
+        "Education",
+        "Trade",
+        "Agriculture"
+      ],
+      "answer_index": 0,
+      "explanation": "Varied revenue."
+    },
+    {
+      "id": "ss-bece-018",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS2",
+      "topic": "Trade, Transport and Communication",
+      "prompt": "ECOWAS promotes ___ integration.",
+      "options": [
+        "Regional",
+        "Family",
+        "School",
+        "Military only"
+      ],
+      "answer_index": 0,
+      "explanation": "West Africa cooperation."
+    },
+    {
+      "id": "ss-bece-019",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS2",
+      "topic": "Social Problems: Drug Abuse and Cultism",
+      "prompt": "Rehabilitation helps ___.",
+      "options": [
+        "Recovery",
+        "Punishment only",
+        "Addiction",
+        "Crime"
+      ],
+      "answer_index": 0,
+      "explanation": "Treatment support."
+    },
+    {
+      "id": "ss-bece-020",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS2",
+      "topic": "Conflict Resolution and Peace Building",
+      "prompt": "Conflict can be ___.",
+      "options": [
+        "Constructive destructive",
+        "Always war",
+        "Never useful",
+        "Only ethnic"
+      ],
+      "answer_index": 0,
+      "explanation": "Managed positively."
+    },
+    {
+      "id": "ss-bece-021",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS3",
+      "topic": "Nationalism and Nigerian Independence",
+      "prompt": "Nigeria became republic ___.",
+      "options": [
+        "1960",
+        "1963",
+        "1979",
+        "1999"
+      ],
+      "answer_index": 1,
+      "explanation": "1963 republic."
+    },
+    {
+      "id": "ss-bece-022",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS3",
+      "topic": "Political Parties and Electoral Process",
+      "prompt": "Internal democracy means ___.",
+      "options": [
+        "Imposition",
+        "Members choose candidates",
+        "No primaries",
+        "Godfather decides"
+      ],
+      "answer_index": 1,
+      "explanation": "Democratic selection."
+    },
+    {
+      "id": "ss-bece-023",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS3",
+      "topic": "Federalism and Local Government",
+      "prompt": "Derivation principle rewards ___.",
+      "options": [
+        "Resource producing areas",
+        "Population only",
+        "Equality only",
+        "Need only"
+      ],
+      "answer_index": 0,
+      "explanation": "Origin resources."
+    },
+    {
+      "id": "ss-bece-024",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS3",
+      "topic": "Economy: Sectors, Unemployment and Poverty",
+      "prompt": "Poverty reduction includes ___.",
+      "options": [
+        "Skills credit",
+        "Inflation",
+        "Corruption",
+        "Exclusion"
+      ],
+      "answer_index": 0,
+      "explanation": "Livelihood support."
+    },
+    {
+      "id": "ss-bece-025",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS3",
+      "topic": "Globalisation and International Organisations",
+      "prompt": "Globalisation driven by ___.",
+      "options": [
+        "Internet trade",
+        "Isolation",
+        "Local only",
+        "No transport"
+      ],
+      "answer_index": 0,
+      "explanation": "Technology commerce."
+    },
+    {
+      "id": "ss-bece-026",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS3",
+      "topic": "Environmental Issues in Nigeria",
+      "prompt": "Polluter pays principle means ___.",
+      "options": [
+        "Victims pay",
+        "Polluter bears cleanup cost",
+        "Government all",
+        "No cost"
+      ],
+      "answer_index": 1,
+      "explanation": "Responsibility."
+    },
+    {
+      "id": "ss-bece-027",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS3",
+      "topic": "Gender Equality and Social Inclusion",
+      "prompt": "VAPP Act addresses ___.",
+      "options": [
+        "Violence against persons",
+        "Trade",
+        "Elections",
+        "Land only"
+      ],
+      "answer_index": 0,
+      "explanation": "Protection violence."
+    },
+    {
+      "id": "ss-bece-028",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS3",
+      "topic": "Civic Responsibilities and Taxation",
+      "prompt": "Budget transparency helps ___.",
+      "options": [
+        "Corruption",
+        "Accountability",
+        "Secrecy",
+        "Waste"
+      ],
+      "answer_index": 1,
+      "explanation": "Public scrutiny."
+    },
+    {
+      "id": "ss-bece-029",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS3",
+      "topic": "Contemporary Issues: Corruption and Insecurity",
+      "prompt": "Kidnapping effect includes ___.",
+      "options": [
+        "Fear school disruption",
+        "Development",
+        "Tourism increase",
+        "Trust"
+      ],
+      "answer_index": 0,
+      "explanation": "Insecurity harm."
+    },
+    {
+      "id": "ss-bece-030",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS3",
+      "topic": "National Unity and Integration",
+      "prompt": "National symbols include ___.",
+      "options": [
+        "Flag anthem",
+        "Party logo",
+        "Ethnic dress only",
+        "Company brand"
+      ],
+      "answer_index": 0,
+      "explanation": "Shared identity."
+    }
+  ]
+}

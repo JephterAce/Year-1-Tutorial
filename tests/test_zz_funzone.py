@@ -26,9 +26,9 @@ class FunZoneTest(unittest.TestCase):
         app._sessions.clear(); app._battles.clear(); app._awaiting.clear()
 
     def test_package_and_terms(self):
-        self.assertEqual(app.PACKAGES[5]["price"], 3000)
-        self.assertEqual(app.plan_terms(1, "semester"), (15000, 120))
-        self.assertEqual(app.plan_terms(5, "semester"), (3000, 30))
+        self.assertEqual(app.PACKAGES[5]["price"], 2999)
+        self.assertEqual(app.plan_terms(1, "semester"), (15000, 90))
+        self.assertEqual(app.plan_terms(5, "semester"), (2999, 30))
 
     def test_perks_no_emoji_indented(self):
         txt = app.perks_text()
@@ -93,7 +93,7 @@ class FunZoneTest(unittest.TestCase):
         self.assertEqual(url, "https://pay.example")
         self.assertEqual(post.call_args.kwargs["json"]["amount"], 1500000)
         row = app.db("SELECT amount_kobo, days FROM refs WHERE tg_id=42", (), "one")
-        self.assertEqual((row["amount_kobo"], row["days"]), (1500000, 120))
+        self.assertEqual((row["amount_kobo"], row["days"]), (1500000, 90))
 
 if __name__ == "__main__":
     unittest.main()

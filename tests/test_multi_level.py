@@ -25,7 +25,7 @@ os.environ.update({
     "GROUP_ID": str(CHATS[1][0]), "CHANNEL_ID": str(CHATS[1][1]),
     "PUBLIC_URL": "", "TG_WEBHOOK_SECRET": "tg-secret", "ADMIN_IDS": "999",
     "DB_PATH": os.path.join(_tmp, "subs.db"), "SUMMARY_HOUR": "99",
-    "PRICE_NAIRA_Y2": "6000",  # prove per-level env pricing; others default 5000
+    "PRICE_NAIRA_Y2": "6000",  # prove per-level env pricing; others default 4999
 })
 for lvl in (2, 3, 4):
     os.environ[f"GROUP_ID_Y{lvl}"] = str(CHATS[lvl][0])
@@ -96,8 +96,8 @@ class MultiLevelTest(unittest.TestCase):
         self.assertIn("Year 2", self.sent[-1][1])
         row = app.db("SELECT level FROM refs WHERE ref=?", (captured["reference"],), "one")
         self.assertEqual(row["level"], 2)
-        # Default price for other levels is ₦5,000/30 days.
-        self.assertEqual(app.PACKAGES[1]["price"], 5000)
+        # Default price for other levels is ₦4,999/30 days.
+        self.assertEqual(app.PACKAGES[1]["price"], 4999)
         self.assertEqual(app.PACKAGES[3]["days"], 30)
 
     def test_start_offers_four_levels(self):
@@ -116,14 +116,14 @@ class MultiLevelTest(unittest.TestCase):
 
     def test_webhook_grants_only_that_level_chats(self):
         self.make_ref("sub_y3_abc", level=3)
-        with self.mock_verify("sub_y3_abc", 500000, level=3):
+        with self.mock_verify("sub_y3_abc", 499900, level=3):
             resp = self.signed_webhook("sub_y3_abc")
         self.assertEqual(resp.status_code, 200)
         self.assertEqual(sorted(self.invite_chat_ids()), sorted(CHATS[3]))
         self.assertIsNotNone(app.get_sub(42, 3))
         self.assertIsNone(app.get_sub(42, 1))
         pay = app.db("SELECT level, amount FROM payments WHERE ref='sub_y3_abc'", (), "one")
-        self.assertEqual((pay["level"], pay["amount"]), (3, 5000))
+        self.assertEqual((pay["level"], pay["amount"]), (3, 4999))
 
     def test_duplicate_webhook_no_double_grant(self):
         self.make_ref("sub_y2_dup", level=2)
@@ -137,7 +137,7 @@ class MultiLevelTest(unittest.TestCase):
 
     def test_wrong_amount_no_grant(self):
         self.make_ref("sub_y4_bad", level=4)
-        with self.mock_verify("sub_y4_bad", 10000, level=4):  # ₦100 instead of ₦5,000
+        with self.mock_verify("sub_y4_bad", 10000, level=4):  # ₦100 instead of ₦4,999
             self.assertEqual(app.process_payment("sub_y4_bad"), "mismatch")
         self.assertIsNone(app.get_sub(42, 4))
         self.assertEqual(self.invite_chat_ids(), [])

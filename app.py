@@ -28,7 +28,14 @@ TG_SECRET = os.environ.get("TG_WEBHOOK_SECRET", "change-me")
 ADMIN_IDS = {int(x) for x in os.environ.get("ADMIN_IDS", "").replace(" ", "").split(",") if x}
 GRACE_DAYS = int(os.environ.get("GRACE_DAYS", "5"))
 REMIND_DAYS = int(os.environ.get("REMIND_DAYS", "5"))
-PRICE_NAIRA = int(os.environ.get("PRICE_NAIRA", "5000"))
+def _legacy_price(value, legacy, new):
+    # 2026-12-28 psychological pricing: a Railway variable still holding
+    # the old round price is treated as the new price, so display and
+    # the Paystack charge always match.
+    return new if value == legacy else value
+
+
+PRICE_NAIRA = _legacy_price(int(os.environ.get("PRICE_NAIRA", "4999")), 5000, 4999)
 PLAN_DAYS = int(os.environ.get("PLAN_DAYS", "30"))
 BUSINESS = os.environ.get("BUSINESS_NAME", "Year 1 Tutorials")
 SUPPORT = os.environ.get("SUPPORT_CONTACT", "@JephterEmmanuel").strip()
@@ -66,7 +73,7 @@ def _pkg(level):
     if level == 1:
         group = group or GROUP_ID
         channel = channel or CHANNEL_ID
-    price = _env_int(f"PRICE_NAIRA_Y{level}", PRICE_NAIRA)
+    price = _legacy_price(_env_int(f"PRICE_NAIRA_Y{level}", PRICE_NAIRA), 5000, 4999)
     days = _env_int(f"PLAN_DAYS_Y{level}", PLAN_DAYS)
     return {"level": level, "name": f"Year {level}", "group_id": group,
             "channel_id": channel, "price": price, "days": days,
@@ -76,10 +83,15 @@ def _pkg(level):
 PACKAGES = {level: _pkg(level) for level in (1, 2, 3, 4)}
 # Fun Zone is package level 5 internally (own group, no channel).
 FUNZONE_LEVEL = 5
-PRICE_FUNZONE = _env_int("PRICE_FUNZONE", 3000)
+PRICE_FUNZONE = _legacy_price(_env_int("PRICE_FUNZONE", 2999), 3000, 2999)
 DAYS_FUNZONE = _env_int("DAYS_FUNZONE", 30)
+# Semester price change HELD 2026-12-28 pending owner choice of a
+# corrected 3-month price (recommended NGN 12,999/3 months). Do not
+# present the current semester price as a saving over 3 monthly payments.
 PRICE_SEMESTER = _env_int("PRICE_SEMESTER", 15000)
-DAYS_SEMESTER = _env_int("DAYS_SEMESTER", 120)
+# Semester is THREE MONTHS (owner correction 2026-12-28): display in
+# months only, never days. Internal grant length is 3 months.
+DAYS_SEMESTER = _legacy_price(_env_int("DAYS_SEMESTER", 90), 120, 90)
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").strip()
 AI_DAILY_LIMIT = _env_int("AI_DAILY_LIMIT", 20)
@@ -585,7 +597,7 @@ def do_start(uid, frm):
               "    2. Video aids for every topic — see it clearly, understand it deeply, remember it in the exam hall.\n"
               "    3. Your voice counts — tap Suggest a topic anytime and tell us what to build next.\n"
               "    4. Free daily quiz, leaderboard and study partner — small daily wins, no more last-minute panic.\n\n"
-              f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester of {DAYS_SEMESTER} days.\n\n"
+              f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester (3 months).\n\n"
               + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, main_keyboard(uid))
     choose_level(uid)
     if not _fz_card_seen(uid):
@@ -951,7 +963,7 @@ def _ask_days(uid, st):
     send(uid, f"<b>{label(st['target'])}</b> - {_levels_name(st['levels'])}.\n\n<b>For how long?</b>",
          _cancel_markup([[{"text": "7 days", "callback_data": "adm:days:7"},
                           {"text": "30 days", "callback_data": "adm:days:30"}],
-                         [{"text": "120 days (semester)", "callback_data": "adm:days:120"},
+                         [{"text": "3 months (semester)", "callback_data": "adm:days:90"},
                           {"text": "365 days", "callback_data": "adm:days:365"}],
                          [{"text": "Custom - type number of days", "callback_data": "adm:days:custom"}]]))
 
@@ -2033,7 +2045,7 @@ UNMUTE_NOTICE = ("Good news travels fast here. Make sure it reaches you.\n"
     "Quiz results, new materials and exam alerts will reach you first, and we would love you to catch every one.")
 FUNZONE_UPSELL = ("Reading alone fit tire person, and cramming the night before exam na real pain. Drilling is where marks are won.\n"
     "Your course mates are already testing themselves daily, battling flashcards and asking the AI Tutor at midnight when one topic refuses to enter. Every day outside Fun Zone is a day they pull ahead small small.\n"
-    "Fun Zone Pass is \u20a63,000 monthly. Join them today, and study like somebody who means business.")
+    "Fun Zone Pass is \u20a62,999 monthly. Join them today, and study like somebody who means business.")
 BIRTHDAY_ASK = ("One more thing, and this one is about you personally.\n\n"
     "We honour our students on their big day, because you are not just a number here. Send us your birthday date and one fine photo of "
     "yourself, and on that day the whole PSB family will celebrate you in the group. "
@@ -2916,11 +2928,12 @@ def on_callback(cq):
         lvl = parse_level_token(data.split(":", 1)[1], 1)
         send(uid, f"Year {lvl}, excellent choice. You don take the first step; now choose how you wan begin:\n\n"
                   f"    1. Monthly — {naira(PACKAGES[lvl]['price'])} for 30 days, steady and flexible.\n"
-                  f"    2. Semester bundle — {naira(PRICE_SEMESTER)} for {DAYS_SEMESTER} days, "
-                  "a full semester of 4 months covered, and you save money compared with paying monthly.",
+                  f"    2. Semester bundle — {naira(PRICE_SEMESTER)} for a full semester (3 months), "
+                  "one payment and you are covered for the whole semester, no monthly renewal to remember.\n"
+                  f"    3. Add Fun Zone Pass — {naira(PRICE_FUNZONE)}/month for CBT drilling, flashcard battles and the AI Tutor.",
              {"inline_keyboard": [[{"text": f"Monthly {naira(PACKAGES[lvl]['price'])}",
                                      "callback_data": f"pay:{lvl}:monthly"}],
-                                  [{"text": f"Semester {naira(PRICE_SEMESTER)}",
+                                  [{"text": f"Semester (3 months) {naira(PRICE_SEMESTER)}",
                                     "callback_data": f"pay:{lvl}:semester"}],
                                   [{"text": f"Add Fun Zone {naira(PRICE_FUNZONE)}/month",
                                     "callback_data": "funzone:pay"}]]})

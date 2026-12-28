@@ -27,7 +27,7 @@ class FunZoneTest(unittest.TestCase):
 
     def test_package_and_terms(self):
         self.assertEqual(app.PACKAGES[5]["price"], 2999)
-        self.assertEqual(app.plan_terms(1, "semester"), (15000, 90))
+        self.assertEqual(app.plan_terms(1, "semester"), (12999, 90))
         self.assertEqual(app.plan_terms(5, "semester"), (2999, 30))
 
     def test_perks_no_emoji_indented(self):
@@ -91,9 +91,9 @@ class FunZoneTest(unittest.TestCase):
                 {"status": True, "data": {"authorization_url": "https://pay.example"}})) as post:
             url = app.start_payment(42, "a@b.com", level=2, plan="semester")
         self.assertEqual(url, "https://pay.example")
-        self.assertEqual(post.call_args.kwargs["json"]["amount"], 1500000)
+        self.assertEqual(post.call_args.kwargs["json"]["amount"], 1299900)
         row = app.db("SELECT amount_kobo, days FROM refs WHERE tg_id=42", (), "one")
-        self.assertEqual((row["amount_kobo"], row["days"]), (1500000, 90))
+        self.assertEqual((row["amount_kobo"], row["days"]), (1299900, 90))
 
 if __name__ == "__main__":
     unittest.main()

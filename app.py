@@ -85,10 +85,11 @@ PACKAGES = {level: _pkg(level) for level in (1, 2, 3, 4)}
 FUNZONE_LEVEL = 5
 PRICE_FUNZONE = _legacy_price(_env_int("PRICE_FUNZONE", 2999), 3000, 2999)
 DAYS_FUNZONE = _env_int("DAYS_FUNZONE", 30)
-# Semester price change HELD 2026-12-28 pending owner choice of a
-# corrected 3-month price (recommended NGN 12,999/3 months). Do not
-# present the current semester price as a saving over 3 monthly payments.
-PRICE_SEMESTER = _env_int("PRICE_SEMESTER", 15000)
+# Semester: NGN 12,999 for 3 months (owner choice 2026-12-28), vs
+# NGN 14,997 paying monthly - a saving of NGN 1,998. Legacy env values
+# (15000/14999) are treated as the new price so display = charge.
+PRICE_SEMESTER = _legacy_price(_legacy_price(
+    _env_int("PRICE_SEMESTER", 12999), 15000, 12999), 14999, 12999)
 # Semester is THREE MONTHS (owner correction 2026-12-28): display in
 # months only, never days. Internal grant length is 3 months.
 DAYS_SEMESTER = _legacy_price(_env_int("DAYS_SEMESTER", 90), 120, 90)
@@ -2928,12 +2929,13 @@ def on_callback(cq):
         lvl = parse_level_token(data.split(":", 1)[1], 1)
         send(uid, f"Year {lvl}, excellent choice. You don take the first step; now choose how you wan begin:\n\n"
                   f"    1. Monthly — {naira(PACKAGES[lvl]['price'])} for 30 days, steady and flexible.\n"
-                  f"    2. Semester bundle — {naira(PRICE_SEMESTER)} for a full semester (3 months), "
-                  "one payment and you are covered for the whole semester, no monthly renewal to remember.\n"
+                  f"    2. Semester bundle — {naira(PRICE_SEMESTER)} for a full semester (3 months) (BEST VALUE), "
+                  f"instead of {naira(PACKAGES[lvl]['price'] * 3)} paying monthly - you save "
+                  f"{naira(PACKAGES[lvl]['price'] * 3 - PRICE_SEMESTER)} and renew nothing all semester.\n"
                   f"    3. Add Fun Zone Pass — {naira(PRICE_FUNZONE)}/month for CBT drilling, flashcard battles and the AI Tutor.",
              {"inline_keyboard": [[{"text": f"Monthly {naira(PACKAGES[lvl]['price'])}",
                                      "callback_data": f"pay:{lvl}:monthly"}],
-                                  [{"text": f"Semester (3 months) {naira(PRICE_SEMESTER)}",
+                                  [{"text": f"Semester (3 months) {naira(PRICE_SEMESTER)} - BEST VALUE",
                                     "callback_data": f"pay:{lvl}:semester"}],
                                   [{"text": f"Add Fun Zone {naira(PRICE_FUNZONE)}/month",
                                     "callback_data": "funzone:pay"}]]})

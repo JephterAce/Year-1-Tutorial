@@ -12,23 +12,30 @@ from psycopg.rows import dict_row
 
 # Server-side weekly-bundle terms. The amount is never client-supplied;
 # payment_orders re-exports these constants for checkout initialisation.
-# NGN pricing: one service is ₦2,000/week, all-access is ₦4,000/week.
+# NGN pricing: one service is ₦1,999/week, all-access is ₦3,999/week.
 # Other currencies are priced in minor units by advanced.price_for() at
 # checkout time and stored on the payment row; fulfilment below only
 # checks the verified amount/currency against that stored row.
 WEEKLY_BUNDLE_PRODUCT_CODE = "weekly_bundle"
-WEEKLY_BUNDLE_AMOUNT_KOBO = 200000  # ₦2,000, per service
-WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO = 400000  # ₦4,000, all access
+WEEKLY_BUNDLE_AMOUNT_KOBO = 199900  # ₦1,999, per service
+WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO = 399900  # ₦3,999, all access
+WEEKLY_EXAM_AMOUNT_KOBO = 499900  # ₦4,999, per exam practice
 WEEKLY_BUNDLE_DURATION_DAYS = 7
 BUNDLE_ALL_ACCESS_SERVICE_CODE = "all_access"
 # Mirrors advanced.SERVICES / the 029 bundle_entitlements CHECK constraint.
 BUNDLE_SERVICE_CODES = ("study_partners", "exam_plan", "jamb_test",
                         "waec_test", BUNDLE_ALL_ACCESS_SERVICE_CODE)
 # Per-topic audio products (see audio_lessons.AUDIO_PRODUCTS): the student
-# chooses Normal (NGN 1,000/topic) or Podcast (NGN 2,000/topic) before
+# chooses Normal (NGN 999/topic) or Podcast (NGN 1,999/topic) before
 # payment; fulfilment grants exactly that style.
-AUDIO_PRODUCT_PRICES_KOBO = {"topic_audio_normal": 100000,
-                             "topic_audio_podcast": 200000}
+AUDIO_PRODUCT_PRICES_KOBO = {"topic_audio_normal": 99900,
+                             "topic_audio_podcast": 199900}
+# Pre-2026-12-28 prices, accepted only when fulfilling orders that were
+# already initialised at the old price; new checkouts charge the new price.
+LEGACY_WEEKLY_BUNDLE_AMOUNT_KOBO = 200000
+LEGACY_WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO = 400000
+LEGACY_AUDIO_PRODUCT_PRICES_KOBO = {"topic_audio_normal": 100000,
+                                    "topic_audio_podcast": 200000}
 AUDIO_PRODUCT_STYLES = {"topic_audio_normal": "normal",
                         "topic_audio_podcast": "podcast"}
 
@@ -110,8 +117,8 @@ def _payment_service_and_country(payment):
 def _validate_bundle_terms(payment):
     """Check a weekly-bundle row's terms; return its service_code.
 
-    NGN amounts are fixed server-side (per-service ₦2,000, all-access
-    ₦4,000). Rows with no stored service_code are legacy/pre-column
+    NGN amounts are fixed server-side (per-service ₦1,999, all-access
+    ₦3,999). Rows with no stored service_code are legacy/pre-column
     orders and may carry either amount. Non-NGN rows were priced in
     minor units by advanced.price_for() at checkout, so here any
     positive amount is accepted provided the verified transaction
@@ -124,12 +131,20 @@ def _validate_bundle_terms(payment):
         raise ValueError("Weekly-bundle order has invalid payment terms")
     if payment["currency"] == "NGN":
         if service_code == BUNDLE_ALL_ACCESS_SERVICE_CODE:
-            expected = {WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO}
+            expected = {WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO,
+                        LEGACY_WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO}
+        elif service_code and service_code.endswith("_test"):
+            # 200000: legacy exam orders initialised at the old
+            # per-service amount before the 2026-12-28 fix.
+            expected = {499900, 500000, 200000}
         elif service_code:
-            expected = {WEEKLY_BUNDLE_AMOUNT_KOBO}
+            expected = {WEEKLY_BUNDLE_AMOUNT_KOBO,
+                        LEGACY_WEEKLY_BUNDLE_AMOUNT_KOBO}
         else:
             expected = {WEEKLY_BUNDLE_AMOUNT_KOBO,
-                        WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO}
+                        WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO,
+                        LEGACY_WEEKLY_BUNDLE_AMOUNT_KOBO,
+                        LEGACY_WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO}
         if payment["amount_kobo"] not in expected:
             raise ValueError("Weekly-bundle order has invalid payment terms")
     elif not isinstance(payment["amount_kobo"], int) \
@@ -304,7 +319,9 @@ def fulfil_verified_payment(reference, verified_transaction):
                 if audio_style not in ("normal", "podcast") or \
                         payment.get("product_code") not in (None, expected_product) or \
                         payment["currency"] != "NGN" or \
-                        payment["amount_kobo"] != AUDIO_PRODUCT_PRICES_KOBO[expected_product]:
+                        payment["amount_kobo"] not in (
+                            AUDIO_PRODUCT_PRICES_KOBO[expected_product],
+                            LEGACY_AUDIO_PRODUCT_PRICES_KOBO[expected_product]):
                     raise ValueError("Audio order has invalid payment terms")
 
         conn.execute(

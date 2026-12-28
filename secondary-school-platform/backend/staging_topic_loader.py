@@ -104,7 +104,7 @@ def load_ai_drafted_topics(conn, admin_id):
                       curriculum_status,curriculum_theme,curriculum_subtopic,
                       curriculum_source_url,curriculum_source_section,
                       curriculum_evidence_note,term_mapping_status)
-                   VALUES (%s,%s,NULL,%s,%s,%s,%s,100000,'NGN','draft',%s,%s,
+                   VALUES (%s,%s,NULL,%s,%s,%s,%s,99900,'NGN','draft',%s,%s,
                            'source_captured','','',%s,%s,%s,'not_assigned')""",
                 (subject_id, class_level, slug, title,
                  f"{LABEL}. Draft topic heading for teacher verification.",

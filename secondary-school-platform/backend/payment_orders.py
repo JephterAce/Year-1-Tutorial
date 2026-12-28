@@ -14,6 +14,7 @@ from database import (
     BUNDLE_SERVICE_CODES,
     WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO,
     WEEKLY_BUNDLE_AMOUNT_KOBO,
+    WEEKLY_EXAM_AMOUNT_KOBO,
     WEEKLY_BUNDLE_DURATION_DAYS,
     WEEKLY_BUNDLE_PRODUCT_CODE,
     connection,
@@ -135,8 +136,8 @@ def _mark_order_failed(reference):
 def create_topic_checkout(student_id, topic_id, audio_style=None, opener=urlopen):
     """Initialise a per-topic audio checkout for the style chosen BEFORE payment.
 
-    Normal audio is NGN 1,000/topic (100000 kobo, incl. after-exam revision
-    listening); Podcast audio is NGN 2,000/topic (200000 kobo, two hosts
+    Normal audio is NGN 999/topic (99900 kobo, incl. after-exam revision
+    listening); Podcast audio is NGN 1,999/topic (199900 kobo, two hosts
     basic -> advanced -> pro, Q&A/FAQ, direct AI teaching). The amount is
     always the fixed server price for the chosen style - never the client's
     amount and no longer the topic row's price_kobo. No audio_style means
@@ -347,12 +348,15 @@ def _bundle_price(service_code, country):
 
     advanced.price_for() prices other currencies in minor units when it
     is available. NGN is always the fixed server price (per-service
-    200000 kobo, all_access 400000 kobo), including the no-price_for
+    199900 kobo, exam practice 499900 kobo,
+    all_access 399900 kobo), including the no-price_for
     fallback and price_for's unknown-country NGN fallback.
     """
-    ngn_amount = WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO \
-        if service_code == BUNDLE_ALL_ACCESS_SERVICE_CODE \
-        else WEEKLY_BUNDLE_AMOUNT_KOBO
+    ngn_amount = (WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO
+                  if service_code == BUNDLE_ALL_ACCESS_SERVICE_CODE
+                  else WEEKLY_EXAM_AMOUNT_KOBO
+                  if service_code.endswith("_test")
+                  else WEEKLY_BUNDLE_AMOUNT_KOBO)
     price_for = _advanced_price_for()
     if price_for is None:
         return ngn_amount, "NGN", service_code, \
@@ -441,8 +445,9 @@ def create_bundle_checkout(student_id, service_code="all_access",
 
     service_code is one service (study_partners, exam_plan, jamb_test,
     waec_test) or 'all_access' (the default); no client-supplied amount
-    is accepted. NGN pricing is fixed server-side: per-service 200000
-    kobo (₦2,000), all_access 400000 kobo (₦4,000). Other currencies
+    is accepted. NGN pricing is fixed server-side: per-service 199900
+    kobo (₦1,999), exam practice 499900 kobo (₦4,999),
+    all_access 399900 kobo (₦3,999). Other currencies
     come from advanced.price_for() in minor units when available, else
     NGN pricing is used. The order row carries
     product_code='weekly_bundle', topic_id NULL, and the

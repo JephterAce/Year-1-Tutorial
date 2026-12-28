@@ -1071,8 +1071,8 @@ def claim_referral(student_id, code, display_name=None, class_level=None):
     return {"claimed": True, "free_week_credits": credits,
             "message": "Referral claimed - well done! You and your "
                        "friend each earned 1 free-week credit. Redeem it for "
-                       "7 days of a weekly service (\u20a62,000/week value) or "
-                       "All-Access (\u20a64,000/week value), and keep learning "
+                       "7 days of a weekly service (\u20a61,999/week value) or "
+                       "All-Access (\u20a63,999/week value), and keep learning "
                        "together."}
 
 

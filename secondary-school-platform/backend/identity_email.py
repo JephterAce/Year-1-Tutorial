@@ -122,7 +122,7 @@ def send_identity_link(email, token, purpose):
     else:
         raise ValueError("Unsupported identity email purpose")
     url = f"{base}/account.html?{urlencode({'action': action, 'token': token})}"
-    _send(email, subject, f"Hello - your Realest Gee here,\n\n{intro} using this one-time link:\n\n{url}\n\nInside Think Tank you will find: 1. Clear audio lessons - Normal \u20a61,000/topic or Podcast \u20a62,000/topic, streamed on site. 2. TEST DRILLER exam practice - train under real timing before WAEC/JAMB day. 3. Study partners and an exam plan - a little every day, no cramming.\n\nIf you did not request this, ignore this email. Do not share this link with anybody.")
+    _send(email, subject, f"Hello - your Realest Gee here,\n\n{intro} using this one-time link:\n\n{url}\n\nInside Think Tank you will find: 1. Clear audio lessons - Normal \u20a6999/topic or Podcast \u20a61,999/topic, streamed on site. 2. TEST DRILLER exam practice - train under real timing before WAEC/JAMB day. 3. Study partners and an exam plan - a little every day, no cramming.\n\nIf you did not request this, ignore this email. Do not share this link with anybody.")
 
 
 def send_admin_diagnostic(email):

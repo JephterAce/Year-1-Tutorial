@@ -175,8 +175,8 @@ def render_topic_page(topic, base_url):
         + " and is awaiting qualified teacher review before the full lesson is published.</p></section>"
         + '<section class="card"><h2>Learn it properly on Think Tank</h2>'
         + "<p>Class too fast? Power cut? No problem. On Think Tank you get: "
-          "1. Clear audio lessons - Normal \u20a61,000/topic (one voice + Short video) "
-          "or Podcast \u20a62,000/topic (two hosts + Short, Medium and Long videos, "
+          "1. Clear audio lessons - Normal \u20a6999/topic (one voice + Short video) "
+          "or Podcast \u20a61,999/topic (two hosts + Short, Medium and Long videos, "
           "notes and transcript), streamed on site. "
           "2. Practice questions and TEST DRILLER exam practice - train under real "
           "timing before WAEC/JAMB day. "
@@ -230,10 +230,10 @@ def render_topics_index(base_url):
         + '<section class="card"><h2>Start free, then choose your level</h2>'
           "<p>Honest talk: browse these free pages first, check yourself with "
           "the free module after-tests, then unlock one topic when it makes "
-          "sense - Normal audio \u20a61,000 per topic or Podcast audio "
-          "\u20a62,000 per topic. Add All-Access \u20a64,000 per week, "
-          "Fun Zone \u20a62,000 per service per week, or TEST DRILLER "
-          "\u20a65,000 per week per exam only when you need them. "
+          "sense - Normal audio \u20a6999 per topic or Podcast audio "
+          "\u20a61,999 per topic. Add All-Access \u20a63,999 per week, "
+          "Fun Zone \u20a61,999 per service per week, or TEST DRILLER "
+          "\u20a64,999 per week per exam only when you need them. "
           "Registration is open for the 199-student pilot, so register now "
           "and pay securely with Paystack for the help you choose.</p>"
           '<p><a class="btn" href="/modules.html">All topics by class</a>'

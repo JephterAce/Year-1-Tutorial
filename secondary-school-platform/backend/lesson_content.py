@@ -17,7 +17,7 @@ def _require_entitlement(conn, student_id, topic_id):
         (student_id, topic_id),
     ).fetchone()
     if not row:
-        raise LessonContentError("entitlement_required", "Unlock this lesson to open its notes and practice: Normal audio is \u20a61,000 for this topic (one clear voice + Short video), Podcast is \u20a62,000 (two hosts + Short, Medium and Long videos, transcript and notes). Stream on Think Tank only.", 402)
+        raise LessonContentError("entitlement_required", "Unlock this lesson to open its notes and practice: Normal audio is \u20a6999 for this topic (one clear voice + Short video), Podcast is \u20a61,999 (two hosts + Short, Medium and Long videos, transcript and notes). Stream on Think Tank only.", 402)
 
 
 def get_lesson_content(student_id, topic_id, preview=False):

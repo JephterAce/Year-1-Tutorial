@@ -56,11 +56,11 @@ APPROVED_DEFAULTS = {
 
 # Exact owner-set prices. Do not edit without owner approval.
 PRICES = {
-    "normal_audio": "\u20a61,000",
-    "podcast_audio": "\u20a62,000",
-    "exam_pass": "\u20a65,000/week",
-    "all_access": "\u20a64,000/week",
-    "fun_service": "\u20a62,000/service",
+    "normal_audio": "\u20a6999",
+    "podcast_audio": "\u20a61,999",
+    "exam_pass": "\u20a64,999/week",
+    "all_access": "\u20a63,999/week",
+    "fun_service": "\u20a61,999/service",
 }
 
 PRODUCTS = {
@@ -2012,7 +2012,7 @@ SUBJECT_BUNDLES = {
                  "audience": "JSS1-JSS3 students"},
 }
 
-_BUNDLE_UNIT_KOBO = {"normal_audio": 100000, "podcast_audio": 200000}
+_BUNDLE_UNIT_KOBO = {"normal_audio": 99900, "podcast_audio": 199900}
 
 
 def _naira(kobo):

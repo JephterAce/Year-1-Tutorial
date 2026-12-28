@@ -45,7 +45,7 @@ class VideoLessonsTest(unittest.TestCase):
                      "transcript", "memory tricks", "exam trap",
                      "chapter", "badge"):
             self.assertIn(perk, joined)
-        self.assertEqual(AUDIO_PRODUCTS["podcast"]["price_naira"], 2000)
+        self.assertEqual(AUDIO_PRODUCTS["podcast"]["price_naira"], 1999)
 
     def test_podcast_notes_chapters_traps_mnemonic(self):
         record = {"topic_title": "Cells", "class_level": "SS1",

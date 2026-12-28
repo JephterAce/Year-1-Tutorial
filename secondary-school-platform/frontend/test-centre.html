@@ -24,7 +24,7 @@ label{display:block;margin:12px 0 4px;font-weight:600}select,input{font:inherit;
 </style><link rel="stylesheet" href="learnwise-ui.css"><meta name="theme-color" content="#73c219"><!-- tt-scaling: PWA + SEO + share/data-light (scaling.js) --><meta name="description" content="Afraid of WAEC or JAMB? Practise step by step on your phone with TEST DRILLER simulated exam practice on Think Tank. Original questions in exam style — not exact past questions — to help you prepare ahead."><meta property="og:type" content="website"><meta property="og:site_name" content="Think Tank"><meta property="og:title" content="Think Tank TEST DRILLER — Practise Like Exam Day, Without the Fear"><meta property="og:description" content="Afraid of WAEC or JAMB? Practise step by step on your phone with TEST DRILLER simulated exam practice on Think Tank. Original questions in exam style — not exact past questions — to help you prepare ahead."><meta property="og:image" content="/og-image.svg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Think Tank TEST DRILLER — Practise Like Exam Day, Without the Fear"><meta name="twitter:description" content="Afraid of WAEC or JAMB? Practise step by step on your phone with TEST DRILLER simulated exam practice on Think Tank. Original questions in exam style — not exact past questions — to help you prepare ahead."><link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="stylesheet" href="/scaling.css"><script>try{if(localStorage.getItem("tt-data-light")==="1")document.documentElement.classList.add("data-light")}catch(e){}</script><script src="/scaling.js" defer></script></head>
 <body><header><img class="tt-logo" src="/assets/think-tank-logo.png" alt="Think Tank" width="480" height="95"><div>TEST DRILLER · <a href="/fun.html" style="color:#6ee7bd">Fun Zone</a> · <a href="/index.html" style="color:#cfe0ff">Home</a></div></header><main>
 <section id="setup" class="card">
-<h1>TEST DRILLER — make exam day feel familiar</h1><p class="muted">You know that fear when the invigilator says “start” and your mind goes blank? We are here to remove that fear, step by step. Simulated examination practice on your phone — every examination section is ₦5,000/week each, with Basic/Advanced/Pro 30-minute deep study included. Course modules and module after-tests remain FREE.</p>
+<h1>TEST DRILLER — make exam day feel familiar</h1><p class="muted">You know that fear when the invigilator says “start” and your mind goes blank? We are here to remove that fear, step by step. Simulated examination practice on your phone — every examination section is ₦4,999/week each, with Basic/Advanced/Pro 30-minute deep study included. Course modules and module after-tests remain FREE.</p>
 <div class="disclaimer" role="note" aria-label="TEST DRILLER disclaimer"><strong>Disclaimer — TEST DRILLER (please read this first)</strong>
 This is a <b>simulated</b> preparation system to help you prepare ahead. These are original practice questions in exam style — <b>NOT exact past questions</b> and not copied from JAMB, WAEC or any other examination body.</div>
 <p class="muted" id="label">TEST DRILLER disclaimer: simulated practice with original questions in exam style — not past questions of any examination body. Sign in first if asked, so your progress is saved for you.</p>
@@ -34,22 +34,22 @@ This is a <b>simulated</b> preparation system to help you prepare ahead. These a
 <span id="sectionDisclaimerText">This is a simulated preparation system to help you prepare ahead. These are original practice questions in exam style — NOT exact past questions and not copied from any examination body.</span></div>
 <div class="bundle" id="bundleBanner" aria-live="polite">
 <p style="margin:0 0 8px"><strong id="bundleTitle">Your pass — one small step to start</strong></p>
-<p style="margin:0 0 10px" id="bundleText">Every examination practice is <span class="price">₦5,000/week</span> each in Nigeria, with Basic/Advanced/Pro 30-minute deep study. Course modules and module after-tests are <span class="free">FREE</span>.</p>
+<p style="margin:0 0 10px" id="bundleText">Every examination practice is <span class="price">₦4,999/week</span> each in Nigeria, with Basic/Advanced/Pro 30-minute deep study. Course modules and module after-tests are <span class="free">FREE</span>.</p>
 <ol style="margin:0 0 10px;padding-left:20px">
 <li><strong>Timed practice that feels like the real hall</strong> — so exam-day pressure stops being new to you.</li>
 <li><strong>30-minute deep study included</strong> — Basic, Advanced and Pro teaching on the topic where you are struggling.</li>
-<li><strong>Clear price, no story</strong> — ₦5,000/week for each examination section. All-Access (Study Partners plus Exam Plan) is ₦4,000/week and is separate.</li>
+<li><strong>Clear price, no story</strong> — ₦4,999/week for each examination section. All-Access (Study Partners plus Exam Plan) is ₦3,999/week and is separate.</li>
 <li><strong>Free module after-tests</strong> — start learning today, even before you buy any pass.</li>
 </ol>
 <p style="margin:0 0 10px"><label for="country">Your country (prices in your own currency)</label><select id="country">
-<option value="NG">Nigeria (NG) — NGN 2,000 / service</option>
+<option value="NG">Nigeria (NG) — NGN 1,999 / service</option>
 <option value="GH">Ghana (GH) — GHS 20 / service</option>
 <option value="SL">Sierra Leone (SL) — SLE 4 / service</option>
 <option value="LR">Liberia (LR) — LRD 240 / service</option>
 <option value="GM">The Gambia (GM) — GMD 100 / service</option>
 </select></p>
-<p class="row" style="justify-content:flex-start;margin:0"><button class="btn" id="bundleBuy">Start JAMB TEST DRILLER — ₦5,000/week</button>
-<button class="btn" id="bundleBuyAll">Add All-Access (Study Partners + Exam Plan) — ₦4,000/week</button>
+<p class="row" style="justify-content:flex-start;margin:0"><button class="btn" id="bundleBuy">Start JAMB TEST DRILLER — ₦4,999/week</button>
+<button class="btn" id="bundleBuyAll">Add All-Access (Study Partners + Exam Plan) — ₦3,999/week</button>
 <button class="btn secondary" id="bundleRedeem">Use a free week</button></p>
 <p class="muted" id="bundleMsg" aria-live="polite" style="margin:8px 0 0"></p>
 </div>
@@ -111,7 +111,7 @@ function timing(){$("timing").textContent="Your time: "+minutes(Number($("count"
 $("count").addEventListener("input",timing);
 let bundleStatus=null;
 const COUNTRIES={
- NG:{label:"Nigeria",currency:"NGN",symbol:"\u20A6",perService:2000},
+ NG:{label:"Nigeria",currency:"NGN",symbol:"\u20A6",perService:1999},
  GH:{label:"Ghana",currency:"GHS",symbol:"GH\u20B5",perService:20},
  SL:{label:"Sierra Leone",currency:"SLE",symbol:"Le ",perService:4},
  LR:{label:"Liberia",currency:"LRD",symbol:"L$",perService:240},
@@ -245,7 +245,7 @@ function buildTabs(){const tabs=$("examTabs");tabs.replaceChildren();
  const groups=[["national","National exams — TEST DRILLER, built for our own students"],["international","International exams — TEST DRILLER"]];
  for(const [cat,label] of groups){const h=document.createElement("strong");h.textContent=label;h.style.width="100%";tabs.append(h);
   for(const code of Object.keys(catalogue.exams)){const m=catalogue.exams[code];if(m.category!==cat)continue;
-   const b=document.createElement("button");b.dataset.kind=code;b.textContent=m.label+" TEST DRILLER · "+"₦5,000"+"/week";
+   const b=document.createElement("button");b.dataset.kind=code;b.textContent=m.label+" TEST DRILLER · "+"₦4,999"+"/week";
    b.setAttribute("aria-selected",code===kind?"true":"false");b.onclick=()=>selectKind(code);tabs.append(b);}}
  const h=document.createElement("strong");h.textContent="Free — start here today, no pass needed";h.style.width="100%";tabs.append(h);
  const b=document.createElement("button");b.dataset.kind="module";b.textContent="Module after-test · FREE";

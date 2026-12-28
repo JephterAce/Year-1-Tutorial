@@ -647,14 +647,14 @@
         ["Help Bot", "Ask anything, champion", "helpbot", "help bot ask question tutor", ""]
       ]],
       ["Fun Zone Pass", [
-        ["Study Partners", "₦2,000/week — read with your people", "study-partners", "partner study partners friends group", "study_partners"],
-        ["Exam Plan", "₦2,000/week — daily direction", "exam-plan", "exam plan countdown timetable waec jamb dates", "exam_plan"],
-        ["All-Access", "₦4,000/week — Partners + Exam Plan", "plans", "all access bundle both join upgrade price pay", "all_access"],
+        ["Study Partners", "₦1,999/week — read with your people", "study-partners", "partner study partners friends group", "study_partners"],
+        ["Exam Plan", "₦1,999/week — daily direction", "exam-plan", "exam plan countdown timetable waec jamb dates", "exam_plan"],
+        ["All-Access", "₦3,999/week — Partners + Exam Plan", "plans", "all access bundle both join upgrade price pay", "all_access"],
         ["1v1 Battle", "Challenge a friend, same questions", "battle", "battle 1v1 versus friend code game", ""],
         ["Exam Countdown", "Know where you stand", "countdown", "countdown predicted score exam date", ""]
       ]],
       ["TEST DRILLER", [
-        ["TEST DRILLER", "₦5,000/week per exam — practise like exam day", "/test-centre.html", "test driller jamb waec neco exam practice questions", ""],
+        ["TEST DRILLER", "₦4,999/week per exam — practise like exam day", "/test-centre.html", "test driller jamb waec neco exam practice questions", ""],
         ["Join / Upgrade", "Clear prices, secure checkout", "plans", "join upgrade price pay plans subscribe", ""]
       ]]
     ];

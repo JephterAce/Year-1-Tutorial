@@ -851,7 +851,7 @@ def create_curriculum_topic_draft():
                       %s,%s,%s,%s,%s,%s,'not_assigned')
                    RETURNING id,created_at""",
                 (source["subject_id"],class_level,slug,title,(data.get("summary") or "")[:2000],
-                 Jsonb(objectives),max(100000,int(data.get("price_kobo",100000))),
+                 Jsonb(objectives),max(99900,int(data.get("price_kobo",99900))),
                  source["curriculum_version_id"],source_id,(data.get("curriculum_theme") or "")[:180],
                  (data.get("curriculum_subtopic") or "")[:180],source["source_url"],
                  source["source_version"],source["source_section"],

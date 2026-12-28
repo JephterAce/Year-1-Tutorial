@@ -2,17 +2,16 @@
 all-access 7-day entitlements, and extended leaderboards.
 
 Pricing assumptions (OWNER REVIEW before charging): each individual
-service (study_partners, exam_plan, jamb_test, waec_test) is NGN 2,000
-per week. The all_access bundle is NGN 4,000 per week (owner-confirmed) -
-double one service and half the NGN 8,000 cost of buying all four
-services separately; the owner has not explicitly confirmed that bundle
-price. Country pricing (PRICING below) is per service per week, with
+service (study_partners, exam_plan, jamb_test, waec_test) is NGN 1,999
+per week. The all_access bundle is NGN 3,999 per week (owner-confirmed) -
+owner-confirmed psychological pricing from 2026-12-28 (exam
+services are NGN 4,999/week). Country pricing (PRICING below) is per service per week, with
 all_access at double, in each country's currency. Those country amounts
-are treated as approximately the NGN 2,000 equivalent and therefore as a
+are treated as approximately the NGN 1,999 equivalent and therefore as a
 floor: price_for() never returns less than that approximate equivalent,
 even if THINKTANK_PRICING_JSON tries to set a lower amount. A possible
 "stronger-currency +2000 premium" is NOT applied: it is ambiguous
-whether that would mean +NGN 2,000 equivalent or +2,000 units of the
+whether that would mean +NGN 1,999 equivalent or +2,000 units of the
 stronger currency (very different amounts), so it needs owner review /
 clarification before any such premium is charged.
 
@@ -54,11 +53,11 @@ LABEL = gamification.LABEL
 
 BUNDLE_DAYS = 7
 BUNDLE_PRODUCT_CODE = "bundle_7day"
-SERVICE_PRICE_KOBO = 200000         # NGN 2,000 per service per week
-# Owner-confirmed: all_access is NGN 4,000/week.
-BUNDLE_PRICE_KOBO = 400000          # NGN 4,000 all-access per week
+SERVICE_PRICE_KOBO = 199900         # NGN 1,999 per service per week
+# Owner-confirmed: all_access is NGN 3,999/week.
+BUNDLE_PRICE_KOBO = 399900          # NGN 3,999 all-access per week
 ALL_ACCESS = "all_access"
-# Per-service unlocks, each NGN 2,000/week, plus the all_access bundle
+# Per-service unlocks, each NGN 1,999/week, plus the all_access bundle
 # covering every service. price_kobo is the Nigerian (NGN) price; other
 # countries use PRICING / price_for() below.
 SERVICES = {
@@ -72,27 +71,27 @@ SERVICES = {
         "product_code": "exam_plan_7day"},
     "jamb_test": {
         "service_code": "jamb_test", "label": "JAMB Test",
-        "price_kobo": 500000, "category": "national", "days": BUNDLE_DAYS,
+        "price_kobo": 499900, "category": "national", "days": BUNDLE_DAYS,
         "product_code": "jamb_test_7day"},
     "waec_test": {
         "service_code": "waec_test", "label": "WAEC Test",
-        "price_kobo": 500000, "category": "national", "days": BUNDLE_DAYS,
+        "price_kobo": 499900, "category": "national", "days": BUNDLE_DAYS,
         "product_code": "waec_test_7day"},
     **{code: {"service_code": code, "label": label, "price_kobo": price,
               "days": BUNDLE_DAYS, "product_code": code + "_7day",
               "category": cat}
        for code, label, price, cat in [
-           ("bece_test", "BECE Test", 500000, "national"),
-           ("neco_test", "NECO SSCE Test", 500000, "national"),
-           ("nabteb_test", "NABTEB Test", 500000, "national"),
-           ("gce_test", "GCE Test", 500000, "national"),
-           ("postutme_test", "Post-UTME Test", 500000, "national"),
-           ("ijmb_test", "IJMB Test", 500000, "national"),
-           ("jupeb_test", "JUPEB Test", 500000, "national"),
-           ("igcse_test", "Cambridge IGCSE Test", 500000, "international"),
-           ("sat_test", "SAT Test", 500000, "international"),
-           ("ielts_test", "IELTS Test", 500000, "international"),
-           ("toefl_test", "TOEFL Test", 500000, "international")]},
+           ("bece_test", "BECE Test", 499900, "national"),
+           ("neco_test", "NECO SSCE Test", 499900, "national"),
+           ("nabteb_test", "NABTEB Test", 499900, "national"),
+           ("gce_test", "GCE Test", 499900, "national"),
+           ("postutme_test", "Post-UTME Test", 499900, "national"),
+           ("ijmb_test", "IJMB Test", 499900, "national"),
+           ("jupeb_test", "JUPEB Test", 499900, "national"),
+           ("igcse_test", "Cambridge IGCSE Test", 499900, "international"),
+           ("sat_test", "SAT Test", 499900, "international"),
+           ("ielts_test", "IELTS Test", 499900, "international"),
+           ("toefl_test", "TOEFL Test", 499900, "international")]},
     ALL_ACCESS: {
         "service_code": ALL_ACCESS, "label": "All Access",
         "price_kobo": BUNDLE_PRICE_KOBO, "days": BUNDLE_DAYS,
@@ -103,15 +102,15 @@ SERVICE_CODES = tuple(SERVICES)
 # Country pricing: amount is per service per week in that country's
 # currency (all_access is double); minor_units is that amount in the
 # currency's minor unit (100 minor = 1 major for every currency here).
-# Each amount is treated as approximately the NGN 2,000 equivalent and
+# Each amount is treated as approximately the NGN 1,999 equivalent and
 # acts as a floor in price_for(). Override amounts (not below the floor)
 # via THINKTANK_PRICING_JSON, e.g.
 #   {"GH": {"currency": "GHS", "amount": 25}}
 # A country not in this table may be added by the override only with an
-# "ngn_per_unit" rate so the NGN 2,000-equivalent floor can be enforced,
+# "ngn_per_unit" rate so the NGN 1,999-equivalent floor can be enforced,
 # e.g. {"KE": {"currency": "KES", "amount": 200, "ngn_per_unit": 12}}.
 PRICING = {
-    "NG": {"currency": "NGN", "amount": 2000, "minor_units": 200000},
+    "NG": {"currency": "NGN", "amount": 1999, "minor_units": 199900},
     "GH": {"currency": "GHS", "amount": 20, "minor_units": 2000},
     "SL": {"currency": "SLE", "amount": 4, "minor_units": 400},
     "LR": {"currency": "LRD", "amount": 240, "minor_units": 24000},
@@ -1130,7 +1129,7 @@ def _pricing_table():
     number amount is also accepted). Amounts are per service per week.
     The currency of a country already in PRICING cannot be changed by
     the override, and a new country must supply "ngn_per_unit" - both
-    so the NGN 2,000-equivalent floor in price_for() stays enforceable.
+    so the NGN 1,999-equivalent floor in price_for() stays enforceable.
     """
     table = {cc: {"currency": entry["currency"],
                   "amount": Decimal(entry["amount"]),
@@ -1180,7 +1179,7 @@ def _pricing_table():
         if rate is None and base is None:
             raise AdvancedError(
                 "THINKTANK_PRICING_JSON: new country {} needs "
-                "ngn_per_unit so the NGN 2,000-equivalent floor can be "
+                "ngn_per_unit so the NGN 1,999-equivalent floor can be "
                 "enforced.".format(cc))
         table[cc] = {
             "currency": currency,
@@ -1202,14 +1201,14 @@ def price_for(country, service=ALL_ACCESS, service_code=None):
     Returns {country, service_code, currency, amount, minor_units, ...}
     where amount is in major units (e.g. 20 GHS) and minor_units in
     minor units (2000 pesewas). all_access is double the per-service
-    amount. The result is never below approximately the NGN 2,000
-    equivalent per service (NGN 4,000 for all_access): each PRICING
+    amount. The result is never below approximately the NGN 1,999
+    equivalent per service (NGN 3,999 for all_access): each PRICING
     amount is treated as that approximate equivalent and acts as a
     floor, so a lower THINKTANK_PRICING_JSON override is clamped up to
     it (floor_applied says when). Unknown countries fall back to NG/NGN
     pricing rather than risk undercharging. Assumption for owner
     review: no stronger-currency "+2000 premium" is applied - whether
-    that meant +NGN 2,000 equivalent or +2,000 units of the stronger
+    that meant +NGN 1,999 equivalent or +2,000 units of the stronger
     currency is ambiguous and must be clarified before charging it.
     """
     code = _validate_service(service_code if service_code is not None
@@ -1221,15 +1220,22 @@ def price_for(country, service=ALL_ACCESS, service_code=None):
         cc = "NG"
     entry = table[cc]
     per_service = entry["amount"]
+    if cc == "NG" and per_service == 2000:
+        # Legacy override from before the 2026-12-28 price change.
+        per_service = Decimal(1999)
     floor = Decimal(PRICING[cc]["amount"]) if cc in PRICING else Decimal(0)
     if entry.get("ngn_per_unit"):
-        floor = max(floor, Decimal(2000) / entry["ngn_per_unit"])
+        floor = max(floor, Decimal(1999) / entry["ngn_per_unit"])
     floor_applied = per_service < floor
     if floor_applied:
         per_service = floor
     multiplier = 2 if code == ALL_ACCESS else (2.5 if code.endswith("_test") else 1)
     # Round up to whole minor units so rounding never dips below floor.
     minor_units = math.ceil(per_service * Decimal(str(multiplier)) * 100)
+    if cc == "NG" and per_service == 1999:
+        # Exact psychological prices (not simple multiples of ₦1,999).
+        minor_units = (399900 if code == ALL_ACCESS
+                       else 499900 if code.endswith("_test") else 199900)
     amount = Decimal(minor_units) / 100
     return {
         "country": cc,
@@ -1445,14 +1451,14 @@ def redeem_free_week(student_id, now=None, display_name=None,
                    RETURNING free_week_credits""", (sid,)).fetchone()
         if not updated:
             raise AdvancedError(
-                "You have no free-week credits yet. Invite a friend with your referral code and you both earn one - or unlock this week for \u20a62,000/service, or All-Access (Study Partners + Exam Plan) for \u20a64,000/week.", 409)
+                "You have no free-week credits yet. Invite a friend with your referral code and you both earn one - or unlock this week for \u20a61,999/service, or All-Access (Study Partners + Exam Plan) for \u20a63,999/week.", 409)
         remaining = int(updated["free_week_credits"])
     else:
         with gamification._lock:
             profile = gamification._mem["profiles"].get(sid)
             if not profile or profile.get("free_week_credits", 0) <= 0:
                 raise AdvancedError(
-                    "You have no free-week credits yet. Invite a friend with your referral code and you both earn one - or unlock this week for \u20a62,000/service, or All-Access (Study Partners + Exam Plan) for \u20a64,000/week.", 409)
+                    "You have no free-week credits yet. Invite a friend with your referral code and you both earn one - or unlock this week for \u20a61,999/service, or All-Access (Study Partners + Exam Plan) for \u20a63,999/week.", 409)
             profile["free_week_credits"] -= 1
             remaining = profile["free_week_credits"]
     try:

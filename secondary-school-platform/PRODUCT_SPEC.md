@@ -30,7 +30,7 @@ Class × subject × term × topic. Initial subjects are English Language, Genera
 Each topic may include teacher narration, two-presenter podcast, transcript, notes, worked examples, worksheet and quiz. Workflow: source material → learning objectives → script → subject review → voice production → technical pronunciation QA → mastering → approval → publication. Maths/science QA must cover equations, units, symbols, chemical notation and factual accuracy. Generate once and reuse; do not regenerate audio per playback.
 
 ## Pricing and payments
-Configurable topic prices with ₦1,000 minimum. Store NGN amounts as integer kobo. Never trust browser-supplied prices. Unique payment reference tied to student and product; verify status, reference, amount and currency directly with Paystack; validate webhook signatures; process events idempotently; handle failed, pending, refunded and reversed payments. Browser redirect alone never unlocks content.
+Configurable topic prices with ₦999 minimum. Store NGN amounts as integer kobo. Never trust browser-supplied prices. Unique payment reference tied to student and product; verify status, reference, amount and currency directly with Paystack; validate webhook signatures; process events idempotently; handle failed, pending, refunded and reversed payments. Browser redirect alone never unlocks content.
 
 ## UX requirements
 Mobile-first, responsive, accessible, fast and low-bandwidth friendly. Search and class/subject/term filters; clear free-preview, locked, purchased and completed states; continue-learning area; player speed/seek/resume; transcript/notes; accessible labels; loading, empty, offline, pending, failed and error states. No fabricated testimonials, ratings, counters or payment-success states.

@@ -4,10 +4,10 @@ The student chooses a style BEFORE payment, on the topic/lesson page.
 Prices are fixed server-side (never client-supplied) and charged through
 the existing Paystack checkout in payment_orders.create_topic_checkout:
 
-- normal  (product topic_audio_normal):  NGN 1,000 per topic, one clear
+- normal  (product topic_audio_normal):  NGN 999 per topic, one clear
   teaching voice, includes after-exam revision listening (the entitlement
   does not expire, so it remains available after the exam).
-- podcast (product topic_audio_podcast): NGN 2,000 per topic, two hosts
+- podcast (product topic_audio_podcast): NGN 1,999 per topic, two hosts
   taking the topic basic -> advanced -> pro, with Q&A/FAQ and direct AI
   teaching segments.
 
@@ -34,10 +34,10 @@ AUDIO_PRODUCTS = {
         "product_code": "topic_audio_normal",
         "asset_type": "teacher_audio",
         "title": "Normal audio",
-        "price_kobo": 100000,  # NGN 1,000 per topic
-        "price_naira": 1000,
+        "price_kobo": 99900,  # NGN 999 per topic
+        "price_naira": 999,
         "currency": "NGN",
-        "tagline": "Teacher rushed this topic in class? We have got you. One clear voice teaches it again, step by step, until it clicks. Normal audio: \u20a61,000 for this topic.",
+        "tagline": "Teacher rushed this topic in class? We have got you. One clear voice teaches it again, step by step, until it clicks. Normal audio: \u20a6999 for this topic.",
         "video_count": 1,
         "includes": [
             "1. The full topic in audio - taught step by step, so even if NEPA took light or data finished during class, you can still catch up on your phone",
@@ -47,7 +47,7 @@ AUDIO_PRODUCTS = {
             "5. Stream on Think Tank only - press play on this topic page any time; no downloads, so your paid lesson stays safe in your account",
         ],
         "advantages": [
-            "1. The cheapest way in (\u20a61,000) - the full topic in one clear voice, clear and direct",
+            "1. The cheapest way in (\u20a6999) - the full topic in one clear voice, clear and direct",
             "2. Short video only (\u22648 min) - Normal unlocks the Short band; Podcast is the one with Short + Medium + Long",
             "3. Best if you just want this topic taught straight - clear, calm and easy to follow, even in JSS1"],
     },
@@ -56,10 +56,10 @@ AUDIO_PRODUCTS = {
         "product_code": "topic_audio_podcast",
         "asset_type": "podcast_audio",
         "title": "Podcast audio",
-        "price_kobo": 200000,  # NGN 2,000 per topic
-        "price_naira": 2000,
+        "price_kobo": 199900,  # NGN 1,999 per topic
+        "price_naira": 1999,
         "currency": "NGN",
-        "tagline": "The full package: two friendly hosts teach this topic together like a conversation, from basic to pro, so you face WAEC and JAMB calm and prepared. Podcast audio: \u20a62,000 for this topic.",
+        "tagline": "The full package: two friendly hosts teach this topic together like a conversation, from basic to pro, so you face WAEC and JAMB calm and prepared. Podcast audio: \u20a61,999 for this topic.",
         "video_count": 3,
         "includes": [
             "1. Two-host conversation, basic to advanced to pro - start from where you are, even if this topic confused you in class, and finish ready for harder questions",
@@ -107,7 +107,7 @@ def normalise_audio_style(value, default=NORMAL):
     """Clean a client-supplied style; unknown values fail closed.
 
     None/empty falls back to `default` so older clients that post no
-    choice keep working (they get Normal at NGN 1,000). The lesson page
+    choice keep working (they get Normal at NGN 999). The lesson page
     always sends the student's explicit choice.
     """
     if value is None or (isinstance(value, str) and not value.strip()):
@@ -119,7 +119,7 @@ def normalise_audio_style(value, default=NORMAL):
     if style not in AUDIO_PRODUCTS:
         raise AudioLessonError(
             "invalid_audio_style",
-            "Choose your style: Normal audio (\u20a61,000, one clear voice + Short video) or Podcast audio (\u20a62,000, two hosts + Short, Medium and Long videos).", 400)
+            "Choose your style: Normal audio (\u20a6999, one clear voice + Short video) or Podcast audio (\u20a61,999, two hosts + Short, Medium and Long videos).", 400)
     return style
 
 

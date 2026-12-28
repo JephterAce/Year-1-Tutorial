@@ -103,7 +103,7 @@ def create_attempt(student_id, assessment_id, question_count):
                 (student_id, assessment_id, assessment["class_level"])).fetchone()
             if not owned:
                 raise AttemptError("entitlement_required",
-                                   "Unlock a topic in this subject first - Normal audio \u20a61,000/topic or Podcast \u20a62,000/topic - then come back and test yourself.", 402)
+                                   "Unlock a topic in this subject first - Normal audio \u20a6999/topic or Podcast \u20a61,999/topic - then come back and test yourself.", 402)
         conn.execute("SELECT id FROM students WHERE id=%s FOR UPDATE", (student_id,))
         existing = conn.execute(
             """SELECT id, time_limit_seconds FROM assessment_attempts

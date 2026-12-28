@@ -577,8 +577,8 @@ def start_assessment_attempt(attempt_id):
         try:
             if not has_service(student_id, service):
                 return jsonify({"error": "bundle_required",
-                                "message": "This is TEST DRILLER - where you practise under real exam pressure before the real day, so you walk in calm and ready. This exam needs its own weekly pass: \u20a65,000/week for this exam. What you get: 1. Timed exam-style practice - feel the clock now, not for the first time in the hall. 2. Original practice questions in exam style - not past questions of any examination body. 3. Scores and review after every test - see exactly what to fix, one step at a time. Module after-tests stay free.",
-                                "price_kobo": _exam.get("price_kobo", 200000), "service_code": service}), 402
+                                "message": "This is TEST DRILLER - where you practise under real exam pressure before the real day, so you walk in calm and ready. This exam needs its own weekly pass: \u20a64,999/week for this exam. What you get: 1. Timed exam-style practice - feel the clock now, not for the first time in the hall. 2. Original practice questions in exam style - not past questions of any examination body. 3. Scores and review after every test - see exactly what to fix, one step at a time. Module after-tests stay free.",
+                                "price_kobo": _exam.get("price_kobo", 499900), "service_code": service}), 402
         except Exception:
             app.logger.exception("Bundle check failed")
             return jsonify({"error": "bundle_unavailable"}), 503
@@ -1766,8 +1766,8 @@ def request_topic_audio(topic_id, audio_style):
                     "error": "audio_not_entitled",
                     "message": f"This topic is still locked - unlock "
                                f"{AUDIO_PRODUCTS[style]['title'].lower()} for it first. "
-                               "Normal audio is \u20a61,000 (one clear voice + Short "
-                               "video); Podcast audio is \u20a62,000 (two hosts + "
+                               "Normal audio is \u20a6999 (one clear voice + Short "
+                               "video); Podcast audio is \u20a61,999 (two hosts + "
                                "Short, Medium and Long videos, notes and transcript). "
                                "Stream on Think Tank only - learn on your phone, "
                                "any time, even when class was rushed."}), 403
@@ -1986,7 +1986,7 @@ def podcast_transcript(topic_id):
                 (student["student_id"], topic_id)).fetchone()
             if not entitled:
                 return jsonify({"error": "podcast_not_entitled",
-                                "message": "Transcript and study notes come with Podcast audio (\u20a62,000 for this topic): 1. Read the full transcript on site - revise quietly and save data. 2. Study notes with memory tricks and exam traps - the key points, without replaying everything. 3. Two hosts, basic to pro, plus Short + Medium + Long videos. Stream/read on Think Tank only - no downloads."}), 403
+                                "message": "Transcript and study notes come with Podcast audio (\u20a61,999 for this topic): 1. Read the full transcript on site - revise quietly and save data. 2. Study notes with memory tricks and exam traps - the key points, without replaying everything. 3. Two hosts, basic to pro, plus Short + Medium + Long videos. Stream/read on Think Tank only - no downloads."}), 403
         from audio_scripts import find_script
         from video_lessons import build_podcast_notes
         record = find_script(topic["subject_slug"], topic["class_level"],
@@ -2653,7 +2653,7 @@ def exam_resources_catalogue():
         from advanced import has_service
         if not has_service(student_id, meta["service_code"]):
             return jsonify({"error": "bundle_required",
-                            "message": meta["label"] + " study resources need this exam's weekly pass (\u20a65,000/week for this exam). Inside: 1. A focused 30-minute study session - core teaching, worked solutions and timed drills. 2. Basic, Advanced and Pro tiers - start where you are and build up step by step. 3. Exam traps and memory hooks - so the tricky questions examiners set will not catch you out. TEST DRILLER is simulated preparation with original practice questions in exam style - not past questions of any examination body.",
+                            "message": meta["label"] + " study resources need this exam's weekly pass (\u20a64,999/week for this exam). Inside: 1. A focused 30-minute study session - core teaching, worked solutions and timed drills. 2. Basic, Advanced and Pro tiers - start where you are and build up step by step. 3. Exam traps and memory hooks - so the tricky questions examiners set will not catch you out. TEST DRILLER is simulated preparation with original practice questions in exam style - not past questions of any examination body.",
                             "price_kobo": meta["price_kobo"],
                             "service_code": meta["service_code"]}), 402
     try:
@@ -2714,7 +2714,7 @@ def start_test_centre_attempt():
         _exam = _EXAMS.get(str(data.get("exam")).upper())
         if _exam and not has_service(student_id, _exam["service_code"]):
             return jsonify({"error": "bundle_required",
-                            "message": _exam["label"] + " TEST needs its own weekly pass (\u20a65,000/week for this exam). Inside: 1. Timed practice under exam rules - train your speed before the real day. 2. Original practice questions in exam style - not past questions of any examination body. 3. Instant score and review - know your weak topics and fix them one at a time, instead of cramming blindly.",
+                            "message": _exam["label"] + " TEST needs its own weekly pass (\u20a64,999/week for this exam). Inside: 1. Timed practice under exam rules - train your speed before the real day. 2. Original practice questions in exam style - not past questions of any examination body. 3. Instant score and review - know your weak topics and fix them one at a time, instead of cramming blindly.",
                             "price_kobo": _exam["price_kobo"],
                             "service_code": _exam["service_code"]}), 402
     try:
@@ -3077,8 +3077,8 @@ def _advanced(call, status=200, paid=False):
     try:
         if paid and not has_service(sid, paid if isinstance(paid, str) else "all_access"):
             return jsonify({"error": "bundle_required",
-                            "message": "This is a weekly service - \u20a62,000/week for one service, or All-Access at \u20a64,000/week for both. What you get: 1. Study Partners - find a study partner in your class, set weekly goals and encourage each other, so you never read alone and give up. 2. Exam Plan - a countdown to your JAMB/WAEC date with daily practice picked for you, so revision happens a little each day, not by cramming the night before. All-Access covers Study Partners + Exam Plan together.",
-                            "price_kobo": 200000}), 402
+                            "message": "This is a weekly service - \u20a61,999/week for one service, or All-Access at \u20a63,999/week for both. What you get: 1. Study Partners - find a study partner in your class, set weekly goals and encourage each other, so you never read alone and give up. 2. Exam Plan - a countdown to your JAMB/WAEC date with daily practice picked for you, so revision happens a little each day, not by cramming the night before. All-Access covers Study Partners + Exam Plan together.",
+                            "price_kobo": 199900}), 402
         return jsonify(call(sid, name, cls)), status
     except AdvancedError as exc:
         return jsonify({"error": "advanced_error", "message": str(exc)}), exc.status

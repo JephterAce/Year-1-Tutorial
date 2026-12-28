@@ -11,25 +11,25 @@ HELP = [
     (r"my status|my access|expired|when does.*end|my links|join link",
      "Tap Account to see your access and expiry, then Modules for your topics. If access ended, renew from the topic or service page and your days add on top."),
     (r"price|cost|pay|how much|naira|₦",
-     "Here are the exact prices, champion: Normal audio ₦1,000 per topic "
-     "(with Short video), Podcast ₦2,000 per topic (Short, Medium and Long "
-     "videos), Fun Zone ₦2,000 per week per service, All-Access ₦4,000 per "
+     "Here are the exact prices, champion: Normal audio ₦999 per topic "
+     "(with Short video), Podcast ₦1,999 per topic (Short, Medium and Long "
+     "videos), Fun Zone ₦1,999 per week per service, All-Access ₦3,999 per "
      "week for Study Partners and Exam Plan, and each examination practice "
-     "₦5,000 per week. You only pay for what you choose, no wahala."),
+     "₦4,999 per week. You only pay for what you choose, no wahala."),
     (r"podcast|normal audio|audio|listen",
      "Normal audio is one calm teacher explaining the topic step by step, "
-     "₦1,000 per topic with the Short video. Podcast is two hosts teaching "
-     "from basic to pro with questions and answers, ₦2,000 per topic with "
+     "₦999 per topic with the Short video. Podcast is two hosts teaching "
+     "from basic to pro with questions and answers, ₦1,999 per topic with "
      "Short, Medium and Long videos. Both play inside Think Tank after "
      "payment, stream only."),
     (r"fun zone|game|battle|streak|leaderboard",
      "Fun Zone na where learning turn play: daily challenges, battles, "
-     "streaks, badges and leaderboards, ₦2,000 per week per service. "
+     "streaks, badges and leaderboards, ₦1,999 per week per service. "
      "Open Fun Zone from the menu and start with today's challenge."),
     (r"exam|jamb|waec|bece|neco|test driller|practice",
      "TEST DRILLER is your exam practice ground: original exam-style "
      "questions, not copied past questions, for JAMB, WAEC, BECE, NECO and "
-     "more, ₦5,000 per week for each examination. Open TEST DRILLER and "
+     "more, ₦4,999 per week for each examination. Open TEST DRILLER and "
      "pick your exam to begin."),
     (r"register|sign up|account|login|sign in|password",
      "Welcome! Tap Account, create your account with your class, verify "

@@ -13,6 +13,6 @@ class ExamResourcesTest(unittest.TestCase):
             self.assertTrue(s["traps"])
     def test_intl_and_topic(self):
         s = er.session("SAT","general-mathematics","pro")
-        self.assertEqual(s["price_kobo"],500000)
+        self.assertEqual(s["price_kobo"],499900)
         self.assertTrue(er.topics_for("biology"))
 if __name__=="__main__": unittest.main()

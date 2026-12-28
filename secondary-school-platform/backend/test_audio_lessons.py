@@ -86,8 +86,8 @@ def checkout(calls, seen, owned=False, **kwargs):
 
 class AudioCatalogTests(unittest.TestCase):
     def test_prices_are_fixed_server_side(self):
-        self.assertEqual(AUDIO_PRODUCTS["normal"]["price_kobo"], 100000)
-        self.assertEqual(AUDIO_PRODUCTS["podcast"]["price_kobo"], 200000)
+        self.assertEqual(AUDIO_PRODUCTS["normal"]["price_kobo"], 99900)
+        self.assertEqual(AUDIO_PRODUCTS["podcast"]["price_kobo"], 199900)
         self.assertIn("After-exam", " ".join(AUDIO_PRODUCTS["normal"]["includes"]))
         podcast = " ".join(AUDIO_PRODUCTS["podcast"]["includes"]).lower()
         for phrase in ("two-host", "basic", "advanced", "pro", "q&a", "ai teaching"):
@@ -105,7 +105,7 @@ class AudioCatalogTests(unittest.TestCase):
         self.assertTrue(by_style["normal"]["owned"])
         self.assertEqual(by_style["podcast"]["audio_status"], "pending")
         self.assertIn("audio pending", by_style["podcast"]["audio_status_label"].lower())
-        self.assertEqual(by_style["podcast"]["price_naira"], 2000)
+        self.assertEqual(by_style["podcast"]["price_naira"], 1999)
 
     def test_seed_covers_218_topics_both_styles_all_pending(self):
         slots = build_seed_metadata()
@@ -147,22 +147,22 @@ class UploadValidationTests(unittest.TestCase):
 
 
 class TopicAudioCheckoutTests(unittest.TestCase):
-    def test_normal_checkout_charges_1000_not_topic_price(self):
+    def test_normal_checkout_charges_999_not_topic_price(self):
         calls, seen = [], {}
         result = checkout(calls, seen, audio_style="normal")
-        self.assertEqual(result["amount_kobo"], 100000)
-        self.assertEqual(seen["amount"], 100000)
+        self.assertEqual(result["amount_kobo"], 99900)
+        self.assertEqual(seen["amount"], 99900)
         self.assertEqual(seen["metadata"]["audio_style"], "normal")
         insert = [c for c in calls if c[0].startswith("INSERT INTO payment_transactions")]
         self.assertIn("topic_audio_normal", insert[0][1])
         self.assertIn("normal", insert[0][1])
 
-    def test_podcast_checkout_charges_2000(self):
+    def test_podcast_checkout_charges_1999(self):
         calls, seen = [], {}
         result = checkout(calls, seen, audio_style="podcast")
-        self.assertEqual(result["amount_kobo"], 200000)
+        self.assertEqual(result["amount_kobo"], 199900)
         self.assertEqual(result["product_code"], "topic_audio_podcast")
-        self.assertEqual(seen["amount"], 200000)
+        self.assertEqual(seen["amount"], 199900)
 
     def test_no_choice_defaults_to_normal_and_bad_choice_rejected(self):
         calls, seen = [], {}
@@ -189,18 +189,18 @@ class FrontendChoiceCardTests(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         lesson = (root / "frontend" / "lesson.html").read_text()
         for phrase in ("You pay only for the style you choose", "audio_style",
-                       "audio_status_label", "₦1,000", "₦2,000",
+                       "audio_status_label", "₦999", "₦1,999",
                        "Lesson notes",
                        "AI-drafted, unofficial, not NERDC-authorised",
                        "Video recommendations", "Short (8 min or less)",
                        "Medium (9–25 min)", "Long (26+ min)",
-                       "Normal (₦1,000) unlocks Short",
-                       "Podcast (₦2,000) unlocks Short + Medium + Long",
+                       "Normal (₦999) unlocks Short",
+                       "Podcast (₦1,999) unlocks Short + Medium + Long",
                        "basic to advanced to pro", "exam traps"):
             self.assertIn(phrase, lesson)
         modules = (root / "frontend" / "modules.html").read_text()
-        self.assertIn("Normal audio — ₦1,000 per topic", modules)
-        self.assertIn("Podcast audio — ₦2,000 per topic", modules)
+        self.assertIn("Normal audio — ₦999 per topic", modules)
+        self.assertIn("Podcast audio — ₦1,999 per topic", modules)
 
 
 if __name__ == "__main__":

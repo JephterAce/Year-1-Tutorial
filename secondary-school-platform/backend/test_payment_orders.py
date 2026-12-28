@@ -161,20 +161,20 @@ class BundleCheckoutTests(unittest.TestCase):
                 "student-1", opener=paystack_opener(seen), **kwargs)
 
     def test_bundle_checkout_is_server_priced_weekly_bundle_with_null_topic(self):
-        # Default service_code='all_access', country='NG': NGN 400000 kobo.
-        self.assertEqual(WEEKLY_BUNDLE_AMOUNT_KOBO, 200000)
-        self.assertEqual(WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO, 400000)
+        # Default service_code='all_access', country='NG': NGN 399900 kobo.
+        self.assertEqual(WEEKLY_BUNDLE_AMOUNT_KOBO, 199900)
+        self.assertEqual(WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO, 399900)
         self.assertEqual(WEEKLY_BUNDLE_PRODUCT_CODE, "weekly_bundle")
         calls, seen = [], {}
         result = self.checkout(calls, seen)
-        self.assertEqual(seen["body"]["amount"], 400000)
+        self.assertEqual(seen["body"]["amount"], 399900)
         self.assertEqual(seen["body"]["currency"], "NGN")
         self.assertEqual(seen["body"]["email"], "student@example.com")
         self.assertEqual(seen["body"]["reference"], result["reference"])
         self.assertEqual(seen["body"]["metadata"]["service_code"], "all_access")
         self.assertEqual(seen["body"]["metadata"]["country"], "NG")
-        self.assertEqual(result["amount_kobo"], 400000)
-        self.assertEqual(result["amount_minor"], 400000)
+        self.assertEqual(result["amount_kobo"], 399900)
+        self.assertEqual(result["amount_minor"], 399900)
         self.assertEqual(result["currency"], "NGN")
         self.assertEqual(result["service_code"], "all_access")
         self.assertEqual(result["country"], "NG")
@@ -188,19 +188,19 @@ class BundleCheckoutTests(unittest.TestCase):
         self.assertIn("service_code", sql)
         self.assertIn("country", sql)
         self.assertEqual(params[:7], ("student-1", "weekly_bundle",
-                                      result["reference"], 400000, "NGN",
+                                      result["reference"], 399900, "NGN",
                                       "all_access", "NG"))
         # Terms also encoded in provider_payload for pre-column fulfilment.
         self.assertEqual(params[7].obj["service_code"], "all_access")
 
-    def test_per_service_checkout_is_ngn_200000(self):
+    def test_exam_checkout_is_ngn_499900(self):
         calls, seen = [], {}
         result = self.checkout(calls, seen, service_code="jamb_test")
-        self.assertEqual(seen["body"]["amount"], 200000)
-        self.assertEqual(result["amount_kobo"], 200000)
+        self.assertEqual(seen["body"]["amount"], 499900)
+        self.assertEqual(result["amount_kobo"], 499900)
         self.assertEqual(result["service_code"], "jamb_test")
         inserts = [(sql, p) for sql, p in calls if sql.startswith("INSERT INTO payment_transactions")]
-        self.assertEqual(inserts[0][1][3:7], (200000, "NGN", "jamb_test", "NG"))
+        self.assertEqual(inserts[0][1][3:7], (499900, "NGN", "jamb_test", "NG"))
 
     def test_other_currency_minor_units_come_from_price_for(self):
         # Mirrors advanced.price_for(country, service=..., service_code=...)
@@ -248,14 +248,14 @@ class BundleCheckoutTests(unittest.TestCase):
         calls, seen = [], {}
         result = self.checkout(calls, seen, service_code="waec_test",
                                columns=LEGACY_COLUMNS)
-        self.assertEqual(result["amount_kobo"], 200000)
+        self.assertEqual(result["amount_kobo"], 499900)
         inserts = [(sql, p) for sql, p in calls if sql.startswith("INSERT INTO payment_transactions")]
         sql, params = inserts[0]
         self.assertNotIn("service_code", sql)
         self.assertNotIn("country", sql)
         self.assertIn("product_code", sql)
         self.assertEqual(params[:5], ("student-1", "weekly_bundle",
-                                      result["reference"], 200000, "NGN"))
+                                      result["reference"], 499900, "NGN"))
         # Service survives in provider_payload for fulfilment.
         self.assertEqual(params[5].obj["service_code"], "waec_test")
         self.assertEqual(params[5].obj["country"], "NG")
@@ -310,7 +310,7 @@ class BundleCheckoutTests(unittest.TestCase):
                         clear=True), \
                 patch.object(payment_orders, "connection", lambda: FakeConnection(calls)):
             result = create_bundle_checkout("student-1", opener=paystack_opener(seen))
-        self.assertEqual(result["amount_kobo"], 400000)  # all_access default
+        self.assertEqual(result["amount_kobo"], 399900)  # all_access default
 
     def test_bundle_checkout_requires_eligible_student(self):
         calls, seen = [], {}

@@ -278,10 +278,10 @@ class AdvancedTests(unittest.TestCase):
         self.assertFalse(self.a.has_bundle("s1"))
         status = self.a.bundle_status("s1")
         self.assertFalse(status["active"])
-        # all_access bundle: NGN 4,000/week (owner-confirmed).
-        self.assertEqual(status["price_kobo"], 400000)
-        self.assertEqual(status["price_naira"], 4000)
-        self.assertEqual(self.a.BUNDLE_PRICE_KOBO, 400000)
+        # all_access bundle: NGN 3,999/week (owner-confirmed).
+        self.assertEqual(status["price_kobo"], 399900)
+        self.assertEqual(status["price_naira"], 3999)
+        self.assertEqual(self.a.BUNDLE_PRICE_KOBO, 399900)
         self.assertEqual(status["bundle_days"], 7)
         now = datetime(2027, 1, 1, tzinfo=timezone.utc)
         first = self.a.grant_bundle("s1", "paystack", "ref-1", now=now)
@@ -336,13 +336,13 @@ class AdvancedTests(unittest.TestCase):
              "ijmb_test", "jupeb_test", "igcse_test", "sat_test",
              "ielts_test", "toefl_test", "all_access"})
         for code in ("study_partners", "exam_plan"):
-            self.assertEqual(self.a.SERVICES[code]["price_kobo"], 200000)
+            self.assertEqual(self.a.SERVICES[code]["price_kobo"], 199900)
         for code in self.a.SERVICES:
             if code.endswith("_test"):
-                self.assertEqual(self.a.SERVICES[code]["price_kobo"], 500000, code)
+                self.assertEqual(self.a.SERVICES[code]["price_kobo"], 499900, code)
             self.assertEqual(self.a.SERVICES[code]["days"], 7)
         self.assertEqual(self.a.SERVICES["all_access"]["price_kobo"],
-                         400000)
+                         399900)
 
     def test_single_service_grant_status_and_parallel_stacking(self):
         self._student("s1", "Adaeze Bello")
@@ -364,13 +364,13 @@ class AdvancedTests(unittest.TestCase):
         services = granted["services"]
         self.assertEqual(set(services), set(self.a.SERVICES))
         self.assertTrue(services["jamb_test"]["active"])
-        self.assertEqual(services["jamb_test"]["price_kobo"], 500000)
+        self.assertEqual(services["jamb_test"]["price_kobo"], 499900)
         self.assertEqual(services["jamb_test"]["expires_at"],
                          (now + timedelta(days=7)).isoformat())
         self.assertFalse(services["waec_test"]["active"])
         self.assertIsNone(services["waec_test"]["expires_at"])
         self.assertFalse(services["all_access"]["active"])
-        self.assertEqual(services["all_access"]["price_kobo"], 400000)
+        self.assertEqual(services["all_access"]["price_kobo"], 399900)
         self.assertEqual(granted["entitlements"][0]["service_code"],
                          "jamb_test")
         # Replay same ref+service is idempotent; same ref, another
@@ -454,7 +454,7 @@ class AdvancedTests(unittest.TestCase):
     # --- country pricing ---------------------------------------------------------------
     def test_pricing_table_and_price_for(self):
         expected = {  # country: (currency, per-service, all-access)
-            "NG": ("NGN", 2000, 4000), "GH": ("GHS", 20, 40),
+            "NG": ("NGN", 1999, 3999), "GH": ("GHS", 20, 40),
             "SL": ("SLE", 4, 8), "LR": ("LRD", 240, 480),
             "GM": ("GMD", 100, 200)}
         self.assertEqual(set(self.a.PRICING), set(expected))
@@ -464,9 +464,10 @@ class AdvancedTests(unittest.TestCase):
             self.assertEqual(self.a.PRICING[country]["minor_units"],
                              amount * 100)
             one = self.a.price_for(country, "jamb_test")
+            exam = 4999 if country == "NG" else amount * 2.5
             self.assertEqual(
                 (one["currency"], one["amount"], one["minor_units"]),
-                (currency, amount * 2.5, amount * 250))
+                (currency, exam, int(exam * 100)))
             self.assertFalse(one["floor_applied"])
             all_access = self.a.price_for(country, "all_access")
             self.assertEqual(
@@ -476,12 +477,12 @@ class AdvancedTests(unittest.TestCase):
         self.assertEqual(self.a.price_for("gh", "exam_plan")["amount"], 20)
         unknown = self.a.price_for("XX", "exam_plan")
         self.assertEqual((unknown["country"], unknown["currency"],
-                          unknown["amount"]), ("NG", "NGN", 2000))
+                          unknown["amount"]), ("NG", "NGN", 1999))
         with self.assertRaises(self.a.AdvancedError):
             self.a.price_for("NG", "tutoring")
 
     def test_pricing_env_override_and_floor(self):
-        # Raising a price works; lowering below the NGN 2,000-equivalent
+        # Raising a price works; lowering below the NGN 1,999-equivalent
         # floor (the PRICING amount) is clamped back up to it.
         override = {"GH": {"currency": "GHS", "amount": 25},
                     "NG": 1500, "SL": {"amount": 1}}
@@ -492,7 +493,7 @@ class AdvancedTests(unittest.TestCase):
             self.assertEqual(
                 self.a.price_for("GH", "all_access")["amount"], 50)
             ng = self.a.price_for("NG", "jamb_test")
-            self.assertEqual(ng["amount"], 5000)
+            self.assertEqual(ng["amount"], 4999)
             self.assertTrue(ng["floor_applied"])
             sl = self.a.price_for("SL", "all_access")
             self.assertEqual(sl["amount"], 8)  # floor 4, doubled
@@ -501,12 +502,12 @@ class AdvancedTests(unittest.TestCase):
             self.assertEqual(self.a.price_for("GM", "jamb_test")["amount"],
                              250)
         # A new country needs an NGN rate so the floor can be enforced:
-        # 100 units at NGN 10/unit is below NGN 2,000, so it clamps.
+        # 100 units at NGN 10/unit is below NGN 1,999, so it clamps.
         with mock.patch.dict(os.environ, {"THINKTANK_PRICING_JSON":
                 json.dumps({"KE": {"currency": "KES", "amount": 100,
                                    "ngn_per_unit": 10}})}):
             ke = self.a.price_for("KE", "jamb_test")
-            self.assertEqual((ke["currency"], ke["amount"]), ("KES", 500))
+            self.assertEqual((ke["currency"], ke["amount"]), ("KES", 499.75))
             self.assertTrue(ke["floor_applied"])
         # Invalid overrides fail loudly instead of undercharging.
         for bad in ("not json", json.dumps({"KE": {"currency": "KES",

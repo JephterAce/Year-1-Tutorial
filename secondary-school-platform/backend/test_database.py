@@ -144,8 +144,8 @@ class BundleFulfilmentTests(unittest.TestCase):
                              for s, _ in calls))
 
     def test_per_service_fulfilment_grants_that_service(self):
-        payment = bundle_payment(service_code="jamb_test", amount_kobo=200000)
-        result, calls = self.fulfil(payment, verified(amount=200000))
+        payment = bundle_payment(service_code="jamb_test", amount_kobo=499900)
+        result, calls = self.fulfil(payment, verified(amount=499900))
         self.assertEqual(result["service_code"], "jamb_test")
         sql, params = next((s, p) for s, p in calls
                            if s.startswith("INSERT INTO bundle_entitlements"))

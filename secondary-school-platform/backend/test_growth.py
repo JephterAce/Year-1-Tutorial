@@ -30,11 +30,11 @@ def assert_clean_copy(test, text):
 class TemplateTests(unittest.TestCase):
     def test_exact_prices(self):
         self.assertEqual(growth.PRICES, {
-            "normal_audio": "\u20a61,000",
-            "podcast_audio": "\u20a62,000",
-            "exam_pass": "\u20a65,000/week",
-            "all_access": "\u20a64,000/week",
-            "fun_service": "\u20a62,000/service",
+            "normal_audio": "\u20a6999",
+            "podcast_audio": "\u20a61,999",
+            "exam_pass": "\u20a64,999/week",
+            "all_access": "\u20a63,999/week",
+            "fun_service": "\u20a61,999/service",
         })
 
     def test_welcome_sequence_is_three_with_delays(self):
@@ -64,12 +64,12 @@ class TemplateTests(unittest.TestCase):
     def test_podcast_owner_not_sold_normal_and_vice_versa(self):
         rendered = growth.render_email("welcome_1", CONTEXT,
                                        owned=["podcast_audio"])
-        self.assertNotIn("\u20a61,000", rendered["body"])
-        self.assertNotIn("\u20a62,000", rendered["body"])
+        self.assertNotIn("\u20a6999", rendered["body"])
+        self.assertNotIn("\u20a61,999", rendered["body"])
         rendered = growth.render_email("welcome_1", CONTEXT,
                                        owned=["normal_audio"])
-        self.assertNotIn("\u20a61,000", rendered["body"])
-        self.assertIn("\u20a62,000", rendered["body"])
+        self.assertNotIn("\u20a6999", rendered["body"])
+        self.assertIn("\u20a61,999", rendered["body"])
 
     def test_all_access_owner_not_sold_fun_service(self):
         rendered = growth.render_email("weekly_motivation", CONTEXT,
@@ -274,8 +274,8 @@ class ReferralTests(unittest.TestCase):
         self.assertLessEqual(len(copy["push"]["title"]), 60)
         self.assertLessEqual(len(copy["push"]["body"]), 180)
         self.assertIn("free-week credit", copy["push"]["body"])
-        self.assertIn("\u20a62,000/service", copy["push"]["body"])
-        self.assertIn("\u20a64,000/week", copy["push"]["body"])
+        self.assertIn("\u20a61,999/service", copy["push"]["body"])
+        self.assertIn("\u20a63,999/week", copy["push"]["body"])
         for text in (copy["push"]["body"], copy["email"]["body"],
                      copy["whatsapp_text"], copy["telegram_text"]):
             assert_clean_copy(self, text)
@@ -330,7 +330,7 @@ class ExamCampaignTests(unittest.TestCase):
         result = growth.render_exam_campaign(
             "JAMB", "2027-01-31", today="2027-01-01",
             context={"first_name": "Ada"})
-        self.assertIn("\u20a65,000/week", result["email"]["body"])
+        self.assertIn("\u20a64,999/week", result["email"]["body"])
         self.assertIn("not past questions", result["email"]["body"])
         assert_clean_copy(self, result["email"]["body"])
         owned = growth.render_exam_campaign(
@@ -424,7 +424,7 @@ class FeatureTests(unittest.TestCase):
         self.assertIn("not downloads", plan["note"])
         copy = growth.low_data_copy("Ada", "very_low")
         assert_clean_copy(self, copy["email"]["body"])
-        self.assertIn("\u20a62,000", copy["email"]["body"])
+        self.assertIn("\u20a61,999", copy["email"]["body"])
         owned = growth.low_data_copy("Ada", "low",
                                      owned=["podcast_audio"])
         self.assertNotIn("\u20a6", owned["email"]["body"])
@@ -446,12 +446,12 @@ class FeatureTests(unittest.TestCase):
 
     def test_subject_bundle_quote_no_invented_discount(self):
         quote = growth.subject_bundle_quote("science", 10)
-        self.assertEqual(quote["unit_price"], "\u20a61,000")
-        self.assertEqual(quote["total"], "\u20a610,000")
+        self.assertEqual(quote["unit_price"], "\u20a6999")
+        self.assertEqual(quote["total"], "\u20a69,990")
         self.assertFalse(quote["discount_applied"])
         podcast = growth.subject_bundle_quote(
             "science", 10, style="podcast_audio")
-        self.assertEqual(podcast["total"], "\u20a620,000")
+        self.assertEqual(podcast["total"], "\u20a619,990")
         owned = growth.subject_bundle_copy(
             "Ada", "science", 10, owned=["podcast_audio"],
             style="podcast_audio")
@@ -504,7 +504,7 @@ class RouteTests(unittest.TestCase):
         payload = response.get_json()
         self.assertTrue(payload["sending_enabled"])
         self.assertEqual(payload["prices"]["exam_pass"],
-                         "\u20a65,000/week")
+                         "\u20a64,999/week")
 
     def test_preview_kinds_and_errors(self):
         cases = [

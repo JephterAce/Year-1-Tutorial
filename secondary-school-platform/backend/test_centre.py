@@ -57,16 +57,16 @@ EXAM_SUBJECTS = {"JAMB": SUBJECTS, "WAEC": SUBJECTS, "BECE": JSS_SUBJECTS,
  "IELTS": [x for x in SUBJECTS if x[0]=="english-language"],
  "TOEFL": [x for x in SUBJECTS if x[0]=="english-language"]}
 # Each exam is its own section/tab/product: ALL examination practices
-# NGN5,000/week each (owner correction), national and international.
-# All-Access (NGN4,000) covers Study Partners + Exam Plan only.
+# NGN 4,999/week each (owner correction), national and international.
+# All-Access (NGN 3,999) covers Study Partners + Exam Plan only.
 EXAMS = {}
 for _code,_label in [("JAMB","JAMB"),("WAEC","WAEC"),("BECE","BECE"),("NECO","NECO SSCE"),
  ("NABTEB","NABTEB"),("GCE","GCE (WAEC/NECO private)"),("POSTUTME","Post-UTME"),
  ("IJMB","IJMB"),("JUPEB","JUPEB")]:
-    EXAMS[_code]={"code":_code,"label":_label,"category":"national","price_kobo":500000,
+    EXAMS[_code]={"code":_code,"label":_label,"category":"national","price_kobo":499900,
                   "service_code":_code.lower()+"_test"}
 for _code,_label in [("IGCSE","Cambridge IGCSE"),("SAT","SAT"),("IELTS","IELTS"),("TOEFL","TOEFL")]:
-    EXAMS[_code]={"code":_code,"label":_label,"category":"international","price_kobo":500000,
+    EXAMS[_code]={"code":_code,"label":_label,"category":"international","price_kobo":499900,
                   "service_code":_code.lower()+"_test"}
 CLASSES = ("JSS1","JSS2","JSS3","SS1","SS2","SS3")
 RULES = [

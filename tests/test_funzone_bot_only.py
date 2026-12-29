@@ -32,10 +32,11 @@ class T(unittest.TestCase):
   bodies=" ".join(b for _,b,_ in self.sent)
   self.assertIn("2,999",bodies)
   # rotation covered all three
-  self.assertEqual(len(app.GROUP_NOTICES),3)
+  self.assertEqual(len(app.GROUP_NOTICES),8)
   self.assertIn("4,999",app.GROUP_NOTICES[1]); self.assertIn("12,999",app.GROUP_NOTICES[1])
   self.assertIn("/funzone",app.GROUP_NOTICES[0]); self.assertIn("daily plant quiz",app.GROUP_NOTICES[2].lower())
  def test_notice_not_due_within_2_days(self):
+  app.db("INSERT INTO meta (k,v) VALUES ('group_notice_last',?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(app.now().isoformat(),))
   self.assertFalse(app.group_notice_job())
  def test_daily_posts_no_funzone_group(self):
   with mock.patch.object(app,"tg",return_value={"ok":True}):

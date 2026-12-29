@@ -46,12 +46,11 @@ class T(unittest.TestCase):
   app.db("DELETE FROM meta WHERE k IN ('group_notice_last','group_notice_idx')")
   self.assertTrue(app.group_notice_job())
   first=[b for c,b,_ in self.sent if str(c).startswith("-100")]
-  self.assertTrue(all("Side Hustle" in b for b in first))
+  self.assertTrue(all("Free Demo Access" in b and "Side Hustle" in b for b in first))
   app.db("DELETE FROM meta WHERE k='group_notice_last'");self.sent=[]
   self.assertTrue(app.group_notice_job())
   second=[b for c,b,_ in self.sent if str(c).startswith("-100")]
-  self.assertTrue(all("Offers" in b for b in second))
-  self.assertTrue(all("type it" in b or "type /offers" in b for b in second))
+  self.assertTrue(all("Side Hustle" in b for b in second))
  def test_declutter(self):
   self.assertNotIn("Exam Crash",str(app.level_keyboard()));self.assertIn("Offers",str(app.level_keyboard()))
   self.assertNotIn("Exam Crash Pass",str(app.funzone_pass_markup(1)))

@@ -956,7 +956,26 @@ OFFERS_SCRIPTS = [
  "Hello, my people. Do not wait until revision week to discover what you needed. Browse <b>Offers</b> now, while choosing is still calm.\n{guide}\n{cta}",
  "Welcome home, scholar. One list, eight doors, and every door leads somewhere useful. Tap <b>Offers</b>, type your number, and walk in.\n{guide}\n{cta}",
 ]
-SCRIPT_POOLS = {"side_hustle": SIDE_HUSTLE_SCRIPTS, "offers": OFFERS_SCRIPTS}
+
+FREE_TASTING_SCRIPTS = [
+ "Welcome, family. You do not need to pay first to know whether Fun Zone can help you. <b>Free Demo Access</b> gives you a real demo today: CBT questions, AI Tutor help and viva practice, so your eyes can see the value before your pocket decides.\n{guide}\n{cta}",
+ "Good day, my people. Cramming the night before an exam is painful, but drilling small small every day builds confidence. Try the CBT Driller free today and feel the difference instant marking makes.\n{guide}\n{cta}",
+ "Hello, champions. That topic that refused to enter your head at midnight? The AI Tutor is waiting, and your first questions today are free under <b>Free Demo Access</b>. Ask, understand, then decide.\n{guide}\n{cta}",
+ "Welcome home. Viva fear is real, but practice removes shame. Use your free viva demo today, answer in your own words, and walk into that practical room calmer.\n{guide}\n{cta}",
+ "My friend, reading alone can tire somebody. Battle a course mate with flashcards this week, free, and let friendly competition wake your memory up.\n{guide}\n{cta}",
+ "Good evening, family. A mock demo today can show you your weak topics before the real exam exposes them. Five questions, honest marking, clear next step.\n{guide}\n{cta}",
+ "Welcome, scholar. Your free tries reset, so today is a fresh chance: CBT, AI Tutor and viva demos are waiting inside Fun Zone. Do not let them waste.\n{guide}\n{cta}",
+ "Hello, my people. Smart students test before they commit. <b>Free Demo Access</b> lets you touch the Pass perks first, then join unlimited when the value is clear to you.\n{guide}\n{cta}",
+ "Good morning, champions. Five focused minutes of drilling can beat one hour of scattered reading. Start with your free CBT demo and build your streak.\n{guide}\n{cta}",
+ "Welcome, family. The Daily Quiz is free every day, and <b>Free Demo Access</b> adds CBT, tutor, viva, battle and mock tastes on top. That is real value before payment.\n{guide}\n{cta}",
+ "My people, exam confidence is not magic; it is repeated practice with feedback. Try the marking and guidance free today, then go unlimited when you are ready.\n{guide}\n{cta}",
+ "Hello, friend. If a course is worrying you, bring one question to the AI Tutor free today. A clear answer at the right time can save a whole evening.\n{guide}\n{cta}",
+ "Welcome home, scholar. Your remaining free tries are shown plainly on the card, no guessing and no trap. Use them, enjoy them, then choose the Pass if you want more.\n{guide}\n{cta}",
+ "Good day, family. Course mates who drill daily enter exams differently. Join them with a free demo today and see your own score move.\n{guide}\n{cta}",
+ "Hello, champions. Practical viva questions sound easier after you have practised them once. Your free viva demo is that safe first practice.\n{guide}\n{cta}",
+ "Welcome, my friend. Do not only hear that Fun Zone is sweet; try it yourself. CBT, AI Tutor, battles, mock and viva are open in small free portions today.\n{guide}\n{cta}",
+]
+SCRIPT_POOLS = {"side_hustle": SIDE_HUSTLE_SCRIPTS, "offers": OFFERS_SCRIPTS, "free_tasting": FREE_TASTING_SCRIPTS}
 
 def _season_variant():
     m = today().month
@@ -988,6 +1007,10 @@ def next_script(pool, audience, guide, cta):
     text = scripts[idx].format(guide=guide, cta=cta)
     if pool == "side_hustle":
         text += "\nRemember: you can earn even if you are <b>not currently subscribed</b> - starting the bot is enough."
+    if pool == "free_tasting":
+        text += ("\nWant unlimited? Fun Zone Pass is <b>2,999 naira/month</b> - tap <b>Offers</b> and choose number <b>4</b>."
+                 "\nAnd <b>Side Hustle</b> (Offers number <b>8</b>): earn 10% when a friend you invite makes their first payment, "
+                 "even if you are <b>not currently subscribed</b>.")
     if cycle > 0:
         text = _season_variant() + text[0].lower() + text[1:]
     return text
@@ -2924,9 +2947,9 @@ def _fz_btn(text, action):
 def _fz_join_label(uid):
     return "Renew Fun Zone" if has_funzone(uid) and uid not in ADMIN_IDS else f"Join Fun Zone - {naira(PRICE_FUNZONE)}/month"
 
-# ---- Free Tasting: small daily/weekly taste of Pass perks for non-paying users ----
+# ---- Free Demo Access: small daily/weekly taste of Pass perks for non-paying users ----
 TASTE_LIMITS={"cbt":(1,"day","CBT Driller (3 questions)"),"tutor":(2,"day","AI Tutor questions"),
- "battle":(1,"week","Flashcard Battle"),"mock":(1,"week","Mock taster (5 questions)"),
+ "battle":(1,"week","Flashcard Battle"),"mock":(1,"week","Mock demo (5 questions)"),
  "viva":(1,"day","Viva Drill")}
 def _taste_period(kind):
     t=today()
@@ -2946,15 +2969,15 @@ def taste_consume(uid, feature):
        (uid,feature,_taste_period(kind)))
     return True
 def taste_line(uid):
-    if has_funzone(uid): return "Free Tasting: not needed, your Pass is open."
-    return ("Free Tasting left: CBT %d today, AI Tutor %d today, Viva %d today, "
+    if has_funzone(uid): return "Free Demo Access: not needed, your Pass is open."
+    return ("Free Demo Access left: CBT %d today, AI Tutor %d today, Viva %d today, "
             "Battle %d this week, Mock %d this week." % (
             taste_remaining(uid,"cbt"),taste_remaining(uid,"tutor"),taste_remaining(uid,"viva"),
             taste_remaining(uid,"battle"),taste_remaining(uid,"mock")))
 def taste_upsell(uid, feature):
     name=TASTE_LIMITS[feature][2]; when="today" if TASTE_LIMITS[feature][1]=="day" else "this week"
-    send(uid, f"Welcome, my friend. Your free taste of <b>{name}</b> is finished for {when}, "
-      "and that small taste don show you the value: drilling, instant marking and guided answers "
+    send(uid, f"Welcome, my friend. Your free demo of <b>{name}</b> is finished for {when}, "
+      "and that small demo don show you the value: drilling, instant marking and guided answers "
       "are how marks are won before exam day.\n\n"
       f"    1. <b>Fun Zone Pass - {naira(PRICE_FUNZONE)}/month:</b> unlimited CBT, battles, AI Tutor, mock and viva.\n"
       "    2. <b>How to join:</b> tap Join below, or tap Offers and choose number 4.\n"
@@ -2962,23 +2985,23 @@ def taste_upsell(uid, feature):
       "Your free Daily Quiz still dey for you every day. No let your course mates pull ahead.",
       {"inline_keyboard":[[{"text":f"Join Pass - {naira(PRICE_FUNZONE)}/month","callback_data":"funzone:pay"}],
        [_fz_btn("See Offers (choose 4)","offers"),_fz_btn("Side Hustle","refer")],
-       [_fz_btn("Free Tasting","tasting"),_fz_btn("Back to Fun Zone","hub")]]})
+       [_fz_btn("Free Demo Access","tasting"),_fz_btn("Back to Fun Zone","hub")]]})
 def do_funzone_tasting(uid, message_id=None):
     if has_funzone(uid):
-        text=("<b>FREE TASTING</b>\n\nYour Fun Zone Pass is already open, so every perk below is unlimited for you. Tap one and play.")
+        text=("<b>FREE DEMO ACCESS</b>\n\nYour Fun Zone Pass is already open, so every perk below is unlimited for you. Tap one and play.")
     else:
-        text=("<b>FREE TASTING</b>\n\nWelcome, my friend. Taste the Pass small, free, before you join:\n\n"
-          f"    1. <b>CBT Driller:</b> 3 questions daily - {taste_remaining(uid,'cbt')} taste left today\n"
+        text=("<b>FREE DEMO ACCESS</b>\n\nWelcome, my friend. Try the Pass small, free, before you join:\n\n"
+          f"    1. <b>CBT Driller:</b> 3 questions daily - {taste_remaining(uid,'cbt')} demo left today\n"
           f"    2. <b>AI Tutor:</b> 2 questions daily - {taste_remaining(uid,'tutor')} left today\n"
           f"    3. <b>Viva Drill:</b> 1 daily - {taste_remaining(uid,'viva')} left today\n"
           f"    4. <b>Flashcard Battle:</b> 1 weekly - {taste_remaining(uid,'battle')} left this week\n"
-          f"    5. <b>Mock taster:</b> 5 questions weekly - {taste_remaining(uid,'mock')} left this week\n\n"
-          "Daily Quiz is free every day too. Tap a taste below, or join the Pass for unlimited. "
+          f"    5. <b>Mock demo:</b> 5 questions weekly - {taste_remaining(uid,'mock')} left this week\n\n"
+          "Daily Quiz is free every day too. Tap a demo below, or join the Pass for unlimited. "
           "Side Hustle still pays you 10% even if you are not subscribed.")
     markup={"inline_keyboard":[
-      [_fz_btn(f"Taste CBT ({taste_remaining(uid,'cbt')} left)","cbt"),_fz_btn(f"Taste AI Tutor ({taste_remaining(uid,'tutor')} left)","tutor")],
-      [_fz_btn(f"Taste Viva ({taste_remaining(uid,'viva')} left)","viva"),_fz_btn(f"Taste Battle ({taste_remaining(uid,'battle')} left)","battle")],
-      [_fz_btn(f"Taste Mock ({taste_remaining(uid,'mock')} left)","mock"),_fz_btn("Daily Quiz free","quiz")],
+      [_fz_btn(f"Demo CBT ({taste_remaining(uid,'cbt')} left)","cbt"),_fz_btn(f"Demo AI Tutor ({taste_remaining(uid,'tutor')} left)","tutor")],
+      [_fz_btn(f"Demo Viva ({taste_remaining(uid,'viva')} left)","viva"),_fz_btn(f"Demo Battle ({taste_remaining(uid,'battle')} left)","battle")],
+      [_fz_btn(f"Demo Mock ({taste_remaining(uid,'mock')} left)","mock"),_fz_btn("Daily Quiz free","quiz")],
       [{"text":f"Join Pass - {naira(PRICE_FUNZONE)}/month","callback_data":"funzone:pay"}],
       [_fz_btn("See Offers (choose 4)","offers"),_fz_btn("Side Hustle","refer")],
       [_fz_btn("Back to Fun Zone","hub")]]}
@@ -2998,7 +3021,7 @@ def funzone_free_markup(uid):
         [_fz_btn("Study Partner", "partner"), _fz_btn("Side Hustle", "refer")],
         [_fz_btn("Birthday", "birthday"), _fz_btn("Templates", "templates")],
         [_fz_btn("Checklist", "checklist"), _fz_btn("Topic Map", "topicmap")],
-        [_fz_btn("Free Tasting", "tasting"), _fz_btn("Suggest a topic", "suggest")],
+        [_fz_btn("Free Demo Access", "tasting"), _fz_btn("Suggest a topic", "suggest")],
         [_fz_btn("See Fun Zone Pass options", "pass")],
         [_fz_btn("Back", "hub")],
     ]}
@@ -3065,7 +3088,7 @@ def do_funzone_begin(uid, message_id=None):
     text = ("<b>Step 2 of 3 - Choose where to start</b>\n\n"
             "<b>Free to start:</b> tap ONE option below and we begin at once. "
             "No payment needed for these ones.\n\n"
-            "Tap <b>Free Tasting</b> for a small free taste of CBT, AI Tutor, battles, mock and viva. Want unlimited? Tap "
+            "Tap <b>Free Demo Access</b> for a small free demo of CBT, AI Tutor, battles, mock and viva. Want unlimited? Tap "
             "<b>See Fun Zone Pass options</b> at the bottom.")
     return _fz_send_card(uid, text, funzone_free_markup(uid), message_id)
 
@@ -3438,7 +3461,7 @@ def start_drill(uid, kind="cbt", n=10, course=None):
     qs = pick_questions(n, course)
     _sessions[uid] = {"kind": kind, "qs": qs, "idx": 0, "score": 0, "started": time.time(), "daily": kind=="cbt" and n==5}
     title = {"cbt": "CBT Test Driller", "mock": "Mock Exam", "viva": "Viva Drill"}.get(kind, "Drill")
-    send(uid, f"{'Free taste: ' if taste else ''}{title} begins. {len(qs)} questions, no fear. Answer each in your own words, one message per question. This is where confidence is built.")
+    send(uid, f"{'Free demo: ' if taste else ''}{title} begins. {len(qs)} questions, no fear. Answer each in your own words, one message per question. This is where confidence is built.")
     _ask(uid)
 def _free_quiz(uid):
     qs = pick_questions(5)
@@ -3773,6 +3796,10 @@ GROUP_DEEP_LINKS = {
               "<b>Side Hustle opens inside the bot.</b>\n\n"
               "Share your personal link; when a friend makes their first payment, 10% enters your wallet, plus 7 days free. "
               "Tap the button below to get your link."),
+    "/tasting": ("tasting", "OPEN FREE DEMO ACCESS IN BOT",
+              "<b>Free Demo Access opens inside the bot chat</b>, my friend.\n\n"
+              "Tap Fun Zone, then BEGIN YOUR JOURNEY, then Free Demo Access. Your remaining free tries are shown on the card. "
+              "Want unlimited? Offers number 4. Side Hustle is Offers number 8."),
     "/start": ("start", "OPEN BOT",
                "<b>Welcome.</b> Your lessons, Fun Zone and payment all live inside the bot chat.\n\n"
                "This group is for discussion and announcements. Tap the button below to begin."),
@@ -3890,6 +3917,8 @@ def on_message(msg):
             do_offers(uid)
         elif param == "sidehustle":
             do_refer(uid)
+        elif param == "tasting":
+            do_funzone_tasting(uid)
         else:
             do_start(uid, frm)
     elif cmd == "/profile" or text == PROFILE_BTN:
@@ -3906,6 +3935,8 @@ def on_message(msg):
         do_refer(uid)
     elif cmd == "/offers" or text == OFFERS_BTN:
         do_offers(uid)
+    elif cmd == "/tasting":
+        do_funzone_tasting(uid)
     elif cmd == "/birthday":
         do_birthday(uid)
     elif cmd == "/quiz":
@@ -4327,13 +4358,15 @@ def winback_job():
         db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,today().isoformat()));sent+=1
     return sent
 def private_upsell_job():
-    """Weekly private notice per active student, alternating Side Hustle
-    (more attractive, so it leads) and Offers; scripts never repeat for
-    that student until the pool is exhausted."""
+    """Weekly private notice. Non-Pass users: Free Demo Access every other
+    week (tasting, Side Hustle, tasting, Offers), with their remaining
+    tries. Pass holders: Side Hustle / Offers alternating. Scripts
+    never repeat for that student until the pool is exhausted."""
     sent=0
     for r in db("SELECT tg_id FROM users WHERE blocked=0",(), "all"):
         uid=r["tg_id"]
-        if uid in ADMIN_IDS or not active_subs(uid): continue
+        if uid in ADMIN_IDS: continue
+        if not active_subs(uid) and has_funzone(uid): continue
         row=db("SELECT v FROM meta WHERE k=?",(f"upsell_last:{uid}",),"one")
         if row:
             try:
@@ -4341,7 +4374,14 @@ def private_upsell_job():
             except Exception: pass
         idxr=db("SELECT v FROM meta WHERE k=?",(f"upsell_idx:{uid}",),"one")
         idx=int(idxr["v"]) if idxr and str(idxr["v"]).isdigit() else 0
-        if idx % 2 == 0:
+        if not has_funzone(uid) and idx % 2 == 0:
+            text=next_script("free_tasting", f"private:{uid}",
+                "How: tap <b>Fun Zone</b>, then <b>BEGIN YOUR JOURNEY</b>, then <b>Free Demo Access</b>. " + taste_line(uid),
+                "Tap below now and use your free tries today; small daily drilling is how marks are won.")
+            markup={"inline_keyboard":[[{"text":"Free Demo Access - use my tries","callback_data":"fz:tasting"}],
+                                       [{"text":"4 - Fun Zone Pass 2,999/month","callback_data":"offer:4"},
+                                        {"text":"8 - Side Hustle","callback_data":"offer:8"}]]}
+        elif (has_funzone(uid) and idx % 2 == 0) or (not has_funzone(uid) and idx % 4 == 1):
             text=next_script("side_hustle", f"private:{uid}",
                 "How: tap <b>Offers</b> below, choose number <b>8 Side Hustle</b>, copy your link and share it with your course mates.",
                 "Tap below now and get your link; your next paid friend could be your first payout.")
@@ -4389,11 +4429,14 @@ def rules_job():
 
 
 # ---- Periodic group notices (every 2 days, Year 1-4 groups only) ----
-# Alternating Side Hustle / Offers, so Side Hustle is announced every
-# other notice. Scripts come from 24+24 pools, tracked per group in
+# Free Demo Access every other notice, Side Hustle / Offers alternating
+# between. Scripts come from 16+24+24 pools, tracked per group in
 # script_usage: never repeated until exhausted, then a new cycle with a
 # season variant. Bot messages without message_thread_id land in General.
 def group_notice_job():
+    """Every 2 days: Free Demo Access every other notice, alternating
+    Side Hustle and Offers between (tasting, Side Hustle, tasting,
+    Offers). Every tasting notice also carries Side Hustle."""
     last = db("SELECT v FROM meta WHERE k='group_notice_last'", (), "one")
     if last:
         try:
@@ -4403,27 +4446,36 @@ def group_notice_job():
             pass
     idx_row = db("SELECT v FROM meta WHERE k='group_notice_idx'", (), "one")
     idx = int(idx_row["v"]) if idx_row and str(idx_row["v"]).isdigit() else 0
-    side = (idx % 2 == 0)
+    kind = "free_tasting" if idx % 2 == 0 else ("side_hustle" if idx % 4 == 1 else "offers")
     for lvl in (1, 2, 3, 4):
         gid = PACKAGES[lvl]["group_id"]
         if not gid:
             continue
-        if side:
+        if kind == "free_tasting":
+            text = next_script("free_tasting", f"group:{lvl}",
+                "How: open the bot, tap <b>Fun Zone</b>, then <b>BEGIN YOUR JOURNEY</b>, then <b>Free Demo Access</b>. "
+                "Your remaining tries are shown on the card: CBT 1 taste today, AI Tutor 2 today, Viva 1 today, Battle 1 this week, Mock 1 this week. Or type /tasting here.",
+                "Tap the button below now: https://t.me/Ustpaymentbot?start=tasting")
+            markup = {"inline_keyboard": [[{"text": "OPEN FREE DEMO ACCESS IN BOT",
+                                             "url": "https://t.me/Ustpaymentbot?start=tasting"}],
+                                            [{"text": "8 - SIDE HUSTLE",
+                                              "url": "https://t.me/Ustpaymentbot?start=sidehustle"}]]}
+        elif kind == "side_hustle":
             text = next_script("side_hustle", f"group:{lvl}",
                 "How: open the bot, tap <b>Offers</b>, choose number <b>8 Side Hustle</b>, copy your link and share it. Or type /sidehustle here.",
                 "Tap the button below now: https://t.me/Ustpaymentbot?start=sidehustle")
             markup = {"inline_keyboard": [[{"text": "OPEN SIDE HUSTLE IN BOT",
                                              "url": "https://t.me/Ustpaymentbot?start=sidehustle"}],
-                                            [{"text": "SEE ALL OFFERS",
-                                              "url": "https://t.me/Ustpaymentbot?start=offers"}]]}
+                                            [{"text": "FREE DEMO ACCESS",
+                                              "url": "https://t.me/Ustpaymentbot?start=tasting"}]]}
         else:
             text = next_script("offers", f"group:{lvl}",
                 "How: open the bot, tap <b>Offers</b>, read numbers 1 to 8, then tap a number or type it, for example 1 or 1,4. Or type /offers here.",
                 "Tap the button below now: https://t.me/Ustpaymentbot?start=offers")
             markup = {"inline_keyboard": [[{"text": "SEE OFFERS IN BOT",
                                              "url": "https://t.me/Ustpaymentbot?start=offers"}],
-                                            [{"text": "8 - SIDE HUSTLE",
-                                              "url": "https://t.me/Ustpaymentbot?start=sidehustle"}]]}
+                                            [{"text": "FREE DEMO ACCESS",
+                                              "url": "https://t.me/Ustpaymentbot?start=tasting"}]]}
         send(gid, text, markup)
     for k, v in (("group_notice_last", now().isoformat()), ("group_notice_idx", str(idx + 1))):
         db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=?", (k, v, v))
@@ -4499,6 +4551,7 @@ def setup():
         {"command": "partner", "description": "Study partner pairing"},
         {"command": "offers", "description": "Offers - all packages, numbered 1-8"},
         {"command": "sidehustle", "description": "Side Hustle - earn 10% cash plus 7 days"},
+        {"command": "tasting", "description": "Free Demo Access - try Fun Zone free"},
         {"command": "refer", "description": "Side Hustle - earn 10% cash plus 7 days"},
         {"command": "birthday", "description": "Birthday shoutout setup"},
         {"command": "suggest", "description": "Suggest a course or topic"},
@@ -4524,6 +4577,7 @@ def setup():
     tg("setMyCommands", scope={"type": "all_group_chats"}, commands=[
         {"command": "offers", "description": "See all offers in the bot chat"},
         {"command": "sidehustle", "description": "Side Hustle - earn 10% in the bot chat"},
+        {"command": "tasting", "description": "Free Demo Access in the bot chat"},
         {"command": "funzone", "description": "Open Fun Zone in the bot chat"},
         {"command": "quiz", "description": "Start Daily Quiz in the bot chat"},
         {"command": "perks", "description": "See Fun Zone perks in the bot chat"},

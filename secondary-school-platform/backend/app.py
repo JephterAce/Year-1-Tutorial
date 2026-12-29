@@ -2592,6 +2592,15 @@ def admin_refinery_community_moderate(post_id):
         app.logger.exception("Refinery moderation failed")
         return jsonify({"error": "moderation_unavailable"}), 503
 
+@app.get("/api/v1/admin/control-room-summary")
+def admin_control_room_summary():
+    # Averaged overview of every activity for Emmanuel: homepage owner
+    # section + REFINERY control room first screen. Admin session only.
+    session, error = _broadcast_admin()
+    if error: return error
+    from control_room import control_room_summary
+    return jsonify(control_room_summary()), 200
+
 @app.get("/api/v1/admin/refinery-moderation")
 def admin_refinery_moderation_dashboard():
     # Flagged posts, muted/banned students, unanswered Ask Emmanuel

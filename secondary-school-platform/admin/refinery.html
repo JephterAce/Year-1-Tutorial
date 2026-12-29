@@ -37,17 +37,19 @@ section[id],div[id^='mod']{scroll-margin-top:86px}h3{font-size:20px;margin:22px 
 </style></head><body>
 <header><b>REFINERY Control Room</b><a href="/admin">Admin home</a></header>
 <main style="padding-bottom:0">
-<section class="control" aria-label="REFINERY control room">
-<p><b>Start here, Emmanuel.</b> Tap <b>Urgent</b> first if it is above zero. Then unanswered questions, flagged posts, and muted or banned students.</p>
-<p id="controlStatus" aria-live="polite">Loading your counts...</p>
+<section class="control" id="summaryTop" aria-label="REFINERY control room summary">
+<h1>Your overview, Emmanuel</h1>
+<p id="summaryHeadline" aria-live="polite">Loading your summary of everything...</p>
+<h2 style="font-size:19px;margin:16px 0 6px">What is expected of you today</h2>
+<ol id="summaryActions" style="margin:6px 0;padding-left:22px;line-height:1.65"><li>Loading...</li></ol>
 <div class="counts">
 <button class="count urgent" type="button" onclick="goSection('modQueue')"><b id="countUrgent">-</b><span>Urgent</span><small>Needs you now. Tap to open.</small></button>
 <button class="count" type="button" onclick="goSection('modQueue')"><b id="countUnanswered">-</b><span>Unanswered Ask Emmanuel</span><small>Questions waiting for you.</small></button>
 <button class="count" type="button" onclick="goSection('modFlagged')"><b id="countFlagged">-</b><span>Flagged posts</span><small>Hidden or reported posts.</small></button>
 <button class="count" type="button" onclick="goSection('modMuted')"><b id="countMuted">-</b><span>Muted / banned</span><small>Students restricted now.</small></button>
 </div>
-<div class="jump"><a href="#modShowcase">Showcase</a></div>
-<p><small>One tap does each action below: approve draft, answer, restore, pin, feature, unmute or unban. No codes.</small></p>
+<div id="summaryGrid" style="display:grid;gap:10px"></div>
+<p><small>Actions are below this summary: approve draft, answer, restore, pin, feature, unmute or unban. One tap each, no codes.</small></p>
 </section></main>
 <script>function goSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}</script>
 <main id="chat" aria-live="polite" style="padding-top:0"></main>
@@ -230,7 +232,7 @@ async function loadMod(){try{const r=await fetch('/api/v1/admin/refinery-moderat
  countUnanswered.textContent=(d.unanswered||[]).length;
  countFlagged.textContent=(d.flagged||[]).length;
  countMuted.textContent=(d.muted_or_banned||[]).length;
- controlStatus.textContent=(d.urgent_alerts&&d.urgent_alerts.length)?'Urgent first: tap the red Urgent box.':'No urgent items. Check unanswered questions next.';
+ (document.getElementById('controlStatus')||{}).textContent=(d.urgent_alerts&&d.urgent_alerts.length)?'Urgent first: tap the red Urgent box.':'No urgent items. Check unanswered questions next.';
  modDigest.textContent=(g.summary||'')+(d.urgent_alerts&&d.urgent_alerts.length?' URGENT: '+d.urgent_alerts.length+' safeguarding question(s) need you now.':' No urgent alerts.');
  modQueue.innerHTML=(d.unanswered||[]).map(q=>"<p><b>"+esc((q.priority_label||'normal').toUpperCase())+"</b> "+esc(q.author)+": "+esc(q.body)
   +(q.duplicate_of?"<br><small>Duplicate of an earlier question; answer together.</small>":"")
@@ -243,7 +245,30 @@ async function loadMod(){try{const r=await fetch('/api/v1/admin/refinery-moderat
   +"<br><button onclick=\"modShow('"+sh.id+"','feature')\">Feature</button> <button onclick=\"modShow('"+sh.id+"','needs_work')\">Needs work</button> <button onclick=\"modShow('"+sh.id+"','hide')\">Hide</button></p>").join('')||'<p><small>No showcase submissions yet.</small></p>';
  modLeaders.innerHTML=(d.leaderboard||[]).map(l=>"<p>"+esc(l.author)+": "+esc(l.points)+" points "+esc(l.badge)+"</p>").join('')||'<p><small>No pinned helper answers yet. Pin good student answers to award points.</small></p>';
  modAudit.innerHTML=(d.audit_log||[]).map(a=>"<p><small>"+esc(a.created_at)+" "+esc(a.action)+" "+esc((a.reasons||[]).join(', '))+" "+esc(a.detail||'')+"</small></p>").join('')||'<p><small>No moderator actions yet.</small></p>';
-}catch(e){controlStatus.textContent='Counts will load when the site is restored on 1 January.';modDigest.textContent='Moderator digest will load when migration 045 is applied at restore.'}}
+}catch(e){(document.getElementById('controlStatus')||{}).textContent='Counts will load when the site is restored on 1 January.';modDigest.textContent='Moderator digest will load when migration 045 is applied at restore.'}}
 loadMod()})();
+</script>
+<script>
+(function(){
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function naira(v){return '₦'+Number(v||0).toLocaleString()}
+function card(id,title,lines){return '<div id="'+id+'" style="background:#fff;color:var(--ink);border-radius:16px;padding:14px"><b>'+esc(title)+'</b><div style="line-height:1.65;margin-top:6px">'+lines.map(esc).join('<br>')+'</div></div>'}
+fetch('/api/v1/admin/control-room-summary',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{
+ summaryHeadline.textContent=d.headline||'Summary ready.';
+ summaryActions.innerHTML=(d.expected_of_you_today||[]).map(a=>'<li><b>'+esc(a.label)+(a.count?' ('+a.count+')':'')+'</b> — '+esc(a.detail)+'</li>').join('');
+ const st=d.students,m=d.money,rf=d.refinery,ce=d.certificates,co=d.community,ft=d.fun_tasting,su=d.suggestions,pa=d.parents,sy=d.system,tr=d.trends;
+ const grid=(rf.by_skill_level||[]).filter(x=>x.students>0).map(x=>x.skill+' / '+x.level+': '+x.students).join('; ')||'No Refinery enrolments yet.';
+ summaryGrid.innerHTML=
+  card('summaryStudents','Students and pilot',[st.registered+' of '+st.pilot_cap+' pilot places filled ('+st.pilot_percent+'%), '+st.pilot_places_left+' left','New: '+st.new_7d+' this week, '+st.new_30d+' this month','Active paid services: '+st.active_services+' students; expiring in 7 days: '+st.expiring_7d,'By class: '+((st.by_class||[]).map(x=>x.class_level+' '+x.count).join(', ')||'none yet')])+
+  card('summaryMoney','Money',[naira(m.revenue_30d_naira)+' from '+m.paid_30d+' paid payment(s), last 30 days',naira(m.revenue_7d_naira)+' from '+m.paid_7d+' paid payment(s), last 7 days','By product: '+((m.by_product||[]).map(x=>x.product+' '+naira(x.naira)).join('; ')||'no paid products yet')])+
+  card('summaryRefinery','Refinery tech skills',[rf.students+' student(s) enrolled; '+rf.learning_students+' actively learning',rf.lessons_done+' lesson(s) completed ('+rf.lessons_7d+' this week)','By skill and level: '+grid,'Your curated links live: '+rf.curated_links])+
+  card('summaryCertificates','Certificates',[ce.issued+' issued ('+ce.advanced+' Advanced, '+ce.pro+' Pro)',ce.pending_email+' waiting to email, '+ce.emailed+' emailed, '+ce.email_failed+' failed'])+
+  card('summaryCommunity','Community',[co.posts+' post(s), '+co.questions+' question(s), '+co.posts_7d+' this week','Moderator bot replies: '+co.bot_replies+'; your replies: '+co.your_replies,'Showcase: '+Object.entries(co.showcase||{}).map(([k,v])=>k+' '+v).join(', ')])+
+  card('summaryTasting','Fun Zone free tasting',[ft.tasters+' taster(s) ('+ft.tasters_7d+' this week); '+ft.quiz_questions+' quiz question(s), '+ft.battles+' battle(s)',ft.converted_to_paid+' converted to paid ('+ft.conversion_percent+'%)'])+
+  card('summarySuggestions','Suggestions and parents',[su.new+' new suggestion(s) of '+su.total+' total ('+su.new_7d+' this week)',pa.parent_emails+' parent email(s) on record; '+pa.consent_granted+' consent granted','Parents oversee progress through student-invited progress reports.'])+
+  card('summaryTrends','This week at a glance',['New students '+tr.new_students_7d+' · Revenue '+naira(tr.revenue_7d_naira)+' · Lessons done '+tr.lessons_done_7d,'Community posts '+tr.community_posts_7d+' · Tasters '+tr.tasters_7d+' · Suggestions '+tr.suggestions_7d])+
+  card('summarySystem','System',['Database: '+sy.database,sy.note||'']);
+}).catch(()=>{summaryHeadline.textContent='Summary will load when the site is restored on 1 January.'});
+})();
 </script>
 </body></html>

@@ -41,7 +41,14 @@
  <header class="topbar"><img class="tt-logo tt-logo-mobile" src="/assets/think-tank-logo.png" alt="Think Tank"><div class="crumb">Learning space&nbsp; / &nbsp;<b id="crumb">Overview</b></div><div class="topright"><input class="search" id="globalSearch" placeholder="Which topic is worrying you? Search here..."><a class="primary" href="account.html" style="text-decoration:none">My account</a><div class="avatar">S</div></div></header>
  <div class="content">
  <section class="page active" id="home">
-  <div class="welcome"><div><div class="eyebrow">Teacher rushed it in class? No wahala.</div><h1 id="welcomeTitle">That topic that did not make sense before — understand it today.</h1><p id="welcomeSubtitle">No more cramming the night before WAEC or JAMB, and no more pretending you understand because your classmates have moved ahead. Pick one topic, listen step by step on your phone, read the notes, test yourself, and watch it finally click.</p></div><button class="cta" onclick="showPage('catalog')">Start with one topic&nbsp; →</button></div>
+  <section id="ownerSummary" hidden style="background:#10281a;color:#fff;border:3px solid #73c219;border-radius:20px;padding:20px;margin-bottom:18px">
+<h2 style="margin:0 0 6px">REFINERY Control Room — your overview, Emmanuel</h2>
+<p id="ownerHeadline" aria-live="polite">Loading your summary...</p>
+<ol id="ownerActions" style="line-height:1.65;padding-left:22px"></ol>
+<p id="ownerNumbers" style="line-height:1.7"></p>
+<p><a href="/admin/refinery" style="color:#73c219;font-weight:850">Open the full control room</a></p>
+</section>
+<div class="welcome"><div><div class="eyebrow">Teacher rushed it in class? No wahala.</div><h1 id="welcomeTitle">That topic that did not make sense before — understand it today.</h1><p id="welcomeSubtitle">No more cramming the night before WAEC or JAMB, and no more pretending you understand because your classmates have moved ahead. Pick one topic, listen step by step on your phone, read the notes, test yourself, and watch it finally click.</p></div><button class="cta" onclick="showPage('catalog')">Start with one topic&nbsp; →</button></div>
   <div class="panel" style="margin-top:18px">
    <div class="panelhead"><div><h3>Where are you struggling? Start exactly there.</h3><small style="color:var(--muted)">Pay only for the help you choose. No long story, no hidden price.</small></div></div>
    <ol style="margin:8px 0;padding-left:22px;line-height:1.65">
@@ -471,5 +478,10 @@ document.getElementById('globalSearch').addEventListener('keydown',e=>{if(e.key=
 renderCatalog();
 loadDashboard();
 </script>
-<script>fetch('/api/v1/admin/auth/me',{credentials:'same-origin'}).then(r=>{if(r.ok)document.getElementById('ownerControlRoom').hidden=false}).catch(()=>{})</script>
+<script>fetch('/api/v1/admin/auth/me',{credentials:'same-origin'}).then(r=>{if(!r.ok)return;document.getElementById('ownerControlRoom').hidden=false;const s=document.getElementById('ownerSummary');s.hidden=false;
+fetch('/api/v1/admin/control-room-summary',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{
+document.getElementById('ownerHeadline').textContent=d.headline;
+document.getElementById('ownerActions').innerHTML=(d.expected_of_you_today||[]).slice(0,5).map(a=>'<li><b>'+a.label+(a.count?' ('+a.count+')':'')+'</b> — '+a.detail+'</li>').join('');
+document.getElementById('ownerNumbers').textContent='Students '+d.students.registered+'/'+d.students.pilot_cap+' pilot · Money 30 days ₦'+Number(d.money.revenue_30d_naira).toLocaleString()+' · Refinery '+d.refinery.students+' student(s), '+d.refinery.lessons_done+' lesson(s) done · Certificates '+d.certificates.issued+' issued · Community '+d.community.posts_7d+' post(s) this week · Tasters '+d.fun_tasting.tasters+' ('+d.fun_tasting.conversion_percent+'% converted) · Suggestions '+d.suggestions.new+' new';
+}).catch(()=>{document.getElementById('ownerHeadline').textContent='Summary will load when the site is restored.'})}).catch(()=>{})</script>
 </body></html>

@@ -1,6 +1,6 @@
 """Earnings analysis: revenue by product/day/status, CSV export."""
 import csv, io
-from database import connect
+from database import connection as connect
 
 def _cols(conn,table):
     try:

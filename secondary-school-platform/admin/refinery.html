@@ -152,4 +152,28 @@ say(d.reply);
 if(p.query){S.step='who';await search(p.query)}else{S.step='who';input.focus()}
 }catch(err){say(err.message);buttons([['Back to REFINERY menu',menu]])}};
 menu();
-</script></body></html>
+</script>
+<section style="max-width:760px;margin:0 auto;padding:0 14px 120px">
+<div class="msg"><b>Refinery skills: your curated course links</b>
+<p><small>Add the course links you curated for Graphic Design, Data Analysis, Video Editing, Virtual Assistance or AI Automation. Students see them in the Refinery section under that skill. Paste the full https link.</small></p>
+<p><select id="rlSkill"><option value="graphic-design">Graphic Design</option><option value="data-analysis">Data Analysis</option><option value="video-editing">Video Editing</option><option value="virtual-assistance">Virtual Assistance</option><option value="ai-automation">AI Automation</option></select>
+<select id="rlLevel"><option value="basic">Basic</option><option value="advanced">Advanced</option><option value="pro">Pro</option></select></p>
+<p><input id="rlTitle" placeholder="Course title" style="width:100%;padding:12px"></p>
+<p><input id="rlProvider" placeholder="Provider, e.g. Alison, Coursera, Udemy" style="width:100%;padding:12px"></p>
+<p><input id="rlUrl" placeholder="https:// full course link" style="width:100%;padding:12px"></p>
+<p><button class="primary" id="rlAdd" type="button">Add this link for students</button></p>
+<p id="rlMsg" aria-live="polite"></p><div id="rlList"></div></div></section>
+<script>
+(function(){function ck(n){return document.cookie.split('; ').find(c=>c.startsWith(n+'='))?.split('=')[1]||''}
+async function load(){try{const r=await fetch('/api/v1/admin/refinery-links',{credentials:'same-origin'});
+const d=await r.json();document.getElementById('rlList').textContent=
+(d.links&&d.links.length)?d.links.map(l=>l.skill+' / '+l.level+': '+l.title+' ('+l.provider+')').join('\n'):'No curated links yet.'}catch(e){}}
+document.getElementById('rlAdd').onclick=async()=>{
+ const body={skill:rlSkill.value,level:rlLevel.value,title:rlTitle.value,provider:rlProvider.value,url:rlUrl.value};
+ const r=await fetch('/api/v1/admin/refinery-links',{method:'POST',credentials:'same-origin',
+  headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(ck('learnwise_admin_csrf'))},
+  body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));
+ rlMsg.textContent=r.ok?'Added. Students can now see it in Refinery.':(d.message||'Could not add. Check the link and try again.');
+ if(r.ok)load()};load()})();
+</script>
+</body></html>

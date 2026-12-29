@@ -178,6 +178,7 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS audit_log (id INTEGER PRIMARY KEY AUTOINCREMENT, actor INTEGER, action TEXT, target INTEGER, detail TEXT, created TEXT)",
     "CREATE TABLE IF NOT EXISTS wallet_freezes (tg_id INTEGER PRIMARY KEY, reason TEXT, created TEXT)",
     "CREATE TABLE IF NOT EXISTS script_usage (audience TEXT, pool TEXT, idx INTEGER, cycle INTEGER DEFAULT 0, used_at TEXT, PRIMARY KEY (audience, pool, idx, cycle))",
+    "CREATE TABLE IF NOT EXISTS taste_usage (tg_id INTEGER, feature TEXT, period TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, feature, period))",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
 ):
     db(_ddl)
@@ -2499,6 +2500,65 @@ def _fz_btn(text, action):
 def _fz_join_label(uid):
     return "Renew Fun Zone" if has_funzone(uid) and uid not in ADMIN_IDS else f"Join Fun Zone - {naira(PRICE_FUNZONE)}/month"
 
+# ---- Free Tasting: small daily/weekly taste of Pass perks for non-paying users ----
+TASTE_LIMITS={"cbt":(1,"day","CBT Driller (3 questions)"),"tutor":(2,"day","AI Tutor questions"),
+ "battle":(1,"week","Flashcard Battle"),"mock":(1,"week","Mock taster (5 questions)"),
+ "viva":(1,"day","Viva Drill")}
+def _taste_period(kind):
+    t=today()
+    return t.isoformat() if kind=="day" else f"{t.isocalendar()[0]}-W{t.isocalendar()[1]:02d}"
+def taste_remaining(uid, feature):
+    if has_funzone(uid): return 999
+    limit,kind,_=TASTE_LIMITS[feature]
+    r=db("SELECT count FROM taste_usage WHERE tg_id=? AND feature=? AND period=?",
+         (uid,feature,_taste_period(kind)),"one")
+    return max(0,limit-(r["count"] if r else 0))
+def taste_consume(uid, feature):
+    if has_funzone(uid): return True
+    if taste_remaining(uid,feature)<=0: return False
+    limit,kind,_=TASTE_LIMITS[feature]
+    db("INSERT INTO taste_usage (tg_id,feature,period,count) VALUES (?,?,?,1) "
+       "ON CONFLICT(tg_id,feature,period) DO UPDATE SET count=count+1",
+       (uid,feature,_taste_period(kind)))
+    return True
+def taste_line(uid):
+    if has_funzone(uid): return "Free Tasting: not needed, your Pass is open."
+    return ("Free Tasting left: CBT %d today, AI Tutor %d today, Viva %d today, "
+            "Battle %d this week, Mock %d this week." % (
+            taste_remaining(uid,"cbt"),taste_remaining(uid,"tutor"),taste_remaining(uid,"viva"),
+            taste_remaining(uid,"battle"),taste_remaining(uid,"mock")))
+def taste_upsell(uid, feature):
+    name=TASTE_LIMITS[feature][2]; when="today" if TASTE_LIMITS[feature][1]=="day" else "this week"
+    send(uid, f"Welcome, my friend. Your free taste of <b>{name}</b> is finished for {when}, "
+      "and that small taste don show you the value: drilling, instant marking and guided answers "
+      "are how marks are won before exam day.\n\n"
+      f"    1. <b>Fun Zone Pass - {naira(PRICE_FUNZONE)}/month:</b> unlimited CBT, battles, AI Tutor, mock and viva.\n"
+      "    2. <b>How to join:</b> tap Join below, or tap Offers and choose number 4.\n"
+      "    3. <b>Side Hustle:</b> invite a friend who pays and earn 10% cash, even if you are not subscribed.\n\n"
+      "Your free Daily Quiz still dey for you every day. No let your course mates pull ahead.",
+      {"inline_keyboard":[[{"text":f"Join Pass - {naira(PRICE_FUNZONE)}/month","callback_data":"funzone:pay"}],
+       [_fz_btn("See Offers (choose 4)","offers"),_fz_btn("Side Hustle","refer")],
+       [_fz_btn("Free Tasting","tasting"),_fz_btn("Back to Fun Zone","hub")]]})
+def do_funzone_tasting(uid, message_id=None):
+    if has_funzone(uid):
+        text=("<b>FREE TASTING</b>\n\nYour Fun Zone Pass is already open, so every perk below is unlimited for you. Tap one and play.")
+    else:
+        text=("<b>FREE TASTING</b>\n\nWelcome, my friend. Taste the Pass small, free, before you join:\n\n"
+          f"    1. <b>CBT Driller:</b> 3 questions daily - {taste_remaining(uid,'cbt')} taste left today\n"
+          f"    2. <b>AI Tutor:</b> 2 questions daily - {taste_remaining(uid,'tutor')} left today\n"
+          f"    3. <b>Viva Drill:</b> 1 daily - {taste_remaining(uid,'viva')} left today\n"
+          f"    4. <b>Flashcard Battle:</b> 1 weekly - {taste_remaining(uid,'battle')} left this week\n"
+          f"    5. <b>Mock taster:</b> 5 questions weekly - {taste_remaining(uid,'mock')} left this week\n\n"
+          "Daily Quiz is free every day too. Tap a taste below, or join the Pass for unlimited. "
+          "Side Hustle still pays you 10% even if you are not subscribed.")
+    markup={"inline_keyboard":[
+      [_fz_btn(f"Taste CBT ({taste_remaining(uid,'cbt')} left)","cbt"),_fz_btn(f"Taste AI Tutor ({taste_remaining(uid,'tutor')} left)","tutor")],
+      [_fz_btn(f"Taste Viva ({taste_remaining(uid,'viva')} left)","viva"),_fz_btn(f"Taste Battle ({taste_remaining(uid,'battle')} left)","battle")],
+      [_fz_btn(f"Taste Mock ({taste_remaining(uid,'mock')} left)","mock"),_fz_btn("Daily Quiz free","quiz")],
+      [{"text":f"Join Pass - {naira(PRICE_FUNZONE)}/month","callback_data":"funzone:pay"}],
+      [_fz_btn("See Offers (choose 4)","offers"),_fz_btn("Side Hustle","refer")],
+      [_fz_btn("Back to Fun Zone","hub")]]}
+    return _fz_send_card(uid,text,markup,message_id)
 def funzone_card1_markup(uid):
     """Card 1: one unmissable next tap."""
     return {"inline_keyboard": [
@@ -2514,7 +2574,7 @@ def funzone_free_markup(uid):
         [_fz_btn("Study Partner", "partner"), _fz_btn("Side Hustle", "refer")],
         [_fz_btn("Birthday", "birthday"), _fz_btn("Templates", "templates")],
         [_fz_btn("Checklist", "checklist"), _fz_btn("Topic Map", "topicmap")],
-        [_fz_btn("Suggest a topic", "suggest")],
+        [_fz_btn("Free Tasting", "tasting"), _fz_btn("Suggest a topic", "suggest")],
         [_fz_btn("See Fun Zone Pass options", "pass")],
         [_fz_btn("Back", "hub")],
     ]}
@@ -2581,7 +2641,7 @@ def do_funzone_begin(uid, message_id=None):
     text = ("<b>Step 2 of 3 - Choose where to start</b>\n\n"
             "<b>Free to start:</b> tap ONE option below and we begin at once. "
             "No payment needed for these ones.\n\n"
-            "Want CBT drills, battles and the AI Tutor? Tap "
+            "Tap <b>Free Tasting</b> for a small free taste of CBT, AI Tutor, battles, mock and viva. Want unlimited? Tap "
             "<b>See Fun Zone Pass options</b> at the bottom.")
     return _fz_send_card(uid, text, funzone_free_markup(uid), message_id)
 
@@ -2592,7 +2652,7 @@ def do_funzone_pass(uid, message_id=None):
             "CBT Driller, Battles, AI Tutor, Mock, Viva and more.\n\n"
             + ("You are already inside, so tap any option and play."
                if has_funzone(uid) else
-               "Not on the Pass yet? Tap <b>Join Fun Zone</b> below, or go back and begin free."))
+               "Not on the Pass yet? " + taste_line(uid) + " Tap a perk to taste it free, or Join Fun Zone below."))
     return _fz_send_card(uid, text, funzone_pass_markup(uid), message_id)
 
 def do_perks(uid):
@@ -2609,8 +2669,8 @@ def do_offline(uid):
         funzone_upsell(uid)
 
 def battle_menu(uid):
-    if not has_funzone(uid):
-        funzone_upsell(uid); return
+    if not has_funzone(uid) and taste_remaining(uid,"battle")<=0:
+        taste_upsell(uid,"battle"); return
     send(uid, "<b>Flashcard Battles</b>\n\nReading alone is good, but testing yourself against your course mates "
               "shows you where you truly stand. Choose your room size, then share the code with your people.\n\n"
               "Joining a friend instead? Tap Join with a code and type the code I gave them.",
@@ -2627,6 +2687,8 @@ def handle_funzone_callback(uid, action, message_id=None):
         do_funzone_begin(uid, message_id)
     elif action == "pass":
         do_funzone_pass(uid, message_id)
+    elif action == "tasting":
+        do_funzone_tasting(uid, message_id)
     elif action == "perks":
         do_perks(uid)
     elif action == "avatar":
@@ -2707,14 +2769,14 @@ def handle_funzone_callback(uid, action, message_id=None):
     elif action in ("battle2", "battle3", "battle4", "battle5"):
         battle_create(uid, int(action[-1]))
     elif action == "battlejoin":
-        if not has_funzone(uid):
-            funzone_upsell(uid)
+        if not has_funzone(uid) and taste_remaining(uid,"battle")<=0:
+            taste_upsell(uid,"battle")
         else:
             _awaiting[uid] = "battle_code"
             send(uid, "Type the battle code your friend shared, and I will put you inside the room.", funzone_back_markup())
     elif action == "tutor":
-        if not has_funzone(uid):
-            funzone_upsell(uid)
+        if not has_funzone(uid) and taste_remaining(uid,"tutor")<=0:
+            taste_upsell(uid,"tutor")
         else:
             _awaiting[uid] = "tutor"
             send(uid, "That topic wey dey worry you, bring am come. Ask the AI Tutor your PSB question; name the course or topic for the sharpest answer.",
@@ -2944,12 +3006,15 @@ def leaderboard_text(limit=10):
 # ---- CBT / mock / viva sessions (in-memory) ----
 _sessions = {}   # uid -> {kind, qs, idx, score, started}
 def start_drill(uid, kind="cbt", n=10, course=None):
+    taste=False
     if not has_funzone(uid) and not (kind in ("mock","viva","cbt") and has_access(uid,CRASH_LEVEL)):
-        funzone_upsell(uid); return
+        if kind not in TASTE_LIMITS or not taste_consume(uid,kind):
+            taste_upsell(uid,kind if kind in TASTE_LIMITS else "cbt"); return
+        taste=True; n={"cbt":3,"mock":5,"viva":3}[kind]
     qs = pick_questions(n, course)
     _sessions[uid] = {"kind": kind, "qs": qs, "idx": 0, "score": 0, "started": time.time(), "daily": kind=="cbt" and n==5}
     title = {"cbt": "CBT Test Driller", "mock": "Mock Exam", "viva": "Viva Drill"}.get(kind, "Drill")
-    send(uid, f"{title} begins. {len(qs)} questions, no fear. Answer each in your own words, one message per question. This is where confidence is built.")
+    send(uid, f"{'Free taste: ' if taste else ''}{title} begins. {len(qs)} questions, no fear. Answer each in your own words, one message per question. This is where confidence is built.")
     _ask(uid)
 def _free_quiz(uid):
     qs = pick_questions(5)
@@ -2992,8 +3057,8 @@ def drill_answer(uid, text):
 # ---- flashcard battles 2-5 players ----
 _battles = {}    # code -> {host, size, players[], qs, idx, scores{}, answered set}
 def battle_create(uid, size=2):
-    if not has_funzone(uid):
-        funzone_upsell(uid); return None
+    if not has_funzone(uid) and not taste_consume(uid,"battle"):
+        taste_upsell(uid,"battle"); return None
     size = max(2, min(5, int(size)))
     code = uuid.uuid4().hex[:6].upper()
     _battles[code] = {"host": uid, "size": size, "players": [uid], "qs": pick_questions(10),
@@ -3010,6 +3075,8 @@ def battle_join(uid, code):
         send(uid, "You are already inside this battle. Relax, your seat is kept."); return True
     if len(b["players"]) >= b["size"]:
         send(uid, "This battle room is full. No wahala, create your own with /battle and invite your people."); return False
+    if not has_funzone(uid) and not taste_consume(uid,"battle"):
+        taste_upsell(uid,"battle"); return False
     b["players"].append(uid); b["scores"][uid] = 0
     for p in b["players"]:
         send(p, f"{avatar_label(uid)} don enter the battle ({len(b['players'])}/{b['size']}).")
@@ -3100,8 +3167,8 @@ def notes_search(query, limit=3):
             scored.append((s, n))
     return [n for _, n in sorted(scored, key=lambda x: -x[0])[:limit]]
 def ai_tutor(uid, question):
-    if not has_funzone(uid):
-        funzone_upsell(uid); return
+    if not has_funzone(uid) and not taste_consume(uid,"tutor"):
+        taste_upsell(uid,"tutor"); return
     day = today().isoformat()
     row = db("SELECT count FROM ai_usage WHERE tg_id=? AND day=?", (uid, day), "one")
     used = row["count"] if row else 0

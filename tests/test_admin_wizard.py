@@ -154,7 +154,7 @@ class AdminWizardTest(unittest.TestCase):
 
     def test_student_fallback_intents_and_buttons(self):
         app.on_message(msg(7, "how much is year 2?"))
-        self.assertIn("Choose your level", self.last())
+        self.assertIn("OFFERS", self.last())
         app.on_message(msg(7, "my subscription expired"))
         self.assertIn("not started", self.last())
         app.on_message(msg(7, "asdf qwer"))

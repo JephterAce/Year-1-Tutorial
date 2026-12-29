@@ -149,6 +149,13 @@ def db(sql, args=(), fetch=None):
             con.close()
 
 
+def audit(actor, action, target=None, detail=""):
+    try:
+        db("INSERT INTO audit_log (actor,action,target,detail,created) VALUES (?,?,?,?,?)",
+           (actor, action, target, str(detail)[:500], now().isoformat()))
+    except Exception:
+        pass
+
 for _ddl in (
     "CREATE TABLE IF NOT EXISTS subs (tg_id INTEGER, level INTEGER DEFAULT 1, email TEXT, expiry TEXT, last_reminded TEXT, removed INTEGER DEFAULT 0, PRIMARY KEY (tg_id, level))",
     "CREATE TABLE IF NOT EXISTS refs (ref TEXT PRIMARY KEY, tg_id INTEGER, email TEXT, processed INTEGER DEFAULT 0, created TEXT, nudged INTEGER DEFAULT 0, level INTEGER DEFAULT 1)",
@@ -168,6 +175,9 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS commissions (id INTEGER PRIMARY KEY AUTOINCREMENT, referee INTEGER UNIQUE, referrer INTEGER, amount INTEGER, payment_ref TEXT, reversed INTEGER DEFAULT 0, created TEXT, available_at TEXT)",
     "CREATE TABLE IF NOT EXISTS payouts (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, amount INTEGER, bank TEXT, acct_no TEXT, acct_name TEXT, status TEXT DEFAULT 'pending', reason TEXT, created TEXT, decided TEXT)",
     "CREATE TABLE IF NOT EXISTS funzone_reminders (tg_id INTEGER PRIMARY KEY, joined TEXT, last_sent TEXT, stage INTEGER DEFAULT 0)",
+    "CREATE TABLE IF NOT EXISTS audit_log (id INTEGER PRIMARY KEY AUTOINCREMENT, actor INTEGER, action TEXT, target INTEGER, detail TEXT, created TEXT)",
+    "CREATE TABLE IF NOT EXISTS wallet_freezes (tg_id INTEGER PRIMARY KEY, reason TEXT, created TEXT)",
+    "CREATE TABLE IF NOT EXISTS script_usage (audience TEXT, pool TEXT, idx INTEGER, cycle INTEGER DEFAULT 0, used_at TEXT, PRIMARY KEY (audience, pool, idx, cycle))",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
 ):
     db(_ddl)
@@ -205,7 +215,8 @@ def _migrate_db():
             ("refs", "amount_kobo", "ALTER TABLE refs ADD COLUMN amount_kobo INTEGER"),
             ("refs", "days", "ALTER TABLE refs ADD COLUMN days INTEGER"),
             ("refs", "plan", "ALTER TABLE refs ADD COLUMN plan TEXT DEFAULT 'monthly'"),
-            ("users", "last_active", "ALTER TABLE users ADD COLUMN last_active TEXT")):
+            ("users", "last_active", "ALTER TABLE users ADD COLUMN last_active TEXT"),
+            ("commissions", "flagged", "ALTER TABLE commissions ADD COLUMN flagged TEXT")):
         if col not in _columns(table):
             try:
                 db(ddl)
@@ -424,6 +435,10 @@ def plan_terms(level, plan="monthly"):
 
 
 def start_payment(tg_id, email, level=1, plan="monthly"):
+    recent = db("SELECT COUNT(*) c FROM refs WHERE tg_id=? AND created>?",
+                (tg_id, (now()-timedelta(hours=1)).isoformat()), "one")["c"]
+    if recent >= 5:
+        return None
     pkg = package(level)
     price, days = plan_terms(level, plan)
     ref = f"sub_y{pkg['level']}_" + uuid.uuid4().hex[:16]
@@ -479,7 +494,7 @@ def process_payment(ref):
     paid_days = row["days"] or pkg["days"]
     paid_price = expected_kobo // 100
     if d.get("amount") != expected_kobo or d.get("currency") != "NGN":
-        alert_admins(f"\U0001F6A8 <b>Payment mismatch - access NOT granted</b>\nRef: <code>{esc(ref)}</code>\n"
+        audit(row["tg_id"],"payment_mismatch",row["tg_id"],ref); alert_admins(f"\U0001F6A8 <b>Payment mismatch - access NOT granted</b>\nRef: <code>{esc(ref)}</code>\n"
                      f"Paid: {esc(d.get('amount'))} {esc(d.get('currency'))} "
                      f"(expected {expected_kobo} NGN for {pkg['name']})\n"
                      f"Student: {label(row['tg_id'])} (<code>{row['tg_id']}</code>)")
@@ -511,8 +526,10 @@ def process_payment(ref):
 def paystack_webhook():
     raw = request.get_data()
     sig = request.headers.get("x-paystack-signature", "")
+    if not PAYSTACK_SECRET:
+        abort(401)
     expected = hmac.new(PAYSTACK_SECRET.encode(), raw, hashlib.sha512).hexdigest()
-    if not hmac.compare_digest(sig, expected):
+    if not sig or not hmac.compare_digest(sig, expected):
         abort(401)
     try:
         event = json.loads(raw)
@@ -552,7 +569,8 @@ CONTACT_BTN = "Contact me"
 FUN_BTN = "Fun Zone"
 SUGGEST_BTN = "Suggest a topic"
 PROFILE_BTN = "My profile"
-MAIN_KEYBOARD = {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": HELP_BTN}, {"text": CONTACT_BTN}], [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
+OFFERS_BTN = "Offers"
+MAIN_KEYBOARD = {"keyboard": [[{"text": OFFERS_BTN}, {"text": PAY_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": STATUS_BTN}, {"text": HELP_BTN}], [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
 
 def fun_btn_label(uid=None):
@@ -565,9 +583,9 @@ def fun_btn_label(uid=None):
 
 def main_keyboard(uid=None):
     """Persistent keyboard; Fun Zone button shows their avatar icon once chosen."""
-    return {"keyboard": [[{"text": PAY_BTN}, {"text": STATUS_BTN}],
+    return {"keyboard": [[{"text": OFFERS_BTN}, {"text": PAY_BTN}],
                          [{"text": LINKS_BTN}, {"text": fun_btn_label(uid)}],
-                         [{"text": HELP_BTN}, {"text": CONTACT_BTN}],
+                         [{"text": STATUS_BTN}, {"text": HELP_BTN}],
                          [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
             "resize_keyboard": True, "is_persistent": True}
 
@@ -596,19 +614,14 @@ RENEW_MARKUP = renew_markup(1)
 
 
 def level_keyboard():
-    rows = [[{"text": f"PSB Year {lvl} - {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days",
-              "callback_data": f"level:{lvl}"}] for lvl in (1, 2, 3, 4)]
-    rows.append([{"text": f"Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month (save {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)})", "callback_data": "bundle:choose"}])
-    rows.append([{"text": f"Exam Crash Pass - {naira(PRICE_CRASH)}/7 days", "callback_data": "pay:6:monthly"},
-                 {"text": f"Practical Mastery - {naira(PRICE_PRACTICAL)}/month", "callback_data": "pay:7:monthly"}])
-    rows.append([{"text": f"SIWES/Project Support - {naira(PRICE_SIWES)}/month", "callback_data": "pay:8:monthly"},
-                 {"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month", "callback_data": "funzone:pay"}])
+    rows = [[{"text": f"PSB Year {lvl}", "callback_data": f"level:{lvl}"}] for lvl in (1, 2, 3, 4)]
+    rows.append([{"text": "See all Offers (numbered list)", "callback_data": "stu:offers"}])
     rows.append([{"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}])
     return {"inline_keyboard": rows}
 
 
 def choose_level(uid):
-    send(uid, "No more scattered notes, no more guessing what to read. Choose your level below; each level has its own tutorial group and materials channel, arranged for you.",
+    send(uid, "Welcome, my friend. Choose your level below, or tap <b>Offers</b> to see every package in one numbered list and type the number you want.",
          level_keyboard())
 
 
@@ -629,8 +642,9 @@ def do_start(uid, frm):
               "    2. Video aids for every topic — see it clearly, understand it deeply, remember it in the exam hall.\n"
               "    3. Your voice counts — tap Suggest a topic anytime and tell us what to build next.\n"
               "    4. Free daily quiz, leaderboard and study partner — small daily wins, no more last-minute panic.\n\n"
-              f"Each level is {naira(PACKAGES[1]['price'])} for 30 days, or {naira(PRICE_SEMESTER)} for a full semester (3 months).\n\n"
-              + FUNZONE_UPSELL + "\n\nChoose your level below." + extra, main_keyboard(uid))
+              "Every package now lives in one place: tap <b>Offers</b> below, see the numbered list, "
+              "then tap a number or type it, for example 1 or 1,4. Side Hustle is number 8 - earn 10% cash "
+              "when a friend you invite makes their first payment.\n\nChoose your level below." + extra, main_keyboard(uid))
     choose_level(uid)
     if not _fz_card_seen(uid):
         # First entrance: card pops up by itself, no hunting for a button.
@@ -688,7 +702,8 @@ def do_check(uid):
 
 
 def support_markup():
-    rows = [[{"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}],
+    rows = [[{"text": "Offers - see all packages", "callback_data": "stu:offers"}],
+            [{"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}],
             [{"text": "Pay / Renew", "callback_data": "stu:pay"},
              {"text": "My status", "callback_data": "stu:status"}]]
     if SUPPORT_URL:
@@ -766,10 +781,7 @@ def do_receipts(uid):
 
 
 def do_help(uid):
-    prices = "\n".join(f"• Year {lvl}: {naira(PACKAGES[lvl]['price'])} / {PACKAGES[lvl]['days']} days"
-                        for lvl in (1, 2, 3, 4))
-    send(uid, "<b>Let me clear the road for you</b>\n\n<b>Packages</b>\n" + prices + "\nEach level has its own group and materials channel, so you read only what concerns you; "
-              "you may hold several levels at once.\n\n"
+    send(uid, "<b>Let me clear the road for you</b>\n\n<b>Packages:</b> tap <b>Offers</b> below - every offer is in one numbered list. Tap a number, or type it, for example 1 or 1,4. Each level has its own group and materials channel.\n\n"
               "<b>How do I pay?</b> Tap Pay, choose your level, type your email, and use the button. "
               "Card, bank transfer and USSD all work; choose the one your pocket understands.\n\n"
               "<b>I paid but got no links.</b> Do not panic. Tap I have paid under the payment message, or wait a few minutes for the bank to confirm.\n\n"
@@ -780,6 +792,197 @@ def do_help(uid):
               "<b>Fun Zone:</b> tap your avatar <b>Fun Zone</b> button below anytime - it is always on your keyboard - then tap <b>CHOOSE MY AVATAR</b> first and <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Privacy: Telegram Settings, Privacy and Security, Phone Number Nobody, Forwarded Messages Nobody. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
+
+
+# ============================ Offers (one place) ============================
+# Every package in ONE numbered list. Tap a number or type it (1, or 1,4).
+_offers_state = {}   # uid -> True while the numbered list is open
+_offer_queue = {}    # uid -> [offer numbers still to start, in order]
+
+def offers_list():
+    return [
+        (1, f"Semester - {naira(PRICE_SEMESTER)} for 3 months (BEST VALUE)",
+         "your full year level all semester, save " + naira(4999*3-PRICE_SEMESTER) + ", renew nothing."),
+        (2, f"Year Monthly - {naira(PACKAGES[1]['price'])}/month",
+         "complete theory and practicals for your level: audio, notes, video aids, community and channel."),
+        (3, f"Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month",
+         "your year plus CBT, battles and AI Tutor together, save " + naira(4999+PRICE_FUNZONE-PRICE_BUNDLE) + " monthly."),
+        (4, f"Fun Zone Pass - {naira(PRICE_FUNZONE)}/month",
+         "unlimited CBT drilling, flashcard battles, AI Tutor, mock exams and viva practice, inside the bot."),
+        (5, f"Exam Crash Pass - {naira(PRICE_CRASH)}/7 days",
+         "mock exams with marking guidance, viva drill and CBT for one focused exam week."),
+        (6, f"Practical Mastery - {naira(PRICE_PRACTICAL)}/month",
+         "report templates, sample data, calculations and viva answers, step by step."),
+        (7, f"SIWES/Project Support - {naira(PRICE_SIWES)}/month",
+         "logbook, report, defence and project guidance for Years 3-4, priority answers first."),
+        (8, "Side Hustle - earn 10% cash",
+         "invite a friend who makes their first payment and earn 10% of it, plus 7 days free. Wallet inside the bot."),
+    ]
+
+def offers_text():
+    lines = ["<b>OFFERS - everything in one place</b>", "",
+             "Welcome, my friend. No more hunting through menus. Read the list, then tap a number below, or type the number here, for example <b>1</b> or <b>1,4</b> for two offers.", ""]
+    for n, title, brief in offers_list():
+        lines.append(f"    {n}. <b>{title}</b>")
+        lines.append(f"        {brief}")
+    lines += ["", "My honest advice: number <b>1</b> if you want peace all semester, number <b>3</b> if you want lessons plus drilling, and number <b>8</b> if you want your reading to start paying you back."]
+    return "\n".join(lines)
+
+def offers_markup():
+    rows = []
+    labels = ["1 Semester", "2 Year Monthly", "3 Bundle", "4 Fun Zone",
+              "5 Exam Crash", "6 Practical", "7 SIWES/Project", "8 Side Hustle"]
+    for i in range(0, 8, 2):
+        rows.append([{"text": labels[i], "callback_data": f"offer:{i+1}"},
+                     {"text": labels[i+1], "callback_data": f"offer:{i+2}"}])
+    return {"inline_keyboard": rows}
+
+def do_offers(uid):
+    _offers_state[uid] = True
+    send(uid, offers_text(), offers_markup())
+
+def parse_offer_numbers(text):
+    t = (text or "").strip().replace(" ", "")
+    if not re.fullmatch(r"[1-8](,[1-8])*", t):
+        return None
+    out = []
+    for x in t.split(","):
+        if int(x) not in out:
+            out.append(int(x))
+    return out
+
+def choose_offers(uid, nums):
+    _offers_state.pop(uid, None)
+    names = {n: t for n, t, _ in offers_list()}
+    if len(nums) > 1:
+        send(uid, "<b>You picked " + ", ".join(str(n) for n in nums) + ".</b>\n"
+             + "\n".join(f"    {n}. {names[n]}" for n in nums)
+             + "\n\nWe will start them one by one, in your order. Nothing is forced; stop anytime with /cancel.")
+    _offer_queue[uid] = list(nums)
+    start_next_offer(uid)
+
+def offer_continue_prompt(uid):
+    q = _offer_queue.get(uid) or []
+    if q:
+        send(uid, f"One more from your list: offer <b>{q[0]}</b>. Tap below when you are ready, or /cancel to stop here.",
+             {"inline_keyboard": [[{"text": f"Continue with offer {q[0]}", "callback_data": "offer:next"}]]})
+        return True
+    return False
+
+def start_next_offer(uid):
+    q = _offer_queue.get(uid) or []
+    if not q:
+        _offer_queue.pop(uid, None)
+        return
+    n = q.pop(0)
+    _offer_queue[uid] = q
+    if n in (1, 2, 3):
+        plan = {1: "Semester (3 months)", 2: "Year Monthly", 3: "Year + Fun Zone Bundle"}[n]
+        send(uid, f"<b>Offer {n}: {plan}.</b>\nWhich year are you in? Tap your year below and I will take you straight to payment.",
+             {"inline_keyboard": [[{"text": f"Year {lvl}", "callback_data": f"offer:year:{lvl}:{n}"}]
+                                  for lvl in (1, 2, 3, 4)]})
+    elif n == 8:
+        do_refer(uid)
+        offer_continue_prompt(uid)
+    else:
+        level = {4: FUNZONE_LEVEL, 5: CRASH_LEVEL, 6: PRACTICAL_LEVEL, 7: SIWES_LEVEL}[n]
+        do_pay(uid, level=level)
+        offer_continue_prompt(uid)
+
+def offer_year_chosen(uid, lvl, n):
+    plan = {1: "semester", 2: "monthly", 3: "bundle"}[n]
+    do_pay(uid, level=lvl, plan=plan)
+    offer_continue_prompt(uid)
+
+# ---- Sales script pools: never repeated until the pool is exhausted ----
+# {guide} and {cta} are filled per audience (group deep link / private tap).
+SIDE_HUSTLE_SCRIPTS = [
+ "Welcome, family. Your course mates are already reading with audio lessons and drilling in Fun Zone. What if bringing them here also paid you? That is <b>Side Hustle</b>: invite a friend, they make their first payment, and <b>10% of it enters your wallet</b>, plus 7 days free for you.\n{guide}\n{cta}",
+ "Good day, my people. Data money, transport money, handout money - student life no dey smile. <b>Side Hustle</b> lets your PSB reading help your pocket: share your link, a friend pays, you earn <b>10% cash</b>.\n{guide}\n{cta}",
+ "Hello, champions. One semester friend through your link means <b>1,299 naira</b> in your wallet. Two friends, and payout opens. That is <b>Side Hustle</b>, built for students who already gist with their course mates.\n{guide}\n{cta}",
+ "Welcome home. You do not need a shop or capital to earn here. Your phone and your course mates are enough: <b>Side Hustle</b> pays you <b>10% of every friend's first payment</b>, tracked openly in your wallet.\n{guide}\n{cta}",
+ "My friend, hear this well. The same link that helps your friend pass can also help you eat. <b>Side Hustle</b>: they pay, you earn 10%, and 7 free days land on your subscription.\n{guide}\n{cta}",
+ "Good evening, family. While some students only spend on data, smart ones let their network pay them back. Join <b>Side Hustle</b>, share your personal link, and watch your wallet grow with every paid friend.\n{guide}\n{cta}",
+ "Welcome, scholar. Your wallet shows everything plainly: on hold, available, paid out. No stories. <b>Side Hustle</b> pays 10% when your friend makes their first payment, withdrawable from 2,000 naira.\n{guide}\n{cta}",
+ "Hello, my people. Think of the friend who always asks you for notes before exams. Send them your <b>Side Hustle</b> link instead: they get complete audio, notes and drilling, you get <b>10% cash</b>.\n{guide}\n{cta}",
+ "Good morning, champions. Ten course mates, one honest recommendation each, and your own semester could pay for itself. That is the quiet power of <b>Side Hustle</b>.\n{guide}\n{cta}",
+ "Welcome, family. Earning here is simple and clean: no selling pressure, no chasing anybody. Share your link, the bot tracks it, and <b>10% of their first payment</b> is yours after a 7-day hold.\n{guide}\n{cta}",
+ "My people, exam season is when everybody suddenly needs help. Be the friend who already has the answer, and let <b>Side Hustle</b> pay you 10% for pointing them right.\n{guide}\n{cta}",
+ "Hello, friend. Your reading group already trusts your judgement. Turn that trust into income with <b>Side Hustle</b>: 10% cash, 7 days free, wallet you can check anytime.\n{guide}\n{cta}",
+ "Welcome home, scholar. A monthly friend earns you 499 naira. A semester friend earns you 1,299. Small by small, <b>Side Hustle</b> builds real money from real help.\n{guide}\n{cta}",
+ "Good day, family. Nobody said student income must come from stress. <b>Side Hustle</b> rewards you for what you already do: telling your people where the good material is.\n{guide}\n{cta}",
+ "Hello, champions. Payout is not a promise in the air: request from 2,000 naira available, admin approves, bank alert follows. Start your <b>Side Hustle</b> wallet today.\n{guide}\n{cta}",
+ "Welcome, my friend. The best time to share your link is before tests start scattering everybody. Early birds earn first with <b>Side Hustle</b>.\n{guide}\n{cta}",
+ "My people, your status views are worth something. Post your <b>Side Hustle</b> link once, let curious course mates tap, and earn 10% when they pay.\n{guide}\n{cta}",
+ "Good evening, scholar. Help a friend escape last-minute cramming and get paid for the rescue. <b>Side Hustle</b> gives you 10% plus 7 free days, every first payment.\n{guide}\n{cta}",
+ "Hello, family. Imagine your subscription renewing itself because friends joined through you. That is exactly what <b>Side Hustle</b> was built to do.\n{guide}\n{cta}",
+ "Welcome, champion. No capital, no inventory, no wahala. Just your link, your people, and a wallet that grows. <b>Side Hustle</b> is open to every member.\n{guide}\n{cta}",
+ "My friend, your course rep days are not needed here; the bot does the tracking. You only share. <b>Side Hustle</b> pays 10% cash on first payments, automatically recorded.\n{guide}\n{cta}",
+ "Good morning, family. One good recommendation in your department group can feed your wallet for weeks. Make it count with <b>Side Hustle</b>.\n{guide}\n{cta}",
+ "Hello, scholar. Friends who join through you get audio, notes, video aids and Fun Zone. You get 10% and free days. Everybody wins; that is <b>Side Hustle</b>.\n{guide}\n{cta}",
+ "Welcome home, my people. Do not just read and pass alone. Bring your circle along, earn 10% each, and let <b>Side Hustle</b> turn your influence into income.\n{guide}\n{cta}",
+]
+OFFERS_SCRIPTS = [
+ "Welcome, family. Everything PSB now sits in one place: the <b>Offers</b> list. Semester, monthly, bundle, Fun Zone, crash, practical, SIWES and Side Hustle, numbered 1 to 8. No more scattered menus.\n{guide}\n{cta}",
+ "Good day, my people. Confused about which package fits your pocket? Open <b>Offers</b>, read the numbered list, and type the number. Simple as that.\n{guide}\n{cta}",
+ "Hello, champions. Best value first: offer <b>1</b>, semester for 3 months, saves you 1,998 naira. See it beside every other choice in <b>Offers</b> and decide with clear eyes.\n{guide}\n{cta}",
+ "Welcome home. Want lessons plus drilling together? Offer <b>3</b>, the Year and Fun Zone Bundle, saves you money every month. Find it in <b>Offers</b>.\n{guide}\n{cta}",
+ "My friend, exam is close and panic is rising? Offer <b>5</b>, Exam Crash for 7 days, is built for exactly this week. Open <b>Offers</b> and type 5.\n{guide}\n{cta}",
+ "Good evening, family. Practical marks should not leak because of report presentation. Offer <b>6</b>, Practical Mastery, fixes templates, data and calculations. See <b>Offers</b>.\n{guide}\n{cta}",
+ "Welcome, scholar. Years 3 and 4, SIWES and project wahala has its own answer: offer <b>7</b>. Logbook, report and defence guidance, inside <b>Offers</b>.\n{guide}\n{cta}",
+ "Hello, my people. Reading alone fit tire person. Offer <b>4</b>, Fun Zone Pass, brings CBT drilling, battles and the AI Tutor into your pocket. Open <b>Offers</b>, type 4.\n{guide}\n{cta}",
+ "Good morning, champions. Start small with offer <b>2</b>, Year Monthly, or settle the whole semester with offer <b>1</b>. Both are waiting in <b>Offers</b>, numbered and clear.\n{guide}\n{cta}",
+ "Welcome, family. You can even pick two offers at once: type <b>1,4</b> and the bot walks you through them one by one. That is the new <b>Offers</b> list working for you.\n{guide}\n{cta}",
+ "My people, no more asking which button does what. One tap on <b>Offers</b> shows every package, every price, every benefit, in order.\n{guide}\n{cta}",
+ "Hello, friend. Your pocket and your timetable are different from your neighbour's, so the choice should be yours. Compare all 8 in <b>Offers</b> and type your number.\n{guide}\n{cta}",
+ "Welcome home, scholar. Audio in the bus, notes in your room, drilling before sleep. The package that carries it all starts in <b>Offers</b>.\n{guide}\n{cta}",
+ "Good day, family. Semester students sleep well: one payment, three months, no renewal chasing. Offer <b>1</b> in <b>Offers</b> is the peace-of-mind choice.\n{guide}\n{cta}",
+ "Hello, champions. Battles with course mates, AI Tutor at midnight, mock exams before the real one. That life is offer <b>4</b>, inside <b>Offers</b>.\n{guide}\n{cta}",
+ "Welcome, my friend. If practicals are your weak point, do not suffer in silence. Offer <b>6</b> was made for you, and it is one typed number away in <b>Offers</b>.\n{guide}\n{cta}",
+ "My people, final year project fear is real, but guidance changes everything. Offer <b>7</b> in <b>Offers</b> walks you from logbook to defence.\n{guide}\n{cta}",
+ "Good evening, family. Seven focused days can rescue an exam. Mock, marking guidance, viva drill: offer <b>5</b>, waiting in <b>Offers</b>.\n{guide}\n{cta}",
+ "Hello, scholar. Bundle students get the full house: lessons for the head, drilling for the exam hall. Offer <b>3</b>, see it in <b>Offers</b>.\n{guide}\n{cta}",
+ "Welcome, champions. Prices are plain, benefits are numbered, and your next step is one tap. That is how <b>Offers</b> respects your time.\n{guide}\n{cta}",
+ "My friend, your course mates are not smarter; they are simply more organised. Join them through <b>Offers</b> and pick your number today.\n{guide}\n{cta}",
+ "Good morning, family. From first year foundations to final year defence, there is an offer with your name on it. Open <b>Offers</b> and find yours.\n{guide}\n{cta}",
+ "Hello, my people. Do not wait until revision week to discover what you needed. Browse <b>Offers</b> now, while choosing is still calm.\n{guide}\n{cta}",
+ "Welcome home, scholar. One list, eight doors, and every door leads somewhere useful. Tap <b>Offers</b>, type your number, and walk in.\n{guide}\n{cta}",
+]
+SCRIPT_POOLS = {"side_hustle": SIDE_HUSTLE_SCRIPTS, "offers": OFFERS_SCRIPTS}
+
+def _season_variant():
+    m = today().month
+    if m in (12, 1):
+        return "New season, fresh start, family. "
+    if m in (3, 4, 7, 8):
+        return "Exam season is near, champions. "
+    if m in (9, 10):
+        return "New session energy, my people. "
+    return "This season, my friend, "
+
+def next_script(pool, audience, guide, cta):
+    """Next unused script for this audience; no repeat until pool exhausted,
+    then a new cycle (reshuffled) with a date/season variant opening."""
+    scripts = SCRIPT_POOLS[pool]
+    row = db("SELECT COALESCE(MAX(cycle),0) c FROM script_usage WHERE audience=? AND pool=?",
+             (audience, pool), "one")
+    cycle = row["c"] if row else 0
+    used = {r["idx"] for r in db(
+        "SELECT idx FROM script_usage WHERE audience=? AND pool=? AND cycle=?",
+        (audience, pool, cycle), "all")}
+    fresh = [i for i in range(len(scripts)) if i not in used]
+    if not fresh:
+        cycle += 1
+        fresh = list(range(len(scripts)))
+    idx = random.choice(fresh)
+    db("INSERT OR IGNORE INTO script_usage (audience,pool,idx,cycle,used_at) VALUES (?,?,?,?,?)",
+       (audience, pool, idx, cycle, now().isoformat()))
+    text = scripts[idx].format(guide=guide, cta=cta)
+    if pool == "side_hustle":
+        text += "\nRemember: you can earn even if you are <b>not currently subscribed</b> - starting the bot is enough."
+    if cycle > 0:
+        text = _season_variant() + text[0].lower() + text[1:]
+    return text
 
 
 # ============================== Admin tools ==============================
@@ -966,7 +1169,7 @@ def admin_markup():
         [{"text": "Export members", "callback_data": "a:export"},
          {"text": "Backup", "callback_data": "a:backup"}],
         [{"text": "Announce new drop", "callback_data": "a:newdrop"},
-         {"text": "Referral payouts", "callback_data": "a:payouts"}]]}
+         {"text": "Side Hustle payouts", "callback_data": "a:payouts"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -1381,9 +1584,13 @@ def handle_admin_plain(uid, text):
 def handle_student_text(uid, text):
     """Keyword intents for students; True if routed."""
     low = " " + text.lower().strip() + " "
+    if "side hustle" in low or "sidehustle" in low:
+        do_refer(uid); return True
+    if " offer" in low:
+        do_offers(uid); return True
     if any(x in low for x in (" how much", " price", " cost", " pay", " payment", " subscribe",
                               " join", " register", " bank transfer", " ussd")):
-        choose_level(uid); return True
+        do_offers(uid); return True
     if any(x in low for x in (" status", " expired", " expire", " days left", " my subscription",
                               " am i active", " when does")):
         do_status(uid); return True
@@ -1411,7 +1618,8 @@ def handle_student_text(uid, text):
     return False
 
 def student_markup():
-    return {"inline_keyboard": [[{"text": "Pay / Renew", "callback_data": "stu:pay"},
+    return {"inline_keyboard": [[{"text": "Offers - see all packages", "callback_data": "stu:offers"}],
+                                [{"text": "Pay / Renew", "callback_data": "stu:pay"},
                                  {"text": "My status", "callback_data": "stu:status"}],
                                 [{"text": "My links", "callback_data": "stu:links"},
                                  {"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}],
@@ -2133,7 +2341,7 @@ FREE_PERKS = [
  ("Exam Countdown and Daily Tip", "know your days left and exactly what to revise."),
  ("Leaderboard", "see your rank and chase the top spot."),
  ("Study Partner Pairing", "never revise alone again."),
- ("Referral Reward", "invite a friend who joins, get 7 days free."),
+ ("Side Hustle", "invite a friend who pays, earn 10% cash plus 7 days free."),
  ("Practical Report Templates", "write lab reports the right way, faster."),
  ("Monthly Badge", "recognition for consistent top performers."),
  ("Weekly Revision Checklist", "a clear plan for every week."),
@@ -2303,7 +2511,7 @@ def funzone_free_markup(uid):
     """Card 2: free options, tap one."""
     return {"inline_keyboard": [
         [_fz_btn("Daily Quiz", "quiz"), _fz_btn("Leaderboard", "leaderboard")],
-        [_fz_btn("Study Partner", "partner"), _fz_btn("Refer & Earn", "refer")],
+        [_fz_btn("Study Partner", "partner"), _fz_btn("Side Hustle", "refer")],
         [_fz_btn("Birthday", "birthday"), _fz_btn("Templates", "templates")],
         [_fz_btn("Checklist", "checklist"), _fz_btn("Topic Map", "topicmap")],
         [_fz_btn("Suggest a topic", "suggest")],
@@ -2319,8 +2527,7 @@ def funzone_pass_markup(uid):
         [_fz_btn("Viva Drill", "viva"), _fz_btn("Certificate", "certificate")],
         [_fz_btn("Study Plan", "studyplan"), _fz_btn("Offline Pack", "offline")],
         [_fz_btn("CV Clinic", "cv"), _fz_btn("Certificate + CV", "certcv")],
-        [_fz_btn("Exam Crash Pass", "crash"), _fz_btn("Practical Mastery", "practical")],
-        [_fz_btn("SIWES/Project", "siwes"), _fz_btn("My links", "links")],
+        [_fz_btn("See all Offers", "offers"), _fz_btn("My links", "links")],
         [_fz_btn("My status", "status")],
         [{"text": _fz_join_label(uid), "callback_data": "funzone:pay"}],
         [_fz_btn("Back to free options", "begin"), _fz_btn("Back to start", "hub")],
@@ -2450,6 +2657,8 @@ def handle_funzone_callback(uid, action, message_id=None):
         do_partner(uid)
     elif action == "refer":
         do_refer(uid)
+    elif action == "offers":
+        do_offers(uid)
     elif action == "payout":
         start_payout(uid)
     elif action == "payout_confirm":
@@ -2533,7 +2742,8 @@ def wallet(uid):
     matured=sum(r["amount"] for r in rows if (r["available_at"] or "")<=t)
     reserved=db("SELECT COALESCE(SUM(amount),0) s FROM payouts WHERE tg_id=? AND status IN ('pending','approved','paid')",(uid,),"one")["s"]
     paid=db("SELECT COALESCE(SUM(amount),0) s FROM payouts WHERE tg_id=? AND status='paid'",(uid,),"one")["s"]
-    return {"hold":hold,"available":max(0,matured-reserved),"paid":paid,"count":len(rows),"earned":hold+matured}
+    frozen=bool(db("SELECT tg_id FROM wallet_freezes WHERE tg_id=?",(uid,),"one"))
+    return {"hold":hold,"available":0 if frozen else max(0,matured-reserved),"paid":paid,"count":len(rows),"earned":hold+matured,"frozen":frozen}
 def reward_referral(referee, level, amount=None, payment_ref=None):
     r=db("SELECT * FROM referrals WHERE referee=?",(referee,),"one")
     if not r or r["referrer"]==referee: return False
@@ -2542,9 +2752,20 @@ def reward_referral(referee, level, amount=None, payment_ref=None):
         cnt=db("SELECT COUNT(*) c FROM payments WHERE tg_id=?",(referee,),"one")["c"]
         if cnt<=1:
             comm=int(amount*REFERRAL_RATE)
-            if comm>0 and db("INSERT OR IGNORE INTO commissions (referee,referrer,amount,payment_ref,created,available_at) VALUES (?,?,?,?,?,?)",(referee,referrer,comm,payment_ref,now().isoformat(),(today()+timedelta(days=COMMISSION_HOLD_DAYS)).isoformat()))==1:
+            flags=[]
+            _em=db("SELECT email FROM payments WHERE tg_id=? ORDER BY paid_at DESC LIMIT 1",(referee,),"one")
+            _rem=db("SELECT email FROM emails WHERE tg_id=?",(referrer,),"one")
+            if _em and _rem and _em["email"] and _em["email"].lower()==(_rem["email"] or "").lower(): flags.append("same email as referrer")
+            if db("SELECT 1 FROM referrals WHERE referee=? AND referrer=?",(referrer,referee),"one"): flags.append("circular referral")
+            _rapid=db("SELECT COUNT(*) c FROM commissions WHERE referrer=? AND created>?",(referrer,(now()-timedelta(days=1)).isoformat()),"one")["c"]
+            if _rapid>=5: flags.append(f"rapid referrals ({_rapid} in 24h)")
+            _samebank=db("SELECT COUNT(DISTINCT p.tg_id) c FROM payouts p WHERE p.tg_id IN (?,?)",(referrer,referee),"one")
+            hold_days=21 if flags else COMMISSION_HOLD_DAYS
+            if comm>0 and db("INSERT OR IGNORE INTO commissions (referee,referrer,amount,payment_ref,created,available_at,flagged) VALUES (?,?,?,?,?,?,?)",(referee,referrer,comm,payment_ref,now().isoformat(),(today()+timedelta(days=hold_days)).isoformat(),"; ".join(flags) or None))==1:
+                audit(referrer,"commission_earned",referee,f"{comm} flags={';'.join(flags)}")
+                if flags: alert_admins(f"Side Hustle commission FLAGGED: {naira(comm)} for {label(referrer)} (<code>{referrer}</code>). Reasons: {esc('; '.join(flags))}. Hold extended to 21 days. Open REFINERY, Side Hustle payouts, to freeze the wallet if needed.")
                 did=True
-                send(referrer,f"You earned money, my friend. Your friend made their first payment of {naira(amount)}, so <b>{naira(comm)}</b> (10%) has entered your Refer & Earn wallet. It stays on hold for 7 days, then becomes available. Tap Refer & Earn in Fun Zone to see your wallet.")
+                send(referrer,f"You earned money, my friend. Your friend made their first payment of {naira(amount)}, so <b>{naira(comm)}</b> (10%) has entered your Side Hustle wallet. It stays on hold, then becomes available. Tap Side Hustle in Fun Zone to see your wallet.")
                 alert_admins(f"Referral commission earned: {naira(comm)} by {label(referrer)} (<code>{referrer}</code>) from first payment {naira(amount)} by {label(referee)} (<code>{referee}</code>). Available after 7-day hold.")
     if level!=FUNZONE_LEVEL and not r["rewarded"]:
         db("UPDATE referrals SET rewarded=1 WHERE referee=?",(referee,))
@@ -2556,7 +2777,7 @@ def reverse_commission(payment_ref):
     r=db("SELECT * FROM commissions WHERE payment_ref=? AND reversed=0",(payment_ref,),"one")
     if not r: return False
     db("UPDATE commissions SET reversed=1 WHERE id=?",(r["id"],))
-    send(r["referrer"],f"Refer & Earn update: a commission of {naira(r['amount'])} was reversed because that payment was refunded. Your wallet has been adjusted.")
+    send(r["referrer"],f"Side Hustle update: a commission of {naira(r['amount'])} was reversed because that payment was refunded. Your wallet has been adjusted.")
     alert_admins(f"Referral commission reversed: {naira(r['amount'])} for {label(r['referrer'])} - payment refunded (ref {esc(payment_ref)}).")
     return True
 def do_refer(uid):
@@ -2565,8 +2786,8 @@ def do_refer(uid):
     rows=[]
     if w["available"]>=PAYOUT_MIN: rows.append([{"text":f"Request payout - {naira(w['available'])}","callback_data":"fz:payout"}])
     rows.append([{"text":"Back to Fun Zone","callback_data":"fz:hub"}])
-    send(uid,("<b>Refer & Earn - how your wallet works</b>\n\n"
-      "Share your personal link below. When a friend joins through it and makes their <b>first payment</b>, you earn <b>10% of that payment</b> in cash, plus <b>7 days free</b> added to your subscription.\n\n"
+    send(uid,("<b>Side Hustle - how your wallet works</b>\n\n"
+      "You do not need an active subscription to earn: <b>starting this bot is enough</b>. Share your personal link below. When a friend joins through it and makes their <b>first payment</b>, you earn <b>10% of that payment</b> in cash, plus <b>7 days free</b> added to your subscription.\n\n"
       "    1. <b>On hold:</b> new commission waits 7 days, in case the payment is refunded.\n"
       "    2. <b>Available:</b> after 7 days it is yours to withdraw.\n"
       f"    3. <b>Payout:</b> request payment to your bank when available reaches {naira(PAYOUT_MIN)}. The admin approves and sends it.\n"
@@ -2574,11 +2795,19 @@ def do_refer(uid):
       f"<b>Your wallet</b>\nAvailable: <b>{naira(w['available'])}</b>\nOn hold (7 days): {naira(w['hold'])}\nPaid out to you: {naira(w['paid'])}\nFriends who paid: {w['count']}\n\n"
       f"Your link:\n{esc(link)}\n\nShare text:\nPSB Tutorials helped me organise my Plant Science and Biotechnology reading: audio lessons, notes, video aids and Fun Zone quiz battles. Join through my link: {esc(link)}"),
       {"inline_keyboard":rows})
+PAYOUT_MAX=50000
 def start_payout(uid):
+    if db("SELECT tg_id FROM wallet_freezes WHERE tg_id=?",(uid,),"one"):
+        send(uid,"Your Side Hustle wallet is paused for a quick admin review. Your money is safe; message support and we will sort it out."); return
+    if db("SELECT 1 FROM payouts WHERE tg_id=? AND status IN ('pending','approved')",(uid,),"one"):
+        send(uid,"You already have a payout request being processed. Wait for that one to land before requesting another."); return
+    _recent=db("SELECT COUNT(*) c FROM payouts WHERE tg_id=? AND created>?",(uid,(now()-timedelta(days=30)).isoformat()),"one")["c"]
+    if _recent>=4:
+        send(uid,"You have reached the payout request limit for this month. Your balance stays safe in your wallet."); return
     w=wallet(uid)
     if w["available"]<PAYOUT_MIN:
         send(uid,f"Your available balance is {naira(w['available'])}. Payout opens at {naira(PAYOUT_MIN)}. Keep sharing your link, my friend."); return
-    _payout_state[uid]={"step":"bank","amount":w["available"]}
+    _payout_state[uid]={"step":"bank","amount":min(w["available"],PAYOUT_MAX)}
     send(uid,f"<b>Request payout - {naira(w['available'])}</b>\n\nStep 1 of 3: type your <b>bank name</b> (example: GTBank). Type /cancel to stop.")
 def handle_payout_text(uid,text):
     st=_payout_state.get(uid)
@@ -2592,36 +2821,52 @@ def handle_payout_text(uid,text):
         st["acct_no"]=digits; st["step"]="acct_name"; send(uid,"Step 3 of 3: type the <b>account name</b> exactly as it is on the bank account.")
     elif st["step"]=="acct_name":
         st["acct_name"]=text; st["step"]="confirm"
-        send(uid,f"<b>Please confirm your payout</b>\nAmount: <b>{naira(st['amount'])}</b>\nBank: {esc(st['bank'])}\nAccount number: {esc(st['acct_no'])}\nAccount name: {esc(st['acct_name'])}\n\nCheck the number well before you tap confirm.",{"inline_keyboard":[[{"text":"Yes, request payout","callback_data":"fz:payout_confirm"}],[{"text":"Cancel","callback_data":"fz:payout_cancel"}]]})
+        _prof=get_student(uid); _known=((_prof["full_name"] if _prof else "") or first_name(uid) or "").lower()
+        _warn="\nNote: this account name looks different from your profile name. Payouts go only to the name you typed; check it well." if _known and not any(tok in text.lower() for tok in _known.split() if len(tok)>2) else ""
+        st["name_warn"]=bool(_warn)
+        send(uid,f"<b>Please confirm your payout</b>{_warn}\nAmount: <b>{naira(st['amount'])}</b>\nBank: {esc(st['bank'])}\nAccount number: {esc(st['acct_no'])}\nAccount name: {esc(st['acct_name'])}\n\nCheck the number well before you tap confirm.",{"inline_keyboard":[[{"text":"Yes, request payout","callback_data":"fz:payout_confirm"}],[{"text":"Cancel","callback_data":"fz:payout_cancel"}]]})
     return True
 def confirm_payout(uid):
     st=_payout_state.pop(uid,None)
     if not st or st.get("step")!="confirm": do_refer(uid); return
-    if wallet(uid)["available"]<st["amount"]: send(uid,"Your available balance changed, so this request was not sent. Open Refer & Earn to see your wallet."); return
+    if wallet(uid)["available"]<st["amount"]: send(uid,"Your available balance changed, so this request was not sent. Open Side Hustle to see your wallet."); return
     db("INSERT INTO payouts (tg_id,amount,bank,acct_no,acct_name,created) VALUES (?,?,?,?,?,?)",(uid,st["amount"],st["bank"],st["acct_no"],st["acct_name"],now().isoformat()))
+    audit(uid,"payout_requested",uid,f"{st['amount']} {st['bank']} {st['acct_no']} name_warn={st.get('name_warn')}")
     pid=db("SELECT MAX(id) i FROM payouts",(),"one")["i"]
     dup=db("SELECT COUNT(DISTINCT tg_id) c FROM payouts WHERE acct_no=?",(st["acct_no"],),"one")["c"]
-    flag="\nWARNING: this account number has been used by more than one member. Check well before paying." if dup>1 else ""
+    flag=(" WARNING: account number used by more than one member." if dup>1 else "")+(" WARNING: account name differs from profile name." if st.get("name_warn") else "")
     send(uid,f"Payout request sent: <b>{naira(st['amount'])}</b> to {esc(st['bank'])} {esc(st['acct_no'])}. The admin will approve and pay you, and I will message you here.")
-    alert_admins(f"<b>Referral payout request #{pid}</b>\n{label(uid)} (<code>{uid}</code>) requests {naira(st['amount'])}\nBank: {esc(st['bank'])}\nAccount: {esc(st['acct_no'])} - {esc(st['acct_name'])}{flag}\nOpen REFINERY (/refinery), tap Referral payouts to approve, mark paid, or reject.")
+    alert_admins(f"<b>Side Hustle payout request #{pid}</b>\n{label(uid)} (<code>{uid}</code>) requests {naira(st['amount'])}\nBank: {esc(st['bank'])}\nAccount: {esc(st['acct_no'])} - {esc(st['acct_name'])}{flag}\nOpen REFINERY (/refinery), tap Side Hustle payouts to approve, mark paid, or reject.")
 def admin_payouts(uid):
     rows=db("SELECT * FROM payouts WHERE status IN ('pending','approved') ORDER BY id",(),"all")
-    if not rows: send(uid,"<b>Referral payouts</b>\n\nNo payout requests waiting. All clear, Emmanuel.",admin_markup()); return
+    if not rows: send(uid,"<b>Side Hustle payouts</b>\n\nNo payout requests waiting. All clear, Emmanuel.",admin_markup()); return
     for r in rows:
         dup=db("SELECT COUNT(DISTINCT tg_id) c FROM payouts WHERE acct_no=?",(r["acct_no"],),"one")["c"]
         flag="\nWARNING: account number used by more than one member." if dup>1 else ""
         btns=[]
         if r["status"]=="pending": btns.append({"text":"Approve","callback_data":f"adm:pay:approve:{r['id']}"})
         btns += [{"text":"Mark paid","callback_data":f"adm:pay:paid:{r['id']}"},{"text":"Reject","callback_data":f"adm:pay:reject:{r['id']}"}]
+        _fr=db("SELECT tg_id FROM wallet_freezes WHERE tg_id=?",(r["tg_id"],),"one")
+        btns.append({"text":"Unfreeze wallet" if _fr else "Freeze wallet","callback_data":f"adm:pay:{'unfreeze' if _fr else 'freeze'}:{r['tg_id']}"})
         send(uid,f"<b>Payout #{r['id']} - {r['status']}</b>\n{label(r['tg_id'])} (<code>{r['tg_id']}</code>): <b>{naira(r['amount'])}</b>\nBank: {esc(r['bank'])}\nAccount: {esc(r['acct_no'])} - {esc(r['acct_name'])}{flag}",{"inline_keyboard":[btns]})
 def handle_payout_admin(uid,data):
     parts=data.split(":"); action=parts[2]; pid=int(parts[3])
+    if action in ("freeze","unfreeze"):
+        if action=="freeze":
+            db("INSERT OR REPLACE INTO wallet_freezes (tg_id,reason,created) VALUES (?,?,?)",(pid,"admin review",now().isoformat()))
+            audit(uid,"wallet_frozen",pid); send(pid,"Your Side Hustle wallet is paused for a quick admin review. Your money is safe.")
+            send(uid,f"Wallet frozen for {label(pid)}. Payouts blocked until you unfreeze.",admin_markup())
+        else:
+            db("DELETE FROM wallet_freezes WHERE tg_id=?",(pid,)); audit(uid,"wallet_unfrozen",pid)
+            send(pid,"Good news: your Side Hustle wallet is open again. You can request payout when your available balance reaches the minimum.")
+            send(uid,f"Wallet unfrozen for {label(pid)}.",admin_markup())
+        return
     r=db("SELECT * FROM payouts WHERE id=?",(pid,),"one")
     if not r or r["status"] in ("paid","rejected"): send(uid,"That payout is already closed.",admin_markup()); return
     if action=="reject":
         _reject_state[uid]=pid; send(uid,f"Reject payout #{pid} ({naira(r['amount'])} to {label(r['tg_id'])}). Type the reason in one message, and I will send it to them. /cancel to stop."); return
     status="approved" if action=="approve" else "paid"
-    db("UPDATE payouts SET status=?,decided=? WHERE id=?",(status,now().isoformat(),pid))
+    db("UPDATE payouts SET status=?,decided=? WHERE id=?",(status,now().isoformat(),pid)); audit(uid,f"payout_{status}",r["tg_id"],f"#{pid} {r['amount']}")
     if status=="approved": send(r["tg_id"],f"Good news: your payout of <b>{naira(r['amount'])}</b> has been approved. Payment is on the way to {esc(r['bank'])} {esc(r['acct_no'])}.")
     else: send(r["tg_id"],f"Paid. <b>{naira(r['amount'])}</b> has been sent to {esc(r['bank'])} {esc(r['acct_no'])} ({esc(r['acct_name'])}). Thank you for bringing your people to PSB. Keep sharing and keep earning.")
     send(uid,f"Payout #{pid} marked {status}. {label(r['tg_id'])} has been notified.",admin_markup())
@@ -2632,11 +2877,11 @@ def wallet_daily_reminder():
     hold=db("SELECT COALESCE(SUM(amount),0) s FROM commissions WHERE reversed=0 AND available_at>?",(today().isoformat(),),"one")["s"]
     avail=sum(wallet(r["referrer"])["available"] for r in db("SELECT DISTINCT referrer FROM commissions WHERE reversed=0",(),"all"))
     names=", ".join(f"{label(r['tg_id'])} {naira(r['amount'])}" for r in pend) or "none"
-    text=(f"<b>Referral wallet - daily reminder</b>\n"
+    text=(f"<b>Side Hustle wallet - daily reminder</b>\n"
       f"Payout requests waiting: <b>{len(pend)}</b> totalling <b>{naira(sum(r['amount'] for r in pend))}</b> ({names})\n"
       f"Commission earned yesterday: {naira(ycomm['s'])} from {ycomm['c']} paid referral(s)\n"
       f"Total on 7-day hold: {naira(hold)}\nTotal available balances: {naira(avail)}")
-    if pend: text+="\nOpen REFINERY (/refinery), tap Referral payouts to approve or mark paid."
+    if pend: text+="\nOpen REFINERY (/refinery), tap Side Hustle payouts to approve or mark paid."
     alert_admins(text); return text
 
 # ---- question bank / notes ----
@@ -3006,6 +3251,7 @@ def daily_funzone_posts():
 
 # ============================ Telegram webhook ============================
 _seen = deque(maxlen=1000)
+_msg_hits = {}
 
 
 
@@ -3028,6 +3274,14 @@ GROUP_DEEP_LINKS = {
     "/help": ("help", "OPEN HELP IN BOT",
               "<b>Help opens inside the bot chat.</b>\n\n"
               "Tap the button below for packages, payment help and Fun Zone guidance."),
+    "/offers": ("offers", "SEE OFFERS IN BOT",
+              "<b>All offers live in one numbered list inside the bot.</b>\n\n"
+              "Tap the button below, read numbers 1 to 8, then tap a number or type it, for example 1 or 1,4. "
+              "Side Hustle is number 8: earn 10% cash when a friend you invite makes their first payment."),
+    "/sidehustle": ("sidehustle", "OPEN SIDE HUSTLE IN BOT",
+              "<b>Side Hustle opens inside the bot.</b>\n\n"
+              "Share your personal link; when a friend makes their first payment, 10% enters your wallet, plus 7 days free. "
+              "Tap the button below to get your link."),
     "/start": ("start", "OPEN BOT",
                "<b>Welcome.</b> Your lessons, Fun Zone and payment all live inside the bot chat.\n\n"
                "This group is for discussion and announcements. Tap the button below to begin."),
@@ -3083,6 +3337,10 @@ def on_message(msg):
     if not uid or frm.get("is_bot"):
         return
     record_user(frm)
+    if uid not in ADMIN_IDS:
+        _now=time.time(); _hits=[t for t in _msg_hits.get(uid,[]) if _now-t<60]; _hits.append(_now); _msg_hits[uid]=_hits
+        if len(_hits)>30:
+            return
     if uid in ADMIN_IDS and handle_admin_forward(uid, msg):
         return
     if msg.get("photo") and _awaiting.get(uid) == "birthday_photo":
@@ -3101,7 +3359,7 @@ def on_message(msg):
         pid=_reject_state.pop(uid); r=db("SELECT * FROM payouts WHERE id=?",(pid,),"one")
         if r and r["status"] not in ("paid","rejected"):
             db("UPDATE payouts SET status='rejected',reason=?,decided=? WHERE id=?",(text,now().isoformat(),pid))
-            send(r["tg_id"],f"Your payout request of {naira(r['amount'])} was not approved. Reason: {esc(text)}\nYour money stays in your wallet. Correct the detail and request again from Refer & Earn.")
+            send(r["tg_id"],f"Your payout request of {naira(r['amount'])} was not approved. Reason: {esc(text)}\nYour money stays in your wallet. Correct the detail and request again from Side Hustle.")
             send(uid,f"Payout #{pid} rejected. {label(r['tg_id'])} has been notified with your reason.",admin_markup())
         return
     if uid in _payout_state and cmd != "/cancel":
@@ -3125,6 +3383,10 @@ def on_message(msg):
             do_perks(uid)
         elif param == "help":
             do_help(uid)
+        elif param == "offers":
+            do_offers(uid)
+        elif param == "sidehustle":
+            do_refer(uid)
         else:
             do_start(uid, frm)
     elif cmd == "/profile" or text == PROFILE_BTN:
@@ -3137,8 +3399,10 @@ def on_message(msg):
         do_perks(uid)
     elif cmd == "/avatar":
         do_avatar(uid)
-    elif cmd == "/refer":
+    elif cmd in ("/refer", "/sidehustle", "/wallet") or text == "Side Hustle":
         do_refer(uid)
+    elif cmd == "/offers" or text == OFFERS_BTN:
+        do_offers(uid)
     elif cmd == "/birthday":
         do_birthday(uid)
     elif cmd == "/quiz":
@@ -3232,8 +3496,11 @@ def on_message(msg):
             lvl, plan = awaiting_email.get(uid, (1, "monthly")) if isinstance(
                 awaiting_email.get(uid), tuple) else (awaiting_email.get(uid, 1), "monthly")
             do_pay(uid, email, level=lvl, plan=plan)
+            offer_continue_prompt(uid)
         else:
             send(uid, "That does not look like an email, my friend. Please type it again, e.g. name@gmail.com (or /cancel).")
+    elif parse_offer_numbers(text) and (uid in _offers_state or "," in text):
+        choose_offers(uid, parse_offer_numbers(text))
     elif handle_student_text(uid, text):
         pass
     else:
@@ -3249,6 +3516,12 @@ def on_callback(cq):
     record_user(frm)
     if data == "pay":
         do_pay(uid)
+    elif data == "offer:next":
+        start_next_offer(uid)
+    elif data.startswith("offer:year:"):
+        _p = data.split(":"); offer_year_chosen(uid, int(_p[2]), int(_p[3]))
+    elif data.startswith("offer:"):
+        choose_offers(uid, [int(data.split(":")[1])])
     elif data == "bundle:choose":
         send(uid,f"<b>Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month</b>\nYear package {naira(4999)} + Fun Zone {naira(PRICE_FUNZONE)} = {naira(4999+PRICE_FUNZONE)} separately. Bundle saves you {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)} every month. Choose your year:",
           {"inline_keyboard":[[{"text":f"Year {l} + Fun Zone {naira(PRICE_BUNDLE)}","callback_data":f"pay:{l}:bundle"}] for l in (1,2,3,4)]})
@@ -3292,6 +3565,8 @@ def on_callback(cq):
         what = data[4:]
         if what == "pay":
             choose_level(uid)
+        elif what == "offers":
+            do_offers(uid)
         elif what == "status":
             do_status(uid)
         elif what == "links":
@@ -3376,7 +3651,7 @@ def on_chat_member(cm):
 
 @app.route("/telegram", methods=["POST"])
 def telegram_webhook():
-    if request.headers.get("X-Telegram-Bot-Api-Secret-Token") != TG_SECRET:
+    if not TG_SECRET or not hmac.compare_digest(request.headers.get("X-Telegram-Bot-Api-Secret-Token") or "", TG_SECRET):
         abort(401)
     upd = request.get_json(silent=True) or {}
     uid = upd.get("update_id")
@@ -3512,15 +3787,12 @@ def winback_job():
         send(uid,f"We miss you, my friend. Your {package(lvl)['name']} access ended {d} days ago. "+progress_line(uid)+"\nCome back and pick up your flow: semester is "+naira(PRICE_SEMESTER)+" for 3 months (best value), or Year + Fun Zone Bundle "+naira(PRICE_BUNDLE)+"/month.",renew_markup(lvl))
         db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,today().isoformat()));sent+=1
     return sent
-UPSELL_ROTATION=[
- ("Exam close? <b>Exam Crash Pass - "+naira(PRICE_CRASH)+"/7 days</b>: mock exams, marking guidance and viva drill inside the bot.","pay:6:monthly"),
- ("Practical marks leaking? <b>Practical Mastery - "+naira(PRICE_PRACTICAL)+"/month</b>: templates, sample data, calculations and viva answers.","pay:7:monthly"),
- ("Years 3-4: <b>SIWES/Project Support - "+naira(PRICE_SIWES)+"/month</b>: logbook, report, defence and project guidance.","pay:8:monthly"),
- ("Best saving: <b>Year + Fun Zone Bundle - "+naira(PRICE_BUNDLE)+"/month</b>, or semester "+naira(PRICE_SEMESTER)+" for 3 months.","bundle:choose"),
- ("<b>Refer & Earn:</b> invite a friend who pays and earn 10% cash plus 7 days free. Tap Fun Zone, then Refer & Earn.","fz:refer")]
 def private_upsell_job():
+    """Weekly private notice per active student, alternating Side Hustle
+    (more attractive, so it leads) and Offers; scripts never repeat for
+    that student until the pool is exhausted."""
     sent=0
-    for r in db("SELECT tg_id FROM users WHERE blocked=0",(),"all"):
+    for r in db("SELECT tg_id FROM users WHERE blocked=0",(), "all"):
         uid=r["tg_id"]
         if uid in ADMIN_IDS or not active_subs(uid): continue
         row=db("SELECT v FROM meta WHERE k=?",(f"upsell_last:{uid}",),"one")
@@ -3530,8 +3802,19 @@ def private_upsell_job():
             except Exception: pass
         idxr=db("SELECT v FROM meta WHERE k=?",(f"upsell_idx:{uid}",),"one")
         idx=int(idxr["v"]) if idxr and str(idxr["v"]).isdigit() else 0
-        text,cb=UPSELL_ROTATION[idx%len(UPSELL_ROTATION)]
-        send(uid,text,{"inline_keyboard":[[{"text":"See it","callback_data":cb}],[{"text":"Back to Fun Zone","callback_data":"fz:hub"}]]})
+        if idx % 2 == 0:
+            text=next_script("side_hustle", f"private:{uid}",
+                "How: tap <b>Offers</b> below, choose number <b>8 Side Hustle</b>, copy your link and share it with your course mates.",
+                "Tap below now and get your link; your next paid friend could be your first payout.")
+            markup={"inline_keyboard":[[{"text":"8 - Side Hustle, get my link","callback_data":"offer:8"}],
+                                       [{"text":"See all Offers","callback_data":"stu:offers"}]]}
+        else:
+            text=next_script("offers", f"private:{uid}",
+                "How: tap <b>Offers</b> below, read numbers 1 to 8, then tap a number or type it here, for example 1 or 1,4.",
+                "Tap below now and pick your number; your future self is already thanking you.")
+            markup={"inline_keyboard":[[{"text":"See Offers 1-8","callback_data":"stu:offers"}],
+                                       [{"text":"8 - Side Hustle","callback_data":"offer:8"}]]}
+        send(uid,text,markup)
         for k,v in ((f"upsell_last:{uid}",today().isoformat()),(f"upsell_idx:{uid}",str(idx+1))):
             db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(k,v))
         sent+=1
@@ -3567,36 +3850,11 @@ def rules_job():
 
 
 # ---- Periodic group notices (every 2 days, Year 1-4 groups only) ----
-# Bot messages without message_thread_id land in the General topic of a
-# forum group, which is where these belong. Rotating: (a) Fun Zone is in
-# the bot, (b) package upsell, (c) free perks conversion.
-GROUP_NOTICES = [
- ("<b>Fun Zone is inside the bot, family - not in this group.</b>\n\n"
-  "There is no Fun Zone group to hunt for. Type /funzone here and tap <b>OPEN FUN ZONE IN BOT</b>, "
-  "or open the bot and tap your Fun Zone button. Choose your avatar, tap BEGIN YOUR JOURNEY, and your "
-  "daily quiz, battles and AI Tutor are waiting.\n\n"
-  "This group stays for discussion and announcements. Kindly unmute it so good news reaches you first."),
- ("<b>Study with advantage, not with panic.</b>\n\n"
-  "    1. <b>Year package - \u20a64,999/month:</b> complete theory and practicals for your level, audio lessons, "
-  "notes, video aids, your year community and materials channel.\n"
-  "    2. <b>Semester - \u20a612,999 for 3 months (best value, save \u20a61,998):</b> one payment, no monthly renewal wahala.\n"
-  "    3. <b>Fun Zone Pass - \u20a62,999/month:</b> unlimited CBT drilling, flashcard battles with 2 to 5 course mates, "
-  "AI Tutor at midnight, mock exams and viva practice - all inside the bot.\n\n"
-  "Open the bot, tap Pay, choose your level. Your course mates are already inside; every day outside is a day they pull ahead."),
- ("<b>Free things dey, and dem dey work.</b>\n\n"
-  "Inside the bot, free: daily plant quiz, leaderboard, study partner pairing, practical report templates, "
-  "weekly revision checklist, course topic map and Refer & Earn - invite a friend who pays and earn 10% cash plus 7 days free.\n\n"
-  "Type /funzone here, tap <b>OPEN FUN ZONE IN BOT</b>, and begin free today. When you are ready for unlimited "
-  "drilling, battles and the AI Tutor, Fun Zone Pass is \u20a62,999/month."),
- ("<b>Exam Crash Pass - \u20a62,999 for 7 days.</b>\n\nMock exams with marking guidance, viva drill and CBT drilling inside the bot. Type /funzone here, tap OPEN FUN ZONE IN BOT, then Exam Crash Pass."),
- ("<b>Practical Mastery - \u20a61,999/month.</b>\n\nReport templates, sample data, calculations and viva answers. Stop losing practical marks to presentation."),
- ("<b>SIWES/Project Support - \u20a64,999/month</b> for Years 3-4.\n\nLogbook, report, defence and project guidance, with priority suggestions."),
- ("<b>Year + Fun Zone Bundle - \u20a66,999/month</b> (save \u20a6999), or semester \u20a612,999 for 3 months, best value.\n\nOpen the bot, tap Pay, choose your year."),
- ("<b>Refer & Earn:</b> invite a friend who pays, earn <b>10% cash</b> plus 7 days free.\n\nOpen the bot, tap Fun Zone, then Refer & Earn, and share your link."),
-]
-
+# Alternating Side Hustle / Offers, so Side Hustle is announced every
+# other notice. Scripts come from 24+24 pools, tracked per group in
+# script_usage: never repeated until exhausted, then a new cycle with a
+# season variant. Bot messages without message_thread_id land in General.
 def group_notice_job():
-    """Every 2 days to Year 1-4 groups only (General topic), rotating."""
     last = db("SELECT v FROM meta WHERE k='group_notice_last'", (), "one")
     if last:
         try:
@@ -3606,13 +3864,28 @@ def group_notice_job():
             pass
     idx_row = db("SELECT v FROM meta WHERE k='group_notice_idx'", (), "one")
     idx = int(idx_row["v"]) if idx_row and str(idx_row["v"]).isdigit() else 0
-    text = GROUP_NOTICES[idx % len(GROUP_NOTICES)]
-    markup = {"inline_keyboard": [[{"text": "OPEN FUN ZONE IN BOT",
-                                     "url": "https://t.me/Ustpaymentbot?start=funzone"}]]}
+    side = (idx % 2 == 0)
     for lvl in (1, 2, 3, 4):
         gid = PACKAGES[lvl]["group_id"]
-        if gid:
-            send(gid, text, markup)
+        if not gid:
+            continue
+        if side:
+            text = next_script("side_hustle", f"group:{lvl}",
+                "How: open the bot, tap <b>Offers</b>, choose number <b>8 Side Hustle</b>, copy your link and share it. Or type /sidehustle here.",
+                "Tap the button below now: https://t.me/Ustpaymentbot?start=sidehustle")
+            markup = {"inline_keyboard": [[{"text": "OPEN SIDE HUSTLE IN BOT",
+                                             "url": "https://t.me/Ustpaymentbot?start=sidehustle"}],
+                                            [{"text": "SEE ALL OFFERS",
+                                              "url": "https://t.me/Ustpaymentbot?start=offers"}]]}
+        else:
+            text = next_script("offers", f"group:{lvl}",
+                "How: open the bot, tap <b>Offers</b>, read numbers 1 to 8, then tap a number or type it, for example 1 or 1,4. Or type /offers here.",
+                "Tap the button below now: https://t.me/Ustpaymentbot?start=offers")
+            markup = {"inline_keyboard": [[{"text": "SEE OFFERS IN BOT",
+                                             "url": "https://t.me/Ustpaymentbot?start=offers"}],
+                                            [{"text": "8 - SIDE HUSTLE",
+                                              "url": "https://t.me/Ustpaymentbot?start=sidehustle"}]]}
+        send(gid, text, markup)
     for k, v in (("group_notice_last", now().isoformat()), ("group_notice_idx", str(idx + 1))):
         db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=?", (k, v, v))
     return True
@@ -3681,7 +3954,9 @@ def setup():
         {"command": "tutor", "description": "AI Tutor"},
         {"command": "leaderboard", "description": "Top scorers"},
         {"command": "partner", "description": "Study partner pairing"},
-        {"command": "refer", "description": "Refer & Earn - 10% cash plus 7 days"},
+        {"command": "offers", "description": "Offers - all packages, numbered 1-8"},
+        {"command": "sidehustle", "description": "Side Hustle - earn 10% cash plus 7 days"},
+        {"command": "refer", "description": "Side Hustle - earn 10% cash plus 7 days"},
         {"command": "birthday", "description": "Birthday shoutout setup"},
         {"command": "suggest", "description": "Suggest a course or topic"},
         {"command": "profile", "description": "Your student profile"}])
@@ -3704,6 +3979,8 @@ def setup():
             {"command": "exportstudents", "description": "Download full student database"},
             {"command": "start", "description": "Student view / welcome"}])
     tg("setMyCommands", scope={"type": "all_group_chats"}, commands=[
+        {"command": "offers", "description": "See all offers in the bot chat"},
+        {"command": "sidehustle", "description": "Side Hustle - earn 10% in the bot chat"},
         {"command": "funzone", "description": "Open Fun Zone in the bot chat"},
         {"command": "quiz", "description": "Start Daily Quiz in the bot chat"},
         {"command": "perks", "description": "See Fun Zone perks in the bot chat"},

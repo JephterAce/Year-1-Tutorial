@@ -16,7 +16,7 @@ class T(unittest.TestCase):
   self.assertEqual((app.package(6)["price"],app.package(6)["days"]),(2999,7))
   self.assertEqual(app.package(7)["price"],1999);self.assertEqual(app.package(8)["price"],4999)
   self.assertEqual(app.plan_terms(2,"bundle"),(6999,30))
-  self.assertIn("Exam Crash",str(app.level_keyboard()));self.assertIn("Bundle",str(app.level_keyboard()))
+  self.assertIn("Offers",str(app.level_keyboard()));self.assertIn("Bundle",app.offers_text())
  def test_gating(self):
   app.handle_funzone_callback(21,"templates");self.assertIn("Practical Mastery",self.sent[-1][1])
   app.grant(21,30,level=7);app.handle_funzone_callback(21,"practical");self.assertIn("Sample data",self.sent[-1][1])
@@ -36,6 +36,6 @@ class T(unittest.TestCase):
   self.assertGreaterEqual(app.private_upsell_job(),1);n=len(self.sent)
   app.private_upsell_job();self.assertEqual(len(self.sent),n)  # weekly cap
  def test_group_rotation(self):
-  self.assertGreaterEqual(len(app.GROUP_NOTICES),8)
-  joined=" ".join(app.GROUP_NOTICES);self.assertIn("Refer & Earn",joined);self.assertIn("Bundle",joined)
+  self.assertGreaterEqual(len(app.SIDE_HUSTLE_SCRIPTS),24)
+  joined=" ".join(app.SIDE_HUSTLE_SCRIPTS+app.OFFERS_SCRIPTS);self.assertIn("Side Hustle",joined);self.assertIn("Offers",joined)
 if __name__=="__main__":unittest.main()

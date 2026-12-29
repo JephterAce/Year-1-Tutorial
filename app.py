@@ -81,7 +81,8 @@ def _pkg(level):
 
 
 PACKAGES = {level: _pkg(level) for level in (1, 2, 3, 4)}
-# Fun Zone is package level 5 internally (own group, no channel).
+# Fun Zone is package level 5 internally, BOT-ONLY (owner 2026-12-29:
+# no Fun Zone group/topic - it lives inside the private bot chat).
 FUNZONE_LEVEL = 5
 PRICE_FUNZONE = _legacy_price(_env_int("PRICE_FUNZONE", 2999), 3000, 2999)
 DAYS_FUNZONE = _env_int("DAYS_FUNZONE", 30)
@@ -98,7 +99,7 @@ GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").strip()
 AI_DAILY_LIMIT = _env_int("AI_DAILY_LIMIT", 20)
 EXPORT_TOKEN = os.environ.get("EXPORT_TOKEN", "").strip()  # Juno Drive/Gmail export; unset = endpoint 404
 PACKAGES[FUNZONE_LEVEL] = {"level": 5, "name": "Fun Zone",
-    "group_id": os.environ.get("GROUP_ID_FUNZONE", "").strip(), "channel_id": "",
+    "group_id": "", "channel_id": "",  # bot-only: never invite/post/remove in a group
     "price": PRICE_FUNZONE, "days": DAYS_FUNZONE, "amount_kobo": PRICE_FUNZONE * 100}
 
 
@@ -331,9 +332,10 @@ def get_subs(uid):
 def invite_links(level=1):
     pkg = package(level)
     out, errs = [], []
-    pairs = ((f"Join the Fun Zone group", pkg["group_id"]),) if pkg["level"] == FUNZONE_LEVEL else \
-        ((f"Join the Year {pkg['level']} group", pkg["group_id"]),
-         (f"Join the Year {pkg['level']} materials channel", pkg["channel_id"]))
+    if pkg["level"] == FUNZONE_LEVEL:
+        return [], []  # bot-only access, no join links
+    pairs = ((f"Join the Year {pkg['level']} group", pkg["group_id"]),
+             (f"Join the Year {pkg['level']} materials channel", pkg["channel_id"]))
     for text, chat in pairs:
         if not chat:
             continue
@@ -362,6 +364,13 @@ def grant(tg_id, days, email=None, level=1):
 
 
 def send_access(uid, headline, level=1):
+    if package(level)["level"] == FUNZONE_LEVEL:
+        ok = send(uid, headline + "\n\nFun Zone lives <b>right here inside the bot</b> - there is no Fun Zone group to join. "
+                                  "Tap below, choose your avatar, and begin your journey.",
+                  {"inline_keyboard": [[{"text": "OPEN FUN ZONE", "callback_data": "fz:hub"}]]})
+        try: prompt_profile(uid)
+        except Exception: pass
+        return ok
     links, errs = invite_links(level)
     if links:
         markup = {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]}
@@ -384,6 +393,8 @@ def remove_from(chat, uid):
 
 
 def remove_member(uid, level=1):
+    if package(level)["level"] == FUNZONE_LEVEL:
+        return  # bot-only: expiry/revoke in DB is the whole removal
     pkg = package(level)
     remove_from(pkg["group_id"], uid)
     remove_from(pkg["channel_id"], uid)
@@ -706,6 +717,10 @@ def do_links(uid):
     if act:
         for row in act:
             lvl = level_of(row)
+            if lvl == FUNZONE_LEVEL:
+                send(uid, "Fun Zone lives <b>right here inside the bot</b> - no group link needed. Tap below and begin.",
+                     {"inline_keyboard": [[{"text": "OPEN FUN ZONE", "callback_data": "fz:hub"}]]})
+                continue
             links, errs = invite_links(lvl)
             if links:
                 send(uid, f"Here you go, my friend: fresh one-time <b>Year {lvl}</b> join links, valid 24 hours. Tap and come inside:",
@@ -1954,7 +1969,7 @@ SUGGEST_NOTICES = [
 ]
 
 def suggestion_notice_job():
-    """Every 3 days to all level groups + Fun Zone, rotating copy."""
+    """Every 3 days to Year 1-4 groups only, rotating copy."""
     last = db("SELECT v FROM meta WHERE k='suggest_notice_last'", (), "one")
     if last:
         try:
@@ -1965,9 +1980,9 @@ def suggestion_notice_job():
     idx_row = db("SELECT v FROM meta WHERE k='suggest_notice_idx'", (), "one")
     idx = int(idx_row["v"]) if idx_row and str(idx_row["v"]).isdigit() else 0
     text = SUGGEST_NOTICES[idx % len(SUGGEST_NOTICES)]
-    for pkg in PACKAGES.values():
-        if pkg["group_id"]:
-            send(pkg["group_id"], text)
+    for lvl in (1, 2, 3, 4):
+        if PACKAGES[lvl]["group_id"]:
+            send(PACKAGES[lvl]["group_id"], text)
     for k, v in (("suggest_notice_last", now().isoformat()), ("suggest_notice_idx", str(idx + 1))):
         db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=?", (k, v, v))
     return True
@@ -2182,7 +2197,7 @@ def do_avatar(uid):
     rows.append([_fz_btn("Back to Fun Zone", "hub")])
     send_avatar_photo(uid, name, f"<b>CHOOSE MY AVATAR - tap one below</b>\n\n"
               f"Your avatar now: <b>{icon} {name}</b>. This is how your course mates will know you "
-              "on the leaderboard, in battles and in the Fun Zone group. "
+              "on the leaderboard and in battles, right here in the bot. "
               f"Tap any of the {len(AVATARS)} avatars below to change it, or shuffle for a random new one. "
               "When you are happy, tap <b>BEGIN YOUR JOURNEY</b>.",
          {"inline_keyboard": rows})
@@ -2336,7 +2351,7 @@ def handle_funzone_callback(uid, action, message_id=None):
         do_avatar(uid)
     elif action == "avatar_shuffle":
         icon, name = shuffle_avatar(uid)
-        send_avatar_photo(uid, name, f"Fresh look, fresh energy. Your new avatar is <b>{icon} {name}</b>. Wear it well in the Fun Zone group.",
+        send_avatar_photo(uid, name, f"Fresh look, fresh energy. Your new avatar is <b>{icon} {name}</b>. Wear it well in Fun Zone, right here in the bot.",
              {"inline_keyboard": [[_fz_btn("BEGIN YOUR JOURNEY", "begin")],
                                   [_fz_btn("Shuffle again", "avatar_shuffle"), _fz_btn("CHOOSE MY AVATAR", "avatar")],
                                   [_fz_btn("Back to Fun Zone", "hub")]]})
@@ -2701,7 +2716,7 @@ TEMPLATES = {
  "/templates": "Practical Report Template — write it like a scientist, not like somebody guessing\n\n    1. Title and date\n    2. Aim\n    3. Apparatus and materials\n    4. Procedure\n    5. Observations and results table\n    6. Calculations\n    7. Discussion\n    8. Conclusion\n    9. Precautions\n\nWrite it clean, label every table, and state units always.",
  "/checklist": "Weekly Revision Checklist — tick them off and watch your confidence grow\n\n    1. Five audio lessons heard\n    2. Notes read for each lesson\n    3. Daily quiz attempted five times\n    4. One CBT drill completed\n    5. Weak topics listed and revisited\n    6. Study partner session held",
  "/topicmap": "Course Topic Map\n\nNo more jumping from topic to topic. Start with foundations, then build:\n    1. Introductory topics in your materials channel index\n    2. Core theory topics\n    3. Practical topics linked to each theory\n    4. Past-question style drills in Fun Zone\n\nFollow the pinned semester index in your channel, in order.",
- "/cv": "Internship and CV Clinic — present yourself like the professional you are becoming\n\n    1. One page, clean and honest\n    2. Education and relevant PSB skills first\n    3. SIWES experience with duties, not just titles\n    4. Laboratory and field techniques you can defend\n    5. Referees who know your work\n\nFun Zone members: send your draft in the Fun Zone group for guidance.",
+ "/cv": "Internship and CV Clinic — present yourself like the professional you are becoming\n\n    1. One page, clean and honest\n    2. Education and relevant PSB skills first\n    3. SIWES experience with duties, not just titles\n    4. Laboratory and field techniques you can defend\n    5. Referees who know your work\n\nFun Zone members: bring your draft to the AI Tutor here in the bot for guidance.",
 }
 PLANTS = ["Hibiscus rosa-sinensis", "Azadirachta indica (neem)", "Moringa oleifera",
           "Carica papaya (pawpaw)", "Manihot esculenta (cassava)", "Zea mays (maize)",
@@ -2731,22 +2746,15 @@ def daily_funzone_posts():
     for r in db("SELECT * FROM birthdays WHERE month=? AND day=?", (t.month, t.day), "all"):
         text = (f"Today we honour {avatar_label(r['tg_id'])} on their big day. "
                 "Join us in celebrating them with love. Happy birthday from the whole PSB family; we are proud of you.")
-        for lvl in (1, 2, 3, 4, FUNZONE_LEVEL):
+        for lvl in (1, 2, 3, 4):
             gid = PACKAGES[lvl]["group_id"]
             if gid:
                 if r["photo_file_id"]:
                     tg("sendPhoto", chat_id=int(gid), photo=r["photo_file_id"], caption=text)
                 else:
                     send(gid, text)
-    fz_gid = PACKAGES[FUNZONE_LEVEL]["group_id"]
-    if fz_gid:
-        send(fz_gid, quiz)
-        send(fz_gid, leaderboard_text())
-    if t.weekday() == 0:  # weekly perks + unmute
-        for lvl in (1, 2, 3, 4, FUNZONE_LEVEL):
-            gid = PACKAGES[lvl]["group_id"]
-            if gid:
-                send(gid, perks_text()); send(gid, UNMUTE_NOTICE)
+    # No Fun Zone group posts and no weekly perks/unmute group blast:
+    # group_notice_job (every 2 days) carries that, consolidated.
     # Fun Zone reminders: Day 2, Day 7, then weekly, non-members only
     for r in db("SELECT tg_id, joined FROM users WHERE blocked=0", (), "all"):
         uid = r["tg_id"]
@@ -3196,8 +3204,11 @@ def daily_job():
             remove_member(uid, lvl)
             db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (uid, lvl))
             removed_today.append(f"{uid} (Y{lvl})")
-            send(uid, f"Hi {name}, your Year {lvl} subscription ended and you were removed from the "
-                      f"Year {lvl} group and channel. We miss you already; renew any time and come back home.", renew_markup(lvl))
+            if lvl == FUNZONE_LEVEL:
+                send(uid, f"Hi {name}, your Fun Zone Pass ended. It lives right here in the bot, so renew any time and jump straight back in.", renew_markup(lvl))
+            else:
+                send(uid, f"Hi {name}, your Year {lvl} subscription ended and you were removed from the "
+                          f"Year {lvl} group and channel. We miss you already; renew any time and come back home.", renew_markup(lvl))
         elif d <= REMIND_DAYS and row["last_reminded"] != t.isoformat():
             if d > 1:
                 text = f"Hi {name}, gentle reminder from your padi: your Year {lvl} subscription ends in <b>{d} days</b> ({fdate(parse_date(row['expiry']))})."
@@ -3247,7 +3258,8 @@ def rules_job():
                 return
         except Exception:
             pass
-    for pkg in PACKAGES.values():
+    for lvl in (1, 2, 3, 4):
+        pkg = PACKAGES[lvl]
         if pkg["group_id"]:
             r = tg("sendMessage", chat_id=pkg["group_id"], text=GROUP_RULES, parse_mode="HTML")
             try:
@@ -3258,12 +3270,59 @@ def rules_job():
     db("INSERT INTO meta (k,v) VALUES ('rules_last',?) ON CONFLICT(k) DO UPDATE SET v=?", (now().isoformat(),)*2)
 
 
+# ---- Periodic group notices (every 2 days, Year 1-4 groups only) ----
+# Bot messages without message_thread_id land in the General topic of a
+# forum group, which is where these belong. Rotating: (a) Fun Zone is in
+# the bot, (b) package upsell, (c) free perks conversion.
+GROUP_NOTICES = [
+ ("<b>Fun Zone is inside the bot, family - not in this group.</b>\n\n"
+  "There is no Fun Zone group to hunt for. Type /funzone here and tap <b>OPEN FUN ZONE IN BOT</b>, "
+  "or open the bot and tap your Fun Zone button. Choose your avatar, tap BEGIN YOUR JOURNEY, and your "
+  "daily quiz, battles and AI Tutor are waiting.\n\n"
+  "This group stays for discussion and announcements. Kindly unmute it so good news reaches you first."),
+ ("<b>Study with advantage, not with panic.</b>\n\n"
+  "    1. <b>Year package - \u20a64,999/month:</b> complete theory and practicals for your level, audio lessons, "
+  "notes, video aids, your year community and materials channel.\n"
+  "    2. <b>Semester - \u20a612,999 for 3 months (best value, save \u20a61,998):</b> one payment, no monthly renewal wahala.\n"
+  "    3. <b>Fun Zone Pass - \u20a62,999/month:</b> unlimited CBT drilling, flashcard battles with 2 to 5 course mates, "
+  "AI Tutor at midnight, mock exams and viva practice - all inside the bot.\n\n"
+  "Open the bot, tap Pay, choose your level. Your course mates are already inside; every day outside is a day they pull ahead."),
+ ("<b>Free things dey, and dem dey work.</b>\n\n"
+  "Inside the bot, free: daily plant quiz, leaderboard, study partner pairing, practical report templates, "
+  "weekly revision checklist, course topic map and referral reward - invite a friend who joins and get 7 days free.\n\n"
+  "Type /funzone here, tap <b>OPEN FUN ZONE IN BOT</b>, and begin free today. When you are ready for unlimited "
+  "drilling, battles and the AI Tutor, Fun Zone Pass is \u20a62,999/month."),
+]
+
+def group_notice_job():
+    """Every 2 days to Year 1-4 groups only (General topic), rotating."""
+    last = db("SELECT v FROM meta WHERE k='group_notice_last'", (), "one")
+    if last:
+        try:
+            if (now() - datetime.fromisoformat(last["v"])).days < 2:
+                return False
+        except Exception:
+            pass
+    idx_row = db("SELECT v FROM meta WHERE k='group_notice_idx'", (), "one")
+    idx = int(idx_row["v"]) if idx_row and str(idx_row["v"]).isdigit() else 0
+    text = GROUP_NOTICES[idx % len(GROUP_NOTICES)]
+    markup = {"inline_keyboard": [[{"text": "OPEN FUN ZONE IN BOT",
+                                     "url": "https://t.me/Ustpaymentbot?start=funzone"}]]}
+    for lvl in (1, 2, 3, 4):
+        gid = PACKAGES[lvl]["group_id"]
+        if gid:
+            send(gid, text, markup)
+    for k, v in (("group_notice_last", now().isoformat()), ("group_notice_idx", str(idx + 1))):
+        db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=?", (k, v, v))
+    return True
+
 def scheduler():
     while True:
         try:
             reconcile_and_nudge()
             rules_job()
             suggestion_notice_job()
+            group_notice_job()
         except Exception:
             err_alert("reconcile")
         try:

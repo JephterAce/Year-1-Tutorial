@@ -78,7 +78,7 @@ class SuggestionTest(unittest.TestCase):
         app.PACKAGES[1]["group_id"] = "-2001"; app.PACKAGES[5]["group_id"] = "-2005"
         self.assertTrue(app.suggestion_notice_job())
         chats = {c for c, _, _ in self.sent}
-        self.assertIn("-2001", chats); self.assertIn("-2005", chats)
+        self.assertIn("-2001", chats); self.assertNotIn("-2005", chats)  # Fun Zone bot-only, no group
         self.assertFalse(app.suggestion_notice_job())  # within 3 days
         for txt in app.SUGGEST_NOTICES:
             self.assertIn("/suggest", txt)

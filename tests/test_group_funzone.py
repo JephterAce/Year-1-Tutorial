@@ -4,7 +4,6 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 os.environ.setdefault("DB_PATH", os.path.join(tempfile.mkdtemp(), "groupfz.db"))
-os.environ.setdefault("GROUP_ID_FUNZONE", "-100999")
 for k, v in {"BOT_TOKEN": "test", "PAYSTACK_SECRET_KEY": "sk_test",
              "TG_WEBHOOK_SECRET": "s", "ADMIN_IDS": "999",
              "GROUP_ID": "-1001", "CHANNEL_ID": "-1002",
@@ -17,7 +16,7 @@ class FakeResp:
 with mock.patch("requests.post", return_value=FakeResp({"ok": True, "result": {"username": "Ustpaymentbot"}})):
     import app
 
-def group_msg(text, chat_id=-100999, uid=42):
+def group_msg(text, chat_id=-1001, uid=42):
     return {"chat": {"id": chat_id, "type": "supergroup"},
             "from": {"id": uid, "first_name": "Ada"},
             "text": text, "message_id": 1, "date": 2000000000}
@@ -54,7 +53,7 @@ class GroupFunZoneTest(unittest.TestCase):
             app.on_message(group_msg(text))
             self.assertEqual(len(self.sent), 1, text)
             chat, body, markup = self.sent[0]
-            self.assertEqual(chat, -100999)
+            self.assertEqual(chat, -1001)
             btn = markup["inline_keyboard"][0][0]
             self.assertEqual(btn["url"],
                              f"https://t.me/Ustpaymentbot?start={param}", text)

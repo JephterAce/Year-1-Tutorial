@@ -2418,6 +2418,201 @@ def admin_suggestions_page():
     response.headers["Cache-Control"]="no-store"; return response
 
 
+
+# --- Refinery: soft tech skills for Think Tank students only ---
+# Student section "Refinery" (/refinery). Admin REFINERY stays
+# /admin/refinery; curated course links are managed there via
+# /api/v1/admin/refinery-links.
+@app.get("/refinery")
+@app.get("/refinery.html")
+def refinery_skills_page():
+    return send_from_directory(_FRONTEND_DIR, "refinery.html")
+
+@app.get("/api/v1/refinery/catalog")
+def refinery_catalog():
+    from refinery_skills import (catalog, completed_for, curated_links,
+                                 entitlements_for)
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "sign_in_first",
+                        "message": "Sign in first. Refinery is for Think "
+                                   "Tank students."}), 401
+    sid = student["student_id"]
+    return jsonify(catalog(entitlements_for(sid), completed_for(sid),
+                           curated_links(), signed_in=True)), 200
+
+@app.get("/api/v1/refinery/lessons/<lesson_id>")
+def refinery_lesson(lesson_id):
+    from refinery_skills import (RefineryError, entitlements_for,
+                                 lesson_detail)
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "sign_in_first"}), 401
+    try:
+        return jsonify(lesson_detail(
+            entitlements_for(student["student_id"]), lesson_id)), 200
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+
+@app.post("/api/v1/refinery/lessons/<lesson_id>/complete")
+def refinery_lesson_complete(lesson_id):
+    from refinery_skills import RefineryError, mark_complete
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    try:
+        return jsonify(mark_complete(student["student_id"], lesson_id)), 200
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery progress failed")
+        return jsonify({"error": "refinery_unavailable"}), 503
+
+@app.post("/api/v1/refinery/certificate")
+def refinery_certificate():
+    from refinery_skills import RefineryError, issue_certificate
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(issue_certificate(
+            student["student_id"], data.get("skill"),
+            student.get("display_name"),
+            level_slug=data.get("level") or "pro",
+            email=student.get("email"))), 200
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery certificate failed")
+        return jsonify({"error": "refinery_unavailable"}), 503
+
+@app.post("/api/v1/refinery/checkout")
+def refinery_checkout():
+    if not _feature_enabled("PAYMENTS_ENABLED"):
+        return jsonify({"error": "payments_temporarily_disabled"}), 503
+    from payment_orders import PaymentOrderError, create_refinery_checkout
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(create_refinery_checkout(
+            student["student_id"], data.get("plan"),
+            data.get("skill"))), 201
+    except PaymentOrderError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery checkout failed")
+        return jsonify({"error": "checkout_unavailable"}), 503
+
+@app.get("/api/v1/admin/refinery-links")
+def admin_refinery_links_list():
+    session, error = _broadcast_admin()
+    if error: return error
+    from refinery_skills import curated_links
+    return jsonify({"links": curated_links()}), 200
+
+@app.post("/api/v1/admin/refinery-links")
+def admin_refinery_links_create():
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    from refinery_skills import RefineryError, add_curated_link
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(add_curated_link(session["admin_id"], data)), 201
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery curated link failed")
+        return jsonify({"error": "refinery_unavailable"}), 503
+
+@app.delete("/api/v1/admin/refinery-links/<link_id>")
+def admin_refinery_links_delete(link_id):
+    import uuid
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    try: link_id = str(uuid.UUID(link_id))
+    except Exception: return jsonify({"error": "link_not_found"}), 404
+    from refinery_skills import remove_curated_link
+    return jsonify(remove_curated_link(link_id)), 200
+
+
+@app.get("/api/v1/refinery/community")
+def refinery_community_list():
+    from refinery_skills import community_list
+    if not _current_student():
+        return jsonify({"error": "sign_in_first"}), 401
+    return jsonify(community_list(request.args.get("limit", 50))), 200
+
+@app.post("/api/v1/refinery/community")
+def refinery_community_post():
+    from refinery_skills import RefineryError, community_post
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(community_post(
+            student["student_id"], data.get("body"),
+            data.get("kind") or "community")), 201
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery community post failed")
+        return jsonify({"error": "community_unavailable"}), 503
+
+@app.post("/api/v1/admin/refinery-community/<post_id>/moderate")
+def admin_refinery_community_moderate(post_id):
+    import uuid
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    try: post_id = str(uuid.UUID(post_id))
+    except Exception: return jsonify({"error": "post_not_found"}), 404
+    from refinery_skills import RefineryError, community_moderate
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(community_moderate(post_id, data.get("action"))), 200
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+
+# --- Free Fun Zone tasting: limited daily taste, then clear upsell ---
+def _fun_full_pass(student_id):
+    try:
+        from advanced import has_service
+        return bool(has_service(student_id, "all_access"))
+    except Exception:
+        return False
+
+@app.get("/api/v1/fun/tasting")
+def fun_tasting_status():
+    from refinery_skills import tasting_status, tasting_usage_today
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "sign_in_first",
+                        "message": "Sign in first to taste Fun Zone free."}), 401
+    sid = student["student_id"]
+    return jsonify(tasting_status(tasting_usage_today(sid),
+                                  _fun_full_pass(sid))), 200
+
+@app.post("/api/v1/fun/tasting/claim")
+def fun_tasting_claim():
+    from refinery_skills import RefineryError, tasting_record
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    sid = student["student_id"]
+    try:
+        return jsonify(tasting_record(sid, data.get("kind"),
+                                      _fun_full_pass(sid))), 200
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc),
+                        "upsell_price_kobo": 199900}), exc.status
+    except Exception:
+        app.logger.exception("Fun tasting failed")
+        return jsonify({"error": "tasting_unavailable"}), 503
+
 # --- Latest School Updates: daily exam/school news, tips, deadlines ---
 @app.get("/api/v1/school-updates")
 def school_updates_list():

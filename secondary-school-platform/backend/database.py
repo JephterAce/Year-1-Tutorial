@@ -304,8 +304,24 @@ def fulfil_verified_payment(reference, verified_transaction):
         if payment["status"] not in ("initialized", "pending", "successful"):
             raise ValueError("Learnwise order is not eligible for fulfilment")
         is_bundle = payment.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE
+        is_refinery = payment.get("product_code") == "refinery_skills"
+        refinery_terms = None
         audio_style = None
-        if is_bundle:
+        if is_refinery:
+            payload = payment.get("provider_payload")
+            if not isinstance(payload, dict):
+                raise ValueError("Refinery order has invalid payment terms")
+            from refinery_skills import RefineryError, plan_terms
+            try:
+                refinery_terms = plan_terms(payload.get("plan"),
+                                            payload.get("skill"))
+            except RefineryError as exc:
+                raise ValueError("Refinery order has invalid payment terms") from exc
+            if (payment["topic_id"] is not None
+                    or payment["currency"] != "NGN"
+                    or payment["amount_kobo"] != refinery_terms["amount_kobo"]):
+                raise ValueError("Refinery order has invalid payment terms")
+        elif is_bundle:
             service_code = _validate_bundle_terms(payment)
         elif payment["topic_id"] is None:
             raise ValueError("Learnwise order has no product to fulfil")
@@ -341,7 +357,22 @@ def fulfil_verified_payment(reference, verified_transaction):
                 """,
                 (Jsonb(minimal_event), payment["id"]),
             )
-        if is_bundle:
+        if is_refinery:
+            conn.execute(
+                "SELECT id FROM students WHERE id=%s FOR UPDATE",
+                (payment["student_id"],)).fetchone()
+            conn.execute(
+                """INSERT INTO refinery_entitlements
+                   (student_id, skill, plan, source, source_ref,
+                    starts_at, expires_at)
+                   VALUES (%s,%s,%s,'paystack',%s,now(),NULL)
+                   ON CONFLICT DO NOTHING""",
+                (payment["student_id"], refinery_terms["skill"],
+                 refinery_terms["plan"], str(payment["id"])))
+            product_label = "Think Tank Refinery - %s" % refinery_terms["label"]
+            if refinery_terms["skill"]:
+                product_label += " (%s)" % refinery_terms["skill"]
+        elif is_bundle:
             # Serialise stacking per student so two different bundle payments
             # fulfilled concurrently cannot both start from the same expiry.
             # (Replay of this same payment is already serialised by the
@@ -450,7 +481,7 @@ def fulfil_verified_payment(reference, verified_transaction):
         )
     return {"status": "successful", "reference": reference, "notification": "queued",
             "product_code": payment.get("product_code"),
-            "audio_style": audio_style if not is_bundle else None,
+            "audio_style": audio_style if not (is_bundle or is_refinery) else None,
             "service_code": service_code, "currency": verified_currency}
 
 
@@ -488,6 +519,16 @@ def get_pending_paystack_order(reference):
     service_code, country = _payment_service_and_country(row)
     if row.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE:
         service_code = _validate_bundle_terms(row)
+    elif row.get("product_code") == "refinery_skills":
+        payload = row.get("provider_payload")
+        from refinery_skills import RefineryError, plan_terms
+        try:
+            terms = plan_terms((payload or {}).get("plan"),
+                               (payload or {}).get("skill"))
+        except RefineryError as exc:
+            raise ValueError("Refinery order has invalid payment terms") from exc
+        if row["currency"] != "NGN" or row["amount_kobo"] != terms["amount_kobo"]:
+            raise ValueError("Refinery order has invalid payment terms")
     return {"reference": row["provider_reference"], "amount_kobo": row["amount_kobo"],
             "amount_minor": row["amount_kobo"], "currency": row["currency"],
             "product_code": row.get("product_code"), "topic_id": row["topic_id"],

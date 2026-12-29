@@ -14,8 +14,10 @@ HELP = [
      "Here are the exact prices, champion: Normal audio ₦999 per topic "
      "(with Short video), Podcast ₦1,999 per topic (Short, Medium and Long "
      "videos), Fun Zone ₦1,999 per week per service, All-Access ₦3,999 per "
-     "week for Study Partners and Exam Plan, and each examination practice "
-     "₦4,999 per week. You only pay for what you choose, no wahala."),
+     "week for Study Partners and Exam Plan, each examination practice "
+     "₦4,999 per week. Refinery tech skills one-time per skill: Basic "
+     "₦9,999, Advanced ₦24,999, Pro ₦49,999 best value. You only pay "
+     "for what you choose, no wahala."),
     (r"podcast|normal audio|audio|listen",
      "Normal audio is one calm teacher explaining the topic step by step, "
      "₦999 per topic with the Short video. Podcast is two hosts teaching "

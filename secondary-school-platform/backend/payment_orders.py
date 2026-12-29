@@ -488,3 +488,62 @@ def create_bundle_checkout(student_id, service_code="all_access",
             "service_code": service_code, "country": country,
             "topic_id": None, "product_title": product_title,
             **checkout}
+
+
+def create_refinery_checkout(student_id, plan, skill=None, opener=urlopen):
+    """Refinery skills checkout; server-priced, never client amount.
+
+    Basic NGN 9,999, Advanced NGN 24,999, Pro NGN 49,999 one-time
+    per skill (Pro best value, bonus curated links). Terms are stored in
+    provider_payload; database.fulfil_verified_payment grants the
+    refinery_entitlements row only after Paystack verification.
+    """
+    from refinery_skills import PRODUCT_CODE, RefineryError, plan_terms
+    secret, base_url = _checkout_config()
+    try:
+        terms = plan_terms(plan, skill)
+    except RefineryError as exc:
+        raise PaymentOrderError(exc.code, str(exc), exc.status) from exc
+    amount = terms["amount_kobo"]
+    reference = "lw_" + uuid4().hex
+    with connection() as conn:
+        student = _require_eligible_student(conn, student_id)
+        columns = table_columns(conn, "payment_transactions")[
+            "payment_transactions"]
+        insert_columns = ["student_id", "topic_id", "product_code",
+                          "provider", "provider_reference", "amount_kobo",
+                          "currency", "status"]
+        values = ["%s", "NULL", "%s", "'paystack'", "%s", "%s", "'NGN'",
+                  "'initialized'"]
+        params = [student_id, PRODUCT_CODE, reference, amount]
+        if "provider_payload" in columns:
+            payload = {"product_code": PRODUCT_CODE, "plan": terms["plan"],
+                       "skill": terms["skill"], "currency": "NGN",
+                       "amount_minor": amount}
+            try:
+                from psycopg.types.json import Jsonb
+                payload = Jsonb(payload)
+            except Exception:
+                payload = json.dumps(payload)
+            insert_columns.append("provider_payload")
+            values.append("%s"); params.append(payload)
+        conn.execute(
+            "INSERT INTO payment_transactions (%s) VALUES (%s)"
+            % (", ".join(insert_columns), ", ".join(values)), tuple(params))
+        email = student["email"]
+    try:
+        checkout = _initialise_with_paystack(
+            email, reference, amount, base_url + "/payment-return", secret,
+            opener=opener,
+            metadata={"product_code": PRODUCT_CODE, "plan": terms["plan"],
+                      "skill": terms["skill"] or "all"})
+    except Exception:
+        _mark_order_failed(reference)
+        raise
+    title = "Think Tank Refinery - %s" % terms["label"]
+    if terms["skill"]:
+        title += " (%s)" % terms["skill"]
+    return {"reference": reference, "amount_kobo": amount,
+            "amount_minor": amount, "currency": "NGN",
+            "product_code": PRODUCT_CODE, "plan": terms["plan"],
+            "skill": terms["skill"], "product_title": title, **checkout}

@@ -158,6 +158,7 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS ai_usage (tg_id INTEGER, day TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, day))",
     "CREATE TABLE IF NOT EXISTS suggestions (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, level INTEGER, category TEXT, text TEXT, norm TEXT, created TEXT, status TEXT DEFAULT 'new')",
     "CREATE TABLE IF NOT EXISTS avatars (tg_id INTEGER PRIMARY KEY, avatar TEXT, updated TEXT)",
+    "CREATE TABLE IF NOT EXISTS streaks (tg_id INTEGER PRIMARY KEY, current INTEGER DEFAULT 0, best INTEGER DEFAULT 0, last_day TEXT, reminded_day TEXT)",
     "CREATE TABLE IF NOT EXISTS funzone_reminders (tg_id INTEGER PRIMARY KEY, joined TEXT, last_sent TEXT, stage INTEGER DEFAULT 0)",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
 ):
@@ -944,7 +945,8 @@ def admin_markup():
         [{"text": "Suggestions", "callback_data": "a:suggestions"},
          {"text": "Students", "callback_data": "a:students"}],
         [{"text": "Export members", "callback_data": "a:export"},
-         {"text": "Backup", "callback_data": "a:backup"}]]}
+         {"text": "Backup", "callback_data": "a:backup"}],
+        [{"text": "Announce new drop", "callback_data": "a:newdrop"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -1111,6 +1113,23 @@ def _finish_revoke(uid, st):
         db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (target, lvl))
     send(uid, f"Done. <b>{label(target)}</b> has been removed from {_levels_name(levels)}.", admin_markup())
 
+def _ask_newdrop_year(uid):
+    _admin_state[uid]={"action":"newdrop","step":"year"}
+    send(uid,"<b>Announce new drop</b>\n\nWhich year community should hear it?",_cancel_markup([[{"text":"All Years","callback_data":"adm:drop:all"}],[{"text":"Year 1","callback_data":"adm:drop:1"},{"text":"Year 2","callback_data":"adm:drop:2"}],[{"text":"Year 3","callback_data":"adm:drop:3"},{"text":"Year 4","callback_data":"adm:drop:4"}]]))
+def _announce_thread_id(lvl):
+    e=os.environ.get(f"ANNOUNCE_THREAD_ID_Y{lvl}","").strip()
+    if e.isdigit(): return int(e)
+    r=db("SELECT v FROM meta WHERE k=?",(f"announce_thread:{lvl}",),"one")
+    return int(r["v"]) if r and str(r["v"]).isdigit() else None
+def post_new_drop(levels, body):
+    sent=0
+    for lvl in levels:
+        gid=PACKAGES[lvl]["group_id"]
+        if not gid: continue
+        text=f"<b>NEW DROP - Year {lvl}</b>\n\n{esc(body)}"; tid=_announce_thread_id(lvl)
+        if tid and tg("sendMessage",chat_id=gid,message_thread_id=tid,text=text,parse_mode="HTML").get("ok"): sent+=1; continue
+        if send(gid,"<b>Announcements</b>\n"+text): sent+=1
+    return sent
 def _broadcast_ids(kind):
     if kind == "announce":
         return [r["tg_id"] for r in db("SELECT tg_id FROM users WHERE blocked=0", (), "all")]
@@ -1157,6 +1176,10 @@ def handle_admin_text(uid, text):
     st = _admin_state.get(uid)
     if not st:
         return False
+    if st["action"]=="newdrop" and st.get("step")=="body":
+        st["body"]=text; st["step"]="confirm"
+        who="all Year communities" if st["levels"]==[1,2,3,4] else ", ".join(f"Year {l}" for l in st["levels"])
+        send(uid,f"<b>Please confirm</b>\n\nPost this new drop to <b>{who}</b> (Announcements topic where known, else General)?\n\n{esc(text)}",{"inline_keyboard":[[{"text":"Yes, post it","callback_data":"adm:confirm"},{"text":"Cancel","callback_data":"adm:cancel"}]]}); return True
     if st["action"] == "broadcast" and st.get("step") == "body":
         st["body"] = text; _ask_broadcast_confirm(uid, st); return True
     if st.get("step") == "who":
@@ -1236,6 +1259,9 @@ def handle_admin_callback(uid, data):
     if not st:
         send(uid, "That button has expired, Emmanuel. Let us start fresh:", admin_markup())
         return True
+    if data.startswith("adm:drop:") and st.get("action")=="newdrop":
+        tok=data.split(":")[-1]; st["levels"]=[1,2,3,4] if tok=="all" else [int(tok)]; st["step"]="body"
+        send(uid,"<b>Type the announcement</b> exactly as students should read it. I will ask you to confirm before posting.\n\nType /cancel to stop.",_cancel_markup([])); return True
     if data.startswith("adm:level:"):
         tok = data.split(":")[-1]
         if tok == "all":
@@ -1256,6 +1282,9 @@ def handle_admin_callback(uid, data):
             _finish_grant(uid, st)
         elif st["action"] == "revoke":
             _finish_revoke(uid, st)
+        elif st["action"]=="newdrop":
+            levels,body=st["levels"],st["body"]; _admin_state.pop(uid,None); sent=post_new_drop(levels,body)
+            send(uid,f"Done, Emmanuel. New drop posted to <b>{sent}</b> communities.",admin_markup())
         elif st["action"] == "broadcast":
             ids = _broadcast_ids(st["kind"]); body = st["body"]
             _admin_state.pop(uid, None)
@@ -1289,6 +1318,8 @@ def handle_admin_plain(uid, text):
         else:
             start_admin_flow(uid, "find")
         return True
+    if "new drop" in low or "announce drop" in low:
+        _ask_newdrop_year(uid); return True
     if any(x in low for x in (" broadcast", " announce", " message everyone", " message all",
                               " message members", " message active", " send message to")):
         kind = "announce" if ("everyone" in low or "announce" in low) else "broadcast"
@@ -1427,6 +1458,8 @@ def admin_command(uid, cmd, rest, arg_text):
             p = parse_access_request(arg_text)
             start_admin_flow(uid, "revoke", p["target"], p["levels"])
     elif cmd in ("/broadcast", "/announce"):
+        if cmd=="/announce" and arg_text.lower() in ("drop","new drop","newdrop"):
+            _ask_newdrop_year(uid); return
         kind = "announce" if cmd == "/announce" else "broadcast"
         if arg_text:
             _admin_state[uid] = {"action": "broadcast", "step": "confirm", "kind": kind, "body": arg_text}
@@ -2280,7 +2313,7 @@ def do_funzone_hub(uid, message_id=None):
             "Welcome, my friend. Reading alone fit tire person, but here you drill, "
             "battle, ask and grow with your course mates.\n\n"
             f"Your avatar: <b>{icon} {name}</b>\n"
-            + funzone_status_line(uid) + "\n\n"
+            + funzone_status_line(uid) + "\n" + streak_line(uid) + "\n\n"
             "<b>How to begin:</b>\n"
             "    <b>Step 1: Tap CHOOSE MY AVATAR below</b> and pick your face.\n"
             "    <b>Step 2: Tap BEGIN YOUR JOURNEY</b> and choose Free or Fun Zone Pass.\n"
@@ -2474,12 +2507,29 @@ def add_score(uid, pts, quiz=False, battle=False):
        "ON CONFLICT(tg_id) DO UPDATE SET points=points+?, quizzes=quizzes+?, battles_won=battles_won+?",
        (uid, pts, 1 if quiz else 0, 1 if battle else 0, pts, 1 if quiz else 0, 1 if battle else 0))
 
+def record_quiz_streak(uid, day=None):
+    day = day or today()
+    r = db("SELECT * FROM streaks WHERE tg_id=?", (uid,), "one")
+    if r and r["last_day"] == day.isoformat(): return r["current"]
+    cur = (r["current"]+1) if r and r["last_day"]==(day-timedelta(days=1)).isoformat() else 1
+    best = max(cur, r["best"] if r else 0)
+    db("INSERT INTO streaks (tg_id,current,best,last_day) VALUES (?,?,?,?) ON CONFLICT(tg_id) DO UPDATE SET current=?,best=?,last_day=?",(uid,cur,best,day.isoformat(),cur,best,day.isoformat()))
+    return cur
+def streak_of(uid):
+    r=db("SELECT * FROM streaks WHERE tg_id=?",(uid,),"one")
+    return r["current"] if r and r["last_day"] in (today().isoformat(),(today()-timedelta(days=1)).isoformat()) else 0
+def streak_line(uid):
+    c=streak_of(uid)
+    return f"Daily quiz streak: <b>{c} day(s)</b> - keep am alive, one quiz a day." if c else "Daily quiz streak: <b>0 days</b> - play today's quiz and start your fire."
+def progress_line(uid):
+    sc=db("SELECT * FROM scores WHERE tg_id=?",(uid,),"one")
+    return f"Your progress so far: <b>{streak_of(uid)}-day streak</b>, <b>{sc['points'] if sc else 0} leaderboard points</b> from <b>{sc['quizzes'] if sc else 0} quiz(zes)</b>. Renew and keep building; no let your momentum scatter."
 def leaderboard_text(limit=10):
     rows = db("SELECT * FROM scores ORDER BY points DESC LIMIT ?", (limit,), "all")
     if not rows:
         return "The leaderboard is waiting for its first champion. Play the daily quiz, my friend, and claim your place before your course mates do."
     return "PSB Leaderboard — see who is putting in the work\n\n" + "\n".join(
-        f"    {i}. {avatar_label(r['tg_id'])} — {r['points']} points"
+        f"    {i}. {avatar_label(r['tg_id'])} — {r['points']} points, {streak_of(r['tg_id'])}-day streak"
         for i, r in enumerate(rows, 1))
 
 # ---- CBT / mock / viva sessions (in-memory) ----
@@ -2488,13 +2538,13 @@ def start_drill(uid, kind="cbt", n=10, course=None):
     if not has_funzone(uid):
         funzone_upsell(uid); return
     qs = pick_questions(n, course)
-    _sessions[uid] = {"kind": kind, "qs": qs, "idx": 0, "score": 0, "started": time.time()}
+    _sessions[uid] = {"kind": kind, "qs": qs, "idx": 0, "score": 0, "started": time.time(), "daily": kind=="cbt" and n==5}
     title = {"cbt": "CBT Test Driller", "mock": "Mock Exam", "viva": "Viva Drill"}.get(kind, "Drill")
     send(uid, f"{title} begins. {len(qs)} questions, no fear. Answer each in your own words, one message per question. This is where confidence is built.")
     _ask(uid)
 def _free_quiz(uid):
     qs = pick_questions(5)
-    _sessions[uid] = {"kind": "quiz", "qs": qs, "idx": 0, "score": 0, "started": time.time()}
+    _sessions[uid] = {"kind": "quiz", "qs": qs, "idx": 0, "score": 0, "started": time.time(), "daily": True}
     send(uid, "Daily Plant Quiz begins. Five questions, leaderboard points on the line. Small small, na so mastery dey build.")
     _ask(uid)
 def _ask(uid):
@@ -2504,7 +2554,8 @@ def _ask(uid):
     if s["idx"] >= len(s["qs"]):
         mins = max(1, round((time.time() - s["started"]) / 60))
         add_score(uid, s["score"] * 10, quiz=True)
-        send(uid, f"Finished, {avatar_of(uid)} - well done for showing up. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
+        streak = record_quiz_streak(uid) if s.get("daily") else streak_of(uid)
+        send(uid, f"Daily quiz streak: <b>{streak} day(s)</b>. Finished, {avatar_of(uid)} - well done for showing up. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
                   "Consistency beats cramming every time. Come back tomorrow and beat this score.",
              funzone_back_markup())
         _sessions.pop(uid, None); return
@@ -2842,6 +2893,11 @@ def handle_group_command(msg):
 
 def on_message(msg):
     if msg.get("chat", {}).get("type") != "private":
+        ftc=msg.get("forum_topic_created") or {}
+        if str(ftc.get("name","")).strip().lower()=="announcements":
+            for lvl in (1,2,3,4):
+                if str(PACKAGES[lvl]["group_id"])==str(msg["chat"].get("id")):
+                    db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(f"announce_thread:{lvl}",str(msg.get("message_id"))))
         if not spam_check(msg):  # spam protection first, unchanged
             handle_group_command(msg)  # known groups: deep-link to bot
         return
@@ -3070,6 +3126,8 @@ def on_callback(cq):
             _ask_broadcast_body(uid, "broadcast")
         elif what == "announce":
             _ask_broadcast_body(uid, "announce")
+        elif what == "newdrop":
+            _ask_newdrop_year(uid)
         elif what == "stats":
             send(uid, stats_text(), admin_markup())
         elif what == "members":
@@ -3205,7 +3263,7 @@ def daily_job():
             db("UPDATE subs SET removed=1 WHERE tg_id=? AND level=?", (uid, lvl))
             removed_today.append(f"{uid} (Y{lvl})")
             if lvl == FUNZONE_LEVEL:
-                send(uid, f"Hi {name}, your Fun Zone Pass ended. It lives right here in the bot, so renew any time and jump straight back in.", renew_markup(lvl))
+                send(uid, f"Hi {name}, your Fun Zone Pass ended. " + progress_line(uid) + " It lives right here in the bot, so renew any time and jump straight back in.", renew_markup(lvl))
             else:
                 send(uid, f"Hi {name}, your Year {lvl} subscription ended and you were removed from the "
                           f"Year {lvl} group and channel. We miss you already; renew any time and come back home.", renew_markup(lvl))
@@ -3219,7 +3277,7 @@ def daily_job():
             else:
                 text = (f"Hi {name}, your Year {lvl} subscription expired {-d} day(s) ago. "
                         f"You will be removed in <b>{GRACE_DAYS + d + 1} day(s)</b>, but e never too late to renew and stay with your people.")
-            send(uid, text + f"\nRenew now and relax: the {package(lvl)['days']} days add on top of what you have left, nothing is wasted.",
+            send(uid, text + "\n" + progress_line(uid) + f"\nRenew now and relax: the {package(lvl)['days']} days add on top of what you have left, nothing is wasted.",
                  renew_markup(lvl))
             db("UPDATE subs SET last_reminded=? WHERE tg_id=? AND level=?", (t.isoformat(), uid, lvl))
     try:
@@ -3316,6 +3374,26 @@ def group_notice_job():
         db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=?", (k, v, v))
     return True
 
+def weekly_leaderboard_shoutout():
+    t=today()
+    if t.weekday()!=0: return False
+    week=t.strftime("%G-W%V"); r=db("SELECT v FROM meta WHERE k='leaderboard_shoutout_week'",(),"one")
+    if r and r["v"]==week: return False
+    rows=db("SELECT * FROM scores WHERE points>0 ORDER BY points DESC LIMIT 5",(),"all")
+    if not rows: return False
+    text=("<b>Weekly Leaderboard Shoutout</b>\n\nThese champions showed up and put in the work:\n"+"\n".join(f"    {i}. {esc(avatar_label(x['tg_id']))} - {x['points']} points, {streak_of(x['tg_id'])}-day streak" for i,x in enumerate(rows,1))+"\n\nPlay the daily quiz in the bot, keep your streak alive, and claim your place next week.")
+    markup={"inline_keyboard":[[{"text":"OPEN FUN ZONE IN BOT","url":"https://t.me/Ustpaymentbot?start=funzone"}]]}
+    for lvl in (1,2,3,4):
+        gid=PACKAGES[lvl]["group_id"]
+        if gid: send(gid,text,markup)
+    db("INSERT INTO meta (k,v) VALUES ('leaderboard_shoutout_week',?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(week,)); return True
+def streak_reminder_job():
+    if now().hour<18: return 0
+    t=today(); sent=0
+    for r in db("SELECT s.* FROM streaks s LEFT JOIN users u ON u.tg_id=s.tg_id WHERE s.current>=1 AND s.last_day=? AND (s.reminded_day IS NULL OR s.reminded_day<>?) AND COALESCE(u.blocked,0)=0",((t-timedelta(days=1)).isoformat(),t.isoformat()),"all"):
+        if send(r["tg_id"],f"Your <b>{r['current']}-day daily quiz streak</b> is at risk, my friend. One quick quiz tonight keeps the fire alive. No let today scatter your progress.",{"inline_keyboard":[[{"text":"Play Daily Quiz","callback_data":"fz:quiz"}],[{"text":"Back to Fun Zone","callback_data":"fz:hub"}]]}): sent+=1
+        db("UPDATE streaks SET reminded_day=? WHERE tg_id=?",(t.isoformat(),r["tg_id"]))
+    return sent
 def scheduler():
     while True:
         try:
@@ -3323,6 +3401,8 @@ def scheduler():
             rules_job()
             suggestion_notice_job()
             group_notice_job()
+            weekly_leaderboard_shoutout()
+            streak_reminder_job()
         except Exception:
             err_alert("reconcile")
         try:

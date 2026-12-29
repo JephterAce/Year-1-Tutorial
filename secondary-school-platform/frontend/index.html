@@ -31,6 +31,7 @@
  <a class="nav" href="test-centre.html"><span class="ico">10</span><span>TEST DRILLER</span></a>
  <a class="nav" href="fun.html"><span class="ico">11</span><span>Fun Zone</span></a>
   <a class="nav" href="refinery.html"><span class="ico">R</span><span>Refinery — Tech Skills</span></a>
+  <a class="nav" id="ownerControlRoom" href="/admin/refinery" hidden style="background:#73c219;color:#10281a;font-weight:850"><span class="ico">⚗</span><span>REFINERY Control Room</span></a>
  <a class="nav" href="schools.html"><span class="ico">12</span><span>For teachers &amp; schools</span></a>
  <a class="nav" href="account.html"><span class="ico">13</span><span>Join / Sign in</span></a>
  <a class="nav" href="#help" data-page="help"><span class="ico">?</span><span>Help and support</span></a>
@@ -470,4 +471,5 @@ document.getElementById('globalSearch').addEventListener('keydown',e=>{if(e.key=
 renderCatalog();
 loadDashboard();
 </script>
+<script>fetch('/api/v1/admin/auth/me',{credentials:'same-origin'}).then(r=>{if(r.ok)document.getElementById('ownerControlRoom').hidden=false}).catch(()=>{})</script>
 </body></html>

@@ -23,9 +23,38 @@ padding:10px;display:flex;gap:9px;max-width:760px;margin:auto}
 .bar input{flex:1;min-height:52px;border:1px solid var(--line);border-radius:14px;
 padding:12px;font:inherit}.bar button{flex:0 0 92px}
 small{color:var(--muted)}
+.control{background:#10281a;color:#fff;border-radius:20px;padding:18px;margin:4px 0 14px;border:3px solid var(--green)}
+.control h1{margin:0 0 6px;font-size:27px;line-height:1.15}.control p{margin:6px 0;color:#e8f5d8}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.count{background:#fff;color:var(--ink);text-align:left;border-radius:16px;padding:14px;min-height:96px}
+.count b{display:block;font-size:38px;line-height:1}.count span{font-weight:800}
+.count.urgent{background:#ffe9e7;border:3px solid #b3261e}.count.urgent b{color:#b3261e}
+.count small{display:block;margin-top:5px}
+.jump{display:flex;flex-wrap:wrap;gap:9px}.jump a{flex:1 1 44%;text-align:center;background:var(--green);color:#fff;
+text-decoration:none;font-weight:800;border-radius:14px;padding:14px 10px;min-height:52px}
+section[id],div[id^='mod']{scroll-margin-top:86px}h3{font-size:20px;margin:22px 0 8px}
+:focus-visible{outline:3px solid #4564e8;outline-offset:3px}
 </style></head><body>
-<header><b>REFINERY</b><a href="/admin">Admin home</a></header>
-<main id="chat" aria-live="polite"></main>
+<header><b>REFINERY Control Room</b><a href="/admin">Admin home</a></header>
+<main style="padding-bottom:0">
+<section class="control" aria-label="REFINERY control room">
+<h1>REFINERY Control Room</h1>
+<p><b>Start here, Emmanuel.</b> Tap <b>Urgent</b> first if it is above zero. Then unanswered questions, flagged posts, and muted or banned students.</p>
+<p id="controlStatus" aria-live="polite">Loading your counts...</p>
+<div class="counts">
+<button class="count urgent" type="button" onclick="goSection('modQueue')"><b id="countUrgent">-</b><span>Urgent</span><small>Needs you now. Tap to open.</small></button>
+<button class="count" type="button" onclick="goSection('modQueue')"><b id="countUnanswered">-</b><span>Unanswered Ask Emmanuel</span><small>Questions waiting for you.</small></button>
+<button class="count" type="button" onclick="goSection('modFlagged')"><b id="countFlagged">-</b><span>Flagged posts</span><small>Hidden or reported posts.</small></button>
+<button class="count" type="button" onclick="goSection('modMuted')"><b id="countMuted">-</b><span>Muted / banned</span><small>Students restricted now.</small></button>
+</div>
+<div class="jump">
+<a href="#modQueue">Answer questions</a><a href="#modFlagged">Check flagged</a>
+<a href="#modMuted">Muted / banned</a><a href="#modShowcase">Showcase</a>
+</div>
+<p><small>One tap does each action below: approve draft, answer, restore, pin, feature, unmute or unban. No codes.</small></p>
+</section></main>
+<script>function goSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}</script>
+<main id="chat" aria-live="polite" style="padding-top:0"></main>
 <form class="bar" id="form"><input id="text" autocomplete="off"
  placeholder="Type plain English, e.g. give free access to a@b.com for 30 days">
 <button class="primary" type="submit">Send</button></form>
@@ -181,7 +210,7 @@ document.getElementById('rlAdd').onclick=async()=>{
 <div class="msg"><b>Refinery Moderator: your one-tap control room</b>
 <p><small>The moderator bot watches the Advanced + Pro community for you: warn, mute, report, auto-answers, triage queue with draft answers. Urgent/safeguarding questions are marked URGENT. Everything else waits for your Wednesday 7:00 to 8:00pm Ask Emmanuel hour and this weekly digest.</small></p>
 <p id="modDigest" aria-live="polite">Loading moderator digest...</p>
-<h3>Ask Emmanuel queue (priority order, draft ready)</h3><div id="modQueue"></div>
+<h3 id="modQueueHeading">Ask Emmanuel queue (priority order, draft ready)</h3><div id="modQueue"></div>
 <h3>Flagged / hidden posts</h3><div id="modFlagged"></div>
 <h3>Muted or banned students</h3><div id="modMuted"></div>
 <h3>Showcase submissions</h3><div id="modShowcase"></div>
@@ -201,6 +230,11 @@ window.modAnswer=function(id){const t=prompt('Your answer for this student:');if
 window.modShow=function(id,action){act('/api/v1/admin/refinery-showcase/'+id+'/moderate',{action:action})};
 async function loadMod(){try{const r=await fetch('/api/v1/admin/refinery-moderation',{credentials:'same-origin'});
  const d=await r.json();const g=d.digest||{};
+ countUrgent.textContent=(d.urgent_alerts||[]).length;
+ countUnanswered.textContent=(d.unanswered||[]).length;
+ countFlagged.textContent=(d.flagged||[]).length;
+ countMuted.textContent=(d.muted_or_banned||[]).length;
+ controlStatus.textContent=(d.urgent_alerts&&d.urgent_alerts.length)?'Urgent first: tap the red Urgent box.':'No urgent items. Check unanswered questions next.';
  modDigest.textContent=(g.summary||'')+(d.urgent_alerts&&d.urgent_alerts.length?' URGENT: '+d.urgent_alerts.length+' safeguarding question(s) need you now.':' No urgent alerts.');
  modQueue.innerHTML=(d.unanswered||[]).map(q=>"<p><b>"+esc((q.priority_label||'normal').toUpperCase())+"</b> "+esc(q.author)+": "+esc(q.body)
   +(q.duplicate_of?"<br><small>Duplicate of an earlier question; answer together.</small>":"")
@@ -213,7 +247,7 @@ async function loadMod(){try{const r=await fetch('/api/v1/admin/refinery-moderat
   +"<br><button onclick=\"modShow('"+sh.id+"','feature')\">Feature</button> <button onclick=\"modShow('"+sh.id+"','needs_work')\">Needs work</button> <button onclick=\"modShow('"+sh.id+"','hide')\">Hide</button></p>").join('')||'<p><small>No showcase submissions yet.</small></p>';
  modLeaders.innerHTML=(d.leaderboard||[]).map(l=>"<p>"+esc(l.author)+": "+esc(l.points)+" points "+esc(l.badge)+"</p>").join('')||'<p><small>No pinned helper answers yet. Pin good student answers to award points.</small></p>';
  modAudit.innerHTML=(d.audit_log||[]).map(a=>"<p><small>"+esc(a.created_at)+" "+esc(a.action)+" "+esc((a.reasons||[]).join(', '))+" "+esc(a.detail||'')+"</small></p>").join('')||'<p><small>No moderator actions yet.</small></p>';
-}catch(e){modDigest.textContent='Moderator digest will load when migration 045 is applied at restore.'}}
+}catch(e){controlStatus.textContent='Counts will load when the site is restored on 1 January.';modDigest.textContent='Moderator digest will load when migration 045 is applied at restore.'}}
 loadMod()})();
 </script>
 </body></html>

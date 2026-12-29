@@ -98,9 +98,15 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").strip()
 AI_DAILY_LIMIT = _env_int("AI_DAILY_LIMIT", 20)
 EXPORT_TOKEN = os.environ.get("EXPORT_TOKEN", "").strip()  # Juno Drive/Gmail export; unset = endpoint 404
+CRASH_LEVEL=6; PRACTICAL_LEVEL=7; SIWES_LEVEL=8
+PRICE_CRASH=_env_int("PRICE_CRASH",2999); PRICE_PRACTICAL=_env_int("PRICE_PRACTICAL",1999)
+PRICE_SIWES=_env_int("PRICE_SIWES",4999); PRICE_BUNDLE=_env_int("PRICE_BUNDLE",6999)
+BOT_ONLY_LEVELS=(5,6,7,8)
 PACKAGES[FUNZONE_LEVEL] = {"level": 5, "name": "Fun Zone",
     "group_id": "", "channel_id": "",  # bot-only: never invite/post/remove in a group
     "price": PRICE_FUNZONE, "days": DAYS_FUNZONE, "amount_kobo": PRICE_FUNZONE * 100}
+for _lvl,_name,_price,_days in ((6,"Exam Crash Pass",PRICE_CRASH,7),(7,"Practical Mastery",PRICE_PRACTICAL,30),(8,"SIWES/Project Support",PRICE_SIWES,30)):
+    PACKAGES[_lvl]={"level":_lvl,"name":_name,"group_id":"","channel_id":"","price":_price,"days":_days,"amount_kobo":_price*100}
 
 
 def package(level):
@@ -335,7 +341,7 @@ def get_subs(uid):
 def invite_links(level=1):
     pkg = package(level)
     out, errs = [], []
-    if pkg["level"] == FUNZONE_LEVEL:
+    if pkg["level"] in BOT_ONLY_LEVELS:
         return [], []  # bot-only access, no join links
     pairs = ((f"Join the Year {pkg['level']} group", pkg["group_id"]),
              (f"Join the Year {pkg['level']} materials channel", pkg["channel_id"]))
@@ -367,8 +373,8 @@ def grant(tg_id, days, email=None, level=1):
 
 
 def send_access(uid, headline, level=1):
-    if package(level)["level"] == FUNZONE_LEVEL:
-        ok = send(uid, headline + "\n\nFun Zone lives <b>right here inside the bot</b> - there is no Fun Zone group to join. "
+    if package(level)["level"] in BOT_ONLY_LEVELS:
+        ok = send(uid, headline + "\n\nThis package lives <b>right here inside the bot</b> - there is no Fun Zone group to join. "
                                   "Tap below, choose your avatar, and begin your journey.",
                   {"inline_keyboard": [[{"text": "OPEN FUN ZONE", "callback_data": "fz:hub"}]]})
         try: prompt_profile(uid)
@@ -396,7 +402,7 @@ def remove_from(chat, uid):
 
 
 def remove_member(uid, level=1):
-    if package(level)["level"] == FUNZONE_LEVEL:
+    if package(level)["level"] in BOT_ONLY_LEVELS:
         return  # bot-only: expiry/revoke in DB is the whole removal
     pkg = package(level)
     remove_from(pkg["group_id"], uid)
@@ -412,6 +418,8 @@ def plan_terms(level, plan="monthly"):
     pkg = package(level)
     if plan == "semester" and pkg["level"] in (1, 2, 3, 4):
         return PRICE_SEMESTER, DAYS_SEMESTER
+    if plan == "bundle" and pkg["level"] in (1, 2, 3, 4):
+        return PRICE_BUNDLE, 30
     return pkg["price"], pkg["days"]
 
 
@@ -480,6 +488,8 @@ def process_payment(ref):
         return "duplicate"
     uid, email = row["tg_id"], row["email"]
     exp = grant(uid, paid_days, email, level=pkg["level"])
+    if (row["plan"] or "") == "bundle" and pkg["level"] in (1,2,3,4):
+        grant(uid, paid_days, email, level=FUNZONE_LEVEL)
     channel = d.get("channel") or "n/a"
     db("INSERT OR IGNORE INTO payments (ref,tg_id,email,amount,channel,paid_at,level) VALUES (?,?,?,?,?,?,?)",
        (ref, uid, email, paid_price, channel, now().isoformat(), pkg["level"]))
@@ -487,7 +497,7 @@ def process_payment(ref):
                      f"Amount: {naira(paid_price)}\n"
                      f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>", level=pkg["level"])
     reward_referral(uid, pkg["level"], paid_price, ref)
-    if pkg["level"] != FUNZONE_LEVEL:
+    if pkg["level"] in (1,2,3,4):
         send(uid, UNMUTE_NOTICE)
         send(uid, BIRTHDAY_ASK)
         funzone_upsell(uid)
@@ -588,7 +598,11 @@ RENEW_MARKUP = renew_markup(1)
 def level_keyboard():
     rows = [[{"text": f"PSB Year {lvl} - {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days",
               "callback_data": f"level:{lvl}"}] for lvl in (1, 2, 3, 4)]
-    rows.append([{"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month", "callback_data": "funzone:pay"}])
+    rows.append([{"text": f"Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month (save {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)})", "callback_data": "bundle:choose"}])
+    rows.append([{"text": f"Exam Crash Pass - {naira(PRICE_CRASH)}/7 days", "callback_data": "pay:6:monthly"},
+                 {"text": f"Practical Mastery - {naira(PRICE_PRACTICAL)}/month", "callback_data": "pay:7:monthly"}])
+    rows.append([{"text": f"SIWES/Project Support - {naira(PRICE_SIWES)}/month", "callback_data": "pay:8:monthly"},
+                 {"text": f"Add Fun Zone - {naira(PRICE_FUNZONE)}/month", "callback_data": "funzone:pay"}])
     rows.append([{"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}])
     return {"inline_keyboard": rows}
 
@@ -778,14 +792,14 @@ def parse_level_token(tok, default=1):
     if tok is None:
         return default
     t = str(tok).strip().lower().replace("year", "").replace("level", "").lstrip("y")
-    return int(t) if t in ("1", "2", "3", "4") else default
+    return int(t) if t in ("1","2","3","4","5","6","7","8") else default
 
 
 def stats_text():
     t = today()
     subs = db("SELECT tg_id, level, expiry FROM subs WHERE removed=0", (), "all")
     active = soon = grace = unreachable = 0
-    per_level = {lvl: 0 for lvl in (1, 2, 3, 4, 5)}
+    per_level = {lvl: 0 for lvl in (1,2,3,4,5,6,7,8)}
     seen_unreachable = set()
     for r in subs:
         d = (parse_date(r["expiry"]) - t).days
@@ -928,7 +942,7 @@ def bulk_send(ids, body, admin_id):
 _admin_state = {}  # uid -> {action, step, target, levels, days, body, kind}
 
 def _level_name(lvl):
-    return "Fun Zone" if lvl == FUNZONE_LEVEL else f"Year {lvl}"
+    return package(lvl)["name"] if lvl in BOT_ONLY_LEVELS else f"Year {lvl}"
 
 def _levels_name(levels):
     if levels == [1, 2, 3, 4]:
@@ -974,13 +988,19 @@ def _ask_level(uid, st):
         rows = [[{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (1, 2)],
                 [{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (3, 4)],
                 [{"text": "Fun Zone", "callback_data": "adm:level:5"},
-                 {"text": "All access", "callback_data": "adm:level:all"}]]
+                 {"text": "All access", "callback_data": "adm:level:all"}],
+                [{"text": "Exam Crash", "callback_data": "adm:level:6"},
+                 {"text": "Practical", "callback_data": "adm:level:7"},
+                 {"text": "SIWES/Project", "callback_data": "adm:level:8"}]]
         send(uid, f"Remove access for <b>{who}</b>.\n\n<b>Which level?</b>", _cancel_markup(rows))
     else:
         rows = [[{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (1, 2)],
                 [{"text": f"Year {l}", "callback_data": f"adm:level:{l}"} for l in (3, 4)],
                 [{"text": "All Years", "callback_data": "adm:level:all"},
-                 {"text": "Fun Zone", "callback_data": "adm:level:5"}]]
+                 {"text": "Fun Zone", "callback_data": "adm:level:5"}],
+                [{"text": "Exam Crash", "callback_data": "adm:level:6"},
+                 {"text": "Practical", "callback_data": "adm:level:7"},
+                 {"text": "SIWES/Project", "callback_data": "adm:level:8"}]]
         send(uid, f"Giving free access to <b>{who}</b>.\n\n<b>Which level?</b>", _cancel_markup(rows))
 
 def _ask_days(uid, st):
@@ -2146,6 +2166,18 @@ def perks_text():
 def has_funzone(uid):
     r = get_sub(uid, FUNZONE_LEVEL)
     return bool(r and not r["removed"] and parse_date(r["expiry"]) >= today()) or uid in ADMIN_IDS
+def has_access(uid, level):
+    r = get_sub(uid, level)
+    return bool(r and not r["removed"] and parse_date(r["expiry"]) >= today()) or uid in ADMIN_IDS
+def package_upsell(uid, level):
+    pkg=package(level); per="7 days" if level==CRASH_LEVEL else "month"
+    send(uid,f"<b>{pkg['name']} - {naira(pkg['price'])}/{per}</b>\n\n"+PACKAGE_BLURB[level],
+      {"inline_keyboard":[[{"text":f"Join {pkg['name']} - {naira(pkg['price'])}","callback_data":f"pay:{level}:monthly"}],
+       [{"text":"Back to Fun Zone","callback_data":"fz:hub"}]]})
+PACKAGE_BLURB={
+ 6:"Exam week is not the time to guess. Mock exams with marking guidance, viva drill and CBT drilling for 7 focused days, inside the bot.",
+ 7:"Practical reports, sample data, calculations and viva answers, arranged step by step so your practical marks stop leaking.",
+ 8:"For Years 3-4: SIWES placement, logbook, report and defence guidance, plus project structure and priority suggestions answered first."}
 
 def funzone_upsell(uid):
     if has_funzone(uid):
@@ -2286,7 +2318,9 @@ def funzone_pass_markup(uid):
         [_fz_btn("AI Tutor", "tutor"), _fz_btn("Mock Exam", "mock")],
         [_fz_btn("Viva Drill", "viva"), _fz_btn("Certificate", "certificate")],
         [_fz_btn("Study Plan", "studyplan"), _fz_btn("Offline Pack", "offline")],
-        [_fz_btn("CV Clinic", "cv"), _fz_btn("My links", "links")],
+        [_fz_btn("CV Clinic", "cv"), _fz_btn("Certificate + CV", "certcv")],
+        [_fz_btn("Exam Crash Pass", "crash"), _fz_btn("Practical Mastery", "practical")],
+        [_fz_btn("SIWES/Project", "siwes"), _fz_btn("My links", "links")],
         [_fz_btn("My status", "status")],
         [{"text": _fz_join_label(uid), "callback_data": "funzone:pay"}],
         [_fz_btn("Back to free options", "begin"), _fz_btn("Back to start", "hub")],
@@ -2426,8 +2460,28 @@ def handle_funzone_callback(uid, action, message_id=None):
         do_birthday(uid)
     elif action == "suggest":
         do_suggest(uid)
-    elif action in ("templates", "checklist", "topicmap"):
+    elif action == "templates":
+        if has_access(uid,PRACTICAL_LEVEL) or has_funzone(uid):
+            send(uid, TEMPLATES["/templates"]+"\n\n"+PRACTICAL_CONTENT, funzone_back_markup())
+        else: package_upsell(uid,PRACTICAL_LEVEL)
+    elif action in ("checklist", "topicmap"):
         send(uid, TEMPLATES["/" + action], funzone_back_markup())
+    elif action == "crash":
+        if has_access(uid,CRASH_LEVEL) or has_funzone(uid):
+            send(uid,"<b>Exam Crash Pass is active.</b> Tap Mock Exam or Viva Drill and begin. Marking guidance follows every mock answer.",{"inline_keyboard":[[_fz_btn("Mock Exam","mock"),_fz_btn("Viva Drill","viva")],[_fz_btn("Back to Fun Zone","hub")]]})
+        else: package_upsell(uid,CRASH_LEVEL)
+    elif action == "practical":
+        if has_access(uid,PRACTICAL_LEVEL) or has_funzone(uid):
+            send(uid,PRACTICAL_CONTENT,funzone_back_markup())
+        else: package_upsell(uid,PRACTICAL_LEVEL)
+    elif action == "siwes":
+        if has_access(uid,SIWES_LEVEL):
+            send(uid,SIWES_CONTENT,{"inline_keyboard":[[_fz_btn("Suggest a topic (priority)","suggest")],[_fz_btn("Back to Fun Zone","hub")]]})
+        else: package_upsell(uid,SIWES_LEVEL)
+    elif action == "certcv":
+        if has_funzone(uid):
+            send(uid,"<b>Certificate + CV Clinic</b>\n\nYour Fun Zone Pass includes your completion certificate PDF and CV guidance. Tap one below.",{"inline_keyboard":[[_fz_btn("Get my certificate","certificate"),_fz_btn("CV Clinic","cv")],[_fz_btn("Back to Fun Zone","hub")]]})
+        else: funzone_upsell(uid)
     elif action == "cv":
         if has_funzone(uid):
             send(uid, TEMPLATES["/cv"], funzone_back_markup())
@@ -2645,7 +2699,7 @@ def leaderboard_text(limit=10):
 # ---- CBT / mock / viva sessions (in-memory) ----
 _sessions = {}   # uid -> {kind, qs, idx, score, started}
 def start_drill(uid, kind="cbt", n=10, course=None):
-    if not has_funzone(uid):
+    if not has_funzone(uid) and not (kind in ("mock","viva","cbt") and has_access(uid,CRASH_LEVEL)):
         funzone_upsell(uid); return
     qs = pick_questions(n, course)
     _sessions[uid] = {"kind": kind, "qs": qs, "idx": 0, "score": 0, "started": time.time(), "daily": kind=="cbt" and n==5}
@@ -2873,6 +2927,19 @@ def do_studyplan(uid):
               "    4. Saturday — mock exam or flashcard battle with your study partner.\n"
               "    5. Sunday — rest, then review your weekly checklist.\n\n"
               "Small daily wins beat last-minute panic, every single time.")
+PRACTICAL_CONTENT=("<b>Practical Mastery</b>\n\n"
+ "    1. <b>Report template:</b> title, aim, apparatus, procedure, results table, calculations, discussion, conclusion, precautions.\n"
+ "    2. <b>Sample data:</b> record raw readings first, never invent neat numbers; show mean, range and units.\n"
+ "    3. <b>Calculations:</b> formula, substitution with units, answer with unit, one sensible decimal place.\n"
+ "    4. <b>Viva:</b> know your aim, why each reagent/step was used, sources of error and how you reduced them.\n"
+ "Bring any practical question to Suggest a topic and name the course.")
+SIWES_CONTENT=("<b>SIWES / Project Support</b>\n\n"
+ "    1. <b>Placement:</b> choose a place where real PSB work happens; keep your acceptance letter safe.\n"
+ "    2. <b>Logbook:</b> write daily, same day: task, method, what you learned, supervisor signature weekly.\n"
+ "    3. <b>Report:</b> introduction, organisation profile, weekly activities, skills gained, challenges, conclusion.\n"
+ "    4. <b>Defence:</b> 3-minute summary, know your logbook pages, answer with examples from your own work.\n"
+ "    5. <b>Project:</b> clear aim, simple method you can defend, honest data, tidy references.\n"
+ "Your suggestions are treated as priority: tap Suggest a topic below.")
 TEMPLATES = {
  "/templates": "Practical Report Template — write it like a scientist, not like somebody guessing\n\n    1. Title and date\n    2. Aim\n    3. Apparatus and materials\n    4. Procedure\n    5. Observations and results table\n    6. Calculations\n    7. Discussion\n    8. Conclusion\n    9. Precautions\n\nWrite it clean, label every table, and state units always.",
  "/checklist": "Weekly Revision Checklist — tick them off and watch your confidence grow\n\n    1. Five audio lessons heard\n    2. Notes read for each lesson\n    3. Daily quiz attempted five times\n    4. One CBT drill completed\n    5. Weak topics listed and revisited\n    6. Study partner session held",
@@ -3106,7 +3173,9 @@ def on_message(msg):
     elif cmd == "/offline":
         do_offline(uid)
     elif cmd in TEMPLATES:
-        if cmd == "/cv" and not has_funzone(uid):
+        if cmd == "/templates" and not (has_access(uid,PRACTICAL_LEVEL) or has_funzone(uid)):
+            package_upsell(uid,PRACTICAL_LEVEL)
+        elif cmd == "/cv" and not has_funzone(uid):
             funzone_upsell(uid)
         else:
             send(uid, TEMPLATES[cmd], funzone_back_markup())
@@ -3180,20 +3249,20 @@ def on_callback(cq):
     record_user(frm)
     if data == "pay":
         do_pay(uid)
+    elif data == "bundle:choose":
+        send(uid,f"<b>Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month</b>\nYear package {naira(4999)} + Fun Zone {naira(PRICE_FUNZONE)} = {naira(4999+PRICE_FUNZONE)} separately. Bundle saves you {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)} every month. Choose your year:",
+          {"inline_keyboard":[[{"text":f"Year {l} + Fun Zone {naira(PRICE_BUNDLE)}","callback_data":f"pay:{l}:bundle"}] for l in (1,2,3,4)]})
     elif data.startswith("level:"):
         lvl = parse_level_token(data.split(":", 1)[1], 1)
-        send(uid, f"Year {lvl}, excellent choice. You don take the first step; now choose how you wan begin:\n\n"
-                  f"    1. Monthly — {naira(PACKAGES[lvl]['price'])} for 30 days, steady and flexible.\n"
-                  f"    2. Semester bundle — {naira(PRICE_SEMESTER)} for a full semester (3 months) (BEST VALUE), "
-                  f"instead of {naira(PACKAGES[lvl]['price'] * 3)} paying monthly - you save "
-                  f"{naira(PACKAGES[lvl]['price'] * 3 - PRICE_SEMESTER)} and renew nothing all semester.\n"
-                  f"    3. Add Fun Zone Pass — {naira(PRICE_FUNZONE)}/month for CBT drilling, flashcard battles and the AI Tutor.",
-             {"inline_keyboard": [[{"text": f"Monthly {naira(PACKAGES[lvl]['price'])}",
-                                     "callback_data": f"pay:{lvl}:monthly"}],
-                                  [{"text": f"Semester (3 months) {naira(PRICE_SEMESTER)} - BEST VALUE",
-                                    "callback_data": f"pay:{lvl}:semester"}],
-                                  [{"text": f"Add Fun Zone {naira(PRICE_FUNZONE)}/month",
-                                    "callback_data": "funzone:pay"}]]})
+        send(uid, f"Year {lvl}, excellent choice. Choose how you wan begin:\n\n"
+                  f"    1. <b>Semester - {naira(PRICE_SEMESTER)} for 3 months (BEST VALUE):</b> save {naira(PACKAGES[lvl]['price']*3-PRICE_SEMESTER)}, renew nothing all semester.\n"
+                  f"    2. <b>Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month:</b> your year plus CBT, battles and AI Tutor, save {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)}.\n"
+                  f"    3. Monthly - {naira(PACKAGES[lvl]['price'])} for 30 days.\n"
+                  f"    4. Add Fun Zone only - {naira(PRICE_FUNZONE)}/month.",
+             {"inline_keyboard": [[{"text": f"Semester (3 months) {naira(PRICE_SEMESTER)} - BEST VALUE","callback_data": f"pay:{lvl}:semester"}],
+                                  [{"text": f"Year + Fun Zone Bundle {naira(PRICE_BUNDLE)}/month","callback_data": f"pay:{lvl}:bundle"}],
+                                  [{"text": f"Monthly {naira(PACKAGES[lvl]['price'])}","callback_data": f"pay:{lvl}:monthly"}],
+                                  [{"text": f"Add Fun Zone {naira(PRICE_FUNZONE)}/month","callback_data": "funzone:pay"}]]})
     elif data.startswith("pay:"):
         parts = data.split(":")
         do_pay(uid, level=parse_level_token(parts[1], 1),
@@ -3402,6 +3471,10 @@ def daily_job():
                  renew_markup(lvl))
             db("UPDATE subs SET last_reminded=? WHERE tg_id=? AND level=?", (t.isoformat(), uid, lvl))
     try:
+        private_upsell_job()
+    except Exception:
+        err_alert("private upsell")
+    try:
         daily_funzone_posts()
     except Exception:
         err_alert("funzone daily")
@@ -3409,6 +3482,10 @@ def daily_job():
         suggestions_daily_digest()
     except Exception:
         err_alert("suggestions digest")
+    try:
+        winback_job()
+    except Exception:
+        err_alert("winback")
     try:
         wallet_daily_reminder()
     except Exception:
@@ -3423,6 +3500,42 @@ def daily_job():
             send_document(a, f"weekly_backup_{t.isoformat()}.db", data, "Weekly backup - keep it safe and private")
 
 
+def winback_job():
+    sent=0
+    for r in db("SELECT * FROM subs WHERE level IN (1,2,3,4,5)",(),"all"):
+        d=(today()-parse_date(r["expiry"])).days
+        if d not in (3,14): continue
+        uid,lvl=r["tg_id"],level_of(r)
+        if any(parse_date(x["expiry"])>=today() for x in get_subs(uid)): continue
+        k=f"winback:{uid}:{lvl}:{r['expiry']}:{d}"
+        if db("SELECT v FROM meta WHERE k=?",(k,),"one"): continue
+        send(uid,f"We miss you, my friend. Your {package(lvl)['name']} access ended {d} days ago. "+progress_line(uid)+"\nCome back and pick up your flow: semester is "+naira(PRICE_SEMESTER)+" for 3 months (best value), or Year + Fun Zone Bundle "+naira(PRICE_BUNDLE)+"/month.",renew_markup(lvl))
+        db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,today().isoformat()));sent+=1
+    return sent
+UPSELL_ROTATION=[
+ ("Exam close? <b>Exam Crash Pass - "+naira(PRICE_CRASH)+"/7 days</b>: mock exams, marking guidance and viva drill inside the bot.","pay:6:monthly"),
+ ("Practical marks leaking? <b>Practical Mastery - "+naira(PRICE_PRACTICAL)+"/month</b>: templates, sample data, calculations and viva answers.","pay:7:monthly"),
+ ("Years 3-4: <b>SIWES/Project Support - "+naira(PRICE_SIWES)+"/month</b>: logbook, report, defence and project guidance.","pay:8:monthly"),
+ ("Best saving: <b>Year + Fun Zone Bundle - "+naira(PRICE_BUNDLE)+"/month</b>, or semester "+naira(PRICE_SEMESTER)+" for 3 months.","bundle:choose"),
+ ("<b>Refer & Earn:</b> invite a friend who pays and earn 10% cash plus 7 days free. Tap Fun Zone, then Refer & Earn.","fz:refer")]
+def private_upsell_job():
+    sent=0
+    for r in db("SELECT tg_id FROM users WHERE blocked=0",(),"all"):
+        uid=r["tg_id"]
+        if uid in ADMIN_IDS or not active_subs(uid): continue
+        row=db("SELECT v FROM meta WHERE k=?",(f"upsell_last:{uid}",),"one")
+        if row:
+            try:
+                if (today()-parse_date(row["v"])).days<7: continue
+            except Exception: pass
+        idxr=db("SELECT v FROM meta WHERE k=?",(f"upsell_idx:{uid}",),"one")
+        idx=int(idxr["v"]) if idxr and str(idxr["v"]).isdigit() else 0
+        text,cb=UPSELL_ROTATION[idx%len(UPSELL_ROTATION)]
+        send(uid,text,{"inline_keyboard":[[{"text":"See it","callback_data":cb}],[{"text":"Back to Fun Zone","callback_data":"fz:hub"}]]})
+        for k,v in ((f"upsell_last:{uid}",today().isoformat()),(f"upsell_idx:{uid}",str(idx+1))):
+            db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(k,v))
+        sent+=1
+    return sent
 GROUP_RULES = ("<b>GROUP RULES — PSB Tutorials</b>\n"
  "Welcome home, family. To keep this house sweet for everybody:\n"
  "    1. No links of any kind.\n"
@@ -3475,6 +3588,11 @@ GROUP_NOTICES = [
   "weekly revision checklist, course topic map and Refer & Earn - invite a friend who pays and earn 10% cash plus 7 days free.\n\n"
   "Type /funzone here, tap <b>OPEN FUN ZONE IN BOT</b>, and begin free today. When you are ready for unlimited "
   "drilling, battles and the AI Tutor, Fun Zone Pass is \u20a62,999/month."),
+ ("<b>Exam Crash Pass - \u20a62,999 for 7 days.</b>\n\nMock exams with marking guidance, viva drill and CBT drilling inside the bot. Type /funzone here, tap OPEN FUN ZONE IN BOT, then Exam Crash Pass."),
+ ("<b>Practical Mastery - \u20a61,999/month.</b>\n\nReport templates, sample data, calculations and viva answers. Stop losing practical marks to presentation."),
+ ("<b>SIWES/Project Support - \u20a64,999/month</b> for Years 3-4.\n\nLogbook, report, defence and project guidance, with priority suggestions."),
+ ("<b>Year + Fun Zone Bundle - \u20a66,999/month</b> (save \u20a6999), or semester \u20a612,999 for 3 months, best value.\n\nOpen the bot, tap Pay, choose your year."),
+ ("<b>Refer & Earn:</b> invite a friend who pays, earn <b>10% cash</b> plus 7 days free.\n\nOpen the bot, tap Fun Zone, then Refer & Earn, and share your link."),
 ]
 
 def group_notice_job():

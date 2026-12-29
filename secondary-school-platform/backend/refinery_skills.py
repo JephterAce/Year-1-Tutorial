@@ -51,8 +51,7 @@ PLANS = {
                  "blurb": "Basic plus Advanced. Certificate courses "
                           "from Alison/Coursera/Udemy plus your Think "
                           "Tank certificate sent to your site email: "
-                          "double certificate. Refinery community with "
-                          "Ask Emmanuel Wednesdays 7-8pm, and a few of "
+                          "double certificate. Refinery community, and a few of "
                           "Emmanuel's curated links."},
     "pro": {"plan": "pro", "label": "Pro", "amount_kobo": 4999900,
             "days": None, "per": "one-time", "needs_skill": True,
@@ -60,8 +59,8 @@ PLANS = {
             "best_value": True, "bonus": True, "community": True,
             "blurb": "Everything: Basic, Advanced and Pro, the best "
                      "possible path, bonus section with ALL of "
-                     "Emmanuel's curated links, Refinery community "
-                     "with Ask Emmanuel Wednesdays 7-8pm, and double "
+                     "Emmanuel's curated links, Refinery community, "
+                     "and double "
                      "certificate. Best value."},
 }
 PRODUCT_CODE = "refinery_skills"
@@ -80,7 +79,7 @@ EXTERNAL_FREE = [
      "skills": ["data-analysis"], "levels": ["basic"], "certification": False},
     {"provider": "Coursera", "label": "Coursera free courses (pick ones marked free)",
      "url": "https://www.coursera.org/courses?query=free&productDifficultyLevel=Beginner&productTypeDescription=Specializations",
-     "skills": list(SKILL_SLUGS), "levels": ["basic","advanced","pro"], "certification": "provider"},
+     "skills": list(SKILL_SLUGS), "levels": ["advanced","pro"], "certification": "provider"},
     {"provider": "Udemy", "label": "Udemy free AI video creation course",
      "url": "https://www.udemy.com/course/master-ai-video-creation-for-free-unlock-your-creativity/",
      "skills": ["video-editing", "ai-automation"], "levels": ["basic"], "certification": False},
@@ -277,11 +276,7 @@ def _community_info(entitlements):
             "moderator": MODERATOR_NAME,
             "session": next_ask_session(),
             "locked_message": ("" if access else
-                               "The Refinery community is for Advanced "
-                               "and Pro students. Advanced NGN 24,999 "
-                               "one-time per skill opens the community "
-                               "and Ask Emmanuel live Wednesdays 7:00 "
-                               "to 8:00pm."),
+                               "Community opens with Advanced or Pro."),
             "rules": COMMUNITY_RULES}
 
 
@@ -320,6 +315,8 @@ def catalog(entitlements=None, completed=None, curated_links=None,
             levels.append({"slug": level["slug"], "title": level["title"],
                            "summary": level["summary"],
                            "modules": modules})
+        visible_links = visible_curated_links(
+            entitlements, curated_links, slug)
         skills.append({
             "slug": slug, "title": content["title"],
             "tagline": content["tagline"], "outcome": content["outcome"],
@@ -329,23 +326,18 @@ def catalog(entitlements=None, completed=None, curated_links=None,
             "has_access": access_covers(entitlements, slug),
             "levels_owned": [lv for lv in LEVELS
                              if access_covers(entitlements, slug, lv)],
-            "bonus_curated_links": [c for c in visible_curated_links(
-                                        entitlements, curated_links, slug)
+            "bonus_curated_links": [c for c in visible_links
                                     if c.get("level") == "pro"],
-            "advanced_curated_links": [c for c in visible_curated_links(
-                                           entitlements, curated_links,
-                                           slug)
+            "advanced_curated_links": [c for c in visible_links
                                        if c.get("level") == "advanced"],
             "curated_links_locked": len(
                 [c for c in (curated_links or [])
-                 if c.get("skill") == slug])
-            - len(visible_curated_links(entitlements, curated_links,
-                                        slug)),
+                 if c.get("skill") == slug]) - len(visible_links),
             "certificate_ready": certificate_ready(slug, completed),
+            "advanced_certificate_ready": certificate_ready(
+                slug, completed, "advanced"),
             "external_free": [e for e in EXTERNAL_FREE
-                              if slug in e["skills"]],
-            "curated_links": visible_curated_links(
-                entitlements, curated_links, slug)})
+                              if slug in e["skills"]]})
     return {"section": "Refinery", "students_only": True,
             "plans": [dict(PLANS[k]) for k in ("basic", "advanced", "pro")],
             "community": _community_info(entitlements),

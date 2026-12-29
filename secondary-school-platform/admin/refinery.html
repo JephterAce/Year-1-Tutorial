@@ -38,7 +38,6 @@ section[id],div[id^='mod']{scroll-margin-top:86px}h3{font-size:20px;margin:22px 
 <header><b>REFINERY Control Room</b><a href="/admin">Admin home</a></header>
 <main style="padding-bottom:0">
 <section class="control" aria-label="REFINERY control room">
-<h1>REFINERY Control Room</h1>
 <p><b>Start here, Emmanuel.</b> Tap <b>Urgent</b> first if it is above zero. Then unanswered questions, flagged posts, and muted or banned students.</p>
 <p id="controlStatus" aria-live="polite">Loading your counts...</p>
 <div class="counts">
@@ -47,10 +46,7 @@ section[id],div[id^='mod']{scroll-margin-top:86px}h3{font-size:20px;margin:22px 
 <button class="count" type="button" onclick="goSection('modFlagged')"><b id="countFlagged">-</b><span>Flagged posts</span><small>Hidden or reported posts.</small></button>
 <button class="count" type="button" onclick="goSection('modMuted')"><b id="countMuted">-</b><span>Muted / banned</span><small>Students restricted now.</small></button>
 </div>
-<div class="jump">
-<a href="#modQueue">Answer questions</a><a href="#modFlagged">Check flagged</a>
-<a href="#modMuted">Muted / banned</a><a href="#modShowcase">Showcase</a>
-</div>
+<div class="jump"><a href="#modShowcase">Showcase</a></div>
 <p><small>One tap does each action below: approve draft, answer, restore, pin, feature, unmute or unban. No codes.</small></p>
 </section></main>
 <script>function goSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}</script>
@@ -186,28 +182,28 @@ menu();
 <div class="msg"><b>Refinery skills: your curated course links</b>
 <p><small>Add the course links you curated. Tier split: choose <b>Advanced</b> for the few links Advanced and Pro students see; choose <b>Pro bonus</b> for everything, Pro students only. Basic/free students see neither. Paste the full https link.</small></p>
 <p><select id="rlSkill"><option value="graphic-design">Graphic Design</option><option value="data-analysis">Data Analysis</option><option value="video-editing">Video Editing</option><option value="virtual-assistance">Virtual Assistance</option><option value="ai-automation">AI Automation</option></select>
-<select id="rlLevel"><option value="advanced">Advanced: a few links (Advanced + Pro see)</option><option value="pro">Pro bonus: everything (Pro only)</option><option value="basic">Basic path link</option></select></p>
+<select id="rlLevel"><option value="advanced">Advanced: a few links (Advanced + Pro see)</option><option value="pro">Pro bonus: everything (Pro only)</option></select></p>
 <p><input id="rlTitle" placeholder="Course title" style="width:100%;padding:12px"></p>
 <p><input id="rlProvider" placeholder="Provider, e.g. Alison, Coursera, Udemy" style="width:100%;padding:12px"></p>
 <p><input id="rlUrl" placeholder="https:// full course link" style="width:100%;padding:12px"></p>
 <p><button class="primary" id="rlAdd" type="button">Add this link for students</button></p>
 <p id="rlMsg" aria-live="polite"></p><div id="rlList"></div></div></section>
 <script>
-(function(){function ck(n){return document.cookie.split('; ').find(c=>c.startsWith(n+'='))?.split('=')[1]||''}
+(function(){
 async function load(){try{const r=await fetch('/api/v1/admin/refinery-links',{credentials:'same-origin'});
 const d=await r.json();document.getElementById('rlList').textContent=
 (d.links&&d.links.length)?d.links.map(l=>l.skill+' / '+l.level+': '+l.title+' ('+l.provider+')').join('\n'):'No curated links yet.'}catch(e){}}
 document.getElementById('rlAdd').onclick=async()=>{
  const body={skill:rlSkill.value,level:rlLevel.value,title:rlTitle.value,provider:rlProvider.value,url:rlUrl.value};
  const r=await fetch('/api/v1/admin/refinery-links',{method:'POST',credentials:'same-origin',
-  headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(ck('learnwise_admin_csrf'))},
+  headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(cookie('learnwise_admin_csrf'))},
   body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));
  rlMsg.textContent=r.ok?'Added. Students can now see it in Refinery.':(d.message||'Could not add. Check the link and try again.');
  if(r.ok)load()};load()})();
 </script>
 
 <section style="max-width:760px;margin:0 auto;padding:0 14px 120px">
-<div class="msg"><b>Refinery Moderator: your one-tap control room</b>
+<div class="msg"><b>Refinery Moderator</b>
 <p><small>The moderator bot watches the Advanced + Pro community for you: warn, mute, report, auto-answers, triage queue with draft answers. Urgent/safeguarding questions are marked URGENT. Everything else waits for your Wednesday 7:00 to 8:00pm Ask Emmanuel hour and this weekly digest.</small></p>
 <p id="modDigest" aria-live="polite">Loading moderator digest...</p>
 <h3 id="modQueueHeading">Ask Emmanuel queue (priority order, draft ready)</h3><div id="modQueue"></div>
@@ -218,10 +214,10 @@ document.getElementById('rlAdd').onclick=async()=>{
 <h3>Audit log (latest moderator actions)</h3><div id="modAudit"></div>
 </div></section>
 <script>
-(function(){function ck(n){return document.cookie.split('; ').find(c=>c.startsWith(n+'='))?.split('=')[1]||''}
+(function(){
 function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 async function act(path,body){const r=await fetch(path,{method:'POST',credentials:'same-origin',
- headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(ck('learnwise_admin_csrf'))},
+ headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(cookie('learnwise_admin_csrf'))},
  body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));
  modDigest.textContent=r.ok?'Done.':'Could not do that. '+(d.message||'Try again.');if(r.ok)loadMod()}
 window.modAct=function(id,action,student){act('/api/v1/admin/refinery-community/'+id+'/moderate',{action:action,student_id:student||null})};

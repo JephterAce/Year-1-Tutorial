@@ -13,6 +13,11 @@ class HelpBotTests(unittest.TestCase):
         r = answer("quadratic equations")
         self.assertTrue(r["topics"])
 
+    def test_refinery_is_student_tech_skills(self):
+        r = answer("what is refinery")
+        self.assertIn("tech skills", r["reply"])
+        self.assertNotIn("Students do not need", r["reply"])
+
     def test_empty(self):
         self.assertFalse(answer("")["escalate"])
 

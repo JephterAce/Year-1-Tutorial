@@ -89,8 +89,16 @@ class RefinerySkillsTest(unittest.TestCase):
             self.assertTrue(link["url"].startswith("https://"))
             self.assertIn(link["provider"],
                           ("Alison", "Coursera", "Udemy"))
-            if "basic" in link["levels"] and link["provider"] != "Coursera":
+            if "basic" in link["levels"]:
                 self.assertFalse(link["certification"])
+
+
+    def test_catalog_no_duplicate_curated_field(self):
+        # Dedup audit 2026-12-29: curated links appear once, split by
+        # tier, not again in a duplicate combined field.
+        skill = r.catalog()["skills"][0]
+        self.assertNotIn("curated_links", skill)
+        self.assertIn("advanced_certificate_ready", skill)
 
 
 if __name__ == "__main__":

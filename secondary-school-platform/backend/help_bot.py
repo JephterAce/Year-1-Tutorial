@@ -6,8 +6,8 @@ prices. Unknown questions escalate to the suggestion system.
 import re
 
 HELP = [
-    (r"refinery",
-     "REFINERY is the admin control room. If you are the admin, open /admin/refinery and tap Give free access, Stats, Students and more. Students do not need REFINERY - tell me your topic and I will guide you."),
+    (r"refinery|tech skill|graphic design|data analysis|video editing|virtual assistant|ai automation",
+     "Refinery is where Think Tank students learn tech skills: Graphic Design, Data Analysis, Video Editing, Virtual Assistance and AI Automation, in Basic, Advanced and Pro levels. Open Refinery from the menu, taste the free Basic lessons, then pick your plan. Advanced and Pro include the community and double certificate."),
     (r"my status|my access|expired|when does.*end|my links|join link",
      "Tap Account to see your access and expiry, then Modules for your topics. If access ended, renew from the topic or service page and your days add on top."),
     (r"price|cost|pay|how much|naira|₦",

@@ -26,8 +26,8 @@ a{color:#217b58;font-weight:700}
 <p><a href="/">Think Tank home</a> · <a href="/fun">Fun Zone</a></p>
 <section class="hero">
 <h1>Refinery — learn a tech skill, step by step</h1>
-<p>For Think Tank students only. Five skills, three levels each: <b>Basic</b>, then <b>Advanced</b>, then <b>Pro</b>. Deep notes in every lesson, audio and video slots streaming here as recordings are ready, free courses from Alison, Coursera and Udemy, and your own Think Tank certificate when you finish Pro.</p>
-<p class="muted">Step 1: taste the free Basic lessons. Step 2: pick a plan. Step 3: learn, practise, finish Pro, collect your certificate. Parents can follow your progress in the parents section reports.</p>
+<p>For Think Tank students only. Five skills, three levels each: <b>Basic</b>, then <b>Advanced</b>, then <b>Pro</b>. Deep notes in every lesson, audio and video slots streaming here as recordings are ready, free courses from Alison, Coursera and Udemy, and your own Think Tank certificate when you finish Advanced or Pro.</p>
+<p class="muted">Step 1: taste the free Basic lessons. Step 2: pick a plan. Step 3: learn, practise, finish your level, collect your certificate.</p>
 <p id="msg" class="muted" aria-live="polite">Loading your Refinery…</p>
 </section>
 
@@ -37,16 +37,16 @@ a{color:#217b58;font-weight:700}
 <label>Skill <select id="skillBasic"></select></label>
 <p><button data-plan="basic" data-select="skillBasic">Start Basic</button></p></div>
 <div class="plan"><h2>Advanced</h2><p class="price">₦24,999<span class="muted"> one-time, per skill</span></p>
-<p>Basic plus Advanced. Certificate courses from Alison, Coursera and Udemy, plus your Think Tank certificate sent to your site email. <b>Double certificate.</b> Refinery community with Ask Emmanuel live Wednesdays 7:00 to 8:00pm, and a few of Emmanuel's curated links.</p>
+<p>Basic plus Advanced. Certificate courses from Alison, Coursera and Udemy, plus your Think Tank certificate sent to your site email. <b>Double certificate.</b> Refinery community, and a few of Emmanuel's curated links.</p>
 <label>Skill <select id="skillAdvanced"></select></label>
 <p><button data-plan="advanced" data-select="skillAdvanced">Start Advanced</button></p></div>
 <div class="plan best"><span class="badge">BEST VALUE</span><h2>Pro</h2><p class="price">₦49,999<span class="muted"> one-time, per skill</span></p>
-<p>Everything: Basic, Advanced and Pro, the best possible path, a <b>bonus section with ALL of Emmanuel's curated links</b>, Refinery community with Ask Emmanuel live Wednesdays 7:00 to 8:00pm, and double certificate.</p>
+<p>Everything: Basic, Advanced and Pro, the best possible path, a <b>bonus section with ALL of Emmanuel's curated links</b>, Refinery community, and double certificate.</p>
 <label>Skill <select id="skillPro"></select></label>
 <p><button data-plan="pro" data-select="skillPro">Start Pro</button></p></div>
 </section>
 <section class="skill" id="community"><h2>Refinery community</h2>
-<p class="muted">For Advanced and Pro students. Talk with other Refinery students in the open room, or Ask Emmanuel. The Refinery Moderator watches the room for Emmanuel and answers common questions at once. No private messages between students, so everybody stays safe. No phone numbers, passwords, payment details or external links.</p>
+<p class="muted">For Advanced and Pro students.</p><ul id="rules" class="muted"></ul>
 <p id="session" aria-live="polite"><b>Ask Emmanuel live: Wednesdays, 7:00 to 8:00pm.</b></p>
 <div id="posts"></div>
 <p><textarea id="postBody" rows="3" style="width:100%" placeholder="Write your question or encouragement…"></textarea></p>
@@ -90,10 +90,11 @@ async function load(){
  try{const d=await api("/api/v1/refinery/catalog");
   $("msg").textContent=d.media_note+" "+d.parents_note;
   const opts=d.skills.map(s=>"<option value='"+s.slug+"'>"+esc(s.title)+"</option>").join("");
-  $("skillBasic").innerHTML=opts;$("skillAdvanced").innerHTML=opts;$("skillPro").innerHTML=opts;$("showSkill").innerHTML=opts;if(d.community)$("session").innerHTML=sessionText(d.community.session)+(d.community.access?"":"<br><span class='muted'>"+esc(d.community.locked_message)+"</span>");loadCommunity();
+  $("skillBasic").innerHTML=opts;$("skillAdvanced").innerHTML=opts;$("skillPro").innerHTML=opts;$("showSkill").innerHTML=opts;if(d.community){$("session").innerHTML=sessionText(d.community.session)+(d.community.access?"":"<br><span class='muted'>"+esc(d.community.locked_message)+"</span>");$("rules").innerHTML=(d.community.rules||[]).map(r=>"<li>"+esc(r)+"</li>").join("")}loadCommunity();
   $("skills").innerHTML=d.skills.map(s=>{
    let h="<section class='skill'><h2>"+esc(s.title)+"</h2><p>"+esc(s.tagline)+"</p><p class='muted'>"+esc(s.outcome)+"</p>"
     +"<p><b>"+s.progress_percent+"%</b> done ("+s.lessons_done+" of "+s.lessons_total+" lessons)"+(s.has_access?" · plan active":" · free Basic taste open")+"</p>";
+   if(s.advanced_certificate_ready)h+="<p><button onclick=\"cert('"+s.slug+"','advanced')\">Get my Think Tank Advanced certificate</button></p>";
    if(s.certificate_ready)h+="<p><button onclick=\"cert('"+s.slug+"','pro')\">Get my Think Tank Pro certificate</button></p>";
    if(s.advanced_curated_links&&s.advanced_curated_links.length)h+="<p><b>Emmanuel's curated links for you:</b> "+s.advanced_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";
    if(s.bonus_curated_links&&s.bonus_curated_links.length)h+="<p><b>Pro bonus, all curated links:</b> "+s.bonus_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";

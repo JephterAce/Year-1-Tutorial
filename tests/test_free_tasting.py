@@ -16,7 +16,7 @@ class T(unittest.TestCase):
  def tearDown(self): app.send=self._s; app._sessions.clear(); app._battles.clear()
  def test_card_shows_remaining(self):
   app.do_funzone_tasting(42); txt=self.sent[-1][1]
-  self.assertIn("FREE TASTING",txt); self.assertIn("3 questions daily - 1 taste left",txt)
+  self.assertIn("FREE DEMO ACCESS",txt); self.assertIn("3 questions daily - 1 demo left",txt)
   self.assertIn("not subscribed",txt)
   data={b["callback_data"] for r in self.sent[-1][2]["inline_keyboard"] for b in r}
   self.assertIn("funzone:pay",data); self.assertIn("fz:cbt",data)

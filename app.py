@@ -159,6 +159,8 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS suggestions (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, level INTEGER, category TEXT, text TEXT, norm TEXT, created TEXT, status TEXT DEFAULT 'new')",
     "CREATE TABLE IF NOT EXISTS avatars (tg_id INTEGER PRIMARY KEY, avatar TEXT, updated TEXT)",
     "CREATE TABLE IF NOT EXISTS streaks (tg_id INTEGER PRIMARY KEY, current INTEGER DEFAULT 0, best INTEGER DEFAULT 0, last_day TEXT, reminded_day TEXT)",
+    "CREATE TABLE IF NOT EXISTS commissions (id INTEGER PRIMARY KEY AUTOINCREMENT, referee INTEGER UNIQUE, referrer INTEGER, amount INTEGER, payment_ref TEXT, reversed INTEGER DEFAULT 0, created TEXT, available_at TEXT)",
+    "CREATE TABLE IF NOT EXISTS payouts (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, amount INTEGER, bank TEXT, acct_no TEXT, acct_name TEXT, status TEXT DEFAULT 'pending', reason TEXT, created TEXT, decided TEXT)",
     "CREATE TABLE IF NOT EXISTS funzone_reminders (tg_id INTEGER PRIMARY KEY, joined TEXT, last_sent TEXT, stage INTEGER DEFAULT 0)",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
 ):
@@ -484,7 +486,7 @@ def process_payment(ref):
     send_access(uid, f"You are in, my friend. Payment confirmed, and your seat is secured.\n\nPackage: <b>{pkg['name']}</b>\n"
                      f"Amount: {naira(paid_price)}\n"
                      f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>", level=pkg["level"])
-    reward_referral(uid, pkg["level"])
+    reward_referral(uid, pkg["level"], paid_price, ref)
     if pkg["level"] != FUNZONE_LEVEL:
         send(uid, UNMUTE_NOTICE)
         send(uid, BIRTHDAY_ASK)
@@ -504,7 +506,10 @@ def paystack_webhook():
         abort(401)
     try:
         event = json.loads(raw)
-        if event.get("event") == "charge.success":
+        if event.get("event") in ("refund.processed", "charge.refunded", "refund.pending"):
+            d = event.get("data") or {}
+            reverse_commission(d.get("transaction_reference") or d.get("reference") or "")
+        elif event.get("event") == "charge.success":
             d = event.get("data") or {}
             ref = d.get("reference", "")
             res = process_payment(ref)
@@ -946,7 +951,8 @@ def admin_markup():
          {"text": "Students", "callback_data": "a:students"}],
         [{"text": "Export members", "callback_data": "a:export"},
          {"text": "Backup", "callback_data": "a:backup"}],
-        [{"text": "Announce new drop", "callback_data": "a:newdrop"}]]}
+        [{"text": "Announce new drop", "callback_data": "a:newdrop"},
+         {"text": "Referral payouts", "callback_data": "a:payouts"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -1252,6 +1258,8 @@ def handle_admin_callback(uid, data):
         _admin_state.pop(uid, None)
         send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
         return True
+    if data.startswith("adm:pay:"):
+        handle_payout_admin(uid,data); return True
     if data.startswith("adm:choose:") and st:
         action = data.split(":")[-1]
         start_admin_flow(uid, action, target=st.get("target"))
@@ -2263,7 +2271,7 @@ def funzone_free_markup(uid):
     """Card 2: free options, tap one."""
     return {"inline_keyboard": [
         [_fz_btn("Daily Quiz", "quiz"), _fz_btn("Leaderboard", "leaderboard")],
-        [_fz_btn("Study Partner", "partner"), _fz_btn("Refer +7 days", "refer")],
+        [_fz_btn("Study Partner", "partner"), _fz_btn("Refer & Earn", "refer")],
         [_fz_btn("Birthday", "birthday"), _fz_btn("Templates", "templates")],
         [_fz_btn("Checklist", "checklist"), _fz_btn("Topic Map", "topicmap")],
         [_fz_btn("Suggest a topic", "suggest")],
@@ -2408,6 +2416,12 @@ def handle_funzone_callback(uid, action, message_id=None):
         do_partner(uid)
     elif action == "refer":
         do_refer(uid)
+    elif action == "payout":
+        start_payout(uid)
+    elif action == "payout_confirm":
+        confirm_payout(uid)
+    elif action == "payout_cancel":
+        _payout_state.pop(uid,None); do_refer(uid)
     elif action == "birthday":
         do_birthday(uid)
     elif action == "suggest":
@@ -2456,24 +2470,120 @@ def handle_funzone_callback(uid, action, message_id=None):
         do_funzone_hub(uid, message_id)
 
 
-def reward_referral(referee, level):
-    if level == FUNZONE_LEVEL:
-        return False
-    r = db("SELECT * FROM referrals WHERE referee=? AND rewarded=0", (referee,), "one")
-    if not r or r["referrer"] == referee:
-        return False
-    db("UPDATE referrals SET rewarded=1 WHERE referee=?", (referee,))
-    exp = grant(r["referrer"], 7, level=level)
-    send(r["referrer"], f"Good news travels fast, and this one is yours. Your friend joined PSB, so <b>7 days free</b> "
-                        f"have been added to your Year {level} subscription, now until <b>{fdate(exp)}</b>. "
-                        "Thank you for bringing your person along. Keep sharing and keep earning.")
+REFERRAL_RATE=0.10; PAYOUT_MIN=2000; COMMISSION_HOLD_DAYS=7
+_payout_state={}; _reject_state={}
+def wallet(uid):
+    rows=db("SELECT * FROM commissions WHERE referrer=? AND reversed=0",(uid,),"all")
+    t=today().isoformat()
+    hold=sum(r["amount"] for r in rows if (r["available_at"] or "")>t)
+    matured=sum(r["amount"] for r in rows if (r["available_at"] or "")<=t)
+    reserved=db("SELECT COALESCE(SUM(amount),0) s FROM payouts WHERE tg_id=? AND status IN ('pending','approved','paid')",(uid,),"one")["s"]
+    paid=db("SELECT COALESCE(SUM(amount),0) s FROM payouts WHERE tg_id=? AND status='paid'",(uid,),"one")["s"]
+    return {"hold":hold,"available":max(0,matured-reserved),"paid":paid,"count":len(rows),"earned":hold+matured}
+def reward_referral(referee, level, amount=None, payment_ref=None):
+    r=db("SELECT * FROM referrals WHERE referee=?",(referee,),"one")
+    if not r or r["referrer"]==referee: return False
+    referrer=r["referrer"]; did=False
+    if amount:
+        cnt=db("SELECT COUNT(*) c FROM payments WHERE tg_id=?",(referee,),"one")["c"]
+        if cnt<=1:
+            comm=int(amount*REFERRAL_RATE)
+            if comm>0 and db("INSERT OR IGNORE INTO commissions (referee,referrer,amount,payment_ref,created,available_at) VALUES (?,?,?,?,?,?)",(referee,referrer,comm,payment_ref,now().isoformat(),(today()+timedelta(days=COMMISSION_HOLD_DAYS)).isoformat()))==1:
+                did=True
+                send(referrer,f"You earned money, my friend. Your friend made their first payment of {naira(amount)}, so <b>{naira(comm)}</b> (10%) has entered your Refer & Earn wallet. It stays on hold for 7 days, then becomes available. Tap Refer & Earn in Fun Zone to see your wallet.")
+                alert_admins(f"Referral commission earned: {naira(comm)} by {label(referrer)} (<code>{referrer}</code>) from first payment {naira(amount)} by {label(referee)} (<code>{referee}</code>). Available after 7-day hold.")
+    if level!=FUNZONE_LEVEL and not r["rewarded"]:
+        db("UPDATE referrals SET rewarded=1 WHERE referee=?",(referee,))
+        exp=grant(referrer,7,level=level); did=True
+        send(referrer,f"Good news travels fast, and this one is yours. Your friend joined PSB, so <b>7 days free</b> have been added to your Year {level} subscription, now until <b>{fdate(exp)}</b>. Thank you for bringing your person along. Keep sharing and keep earning.")
+    return did
+def reverse_commission(payment_ref):
+    if not payment_ref: return False
+    r=db("SELECT * FROM commissions WHERE payment_ref=? AND reversed=0",(payment_ref,),"one")
+    if not r: return False
+    db("UPDATE commissions SET reversed=1 WHERE id=?",(r["id"],))
+    send(r["referrer"],f"Refer & Earn update: a commission of {naira(r['amount'])} was reversed because that payment was refunded. Your wallet has been adjusted.")
+    alert_admins(f"Referral commission reversed: {naira(r['amount'])} for {label(r['referrer'])} - payment refunded (ref {esc(payment_ref)}).")
     return True
-
 def do_refer(uid):
-    link = f"https://t.me/{BOT_USERNAME}?start=ref_{uid}" if BOT_USERNAME else f"/start ref_{uid}"
-    send(uid, "No be only you suppose enjoy this thing. Share your personal link below with a course mate who is struggling. When a friend joins through it and pays, "
-              f"<b>7 days free</b> are added to your subscription automatically. You help your friend, and your own days grow.\n\n{esc(link)}",
-         funzone_back_markup())
+    link=f"https://t.me/{BOT_USERNAME}?start=ref_{uid}" if BOT_USERNAME else f"/start ref_{uid}"
+    w=wallet(uid)
+    rows=[]
+    if w["available"]>=PAYOUT_MIN: rows.append([{"text":f"Request payout - {naira(w['available'])}","callback_data":"fz:payout"}])
+    rows.append([{"text":"Back to Fun Zone","callback_data":"fz:hub"}])
+    send(uid,("<b>Refer & Earn - how your wallet works</b>\n\n"
+      "Share your personal link below. When a friend joins through it and makes their <b>first payment</b>, you earn <b>10% of that payment</b> in cash, plus <b>7 days free</b> added to your subscription.\n\n"
+      "    1. <b>On hold:</b> new commission waits 7 days, in case the payment is refunded.\n"
+      "    2. <b>Available:</b> after 7 days it is yours to withdraw.\n"
+      f"    3. <b>Payout:</b> request payment to your bank when available reaches {naira(PAYOUT_MIN)}. The admin approves and sends it.\n"
+      "    4. Commission is once per friend, on their first payment only. Renewals do not earn again.\n\n"
+      f"<b>Your wallet</b>\nAvailable: <b>{naira(w['available'])}</b>\nOn hold (7 days): {naira(w['hold'])}\nPaid out to you: {naira(w['paid'])}\nFriends who paid: {w['count']}\n\n"
+      f"Your link:\n{esc(link)}\n\nShare text:\nPSB Tutorials helped me organise my Plant Science and Biotechnology reading: audio lessons, notes, video aids and Fun Zone quiz battles. Join through my link: {esc(link)}"),
+      {"inline_keyboard":rows})
+def start_payout(uid):
+    w=wallet(uid)
+    if w["available"]<PAYOUT_MIN:
+        send(uid,f"Your available balance is {naira(w['available'])}. Payout opens at {naira(PAYOUT_MIN)}. Keep sharing your link, my friend."); return
+    _payout_state[uid]={"step":"bank","amount":w["available"]}
+    send(uid,f"<b>Request payout - {naira(w['available'])}</b>\n\nStep 1 of 3: type your <b>bank name</b> (example: GTBank). Type /cancel to stop.")
+def handle_payout_text(uid,text):
+    st=_payout_state.get(uid)
+    if not st: return False
+    text=text.strip()
+    if st["step"]=="bank":
+        st["bank"]=text; st["step"]="acct_no"; send(uid,"Step 2 of 3: type your <b>account number</b> (10 digits).")
+    elif st["step"]=="acct_no":
+        digits="".join(c for c in text if c.isdigit())
+        if len(digits)!=10: send(uid,"That account number does not look complete. Type the 10 digits again, or /cancel."); return True
+        st["acct_no"]=digits; st["step"]="acct_name"; send(uid,"Step 3 of 3: type the <b>account name</b> exactly as it is on the bank account.")
+    elif st["step"]=="acct_name":
+        st["acct_name"]=text; st["step"]="confirm"
+        send(uid,f"<b>Please confirm your payout</b>\nAmount: <b>{naira(st['amount'])}</b>\nBank: {esc(st['bank'])}\nAccount number: {esc(st['acct_no'])}\nAccount name: {esc(st['acct_name'])}\n\nCheck the number well before you tap confirm.",{"inline_keyboard":[[{"text":"Yes, request payout","callback_data":"fz:payout_confirm"}],[{"text":"Cancel","callback_data":"fz:payout_cancel"}]]})
+    return True
+def confirm_payout(uid):
+    st=_payout_state.pop(uid,None)
+    if not st or st.get("step")!="confirm": do_refer(uid); return
+    if wallet(uid)["available"]<st["amount"]: send(uid,"Your available balance changed, so this request was not sent. Open Refer & Earn to see your wallet."); return
+    db("INSERT INTO payouts (tg_id,amount,bank,acct_no,acct_name,created) VALUES (?,?,?,?,?,?)",(uid,st["amount"],st["bank"],st["acct_no"],st["acct_name"],now().isoformat()))
+    pid=db("SELECT MAX(id) i FROM payouts",(),"one")["i"]
+    dup=db("SELECT COUNT(DISTINCT tg_id) c FROM payouts WHERE acct_no=?",(st["acct_no"],),"one")["c"]
+    flag="\nWARNING: this account number has been used by more than one member. Check well before paying." if dup>1 else ""
+    send(uid,f"Payout request sent: <b>{naira(st['amount'])}</b> to {esc(st['bank'])} {esc(st['acct_no'])}. The admin will approve and pay you, and I will message you here.")
+    alert_admins(f"<b>Referral payout request #{pid}</b>\n{label(uid)} (<code>{uid}</code>) requests {naira(st['amount'])}\nBank: {esc(st['bank'])}\nAccount: {esc(st['acct_no'])} - {esc(st['acct_name'])}{flag}\nOpen REFINERY (/refinery), tap Referral payouts to approve, mark paid, or reject.")
+def admin_payouts(uid):
+    rows=db("SELECT * FROM payouts WHERE status IN ('pending','approved') ORDER BY id",(),"all")
+    if not rows: send(uid,"<b>Referral payouts</b>\n\nNo payout requests waiting. All clear, Emmanuel.",admin_markup()); return
+    for r in rows:
+        dup=db("SELECT COUNT(DISTINCT tg_id) c FROM payouts WHERE acct_no=?",(r["acct_no"],),"one")["c"]
+        flag="\nWARNING: account number used by more than one member." if dup>1 else ""
+        btns=[]
+        if r["status"]=="pending": btns.append({"text":"Approve","callback_data":f"adm:pay:approve:{r['id']}"})
+        btns += [{"text":"Mark paid","callback_data":f"adm:pay:paid:{r['id']}"},{"text":"Reject","callback_data":f"adm:pay:reject:{r['id']}"}]
+        send(uid,f"<b>Payout #{r['id']} - {r['status']}</b>\n{label(r['tg_id'])} (<code>{r['tg_id']}</code>): <b>{naira(r['amount'])}</b>\nBank: {esc(r['bank'])}\nAccount: {esc(r['acct_no'])} - {esc(r['acct_name'])}{flag}",{"inline_keyboard":[btns]})
+def handle_payout_admin(uid,data):
+    parts=data.split(":"); action=parts[2]; pid=int(parts[3])
+    r=db("SELECT * FROM payouts WHERE id=?",(pid,),"one")
+    if not r or r["status"] in ("paid","rejected"): send(uid,"That payout is already closed.",admin_markup()); return
+    if action=="reject":
+        _reject_state[uid]=pid; send(uid,f"Reject payout #{pid} ({naira(r['amount'])} to {label(r['tg_id'])}). Type the reason in one message, and I will send it to them. /cancel to stop."); return
+    status="approved" if action=="approve" else "paid"
+    db("UPDATE payouts SET status=?,decided=? WHERE id=?",(status,now().isoformat(),pid))
+    if status=="approved": send(r["tg_id"],f"Good news: your payout of <b>{naira(r['amount'])}</b> has been approved. Payment is on the way to {esc(r['bank'])} {esc(r['acct_no'])}.")
+    else: send(r["tg_id"],f"Paid. <b>{naira(r['amount'])}</b> has been sent to {esc(r['bank'])} {esc(r['acct_no'])} ({esc(r['acct_name'])}). Thank you for bringing your people to PSB. Keep sharing and keep earning.")
+    send(uid,f"Payout #{pid} marked {status}. {label(r['tg_id'])} has been notified.",admin_markup())
+def wallet_daily_reminder():
+    y=(today()-timedelta(days=1)).isoformat()
+    pend=db("SELECT * FROM payouts WHERE status IN ('pending','approved') ORDER BY id",(),"all")
+    ycomm=db("SELECT COALESCE(SUM(amount),0) s,COUNT(*) c FROM commissions WHERE reversed=0 AND substr(created,1,10)=?",(y,),"one")
+    hold=db("SELECT COALESCE(SUM(amount),0) s FROM commissions WHERE reversed=0 AND available_at>?",(today().isoformat(),),"one")["s"]
+    avail=sum(wallet(r["referrer"])["available"] for r in db("SELECT DISTINCT referrer FROM commissions WHERE reversed=0",(),"all"))
+    names=", ".join(f"{label(r['tg_id'])} {naira(r['amount'])}" for r in pend) or "none"
+    text=(f"<b>Referral wallet - daily reminder</b>\n"
+      f"Payout requests waiting: <b>{len(pend)}</b> totalling <b>{naira(sum(r['amount'] for r in pend))}</b> ({names})\n"
+      f"Commission earned yesterday: {naira(ycomm['s'])} from {ycomm['c']} paid referral(s)\n"
+      f"Total on 7-day hold: {naira(hold)}\nTotal available balances: {naira(avail)}")
+    if pend: text+="\nOpen REFINERY (/refinery), tap Referral payouts to approve or mark paid."
+    alert_admins(text); return text
 
 # ---- question bank / notes ----
 _QBANK = None
@@ -2920,6 +3030,15 @@ def on_message(msg):
     pieces = text.split(None, 1)
     arg_text = pieces[1].strip() if len(pieces) > 1 else ""
 
+    if uid in _reject_state and cmd != "/cancel":
+        pid=_reject_state.pop(uid); r=db("SELECT * FROM payouts WHERE id=?",(pid,),"one")
+        if r and r["status"] not in ("paid","rejected"):
+            db("UPDATE payouts SET status='rejected',reason=?,decided=? WHERE id=?",(text,now().isoformat(),pid))
+            send(r["tg_id"],f"Your payout request of {naira(r['amount'])} was not approved. Reason: {esc(text)}\nYour money stays in your wallet. Correct the detail and request again from Refer & Earn.")
+            send(uid,f"Payout #{pid} rejected. {label(r['tg_id'])} has been notified with your reason.",admin_markup())
+        return
+    if uid in _payout_state and cmd != "/cancel":
+        handle_payout_text(uid,text); return
     if uid in ADMIN_IDS and uid in _admin_state and cmd not in ADMIN_CMDS and cmd != "/cancel":
         # Inside a guided flow every plain message is an answer (who / days / broadcast text).
         if handle_admin_text(uid, text):
@@ -3014,7 +3133,7 @@ def on_message(msg):
         do_contact(uid)
     elif cmd == "/cancel":
         awaiting_email.pop(uid, None); _suggest_state.pop(uid, None); _profile_state.pop(uid, None)
-        _awaiting.pop(uid, None)
+        _awaiting.pop(uid, None); _payout_state.pop(uid,None); _reject_state.pop(uid,None)
         _admin_state.pop(uid, None)
         if uid in ADMIN_IDS:
             send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
@@ -3126,6 +3245,8 @@ def on_callback(cq):
             _ask_broadcast_body(uid, "broadcast")
         elif what == "announce":
             _ask_broadcast_body(uid, "announce")
+        elif what == "payouts":
+            admin_payouts(uid)
         elif what == "newdrop":
             _ask_newdrop_year(uid)
         elif what == "stats":
@@ -3288,6 +3409,10 @@ def daily_job():
         suggestions_daily_digest()
     except Exception:
         err_alert("suggestions digest")
+    try:
+        wallet_daily_reminder()
+    except Exception:
+        err_alert("wallet reminder")
     summary = f"\u2600\ufe0f <b>Daily summary - {fdate(t)}</b>\n\n" + stats_text()
     if removed_today:
         summary += "\n\n\U0001F6AA Removed today: " + ", ".join(f"<code>{x}</code>" for x in removed_today)
@@ -3347,7 +3472,7 @@ GROUP_NOTICES = [
   "Open the bot, tap Pay, choose your level. Your course mates are already inside; every day outside is a day they pull ahead."),
  ("<b>Free things dey, and dem dey work.</b>\n\n"
   "Inside the bot, free: daily plant quiz, leaderboard, study partner pairing, practical report templates, "
-  "weekly revision checklist, course topic map and referral reward - invite a friend who joins and get 7 days free.\n\n"
+  "weekly revision checklist, course topic map and Refer & Earn - invite a friend who pays and earn 10% cash plus 7 days free.\n\n"
   "Type /funzone here, tap <b>OPEN FUN ZONE IN BOT</b>, and begin free today. When you are ready for unlimited "
   "drilling, battles and the AI Tutor, Fun Zone Pass is \u20a62,999/month."),
 ]
@@ -3438,7 +3563,7 @@ def setup():
         {"command": "tutor", "description": "AI Tutor"},
         {"command": "leaderboard", "description": "Top scorers"},
         {"command": "partner", "description": "Study partner pairing"},
-        {"command": "refer", "description": "Refer a friend, earn 7 days"},
+        {"command": "refer", "description": "Refer & Earn - 10% cash plus 7 days"},
         {"command": "birthday", "description": "Birthday shoutout setup"},
         {"command": "suggest", "description": "Suggest a course or topic"},
         {"command": "profile", "description": "Your student profile"}])

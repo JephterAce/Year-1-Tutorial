@@ -179,6 +179,8 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS wallet_freezes (tg_id INTEGER PRIMARY KEY, reason TEXT, created TEXT)",
     "CREATE TABLE IF NOT EXISTS script_usage (audience TEXT, pool TEXT, idx INTEGER, cycle INTEGER DEFAULT 0, used_at TEXT, PRIMARY KEY (audience, pool, idx, cycle))",
     "CREATE TABLE IF NOT EXISTS taste_usage (tg_id INTEGER, feature TEXT, period TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, feature, period))",
+    "CREATE TABLE IF NOT EXISTS mod_sanctions (tg_id INTEGER, chat_id INTEGER, kind TEXT, reason TEXT, until INTEGER DEFAULT 0, active INTEGER DEFAULT 1, created TEXT, PRIMARY KEY(tg_id,chat_id,kind))",
+    "CREATE TABLE IF NOT EXISTS mod_offences (tg_id INTEGER, chat_id INTEGER, category TEXT, count INTEGER DEFAULT 0, last_at TEXT, PRIMARY KEY(tg_id,chat_id,category))",
     "CREATE TABLE IF NOT EXISTS helpers (tg_id INTEGER PRIMARY KEY, points INTEGER DEFAULT 0, answers INTEGER DEFAULT 0, thanks INTEGER DEFAULT 0, updated TEXT)",
     "CREATE TABLE IF NOT EXISTS mod_queue (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, chat_id INTEGER, category TEXT, text TEXT, draft TEXT, status TEXT DEFAULT 'open', created TEXT)",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
@@ -585,12 +587,15 @@ def fun_btn_label(uid=None):
     return f"{av.split()[0]} {FUN_BTN}" if av else FUN_BTN
 
 def main_keyboard(uid=None):
-    """Persistent keyboard; Fun Zone button shows their avatar icon once chosen."""
-    return {"keyboard": [[{"text": OFFERS_BTN}, {"text": PAY_BTN}],
-                         [{"text": LINKS_BTN}, {"text": fun_btn_label(uid)}],
-                         [{"text": STATUS_BTN}, {"text": HELP_BTN}],
-                         [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
-            "resize_keyboard": True, "is_persistent": True}
+    """Persistent keyboard; Fun Zone button shows avatar icon. Admins also
+    get a constantly visible REFINERY entry - no hunting for /refinery."""
+    rows=[[{"text": OFFERS_BTN}, {"text": PAY_BTN}],
+          [{"text": LINKS_BTN}, {"text": fun_btn_label(uid)}],
+          [{"text": STATUS_BTN}, {"text": HELP_BTN}],
+          [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]]
+    if uid in ADMIN_IDS:
+        rows.insert(0,[{"text":"REFINERY"}])
+    return {"keyboard": rows,"resize_keyboard": True, "is_persistent": True}
 
 def is_fun_btn(text):
     text = (text or "").strip()
@@ -1158,7 +1163,14 @@ def _levels_name(levels):
     return ", ".join(_level_name(l) for l in levels)
 
 def admin_markup():
+    c=mod_counts()
     return {"inline_keyboard": [
+        [{"text": f"Moderator queue ({c['unanswered']})", "callback_data": "a:modqueue"},
+         {"text": f"Urgent ({c['urgent']})", "callback_data": "a:modqueue"}],
+        [{"text": f"Muted/Banned ({c['muted']+c['banned']})", "callback_data": "a:sanctions"},
+         {"text": "Top helpers", "callback_data": "a:helpers"}],
+        [{"text": "Weekly digest on/off", "callback_data": "a:digesttoggle"},
+         {"text": "Send digest now", "callback_data": "a:digestnow"}],
         [{"text": "Give free access", "callback_data": "a:grant"},
          {"text": "Remove access", "callback_data": "a:revoke"}],
         [{"text": "Find a person", "callback_data": "a:find"},
@@ -1172,9 +1184,7 @@ def admin_markup():
         [{"text": "Export members", "callback_data": "a:export"},
          {"text": "Backup", "callback_data": "a:backup"}],
         [{"text": "Announce new drop", "callback_data": "a:newdrop"},
-         {"text": "Side Hustle payouts", "callback_data": "a:payouts"}],
-        [{"text": "Moderator queue", "callback_data": "a:modqueue"},
-         {"text": "Top helpers", "callback_data": "a:helpers"}]]}
+         {"text": "Side Hustle payouts", "callback_data": "a:payouts"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -1556,6 +1566,24 @@ def handle_admin_plain(uid, text):
         else:
             start_admin_flow(uid, "find")
         return True
+    if "digest" in low:
+        send(uid,mod_digest_text(),admin_markup()); return True
+    if "muted" in low or "banned" in low or "sanction" in low:
+        send(uid,sanctions_text(),sanctions_markup()); return True
+    _mm=re.search(r"\b(unmute|unban|mute|ban)\b\s+(@\w+|\d+)",text.lower())
+    if _mm:
+        target,_w=resolve_person_text(_mm.group(2))
+        if not target:
+            send(uid,"I could not find that person, Emmanuel. Ask them to tap Start on the bot, then type e.g. mute @username.",admin_markup()); return True
+        verb=_mm.group(1)
+        for _lvl in (1,2,3,4):
+            _gid=PACKAGES[_lvl]["group_id"]
+            if not _gid: continue
+            if verb=="mute": set_sanction(target,int(_gid),"mute","admin mute",24)
+            elif verb=="ban": set_sanction(target,int(_gid),"ban","admin ban",0)
+            elif verb=="unmute": clear_sanction(target,int(_gid),"mute")
+            else: clear_sanction(target,int(_gid),"ban")
+        send(uid,f"Done, Emmanuel. {label(target)}: {verb} applied in all Year communities.",admin_markup()); return True
     if "moderator" in low or "queue" in low or "unanswered" in low:
         send(uid,mod_queue_text(),mod_queue_markup()); return True
     if "top helper" in low or "helpers" in low:
@@ -1639,14 +1667,7 @@ def student_markup():
 
 def do_admin_menu(uid):
     _admin_state.pop(uid, None)
-    send(uid, "<b>REFINERY - your admin control room.</b>\n\nTap what you want, Emmanuel.\n\n"
-              "No codes to memorise: I will guide you step by step with buttons. "
-              "You can also just type plain English, e.g.:\n"
-              "    1. Give free access to @username year 4 for 30 days\n"
-              "    2. Find @username\n"
-              "    3. Show me the stats\n\n"
-              "Or forward me any message from a person and I will ask what to do with them.",
-         admin_markup())
+    send(uid, refinery_dashboard_text(), admin_markup())
 
 def admin_command(uid, cmd, rest, arg_text):
     if cmd in ("/admin", "/refinery"):
@@ -1863,6 +1884,11 @@ def mod_queue_markup():
     return {"inline_keyboard":kb}
 def handle_mod_callback(uid,data):
     if data=="mod:back": do_admin_menu(uid); return True
+    if data.startswith("mod:release:"):
+        _,_,kind,tgid,chatid=data.split(":")
+        clear_sanction(int(tgid),int(chatid),kind)
+        send(uid,f"Done, Emmanuel. {tgid} is {'unmuted' if kind=='mute' else 'unbanned'}.",admin_markup())
+        return True
     parts=data.split(":")
     if len(parts)==3 and parts[1] in ("approve","dismiss") and parts[2].isdigit():
         qid=int(parts[2]); r=db("SELECT * FROM mod_queue WHERE id=? AND status='open'",(qid,),"one")
@@ -1934,6 +1960,181 @@ def showcase_job():
     for lvl in (1,2,3,4):
         gid=PACKAGES[lvl]["group_id"]
         if gid: send(gid,"\n".join(lines),markup)
+    db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,t.isoformat()))
+    return True
+
+
+
+# ================= Full moderator: sanctions, triage, dashboard =================
+_PHONE_RE=re.compile(r"(?<!\d)(?:\+?234|0)[789][01]\d{8}(?!\d)|(?<!\d)\+\d{10,15}(?!\d)")
+def mod_detect(text):
+    """Return (category, urgent) for serious abuse/fraud patterns, else None."""
+    t=" "+(text or "").lower()+" "
+    if any(k in t for k in ("send your password","share your password","your password","otp code","send the code","verification code")):
+        return ("password_request",True)
+    if any(k in t for k in ("pay me","send money to","transfer to my account","my account number","pay into this account","cheap access","discount access","guaranteed pass","exam answers for sale","i am the admin","i am admin, pay")):
+        return ("payment_solicitation",True)
+    if _PHONE_RE.search(text or ""):
+        return ("phone_number",False)
+    if any(k in t for k in ("dm me","inbox me","message me privately","come to my dm","private chat me","chat me privately")):
+        return ("move_to_dm",False)
+    if any(k in t for k in ("scam","fraud","threaten","i will beat","harass")):
+        return ("safety",True)
+    return None
+def _restrict(chat_id,uid,until):
+    tg("restrictChatMember",chat_id=chat_id,user_id=uid,until_date=int(until),
+       permissions={"can_send_messages":False,"can_send_audios":False,"can_send_documents":False,
+                    "can_send_photos":False,"can_send_videos":False,"can_send_video_notes":False,
+                    "can_send_voice_notes":False,"can_send_polls":False,"can_send_other_messages":False,
+                    "can_add_web_page_previews":False})
+def _unrestrict(chat_id,uid):
+    tg("restrictChatMember",chat_id=chat_id,user_id=uid,until_date=0,
+       permissions={"can_send_messages":True,"can_send_audios":True,"can_send_documents":True,
+                    "can_send_photos":True,"can_send_videos":True,"can_send_video_notes":True,
+                    "can_send_voice_notes":True,"can_send_polls":True,"can_send_other_messages":True,
+                    "can_add_web_page_previews":True})
+def set_sanction(uid,chat_id,kind,reason,hours=0):
+    until=int(time.time()+hours*3600) if hours else 0
+    db("INSERT INTO mod_sanctions (tg_id,chat_id,kind,reason,until,active,created) VALUES (?,?,?,?,?,1,?) "
+       "ON CONFLICT(tg_id,chat_id,kind) DO UPDATE SET reason=excluded.reason,until=excluded.until,active=1,created=excluded.created",
+       (uid,chat_id,kind,reason,until,now().isoformat()))
+    if kind=="mute" and chat_id and str(chat_id).startswith("-"): _restrict(chat_id,uid,until or int(time.time()+86400))
+    if kind=="ban" and chat_id and str(chat_id).startswith("-"):
+        tg("banChatMember",chat_id=chat_id,user_id=uid)
+    audit(0,f"mod_{kind}",uid,f"chat={chat_id} {reason} hours={hours}")
+    return until
+def clear_sanction(uid,chat_id,kind):
+    db("UPDATE mod_sanctions SET active=0 WHERE tg_id=? AND chat_id=? AND kind=?",(uid,chat_id,kind))
+    if chat_id and str(chat_id).startswith("-"):
+        if kind=="mute": _unrestrict(chat_id,uid)
+        if kind=="ban": tg("unbanChatMember",chat_id=chat_id,user_id=uid,only_if_banned=True)
+    audit(0,f"mod_un{kind}",uid,f"chat={chat_id}")
+def active_sanction(uid,chat_id):
+    rows=db("SELECT * FROM mod_sanctions WHERE tg_id=? AND chat_id=? AND active=1",(uid,chat_id),"all")
+    for r in rows:
+        if r["kind"]=="ban": return r
+        if r["kind"]=="mute" and (not r["until"] or r["until"]>time.time()): return r
+        if r["kind"]=="mute": db("UPDATE mod_sanctions SET active=0 WHERE tg_id=? AND chat_id=? AND kind='mute'",(uid,chat_id))
+    return None
+def mod_escalate(uid,chat_id,category,urgent=False):
+    """warn -> mute 24h -> report + mute 7d. Returns (count, action)."""
+    db("INSERT INTO mod_offences (tg_id,chat_id,category,count,last_at) VALUES (?,?,?,1,?) "
+       "ON CONFLICT(tg_id,chat_id,category) DO UPDATE SET count=count+1,last_at=excluded.last_at",
+       (uid,chat_id,category,now().isoformat()))
+    n=db("SELECT count FROM mod_offences WHERE tg_id=? AND chat_id=? AND category=?",(uid,chat_id,category),"one")["count"]
+    # serious fraud/safety jumps straight to mute on first offence in groups
+    if urgent and n==1 and str(chat_id).startswith("-"):
+        set_sanction(uid,chat_id,"mute",category,24)
+        alert_admins(f"<b>Moderator urgent:</b> {label(uid)} (<code>{uid}</code>) muted 24h for {esc(category)} in chat <code>{chat_id}</code>. Open REFINERY dashboard.")
+        return n,"mute24"
+    if n==1: return n,"warn"
+    if n==2:
+        set_sanction(uid,chat_id,"mute",category,24); return n,"mute24"
+    set_sanction(uid,chat_id,"mute",category,24*7)
+    alert_admins(f"<b>Moderator report:</b> {label(uid)} (<code>{uid}</code>) repeat {esc(category)} x{n}, muted 7 days in chat <code>{chat_id}</code>. Open REFINERY dashboard for ban/unmute.")
+    return n,"mute7d"
+_MOD_RULES={"phone_number":"no phone numbers in the group - protect yourself from spam",
+ "password_request":"never ask for passwords or codes - admin will never ask you for them",
+ "payment_solicitation":"no payment solicitation - pay only inside the bot, never to a person",
+ "move_to_dm":"no moving members to DM - keep discussion here where everybody is safe",
+ "safety":"no threats, harassment or fraud talk"}
+def moderator_check(msg):
+    """Serious-pattern moderation in known groups. True if handled/removed."""
+    chat=msg.get("chat") or {}; chat_id=chat.get("id")
+    if chat.get("type") not in ("group","supergroup") or chat_id not in known_group_ids(): return False
+    frm=msg.get("from") or {}; uid=frm.get("id")
+    if not uid or frm.get("is_bot") or uid in ADMIN_IDS: return False
+    record_user(frm)
+    text=msg.get("text") or msg.get("caption") or ""
+    sanc=active_sanction(uid,chat_id)
+    if sanc and not mod_detect(text):
+        if msg.get("message_id"): tg("deleteMessage",chat_id=chat_id,message_id=msg["message_id"])
+        if sanc["kind"]=="ban": tg("banChatMember",chat_id=chat_id,user_id=uid)
+        else: _restrict(chat_id,uid,sanc["until"] or int(time.time()+86400))
+        audit(uid,"mod_sanction_enforced",uid,f"{sanc['kind']} chat={chat_id}")
+        return True
+    hit=mod_detect(text)
+    # de-escalation for heated language that is not already a violation
+    low=text.lower()
+    if not hit and any(k in low for k in ("i am angry","this is unfair","nobody is answering","answer me now","useless bot")):
+        send(chat_id,"I hear you, my friend, and I am sorry for the frustration. Let us slow down together: state the exact course or problem in one message, and I will queue it for a proper answer. We are on your side here.")
+        queue_unanswered(uid,chat_id,text,"deescalation")
+        return True
+    if not hit: return False
+    cat,urgent=hit
+    if msg.get("message_id"): tg("deleteMessage",chat_id=chat_id,message_id=msg["message_id"])
+    n,action=mod_escalate(uid,chat_id,cat,urgent)
+    name=esc(frm.get("first_name") or "Student"); mention=f'<a href="tg://user?id={uid}">{name}</a>'
+    if action=="warn":
+        send(chat_id,f"{mention}, my friend, that message was removed: {_MOD_RULES[cat]}. This is a warning. Next time is a 24-hour mute, so let us keep this house safe.")
+    elif action=="mute24":
+        send(chat_id,f"{mention}, you are muted for 24 hours: {_MOD_RULES[cat]}. Come back calmer; we will still welcome you.")
+    else:
+        send(chat_id,f"{mention}, repeat offence. You are muted for 7 days and reported to admin: {_MOD_RULES[cat]}.")
+    audit(uid,"mod_offence",uid,f"{cat} x{n} {action}")
+    return True
+def private_moderator_check(uid,text):
+    if uid in ADMIN_IDS: return False
+    hit=mod_detect(text)
+    if not hit: return False
+    cat,urgent=hit
+    n,action=mod_escalate(uid,uid,cat,urgent)
+    send(uid,f"My friend, I cannot help with that: {_MOD_RULES[cat]}. "
+             "Pay only inside this bot, never share passwords or codes, and keep discussion in the community where you are safe. "
+             "Tap Offers or Help below and I will guide you properly.",student_markup())
+    if urgent:
+        alert_admins(f"<b>Moderator urgent (private):</b> {label(uid)} (<code>{uid}</code>) {esc(cat)} x{n}. Open REFINERY dashboard.")
+    return True
+def mod_counts():
+    open_q=db("SELECT COUNT(*) c FROM mod_queue WHERE status='open'",(),"one")["c"]
+    urgent=db("SELECT COUNT(*) c FROM mod_queue WHERE status='open' AND category='urgent'",(),"one")["c"]
+    muted=db("SELECT COUNT(*) c FROM mod_sanctions WHERE active=1 AND kind='mute' AND (until=0 OR until>?)",(int(time.time()),),"one")["c"]
+    banned=db("SELECT COUNT(*) c FROM mod_sanctions WHERE active=1 AND kind='ban'",(),"one")["c"]
+    flagged=db("SELECT COUNT(*) c FROM mod_offences WHERE last_at>?",((now()-timedelta(days=7)).isoformat(),),"one")["c"]
+    helpers_n=db("SELECT COUNT(*) c FROM helpers WHERE points>0",(),"one")["c"]
+    return {"unanswered":open_q,"urgent":urgent,"muted":muted,"banned":banned,"flagged":flagged,"helpers":helpers_n}
+def refinery_dashboard_text():
+    c=mod_counts()
+    digest=db("SELECT v FROM meta WHERE k='mod_digest_on'",(),"one")
+    digest_on = not digest or digest["v"]!="0"
+    return ("<b>REFINERY - your control room, Emmanuel</b>\n\n"
+      f"<b>Dashboard:</b> Urgent <b>{c['urgent']}</b> | Unanswered <b>{c['unanswered']}</b> | "
+      f"Flagged this week <b>{c['flagged']}</b> | Muted <b>{c['muted']}</b> | Banned <b>{c['banned']}</b> | Top helpers <b>{c['helpers']}</b>\n"
+      f"Weekly moderator digest: <b>{'ON' if digest_on else 'OFF'}</b>\n\n"
+      "Tap one button below. No codes: I guide you step by step. You can also type plain English, e.g. "
+      "\"show moderator queue\", \"mute @username\", \"unban @username\", \"give free access to @username year 4 for 30 days\".")
+def sanctions_text():
+    rows=db("SELECT * FROM mod_sanctions WHERE active=1 ORDER BY created DESC LIMIT 10",(),"all")
+    if not rows: return "<b>Muted / banned</b>\n\nNobody is muted or banned right now, Emmanuel."
+    lines=["<b>Muted / banned - one tap to release</b>",""]
+    for r in rows:
+        until=f" until {datetime.fromtimestamp(r['until'],TZ).strftime('%d %b %H:%M')}" if r["until"] else ""
+        lines.append(f"    {r['kind'].upper()} {label(r['tg_id'])} (<code>{r['tg_id']}</code>) chat <code>{r['chat_id']}</code>{until} - {esc(r['reason'] or '')}")
+    return "\n".join(lines)
+def sanctions_markup():
+    rows=db("SELECT * FROM mod_sanctions WHERE active=1 ORDER BY created DESC LIMIT 5",(),"all")
+    kb=[]
+    for r in rows:
+        verb="Unmute" if r["kind"]=="mute" else "Unban"
+        kb.append([{"text":f"{verb} {r['tg_id']}","callback_data":f"mod:release:{r['kind']}:{r['tg_id']}:{r['chat_id']}"}])
+    kb.append([{"text":"Back to REFINERY","callback_data":"mod:back"}])
+    return {"inline_keyboard":kb}
+def mod_digest_text():
+    c=mod_counts()
+    cats=db("SELECT category,COUNT(*) n FROM mod_offences WHERE last_at>? GROUP BY category ORDER BY n DESC",((now()-timedelta(days=7)).isoformat(),),"all")
+    lines=["<b>Weekly Moderator Digest</b>","",
+      f"Urgent open: <b>{c['urgent']}</b> | Unanswered: <b>{c['unanswered']}</b> | Muted: <b>{c['muted']}</b> | Banned: <b>{c['banned']}</b> | Helpers: <b>{c['helpers']}</b>","",
+      "<b>Offences this week:</b> "+(", ".join(f"{r['category']}: {r['n']}" for r in cats) or "none"),
+      "",helpers_text(5),"","Open REFINERY for one-tap queue, sanctions and drafts."]
+    return "\n".join(lines)
+def mod_digest_job():
+    t=today()
+    if t.weekday()!=0: return False
+    d=db("SELECT v FROM meta WHERE k='mod_digest_on'",(),"one")
+    if d and d["v"]=="0": return False
+    week=t.strftime("%G-W%V"); k=f"mod_digest_sent:{week}"
+    if db("SELECT v FROM meta WHERE k=?",(k,),"one"): return False
+    alert_admins(mod_digest_text())
     db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,t.isoformat()))
     return True
 
@@ -3624,7 +3825,9 @@ def on_message(msg):
                 for _lvl in (1,2,3,4):
                     if str(PACKAGES[_lvl]["group_id"])==str(msg["chat"].get("id")):
                         welcome_new_member(msg["chat"]["id"],_lvl,_nm)
-        if not spam_check(msg):  # spam protection first, unchanged
+        if moderator_check(msg):
+            return
+        if not spam_check(msg):  # existing spam protection unchanged
             if not handle_group_command(msg):
                 group_auto_answer(msg)
         return
@@ -3651,6 +3854,10 @@ def on_message(msg):
     pieces = text.split(None, 1)
     arg_text = pieces[1].strip() if len(pieces) > 1 else ""
 
+    if uid in ADMIN_IDS and text.strip().upper()=="REFINERY":
+        do_admin_menu(uid); return
+    if uid not in ADMIN_IDS and cmd not in ("/cancel",) and uid not in _payout_state and uid not in _profile_state and private_moderator_check(uid,text):
+        return
     if uid in _reject_state and cmd != "/cancel":
         pid=_reject_state.pop(uid); r=db("SELECT * FROM payouts WHERE id=?",(pid,),"one")
         if r and r["status"] not in ("paid","rejected"):
@@ -3901,6 +4108,15 @@ def on_callback(cq):
             send(uid,mod_queue_text(),mod_queue_markup())
         elif what == "helpers":
             send(uid,helpers_text(),admin_markup())
+        elif what == "sanctions":
+            send(uid,sanctions_text(),sanctions_markup())
+        elif what == "digesttoggle":
+            cur=db("SELECT v FROM meta WHERE k='mod_digest_on'",(),"one")
+            new="0" if (not cur or cur["v"]!="0") else "1"
+            db("INSERT INTO meta (k,v) VALUES ('mod_digest_on',?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(new,))
+            send(uid,f"Weekly moderator digest is now <b>{'ON' if new=='1' else 'OFF'}</b>, Emmanuel.",admin_markup())
+        elif what == "digestnow":
+            send(uid,mod_digest_text(),admin_markup())
         elif what == "newdrop":
             _ask_newdrop_year(uid)
         elif what == "stats":
@@ -3946,6 +4162,12 @@ def on_chat_member(cm):
     uid = user["id"]
     if uid in ADMIN_IDS:
         return
+    _sanc=active_sanction(uid,int(chat_id)) if chat_id.lstrip("-").isdigit() else None
+    if _sanc:
+        if _sanc["kind"]=="ban": remove_from(chat_id,uid)
+        else: _restrict(int(chat_id),uid,_sanc["until"] or int(time.time()+86400))
+        alert_admins(f"Moderator: sanctioned {label(uid)} (<code>{uid}</code>) rejoined {chat_name}; {_sanc['kind']} re-applied.")
+        return
     sub = get_sub(uid, level)
     if sub and not sub["removed"] and parse_date(sub["expiry"]) >= today() - timedelta(days=GRACE_DAYS):
         if "group" in chat_name:
@@ -3974,7 +4196,8 @@ def telegram_webhook():
         if "message" in upd:
             on_message(upd["message"])
         elif "edited_message" in upd:
-            spam_check(upd["edited_message"])  # no editing a link in afterwards
+            if not moderator_check(upd["edited_message"]):
+                spam_check(upd["edited_message"])  # no editing a link in afterwards
         elif "callback_query" in upd:
             on_callback(upd["callback_query"])
         elif "chat_member" in upd:
@@ -4143,7 +4366,7 @@ GROUP_RULES = ("<b>GROUP RULES — PSB Tutorials</b>\n"
  "    4. Text only, and keep discussion on PSB topics.\n"
  "    5. No DM spam: do not message members you do not know. If a stranger disturbs you, report to admin at once.\n"
  "    6. Protect yourself: Telegram Settings, Privacy and Security, set Phone Number to Nobody and Forwarded Messages to Nobody.\n"
- "The bot deletes offences and warns each time: Strike 1/3, 2/3, then mute 1 hour; repeat = mute 24 hours. No excuses, but plenty of love.")
+ "The bot deletes offences: warning first, then mute 24 hours, repeat = mute 7 days and report to admin. No phone numbers, no DM moving, no payment solicitation, never share passwords or codes. Pay only inside the bot. No excuses, but plenty of love.")
 
 def rules_job():
     last = db("SELECT v FROM meta WHERE k='rules_last'", (), "one")
@@ -4237,6 +4460,7 @@ def scheduler():
             streak_reminder_job()
             challenge_prompt_job()
             showcase_job()
+            mod_digest_job()
         except Exception:
             err_alert("reconcile")
         try:

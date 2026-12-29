@@ -17,7 +17,7 @@ with mock.patch("requests.post",return_value=FakeResp({"ok":True,"result":{"user
     import app
 class GrowthTest(unittest.TestCase):
     def setUp(self):
-        for t in ("helpers","mod_queue","meta","users","scores","streaks"): app.db(f"DELETE FROM {t}")
+        for t in ("helpers","mod_queue","meta","users","scores","streaks","mod_sanctions","mod_offences"): app.db(f"DELETE FROM {t}")
         app._auto_seen.clear(); app._flood.clear(); app._last_warn.clear()
         self.sent=[]; self.alerts=[]
         self._p=[mock.patch.object(app,"send",side_effect=lambda cid,text,markup=None,**k:self.sent.append((cid,text,markup)) or True),
@@ -69,3 +69,30 @@ class GrowthTest(unittest.TestCase):
         app.on_message({"message_id":9,"date":self.now,"chat":{"id":42,"type":"private"},"from":{"id":42,"first_name":"Ada"},"text":"Why was my practical marked down?"})
         self.assertTrue(app.db("SELECT * FROM mod_queue WHERE tg_id=42",(),"one"))
 if __name__=="__main__": unittest.main()
+
+class ModeratorTest(GrowthTest):
+    def test_phone_warn_mute24_mute7(self):
+        for i in range(3):
+            self.assertTrue(app.moderator_check(self.msg("call me 08031234567",uid=60,ts=self.now+i*60)))
+        self.assertIsNotNone(app.active_sanction(60,CHATS[1][0]))
+        self.assertTrue(any("7 days" in t for _,t,_ in self.sent))
+    def test_password_urgent_mute_and_private(self):
+        self.assertTrue(app.moderator_check(self.msg("send your password and otp code",uid=61)))
+        self.assertIsNotNone(app.active_sanction(61,CHATS[1][0])); self.assertTrue(self.alerts)
+        self.assertTrue(app.private_moderator_check(62,"pay me, my account number is 0123"))
+    def test_sanction_enforced_on_message_and_release(self):
+        app.set_sanction(63,CHATS[1][0],"ban","test",0)
+        self.assertTrue(app.moderator_check(self.msg("hello family",uid=63)))
+        app.handle_mod_callback(999,f"mod:release:ban:63:{CHATS[1][0]}")
+        self.assertIsNone(app.active_sanction(63,CHATS[1][0]))
+    def test_dashboard_counts_and_keyboard(self):
+        app.queue_unanswered(70,CHATS[1][0],"paid but scam")
+        txt=app.refinery_dashboard_text(); self.assertIn("Urgent",txt); self.assertIn("Unanswered",txt)
+        kb=app.main_keyboard(999); self.assertEqual(kb["keyboard"][0][0]["text"],"REFINERY")
+        self.assertIn("Moderator queue",str(app.admin_markup()))
+    def test_admin_plain_mute_unmute(self):
+        app.db("INSERT INTO users (tg_id,first_name,username,joined) VALUES (71,'Test','testuser',?)",(app.now().isoformat(),))
+        app.handle_admin_plain(999,"mute @testuser")
+        self.assertIsNotNone(app.active_sanction(71,CHATS[1][0]))
+        app.handle_admin_plain(999,"unmute @testuser")
+        self.assertIsNone(app.active_sanction(71,CHATS[1][0]))

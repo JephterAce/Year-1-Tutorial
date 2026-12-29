@@ -33,23 +33,29 @@ a{color:#217b58;font-weight:700}
 
 <section class="plans" aria-label="Refinery plans">
 <div class="plan"><h2>Basic</h2><p class="price">₦9,999<span class="muted"> one-time, per skill</span></p>
-<p>Inspiration and head knowledge, to know if this skill is for you. Honestly not detailed enough to master it. No certificate. External links are free Alison, Coursera and Udemy courses <b>without</b> certification.</p>
+<p>Inspiration and head knowledge, to know if this skill is for you. Honestly not detailed enough to master it. No certificate, no community. External links are free Alison, Coursera and Udemy courses <b>without</b> certification.</p>
 <label>Skill <select id="skillBasic"></select></label>
 <p><button data-plan="basic" data-select="skillBasic">Start Basic</button></p></div>
 <div class="plan"><h2>Advanced</h2><p class="price">₦24,999<span class="muted"> one-time, per skill</span></p>
-<p>Basic plus Advanced. Certificate courses from Alison, Coursera and Udemy, plus your Think Tank certificate sent to your site email. <b>Double certificate.</b></p>
+<p>Basic plus Advanced. Certificate courses from Alison, Coursera and Udemy, plus your Think Tank certificate sent to your site email. <b>Double certificate.</b> Refinery community with Ask Emmanuel live Wednesdays 7:00 to 8:00pm, and a few of Emmanuel's curated links.</p>
 <label>Skill <select id="skillAdvanced"></select></label>
 <p><button data-plan="advanced" data-select="skillAdvanced">Start Advanced</button></p></div>
 <div class="plan best"><span class="badge">BEST VALUE</span><h2>Pro</h2><p class="price">₦49,999<span class="muted"> one-time, per skill</span></p>
-<p>Everything: Basic, Advanced and Pro, the best possible path, a <b>bonus section</b> with Emmanuel's curated links, and double certificate.</p>
+<p>Everything: Basic, Advanced and Pro, the best possible path, a <b>bonus section with ALL of Emmanuel's curated links</b>, Refinery community with Ask Emmanuel live Wednesdays 7:00 to 8:00pm, and double certificate.</p>
 <label>Skill <select id="skillPro"></select></label>
 <p><button data-plan="pro" data-select="skillPro">Start Pro</button></p></div>
 </section>
 <section class="skill" id="community"><h2>Refinery community</h2>
-<p class="muted">Talk with other Refinery students in the open room, or Ask Emmanuel. No private messages between students, so everybody stays safe. No phone numbers, passwords or payment details.</p>
+<p class="muted">For Advanced and Pro students. Talk with other Refinery students in the open room, or Ask Emmanuel. The Refinery Moderator watches the room for Emmanuel and answers common questions at once. No private messages between students, so everybody stays safe. No phone numbers, passwords, payment details or external links.</p>
+<p id="session" aria-live="polite"><b>Ask Emmanuel live: Wednesdays, 7:00 to 8:00pm.</b></p>
 <div id="posts"></div>
 <p><textarea id="postBody" rows="3" style="width:100%" placeholder="Write your question or encouragement…"></textarea></p>
 <p><button id="postCommunity">Post to community</button> <button id="postAsk" class="ghost">Ask Emmanuel</button></p>
+<h3>Showcase your work</h3>
+<p class="muted">Finished a design, video, dashboard or project? Submit it. Emmanuel features the best work, and featured work earns helper points and badges.</p>
+<p><input id="showTitle" placeholder="Title of your work" style="width:100%;padding:10px"></p>
+<p><textarea id="showBody" rows="2" style="width:100%" placeholder="Describe what you made and what you learnt. No external links."></textarea></p>
+<p><label>Skill <select id="showSkill"></select></label> <button id="showBtn" class="ghost">Submit to Showcase</button></p>
 </section>
 
 <section id="reader" aria-live="polite"></section>
@@ -84,14 +90,15 @@ async function load(){
  try{const d=await api("/api/v1/refinery/catalog");
   $("msg").textContent=d.media_note+" "+d.parents_note;
   const opts=d.skills.map(s=>"<option value='"+s.slug+"'>"+esc(s.title)+"</option>").join("");
-  $("skillBasic").innerHTML=opts;$("skillAdvanced").innerHTML=opts;$("skillPro").innerHTML=opts;loadCommunity();
+  $("skillBasic").innerHTML=opts;$("skillAdvanced").innerHTML=opts;$("skillPro").innerHTML=opts;$("showSkill").innerHTML=opts;if(d.community)$("session").innerHTML=sessionText(d.community.session)+(d.community.access?"":"<br><span class='muted'>"+esc(d.community.locked_message)+"</span>");loadCommunity();
   $("skills").innerHTML=d.skills.map(s=>{
    let h="<section class='skill'><h2>"+esc(s.title)+"</h2><p>"+esc(s.tagline)+"</p><p class='muted'>"+esc(s.outcome)+"</p>"
     +"<p><b>"+s.progress_percent+"%</b> done ("+s.lessons_done+" of "+s.lessons_total+" lessons)"+(s.has_access?" · plan active":" · free Basic taste open")+"</p>";
    if(s.certificate_ready)h+="<p><button onclick=\"cert('"+s.slug+"','pro')\">Get my Think Tank Pro certificate</button></p>";
-   if(s.bonus_curated_links&&s.bonus_curated_links.length)h+="<p><b>Pro bonus:</b> "+s.bonus_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";
+   if(s.advanced_curated_links&&s.advanced_curated_links.length)h+="<p><b>Emmanuel's curated links for you:</b> "+s.advanced_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";
+   if(s.bonus_curated_links&&s.bonus_curated_links.length)h+="<p><b>Pro bonus, all curated links:</b> "+s.bonus_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";
+   if(s.curated_links_locked)h+="<p class='muted'>"+s.curated_links_locked+" more curated link(s) unlock with Advanced (a few) and Pro (everything).</p>";
    h+="<p>Free courses: "+s.external_free.map(e=>"<a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+esc(e.label)+"</a>").join(" · ")+"</p>";
-   if(s.curated_links.length)h+="<p>Chosen for you: "+s.curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+", "+esc(c.level)+")</a>").join(" · ")+"</p>";
    for(const lv of s.levels){h+="<div class='level'><h3>"+esc(lv.title)+"</h3><p class='muted'>"+esc(lv.summary)+"</p>";
     for(const m of lv.modules){h+="<h4>"+esc(m.title)+"</h4>";
      for(const l of m.lessons){h+="<div class='lesson'><span>"+(l.completed?"Done: ":"")+esc(l.title)+" <span class='muted'>("+esc(l.minutes)+" min)</span> "
@@ -103,11 +110,18 @@ async function cert(skill,level){try{const c=await api("/api/v1/refinery/certifi
  $("msg").textContent=c.text+" Code: "+c.certificate_code+" Email: "+c.email_status;
  const box=$("reader");box.style.display="block";box.innerHTML=c.certificate_html;
  box.scrollIntoView({behavior:"smooth"});}catch(e){$("msg").textContent=e.message}}
+function sessionText(s){if(!s)return "Ask Emmanuel live: Wednesdays, 7:00 to 8:00pm.";
+ if(s.is_live)return "<b>Emmanuel is live now</b> until 8:00pm. Ask your question.";
+ const h=Math.floor(s.countdown_seconds/3600),m=Math.floor(s.countdown_seconds%3600/60);
+ return "<b>Ask Emmanuel live: Wednesdays, 7:00 to 8:00pm.</b> Next session in about "+h+"h "+m+"m. The Refinery Moderator answers common questions at once; the rest wait for Emmanuel."}
 async function loadCommunity(){try{const d=await api("/api/v1/refinery/community");
- $("posts").innerHTML=d.posts.map(p=>"<p><b>"+esc(p.author)+"</b> <span class='muted'>"+esc(p.kind==="ask_emmanuel"?"Ask Emmanuel":"Community")+"</span><br>"+esc(p.body)+"</p>").join("")||"<p class='muted'>No posts yet. Be the first to encourage somebody.</p>";
- }catch(e){$("posts").innerHTML="<p class='muted'>Sign in to join the community.</p>"}}
-async function post(kind){try{await api("/api/v1/refinery/community",{body:$("postBody").value,kind});
- $("postBody").value="";loadCommunity();}catch(e){$("msg").textContent=e.message}}
+ $("session").innerHTML=sessionText(d.session);
+ $("posts").innerHTML=d.posts.map(p=>"<p>"+(p.is_pinned?"<span class='badge'>PINNED</span> ":"")+"<b>"+esc(p.author)+"</b> <span class='muted'>"+esc(p.is_bot_reply?"Moderator":p.kind==="ask_emmanuel"?"Ask Emmanuel":"Community")+"</span><br>"+esc(p.body)+"</p>").join("")||"<p class='muted'>No posts yet. Be the first to encourage somebody.</p>";
+ }catch(e){$("posts").innerHTML="<p class='muted'>"+esc(e.message)+"</p>"}}
+async function post(kind){try{const r=await api("/api/v1/refinery/community",{body:$("postBody").value,kind});
+ $("postBody").value="";if(r.note)$("msg").textContent=r.note;loadCommunity();}catch(e){$("msg").textContent=e.message}}
+$("showBtn").onclick=async()=>{try{const r=await api("/api/v1/refinery/showcase",{skill:$("showSkill").value,title:$("showTitle").value,body:$("showBody").value});
+ $("msg").textContent=r.note;$("showTitle").value="";$("showBody").value="";}catch(e){$("msg").textContent=e.message}};
 $("postCommunity").onclick=()=>post("community");
 $("postAsk").onclick=()=>post("ask_emmanuel");
 document.querySelectorAll("[data-plan]").forEach(b=>b.onclick=async()=>{

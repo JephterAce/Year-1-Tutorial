@@ -155,9 +155,9 @@ menu();
 </script>
 <section style="max-width:760px;margin:0 auto;padding:0 14px 120px">
 <div class="msg"><b>Refinery skills: your curated course links</b>
-<p><small>Add the course links you curated for Graphic Design, Data Analysis, Video Editing, Virtual Assistance or AI Automation. Students see them in the Refinery section under that skill. Paste the full https link.</small></p>
+<p><small>Add the course links you curated. Tier split: choose <b>Advanced</b> for the few links Advanced and Pro students see; choose <b>Pro bonus</b> for everything, Pro students only. Basic/free students see neither. Paste the full https link.</small></p>
 <p><select id="rlSkill"><option value="graphic-design">Graphic Design</option><option value="data-analysis">Data Analysis</option><option value="video-editing">Video Editing</option><option value="virtual-assistance">Virtual Assistance</option><option value="ai-automation">AI Automation</option></select>
-<select id="rlLevel"><option value="basic">Basic</option><option value="advanced">Advanced</option><option value="pro">Pro</option></select></p>
+<select id="rlLevel"><option value="advanced">Advanced: a few links (Advanced + Pro see)</option><option value="pro">Pro bonus: everything (Pro only)</option><option value="basic">Basic path link</option></select></p>
 <p><input id="rlTitle" placeholder="Course title" style="width:100%;padding:12px"></p>
 <p><input id="rlProvider" placeholder="Provider, e.g. Alison, Coursera, Udemy" style="width:100%;padding:12px"></p>
 <p><input id="rlUrl" placeholder="https:// full course link" style="width:100%;padding:12px"></p>
@@ -175,5 +175,45 @@ document.getElementById('rlAdd').onclick=async()=>{
   body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));
  rlMsg.textContent=r.ok?'Added. Students can now see it in Refinery.':(d.message||'Could not add. Check the link and try again.');
  if(r.ok)load()};load()})();
+</script>
+
+<section style="max-width:760px;margin:0 auto;padding:0 14px 120px">
+<div class="msg"><b>Refinery Moderator: your one-tap control room</b>
+<p><small>The moderator bot watches the Advanced + Pro community for you: warn, mute, report, auto-answers, triage queue with draft answers. Urgent/safeguarding questions are marked URGENT. Everything else waits for your Wednesday 7:00 to 8:00pm Ask Emmanuel hour and this weekly digest.</small></p>
+<p id="modDigest" aria-live="polite">Loading moderator digest...</p>
+<h3>Ask Emmanuel queue (priority order, draft ready)</h3><div id="modQueue"></div>
+<h3>Flagged / hidden posts</h3><div id="modFlagged"></div>
+<h3>Muted or banned students</h3><div id="modMuted"></div>
+<h3>Showcase submissions</h3><div id="modShowcase"></div>
+<h3>Top helpers and badges</h3><div id="modLeaders"></div>
+<h3>Audit log (latest moderator actions)</h3><div id="modAudit"></div>
+</div></section>
+<script>
+(function(){function ck(n){return document.cookie.split('; ').find(c=>c.startsWith(n+'='))?.split('=')[1]||''}
+function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+async function act(path,body){const r=await fetch(path,{method:'POST',credentials:'same-origin',
+ headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(ck('learnwise_admin_csrf'))},
+ body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));
+ modDigest.textContent=r.ok?'Done.':'Could not do that. '+(d.message||'Try again.');if(r.ok)loadMod()}
+window.modAct=function(id,action,student){act('/api/v1/admin/refinery-community/'+id+'/moderate',{action:action,student_id:student||null})};
+window.modApprove=function(id){act('/api/v1/admin/refinery-ask/'+id+'/approve-draft',{pin:false})};
+window.modAnswer=function(id){const t=prompt('Your answer for this student:');if(t)act('/api/v1/admin/refinery-ask/'+id+'/answer',{body:t,pin:false})};
+window.modShow=function(id,action){act('/api/v1/admin/refinery-showcase/'+id+'/moderate',{action:action})};
+async function loadMod(){try{const r=await fetch('/api/v1/admin/refinery-moderation',{credentials:'same-origin'});
+ const d=await r.json();const g=d.digest||{};
+ modDigest.textContent=(g.summary||'')+(d.urgent_alerts&&d.urgent_alerts.length?' URGENT: '+d.urgent_alerts.length+' safeguarding question(s) need you now.':' No urgent alerts.');
+ modQueue.innerHTML=(d.unanswered||[]).map(q=>"<p><b>"+esc((q.priority_label||'normal').toUpperCase())+"</b> "+esc(q.author)+": "+esc(q.body)
+  +(q.duplicate_of?"<br><small>Duplicate of an earlier question; answer together.</small>":"")
+  +(q.draft_answer?"<br><small>Draft: "+esc(q.draft_answer)+"</small>":"")
+  +"<br><button onclick=\"modApprove('"+q.id+"')\">Approve draft</button> <button onclick=\"modAnswer('"+q.id+"')\">Write my answer</button></p>").join('')||'<p><small>Queue clear. Well done.</small></p>';
+ modFlagged.innerHTML=(d.flagged||[]).map(f=>"<p>"+esc(f.author)+": "+esc(f.body)+"<br><button onclick=\"modAct('"+f.id+"','restore')\">Restore</button> <button onclick=\"modAct('"+f.id+"','pin')\">Pin</button> <button onclick=\"modAct('"+f.id+"','ban','"+(f.student_id||'')+"')\">Ban student</button></p>").join('')||'<p><small>Nothing flagged.</small></p>';
+ modMuted.innerHTML=(d.muted_or_banned||[]).map(m=>"<p>"+esc(m.author)+" warnings "+esc(m.warnings)+(m.banned_at?' BANNED':m.muted_until?' muted until '+esc(m.muted_until):'')
+  +"<br><button onclick=\"modAct('"+m.student_id+"','unmute','"+m.student_id+"')\">Unmute</button> <button onclick=\"modAct('"+m.student_id+"','unban','"+m.student_id+"')\">Unban</button></p>").join('')||'<p><small>Nobody muted or banned.</small></p>';
+ modShowcase.innerHTML=(d.showcase||[]).map(sh=>"<p><b>"+esc(sh.title)+"</b> by "+esc(sh.author)+" ("+esc(sh.status)+")<br>"+esc(sh.body)
+  +"<br><button onclick=\"modShow('"+sh.id+"','feature')\">Feature</button> <button onclick=\"modShow('"+sh.id+"','needs_work')\">Needs work</button> <button onclick=\"modShow('"+sh.id+"','hide')\">Hide</button></p>").join('')||'<p><small>No showcase submissions yet.</small></p>';
+ modLeaders.innerHTML=(d.leaderboard||[]).map(l=>"<p>"+esc(l.author)+": "+esc(l.points)+" points "+esc(l.badge)+"</p>").join('')||'<p><small>No pinned helper answers yet. Pin good student answers to award points.</small></p>';
+ modAudit.innerHTML=(d.audit_log||[]).map(a=>"<p><small>"+esc(a.created_at)+" "+esc(a.action)+" "+esc((a.reasons||[]).join(', '))+" "+esc(a.detail||'')+"</small></p>").join('')||'<p><small>No moderator actions yet.</small></p>';
+}catch(e){modDigest.textContent='Moderator digest will load when migration 045 is applied at restore.'}}
+loadMod()})();
 </script>
 </body></html>

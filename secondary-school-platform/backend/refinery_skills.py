@@ -38,27 +38,31 @@ PLANS = {
     "basic": {"plan": "basic", "label": "Basic", "amount_kobo": 999900,
               "days": None, "per": "one-time", "needs_skill": True,
               "levels": ["basic"], "certificate": False,
+              "community": False,
               "blurb": "Inspiration and head knowledge to know if this "
                        "skill is for you. Honestly not detailed enough "
-                       "to master it. No certificate. External links "
-                       "are free Alison/Coursera/Udemy courses without "
-                       "certification."},
+                       "to master it. No certificate, no community. "
+                       "External links are free Alison/Coursera/Udemy "
+                       "courses without certification."},
     "advanced": {"plan": "advanced", "label": "Advanced",
                  "amount_kobo": 2499900, "days": None, "per": "one-time",
                  "needs_skill": True, "levels": ["basic", "advanced"],
-                 "certificate": True,
+                 "certificate": True, "community": True,
                  "blurb": "Basic plus Advanced. Certificate courses "
                           "from Alison/Coursera/Udemy plus your Think "
                           "Tank certificate sent to your site email: "
-                          "double certificate."},
+                          "double certificate. Refinery community with "
+                          "Ask Emmanuel Wednesdays 7-8pm, and a few of "
+                          "Emmanuel's curated links."},
     "pro": {"plan": "pro", "label": "Pro", "amount_kobo": 4999900,
             "days": None, "per": "one-time", "needs_skill": True,
             "levels": ["basic", "advanced", "pro"], "certificate": True,
-            "best_value": True, "bonus": True,
+            "best_value": True, "bonus": True, "community": True,
             "blurb": "Everything: Basic, Advanced and Pro, the best "
-                     "possible path, bonus section with Emmanuel's "
-                     "curated links, and double certificate. Best "
-                     "value."},
+                     "possible path, bonus section with ALL of "
+                     "Emmanuel's curated links, Refinery community "
+                     "with Ask Emmanuel Wednesdays 7-8pm, and double "
+                     "certificate. Best value."},
 }
 PRODUCT_CODE = "refinery_skills"
 
@@ -170,6 +174,58 @@ def access_covers(entitlements, skill, level=None, now=None):
     return False
 
 
+COMMUNITY_PLANS = ("advanced", "pro")
+
+
+def has_community_access(entitlements, now=None):
+    """Community is for Advanced and Pro students (any skill).
+    Basic and free tasting do not include the community."""
+    now = now or datetime.now(timezone.utc)
+    for row in entitlements or []:
+        if row.get("plan") not in COMMUNITY_PLANS:
+            continue
+        expires = row.get("expires_at")
+        if expires is None:
+            return True
+        if isinstance(expires, str):
+            expires = datetime.fromisoformat(expires.replace("Z", "+00:00"))
+        if expires.tzinfo is None:
+            expires = expires.replace(tzinfo=timezone.utc)
+        if expires > now:
+            return True
+    return False
+
+
+def require_community_access(entitlements):
+    if not has_community_access(entitlements):
+        raise RefineryError(
+            "refinery_community_plan_required",
+            "The Refinery community is for Advanced and Pro students. "
+            "Advanced is NGN 24,999 one-time per skill and includes "
+            "the community, Ask Emmanuel live Wednesdays 7:00 to "
+            "8:00pm, a few of Emmanuel's curated links and the double "
+            "certificate. Pro NGN 49,999 includes everything.", 402)
+
+
+def visible_curated_links(entitlements, curated_links, skill):
+    """Tier split: a link's level is the minimum tier that sees it.
+    Advanced sees the few 'advanced' links; Pro sees those plus
+    everything in the 'pro' bonus. Basic/free see neither."""
+    owned = [lv for lv in LEVELS
+             if access_covers(entitlements, skill, lv)]
+    # access_covers(advanced) is true for Pro too (levels include it),
+    # so derive the plan tier from the highest level owned.
+    tier = ("pro" if "pro" in owned else
+            "advanced" if "advanced" in owned else
+            "basic" if "basic" in owned else None)
+    allowed = {"pro": ("basic", "advanced", "pro"),
+               "advanced": ("basic", "advanced"),
+               "basic": ("basic",), None: ()}[tier]
+    return [c for c in (curated_links or [])
+            if c.get("skill") == skill
+            and (c.get("level") or "basic") in allowed]
+
+
 def can_open_lesson(entitlements, skill, level, module_index, lesson_index,
                     signed_in=True):
     if not signed_in:
@@ -210,6 +266,23 @@ def certificate_code(student_id, skill, issued_on=None):
         ("think-tank-refinery:%s:%s:%s" % (student_id, skill, issued_on))
         .encode()).hexdigest()[:10].upper()
     return "TT-REF-%s-%s" % (skill.replace("-", "")[:4].upper(), digest)
+
+
+def _community_info(entitlements):
+    from refinery_moderator import MODERATOR_NAME, next_ask_session
+    access = has_community_access(entitlements)
+    return {"moderated": True, "private_dm": False,
+            "ask_emmanuel": True, "access": access,
+            "plans": list(COMMUNITY_PLANS),
+            "moderator": MODERATOR_NAME,
+            "session": next_ask_session(),
+            "locked_message": ("" if access else
+                               "The Refinery community is for Advanced "
+                               "and Pro students. Advanced NGN 24,999 "
+                               "one-time per skill opens the community "
+                               "and Ask Emmanuel live Wednesdays 7:00 "
+                               "to 8:00pm."),
+            "rules": COMMUNITY_RULES}
 
 
 def catalog(entitlements=None, completed=None, curated_links=None,
@@ -256,19 +329,26 @@ def catalog(entitlements=None, completed=None, curated_links=None,
             "has_access": access_covers(entitlements, slug),
             "levels_owned": [lv for lv in LEVELS
                              if access_covers(entitlements, slug, lv)],
-            "bonus_curated_links": [c for c in (curated_links or [])
-                                    if c.get("skill") == slug
-                                    and c.get("level") == "pro"],
+            "bonus_curated_links": [c for c in visible_curated_links(
+                                        entitlements, curated_links, slug)
+                                    if c.get("level") == "pro"],
+            "advanced_curated_links": [c for c in visible_curated_links(
+                                           entitlements, curated_links,
+                                           slug)
+                                       if c.get("level") == "advanced"],
+            "curated_links_locked": len(
+                [c for c in (curated_links or [])
+                 if c.get("skill") == slug])
+            - len(visible_curated_links(entitlements, curated_links,
+                                        slug)),
             "certificate_ready": certificate_ready(slug, completed),
             "external_free": [e for e in EXTERNAL_FREE
                               if slug in e["skills"]],
-            "curated_links": [c for c in (curated_links or [])
-                              if c.get("skill") == slug]})
+            "curated_links": visible_curated_links(
+                entitlements, curated_links, slug)})
     return {"section": "Refinery", "students_only": True,
             "plans": [dict(PLANS[k]) for k in ("basic", "advanced", "pro")],
-            "community": {"moderated": True, "private_dm": False,
-                          "ask_emmanuel": True,
-                          "rules": COMMUNITY_RULES},
+            "community": _community_info(entitlements),
             "skills": skills,
             "parents_note": ("Parents can follow this progress in the "
                              "parents section reports, like school "
@@ -569,19 +649,17 @@ def tasting_record(student_id, kind, has_full_pass):
             (student_id, usage["quiz_questions"], usage["battles"]))
     return tasting_status(usage, False)
 
-# --- Refinery community: moderated, no private DM between students ---
+# --- Refinery community: Advanced + Pro, moderator bot, no private DM ---
 COMMUNITY_RULES = [
     "Be kind. We are learning together.",
     "No private messages between students here. Talk in the open room "
     "or Ask Emmanuel, so everybody stays safe.",
     "No phone numbers, addresses, passwords or payment details.",
-    "No insults, spam, adverts or answers-for-money.",
-    "Emmanuel and moderators can hide a message and mute repeat "
-    "offenders. Report anything that worries you.",
+    "No insults, spam, adverts or external links.",
+    "The Refinery Moderator watches the room for Emmanuel: warn, "
+    "then mute, then report. Emmanuel reviews flagged posts and "
+    "answers Ask Emmanuel live Wednesdays 7:00 to 8:00pm.",
 ]
-_BLOCKED = re.compile(
-    r"(\b\d{11}\b|password|send me money|whatsapp me|dm me|"
-    r"private message me)", re.I)
 
 
 def validate_community_post(body, kind="community"):
@@ -593,56 +671,437 @@ def validate_community_post(body, kind="community"):
         raise RefineryError("invalid_message",
                             "Write a short, clear message (up to 1000 "
                             "characters).")
-    if _BLOCKED.search(text):
-        raise RefineryError(
-            "unsafe_message",
-            "For safety, do not share phone numbers, passwords or "
-            "payment details, and do not move chats to private "
-            "messages. Ask here in the open room instead.")
+    from refinery_moderator import moderate_text
+    verdict = moderate_text(text)
+    if verdict["action"] == "block":
+        raise RefineryError("unsafe_message", verdict["message"], 403)
     return {"kind": kind, "body": text}
 
 
-def community_list(limit=50):
+def _moderation_state(student_id):
+    try:
+        with _db()() as conn:
+            row = conn.execute(
+                "SELECT warnings, muted_until, banned_at "
+                "FROM refinery_student_moderation WHERE student_id=%s",
+                (student_id,)).fetchone()
+        return dict(row) if row else {"warnings": 0,
+                                       "muted_until": None,
+                                       "banned_at": None}
+    except Exception:
+        return {"warnings": 0, "muted_until": None, "banned_at": None}
+
+
+def _record_event(conn, student_id, action, reasons=None, detail=None,
+                  post_id=None):
+    try:
+        conn.execute(
+            "INSERT INTO refinery_moderation_events"
+            "(student_id, post_id, action, reasons, detail) "
+            "VALUES (%s,%s,%s,%s,%s)",
+            (student_id, post_id, action, list(reasons or []), detail))
+    except Exception:
+        pass  # pre-045 database: moderation still enforced in-app
+
+
+def _apply_ladder(student_id, reasons):
+    """warn -> mute 24h -> report + mute 7 days. Returns step."""
+    from refinery_moderator import ladder_step
+    state = _moderation_state(student_id)
+    count = int(state.get("warnings") or 0) + 1
+    step = ladder_step(count)
+    muted_until = None
+    if step["mute_hours"]:
+        muted_until = (datetime.now(timezone.utc)
+                       + timedelta(hours=step["mute_hours"]))
+    try:
+        with _db()() as conn:
+            conn.execute(
+                "INSERT INTO refinery_student_moderation"
+                "(student_id, warnings, muted_until, updated_at) "
+                "VALUES (%s,%s,%s,now()) "
+                "ON CONFLICT (student_id) DO UPDATE SET "
+                "warnings=EXCLUDED.warnings, "
+                "muted_until=EXCLUDED.muted_until, updated_at=now()",
+                (student_id, count, muted_until))
+            _record_event(conn, student_id, step["action"], reasons,
+                          "offence %d" % count)
+    except Exception:
+        pass
+    return dict(step, offence_count=count,
+                muted_until=muted_until.isoformat()
+                if muted_until else None)
+
+
+def community_list(entitlements=None, limit=50):
+    require_community_access(entitlements)
+    from refinery_moderator import MODERATOR_NAME, next_ask_session
     limit = max(1, min(int(limit or 50), 100))
     try:
         with _db()() as conn:
             rows = conn.execute(
-                "SELECT p.id, p.kind, p.body, p.created_at, "
+                "SELECT p.id, p.kind, p.body, p.created_at, p.skill, "
+                "p.is_pinned, p.is_bot_reply, p.parent_id, "
                 "COALESCE(s.display_name,'Student') AS author, "
                 "p.is_emmanuel_reply FROM refinery_community_posts p "
                 "LEFT JOIN students s ON s.id=p.student_id "
                 "WHERE p.status='visible' "
-                "ORDER BY p.created_at DESC LIMIT %s", (limit,)).fetchall()
+                "ORDER BY p.is_pinned DESC, p.created_at DESC "
+                "LIMIT %s", (limit,)).fetchall()
         out = []
         for r in rows:
             r = dict(r); r["id"] = str(r["id"])
+            if r.get("parent_id"):
+                r["parent_id"] = str(r["parent_id"])
+            if r.get("is_bot_reply"):
+                r["author"] = MODERATOR_NAME
+            elif r.get("is_emmanuel_reply"):
+                r["author"] = "Emmanuel"
             if hasattr(r.get("created_at"), "isoformat"):
                 r["created_at"] = r["created_at"].isoformat()
             out.append(r)
-        return {"posts": list(reversed(out)), "rules": COMMUNITY_RULES,
-                "private_dm": False}
+        pinned = [r for r in out if r.get("is_pinned")]
+        rest = [r for r in out if not r.get("is_pinned")]
+        return {"posts": pinned + list(reversed(rest)),
+                "rules": COMMUNITY_RULES, "private_dm": False,
+                "access": True, "moderator": MODERATOR_NAME,
+                "session": next_ask_session()}
+    except RefineryError:
+        raise
     except Exception:
-        return {"posts": [], "rules": COMMUNITY_RULES, "private_dm": False}
+        return {"posts": [], "rules": COMMUNITY_RULES,
+                "private_dm": False, "access": True,
+                "moderator": MODERATOR_NAME,
+                "session": next_ask_session()}
 
 
-def community_post(student_id, body, kind="community"):
+def community_post(student_id, body, kind="community",
+                   entitlements=None, skill=None):
+    require_community_access(
+        entitlements if entitlements is not None
+        else entitlements_for(student_id))
+    from refinery_moderator import auto_answer, moderate_text
+    from refinery_moderator import fraud_patterns, rate_limit_check
+    fraud = fraud_patterns(body)
+    verdict = moderate_text(body)
+    if fraud["block"]:
+        verdict = {"action": "block", "reasons": fraud["flags"],
+                   "message": "The Refinery Moderator stopped that "
+                              "message: money schemes, exam answers "
+                              "for sale and account trading are not "
+                              "allowed here."}
+    if verdict["action"] == "block":
+        step = _apply_ladder(student_id, verdict["reasons"])
+        raise RefineryError(
+            "moderator_blocked",
+            verdict["message"] + " " + step["message"], 403)
     clean = validate_community_post(body, kind)
+    if skill is not None and skill not in SKILL_SLUGS:
+        raise RefineryError("invalid_skill", "Choose a valid skill room.")
+    state = _moderation_state(student_id)
+    if state.get("banned_at"):
+        raise RefineryError(
+            "community_banned",
+            "Emmanuel has removed your community access. You can "
+            "still learn your lessons.", 403)
+    muted_until = state.get("muted_until")
+    if muted_until:
+        if isinstance(muted_until, str):
+            muted_until = datetime.fromisoformat(
+                muted_until.replace("Z", "+00:00"))
+        if muted_until.tzinfo is None:
+            muted_until = muted_until.replace(tzinfo=timezone.utc)
+        if muted_until > datetime.now(timezone.utc):
+            raise RefineryError(
+                "community_muted",
+                "You are muted by the Refinery Moderator until %s. "
+                "You can still read and learn."
+                % muted_until.astimezone(
+                    timezone(timedelta(hours=1))).strftime(
+                        "%A %d %B, %I:%M%p"), 403)
+    try:
+        with _db()() as conn:
+            counts = conn.execute(
+                "SELECT count(*) FILTER (WHERE created_at>"
+                "now()-interval '1 hour') AS hour_count, "
+                "count(*) FILTER (WHERE kind='ask_emmanuel' AND "
+                "created_at::date=CURRENT_DATE) AS asks_today, "
+                "count(*) FILTER (WHERE lower(body)=lower(%s)) "
+                "AS identical FROM refinery_community_posts "
+                "WHERE student_id=%s AND created_at>"
+                "now()-interval '1 day'",
+                (clean["body"], student_id)).fetchone()
+        limit = rate_limit_check(counts["hour_count"],
+                                 counts["asks_today"],
+                                 counts["identical"])
+        if not limit["allowed"]:
+            raise RefineryError("rate_limited", limit["message"], 429)
+    except RefineryError:
+        raise
+    except Exception:
+        pass  # pre-045: rate limits start when migration applies
     with _db()() as conn:
         row = conn.execute(
-            "INSERT INTO refinery_community_posts(student_id, kind, body) "
-            "VALUES (%s,%s,%s) RETURNING id, created_at",
-            (student_id, clean["kind"], clean["body"])).fetchone()
-    return {"id": str(row["id"]), **clean, "status": "visible"}
+            "INSERT INTO refinery_community_posts"
+            "(student_id, kind, body, skill) VALUES (%s,%s,%s,%s) "
+            "RETURNING id, created_at",
+            (student_id, clean["kind"], clean["body"], skill)).fetchone()
+        post_id = row["id"]
+        from refinery_moderator import sentiment as _sentiment
+        _tone = _sentiment(clean["body"])
+        answer = auto_answer(clean["body"]) \
+            if kind == "ask_emmanuel" else None
+        if not answer and _tone["deescalation"]:
+            answer = {"answered_by": "Refinery Moderator",
+                      "answer": _tone["deescalation"]}
+        bot_reply = None
+        escalated = False
+        if answer:
+            bot = conn.execute(
+                "INSERT INTO refinery_community_posts"
+                "(student_id, kind, body, skill, is_bot_reply, "
+                "parent_id) VALUES (NULL,'ask_emmanuel',%s,%s,true,%s) "
+                "RETURNING id",
+                (answer["answer"], skill, post_id)).fetchone()
+            bot_reply = {"id": str(bot["id"]),
+                         "author": answer["answered_by"],
+                         "body": answer["answer"]}
+            _record_event(conn, student_id, "auto_answer",
+                          post_id=post_id)
+        elif kind == "ask_emmanuel":
+            from refinery_moderator import (draft_answer, duplicate_of,
+                                            sentiment, triage_priority)
+            triage = triage_priority(clean["body"], kind)
+            draft = draft_answer(clean["body"])["draft"]
+            tone = sentiment(clean["body"])["tone"]
+            duplicate = None
+            try:
+                waiting = [dict(r) for r in conn.execute(
+                    "SELECT p.id, p.body FROM refinery_ask_queue q "
+                    "JOIN refinery_community_posts p ON p.id=q.post_id "
+                    "WHERE q.status='waiting' AND q.post_id<>%s "
+                    "ORDER BY q.created_at LIMIT 50",
+                    (post_id,)).fetchall()]
+                duplicate = duplicate_of(clean["body"], waiting)
+            except Exception:
+                duplicate = None
+            try:
+                conn.execute(
+                    "INSERT INTO refinery_ask_queue(post_id, student_id, "
+                    "priority_score, priority_label, duplicate_of, "
+                    "draft_answer, sentiment) "
+                    "VALUES (%s,%s,%s,%s,%s,%s,%s) "
+                    "ON CONFLICT (post_id) DO NOTHING",
+                    (post_id, student_id, triage["score"],
+                     triage["label"],
+                     duplicate["id"] if duplicate else None,
+                     draft, tone))
+            except Exception:
+                try:
+                    conn.execute(
+                        "INSERT INTO refinery_ask_queue"
+                        "(post_id, student_id) VALUES (%s,%s) "
+                        "ON CONFLICT (post_id) DO NOTHING",
+                        (post_id, student_id))
+                except Exception:
+                    pass
+            _record_event(conn, student_id, "escalate",
+                          [triage["label"]], post_id=post_id)
+            escalated = True
+            bot_reply = bot_reply or (
+                {"author": "Refinery Moderator",
+                 "body": duplicate["message"]} if duplicate else None)
+    return {"id": str(post_id), **clean, "skill": skill,
+            "status": "visible", "bot_reply": bot_reply,
+            "escalated_to_emmanuel": escalated,
+            "note": ("The Refinery Moderator answered you above."
+                     if bot_reply else
+                     "Emmanuel will answer in Ask Emmanuel, live "
+                     "Wednesdays 7:00 to 8:00pm."
+                     if escalated else "")}
 
 
-def community_moderate(post_id, action):
-    if action not in ("hide", "restore"):
-        raise RefineryError("invalid_action", "Choose hide or restore.")
+def community_moderate(post_id, action, student_id=None):
+    """One-tap REFINERY admin actions."""
+    actions = ("hide", "restore", "pin", "unpin",
+               "ban", "unban", "mute", "unmute")
+    if action not in actions:
+        raise RefineryError(
+            "invalid_action",
+            "Choose hide, restore, pin, unpin, ban, unban, mute or "
+            "unmute.")
     with _db()() as conn:
+        if action in ("hide", "restore"):
+            conn.execute(
+                "UPDATE refinery_community_posts SET status=%s, "
+                "flagged_reason=%s WHERE id=%s",
+                ("hidden" if action == "hide" else "visible",
+                 "hidden_by_emmanuel" if action == "hide" else None,
+                 post_id))
+        elif action in ("pin", "unpin"):
+            conn.execute(
+                "UPDATE refinery_community_posts SET is_pinned=%s "
+                "WHERE id=%s", (action == "pin", post_id))
+        else:
+            if not student_id:
+                row = conn.execute(
+                    "SELECT student_id FROM refinery_community_posts "
+                    "WHERE id=%s", (post_id,)).fetchone()
+                student_id = row["student_id"] if row else None
+            if not student_id:
+                raise RefineryError("student_not_found",
+                                    "That post has no student to "
+                                    "moderate.", 404)
+            if action == "ban":
+                conn.execute(
+                    "INSERT INTO refinery_student_moderation"
+                    "(student_id, banned_at, ban_reason, updated_at) "
+                    "VALUES (%s,now(),'banned_by_emmanuel',now()) "
+                    "ON CONFLICT (student_id) DO UPDATE SET "
+                    "banned_at=now(), ban_reason='banned_by_emmanuel', "
+                    "updated_at=now()", (student_id,))
+            elif action == "unban":
+                conn.execute(
+                    "UPDATE refinery_student_moderation SET "
+                    "banned_at=NULL, ban_reason=NULL, warnings=0, "
+                    "muted_until=NULL, updated_at=now() "
+                    "WHERE student_id=%s", (student_id,))
+            elif action == "mute":
+                conn.execute(
+                    "INSERT INTO refinery_student_moderation"
+                    "(student_id, muted_until, updated_at) "
+                    "VALUES (%s,now()+interval '24 hours',now()) "
+                    "ON CONFLICT (student_id) DO UPDATE SET "
+                    "muted_until=now()+interval '24 hours', "
+                    "updated_at=now()", (student_id,))
+            elif action == "unmute":
+                conn.execute(
+                    "UPDATE refinery_student_moderation SET "
+                    "muted_until=NULL, updated_at=now() "
+                    "WHERE student_id=%s", (student_id,))
+        _record_event(conn, student_id, action, post_id=post_id)
+    return {"id": str(post_id), "action": action,
+            "student_id": str(student_id) if student_id else None}
+
+
+def emmanuel_answer(post_id, body, pin=False):
+    """Emmanuel answers an escalated Ask Emmanuel question."""
+    text = re.sub(r"\s+", " ", str(body or "")).strip()
+    if not 2 <= len(text) <= 2000:
+        raise RefineryError("invalid_message",
+                            "Write a clear answer for the student.")
+    with _db()() as conn:
+        row = conn.execute(
+            "INSERT INTO refinery_community_posts"
+            "(student_id, kind, body, is_emmanuel_reply, is_pinned, "
+            "parent_id) VALUES (NULL,'ask_emmanuel',%s,true,%s,%s) "
+            "RETURNING id", (text, bool(pin), post_id)).fetchone()
         conn.execute(
-            "UPDATE refinery_community_posts SET status=%s WHERE id=%s",
-            ("hidden" if action == "hide" else "visible", post_id))
-    return {"id": str(post_id), "action": action}
+            "UPDATE refinery_community_posts SET answered_at=now() "
+            "WHERE id=%s", (post_id,))
+        try:
+            conn.execute(
+                "UPDATE refinery_ask_queue SET status='answered', "
+                "answered_at=now() WHERE post_id=%s", (post_id,))
+        except Exception:
+            pass
+        _record_event(conn, None, "emmanuel_answer", post_id=post_id)
+    return {"id": str(row["id"]), "body": text, "pinned": bool(pin),
+            "author": "Emmanuel"}
+
+
+def moderation_dashboard():
+    """REFINERY admin: flagged, muted/banned, unanswered, digest."""
+    from refinery_moderator import weekly_digest
+    flagged, muted, unanswered, posts, events = [], [], [], [], []
+    try:
+        with _db()() as conn:
+            flagged = [dict(r) for r in conn.execute(
+                "SELECT p.id, p.body, p.kind, p.flagged_reason, "
+                "p.student_id, COALESCE(s.display_name,'Student') "
+                "AS author, p.created_at FROM refinery_community_posts p "
+                "LEFT JOIN students s ON s.id=p.student_id "
+                "WHERE p.status='hidden' "
+                "ORDER BY p.created_at DESC LIMIT 50").fetchall()]
+            muted = [dict(r) for r in conn.execute(
+                "SELECT m.student_id, m.warnings, m.muted_until, "
+                "m.banned_at, COALESCE(s.display_name,'Student') "
+                "AS author FROM refinery_student_moderation m "
+                "LEFT JOIN students s ON s.id=m.student_id "
+                "WHERE m.banned_at IS NOT NULL OR m.muted_until>now() "
+                "OR m.warnings>0 ORDER BY m.updated_at DESC "
+                "LIMIT 50").fetchall()]
+            unanswered = [dict(r) for r in conn.execute(
+                "SELECT q.post_id AS id, p.body, q.student_id, "
+                "q.priority_score, q.priority_label, q.duplicate_of, "
+                "q.draft_answer, q.sentiment, "
+                "COALESCE(s.display_name,'Student') AS author, "
+                "q.created_at FROM refinery_ask_queue q "
+                "JOIN refinery_community_posts p ON p.id=q.post_id "
+                "LEFT JOIN students s ON s.id=q.student_id "
+                "WHERE q.status='waiting' "
+                "ORDER BY q.priority_score DESC, q.created_at "
+                "LIMIT 50").fetchall()]
+            posts = [dict(r) for r in conn.execute(
+                "SELECT kind, is_pinned FROM refinery_community_posts "
+                "WHERE created_at>now()-interval '7 days'").fetchall()]
+            events = [dict(r) for r in conn.execute(
+                "SELECT reasons FROM refinery_moderation_events "
+                "WHERE action IN ('block','warn','mute','report') "
+                "AND created_at>now()-interval '7 days'").fetchall()]
+    except Exception:
+        pass
+    for rows in (flagged, muted, unanswered):
+        for r in rows:
+            for key in ("id", "student_id"):
+                if r.get(key):
+                    r[key] = str(r[key])
+            for key in ("created_at", "muted_until", "banned_at"):
+                if hasattr(r.get(key), "isoformat"):
+                    r[key] = r[key].isoformat()
+    showcase, audit, helpers = [], [], []
+    try:
+        with _db()() as conn:
+            showcase = [dict(r) for r in conn.execute(
+                "SELECT sh.id, sh.skill, sh.title, sh.body, sh.status, "
+                "sh.student_id, COALESCE(s.display_name,'Student') "
+                "AS author, sh.created_at FROM refinery_showcase sh "
+                "LEFT JOIN students s ON s.id=sh.student_id "
+                "WHERE sh.status IN ('submitted','featured') "
+                "ORDER BY sh.created_at DESC LIMIT 50").fetchall()]
+            audit = [dict(r) for r in conn.execute(
+                "SELECT action, reasons, detail, created_at "
+                "FROM refinery_moderation_events "
+                "ORDER BY created_at DESC LIMIT 50").fetchall()]
+            helpers = [dict(r) for r in conn.execute(
+                "SELECT p.student_id, "
+                "COALESCE(s.display_name,'Student') AS author, "
+                "count(*) AS helpful_answers, 0 AS featured "
+                "FROM refinery_community_posts p "
+                "LEFT JOIN students s ON s.id=p.student_id "
+                "WHERE p.is_pinned=true AND p.student_id IS NOT NULL "
+                "GROUP BY p.student_id, s.display_name").fetchall()]
+    except Exception:
+        pass
+    for rows in (showcase, audit, helpers):
+        for r in rows:
+            for key in ("id", "student_id", "duplicate_of"):
+                if r.get(key):
+                    r[key] = str(r[key])
+            if hasattr(r.get("created_at"), "isoformat"):
+                r["created_at"] = r["created_at"].isoformat()
+    for r in unanswered:
+        if r.get("duplicate_of"):
+            r["duplicate_of"] = str(r["duplicate_of"])
+    from refinery_moderator import helper_leaderboard
+    urgent = [u for u in unanswered
+              if u.get("priority_label") == "urgent"]
+    return {"flagged": flagged, "muted_or_banned": muted,
+            "unanswered": unanswered, "showcase": showcase,
+            "audit_log": audit,
+            "leaderboard": helper_leaderboard(helpers),
+            "urgent_alerts": urgent,
+            "digest": weekly_digest(posts, events, unanswered, muted)}
 
 
 def certificate_html(student_name, skill_title, level_title, code,
@@ -673,3 +1132,82 @@ def certificate_html(student_name, skill_title, level_title, code,
         "</div></div>" % (name, _html.escape(level_title), skill,
                           _html.escape(str(issued_date)),
                           _html.escape(code)))
+
+
+def approve_draft(post_id, edited_body=None, pin=False):
+    """One-tap approve the moderator's suggested draft answer."""
+    with _db()() as conn:
+        row = conn.execute(
+            "SELECT draft_answer FROM refinery_ask_queue "
+            "WHERE post_id=%s", (post_id,)).fetchone()
+    body = edited_body or (row or {}).get("draft_answer")
+    if not body:
+        raise RefineryError("no_draft",
+                            "No draft answer is ready for that "
+                            "question yet.", 404)
+    return emmanuel_answer(post_id, body, pin=pin)
+
+
+def showcase_submit(student_id, skill, title, body,
+                    entitlements=None):
+    require_community_access(
+        entitlements if entitlements is not None
+        else entitlements_for(student_id))
+    if skill not in SKILL_SLUGS:
+        raise RefineryError("invalid_skill", "Choose a valid skill.")
+    title = re.sub(r"\s+", " ", str(title or "")).strip()
+    clean = validate_community_post(body)
+    if not 3 <= len(title) <= 160:
+        raise RefineryError("invalid_title",
+                            "Give your work a clear title.")
+    with _db()() as conn:
+        row = conn.execute(
+            "INSERT INTO refinery_showcase"
+            "(student_id, skill, title, body) VALUES (%s,%s,%s,%s) "
+            "RETURNING id, status",
+            (student_id, skill, title, clean["body"])).fetchone()
+    return {"id": str(row["id"]), "status": row["status"],
+            "note": "Submitted. Emmanuel features the best work; "
+                    "featured work earns helper points and badges."}
+
+
+def showcase_moderate(showcase_id, action):
+    from refinery_moderator import showcase_transition
+    with _db()() as conn:
+        row = conn.execute(
+            "SELECT status, student_id FROM refinery_showcase "
+            "WHERE id=%s", (showcase_id,)).fetchone()
+        if not row:
+            raise RefineryError("showcase_not_found",
+                                "That showcase work was not found.",
+                                404)
+        try:
+            nxt = showcase_transition(row["status"], action)
+        except ValueError as exc:
+            raise RefineryError("invalid_action", str(exc))
+        conn.execute(
+            "UPDATE refinery_showcase SET status=%s, "
+            "featured_at=CASE WHEN %s='featured' THEN now() "
+            "ELSE featured_at END WHERE id=%s",
+            (nxt, nxt, showcase_id))
+        _record_event(conn, row["student_id"],
+                      "pin" if nxt == "featured" else "hide",
+                      detail="showcase %s" % nxt)
+    return {"id": str(showcase_id), "status": nxt}
+
+
+def community_nudges(entitlements, lessons_done=0, posted=False,
+                     days_inactive=None, streak_days=0,
+                     lessons_this_week=0, skill_title="your skill"):
+    """Onboarding, re-engagement and streak/challenge prompts."""
+    from refinery_moderator import (onboarding_nudge,
+                                    reengagement_nudge, streak_prompt)
+    plan = ("pro" if any(r.get("plan") == "pro"
+                         for r in entitlements or []) else
+            "advanced" if has_community_access(entitlements) else
+            "basic")
+    nudges = [onboarding_nudge(plan, lessons_done, posted),
+              reengagement_nudge(days_inactive, skill_title),
+              streak_prompt(streak_days, lessons_this_week)
+              if plan in COMMUNITY_PLANS else ""]
+    return {"nudges": [n for n in nudges if n]}

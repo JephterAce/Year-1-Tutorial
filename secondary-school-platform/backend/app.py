@@ -2540,10 +2540,18 @@ def admin_refinery_links_delete(link_id):
 
 @app.get("/api/v1/refinery/community")
 def refinery_community_list():
-    from refinery_skills import community_list
-    if not _current_student():
+    # Advanced + Pro only; Basic/free get the upsell, not the room.
+    from refinery_skills import (RefineryError, community_list,
+                                 entitlements_for)
+    student = _current_student()
+    if not student:
         return jsonify({"error": "sign_in_first"}), 401
-    return jsonify(community_list(request.args.get("limit", 50))), 200
+    try:
+        return jsonify(community_list(
+            entitlements_for(student["student_id"]),
+            request.args.get("limit", 50))), 200
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
 
 @app.post("/api/v1/refinery/community")
 def refinery_community_post():
@@ -2553,9 +2561,12 @@ def refinery_community_post():
         return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
     data = request.get_json(silent=True) or {}
     try:
+        from refinery_skills import entitlements_for
         return jsonify(community_post(
             student["student_id"], data.get("body"),
-            data.get("kind") or "community")), 201
+            data.get("kind") or "community",
+            entitlements=entitlements_for(student["student_id"]),
+            skill=data.get("skill"))), 201
     except RefineryError as exc:
         return jsonify({"error": exc.code, "message": str(exc)}), exc.status
     except Exception:
@@ -2572,9 +2583,98 @@ def admin_refinery_community_moderate(post_id):
     from refinery_skills import RefineryError, community_moderate
     data = request.get_json(silent=True) or {}
     try:
-        return jsonify(community_moderate(post_id, data.get("action"))), 200
+        return jsonify(community_moderate(
+            post_id, data.get("action"),
+            student_id=data.get("student_id"))), 200
     except RefineryError as exc:
         return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery moderation failed")
+        return jsonify({"error": "moderation_unavailable"}), 503
+
+@app.get("/api/v1/admin/refinery-moderation")
+def admin_refinery_moderation_dashboard():
+    # Flagged posts, muted/banned students, unanswered Ask Emmanuel
+    # queue and the weekly digest, for one-tap REFINERY admin actions.
+    session, error = _broadcast_admin()
+    if error: return error
+    from refinery_skills import moderation_dashboard
+    return jsonify(moderation_dashboard()), 200
+
+@app.post("/api/v1/admin/refinery-ask/<post_id>/answer")
+def admin_refinery_ask_answer(post_id):
+    import uuid
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    try: post_id = str(uuid.UUID(post_id))
+    except Exception: return jsonify({"error": "post_not_found"}), 404
+    from refinery_skills import RefineryError, emmanuel_answer
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(emmanuel_answer(
+            post_id, data.get("body"), pin=bool(data.get("pin")))), 201
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery Ask Emmanuel answer failed")
+        return jsonify({"error": "moderation_unavailable"}), 503
+
+@app.post("/api/v1/admin/refinery-ask/<post_id>/approve-draft")
+def admin_refinery_approve_draft(post_id):
+    import uuid
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    try: post_id = str(uuid.UUID(post_id))
+    except Exception: return jsonify({"error": "post_not_found"}), 404
+    from refinery_skills import RefineryError, approve_draft
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(approve_draft(
+            post_id, edited_body=data.get("body"),
+            pin=bool(data.get("pin")))), 201
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery draft approval failed")
+        return jsonify({"error": "moderation_unavailable"}), 503
+
+@app.post("/api/v1/refinery/showcase")
+def refinery_showcase_submit():
+    from refinery_skills import (RefineryError, entitlements_for,
+                                 showcase_submit)
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(showcase_submit(
+            student["student_id"], data.get("skill"),
+            data.get("title"), data.get("body"),
+            entitlements=entitlements_for(student["student_id"]))), 201
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery showcase failed")
+        return jsonify({"error": "community_unavailable"}), 503
+
+@app.post("/api/v1/admin/refinery-showcase/<showcase_id>/moderate")
+def admin_refinery_showcase_moderate(showcase_id):
+    import uuid
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    try: showcase_id = str(uuid.UUID(showcase_id))
+    except Exception:
+        return jsonify({"error": "showcase_not_found"}), 404
+    from refinery_skills import RefineryError, showcase_moderate
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(showcase_moderate(
+            showcase_id, data.get("action"))), 200
+    except RefineryError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+    except Exception:
+        app.logger.exception("Refinery showcase moderation failed")
+        return jsonify({"error": "moderation_unavailable"}), 503
 
 # --- Free Fun Zone tasting: limited daily taste, then clear upsell ---
 def _fun_full_pass(student_id):

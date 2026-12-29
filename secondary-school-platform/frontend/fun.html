@@ -208,6 +208,29 @@ input[type=date]{font:inherit;padding:11px;border:1px solid #dce3ed;border-radiu
 </ol>
 <p class="muted">Fun Zone services are ₦1,999 per service per week, All-Access is ₦3,999 per week, and TEST DRILLER is ₦4,999 per week per exam. Registration is open now for our pilot of 199 students — sign up, pick your service, and pay securely with Paystack. Your spot is waiting, no wahala.</p>
 </section>
+
+<section class="card" id="funTasting"><h2>Free taste of Fun Zone</h2>
+<p class="muted" id="tastingMsg">Checking your free taste for today…</p>
+<p><button class="btn" id="tasteQuiz">Use 1 free quiz question</button>
+<button class="btn" id="tasteBattle">Use my free practice battle</button>
+<button class="btn" id="tasteAvatar">Preview my avatar</button></p>
+<p class="muted">Free taste: 5 quiz questions a day, 1 practice battle a day, avatar preview and a 3-day streak preview. Full Fun Zone pass: <b>₦1,999/week</b> for unlimited battles, daily challenge, streaks that count, leaderboard and study partners.</p>
+</section>
+<script>
+(function(){var msg=document.getElementById("tastingMsg");
+function csrf(){var m=document.cookie.match(/learnwise_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):""}
+function show(d){msg.textContent=d.message||""}
+fetch("/api/v1/fun/tasting",{credentials:"same-origin"}).then(r=>r.json()).then(d=>{
+ show(d.error?{message:"Sign in first to taste Fun Zone free: 5 quiz questions, 1 practice battle, avatar and streak preview today."}:d)}).catch(()=>{});
+function claim(kind){fetch("/api/v1/fun/tasting/claim",{method:"POST",credentials:"same-origin",
+ headers:{"Content-Type":"application/json","X-CSRF-Token":csrf()},
+ body:JSON.stringify({kind:kind})}).then(r=>r.json()).then(show).catch(()=>{})}
+document.getElementById("tasteQuiz").onclick=()=>claim("quiz");
+document.getElementById("tasteBattle").onclick=()=>claim("battle");
+document.getElementById("tasteAvatar").onclick=()=>{claim("avatar_preview");
+ var a=document.getElementById("avatar");if(a)a.scrollIntoView({behavior:"smooth"})};
+})();
+</script>
 <section class="card" id="daily-challenge"><h2>Daily challenge — five minutes can save your streak</h2>
 <p class="muted" id="dailyMeta">A few quick questions, made for phone-only study. Finish today and protect your streak — even on a busy day, even with small data.</p>
 <div id="dailyBody" aria-live="polite"><p class="muted">Preparing today's challenge for you…</p></div>

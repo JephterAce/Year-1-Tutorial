@@ -5,7 +5,8 @@ from help_bot import answer
 class HelpBotTests(unittest.TestCase):
     def test_prices_exact(self):
         r = answer("how much is podcast")
-        self.assertIn("₦2,000", r["reply"])
+        self.assertIn("₦1,999", r["reply"])
+        self.assertIn("₦49,999", r["reply"])
         self.assertFalse(r["escalate"])
 
     def test_topic_suggestions(self):

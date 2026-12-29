@@ -19,7 +19,7 @@ def buttons(markup):
 
 class FunZoneHubTest(unittest.TestCase):
     def setUp(self):
-        for t in ("subs","users","emails","scores","birthdays","partners","ai_usage","suggestions","avatars","meta"):
+        for t in ("subs","users","emails","scores","birthdays","partners","ai_usage","suggestions","avatars","meta","taste_usage"):
             try: app.db(f"DELETE FROM {t}")
             except Exception: pass
         self.sent = []
@@ -99,7 +99,8 @@ class FunZoneHubTest(unittest.TestCase):
         self.assertEqual(app._sessions[42]["kind"], "quiz")
 
     def test_nonmember_paid_gate_upsell_with_free_option(self):
-        for action in ("cbt","mock","viva","battle","tutor","certificate","studyplan","offline","cv"):
+        # cbt/mock/viva/battle/tutor now give a limited free taste first (see test_free_tasting)
+        for action in ("certificate","studyplan","offline","cv"):
             self.sent.clear(); app._sessions.clear()
             app.handle_funzone_callback(42, action)
             self.assertNotIn(42, app._sessions, action)

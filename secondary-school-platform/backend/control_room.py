@@ -68,6 +68,11 @@ def build_actions(s):
                      "count": n["flagged"],
                      "detail": "Restore, pin or ban with one tap.",
                      "target": "modFlagged"})
+    if n.get("payouts_pending"):
+        acts.append({"priority": 4, "label": "Side Hustle payouts pending",
+                     "count": n["payouts_pending"],
+                     "detail": "Check fraud flags and bank details, approve, pay, mark paid.",
+                     "target": "sideHustleAdmin"})
     if n["showcase_waiting"]:
         acts.append({"priority": 4, "label": "Showcase work waiting",
                      "count": n["showcase_waiting"],
@@ -273,6 +278,20 @@ def control_room_summary(conn=None):
           FROM students WHERE is_synthetic_qa=false""")
         return {k: _int(v) for k, v in r.items()}
 
+    def referrals():
+        r=_one(conn,"""
+          SELECT (SELECT count(*) FROM referral_attributions) friends_joined,
+           (SELECT count(*) FROM referral_earnings) earnings,
+           (SELECT COALESCE(sum(amount_kobo),0) FROM referral_earnings WHERE status='held') held_kobo,
+           (SELECT COALESCE(sum(amount_kobo),0) FROM referral_earnings WHERE status='available') available_kobo,
+           (SELECT count(*) FROM referral_payouts WHERE status='requested') payouts_pending,
+           (SELECT COALESCE(sum(amount_kobo),0) FROM referral_payouts WHERE status='requested') payouts_pending_kobo,
+           (SELECT count(*) FROM referral_payouts WHERE status='approved') payouts_approved,
+           (SELECT COALESCE(sum(amount_kobo),0) FROM referral_payouts WHERE status='paid') paid_kobo,
+           (SELECT count(*) FROM referral_earnings WHERE cardinality(fraud_flags)>0) flagged,
+           (SELECT count(*) FROM referral_wallets WHERE frozen_at IS NOT NULL) frozen_wallets""")
+        return {k:_int(v) for k,v in r.items()}
+
     def system():
         r = _one(conn, "SELECT count(*) tables FROM information_schema.tables "
                        "WHERE table_schema='public'")
@@ -315,6 +334,10 @@ def control_room_summary(conn=None):
                                               "new_7d": 0}),
         "parents": sec(parents, {"parent_emails": 0,
                                       "consent_granted": 0}),
+        "referrals": sec(referrals, {"friends_joined":0,"earnings":0,
+            "held_kobo":0,"available_kobo":0,"payouts_pending":0,
+            "payouts_pending_kobo":0,"payouts_approved":0,"paid_kobo":0,
+            "flagged":0,"frozen_wallets":0}),
         "system": sec(system, {"database": "unknown", "tables": 0,
                                     "note": ""}),
     }
@@ -323,6 +346,8 @@ def control_room_summary(conn=None):
         s["certificates"]["pending_email"]
     s["needs_you"]["suggestions_new"] = s["suggestions"]["new"]
     s["needs_you"]["expiring_7d"] = s["students"]["expiring_7d"]
+    s["needs_you"]["payouts_pending"] = s["referrals"].get("payouts_pending",0)
+    s["needs_you"]["referral_flagged"] = s["referrals"].get("flagged",0)
     s["expected_of_you_today"] = build_actions(s)
     s["headline"] = headline(s)
     s["trends"] = {

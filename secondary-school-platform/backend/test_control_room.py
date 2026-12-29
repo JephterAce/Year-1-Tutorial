@@ -66,6 +66,12 @@ class FakeConn:
             return FakeCursor([{"total": 8, "new": 3, "new_7d": 2}])
         if "guardian_consent_status" in sql:
             return FakeCursor([{"parent_emails": 10, "consent_granted": 4}])
+        if "referral_attributions" in sql:
+            return FakeCursor([{"friends_joined": 9, "earnings": 4,
+                                "held_kobo": 500000, "available_kobo": 300000,
+                                "payouts_pending": 2, "payouts_pending_kobo": 400000,
+                                "payouts_approved": 1, "paid_kobo": 200000,
+                                "flagged": 1, "frozen_wallets": 0}])
         if "information_schema" in sql:
             return FakeCursor([{"tables": 60}])
         return FakeCursor([{}])

@@ -52,6 +52,21 @@ section[id],div[id^='mod']{scroll-margin-top:86px}h3{font-size:20px;margin:22px 
 <p><small>Actions are below this summary: approve draft, answer, restore, pin, feature, unmute or unban. One tap each, no codes.</small></p>
 </section></main>
 <script>function goSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}</script>
+<section class="control" id="sideHustleAdmin" aria-label="Side Hustle payouts">
+<h2>Side Hustle payouts</h2>
+<p>Earn even if not currently subscribed. Check fraud flags, duplicate bank and name mismatch before manual payout. Manual refunds outside Paystack do not auto-reverse.</p>
+<div id="shList">Loading payouts...</div><div id="shFlagged"></div><div id="shWallets"></div>
+</section>
+<script>
+const shCsrf=()=>{const m=document.cookie.match(/learnwise_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):""};
+async function shAct(action,payout_id,student_id){await fetch('/api/v1/admin/side-hustle/action',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':shCsrf()},body:JSON.stringify({action,payout_id,student_id})});shLoad()}
+async function shLoad(){const r=await fetch('/api/v1/admin/side-hustle',{credentials:'same-origin'});const d=await r.json();
+ const money=k=>'₦'+(k/100).toLocaleString();
+ shList.innerHTML='<h3>Payout requests</h3>'+((d.payouts||[]).map(p=>'<p><b>'+money(p.amount_kobo)+'</b> '+p.status+' — '+(p.display_name||'')+' '+(p.email||'')+'<br>'+(p.bank_name||'')+' '+(p.account_number||'')+' '+(p.account_name||'')+'<br><button onclick="shAct(\'approve\',\''+p.id+'\')">Approve</button> <button onclick="shAct(\'mark_paid\',\''+p.id+'\')">Mark paid</button> <button onclick="shAct(\'reject\',\''+p.id+'\')">Reject</button></p>').join('')||'<p>No payouts yet.</p>');
+ shFlagged.innerHTML='<h3>Flagged earnings</h3>'+((d.flagged_earnings||[]).map(e=>'<p>'+money(e.amount_kobo)+' '+(e.fraud_flags||[]).join(', ')+' — '+(e.email||'')+'</p>').join('')||'<p>None.</p>');
+ shWallets.innerHTML='<h3>Wallets</h3>'+((d.wallets||[]).map(w=>'<p>'+(w.display_name||'')+' '+(w.email||'')+(w.frozen_at?' FROZEN':'')+' <button onclick="shAct(\''+(w.frozen_at?'unfreeze':'freeze')+'\',null,\''+w.student_id+'\')">'+(w.frozen_at?'Unfreeze':'Freeze')+'</button></p>').join('')||'<p>None yet.</p>');}
+shLoad();
+</script>
 <main id="chat" aria-live="polite" style="padding-top:0"></main>
 <form class="bar" id="form"><input id="text" autocomplete="off"
  placeholder="Type plain English, e.g. give free access to a@b.com for 30 days">

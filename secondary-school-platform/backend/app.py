@@ -235,6 +235,13 @@ def register():
             referral_source=data.get("referral_source"),
             require_profile=True,
         )
+        try:
+            from database import connection as _c
+            from side_hustle import attribute as _attr
+            with _c() as _conn:
+                _attr(_conn, result["student"]["id"], data.get("ref") or data.get("referral_code"), result["student"]["email"])
+        except Exception:
+            pass  # Side Hustle attribution never blocks registration
         send_identity_link(result["student"]["email"], result["verification_token"], "verify")
         if result.get("guardian_token") and result.get("guardian_email"):
             send_guardian_invite(
@@ -2591,6 +2598,63 @@ def admin_refinery_community_moderate(post_id):
     except Exception:
         app.logger.exception("Refinery moderation failed")
         return jsonify({"error": "moderation_unavailable"}), 503
+
+
+# --- Side Hustle referrals: earn even if not currently subscribed ---
+@app.get("/side-hustle")
+@app.get("/wallet")
+@app.get("/side-hustle.html")
+def side_hustle_page():
+    return send_from_directory(_FRONTEND_DIR, "side-hustle.html")
+
+@app.get("/api/v1/side-hustle/wallet")
+def side_hustle_wallet():
+    student=_current_student()
+    if not student: return jsonify({"error":"sign_in_first","message":"Sign in first. You earn even if you are not currently subscribed."}),401
+    from side_hustle import wallet
+    try: return jsonify(wallet(student["student_id"])),200
+    except Exception:
+        app.logger.exception("Side Hustle wallet failed")
+        return jsonify({"error":"side_hustle_unavailable"}),503
+
+@app.post("/api/v1/side-hustle/bank")
+def side_hustle_bank():
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    from side_hustle import SideHustleError, save_bank
+    try: return jsonify(save_bank(student["student_id"], request.get_json(silent=True) or {})),200
+    except SideHustleError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
+
+@app.post("/api/v1/side-hustle/payout")
+def side_hustle_payout():
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    from side_hustle import SideHustleError, request_payout
+    data=request.get_json(silent=True) or {}
+    amt=data.get("amount_kobo")
+    if amt is None and data.get("amount_naira") is not None:
+        amt=int(float(data["amount_naira"])*100)
+    try: return jsonify(request_payout(student["student_id"], amt)),201
+    except SideHustleError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
+
+@app.get("/api/v1/admin/side-hustle")
+def admin_side_hustle():
+    session,error=_broadcast_admin()
+    if error: return error
+    from side_hustle import admin_dashboard
+    try: return jsonify(admin_dashboard()),200
+    except Exception: return jsonify({"error":"side_hustle_unavailable","payouts":[],"flagged_earnings":[],"wallets":[]}),503
+
+@app.post("/api/v1/admin/side-hustle/action")
+def admin_side_hustle_action():
+    session,error=_broadcast_admin(require_csrf=True)
+    if error: return error
+    from side_hustle import SideHustleError, admin_action
+    data=request.get_json(silent=True) or {}
+    try:
+        return jsonify(admin_action(data.get("action"), payout_id=data.get("payout_id"),
+            student_id=data.get("student_id"), note=data.get("note"))),200
+    except SideHustleError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
 
 @app.get("/api/v1/admin/control-room-summary")
 def admin_control_room_summary():

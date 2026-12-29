@@ -463,6 +463,13 @@ def fulfil_verified_payment(reference, verified_transaction):
                 product_label = "%s audio - %s" % (
                     "Podcast" if audio_style == "podcast" else "Normal",
                     payment["title"])
+        try:
+            from side_hustle import credit_first_payment
+            with conn.transaction():  # savepoint: missing 046 cannot poison fulfilment
+                credit_first_payment(conn, payment["id"], payment["student_id"],
+                                     payment["amount_kobo"])
+        except Exception:
+            pass  # referral credit must never break verified fulfilment
         email_payload = {
             "reference": reference,
             "amount_major": verified_transaction["amount_kobo"] / 100,

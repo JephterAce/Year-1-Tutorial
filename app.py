@@ -2772,9 +2772,70 @@ def daily_funzone_posts():
 _seen = deque(maxlen=1000)
 
 
+
+# ================= Group -> private bot deep links =================
+# Fun Zone (quiz/perks/help) runs inside the private bot chat, where
+# buttons, answers and payment state belong to one student. Groups are
+# for discussion/announcements, so group commands reply with one clear
+# button that opens the right place in @Ustpaymentbot.
+GROUP_DEEP_LINKS = {
+    "/funzone": ("funzone", "OPEN FUN ZONE IN BOT",
+                 "<b>Fun Zone opens inside the bot chat</b>, my friend - not here in the group.\n\n"
+                 "This group is for discussion and announcements. Tap the button below, "
+                 "then tap <b>CHOOSE MY AVATAR</b> and <b>BEGIN YOUR JOURNEY</b> on the card."),
+    "/quiz": ("quiz", "START DAILY QUIZ IN BOT",
+              "<b>Daily Quiz opens inside the bot chat</b>, so your answers and score stay yours.\n\n"
+              "Tap the button below and your quiz begins there at once."),
+    "/perks": ("perks", "SEE PERKS IN BOT",
+               "<b>Fun Zone perks open inside the bot chat.</b>\n\n"
+               "Tap the button below to see every free and Pass perk, then begin your journey."),
+    "/help": ("help", "OPEN HELP IN BOT",
+              "<b>Help opens inside the bot chat.</b>\n\n"
+              "Tap the button below for packages, payment help and Fun Zone guidance."),
+    "/start": ("start", "OPEN BOT",
+               "<b>Welcome.</b> Your lessons, Fun Zone and payment all live inside the bot chat.\n\n"
+               "This group is for discussion and announcements. Tap the button below to begin."),
+}
+
+
+def known_group_ids():
+    return {int(pkg["group_id"]) for pkg in PACKAGES.values()
+            if str(pkg["group_id"]).strip("-").isdigit()}
+
+
+def handle_group_command(msg):
+    """Reply in known PSB groups with a deep-link button to the private
+    bot. Returns True if handled. Unknown groups/commands: silence."""
+    chat = msg.get("chat") or {}
+    if chat.get("type") not in ("group", "supergroup"):
+        return False
+    if chat.get("id") not in known_group_ids():
+        return False
+    frm = msg.get("from") or {}
+    if not frm.get("id") or frm.get("is_bot"):
+        return False
+    text = (msg.get("text") or "").strip()
+    if not text.startswith("/"):
+        return False
+    token = text.split()[0].lower()
+    cmd, _, suffix = token.partition("@")
+    if suffix and suffix not in ("ustpaymentbot", (BOT_USERNAME or "").lower()):
+        return False  # command addressed to another bot
+    entry = GROUP_DEEP_LINKS.get(cmd)
+    if not entry:
+        return False
+    param, label, body = entry
+    name = esc(frm.get("first_name") or "friend")
+    send(chat["id"], f"{name}, {body}",
+         {"inline_keyboard": [[{"text": label,
+                                "url": f"https://t.me/Ustpaymentbot?start={param}"}]]})
+    return True
+
+
 def on_message(msg):
     if msg.get("chat", {}).get("type") != "private":
-        spam_check(msg)  # level groups only; no-op elsewhere
+        if not spam_check(msg):  # spam protection first, unchanged
+            handle_group_command(msg)  # known groups: deep-link to bot
         return
     frm = msg.get("from") or {}
     uid = frm.get("id")
@@ -2804,7 +2865,18 @@ def on_message(msg):
             if tok.startswith("ref_") and tok[4:].isdigit() and int(tok[4:]) != uid:
                 db("INSERT OR IGNORE INTO referrals (referee,referrer,created) VALUES (?,?,?)",
                    (uid, int(tok[4:]), now().isoformat()))
-        do_start(uid, frm)
+        # Deep links from groups: open the exact place, no hunting.
+        param = rest[0].lower() if rest else ""
+        if param == "funzone":
+            do_funzone_hub(uid)
+        elif param == "quiz":
+            start_drill(uid, "cbt", 5) if has_funzone(uid) else _free_quiz(uid)
+        elif param == "perks":
+            do_perks(uid)
+        elif param == "help":
+            do_help(uid)
+        else:
+            do_start(uid, frm)
     elif cmd == "/profile" or text == PROFILE_BTN:
         do_profile(uid)
     elif cmd == "/suggest" or text == SUGGEST_BTN:
@@ -3249,6 +3321,12 @@ def setup():
             {"command": "students", "description": "Students summary at a glance"},
             {"command": "exportstudents", "description": "Download full student database"},
             {"command": "start", "description": "Student view / welcome"}])
+    tg("setMyCommands", scope={"type": "all_group_chats"}, commands=[
+        {"command": "funzone", "description": "Open Fun Zone in the bot chat"},
+        {"command": "quiz", "description": "Start Daily Quiz in the bot chat"},
+        {"command": "perks", "description": "See Fun Zone perks in the bot chat"},
+        {"command": "help", "description": "Open help in the bot chat"},
+        {"command": "start", "description": "Open the bot"}])
     tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])
     tg("setMyDescription", description=(f"Welcome home to {BUSINESS}. If PSB notes have ever scattered your head, start here: audio lessons, notes, video aids and a family that understands. Subscribe per level for instant access to that level's group and materials channel. Tap Start to begin.")[:500])
     if PUBLIC_URL:

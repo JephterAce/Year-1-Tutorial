@@ -179,6 +179,8 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS wallet_freezes (tg_id INTEGER PRIMARY KEY, reason TEXT, created TEXT)",
     "CREATE TABLE IF NOT EXISTS script_usage (audience TEXT, pool TEXT, idx INTEGER, cycle INTEGER DEFAULT 0, used_at TEXT, PRIMARY KEY (audience, pool, idx, cycle))",
     "CREATE TABLE IF NOT EXISTS taste_usage (tg_id INTEGER, feature TEXT, period TEXT, count INTEGER DEFAULT 0, PRIMARY KEY (tg_id, feature, period))",
+    "CREATE TABLE IF NOT EXISTS helpers (tg_id INTEGER PRIMARY KEY, points INTEGER DEFAULT 0, answers INTEGER DEFAULT 0, thanks INTEGER DEFAULT 0, updated TEXT)",
+    "CREATE TABLE IF NOT EXISTS mod_queue (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, chat_id INTEGER, category TEXT, text TEXT, draft TEXT, status TEXT DEFAULT 'open', created TEXT)",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
 ):
     db(_ddl)
@@ -1170,7 +1172,9 @@ def admin_markup():
         [{"text": "Export members", "callback_data": "a:export"},
          {"text": "Backup", "callback_data": "a:backup"}],
         [{"text": "Announce new drop", "callback_data": "a:newdrop"},
-         {"text": "Side Hustle payouts", "callback_data": "a:payouts"}]]}
+         {"text": "Side Hustle payouts", "callback_data": "a:payouts"}],
+        [{"text": "Moderator queue", "callback_data": "a:modqueue"},
+         {"text": "Top helpers", "callback_data": "a:helpers"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -1482,6 +1486,8 @@ def handle_admin_callback(uid, data):
         _admin_state.pop(uid, None)
         send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
         return True
+    if data.startswith("mod:"):
+        handle_mod_callback(uid,data); return True
     if data.startswith("adm:pay:"):
         handle_payout_admin(uid,data); return True
     if data.startswith("adm:choose:") and st:
@@ -1550,6 +1556,10 @@ def handle_admin_plain(uid, text):
         else:
             start_admin_flow(uid, "find")
         return True
+    if "moderator" in low or "queue" in low or "unanswered" in low:
+        send(uid,mod_queue_text(),mod_queue_markup()); return True
+    if "top helper" in low or "helpers" in low:
+        send(uid,helpers_text(),admin_markup()); return True
     if "new drop" in low or "announce drop" in low:
         _ask_newdrop_year(uid); return True
     if any(x in low for x in (" broadcast", " announce", " message everyone", " message all",
@@ -1720,6 +1730,214 @@ def admin_command(uid, cmd, rest, arg_text):
 
 
 
+# ================= Community growth + light auto-answer =================
+def helper_badge(points):
+    return ("Community Champion" if points>=50 else "Top Helper" if points>=25 else
+            "Helpful Scholar" if points>=10 else "Rising Helper" if points>=3 else "New Helper")
+def helper_points(uid):
+    r=db("SELECT points FROM helpers WHERE tg_id=?",(uid,),"one"); return r["points"] if r else 0
+def award_helper(uid, pts, kind="answers"):
+    if not uid or uid in ADMIN_IDS: return 0
+    col="thanks" if kind=="thanks" else "answers"
+    db(f"INSERT INTO helpers (tg_id,points,{col},updated) VALUES (?,?,1,?) ON CONFLICT(tg_id) DO UPDATE SET points=points+excluded.points,{col}={col}+1,updated=excluded.updated",
+       (uid,pts,now().isoformat()))
+    audit(uid,"helper_award",uid,f"{pts} {kind}")
+    return helper_points(uid)
+def helpers_text(limit=10):
+    rows=db("SELECT * FROM helpers WHERE points>0 ORDER BY points DESC LIMIT ?",(limit,),"all")
+    if not rows: return "<b>Top Helpers</b>\n\nNo helper points yet. Answer a course mate in Questions and Answers, earn points, and claim your badge here."
+    return "<b>Top Helpers - community champions</b>\n\n"+"\n".join(
+        f"    {i}. {esc(avatar_label(r['tg_id']))} - {r['points']} points, {r['answers']} answers, badge: <b>{helper_badge(r['points'])}</b>"
+        for i,r in enumerate(rows,1))+"\n\nHelp in Questions and Answers to rise. Badges: Rising Helper 3, Helpful Scholar 10, Top Helper 25, Community Champion 50."
+def welcome_new_member(chat_id, level, user):
+    uid=user.get("id"); name=esc(user.get("first_name") or "friend")
+    record_user(user)
+    send(chat_id, f"Welcome home, <a href=\"tg://user?id={uid}\">{name}</a>. You are now inside the PSB Year {level} family.\n\n"
+        "<b>Your first steps:</b>\n"
+        "    1. Open your materials channel for audio, notes and video aids, course by course.\n"
+        "    2. Use the topics above: Announcements, Recordings and Materials, Group Chat, Questions and Answers, Practicals.\n"
+        "    3. Open the bot, choose your avatar, and play today's free Daily Quiz to start your streak.\n"
+        "    4. Ask questions in Questions and Answers - helping others earns Top Helper badges.\n\n"
+        "We are glad you are here. Small daily steps, big exam results.",
+        {"inline_keyboard":[[{"text":"OPEN FUN ZONE IN BOT","url":"https://t.me/Ustpaymentbot?start=funzone"}],
+                            [{"text":"SEE OFFERS","url":"https://t.me/Ustpaymentbot?start=offers"}]]})
+    audit(uid,"welcome",uid,f"year{level}")
+    return True
+
+_AUTO_QA=[
+ ("prices",("how much","price","cost","how do i pay","payment","subscribe","join psb","register"),
+  "Prices are clear, my friend: Year Monthly "+naira(PACKAGES[1]['price'])+"/month, Semester "+naira(PRICE_SEMESTER)+" for 3 months (best value), Year + Fun Zone Bundle "+naira(PRICE_BUNDLE)+"/month, Fun Zone Pass "+naira(PRICE_FUNZONE)+"/month. Tap Offers in the bot and type the number you want.","offers","SEE OFFERS IN BOT"),
+ ("start",("how do i start","where do i start","how to start","new here","just joined","first step"),
+  "Welcome home. First steps: open your materials channel, pick one course, listen to one audio lesson, then play the free Daily Quiz in the bot to start your streak. Small steps daily.","funzone","START IN BOT"),
+ ("lessons",("where are the lessons","where is the audio","materials channel","notes","video aids","recordings","lessons"),
+  "Your audio lessons, notes and video aids live in your Year materials channel, arranged course by course. In this community, check Recordings and Materials topic for guidance.","start","OPEN BOT"),
+ ("funzone",("fun zone","funzone","daily quiz","cbt","battle","ai tutor","mock exam","viva"),
+  "Fun Zone lives inside the bot chat: Daily Quiz free, plus CBT drilling, battles, AI Tutor, mock and viva on the Pass. Tap below, choose your avatar, begin your journey.","funzone","OPEN FUN ZONE IN BOT"),
+ ("sidehustle",("side hustle","sidehustle","earn money","referral","wallet","payout"),
+  "Side Hustle: share your link, a friend makes their first payment, 10% enters your wallet plus 7 days free. You can earn even if not subscribed. Payout from "+naira(2000)+".","sidehustle","OPEN SIDE HUSTLE IN BOT"),
+ ("offers",("offers","packages","bundle","semester plan","exam crash","practical mastery","siwes"),
+  "Everything sits in one numbered Offers list in the bot: 1 Semester, 2 Monthly, 3 Bundle, 4 Fun Zone, 5 Exam Crash, 6 Practical, 7 SIWES/Project, 8 Side Hustle. Tap a number or type it.","offers","SEE OFFERS IN BOT"),
+]
+_auto_seen={}
+def classify_question(text):
+    low=" "+(text or "").lower()+" "
+    for cat,keys,ans,param,label in _AUTO_QA:
+        if any(k in low for k in keys): return cat,ans,param,label
+    return None
+def _is_question(text):
+    t=(text or "").strip().lower()
+    return t.endswith("?") or t.startswith(("how ","where ","when ","why ","what ","can i","please help","help me","i need help"))
+def queue_unanswered(uid, chat_id, text, category="question"):
+    urgent = any(k in (text or "").lower() for k in ("paid but","payment failed","scam","fraud","password","threat","harass"))
+    cat = "urgent" if urgent else category
+    draft=("Thank you for asking, my friend. I have noted this and the admin will answer you here shortly. "
+           "Meanwhile, tap Help in the bot for packages, payment and Fun Zone guidance.")
+    db("INSERT INTO mod_queue (tg_id,chat_id,category,text,draft,created) VALUES (?,?,?,?,?,?)",
+       (uid,chat_id,cat,(text or "")[:500],draft,now().isoformat()))
+    qid=db("SELECT last_insert_rowid() id",(),"one")["id"]
+    audit(uid,"mod_queue",uid,f"#{qid} {cat}")
+    if urgent:
+        alert_admins(f"<b>Urgent moderator queue #{qid}</b>\n{label(uid)} (<code>{uid}</code>): {esc((text or '')[:300])}\nOpen REFINERY, Moderator queue.")
+    return qid
+def group_auto_answer(msg):
+    """Cheap auto-answer in known groups; duplicate questions merged/throttled."""
+    chat=msg.get("chat") or {}; chat_id=chat.get("id")
+    if chat.get("type") not in ("group","supergroup") or chat_id not in known_group_ids(): return False
+    frm=msg.get("from") or {}; uid=frm.get("id")
+    if not uid or frm.get("is_bot") or uid in ADMIN_IDS: return False
+    text=(msg.get("text") or "").strip()
+    if not text or text.startswith("/"): return False
+    # Top-helper credit: substantive reply, or thanks to a helper
+    reply=msg.get("reply_to_message") or {}
+    rfrom=(reply.get("from") or {}).get("id")
+    low=text.lower()
+    if rfrom and rfrom!=uid and any(k in low for k in ("thank","thanks","correct","well done","helpful")):
+        pts=award_helper(rfrom,2,"thanks")
+        send(chat_id,f"Beautiful. {esc((reply.get('from') or {}).get('first_name') or 'Helper')} earned Top Helper points for helping. Badge now: <b>{helper_badge(pts)}</b> ({pts} points). Keep lifting each other, family.")
+        return True
+    if reply and rfrom and rfrom!=uid and len(text)>=40 and _is_question(reply.get("text") or ""):
+        award_helper(uid,1,"answers")
+    hit=classify_question(text)
+    if hit:
+        cat,ans,param,label=hit
+        key=(chat_id,cat); ts=float(msg.get("date") or time.time())
+        last,count=_auto_seen.get(key,(0,0))
+        if ts-last<600:
+            _auto_seen[key]=(ts,count+1)
+            if count+1 in (2,5):
+                send(chat_id,f"Family, this {cat} question has come up {count+1} times in a few minutes - the answer just above covers it. One answer, everybody benefits.")
+            return True
+        _auto_seen[key]=(ts,1)
+        name=esc(frm.get("first_name") or "friend")
+        send(chat_id,f"{name}, {ans}",{"inline_keyboard":[[{"text":label,"url":f"https://t.me/Ustpaymentbot?start={param}"}]]})
+        audit(uid,"auto_answer",uid,cat)
+        return True
+    if _is_question(text) and len(text)>=12:
+        # rate limit queue spam: max 3 open per user
+        open_n=db("SELECT COUNT(*) c FROM mod_queue WHERE tg_id=? AND status='open'",(uid,),"one")["c"]
+        if open_n<3:
+            queue_unanswered(uid,chat_id,text)
+            send(chat_id,"Good question, my friend. I have passed it to the admin queue so it gets a proper answer, not a rushed one. Watch this space.")
+        return True
+    return False
+def private_auto_answer(uid,text):
+    hit=classify_question(text)
+    if hit and _is_question(text):
+        cat,ans,param,label=hit
+        send(uid,ans,student_markup()); audit(uid,"auto_answer_private",uid,cat); return True
+    return False
+def mod_queue_text():
+    rows=db("SELECT * FROM mod_queue WHERE status='open' ORDER BY CASE category WHEN 'urgent' THEN 0 ELSE 1 END,id LIMIT 10",(),"all")
+    if not rows: return "<b>Moderator queue</b>\n\nAll clear, Emmanuel. No unanswered questions waiting."
+    lines=["<b>Moderator queue - unanswered questions</b>",""]
+    for r in rows:
+        lines.append(f"    #{r['id']} [{r['category']}] {label(r['tg_id'])}: {esc((r['text'] or '')[:160])}")
+        lines.append(f"        Draft: {esc((r['draft'] or '')[:160])}")
+    lines.append("\nTap Approve draft to send it, or Dismiss.")
+    return "\n".join(lines)
+def mod_queue_markup():
+    rows=db("SELECT id FROM mod_queue WHERE status='open' ORDER BY id LIMIT 5",(),"all")
+    kb=[[{"text":f"Approve draft #{r['id']}","callback_data":f"mod:approve:{r['id']}"},
+         {"text":f"Dismiss #{r['id']}","callback_data":f"mod:dismiss:{r['id']}"}] for r in rows]
+    kb.append([{"text":"Back to REFINERY","callback_data":"mod:back"}])
+    return {"inline_keyboard":kb}
+def handle_mod_callback(uid,data):
+    if data=="mod:back": do_admin_menu(uid); return True
+    parts=data.split(":")
+    if len(parts)==3 and parts[1] in ("approve","dismiss") and parts[2].isdigit():
+        qid=int(parts[2]); r=db("SELECT * FROM mod_queue WHERE id=? AND status='open'",(qid,),"one")
+        if not r: send(uid,"That queue item is already handled, Emmanuel.",admin_markup()); return True
+        if parts[1]=="approve":
+            target=r["chat_id"] if r["chat_id"] and str(r["chat_id"]).startswith("-") else r["tg_id"]
+            send(target,r["draft"])
+            db("UPDATE mod_queue SET status='answered' WHERE id=?",(qid,))
+            audit(uid,"mod_draft_approved",r["tg_id"],f"#{qid}")
+            send(uid,f"Done. Draft #{qid} sent.",admin_markup())
+        else:
+            db("UPDATE mod_queue SET status='dismissed' WHERE id=?",(qid,))
+            audit(uid,"mod_dismissed",r["tg_id"],f"#{qid}")
+            send(uid,f"Dismissed #{qid}.",admin_markup())
+        return True
+    return False
+def inactive_nudge_job():
+    sent=0; t=today()
+    for r in db("SELECT * FROM users WHERE blocked=0 AND last_active IS NOT NULL",(),"all"):
+        uid=r["tg_id"]
+        if uid in ADMIN_IDS: continue
+        try: days=(t-datetime.fromisoformat(r["last_active"]).date()).days
+        except Exception: continue
+        if days not in (3,7,14): continue
+        k=f"inactive_nudge:{uid}:{days}:{r['last_active'][:10]}"
+        if db("SELECT v FROM meta WHERE k=?",(k,),"one"): continue
+        name=esc(r["first_name"] or "friend")
+        if days==3:
+            text=f"Welcome again, {name}. Your first steps are waiting: one audio lesson, one free Daily Quiz, one small win today. Tap Fun Zone and begin your journey."
+        elif days==7:
+            text=f"We miss you, {name}. One week away can scatter momentum, but one quiz today brings you back. Your streak and your people are waiting."
+        else:
+            text=f"{name}, it has been two weeks. No shame, only a fresh start: play today's Daily Quiz, check Offers, and let Side Hustle earn while you read. Come back home."
+        if send(uid,text,{"inline_keyboard":[[{"text":"Play Daily Quiz","callback_data":"fz:quiz"}],[{"text":"See Offers","callback_data":"stu:offers"}]]}): sent+=1
+        db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,t.isoformat()))
+    return sent
+def challenge_prompt_job():
+    t=today()
+    if t.weekday() not in (2,5): return False  # Wed + Sat
+    k=f"challenge_prompt:{t.isoformat()}"
+    if db("SELECT v FROM meta WHERE k=?",(k,),"one"): return False
+    prompts=["<b>Midweek Challenge, family.</b> Play today's Daily Quiz, keep your streak alive, and answer one course mate in Questions and Answers to earn Top Helper points.",
+             "<b>Weekend Challenge, champions.</b> One mock or CBT drill, one helpful answer to a course mate, one friend invited through Side Hustle. Small actions, big growth."]
+    text=prompts[0] if t.weekday()==2 else prompts[1]
+    markup={"inline_keyboard":[[{"text":"OPEN FUN ZONE IN BOT","url":"https://t.me/Ustpaymentbot?start=funzone"}],
+                               [{"text":"SIDE HUSTLE - EARN 10%","url":"https://t.me/Ustpaymentbot?start=sidehustle"}]]}
+    for lvl in (1,2,3,4):
+        gid=PACKAGES[lvl]["group_id"]
+        if gid: send(gid,text,markup)
+    db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,t.isoformat()))
+    return True
+def showcase_job():
+    t=today()
+    if t.weekday()!=0: return False
+    week=t.strftime("%G-W%V"); k=f"showcase_week:{week}"
+    if db("SELECT v FROM meta WHERE k=?",(k,),"one"): return False
+    top=db("SELECT * FROM scores WHERE points>0 ORDER BY points DESC LIMIT 3",(),"all")
+    helpers=db("SELECT * FROM helpers WHERE points>0 ORDER BY points DESC LIMIT 3",(),"all")
+    if not top and not helpers: return False
+    lines=["<b>PSB Showcase - stars of the week</b>",""]
+    if top:
+        lines.append("<b>Top students</b>")
+        lines += [f"    {i}. {esc(avatar_label(r['tg_id']))} - {r['points']} points, {streak_of(r['tg_id'])}-day streak" for i,r in enumerate(top,1)]
+    if helpers:
+        lines.append("<b>Top helpers</b>")
+        lines += [f"    {i}. {esc(avatar_label(r['tg_id']))} - {r['points']} helper points, badge {helper_badge(r['points'])}" for i,r in enumerate(helpers,1)]
+    lines.append("\nYour name can be here next week: play daily, help others, keep your streak.")
+    markup={"inline_keyboard":[[{"text":"OPEN FUN ZONE IN BOT","url":"https://t.me/Ustpaymentbot?start=funzone"}]]}
+    for lvl in (1,2,3,4):
+        gid=PACKAGES[lvl]["group_id"]
+        if gid: send(gid,"\n".join(lines),markup)
+    db("INSERT OR IGNORE INTO meta (k,v) VALUES (?,?)",(k,t.isoformat()))
+    return True
+
+
 # ============================ Spam protection ============================
 # Level GROUPS only (never channels/private chats). Admins exempt.
 # The bot is a group admin, so Telegram delivers all group messages to it
@@ -1758,9 +1976,14 @@ _BAD_COLLAPSED = {_collapse(w) for w in _BAD_WORDS}
 
 def contains_link(text, entities=None):
     for e in entities or []:
-        if e.get("type") in ("url", "text_link"):
+        if e.get("type") == "text_link":
+            if "t.me/Ustpaymentbot" in (e.get("url") or ""):
+                continue
+            return True
+        if e.get("type") == "url":
             return True
     cleaned = _EMAIL_RE.sub(" ", text or "")  # sharing an email is not a link
+    cleaned = re.sub(r"(https?://)?(t\.me|telegram\.me)/Ustpaymentbot(\?\S*)?", " ", cleaned, flags=re.I)
     return bool(_LINK_RE.search(cleaned))
 
 
@@ -3396,8 +3619,14 @@ def on_message(msg):
             for lvl in (1,2,3,4):
                 if str(PACKAGES[lvl]["group_id"])==str(msg["chat"].get("id")):
                     db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(f"announce_thread:{lvl}",str(msg.get("message_id"))))
+        for _nm in (msg.get("new_chat_members") or []):
+            if not _nm.get("is_bot"):
+                for _lvl in (1,2,3,4):
+                    if str(PACKAGES[_lvl]["group_id"])==str(msg["chat"].get("id")):
+                        welcome_new_member(msg["chat"]["id"],_lvl,_nm)
         if not spam_check(msg):  # spam protection first, unchanged
-            handle_group_command(msg)  # known groups: deep-link to bot
+            if not handle_group_command(msg):
+                group_auto_answer(msg)
         return
     frm = msg.get("from") or {}
     uid = frm.get("id")
@@ -3489,6 +3718,8 @@ def on_message(msg):
             battle_menu(uid)
     elif cmd == "/leaderboard":
         send(uid, leaderboard_text())
+    elif cmd in ("/helpers","/tophelpers"):
+        send(uid, helpers_text())
     elif cmd == "/partner":
         do_partner(uid)
     elif cmd == "/tutor":
@@ -3570,6 +3801,12 @@ def on_message(msg):
         choose_offers(uid, parse_offer_numbers(text))
     elif handle_student_text(uid, text):
         pass
+    elif private_auto_answer(uid, text):
+        pass
+    elif _is_question(text) and uid not in ADMIN_IDS:
+        if db("SELECT COUNT(*) c FROM mod_queue WHERE tg_id=? AND status='open'",(uid,),"one")["c"]<3:
+            queue_unanswered(uid,uid,text)
+        send(uid,"Good question, my friend. I have passed it to the admin queue for a proper answer. Meanwhile, tap Help below for packages, payment and Fun Zone guidance.",student_markup())
     else:
         send(uid, "I hear you, my friend, and I want to help you well. I may not have understood that exact "
                   "sentence, but no wahala - tap what you need below, or type it simply, e.g. "
@@ -3642,6 +3879,8 @@ def on_callback(cq):
             do_funzone_hub(uid, (cq.get("message") or {}).get("message_id"))
         elif what == "help":
             do_help(uid)
+    elif data.startswith("mod:") and uid in ADMIN_IDS:
+        handle_mod_callback(uid,data)
     elif data.startswith("adm:") and uid in ADMIN_IDS:
         handle_admin_callback(uid, data)
     elif data.startswith("a:") and uid in ADMIN_IDS:
@@ -3658,6 +3897,10 @@ def on_callback(cq):
             _ask_broadcast_body(uid, "announce")
         elif what == "payouts":
             admin_payouts(uid)
+        elif what == "modqueue":
+            send(uid,mod_queue_text(),mod_queue_markup())
+        elif what == "helpers":
+            send(uid,helpers_text(),admin_markup())
         elif what == "newdrop":
             _ask_newdrop_year(uid)
         elif what == "stats":
@@ -3705,6 +3948,8 @@ def on_chat_member(cm):
         return
     sub = get_sub(uid, level)
     if sub and not sub["removed"] and parse_date(sub["expiry"]) >= today() - timedelta(days=GRACE_DAYS):
+        if "group" in chat_name:
+            welcome_new_member(int(chat_id),level,user)
         return
     who = f"{esc(user.get('first_name') or 'Someone')} (<code>{uid}</code>)"
     if GATEKEEPER:
@@ -3828,6 +4073,10 @@ def daily_job():
         winback_job()
     except Exception:
         err_alert("winback")
+    try:
+        inactive_nudge_job()
+    except Exception:
+        err_alert("inactive nudge")
     try:
         wallet_daily_reminder()
     except Exception:
@@ -3986,6 +4235,8 @@ def scheduler():
             group_notice_job()
             weekly_leaderboard_shoutout()
             streak_reminder_job()
+            challenge_prompt_job()
+            showcase_job()
         except Exception:
             err_alert("reconcile")
         try:
@@ -4020,6 +4271,7 @@ def setup():
         {"command": "battle", "description": "Flashcard battle 2-5 players"},
         {"command": "tutor", "description": "AI Tutor"},
         {"command": "leaderboard", "description": "Top scorers"},
+        {"command": "helpers", "description": "Top helpers and badges"},
         {"command": "partner", "description": "Study partner pairing"},
         {"command": "offers", "description": "Offers - all packages, numbered 1-8"},
         {"command": "sidehustle", "description": "Side Hustle - earn 10% cash plus 7 days"},

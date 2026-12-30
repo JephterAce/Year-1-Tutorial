@@ -303,6 +303,22 @@ def control_room_summary(conn=None):
            (SELECT count(*) FROM parent_refinery_entitlements) refinery_parents,
            (SELECT count(*) FROM parent_email_queue WHERE status='queued') emails_queued""")
         out.update({k: _int(v) for k, v in extra.items()})
+        try:
+            with conn.transaction():
+                lv = _one(conn, """
+                  SELECT count(*) FILTER (WHERE tech_level='beginner') tech_beginner,
+                   count(*) FILTER (WHERE tech_level='intermediate') tech_intermediate,
+                   count(*) FILTER (WHERE tech_level='expert') tech_expert
+                  FROM parent_links WHERE status IN('invited','active')""")
+                out.update({k: _int(v) for k, v in lv.items()})
+                st = _one(conn, """
+                  SELECT count(*) FILTER (WHERE tech_level='beginner') student_tech_beginner,
+                   count(*) FILTER (WHERE tech_level='intermediate') student_tech_intermediate,
+                   count(*) FILTER (WHERE tech_level='expert') student_tech_expert
+                  FROM students WHERE is_synthetic_qa=false""")
+                out.update({k: _int(v) for k, v in st.items()})
+        except Exception:
+            pass
         out["reminder"] = ("Reminder for Emmanuel: parents can pay for "
                            "Refinery tech skills for themselves. Mention "
                            "it in posts, videos and parent emails from "

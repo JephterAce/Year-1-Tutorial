@@ -517,7 +517,18 @@ def my_space(student_id):
     except Exception:
         progress = {"xp": None, "level": None, "streak_days": None}
     name = student.get("display_name") or "Champion"
+    tech = "beginner"
+    try:
+        with connection() as conn:
+            r = conn.execute("SELECT tech_level FROM students WHERE id=%s",
+                             (student_id,)).fetchone()
+            tech = (r or {}).get("tech_level") or tech
+    except Exception:
+        pass
+    from tech_level import guidance as _tg, question_payload as _tq
     return {
+        "tech_level": tech, "tech_guidance": _tg(tech),
+        "tech_question": _tq(tech),
         "section_name": "My Space",
         "twin_name": SECTION_NAME,
         "name": name, "class_level": student.get("class_level"),

@@ -233,6 +233,7 @@ def register():
             target_exam=data.get("target_exam"),
             target_exam_year=data.get("target_exam_year"),
             referral_source=data.get("referral_source"),
+            tech_level=data.get("tech_level"),
             require_profile=True,
         )
         try:
@@ -3008,6 +3009,14 @@ def my_parent_chat():
             return jsonify(chat_send_child(student["student_id"],
                                            data.get("body"))), 201
         return jsonify(chat_list_child(student["student_id"])), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/tech-level")
+def parents_tech_level():
+    from parents import set_parent_tech_level, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(set_parent_tech_level(
+        data.get("code"), data.get("tech_level"))), 200
     except ParentError as e: return _parent_error(e)
 
 @app.post("/api/v1/admin/live-avatar/action")

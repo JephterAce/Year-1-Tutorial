@@ -248,7 +248,14 @@ def parent_home(code):
         "parent_name": link.get("parent_name"),
         "student_name": link.get("display_name"),
         "class_level": link.get("class_level"),
-        "steps": PARENT_HOME_STEPS,
+        "steps": __import__("tech_level").adapt_steps(
+            PARENT_HOME_STEPS, link.get("tech_level")),
+        "tech_level": __import__("tech_level").clean_tech_level(
+            link.get("tech_level")),
+        "tech_question": __import__("tech_level").question_payload(
+            link.get("tech_level")),
+        "tech_guidance": __import__("tech_level").guidance(
+            link.get("tech_level")),
         "twin": {"style": twin.get("style") if twin else None,
                  "voice": twin.get("voice") if twin else None,
                  "live": progress["fun_zone_active"],
@@ -871,3 +878,20 @@ def notifications_child(student_id, mark_seen=False):
                 (student_id,))
             out["unread_count"] = out["badge"] = 0
         return out
+
+
+def set_parent_tech_level(code, tech_level):
+    from tech_level import clean_tech_level, guidance, question_payload
+    try:
+        level = clean_tech_level(tech_level, required=True)
+    except ValueError as exc:
+        raise ParentError("invalid_tech_level", str(exc))
+    with connection() as conn:
+        link = _link_by_code(conn, code)
+        conn.execute("UPDATE parent_links SET tech_level=%s, "
+                     "updated_at=now() WHERE id=%s", (level, link["id"]))
+        _audit(conn, link["student_id"], "parent_tech_level", level)
+    return {"tech_level": level, "tech_guidance": guidance(level),
+            "tech_question": question_payload(level),
+            "message": "Saved. We will guide you that way from now. "
+                       "Change it anytime here."}

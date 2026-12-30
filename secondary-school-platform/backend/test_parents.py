@@ -161,3 +161,34 @@ class T(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class TechLevelTests(unittest.TestCase):
+    def test_choices_never_pro(self):
+        from tech_level import CHOICES, QUESTION, clean_tech_level
+        self.assertEqual(QUESTION, "How well do you understand tech?")
+        self.assertEqual([c["label"] for c in CHOICES],
+                         ["Beginner", "Intermediate", "Expert"])
+        with self.assertRaises(ValueError):
+            clean_tech_level("pro", required=True)
+        self.assertEqual(clean_tech_level(None), "beginner")
+
+    def test_guidance_adapts_plain_always(self):
+        from tech_level import adapt_steps, guidance
+        steps = ["one", "two", "three", "four", "five"]
+        self.assertGreater(len(adapt_steps(steps, "beginner")),
+                           len(adapt_steps(steps, "intermediate")))
+        self.assertGreater(len(adapt_steps(steps, "intermediate")),
+                           len(adapt_steps(steps, "expert")))
+        for level in ("beginner", "intermediate", "expert"):
+            self.assertTrue(guidance(level)["plain_terms"])
+        self.assertIn("above", guidance("expert")["note"])
+
+    def test_wiring(self):
+        for f, needle in (
+                ("frontend/account.html", "How well do you understand tech?"),
+                ("frontend/index.html", "profileTechLevel"),
+                ("frontend/parents.html", "techLevel"),
+                ("backend/migrations/049_tech_level.sql", "tech_level"),
+                ("backend/control_room.py", "student_tech_beginner"),
+                ("backend/parents.py", "set_parent_tech_level")):
+            self.assertIn(needle, (ROOT / f).read_text(), f)

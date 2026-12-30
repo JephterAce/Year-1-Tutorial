@@ -71,6 +71,10 @@ def _present(row, migration_pending=False):
         result["age_years"] = result.get("declared_age_years")
     result["help_bot_avatar_url"] = help_bot_avatar_url(
         result.get("help_bot_avatar"))
+    from tech_level import clean_tech_level, guidance, question_payload
+    result["tech_level"] = clean_tech_level(result.get("tech_level"))
+    result["tech_guidance"] = guidance(result["tech_level"])
+    result["tech_question"] = question_payload(result["tech_level"])
     result["profile_migration_pending"] = bool(migration_pending)
     result["profile_complete"] = bool(
         result.get("full_name") and result.get("email")
@@ -141,6 +145,10 @@ def _validate_changes(changes):
             values["phone_number"] = clean_phone_number(changes["phone_number"])
         if "parent_email" in changes:
             values["parent_email"] = clean_parent_email(changes["parent_email"])
+        if "tech_level" in changes:
+            from tech_level import clean_tech_level
+            values["tech_level"] = clean_tech_level(
+                changes["tech_level"], required=True)
         birth = None
         if "date_of_birth" in changes or "age_years" in changes:
             birth = resolve_birth_details(
@@ -163,7 +171,7 @@ def update_profile(student_id, changes):
     allowed = {"display_name", "username", "bio", "class_level",
                "full_name", "gender", "date_of_birth", "age_years",
                "school_name", "phone_number", "parent_email",
-               "state", "weak_subjects", "target_exam",
+               "state", "weak_subjects", "target_exam", "tech_level",
                "target_exam_year", "referral_source"}
     if set(changes) - allowed:
         raise ProfileError("unsupported_field", "One or more profile fields cannot be changed here.")

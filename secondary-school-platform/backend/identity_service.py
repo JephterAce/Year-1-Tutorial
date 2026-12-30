@@ -102,7 +102,7 @@ def register_student(email, username, display_name, class_level, password,
                      age_years=None, school_name=None, phone_number=None,
                      parent_email=None, require_profile=False, state=None,
                      weak_subjects=None, target_exam=None,
-                     target_exam_year=None, referral_source=None):
+                     target_exam_year=None, referral_source=None, tech_level=None):
     """Register a student, applying the age screen when birth month is given.
 
     18+ follows the existing email-verification flow. 13-17 accounts are
@@ -135,7 +135,8 @@ def register_student(email, username, display_name, class_level, password,
             full_name=full_name or display_name, gender=gender,
             date_of_birth=date_of_birth, age_years=age_years,
             school_name=school_name, phone_number=phone_number,
-            parent_email=parent_email, student_email=email)
+            parent_email=parent_email, student_email=email,
+            tech_level=tech_level)
 
     age_band = None
     manual_age_review = False
@@ -280,6 +281,7 @@ def register_student(email, username, display_name, class_level, password,
         "gender": profile["gender"] if profile else None,
         "help_bot_avatar": profile["help_bot_avatar"] if profile else None,
         "registration_profile_stored": registration_profile_stored,
+        "tech_level": profile.get("tech_level") if profile else None,
     }
 
 def verify_student_email(raw_token):

@@ -20,7 +20,7 @@ CLASS_LEVELS = ("JSS1", "JSS2", "JSS3", "SS1", "SS2", "SS3")
 PROFILE_COLUMNS = (
     "full_name", "gender", "date_of_birth", "declared_age_years",
     "school_name", "phone_number", "parent_email", "help_bot_avatar",
-    "help_bot_avatar_gender", "help_bot_avatar_index",
+    "help_bot_avatar_gender", "help_bot_avatar_index", "tech_level",
 )
 # Alias columns from migration 040, kept in sync when present.
 SYNC_COLUMNS = {"school_name": "school", "phone_number": "phone"}
@@ -171,6 +171,7 @@ def help_bot_avatar_url(avatar):
 
 
 def validate_registration_profile(*, full_name=None, gender=None,
+                                  tech_level=None,
                                   date_of_birth=None, age_years=None,
                                   school_name=None, phone_number=None,
                                   parent_email=None, student_email=None,
@@ -193,4 +194,5 @@ def validate_registration_profile(*, full_name=None, gender=None,
         "help_bot_avatar": avatar,
         "help_bot_avatar_gender": avatar_gender,
         "help_bot_avatar_index": int(avatar_index),
+        "tech_level": __import__("tech_level").clean_tech_level(tech_level),
     }

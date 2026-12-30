@@ -2805,6 +2805,211 @@ def live_avatar_parent_view():
     try: return jsonify(parent_view(data.get("code"))), 200
     except LiveAvatarError as e: return _alive_error(e)
 
+@app.get("/parents")
+@app.get("/parents.html")
+def parents_page():
+    return send_from_directory(_FRONTEND_DIR, "parents.html")
+
+def _parent_error(e):
+    return jsonify({"error": e.code, "message": str(e)}), e.status
+
+@app.post("/api/v1/parents/invite")
+def parents_invite():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from parents import invite_parent, ParentError
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(invite_parent(student["student_id"],
+            data.get("parent_name"), data.get("parent_email"))), 201
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/home")
+def parents_home():
+    from parents import parent_home, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(parent_home(data.get("code"))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/encourage")
+def parents_encourage():
+    from parents import encourage, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(encourage(data.get("code"),
+                                   data.get("message"))), 201
+    except ParentError as e: return _parent_error(e)
+
+@app.get("/api/v1/parents/encouragements")
+def parents_encouragements():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "sign_in_first"}), 401
+    from parents import child_encouragements, ParentError
+    try: return jsonify(child_encouragements(student["student_id"])), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/weekly-report")
+def parents_weekly_report():
+    from parents import weekly_report, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(weekly_report(code=data.get("code"))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/write-admin")
+def parents_write_admin():
+    from parents import write_admin, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(write_admin(data.get("code"),
+        data.get("subject"), data.get("body"))), 201
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/refinery-interest")
+def parents_refinery_interest():
+    from parents import refinery_interest, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(refinery_interest(data.get("code"),
+        data.get("skill"), data.get("plan"), data.get("note"))), 201
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/checkout")
+def parents_checkout():
+    from payment_orders import PaymentOrderError, create_parent_checkout
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(create_parent_checkout(data.get("code"),
+            option_id=data.get("option"), plan=data.get("plan"),
+            skill=data.get("skill"))), 201
+    except PaymentOrderError as e:
+        return jsonify({"error": e.code, "message": str(e)}), e.status
+
+@app.post("/api/v1/parents/revoke")
+def parents_revoke():
+    from parents import revoke_parent, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(revoke_parent(code=data.get("code"))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.delete("/api/v1/parents/link")
+def parents_link_revoke():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from parents import revoke_parent, ParentError
+    try: return jsonify(revoke_parent(
+        student_id=student["student_id"])), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.get("/api/v1/admin/parent-inbox")
+def admin_parent_inbox():
+    session, error = _broadcast_admin()
+    if error: return error
+    from parents import admin_inbox
+    return jsonify(admin_inbox()), 200
+
+@app.post("/api/v1/admin/parent-inbox/<message_id>/reply")
+def admin_parent_reply(message_id):
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    from parents import admin_reply, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(admin_reply(message_id, data.get("reply"))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/twin")
+def parents_twin_state():
+    from parents import parent_twin_state, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(parent_twin_state(data.get("code"))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/twin/photo")
+def parents_twin_photo():
+    from parents import save_parent_twin, ParentError
+    from profile_photo import MAX_PHOTO_BYTES
+    upload = request.files.get("photo")
+    if upload is None:
+        return jsonify({"error": "photo_required", "message":
+            "Choose your best photo first: face the camera, good "
+            "light, only you in the photo."}), 400
+    truth = lambda k: str(request.form.get(k, "")).lower() in ("true", "1", "yes", "on")
+    try:
+        return jsonify(save_parent_twin(
+            request.form.get("code"),
+            upload.stream.read(MAX_PHOTO_BYTES + 1),
+            style=request.form.get("style") or "exact_professional",
+            voice=request.form.get("voice") or "warm_teacher",
+            consent=truth("consent"), own_photo=truth("own_photo"),
+            decent=truth("decent"),
+            no_impersonation=truth("no_impersonation"))), 201
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/twin/photo-view")
+def parents_twin_photo_view():
+    from parents import parent_twin_photo, ParentError
+    data = request.get_json(silent=True) or {}
+    try:
+        raw, mime = parent_twin_photo(data.get("code"))
+    except ParentError as e: return _parent_error(e)
+    resp = Response(raw, mimetype=mime)
+    resp.headers["Cache-Control"] = "private, no-store"
+    resp.headers["X-Content-Type-Options"] = "nosniff"
+    return resp
+
+@app.post("/api/v1/parents/twin/animation")
+def parents_twin_animation():
+    # Parents: FREE live twin. No Fun Zone gate, by Emmanuel's order.
+    from parents import parent_twin_animation, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(parent_twin_animation(
+        data.get("code"), data.get("animation"),
+        speech=data.get("speech"))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/chat")
+def parents_chat():
+    from parents import chat_send_parent, chat_list_parent, ParentError
+    data = request.get_json(silent=True) or {}
+    try:
+        if data.get("body"):
+            return jsonify(chat_send_parent(data.get("code"),
+                                            data.get("body"))), 201
+        return jsonify(chat_list_parent(data.get("code"))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/parents/notifications")
+def parents_notifications():
+    from parents import notifications_parent, ParentError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(notifications_parent(
+        data.get("code"), mark_seen=bool(data.get("mark_seen")))), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.get("/api/v1/my-notifications")
+def my_notifications():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "sign_in_first", "unread_count": 0}), 401
+    from parents import notifications_child, ParentError
+    try: return jsonify(notifications_child(
+        student["student_id"],
+        mark_seen=request.args.get("mark_seen") == "1")), 200
+    except ParentError as e: return _parent_error(e)
+
+@app.post("/api/v1/my-parent-chat")
+def my_parent_chat():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from parents import chat_send_child, chat_list_child, ParentError
+    data = request.get_json(silent=True) or {}
+    try:
+        if data.get("body"):
+            return jsonify(chat_send_child(student["student_id"],
+                                           data.get("body"))), 201
+        return jsonify(chat_list_child(student["student_id"])), 200
+    except ParentError as e: return _parent_error(e)
+
 @app.post("/api/v1/admin/live-avatar/action")
 def admin_live_avatar_action():
     session, error = _broadcast_admin(require_csrf=True)

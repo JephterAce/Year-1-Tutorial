@@ -1493,16 +1493,20 @@ TEMPLATES.update({
             "support your study time, and celebrate every win "
             "with you. That kind of backing makes hard topics "
             "easier to face.\n\n"
-            "If you choose, you can invite a parent or guardian to "
-            "receive a simple progress report by email:\n"
-            "1. You send the invitation; nobody is added without you.\n"
-            "2. They must accept before any report is sent.\n"
-            "3. You can revoke access at any time, and they can "
-            "unsubscribe in one click.\n\n"
+            "Invite your parent, step by step:\n"
+            "1. Type their name and email in My Space. Tap Invite.\n"
+            "2. Tell them yourself: please check your email. Many "
+            "parents do not check email every day.\n"
+            "3. They tap the link and type the code. No password.\n"
+            "4. They get your free deeper weekly report, encourage "
+            "you, can pay Fun Zone or All-Access directly for you "
+            "with receipt to both of you, gift one month, learn "
+            "Refinery tech skills themselves, and Write Admin.\n"
+            "5. You can cancel access anytime.\n\n"
             "{offers}\n\n"
             "Completely optional. Your account stays yours."
         ),
-        "cta_label": "Invite a parent", "cta_path": "/account.html",
+        "cta_label": "Invite a parent", "cta_path": "/my-ai-twin.html",
         "offers": [],
     },
     "alive_me": {
@@ -1512,7 +1516,7 @@ TEMPLATES.update({
             "New: My AI Twin, your own face inside Think Tank.\n\n"
             "1. Upload your own decent photo, with your consent.\n"
             "2. Pick exact-professional or playful style, and your voice.\n"
-            "3. Free plan: neat, static and silent.\n"
+            "3. Free plan: your twin is not moving yet, silent.\n"
             "4. Fun Zone: it moves, gestures and speaks -- greeting you, "
             "celebrating your streak, encouraging you.\n"
             "5. Parents oversee your progress with a code you share. "

@@ -73,6 +73,13 @@ def build_actions(s):
                      "count": n["payouts_pending"],
                      "detail": "Check fraud flags and bank details, approve, pay, mark paid.",
                      "target": "sideHustleAdmin"})
+    if n.get("parent_messages_new"):
+        acts.append({"priority": 3, "label": "Parents wrote you (Write Admin)",
+                     "count": n["parent_messages_new"],
+                     "detail": "Reply in REFINERY parent inbox. Their "
+                               "reply goes to their email; tell them "
+                               "to check their email.",
+                     "target": "summaryParents"})
     if n.get("avatars_flagged"):
         acts.append({"priority": 3, "label": "My AI Twin avatars flagged",
                      "count": n["avatars_flagged"],
@@ -274,14 +281,34 @@ def control_room_summary(conn=None):
         return {k: _int(v) for k, v in r.items()}
 
     def parents():
-        # Parent reports are student-invited; count invites on record.
         r = _one(conn, """
           SELECT count(*) FILTER (WHERE guardian_email IS NOT NULL
                    AND guardian_email<>'') parent_emails,
                  count(*) FILTER (WHERE guardian_consent_status='granted')
                    consent_granted
           FROM students WHERE is_synthetic_qa=false""")
-        return {k: _int(v) for k, v in r.items()}
+        out = {k: _int(v) for k, v in r.items()}
+        extra = _one(conn, """
+          SELECT (SELECT count(*) FROM parent_links WHERE status='active') parents_linked,
+           (SELECT count(*) FROM parent_links WHERE status='invited') parents_invited,
+           (SELECT count(*) FROM parent_payments WHERE status='successful') parent_payments,
+           (SELECT COALESCE(sum(amount_kobo),0) FROM parent_payments
+             WHERE status='successful') parent_pay_kobo,
+           (SELECT count(*) FROM parent_payments
+             WHERE status='successful' AND kind='gift_month') gifts,
+           (SELECT count(*) FROM parent_admin_messages WHERE status='new') messages_new,
+           (SELECT count(*) FROM parent_encouragements) encouragements,
+           (SELECT count(*) FROM parent_weekly_reports) weekly_reports,
+           (SELECT count(*) FROM parent_refinery_interest) refinery_interest,
+           (SELECT count(*) FROM parent_refinery_entitlements) refinery_parents,
+           (SELECT count(*) FROM parent_email_queue WHERE status='queued') emails_queued""")
+        out.update({k: _int(v) for k, v in extra.items()})
+        out["reminder"] = ("Reminder for Emmanuel: parents can pay for "
+                           "Refinery tech skills for themselves. Mention "
+                           "it in posts, videos and parent emails from "
+                           "time to time.")
+        out["weekly_report_free"] = True
+        return out
 
     def referrals():
         r=_one(conn,"""
@@ -365,7 +392,12 @@ def control_room_summary(conn=None):
         "suggestions": sec(suggestions, {"total": 0, "new": 0,
                                               "new_7d": 0}),
         "parents": sec(parents, {"parent_emails": 0,
-                                      "consent_granted": 0}),
+                                      "consent_granted": 0,
+                                      "parents_linked": 0,
+                                      "messages_new": 0,
+                                      "reminder": "Parents can pay for "
+                                      "Refinery tech skills; remind "
+                                      "them from time to time."}),
         "referrals": sec(referrals, {"friends_joined":0,"earnings":0,
             "held_kobo":0,"available_kobo":0,"payouts_pending":0,
             "payouts_pending_kobo":0,"payouts_approved":0,"paid_kobo":0,
@@ -384,6 +416,7 @@ def control_room_summary(conn=None):
     s["needs_you"]["expiring_7d"] = s["students"]["expiring_7d"]
     s["needs_you"]["payouts_pending"] = s["referrals"].get("payouts_pending",0)
     s["needs_you"]["avatars_flagged"] = s["alive_me"].get("flagged", 0)
+    s["needs_you"]["parent_messages_new"] = s["parents"].get("messages_new", 0)
     s["needs_you"]["referral_flagged"] = s["referrals"].get("flagged",0)
     s["expected_of_you_today"] = build_actions(s)
     s["headline"] = headline(s)

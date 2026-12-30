@@ -282,8 +282,20 @@ fetch('/api/v1/admin/control-room-summary',{credentials:'same-origin'}).then(r=>
   card('summaryTasting','Fun Zone free tasting',[ft.tasters+' taster(s) ('+ft.tasters_7d+' this week); '+ft.quiz_questions+' quiz question(s), '+ft.battles+' battle(s)',ft.converted_to_paid+' converted to paid ('+ft.conversion_percent+'%)'])+
   card('summarySuggestions','Suggestions and parents',[su.new+' new suggestion(s) of '+su.total+' total ('+su.new_7d+' this week)',pa.parent_emails+' parent email(s) on record; '+pa.consent_granted+' consent granted','Parents oversee progress through student-invited progress reports.'])+
   card('summaryTrends','This week at a glance',['New students '+tr.new_students_7d+' · Revenue '+naira(tr.revenue_7d_naira)+' · Lessons done '+tr.lessons_done_7d,'Community posts '+tr.community_posts_7d+' · Tasters '+tr.tasters_7d+' · Suggestions '+tr.suggestions_7d])+
-  card('summaryAliveMe','My AI Twin avatars',[(d.alive_me||{}).avatars+' avatar(s): '+(d.alive_me||{}).live_students+' live in Fun Zone, '+(d.alive_me||{}).static_students+' static free',(d.alive_me||{}).flagged+' flagged for safety check; '+(d.alive_me||{}).shared_public+' shared publicly by consent','Parent codes: '+(d.alive_me||{}).parent_codes+'; parent views this week: '+(d.alive_me||{}).parent_views_7d,'Exact style '+(d.alive_me||{}).exact_style+', playful '+(d.alive_me||{}).playful_style])+card('summarySystem','System',['Database: '+sy.database,sy.note||'']);
+  card('summaryAliveMe','My AI Twin avatars',[(d.alive_me||{}).avatars+' avatar(s): '+(d.alive_me||{}).live_students+' live in Fun Zone, '+(d.alive_me||{}).static_students+' not moving yet (free)',(d.alive_me||{}).flagged+' flagged for safety check; '+(d.alive_me||{}).shared_public+' shared publicly by consent','Parent codes: '+(d.alive_me||{}).parent_codes+'; parent views this week: '+(d.alive_me||{}).parent_views_7d,'Exact style '+(d.alive_me||{}).exact_style+', playful '+(d.alive_me||{}).playful_style])+card('summaryParents','Parents',[(d.parents||{}).parents_linked+' parent(s) linked, '+(d.parents||{}).parents_invited+' invited','Parent Pay: '+(d.parents||{}).parent_payments+' payment(s), NGN '+(((d.parents||{}).parent_pay_kobo||0)/100).toLocaleString()+'; gifts '+(d.parents||{}).gifts,'Write Admin new: '+(d.parents||{}).messages_new+'; encouragements '+(d.parents||{}).encouragements+'; free weekly reports '+(d.parents||{}).weekly_reports,'Refinery parents: '+(d.parents||{}).refinery_parents+' paid, '+(d.parents||{}).refinery_interest+' interested. '+(d.parents||{}).reminder])+card('summarySystem','System',['Database: '+sy.database,sy.note||'']);
 }).catch(()=>{summaryHeadline.textContent='Summary will load when the site is restored on 1 January.'});
 })();
+</script>
+<section id="parentInbox" class="msg"><h3>Parent inbox — Write Admin</h3>
+<p>Parents write you here. Your email is never shown to them. Reply here; it goes to their email. Tell them to check their email.</p>
+<div id="parentMsgs">Loading…</div></section>
+<script>
+(function(){const csrf=()=>decodeURIComponent(document.cookie.match(/learnwise_csrf=([^;]+)/)?.[1]||'');
+fetch('/api/v1/admin/parent-inbox',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{
+ const box=document.getElementById('parentMsgs');
+ if(!d.messages||!d.messages.length){box.textContent='No parent messages yet. '+(d.reminder||'');return}
+ box.innerHTML=d.messages.map(m=>'<div class="msg"><b>'+m.subject+'</b> — '+m.display_name+' parent ('+m.status+')<br>'+m.body+(m.reply_body?'<br><b>Your reply:</b> '+m.reply_body:'')+'<br><input id="rep-'+m.id+'" placeholder="Write reply" style="width:70%;padding:10px"> <button data-rep="'+m.id+'">Reply</button></div>').join('');
+ box.querySelectorAll('[data-rep]').forEach(b=>b.onclick=()=>fetch('/api/v1/admin/parent-inbox/'+b.dataset.rep+'/reply',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({reply:document.getElementById('rep-'+b.dataset.rep).value})}).then(()=>location.reload()));
+}).catch(()=>{document.getElementById('parentMsgs').textContent='Parent inbox will load after migration 048.'})})();
 </script>
 </body></html>

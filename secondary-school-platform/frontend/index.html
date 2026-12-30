@@ -53,7 +53,7 @@
     <p id="mySpaceTwin" style="margin:4px 0"></p></div>
    </div>
    <p id="mySpaceUpsell" style="font-weight:700"></p>
-   <div id="mySpaceActions" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+   <p><a href="my-ai-twin.html#notifications" style="font-weight:900">🔔 Notifications <span id="notifBadge" style="background:#b3261e;color:#fff;border-radius:50%;padding:2px 9px">0</span></a></p><div id="mySpaceActions" style="display:flex;gap:8px;flex-wrap:wrap"></div>
   </section>
   <section style="background:#eaffd8;border:2px solid #73c219;border-radius:16px;padding:14px;margin-bottom:14px"><b>Side Hustle:</b> earn 10% of a friend's first verified payment — even if you are not currently subscribed. <a href="side-hustle.html">Open your wallet</a></section>
   <section id="ownerSummary" hidden style="background:#10281a;color:#fff;border:3px solid #73c219;border-radius:20px;padding:20px;margin-bottom:18px">
@@ -511,7 +511,7 @@ document.getElementById('ownerNumbers').textContent='Students '+d.students.regis
  document.getElementById('mySpaceProgress').textContent='Streak: '+(pr.streak_days??'—')+' day(s) · XP: '+(pr.xp??'—')+' · Level: '+(pr.level??'—');
  var t=d.twin||{};
  document.getElementById('mySpaceTwin').textContent=t.has_avatar?
-  ('My AI Twin: '+t.style.replace(/_/g,' ')+' style, '+t.voice.replace(/_/g,' ')+' voice'+(t.live?', alive and speaking.':', neat and static.')):
+  ('My AI Twin: '+t.style.replace(/_/g,' ')+' style, '+t.voice.replace(/_/g,' ')+' voice'+(t.live?', alive and speaking.':', not moving yet.')):
   'My AI Twin: not created yet. Upload your photo and meet yourself.';
  if(t.has_avatar&&t.photo_url){var img=document.getElementById('mySpaceFace');img.hidden=false;img.src=t.photo_url}
  document.getElementById('mySpaceUpsell').textContent=d.upsell||'';
@@ -519,4 +519,5 @@ document.getElementById('ownerNumbers').textContent='Students '+d.students.regis
   '<a href="'+a.href+'" style="background:#eaffd8;border:2px solid #73c219;border-radius:12px;padding:10px 13px;font-weight:800;text-decoration:none;color:#10281a">'+a.label+'</a>').join('');
 }).catch(()=>{})})();
 </script>
+<script>fetch('/api/v1/my-notifications',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{var b=document.getElementById('notifBadge');if(b)b.textContent=d.unread_count||0}).catch(()=>{})</script>
 </body></html>

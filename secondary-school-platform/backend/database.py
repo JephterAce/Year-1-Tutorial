@@ -145,7 +145,15 @@ def _validate_bundle_terms(payment):
                         WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO,
                         LEGACY_WEEKLY_BUNDLE_AMOUNT_KOBO,
                         LEGACY_WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO}
-        if payment["amount_kobo"] not in expected:
+        payload = payment.get("provider_payload")
+        gift_ok = (isinstance(payload, dict)
+                   and payload.get("parent_pay") is True
+                   and payload.get("kind") == "gift_month"
+                   and payload.get("weeks") == 4
+                   and service_code == BUNDLE_ALL_ACCESS_SERVICE_CODE
+                   and payment["amount_kobo"]
+                   == WEEKLY_BUNDLE_ALL_ACCESS_AMOUNT_KOBO * 4)
+        if payment["amount_kobo"] not in expected and not gift_ok:
             raise ValueError("Weekly-bundle order has invalid payment terms")
     elif not isinstance(payment["amount_kobo"], int) \
             or isinstance(payment["amount_kobo"], bool) \
@@ -305,9 +313,10 @@ def fulfil_verified_payment(reference, verified_transaction):
             raise ValueError("Learnwise order is not eligible for fulfilment")
         is_bundle = payment.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE
         is_refinery = payment.get("product_code") == "refinery_skills"
+        is_parent_refinery = payment.get("product_code") == "parent_refinery"
         refinery_terms = None
         audio_style = None
-        if is_refinery:
+        if is_refinery or is_parent_refinery:
             payload = payment.get("provider_payload")
             if not isinstance(payload, dict):
                 raise ValueError("Refinery order has invalid payment terms")
@@ -352,12 +361,16 @@ def fulfil_verified_payment(reference, verified_transaction):
             conn.execute(
                 """
                 UPDATE payment_transactions
-                SET status='successful', verified_at=now(), provider_payload=%s
+                SET status='successful', verified_at=now(), provider_payload=COALESCE(provider_payload,'{}'::jsonb) || %s
                 WHERE id=%s
                 """,
                 (Jsonb(minimal_event), payment["id"]),
             )
-        if is_refinery:
+        if is_parent_refinery:
+            product_label = "Think Tank Refinery for Parents - %s" % refinery_terms["label"]
+            if refinery_terms["skill"]:
+                product_label += " (%s)" % refinery_terms["skill"]
+        elif is_refinery:
             conn.execute(
                 "SELECT id FROM students WHERE id=%s FOR UPDATE",
                 (payment["student_id"],)).fetchone()
@@ -463,6 +476,9 @@ def fulfil_verified_payment(reference, verified_transaction):
                 product_label = "%s audio - %s" % (
                     "Podcast" if audio_style == "podcast" else "Normal",
                     payment["title"])
+        parent_receipt = None
+        from parents import record_parent_fulfilment
+        parent_receipt = record_parent_fulfilment(conn, payment, product_label)
         try:
             from side_hustle import credit_first_payment
             with conn.transaction():  # savepoint: missing 046 cannot poison fulfilment
@@ -489,7 +505,8 @@ def fulfil_verified_payment(reference, verified_transaction):
     return {"status": "successful", "reference": reference, "notification": "queued",
             "product_code": payment.get("product_code"),
             "audio_style": audio_style if not (is_bundle or is_refinery) else None,
-            "service_code": service_code, "currency": verified_currency}
+            "service_code": service_code, "currency": verified_currency,
+            "parent_receipt": parent_receipt}
 
 
 def get_pending_paystack_order(reference):
@@ -526,7 +543,7 @@ def get_pending_paystack_order(reference):
     service_code, country = _payment_service_and_country(row)
     if row.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE:
         service_code = _validate_bundle_terms(row)
-    elif row.get("product_code") == "refinery_skills":
+    elif row.get("product_code") in ("refinery_skills", "parent_refinery"):
         payload = row.get("provider_payload")
         from refinery_skills import RefineryError, plan_terms
         try:

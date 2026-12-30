@@ -547,3 +547,108 @@ def create_refinery_checkout(student_id, plan, skill=None, opener=urlopen):
             "amount_minor": amount, "currency": "NGN",
             "product_code": PRODUCT_CODE, "plan": terms["plan"],
             "skill": terms["skill"], "product_title": title, **checkout}
+
+
+def create_parent_checkout(code, option_id=None, plan=None, skill=None,
+                           opener=urlopen):
+    """Parent Pay: parent pays, access lands directly on the child.
+
+    Server-priced only. Bundle options reuse weekly_bundle fulfilment
+    (child is student_id, payer email is the parent's), so verified
+    payment grants the child deterministically. Gift month amount is
+    4 weekly amounts; fulfilment stacks weeks 2-4. Parent Refinery
+    uses product_code parent_refinery and grants the parent, never
+    the child. parent_payments row is written in the same transaction
+    as the order, before Paystack initialisation.
+    """
+    from parents import ParentError, _link_by_code, option_terms
+    secret, base_url = _checkout_config()
+    reference = "lw_" + uuid4().hex
+    with connection() as conn:
+        try:
+            link = _link_by_code(conn, code)
+        except ParentError as exc:
+            raise PaymentOrderError(exc.code, str(exc), exc.status)
+        student_id = link["student_id"]
+        payer_email = link["parent_email"]
+        if option_id == "parent_refinery" or plan:
+            from refinery_skills import RefineryError, plan_terms
+            try:
+                terms = plan_terms(plan, skill)
+            except RefineryError as exc:
+                raise PaymentOrderError(exc.code, str(exc), exc.status)
+            kind, product_code = "parent_refinery", "parent_refinery"
+            amount, service_code, weeks = terms["amount_kobo"], None, 1
+            payload = {"product_code": product_code, "plan": terms["plan"],
+                       "skill": terms["skill"], "currency": "NGN",
+                       "amount_minor": amount, "parent_pay": True}
+            title = "Think Tank Refinery for Parents - %s" % terms["label"]
+        else:
+            try:
+                opt = option_terms(option_id)
+            except ParentError as exc:
+                raise PaymentOrderError(exc.code, str(exc), exc.status)
+            kind, product_code = opt["id"], WEEKLY_BUNDLE_PRODUCT_CODE
+            amount = opt["amount_kobo"]
+            service_code = opt["service_code"]
+            weeks = int(opt.get("weeks") or 1)
+            terms = {"plan": None, "skill": None}
+            payload = {"product_code": product_code,
+                       "service_code": service_code, "country": "NG",
+                       "currency": "NGN", "amount_minor": amount,
+                       "parent_pay": True, "kind": kind, "weeks": weeks}
+            title = opt["label"] + " (paid by parent, access for child)"
+        columns = table_columns(conn, "payment_transactions")[
+            "payment_transactions"]
+        insert_columns = ["student_id", "topic_id", "product_code",
+                          "provider", "provider_reference", "amount_kobo",
+                          "currency", "status"]
+        values = ["%s", "NULL", "%s", "'paystack'", "%s", "%s", "'NGN'",
+                  "'initialized'"]
+        params = [student_id, product_code, reference, amount]
+        if "service_code" in columns and service_code:
+            insert_columns.append("service_code"); values.append("%s")
+            params.append(service_code)
+        if "provider_payload" in columns:
+            try:
+                from psycopg.types.json import Jsonb
+                stored = Jsonb(payload)
+            except Exception:
+                stored = json.dumps(payload)
+            insert_columns.append("provider_payload"); values.append("%s")
+            params.append(stored)
+        row = conn.execute(
+            "INSERT INTO payment_transactions (%s) VALUES (%s) "
+            "RETURNING id" % (", ".join(insert_columns),
+                              ", ".join(values)), tuple(params)).fetchone()
+        conn.execute(
+            """INSERT INTO parent_payments(payment_id,provider_reference,
+                 link_id,student_id,payer_email,kind,service_code,plan,
+                 skill,weeks,amount_kobo)
+               VALUES(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+            (row["id"], reference, link["id"], student_id, payer_email,
+             kind, service_code, terms.get("plan"), terms.get("skill"),
+             weeks, amount))
+    try:
+        checkout = _initialise_with_paystack(
+            payer_email, reference, amount,
+            base_url + "/parents.html", secret, opener=opener,
+            metadata={"product_code": product_code, "parent_pay": "true",
+                      "kind": kind})
+    except Exception:
+        _mark_order_failed(reference)
+        with connection() as conn:
+            conn.execute("UPDATE parent_payments SET status='failed' "
+                         "WHERE provider_reference=%s "
+                         "AND status='initialized'", (reference,))
+        raise
+    return {"reference": reference, "amount_kobo": amount,
+            "amount_minor": amount, "currency": "NGN",
+            "product_code": product_code, "kind": kind,
+            "service_code": service_code, "weeks": weeks,
+            "product_title": title,
+            "message": "You are paying for your child. Access goes "
+                       "straight to your child after payment. Receipt "
+                       "comes to you and to your child. Please check "
+                       "your email after paying.",
+            **checkout}

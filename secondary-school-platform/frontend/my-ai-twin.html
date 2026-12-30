@@ -20,7 +20,7 @@ label{display:block;margin:10px 0}.stage{text-align:center;padding:18px}
 @media(prefers-reduced-motion:reduce){.alive{animation:none!important}}
 </style></head><body><main>
 <h1>My AI Twin</h1>
-<p><b>Your own face, alive inside Think Tank.</b> Free plan: neat and static, silent.
+<p><b>Your own face, alive inside Think Tank.</b> Free plan: your twin is not moving yet, silent.
 Fun Zone: it moves, gestures and speaks -- greeting you, celebrating your streak,
 encouraging you, pointing at the key point. Parents can oversee your progress with your code.</p>
 
@@ -45,13 +45,24 @@ Private by default. Delete anytime.</p>
 
 <div class="card"><h2>Step 3: Pick your voice</h2>
 <p class="muted">Preview each voice. Your choice. Fun Zone My AI Twin speaks with it;
-free static avatar stays silent, text only.</p><div id="voices"></div></div>
+free twin is not moving yet, silent, text only.</p><div id="voices"></div></div>
 
 <div class="card"><h2>Step 4: Come alive</h2>
 <button id="upload">Create my My AI Twin</button>
 <button class="ghost" id="saveChoice">Save style and voice</button>
 <p id="msg" aria-live="polite"></p></div>
 
+<div class="card"><h2>Invite my parent</h2>
+<ol style="line-height:1.65">
+<li>Type your parent's name and email. Tap Invite.</li>
+<li><b>Tell your parent yourself:</b> "Please check your email. Think Tank sent you my invite." Many parents do not check email every day.</li>
+<li>Your parent opens the email, taps the link, types the code. No password.</li>
+<li>Your parent sees your progress, gets your free deeper weekly report, can encourage you, pay for you, gift one month, and Write Admin.</li>
+</ol>
+<label>Parent name<input id="pName" style="width:100%;padding:11px"></label>
+<label>Parent email<input id="pEmail" type="email" style="width:100%;padding:11px"></label>
+<button id="inviteParent">Invite my parent</button>
+<p id="inviteMsg" aria-live="polite"></p></div>
 <div class="card"><h2>Parents and safety</h2>
 <p>Parents see your avatar and progress only with a code you share.
 You can revoke it anytime. Sharing publicly is off unless you choose it.</p>
@@ -61,8 +72,24 @@ You can revoke it anytime. Sharing publicly is off unless you choose it.</p>
 <button class="danger" id="del">Delete my photo and avatar</button>
 <p id="parentMsg" aria-live="polite"></p>
 <details><summary>Rules that keep everybody safe</summary><ul id="rules"></ul></details></div>
+<div class="card" id="notifications"><h2>🔔 Notifications <span id="badge" style="background:#b3261e;color:#fff;border-radius:50%;padding:2px 9px">0</span></h2>
+<div id="notifs"></div><button class="ghost" id="markSeen">Mark all seen</button></div>
+<div class="card"><h2>Chat my parent</h2><p>Only you and your parent see this.</p>
+<div id="chatList"></div>
+<label>Message<textarea id="chatBody" rows="3" style="width:100%"></textarea></label>
+<button id="chatSend">Send to my parent</button><p id="chatMsg" aria-live="polite"></p></div>
 <p><a href="fun.html">Open Fun Zone</a> · <a href="/">Back to Think Tank home</a></p>
 </main><script>
+async function loadNotifs(){try{const r=await fetch('/api/v1/my-notifications',{credentials:'same-origin'});const d=await r.json();
+document.getElementById('badge').textContent=d.unread_count||0;
+document.getElementById('notifs').innerHTML=(d.notifications||[]).map(n=>'<p><b>'+n.title+'</b><br>'+n.body+'</p>').join('')||'<p>No new notifications.</p>'}catch(e){}}
+async function loadChat(){try{const r=await fetch('/api/v1/my-parent-chat',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:'{}'});const d=await r.json();
+document.getElementById('chatList').innerHTML=d.messages.map(m=>'<p><b>'+(m.sender==='parent'?'Parent':'You')+':</b> '+m.body+'</p>').join('')||'<p>No messages yet.</p>'}catch(e){}}
+document.getElementById('markSeen').onclick=async()=>{await fetch('/api/v1/my-notifications?mark_seen=1',{credentials:'same-origin'});loadNotifs()};
+document.getElementById('chatSend').onclick=async()=>{try{const r=await fetch('/api/v1/my-parent-chat',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({body:document.getElementById('chatBody').value})});const d=await r.json();if(!r.ok)throw d;
+document.getElementById('chatMsg').textContent=d.message;document.getElementById('chatBody').value='';loadChat()}catch(e){document.getElementById('chatMsg').textContent=e.message}};
+loadNotifs();loadChat();
+</script><script>
 const csrf=()=>decodeURIComponent(document.cookie.match(/learnwise_csrf=([^;]+)/)?.[1]||'');
 let S=null,style='exact_professional',voice='warm_teacher';
 const $=id=>document.getElementById(id);
@@ -107,6 +134,7 @@ $('saveChoice').onclick=async()=>{try{S=await api('/api/v1/live-avatar/choose',{
  headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},
  body:JSON.stringify({style:style,voice:voice})});$('msg').textContent='Saved. Your style, your voice.';render()}
  catch(e){$('msg').textContent=e.message||'Upload your photo first.'}};
+$('inviteParent').onclick=async()=>{try{const d=await api('/api/v1/parents/invite',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({parent_name:$('pName').value,parent_email:$('pEmail').value})});$('inviteMsg').textContent=d.tell_your_parent+' Ready message: '+d.ready_message}catch(e){$('inviteMsg').textContent=e.message||'Sign in first, then invite.'}};
 $('parentCode').onclick=async()=>{try{const d=await api('/api/v1/live-avatar/parent-code',{method:'POST',
  headers:{'X-CSRF-Token':csrf()}});$('parentMsg').textContent=d.message+' Code: '+d.parent_code}
  catch(e){$('parentMsg').textContent=e.message||'Create your avatar first.'}};

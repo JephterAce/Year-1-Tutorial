@@ -99,7 +99,7 @@ PERK_SUMMARY = (
     "You will learn with yourself cheering you on."
 )
 UPSELL = (
-    "Your avatar is standing still because Fun Zone is off. "
+    "Your twin is not moving yet. Make your twin alive. "
     "Switch on Fun Zone from NGN 1,999/week and watch yourself "
     "come alive: moving, gesturing, speaking in a voice you choose. "
     "Do not just read. Learn with your AI Twin beside you."
@@ -118,7 +118,7 @@ NOTIFICATION_TEXTS = [
 GROUP_TEXT = (
     f"New in Think Tank: {SECTION_NAME}. Upload your own decent photo, "
     "pick exact-professional or playful style, pick your voice. "
-    "Free avatar stands neat and still. Fun Zone avatar moves, "
+    "Free twin is not moving yet. Fun Zone twin moves, "
     "gestures and speaks. Parents can follow progress with your code. "
     "Private by default, delete anytime. Come alive inside your learning."
 )
@@ -322,7 +322,7 @@ def save_photo(student_id, data, style="exact_professional",
                f"style={style} voice={voice} status={status}")
     out = state(student_id)
     out["message"] = (
-        "Your AI Twin is ready, neat and static. Switch on Fun Zone "
+        "Your AI Twin is ready, not moving yet. Switch on Fun Zone "
         "and it comes alive: moving, gesturing and speaking."
         if status == "approved" else
         "Photo received and held for a quick safety check. "
@@ -536,8 +536,9 @@ def my_space(student_id):
                      "gestures and speaks."},
             {"label": "Choose style and voice", "href": "/my-ai-twin.html",
              "note": "Exact-professional or playful. Your prerogative."},
-            {"label": "Parent view", "href": "/my-ai-twin.html",
-             "note": "Share a code so parents oversee your progress."},
+            {"label": "Invite my parent", "href": "/my-ai-twin.html",
+             "note": "Step by step. Then tell your parent to check "
+                     "their email. Free deeper weekly report for them."},
             {"label": "My settings and profile", "href": "#profile",
              "note": "Name, class and account settings."},
             {"label": "Side Hustle wallet", "href": "side-hustle.html",

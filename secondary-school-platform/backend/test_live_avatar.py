@@ -63,13 +63,13 @@ class T(unittest.TestCase):
                      *NOTIFICATION_TEXTS):
             self.assertIn("Fun Zone", text)
         self.assertIn("1,999", UPSELL)
-        self.assertIn("standing still", UPSELL)
+        self.assertIn("Your twin is not moving yet. Make your twin alive.", UPSELL)
         self.assertIn("parents", PERK_SUMMARY.lower())
 
     def test_help_bot(self):
         r = answer("What is My AI Twin live avatar voice?")
         self.assertIn("My AI Twin", r["reply"])
-        self.assertIn("static", r["reply"])
+        self.assertIn("not moving yet", r["reply"])
         self.assertIn("Fun Zone", r["reply"])
 
     def test_wiring(self):

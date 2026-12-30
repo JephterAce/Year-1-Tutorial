@@ -10,6 +10,15 @@ HELP = [
      "Refinery is where Think Tank students learn tech skills: Graphic Design, Data Analysis, Video Editing, Virtual Assistance and AI Automation, in Basic, Advanced and Pro levels. Open Refinery from the menu, taste the free Basic lessons, then pick your plan. Advanced and Pro include the community and double certificate."),
     (r"my status|my access|expired|when does.*end|my links|join link",
      "Tap Account to see your access and expiry, then Modules for your topics. If access ended, renew from the topic or service page and your days add on top."),
+    (r"parent|report|progress|write admin|gift",
+     "Invite your parent from My Space: type their name and email, tap "
+     "Invite, then tell them yourself: please check your email. They tap "
+     "the link, type the code, no password. Parents see your progress, "
+     "get a free deeper weekly report by email, encourage you, pay Fun "
+     "Zone NGN 1,999/week or All-Access NGN 3,999/week directly for you "
+     "with receipt to both of you, gift one month, learn Refinery tech "
+     "skills themselves, and Write Admin without seeing Emmanuel's "
+     "email. You can cancel parent access anytime."),
     (r"price|cost|pay|how much|naira|₦",
      "Here are the exact prices, champion: Normal audio ₦999 per topic "
      "(with Short video), Podcast ₦1,999 per topic (Short, Medium and Long "
@@ -27,7 +36,7 @@ HELP = [
     (r"my AI twin|live avatar|my face|my photo|avatar voice|speaking avatar",
      "My AI Twin is your own face inside Think Tank. Upload your own "
      "decent photo, pick exact-professional or playful style, pick "
-     "your voice. Free plan: neat, static and silent. Fun Zone from "
+     "your voice. Free plan: your twin is not moving yet, silent. Fun Zone from "
      "NGN 1,999/week: it moves, gestures and speaks -- greeting you, "
      "celebrating your streak, encouraging you. Parents oversee your "
      "progress with a code you share. Private by default, delete "
@@ -49,10 +58,6 @@ HELP = [
      "Your idea fit change everything. Tap Suggest at the top, tell us the "
      "course, topic, practical or exam help you need, and the strongest "
      "student ideas shape what we build next."),
-    (r"parent|report|progress",
-     "You can invite your parent to receive your progress reports from your "
-     "account. It is your choice, you control it, and it helps them see "
-     "your effort and support your renewal."),
     (r"offline|data|download|low data",
      "Think Tank is built light for Nigerian data: pages load fast, audio "
      "and video stream inside the site after payment, and low-data mode "

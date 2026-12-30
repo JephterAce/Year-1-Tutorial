@@ -37,7 +37,9 @@ def _legacy_price(value, legacy, new):
 
 PRICE_NAIRA = _legacy_price(int(os.environ.get("PRICE_NAIRA", "4999")), 5000, 4999)
 PLAN_DAYS = int(os.environ.get("PLAN_DAYS", "30"))
-BUSINESS = os.environ.get("BUSINESS_NAME", "Year 1 Tutorials")
+BUSINESS = os.environ.get("BUSINESS_NAME", "PSB Tutorials Years 1-4")
+if BUSINESS.strip().lower() in ("year 1 tutorials","year one tutorials","online telegram tutorials"):
+    BUSINESS = "PSB Tutorials Years 1-4"  # legacy name, owner correction 2026-12-30
 SUPPORT = os.environ.get("SUPPORT_CONTACT", "@JephterEmmanuel").strip()
 if SUPPORT.startswith("t.me/"):
     SUPPORT = "https://" + SUPPORT
@@ -629,13 +631,33 @@ def level_keyboard():
 
 
 def choose_level(uid):
-    send(uid, "Welcome, my friend. Choose your level below, or tap <b>Offers</b> to see every package in one numbered list and type the number you want.",
+    send(uid, "Choose your year below (Years 1-4, each with its own community and materials channel), or tap <b>Offers</b> to compare every package first. Fun Zone, explained above, is the practice arena inside this bot - free demo first, Pass only if you want unlimited.",
          level_keyboard())
 
 
 def active_subs(uid):
     return [r for r in get_subs(uid) if not r["removed"] and parse_date(r["expiry"]) >= today()]
 
+
+def onboarding_text(name="friend"):
+    """Explain everything BEFORE any button asks for a tap or payment."""
+    return (f"Welcome home, {esc(name)}. This is <b>PSB Tutorials for Years 1, 2, 3 and 4</b> - "
+      "Plant Science and Biotechnology, every level, not Year 1 alone.\n\n"
+      "<b>What you get for your year:</b>\n"
+      "    1. Complete theory and practicals for your level: audio lessons, notes and video aids for every topic.\n"
+      "    2. Your year community group with topics: Announcements, Recordings and Materials, Group Chat, Questions and Answers, Practicals.\n"
+      "    3. Your private materials channel, arranged course by course.\n\n"
+      "<b>What is Fun Zone?</b> Fun Zone is the practice arena inside this bot (not a group): daily quiz, "
+      "CBT Test Driller with instant marking, flashcard battles with course mates, AI Tutor for midnight questions, "
+      "mock exams, viva practice, leaderboard and streaks. Reading alone fit tire person; Fun Zone is where drilling turns reading into marks.\n"
+      f"    - <b>Free Demo Access:</b> try Fun Zone free first - daily quiz free every day, plus small free demos of CBT, AI Tutor, viva, battle and mock. No payment to taste it.\n"
+      f"    - <b>Fun Zone Pass - {naira(PRICE_FUNZONE)}/month:</b> unlimited drilling, battles, AI Tutor, mock and viva.\n\n"
+      "<b>Side Hustle:</b> invite a friend, they make their first payment, 10% enters your wallet in the bot - "
+      "even if you are not subscribed. Payout from 2,000 naira available.\n\n"
+      "<b>Offers:</b> every package sits in one numbered list in this bot. Tap Offers, read numbers 1 to 8, "
+      "then tap a number or type it, for example 1 or 1,4. Semester is best value, Bundle is your year plus Fun Zone, "
+      "Exam Crash is 7 focused exam days, Practical Mastery fixes practical reports, SIWES/Project Support guides Years 3-4 logbook, report and defence.\n\n"
+      "Now choose your year below, or tap Offers to compare everything first.")
 
 def do_start(uid, frm):
     awaiting_email.pop(uid, None)
@@ -644,23 +666,11 @@ def do_start(uid, frm):
     if act:
         extra = "\n\nYou are already active: " + ", ".join(
             f"<b>Year {level_of(r)}</b> until <b>{fdate(parse_date(r['expiry']))}</b>" for r in act)
-    prices = ", ".join(f"Year {lvl} {naira(PACKAGES[lvl]['price'])}/{PACKAGES[lvl]['days']} days" for lvl in (1, 2, 3, 4))
-    send(uid, f"Welcome home, {esc(frm.get('first_name') or 'friend')}. If PSB has ever made you stare at your notes and ask, where do I even start, you are in the right place.\n\n"
-              "    1. Audio lessons and notes for your level — learn in the bus, in your room, anywhere.\n"
-              "    2. Video aids for every topic — see it clearly, understand it deeply, remember it in the exam hall.\n"
-              "    3. Your voice counts — tap Suggest a topic anytime and tell us what to build next.\n"
-              "    4. Free daily quiz, leaderboard and study partner — small daily wins, no more last-minute panic.\n\n"
-              "Every package now lives in one place: tap <b>Offers</b> below, see the numbered list, "
-              "then tap a number or type it, for example 1 or 1,4. Side Hustle is number 8 - earn 10% cash "
-              "when a friend you invite makes their first payment.\n\nChoose your level below." + extra, main_keyboard(uid))
+    send(uid, onboarding_text(frm.get('first_name') or 'friend') + extra, main_keyboard(uid))
     choose_level(uid)
-    if not _fz_card_seen(uid):
-        # First entrance: card pops up by itself, no hunting for a button.
-        do_funzone_hub(uid)
     if act:
         try: prompt_profile(uid)
         except Exception: pass
-
 
 def ask_email(uid, level=1, plan="monthly"):
     awaiting_email[uid] = (package(level)["level"], plan)
@@ -789,7 +799,7 @@ def do_receipts(uid):
 
 
 def do_help(uid):
-    send(uid, "<b>Let me clear the road for you</b>\n\n<b>Packages:</b> tap <b>Offers</b> below - every offer is in one numbered list. Tap a number, or type it, for example 1 or 1,4. Each level has its own group and materials channel.\n\n"
+    send(uid, "<b>PSB Tutorials Years 1-4 - let me clear the road for you</b>\n\nThis bot serves Plant Science and Biotechnology Years 1, 2, 3 and 4. <b>Fun Zone</b> is the practice arena inside the bot: quiz, CBT drilling, battles, AI Tutor, mock and viva - free demo first, Pass for unlimited. <b>Side Hustle</b> pays 10% when a friend you invite first pays, even if you are not subscribed.\n\n<b>Packages:</b> tap <b>Offers</b> below - every offer is in one numbered list. Tap a number, or type it, for example 1 or 1,4. Each level has its own group and materials channel.\n\n"
               "<b>How do I pay?</b> Tap Pay, choose your level, type your email, and use the button. "
               "Card, bank transfer and USSD all work; choose the one your pocket understands.\n\n"
               "<b>I paid but got no links.</b> Do not panic. Tap I have paid under the payment message, or wait a few minutes for the bank to confirm.\n\n"
@@ -816,15 +826,15 @@ def offers_list():
         (3, f"Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month",
          "your year plus CBT, battles and AI Tutor together, save " + naira(4999+PRICE_FUNZONE-PRICE_BUNDLE) + " monthly."),
         (4, f"Fun Zone Pass - {naira(PRICE_FUNZONE)}/month",
-         "unlimited CBT drilling, flashcard battles, AI Tutor, mock exams and viva practice, inside the bot."),
+         "Fun Zone is the practice arena inside this bot: unlimited CBT drilling, flashcard battles, AI Tutor, mock exams, viva, leaderboard and streaks. Try Free Demo Access free first."),
         (5, f"Exam Crash Pass - {naira(PRICE_CRASH)}/7 days",
-         "mock exams with marking guidance, viva drill and CBT for one focused exam week."),
+         "7 focused days before your exam: mock exams with marking guidance, viva drill and CBT drilling inside the bot."),
         (6, f"Practical Mastery - {naira(PRICE_PRACTICAL)}/month",
-         "report templates, sample data, calculations and viva answers, step by step."),
+         "for practical marks: report templates, sample data, calculations and viva answers, step by step."),
         (7, f"SIWES/Project Support - {naira(PRICE_SIWES)}/month",
-         "logbook, report, defence and project guidance for Years 3-4, priority answers first."),
+         "for Years 3-4 SIWES and final project: logbook, report, defence and project guidance, priority answers first."),
         (8, "Side Hustle - earn 10% cash",
-         "invite a friend who makes their first payment and earn 10% of it, plus 7 days free. Wallet inside the bot."),
+         "earn money by inviting friends: 10% of their first payment enters your wallet in the bot, plus 7 days free, even if you are not subscribed."),
     ]
 
 def offers_text():
@@ -4583,8 +4593,9 @@ def setup():
         {"command": "perks", "description": "See Fun Zone perks in the bot chat"},
         {"command": "help", "description": "Open help in the bot chat"},
         {"command": "start", "description": "Open the bot"}])
+    tg("setMyName", name="PSB Tutorials Years 1-4")
     tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])
-    tg("setMyDescription", description=(f"Welcome home to {BUSINESS}. If PSB notes have ever scattered your head, start here: audio lessons, notes, video aids and a family that understands. Subscribe per level for instant access to that level's group and materials channel. Tap Start to begin.")[:500])
+    tg("setMyDescription", description=("Welcome to PSB Tutorials for Years 1-4. Complete theory and practicals per level: audio, notes, video aids, community and materials channel. Fun Zone inside the bot is your practice arena: free demo first, then CBT, battles, AI Tutor, mock and viva on the Pass. Side Hustle earns 10%. Tap Start, we explain everything before you pay.")[:500])
     if PUBLIC_URL:
         tg("setWebhook", url=f"{PUBLIC_URL}/telegram", secret_token=TG_SECRET,
            allowed_updates=["message", "edited_message", "callback_query", "chat_member"])

@@ -10,7 +10,8 @@ with mock.patch("requests.post",return_value=R()):import app
 class T(unittest.TestCase):
  def setUp(self):
   self.sent=[];self._s=app.send;app.send=lambda c,t,m=None,html_mode=True:self.sent.append((c,t,m)) or True
- def tearDown(self):app.send=self._s
+  self._e=app.send_explainer;app.send_explainer=lambda uid:True  # video-first covered in test_explainer
+ def tearDown(self):app.send=self._s;app.send_explainer=self._e
  def test_business_name_years14(self):
   self.assertEqual(app.BUSINESS,"PSB Tutorials Years 1-4")
  def test_start_explains_before_buttons(self):

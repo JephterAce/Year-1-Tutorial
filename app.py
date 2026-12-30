@@ -100,6 +100,17 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash").strip()
 AI_DAILY_LIMIT = _env_int("AI_DAILY_LIMIT", 20)
 EXPORT_TOKEN = os.environ.get("EXPORT_TOKEN", "").strip()  # Juno Drive/Gmail export; unset = endpoint 404
+# First-interface explainer (owner-approved 2026-12-30): video FIRST on a
+# student's first /start, before explanation text and any payment ask.
+# file_id env wins; else DB meta cache; else bot downloads the hosted
+# video once, uploads to Telegram, and caches the returned file_id.
+EXPLAINER_VIDEO_FILE_ID = os.environ.get("EXPLAINER_VIDEO_FILE_ID", "").strip()
+EXPLAINER_VIDEO_URL = os.environ.get("EXPLAINER_VIDEO_URL",
+    "https://drive.google.com/uc?export=download&id=1FgXHNza11BR2FAEbSZGV4GLQLZL8jXa-").strip()
+EXPLAINER_CAPTION = ("Welcome, family. Before payment, see everything: Years 1-4, both semesters, "
+    "theory and practicals, audio, notes, video aids, community topics, materials channel, "
+    "Fun Zone, Free Demo Access, Offers 1-8, Side Hustle, streaks, safety, profile and support. "
+    "Payment comes last.")
 CRASH_LEVEL=6; PRACTICAL_LEVEL=7; SIWES_LEVEL=8
 PRICE_CRASH=_env_int("PRICE_CRASH",2999); PRICE_PRACTICAL=_env_int("PRICE_PRACTICAL",1999)
 PRICE_SIWES=_env_int("PRICE_SIWES",4999); PRICE_BUNDLE=_env_int("PRICE_BUNDLE",6999)
@@ -577,6 +588,7 @@ FUN_BTN = "Fun Zone"
 SUGGEST_BTN = "Suggest a topic"
 PROFILE_BTN = "My profile"
 OFFERS_BTN = "Offers"
+EXPLAINER_BTN = "Watch explainer"
 MAIN_KEYBOARD = {"keyboard": [[{"text": OFFERS_BTN}, {"text": PAY_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": STATUS_BTN}, {"text": HELP_BTN}], [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
 
@@ -594,7 +606,8 @@ def main_keyboard(uid=None):
     rows=[[{"text": OFFERS_BTN}, {"text": PAY_BTN}],
           [{"text": LINKS_BTN}, {"text": fun_btn_label(uid)}],
           [{"text": STATUS_BTN}, {"text": HELP_BTN}],
-          [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]]
+          [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}],
+          [{"text": EXPLAINER_BTN}]]
     if uid in ADMIN_IDS:
         rows.insert(0,[{"text":"REFINERY"}])
     return {"keyboard": rows,"resize_keyboard": True, "is_persistent": True}
@@ -659,6 +672,71 @@ def onboarding_text(name="friend"):
       "Exam Crash is 7 focused exam days, Practical Mastery fixes practical reports, SIWES/Project Support guides Years 3-4 logbook, report and defence.\n\n"
       "Now choose your year below, or tap Offers to compare everything first.")
 
+def _explainer_seen(uid):
+    return bool(db("SELECT v FROM meta WHERE k=?", (f"explainer_seen:{uid}",), "one"))
+
+def _explainer_mark_seen(uid):
+    db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",
+       (f"explainer_seen:{uid}", today().isoformat()))
+
+def _explainer_file_id():
+    if EXPLAINER_VIDEO_FILE_ID:
+        return EXPLAINER_VIDEO_FILE_ID
+    row = db("SELECT v FROM meta WHERE k='explainer_video_file_id'", (), "one")
+    return row["v"] if row else ""
+
+def _cache_explainer_file_id(fid):
+    if fid:
+        db("INSERT INTO meta (k,v) VALUES ('explainer_video_file_id',?) "
+           "ON CONFLICT(k) DO UPDATE SET v=excluded.v", (fid,))
+
+def send_explainer(uid):
+    """Send the approved explainer video. Returns True if the video went
+    out; False lets the caller fall back to explanation text alone."""
+    fid = _explainer_file_id()
+    if fid:
+        r = tg("sendVideo", chat_id=uid, video=fid, caption=EXPLAINER_CAPTION,
+               supports_streaming=True)
+        if r.get("ok"):
+            _explainer_mark_seen(uid)
+            return True
+        # Stale file_id: clear cache and fall through to re-upload once.
+        db("DELETE FROM meta WHERE k='explainer_video_file_id'")
+    if not EXPLAINER_VIDEO_URL:
+        return False
+    try:
+        dl = requests.get(EXPLAINER_VIDEO_URL, timeout=120)
+        dl.raise_for_status()
+        data = dl.content
+        if len(data) < 100000 or b"ftyp" not in data[:16]:
+            print("explainer download not a video", len(data))
+            return False
+        r = requests.post(f"{TG}/sendVideo",
+                          data={"chat_id": uid, "caption": EXPLAINER_CAPTION,
+                                "supports_streaming": "true"},
+                          files={"video": ("PSB-First-Explainer-Every-Section.mp4",
+                                           data, "video/mp4")},
+                          timeout=180).json()
+    except Exception as e:
+        print("explainer send error", e)
+        return False
+    if not r.get("ok"):
+        print("explainer sendVideo not ok", r.get("error_code"), r.get("description"))
+        return False
+    try:
+        _cache_explainer_file_id(r["result"]["video"]["file_id"])
+    except Exception:
+        pass
+    _explainer_mark_seen(uid)
+    return True
+
+def do_explainer(uid):
+    if not send_explainer(uid):
+        send(uid, "The explainer video did not load just now, my friend. No wahala - "
+                  "the full explanation is below, and you can tap Watch explainer again anytime.",
+             main_keyboard(uid))
+        send(uid, onboarding_text(), main_keyboard(uid))
+
 def do_start(uid, frm):
     awaiting_email.pop(uid, None)
     extra = ""
@@ -666,6 +744,11 @@ def do_start(uid, frm):
     if act:
         extra = "\n\nYou are already active: " + ", ".join(
             f"<b>Year {level_of(r)}</b> until <b>{fdate(parse_date(r['expiry']))}</b>" for r in act)
+    # First interface: explainer video FIRST, then explanation, then
+    # choose year. Returning students skip the video (Watch explainer
+    # button + /explainer replay it anytime).
+    if not _explainer_seen(uid):
+        send_explainer(uid)  # failure falls back to text below, never blank
     send(uid, onboarding_text(frm.get('first_name') or 'friend') + extra, main_keyboard(uid))
     choose_level(uid)
     if act:
@@ -3810,6 +3893,9 @@ GROUP_DEEP_LINKS = {
               "<b>Free Demo Access opens inside the bot chat</b>, my friend.\n\n"
               "Tap Fun Zone, then BEGIN YOUR JOURNEY, then Free Demo Access. Your remaining free tries are shown on the card. "
               "Want unlimited? Offers number 4. Side Hustle is Offers number 8."),
+    "/explainer": ("explainer", "WATCH EXPLAINER IN BOT",
+              "<b>Watch the full explainer inside the bot chat</b>, my friend.\n\n"
+              "Every section explained before payment: Years 1-4, Fun Zone, Free Demo Access, Offers 1-8 and Side Hustle. Tap below."),
     "/start": ("start", "OPEN BOT",
                "<b>Welcome.</b> Your lessons, Fun Zone and payment all live inside the bot chat.\n\n"
                "This group is for discussion and announcements. Tap the button below to begin."),
@@ -3929,6 +4015,8 @@ def on_message(msg):
             do_refer(uid)
         elif param == "tasting":
             do_funzone_tasting(uid)
+        elif param == "explainer":
+            do_explainer(uid)
         else:
             do_start(uid, frm)
     elif cmd == "/profile" or text == PROFILE_BTN:
@@ -3947,6 +4035,8 @@ def on_message(msg):
         do_offers(uid)
     elif cmd == "/tasting":
         do_funzone_tasting(uid)
+    elif cmd == "/explainer" or text == EXPLAINER_BTN:
+        do_explainer(uid)
     elif cmd == "/birthday":
         do_birthday(uid)
     elif cmd == "/quiz":
@@ -4565,6 +4655,7 @@ def setup():
         {"command": "refer", "description": "Side Hustle - earn 10% cash plus 7 days"},
         {"command": "birthday", "description": "Birthday shoutout setup"},
         {"command": "suggest", "description": "Suggest a course or topic"},
+        {"command": "explainer", "description": "Watch explainer - every section before payment"},
         {"command": "profile", "description": "Your student profile"}])
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[
@@ -4592,6 +4683,7 @@ def setup():
         {"command": "quiz", "description": "Start Daily Quiz in the bot chat"},
         {"command": "perks", "description": "See Fun Zone perks in the bot chat"},
         {"command": "help", "description": "Open help in the bot chat"},
+        {"command": "explainer", "description": "Watch explainer in the bot chat"},
         {"command": "start", "description": "Open the bot"}])
     tg("setMyName", name="PSB Tutorials Years 1-4")
     tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])

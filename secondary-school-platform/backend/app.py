@@ -3019,6 +3019,175 @@ def parents_tech_level():
         data.get("code"), data.get("tech_level"))), 200
     except ParentError as e: return _parent_error(e)
 
+# --- Homepage perk board: every perk first interface, teach + remind ---
+def _perk_student_board(student):
+    from perk_board import board, queue_daily_reminder, tour_state, used_scripts
+    from database import connection
+    level = "beginner"; state = None; used = []; unread = None
+    try:
+        with connection() as conn:
+            try:
+                r = conn.execute("SELECT tech_level,email FROM students "
+                                 "WHERE id=%s",
+                                 (student["student_id"],)).fetchone()
+                level = (r or {}).get("tech_level") or level
+                email = (r or {}).get("email") or student.get("email")
+            except Exception:
+                conn.rollback(); email = student.get("email")
+            state = tour_state(conn, "student", student["student_id"])
+            used = used_scripts(conn, "student", student["student_id"])
+            try:
+                queue_daily_reminder(conn, "student",
+                                     student["student_id"], email, level)
+            except Exception:
+                conn.rollback()
+    except Exception:
+        pass
+    try:
+        from parents import notifications_child
+        unread = notifications_child(student["student_id"])["unread_count"]
+    except Exception:
+        unread = None
+    out = board("student", level, used_script_ids=used,
+                tour_state=state, unread_count=unread)
+    out["signed_in"] = True
+    return out
+
+@app.get("/api/v1/perk-board")
+def perk_board_student():
+    from perk_board import board
+    student = _current_student()
+    if not student:
+        out = board("student", "beginner")
+        out["signed_in"] = False
+        out["sign_in_note"] = ("Sign in and this board becomes yours: "
+                               "tour, reminders and your tech level.")
+        return jsonify(out), 200
+    try: return jsonify(_perk_student_board(student)), 200
+    except Exception:
+        app.logger.exception("Perk board failed")
+        return jsonify(board("student", "beginner")), 200
+
+@app.post("/api/v1/parents/perk-board")
+def perk_board_parent():
+    # Moment parents arrive: every perk available + welcome tour.
+    from parents import _link_by_code, notifications_parent, ParentError
+    from perk_board import board, queue_daily_reminder, tour_state, used_scripts
+    from database import connection
+    data = request.get_json(silent=True) or {}
+    try:
+        with connection() as conn:
+            link = _link_by_code(conn, data.get("code"))
+            level = link.get("tech_level") or "beginner"
+            state = tour_state(conn, "parent", link["id"])
+            used = used_scripts(conn, "parent", link["id"])
+            try:
+                queue_daily_reminder(conn, "parent", link["id"],
+                                     link.get("parent_email"), level)
+            except Exception:
+                conn.rollback()
+        unread = None
+        try:
+            unread = notifications_parent(
+                data.get("code"))["unread_count"]
+        except Exception:
+            pass
+        out = board("parent", level, used_script_ids=used,
+                    tour_state=state, unread_count=unread)
+        out["welcome"] = ("Welcome, parent. Everything available to "
+                          "you is on this first page. We guide you "
+                          "step by step.")
+        return jsonify(out), 200
+    except ParentError as e: return _parent_error(e)
+    except Exception:
+        app.logger.exception("Parent perk board failed")
+        return jsonify({"error": "perk_board_unavailable"}), 503
+
+@app.post("/api/v1/perk-board/tour-complete")
+def perk_tour_complete():
+    from perk_board import complete_tour
+    from database import connection
+    data = request.get_json(silent=True) or {}
+    replay = bool(data.get("replay"))
+    if data.get("code"):
+        from parents import _link_by_code, ParentError
+        try:
+            with connection() as conn:
+                link = _link_by_code(conn, data.get("code"))
+                return jsonify(complete_tour(
+                    conn, "parent", link["id"], replay=replay)), 200
+        except ParentError as e: return _parent_error(e)
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    with connection() as conn:
+        return jsonify(complete_tour(
+            conn, "student", student["student_id"], replay=replay)), 200
+
+@app.post("/api/v1/perk-board/tap")
+def perk_tap():
+    from perk_board import record_tap, PerkError
+    from database import connection
+    data = request.get_json(silent=True) or {}
+    try:
+        if data.get("code"):
+            from parents import _link_by_code, ParentError
+            try:
+                with connection() as conn:
+                    link = _link_by_code(conn, data.get("code"))
+                    return jsonify(record_tap(
+                        conn, "parent", link["id"],
+                        data.get("perk_id"))), 200
+            except ParentError as e: return _parent_error(e)
+        student = _current_student(require_csrf=True)
+        if not student:
+            return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+        with connection() as conn:
+            return jsonify(record_tap(
+                conn, "student", student["student_id"],
+                data.get("perk_id"))), 200
+    except PerkError as e:
+        return jsonify({"error": e.code, "message": str(e)}), e.status
+
+@app.post("/api/v1/admin/perk-reminders/queue")
+def admin_perk_reminders_queue():
+    # Daily teaching rotation for everyone; sender worker delivers queue.
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    from perk_board import queue_daily_reminder
+    from database import connection
+    queued = people = 0
+    with connection() as conn:
+        try:
+            students = conn.execute(
+                "SELECT id,email,tech_level FROM students "
+                "WHERE is_synthetic_qa=false").fetchall()
+        except Exception:
+            conn.rollback()
+            students = conn.execute(
+                "SELECT id,email,'beginner' tech_level FROM students"
+            ).fetchall()
+        for st in students or []:
+            people += 1
+            queued += queue_daily_reminder(
+                conn, "student", st["id"], st.get("email"),
+                st.get("tech_level") or "beginner")["queued"]
+        try:
+            parents = conn.execute(
+                "SELECT id,parent_email,tech_level FROM parent_links "
+                "WHERE status IN('invited','active')").fetchall()
+        except Exception:
+            conn.rollback(); parents = []
+        for pa in parents or []:
+            people += 1
+            queued += queue_daily_reminder(
+                conn, "parent", pa["id"], pa.get("parent_email"),
+                pa.get("tech_level") or "beginner")["queued"]
+    return jsonify({"people": people, "queued": queued,
+                    "note": "Queued for notification and email. "
+                            "Sender worker delivers. Never repeats "
+                            "a script for a person."}), 200
+
 @app.post("/api/v1/admin/live-avatar/action")
 def admin_live_avatar_action():
     session, error = _broadcast_admin(require_csrf=True)
@@ -3604,6 +3773,11 @@ def guardian_consent_alias():
 @app.get("/fun.html")
 def fun_alias():
     return send_from_directory(_FRONTEND_DIR, "fun.html")
+
+@app.get("/perk-board.js")
+def perk_board_script():
+    return send_from_directory(_FRONTEND_DIR, "perk-board.js",
+                               mimetype="text/javascript")
 
 @app.get("/learnwise-ui.css")
 def student_stylesheet():

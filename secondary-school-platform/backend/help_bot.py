@@ -6,6 +6,34 @@ prices. Unknown questions escalate to the suggestion system.
 import re
 
 HELP = [
+    (r"perk|teach me|tour|show me everything|what can i do|guide me|first page|homepage",
+     "Everything available to you sits on your first page, so "
+     "nothing hides. Tap Teach me and I guide you step by step: "
+     "My AI Twin, My Space, Fun Zone free taste, Side Hustle, "
+     "Refinery, parent section, notifications bell, TEST DRILLER, "
+     "Search Bank, Updates, Suggestions and your tech level. "
+     "Parents get a welcome tour the moment they arrive, plus "
+     "Write Admin and Parent Pay. One perk reminder comes daily "
+     "by notification and email. Please check your email."),
+    (r"search bank|find.*topic|search",
+     "Search Bank: type any topic and find its lesson, notes and "
+     "practice questions fast. It sits on your first page perk "
+     "board. Tap Search Bank, type the topic worrying you, tap "
+     "the result."),
+    (r"update|jamb news|waec news|school news",
+     "Latest School Updates: JAMB, WAEC, NECO and school news "
+     "from official sources, checked daily. It sits on your "
+     "first page perk board. Read true news, ignore rumours."),
+    (r"tech level|beginner|intermediate|expert|too fast|too slow",
+     "Your tech level is Beginner, Intermediate or Expert. "
+     "Beginner: step by step, plain and slow. Intermediate: "
+     "plain words, fewer steps. Expert: still plain terms, no "
+     "big grammar. Change it anytime in settings, on your "
+     "first page perk board."),
+    (r"notification|bell|red number|message.*waiting",
+     "The bell with the red number shows messages waiting. Tap "
+     "the bell to read them. We also email you: you have a "
+     "message, tap to open. Please check your email."),
     (r"refinery|tech skill|graphic design|data analysis|video editing|virtual assistant|ai automation",
      "Refinery is where Think Tank students learn tech skills: Graphic Design, Data Analysis, Video Editing, Virtual Assistance and AI Automation, in Basic, Advanced and Pro levels. Open Refinery from the menu, taste the free Basic lessons, then pick your plan. Advanced and Pro include the community and double certificate."),
     (r"my status|my access|expired|when does.*end|my links|join link",

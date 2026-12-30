@@ -367,6 +367,36 @@ def control_room_summary(conn=None):
                                      - out["live_students"])
         return out
 
+
+    def perk_teaching():
+        r = _one(conn, """
+          SELECT
+           (SELECT count(*) FROM perk_tour_progress
+             WHERE completed_at IS NOT NULL) tours_completed,
+           (SELECT count(*) FROM perk_tour_progress
+             WHERE actor_type='parent'
+               AND completed_at IS NOT NULL) parent_tours_completed,
+           (SELECT count(*) FROM perk_tour_progress
+             WHERE actor_type='student'
+               AND completed_at IS NOT NULL) student_tours_completed,
+           (SELECT COALESCE(sum(replay_count),0)
+              FROM perk_tour_progress) tour_replays,
+           (SELECT COALESCE(sum(taps),0) FROM perk_taps) perk_taps,
+           (SELECT count(*) FROM perk_reminder_queue
+             WHERE status='queued') reminders_queued,
+           (SELECT count(*) FROM perk_reminder_queue
+             WHERE status='sent') reminders_sent""")
+        top = _rows(conn, """
+          SELECT perk_id, sum(taps) taps FROM perk_taps
+          GROUP BY perk_id ORDER BY taps DESC LIMIT 5""")
+        out = {k: _int(v) for k, v in r.items()}
+        out["top_perks"] = [{"perk_id": t.get("perk_id"),
+                             "taps": _int(t.get("taps"))} for t in top]
+        out["note"] = ("Perk board teaching: tours completed, Teach "
+                       "me replays, perk taps, daily reminders queued "
+                       "for notification and email.")
+        return out
+
     def system():
         r = _one(conn, "SELECT count(*) tables FROM information_schema.tables "
                        "WHERE table_schema='public'")
@@ -422,6 +452,10 @@ def control_room_summary(conn=None):
             "shared_public": 0, "parent_codes": 0, "exact_style": 0,
             "playful_style": 0, "parent_views_7d": 0, "actions_7d": 0,
             "live_students": 0, "static_students": 0}),
+        "perk_teaching": sec(perk_teaching, {"tours_completed": 0,
+            "parent_tours_completed": 0, "student_tours_completed": 0,
+            "tour_replays": 0, "perk_taps": 0, "reminders_queued": 0,
+            "reminders_sent": 0, "top_perks": []}),
         "system": sec(system, {"database": "unknown", "tables": 0,
                                     "note": ""}),
     }

@@ -73,6 +73,11 @@ def build_actions(s):
                      "count": n["payouts_pending"],
                      "detail": "Check fraud flags and bank details, approve, pay, mark paid.",
                      "target": "sideHustleAdmin"})
+    if n.get("avatars_flagged"):
+        acts.append({"priority": 3, "label": "My AI Twin avatars flagged",
+                     "count": n["avatars_flagged"],
+                     "detail": "Check safety, clear or remove with one tap.",
+                     "target": "summaryAliveMe"})
     if n["showcase_waiting"]:
         acts.append({"priority": 4, "label": "Showcase work waiting",
                      "count": n["showcase_waiting"],
@@ -292,6 +297,33 @@ def control_room_summary(conn=None):
            (SELECT count(*) FROM referral_wallets WHERE frozen_at IS NOT NULL) frozen_wallets""")
         return {k:_int(v) for k,v in r.items()}
 
+
+    def alive_me():
+        r = _one(conn, """
+          SELECT count(*) avatars,
+                 count(*) FILTER (WHERE moderation_status='flagged_review') flagged,
+                 count(*) FILTER (WHERE share_public) shared_public,
+                 count(*) FILTER (WHERE parent_code_hash IS NOT NULL) parent_codes,
+                 count(*) FILTER (WHERE style LIKE 'exact%') exact_style,
+                 count(*) FILTER (WHERE style LIKE 'playful%') playful_style,
+                 (SELECT count(*) FROM live_avatar_audit
+                   WHERE action='parent_view'
+                     AND created_at>now()-interval '7 days') parent_views_7d,
+                 (SELECT count(*) FROM live_avatar_audit
+                   WHERE created_at>now()-interval '7 days') actions_7d
+          FROM student_live_avatars""")
+        live = _one(conn, """
+          SELECT count(DISTINCT a.student_id) live_students
+          FROM student_live_avatars a JOIN bundle_entitlements b
+            ON b.student_id=a.student_id AND b.expires_at>now()
+           AND b.service_code IN ('study_partners','exam_plan','all_access')
+          WHERE a.moderation_status='approved'""")
+        out = {k: _int(v) for k, v in r.items()}
+        out["live_students"] = _int(live.get("live_students"))
+        out["static_students"] = max(0, out["avatars"] - out["flagged"]
+                                     - out["live_students"])
+        return out
+
     def system():
         r = _one(conn, "SELECT count(*) tables FROM information_schema.tables "
                        "WHERE table_schema='public'")
@@ -338,6 +370,10 @@ def control_room_summary(conn=None):
             "held_kobo":0,"available_kobo":0,"payouts_pending":0,
             "payouts_pending_kobo":0,"payouts_approved":0,"paid_kobo":0,
             "flagged":0,"frozen_wallets":0}),
+        "alive_me": sec(alive_me, {"avatars": 0, "flagged": 0,
+            "shared_public": 0, "parent_codes": 0, "exact_style": 0,
+            "playful_style": 0, "parent_views_7d": 0, "actions_7d": 0,
+            "live_students": 0, "static_students": 0}),
         "system": sec(system, {"database": "unknown", "tables": 0,
                                     "note": ""}),
     }
@@ -347,6 +383,7 @@ def control_room_summary(conn=None):
     s["needs_you"]["suggestions_new"] = s["suggestions"]["new"]
     s["needs_you"]["expiring_7d"] = s["students"]["expiring_7d"]
     s["needs_you"]["payouts_pending"] = s["referrals"].get("payouts_pending",0)
+    s["needs_you"]["avatars_flagged"] = s["alive_me"].get("flagged", 0)
     s["needs_you"]["referral_flagged"] = s["referrals"].get("flagged",0)
     s["expected_of_you_today"] = build_actions(s)
     s["headline"] = headline(s)

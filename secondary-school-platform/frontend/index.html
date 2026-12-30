@@ -30,6 +30,7 @@
  <a class="nav" href="modules.html"><span class="ico">9</span><span>All topics</span></a>
  <a class="nav" href="test-centre.html"><span class="ico">10</span><span>TEST DRILLER</span></a>
  <a class="nav" href="fun.html"><span class="ico">11</span><span>Fun Zone</span></a>
+ <a class="nav" href="my-ai-twin.html"><span class="ico">A</span><span>My AI Twin</span></a>
   <a class="nav" href="side-hustle.html"><span class="ico">₦</span><span>Side Hustle — earn 10%</span></a>
   <a class="nav" href="refinery.html"><span class="ico">R</span><span>Refinery — Tech Skills</span></a>
   <a class="nav" id="ownerControlRoom" href="/admin/refinery" hidden style="background:#73c219;color:#10281a;font-weight:850"><span class="ico">⚗</span><span>REFINERY Control Room</span></a>
@@ -42,6 +43,18 @@
  <header class="topbar"><img class="tt-logo tt-logo-mobile" src="/assets/think-tank-logo.png" alt="Think Tank"><div class="crumb">Learning space&nbsp; / &nbsp;<b id="crumb">Overview</b></div><div class="topright"><input class="search" id="globalSearch" placeholder="Which topic is worrying you? Search here..."><a class="primary" href="account.html" style="text-decoration:none">My account</a><div class="avatar">S</div></div></header>
  <div class="content">
  <section class="page active" id="home">
+  <section id="mySpace" style="background:#fff;border:3px solid #73c219;border-radius:20px;padding:18px;margin-bottom:14px">
+   <h2 style="margin:0 0 4px">My Space</h2>
+   <p id="mySpaceGreeting" style="margin:0 0 10px">Your own corner: your twin, your streak, your progress, your settings.</p>
+   <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
+    <img id="mySpaceFace" alt="My AI Twin" hidden style="width:110px;height:110px;object-fit:cover;border-radius:50%;border:6px solid #73c219">
+    <div><p id="mySpaceWho" style="margin:0;font-weight:850"></p>
+    <p id="mySpaceProgress" style="margin:4px 0"></p>
+    <p id="mySpaceTwin" style="margin:4px 0"></p></div>
+   </div>
+   <p id="mySpaceUpsell" style="font-weight:700"></p>
+   <div id="mySpaceActions" style="display:flex;gap:8px;flex-wrap:wrap"></div>
+  </section>
   <section style="background:#eaffd8;border:2px solid #73c219;border-radius:16px;padding:14px;margin-bottom:14px"><b>Side Hustle:</b> earn 10% of a friend's first verified payment — even if you are not currently subscribed. <a href="side-hustle.html">Open your wallet</a></section>
   <section id="ownerSummary" hidden style="background:#10281a;color:#fff;border:3px solid #73c219;border-radius:20px;padding:20px;margin-bottom:18px">
 <h2 style="margin:0 0 6px">REFINERY Control Room — your overview, Emmanuel</h2>
@@ -486,4 +499,24 @@ document.getElementById('ownerHeadline').textContent=d.headline;
 document.getElementById('ownerActions').innerHTML=(d.expected_of_you_today||[]).slice(0,5).map(a=>'<li><b>'+a.label+(a.count?' ('+a.count+')':'')+'</b> — '+a.detail+'</li>').join('');
 document.getElementById('ownerNumbers').textContent='Students '+d.students.registered+'/'+d.students.pilot_cap+' pilot · Money 30 days ₦'+Number(d.money.revenue_30d_naira).toLocaleString()+' · Refinery '+d.refinery.students+' student(s), '+d.refinery.lessons_done+' lesson(s) done · Certificates '+d.certificates.issued+' issued · Community '+d.community.posts_7d+' post(s) this week · Tasters '+d.fun_tasting.tasters+' ('+d.fun_tasting.conversion_percent+'% converted) · Suggestions '+d.suggestions.new+' new';
 }).catch(()=>{document.getElementById('ownerHeadline').textContent='Summary will load when the site is restored.'})}).catch(()=>{})</script>
+
+<script>
+(function(){fetch('/api/v1/my-space',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{
+ var g=document.getElementById('mySpaceGreeting');
+ if(d.error){g.textContent='Sign in and this becomes your space: your twin, streak, progress and settings, all here first.';
+  document.getElementById('mySpaceActions').innerHTML='<a href="account.html"><b>Sign in to My Space</b></a> · <a href="my-ai-twin.html"><b>Meet My AI Twin</b></a>';return}
+ g.textContent=d.greeting;
+ document.getElementById('mySpaceWho').textContent=d.name+(d.class_level?' · '+d.class_level:'');
+ var pr=d.progress||{};
+ document.getElementById('mySpaceProgress').textContent='Streak: '+(pr.streak_days??'—')+' day(s) · XP: '+(pr.xp??'—')+' · Level: '+(pr.level??'—');
+ var t=d.twin||{};
+ document.getElementById('mySpaceTwin').textContent=t.has_avatar?
+  ('My AI Twin: '+t.style.replace(/_/g,' ')+' style, '+t.voice.replace(/_/g,' ')+' voice'+(t.live?', alive and speaking.':', neat and static.')):
+  'My AI Twin: not created yet. Upload your photo and meet yourself.';
+ if(t.has_avatar&&t.photo_url){var img=document.getElementById('mySpaceFace');img.hidden=false;img.src=t.photo_url}
+ document.getElementById('mySpaceUpsell').textContent=d.upsell||'';
+ document.getElementById('mySpaceActions').innerHTML=(d.actions||[]).map(a=>
+  '<a href="'+a.href+'" style="background:#eaffd8;border:2px solid #73c219;border-radius:12px;padding:10px 13px;font-weight:800;text-decoration:none;color:#10281a">'+a.label+'</a>').join('');
+}).catch(()=>{})})();
+</script>
 </body></html>

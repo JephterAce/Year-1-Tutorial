@@ -1505,6 +1505,24 @@ TEMPLATES.update({
         "cta_label": "Invite a parent", "cta_path": "/account.html",
         "offers": [],
     },
+    "alive_me": {
+        "sequence": "feature_spotlight", "category": "weekly_value",
+        "subject": "Meet yourself inside Think Tank, {first_name}",
+        "body": (
+            "New: My AI Twin, your own face inside Think Tank.\n\n"
+            "1. Upload your own decent photo, with your consent.\n"
+            "2. Pick exact-professional or playful style, and your voice.\n"
+            "3. Free plan: neat, static and silent.\n"
+            "4. Fun Zone: it moves, gestures and speaks -- greeting you, "
+            "celebrating your streak, encouraging you.\n"
+            "5. Parents oversee your progress with a code you share. "
+            "Private by default, delete anytime.\n\n"
+            "Others read alone. You learn with yourself cheering you on.\n\n"
+            "{offers}"
+        ),
+        "cta_label": "Meet my My AI Twin", "cta_path": "/my-ai-twin.html",
+        "offers": ["all_access", "fun_service"],
+    },
     "offline_low_data": {
         "sequence": "feature_spotlight", "category": "weekly_value",
         "subject": "Low data? Keep learning anyway, {first_name}",
@@ -1559,7 +1577,7 @@ TEMPLATES.update({
     },
 })
 
-FEATURE_SEQUENCE = ["parent_report_invite", "ambassador_invite",
+FEATURE_SEQUENCE = ["alive_me", "parent_report_invite", "ambassador_invite",
                     "parent_report_invite", "offline_low_data",
                     "parent_report_invite", "streak_prizes",
                     "parent_report_invite", "subject_bundle"]

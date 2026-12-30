@@ -2656,6 +2656,167 @@ def admin_side_hustle_action():
             student_id=data.get("student_id"), note=data.get("note"))),200
     except SideHustleError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
 
+
+# --- ALIVE ME live avatar: static free, live+speaking in Fun Zone ---
+@app.get("/alive-me")
+@app.get("/alive-me.html")
+@app.get("/my-ai-twin")
+@app.get("/my-ai-twin.html")
+def alive_me_page():
+    return send_from_directory(_FRONTEND_DIR, "my-ai-twin.html")
+
+@app.get("/api/v1/my-space")
+def my_space_state():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "sign_in_first", "message":
+            "Sign in first. Your My Space is waiting for you."}), 401
+    from live_avatar import my_space, LiveAvatarError
+    try: return jsonify(my_space(student["student_id"])), 200
+    except LiveAvatarError as e: return _alive_error(e)
+    except Exception:
+        app.logger.exception("My Space failed")
+        return jsonify({"error": "my_space_unavailable"}), 503
+
+def _alive_error(e):
+    return jsonify({"error": e.code, "message": str(e),
+                    "upsell_price_kobo": 199900}), e.status
+
+@app.get("/api/v1/live-avatar")
+def live_avatar_state():
+    student = _current_student()
+    if not student:
+        return jsonify({"error": "sign_in_first", "message":
+            "Sign in first, then meet your Alive Me: your own face, "
+            "alive inside Think Tank."}), 401
+    from live_avatar import state, LiveAvatarError
+    try: return jsonify(state(student["student_id"])), 200
+    except LiveAvatarError as e: return _alive_error(e)
+    except Exception:
+        app.logger.exception("Alive Me state failed")
+        return jsonify({"error": "alive_me_unavailable"}), 503
+
+@app.post("/api/v1/live-avatar/photo")
+def live_avatar_upload():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from live_avatar import save_photo, LiveAvatarError
+    from profile_photo import MAX_PHOTO_BYTES
+    upload = request.files.get("photo")
+    if upload is None:
+        return jsonify({"error": "photo_required", "message":
+            "Choose your own decent photo first."}), 400
+    truth = lambda k: str(request.form.get(k, "")).lower() in ("true", "1", "yes", "on")
+    try:
+        return jsonify(save_photo(
+            student["student_id"],
+            upload.stream.read(MAX_PHOTO_BYTES + 1),
+            style=request.form.get("style") or "exact_professional",
+            voice=request.form.get("voice") or "warm_teacher",
+            consent=truth("consent"), own_photo=truth("own_photo"),
+            decent=truth("decent"),
+            no_impersonation=truth("no_impersonation"),
+            parent_consent=truth("parent_consent"))), 201
+    except LiveAvatarError as e: return _alive_error(e)
+
+@app.get("/api/v1/live-avatar/photo")
+def live_avatar_photo():
+    student = _current_student()
+    if not student: return jsonify({"error": "unauthenticated"}), 401
+    from live_avatar import get_photo, LiveAvatarError
+    try:
+        raw, mime = get_photo(student["student_id"])
+    except LiveAvatarError as e: return _alive_error(e)
+    resp = Response(raw, mimetype=mime)
+    resp.headers["Cache-Control"] = "private, no-store"
+    resp.headers["X-Content-Type-Options"] = "nosniff"
+    return resp
+
+@app.post("/api/v1/live-avatar/choose")
+def live_avatar_choose():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from live_avatar import choose, LiveAvatarError
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(choose(student["student_id"],
+                              style=data.get("style"),
+                              voice=data.get("voice"))), 200
+    except LiveAvatarError as e: return _alive_error(e)
+
+@app.post("/api/v1/live-avatar/animation")
+def live_avatar_animation():
+    # Server-side Fun Zone gate: free/static can never animate or speak.
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from live_avatar import animation, LiveAvatarError
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(animation(student["student_id"],
+                                 data.get("animation"))), 200
+    except LiveAvatarError as e: return _alive_error(e)
+
+@app.post("/api/v1/live-avatar/sharing")
+def live_avatar_sharing():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from live_avatar import set_sharing, LiveAvatarError
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(set_sharing(student["student_id"],
+                                   bool(data.get("share_public")),
+                                   consent=bool(data.get("consent")))), 200
+    except LiveAvatarError as e: return _alive_error(e)
+
+@app.delete("/api/v1/live-avatar")
+def live_avatar_delete():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from live_avatar import delete_avatar, LiveAvatarError
+    try: return jsonify(delete_avatar(student["student_id"])), 200
+    except LiveAvatarError as e: return _alive_error(e)
+
+@app.post("/api/v1/live-avatar/parent-code")
+def live_avatar_parent_code():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from live_avatar import new_parent_code, LiveAvatarError
+    try: return jsonify(new_parent_code(student["student_id"])), 201
+    except LiveAvatarError as e: return _alive_error(e)
+
+@app.delete("/api/v1/live-avatar/parent-code")
+def live_avatar_parent_code_revoke():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from live_avatar import revoke_parent_code
+    return jsonify(revoke_parent_code(student["student_id"])), 200
+
+@app.post("/api/v1/live-avatar/parent-view")
+def live_avatar_parent_view():
+    from live_avatar import parent_view, LiveAvatarError
+    data = request.get_json(silent=True) or {}
+    try: return jsonify(parent_view(data.get("code"))), 200
+    except LiveAvatarError as e: return _alive_error(e)
+
+@app.post("/api/v1/admin/live-avatar/action")
+def admin_live_avatar_action():
+    session, error = _broadcast_admin(require_csrf=True)
+    if error: return error
+    from live_avatar import admin_flag, LiveAvatarError
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(admin_flag(data.get("student_id"),
+                                  data.get("action"),
+                                  reason=data.get("reason"))), 200
+    except LiveAvatarError as e: return _alive_error(e)
+
 @app.get("/api/v1/admin/control-room-summary")
 def admin_control_room_summary():
     # Averaged overview of every activity for Emmanuel: homepage owner

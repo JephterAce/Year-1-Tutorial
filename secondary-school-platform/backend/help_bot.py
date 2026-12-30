@@ -24,9 +24,17 @@ HELP = [
      "from basic to pro with questions and answers, ₦1,999 per topic with "
      "Short, Medium and Long videos. Both play inside Think Tank after "
      "payment, stream only."),
+    (r"my AI twin|live avatar|my face|my photo|avatar voice|speaking avatar",
+     "My AI Twin is your own face inside Think Tank. Upload your own "
+     "decent photo, pick exact-professional or playful style, pick "
+     "your voice. Free plan: neat, static and silent. Fun Zone from "
+     "NGN 1,999/week: it moves, gestures and speaks -- greeting you, "
+     "celebrating your streak, encouraging you. Parents oversee your "
+     "progress with a code you share. Private by default, delete "
+     "anytime. Open My AI Twin and meet yourself."),
     (r"fun zone|game|battle|streak|leaderboard",
      "Fun Zone na where learning turn play: daily challenges, battles, "
-     "streaks, badges and leaderboards, ₦1,999 per week per service. "
+     "streaks, badges, leaderboards and your My AI Twin avatar moving " "and speaking, ₦1,999 per week per service. "
      "Open Fun Zone from the menu and start with today's challenge."),
     (r"exam|jamb|waec|bece|neco|test driller|practice",
      "TEST DRILLER is your exam practice ground: original exam-style "

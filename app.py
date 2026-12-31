@@ -132,31 +132,31 @@ for _lvl,_name,_price,_days in ((6,"Exam Crash Pass",PRICE_CRASH,7),(7,"Practica
 # the student never sets the amount. Sewes = SIWES (pronounced see-wess).
 COMBO_PACKS = {
  "combo_carryover": {"name": "Carryover Clearance", "price": 5999, "days": 30,
-   "brief": "1 month of your level focused on your carryover courses + Fun Zone. That carryover no go hold you again.",
+   "brief": "For students wey carryover dey worry: 1 month of your full level (audio, notes, video aids, community, materials channel) focused on your carryover courses, plus Fun Zone drilling for 1 month. Pick your carryover courses by hand, smart pick or surprise.",
    "freebies": [{"type":"carryover_study_plan","title":"Carryover study plan"},
                 {"type":"mock_exam_x2","title":"2 free mock exams"},
                 {"type":"viva_drills","title":"Free viva drills"},
                 {"type":"revision_checklist","title":"Revision checklist"}]},
  "combo_lab": {"name": "Lab Report Saver", "price": 3499, "days": 30,
-   "brief": "Practical Mastery 1 month + report templates. Lab report wahala, sorted small-small.",
+   "brief": "For practical marks: Practical Mastery for 1 month - report templates, sample data, calculations and viva answers step by step, so your lab report no go leak marks again.",
    "freebies": [{"type":"viva_drills_x2","title":"2 free viva drills"},
                 {"type":"revision_checklist","title":"Revision checklist"},
                 {"type":"offline_taste","title":"Offline pack taste"},
                 {"type":"lab_badge","title":"Lab Report Saver badge"}]},
  "combo_padi": {"name": "Read With Your Padi", "price": 11999, "days": 30,
-   "brief": "For two students: 1 month each + Fun Zone for both. Reading alone fit tire person - carry your padi join.",
+   "brief": "For two students together: each person gets 1 month of their own level plus Fun Zone for both. Una read, drill and battle together - reading alone fit tire person, carry your padi join.",
    "freebies": [{"type":"study_partner_plan","title":"Study-partner plan"},
                 {"type":"battle_pass","title":"Battle pass"},
                 {"type":"flashcards","title":"Free flashcards"},
                 {"type":"score_card","title":"Score card"}]},
  "combo_sewes": {"name": "Sewes/Project Buddy", "price": 9999, "days": 60,
-   "brief": "Sewes/Project support 2 months + Fun Zone 2 months. Logbook, report, defence - we dey with you.",
+   "brief": "For Years 3-4: Sewes/Project support for 2 months (logbook, report, seminar, defence and project guidance) plus Fun Zone for 2 months to keep drilling while you work.",
    "freebies": [{"type":"project_checklist","title":"Project checklist"},
                 {"type":"cv_clinic_taste","title":"CV clinic taste"},
                 {"type":"viva_drills","title":"Free viva drills"},
                 {"type":"certificate_showcase","title":"Certificate showcase"}]},
  "combo_firstclass": {"name": "First Class Journey", "price": 24999, "days": 90,
-   "brief": "Semester 3 months + Fun Zone 3 months + personal study plan. First class no be luck, na plan.",
+   "brief": "For serious semester: your full level for 3 months plus Fun Zone for 3 months plus a personal study plan. Lessons plus drilling plus plan - first class no be luck, na system.",
    "freebies": [{"type":"mock_exam_x4","title":"4 free mock exams"},
                 {"type":"practical_templates","title":"Practical templates"},
                 {"type":"ai_tutor_extra","title":"AI Tutor extra questions"},
@@ -1457,23 +1457,25 @@ _offers_state = {}   # uid -> True while the numbered list is open
 _offer_queue = {}    # uid -> [offer numbers still to start, in order]
 
 def offers_list():
+    # Every offer carries an explanatory writeup under it (owner rule):
+    # what it is, who it is for, what you get - before any tap or payment.
     return [
         (1, f"Semester - {naira(PRICE_SEMESTER)} for 3 months (BEST VALUE)",
-         "your full year level all semester, save " + naira(4999*3-PRICE_SEMESTER) + ", renew nothing."),
+         "Your full year level for the whole semester: complete theory and practicals, audio lessons, notes and video aids for every topic, your year community group and private materials channel. Pay once, renew nothing for 3 months, and save " + naira(4999*3-PRICE_SEMESTER) + " against paying monthly. Best if you want peace of mind all semester."),
         (2, f"Year Monthly - {naira(PACKAGES[1]['price'])}/month",
-         "complete theory and practicals for your level: audio, notes, video aids, community and channel."),
+         "Your full year level for 30 days: complete theory and practicals for your level, audio lessons, notes and video aids for every topic, your year community group and private materials channel. Best if you want to start small and renew month by month; renewing early adds days on top, you lose nothing."),
         (3, f"Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month",
-         "your year plus CBT, battles and AI Tutor together, save " + naira(4999+PRICE_FUNZONE-PRICE_BUNDLE) + " monthly."),
+         "Your year level plus Fun Zone together for 30 days: all your lessons (audio, notes, video aids, community, channel) plus the practice arena inside this bot - CBT drilling, flashcard battles, AI Tutor, mock and viva. Save " + naira(4999+PRICE_FUNZONE-PRICE_BUNDLE) + " every month against buying both separately. Best if you want lessons plus drilling in one payment."),
         (4, f"Fun Zone Pass - {naira(PRICE_FUNZONE)}/month",
-         "Fun Zone is the practice arena inside this bot: unlimited CBT drilling, flashcard battles, AI Tutor, mock exams, viva, leaderboard and streaks. Try Free Demo Access free first."),
+         "Fun Zone is the practice arena inside this bot (not a group): unlimited CBT Test Driller with instant marking, flashcard battles with course mates, AI Tutor for midnight questions, mock exams, viva practice, leaderboard and streaks, for 30 days. Try Free Demo Access free first, then join Pass only if you want unlimited."),
         (5, f"Exam Crash Pass - {naira(PRICE_CRASH)}/7 days",
-         "7 focused days before your exam: mock exams with marking guidance, viva drill and CBT drilling inside the bot."),
+         "7 focused days before your exam, inside this bot: mock exams with marking guidance, viva drill practice and CBT drilling to test yourself under time. Best when exam is close and you need sharp revision, not full lessons."),
         (6, f"Practical Mastery - {naira(PRICE_PRACTICAL)}/month",
-         "for practical marks: report templates, sample data, calculations and viva answers, step by step."),
+         "For practical marks, for 30 days: report templates, sample data, calculations and viva answers, step by step, so your practical report presentation no go leak marks. Best if practicals and lab reports are your weak side."),
         (7, f"SIWES/Project Support - {naira(PRICE_SIWES)}/month",
-         "for Years 3-4 SIWES and final project: logbook, report, defence and project guidance, priority answers first."),
+         "For Years 3-4 SIWES and final project, for 30 days: logbook writing, report structure, seminar and defence preparation, and project guidance, with priority answers first. Best if Sewes or project wahala dey near."),
         (8, "Side Hustle - earn 10% cash",
-         "earn money by inviting friends: 10% of their first payment enters your wallet in the bot, plus 7 days free, even if you are not subscribed."),
+         "Earn money by inviting friends: share your personal link, and 10% of their first payment enters your wallet in this bot, plus 7 days free for you. You can earn even if you are not currently subscribed. Payout from " + naira(2000) + " available, after a 7-day hold."),
     ]
 
 def offers_text():
@@ -1482,7 +1484,14 @@ def offers_text():
     for n, title, brief in offers_list():
         lines.append(f"    {n}. <b>{title}</b>")
         lines.append(f"        {brief}")
-    lines += ["", "<b>Combos:</b> 5 fresh packs (Carryover Clearance, Lab Report Saver, Read With Your Padi, Sewes/Project Buddy, First Class Journey) with freebies wey never expire. Tap <b>Combos</b> below - no crowd, na their own small corner.",
+    lines += ["", "    <b>Combos - 5 fresh packs + freebies wey never expire</b>",
+              "        Tap <b>Combos</b> below to open them. Every combo: pick your year and focus courses (hand pick, smart pick or surprise), swap 1-2 courses before you start, freebies land in My Freebies automatically and never expire."]
+    for _i, _key in enumerate(COMBO_ORDER, 1):
+        _c = COMBO_PACKS[_key]
+        lines.append(f"        {_i}. <b>{_c['name']} - {naira(_c['price'])}</b>")
+        lines.append(f"            {_c['brief']}")
+        lines.append("            Free: " + ", ".join(f["title"].lower() for f in _c["freebies"]) + ".")
+    lines += [
               "", "My honest advice: number <b>1</b> if you want peace all semester, number <b>3</b> if you want lessons plus drilling, and number <b>8</b> if you want your reading to start paying you back."]
     return "\n".join(lines)
 
@@ -4752,10 +4761,14 @@ def on_callback(cq):
     elif data.startswith("level:"):
         lvl = parse_level_token(data.split(":", 1)[1], 1)
         send(uid, f"Year {lvl}, excellent choice. Choose how you wan begin:\n\n"
-                  f"    1. <b>Semester - {naira(PRICE_SEMESTER)} for 3 months (BEST VALUE):</b> save {naira(PACKAGES[lvl]['price']*3-PRICE_SEMESTER)}, renew nothing all semester.\n"
-                  f"    2. <b>Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month:</b> your year plus CBT, battles and AI Tutor, save {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)}.\n"
-                  f"    3. Monthly - {naira(PACKAGES[lvl]['price'])} for 30 days.\n"
-                  f"    4. Add Fun Zone only - {naira(PRICE_FUNZONE)}/month.",
+                  f"    1. <b>Semester - {naira(PRICE_SEMESTER)} for 3 months (BEST VALUE)</b>\n"
+                  f"        Your full Year {lvl} all semester: audio, notes, video aids, community and materials channel. Save {naira(PACKAGES[lvl]['price']*3-PRICE_SEMESTER)}, renew nothing.\n"
+                  f"    2. <b>Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month</b>\n"
+                  f"        Your Year {lvl} lessons plus Fun Zone practice arena (CBT, battles, AI Tutor, mock, viva) for 30 days. Save {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)}.\n"
+                  f"    3. <b>Monthly - {naira(PACKAGES[lvl]['price'])} for 30 days</b>\n"
+                  f"        Your full Year {lvl} for 30 days: audio, notes, video aids, community and materials channel. Renew month by month.\n"
+                  f"    4. <b>Add Fun Zone only - {naira(PRICE_FUNZONE)}/month</b>\n"
+                  "        Practice arena inside this bot only: unlimited CBT, battles, AI Tutor, mock and viva for 30 days. Free Demo Access free first.",
              {"inline_keyboard": [[{"text": f"Semester (3 months) {naira(PRICE_SEMESTER)} - BEST VALUE","callback_data": f"pay:{lvl}:semester"}],
                                   [{"text": f"Year + Fun Zone Bundle {naira(PRICE_BUNDLE)}/month","callback_data": f"pay:{lvl}:bundle"}],
                                   [{"text": f"Monthly {naira(PACKAGES[lvl]['price'])}","callback_data": f"pay:{lvl}:monthly"}],

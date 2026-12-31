@@ -270,6 +270,30 @@ PERKS = [
          "Think Tank grows.",
          "Parents: your suggestion through Write Admin reaches "
          "Emmanuel directly."]},
+    {"id": "my_freebies", "audience": "student", "icon": "🎁",
+     "title": "My Freebies — never expire",
+     "plain": "Free gifts Think Tank adds for you automatically "
+              "after payment. They sit in your wallet and never "
+              "expire.",
+     "href_student": "my-freebies.html", "href_parent": "parents.html",
+     "steps": ["Tap My Freebies on your first page.",
+               "See what is unused. It never expires.",
+               "Tap Use when you are ready.",
+               "We announce every freebie more than once and "
+               "remind you while it is unused, so it never hides."],
+     "video_script": "Scene 1: payment verified, gift lands in My "
+                     "Freebies by itself. Scene 2: wallet on first "
+                     "page, unused gifts shining. Scene 3: student "
+                     "taps Use weeks later, still valid. Closing "
+                     "line: Your freebies never expire.",
+     "reminders": [
+         "Check My Freebies today. Anything unused there never "
+         "expires, but using it now helps you now.",
+         "A freebie was added for you automatically. It sits in "
+         "My Freebies on your first page. We will keep reminding "
+         "you until you use it.",
+         "Out of sight is out of mind, so My Freebies stays on "
+         "your first page. Tap it and see what is waiting."]},
     {"id": "tech_level", "audience": "both", "icon": "🧭",
      "title": "Tech level setting",
      "plain": "Beginner, Intermediate or Expert. We guide you that "
@@ -355,10 +379,11 @@ STUDENT_TOUR = [
      "say": "Fun Zone: free taste every day, quiz and battle. "
             "Pass is ₦1,999 a week. TEST DRILLER: timed exam "
             "practice, ₦4,999 a week per exam."},
-    {"perk": "side_hustle", "title": "Side Hustle + Refinery",
+    {"perk": "side_hustle", "title": "Side Hustle + My Freebies + Refinery",
      "say": "Side Hustle: share your link, earn 10% of a friend's "
-            "first payment. Refinery: learn a tech skill, free "
-            "Basic taste first."},
+            "first payment. My Freebies: gifts added automatically "
+            "after payment, announced more than once, never expire. "
+            "Refinery: learn a tech skill, free Basic taste first."},
     {"perk": "parent_section", "title": "Invite your parent",
      "say": "Invite your parent from My Space. Then tell them: "
             "please check your email. They see your progress and "

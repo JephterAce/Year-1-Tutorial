@@ -67,6 +67,25 @@ async function shLoad(){const r=await fetch('/api/v1/admin/side-hustle',{credent
  shWallets.innerHTML='<h3>Wallets</h3>'+((d.wallets||[]).map(w=>'<p>'+(w.display_name||'')+' '+(w.email||'')+(w.frozen_at?' FROZEN':'')+' <button onclick="shAct(\''+(w.frozen_at?'unfreeze':'freeze')+'\',null,\''+w.student_id+'\')">'+(w.frozen_at?'Unfreeze':'Freeze')+'</button></p>').join('')||'<p>None yet.</p>');}
 shLoad();
 </script>
+<section class="control" id="freebiesAdmin" aria-label="My Freebies engine">
+<h2>My Freebies engine</h2>
+<p>Freebies are granted automatically after verified payment, announced more than once, reminded while unused, and never expire. No combo pack or price is live: rules stay off until Emmanuel approves the exact pack and price.</p>
+<div id="fbCounts">Loading freebies...</div><div id="fbRules"></div><div id="fbGrants"></div>
+<p><button onclick="fbRemind()">Queue reminders for unused freebies now</button></p>
+<p id="fbMsg" aria-live="polite"></p>
+</section>
+<script>
+const fbCsrf=()=>{const m=document.cookie.match(/learnwise_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):""};
+const fbEsc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function fbAct(body){const r=await fetch('/api/v1/admin/freebies/action',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':fbCsrf()},body:JSON.stringify(body)});const d=await r.json();fbMsg.textContent=d.message||(r.ok?'Done.':'Something went wrong.');fbLoad()}
+function fbRemind(){fbAct({action:'queue_reminders'})}
+async function fbLoad(){const r=await fetch('/api/v1/admin/freebies',{credentials:'same-origin'});const d=await r.json();
+ if(!r.ok){fbCounts.textContent='Freebies unavailable until migration 051 is applied.';return}
+ const c=d.counts||{};fbCounts.innerHTML='<p><b>'+(c.unused||0)+' unused</b> · '+(c.used||0)+' used · '+(c.granted||0)+' granted to '+(c.students||0)+' student(s) · '+(d.announcements_queued||0)+' announcements/reminders queued. Never expire.</p><p>'+fbEsc(d.warning||'')+'</p>';
+ fbRules.innerHTML='<h3>Grant rules (off until pack approved)</h3>'+((d.rules||[]).map(x=>'<p>'+fbEsc(x.trigger_key)+' → '+x.quantity+' x '+fbEsc(x.title)+' — <b>'+(x.active?'ON':'OFF')+'</b> <button onclick="fbAct({action:\'toggle_rule\',rule_id:\''+x.id+'\'})">'+(x.active?'Switch off':'Switch on')+'</button></p>').join('')||'<p>No rules yet. Create one only after Emmanuel approves the exact pack and price.</p>');
+ fbGrants.innerHTML='<h3>Recent grants</h3>'+((d.grants||[]).slice(0,20).map(g=>'<p>'+fbEsc(g.title)+' — '+g.status+' — '+fbEsc(g.display_name||'')+' '+fbEsc(g.email||'')+' ('+fbEsc(g.source)+')</p>').join('')||'<p>None yet.</p>');}
+fbLoad();
+</script>
 <main id="chat" aria-live="polite" style="padding-top:0"></main>
 <form class="bar" id="form"><input id="text" autocomplete="off"
  placeholder="Type plain English, e.g. give free access to a@b.com for 30 days">

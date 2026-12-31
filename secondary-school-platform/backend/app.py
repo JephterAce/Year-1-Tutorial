@@ -2658,6 +2658,57 @@ def admin_side_hustle_action():
     except SideHustleError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
 
 
+# --- My Freebies wallet: auto-granted, announced, never expires ---
+@app.get("/my-freebies")
+@app.get("/my-freebies.html")
+def my_freebies_page():
+    return send_from_directory(_FRONTEND_DIR, "my-freebies.html")
+
+@app.get("/api/v1/my-freebies")
+def my_freebies_wallet():
+    student=_current_student()
+    if not student: return jsonify({"error":"sign_in_first","message":"Sign in first. Your My Freebies wallet is waiting, and freebies never expire."}),401
+    from freebies import wallet
+    try: return jsonify(wallet(student["student_id"])),200
+    except Exception:
+        app.logger.exception("My Freebies wallet failed")
+        return jsonify({"error":"freebies_unavailable"}),503
+
+@app.post("/api/v1/my-freebies/use")
+def my_freebies_use():
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    from freebies import FreebieError, use_freebie
+    data=request.get_json(silent=True) or {}
+    try: return jsonify(use_freebie(student["student_id"], data.get("freebie_id"))),200
+    except FreebieError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
+
+@app.post("/api/v1/my-freebies/ack")
+def my_freebies_ack():
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    from freebies import ack_announcements
+    try: return jsonify(ack_announcements(student["student_id"])),200
+    except Exception: return jsonify({"error":"freebies_unavailable"}),503
+
+@app.get("/api/v1/admin/freebies")
+def admin_freebies():
+    session,error=_broadcast_admin()
+    if error: return error
+    from freebies import admin_dashboard
+    try: return jsonify(admin_dashboard()),200
+    except Exception: return jsonify({"error":"freebies_unavailable","definitions":[],"rules":[],"grants":[]}),503
+
+@app.post("/api/v1/admin/freebies/action")
+def admin_freebies_action():
+    session,error=_broadcast_admin(require_csrf=True)
+    if error: return error
+    from freebies import FreebieError, admin_action
+    data=request.get_json(silent=True) or {}
+    try: return jsonify(admin_action(data.get("action"), data)),200
+    except FreebieError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
+
+
 # --- ALIVE ME live avatar: static free, live+speaking in Fun Zone ---
 @app.get("/alive-me")
 @app.get("/alive-me.html")

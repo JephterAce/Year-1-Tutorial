@@ -397,6 +397,26 @@ def control_room_summary(conn=None):
                        "for notification and email.")
         return out
 
+    def freebies():
+        r = _one(conn, """
+          SELECT count(*) granted,
+           count(*) FILTER(WHERE status='unused') unused,
+           count(*) FILTER(WHERE status='used') used,
+           count(DISTINCT student_id) students,
+           (SELECT count(*) FROM freebie_definitions) definitions,
+           (SELECT count(*) FROM freebie_grant_rules WHERE active)
+             active_rules,
+           (SELECT count(*) FROM freebie_announcements
+             WHERE status='queued') announcements_queued
+          FROM student_freebies""")
+        out = {k: _int(v) for k, v in r.items()}
+        out["never_expires"] = True
+        out["note"] = ("My Freebies: auto-granted after verified "
+                       "payment, announced repeatedly, reminded "
+                       "while unused, never expire. No combo price "
+                       "live; rules inactive until Emmanuel approves.")
+        return out
+
     def system():
         r = _one(conn, "SELECT count(*) tables FROM information_schema.tables "
                        "WHERE table_schema='public'")
@@ -456,6 +476,10 @@ def control_room_summary(conn=None):
             "parent_tours_completed": 0, "student_tours_completed": 0,
             "tour_replays": 0, "perk_taps": 0, "reminders_queued": 0,
             "reminders_sent": 0, "top_perks": []}),
+        "freebies": sec(freebies, {"granted": 0, "unused": 0,
+            "used": 0, "students": 0, "definitions": 0,
+            "active_rules": 0, "announcements_queued": 0,
+            "never_expires": True, "note": ""}),
         "system": sec(system, {"database": "unknown", "tables": 0,
                                     "note": ""}),
     }

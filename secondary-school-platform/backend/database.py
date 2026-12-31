@@ -486,6 +486,15 @@ def fulfil_verified_payment(reference, verified_transaction):
                                      payment["amount_kobo"])
         except Exception:
             pass  # referral credit must never break verified fulfilment
+        try:
+            from freebies import grant_for_verified_payment
+            with conn.transaction():  # savepoint: missing 051 cannot poison fulfilment
+                grant_for_verified_payment(
+                    conn, dict(payment, service_code=service_code or
+                               payment.get("service_code")))
+        except Exception:
+            pass  # freebie grant must never break verified fulfilment;
+            # replay of the webhook retries it idempotently
         email_payload = {
             "reference": reference,
             "amount_major": verified_transaction["amount_kobo"] / 100,

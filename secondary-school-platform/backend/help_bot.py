@@ -6,6 +6,12 @@ prices. Unknown questions escalate to the suggestion system.
 import re
 
 HELP = [
+    (r"freebie|my freebies|free gift|gift wallet|unused",
+     "My Freebies is your wallet on the first page. Freebies are "
+     "added automatically after a verified payment, we announce "
+     "them more than once and remind you while they are unused, "
+     "and they never expire. Tap My Freebies, see what is waiting, "
+     "tap Use when you are ready. Reminders stop once you use one."),
     (r"perk|teach me|tour|show me everything|what can i do|guide me|first page|homepage",
      "Everything available to you sits on your first page, so "
      "nothing hides. Tap Teach me and I guide you step by step: "

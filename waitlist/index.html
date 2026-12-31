@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Think Tank Waitlist — Reopening 1 January 2027</title>
+<meta name="description" content="Join the Think Tank waitlist. A learning platform for Nigerian JSS1–SS3 students across Science, Arts, Commercial and Vocational subjects. Reopening 1 January 2027 for a 199-student pilot." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    color-scheme: light dark;
+    --green:#73c219;
+    --green-dark:#3d7a08;
+    --green-deep:#224d04;
+    --ink:#18230f;
+    --muted:#52604a;
+    --bg:#ffffff;
+    --tint:#f2f9e7;
+    --tint-2:#e6f4d2;
+    --card:#ffffff;
+    --line:#dcecc8;
+    --amber:#b97a08;
+    --amber-bg:#fff6e0;
+    --error:#b3261e;
+    --shadow:0 18px 44px rgba(61,122,8,.14);
+    --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --green:#8fe03a;
+      --green-dark:#a5e85e;
+      --green-deep:#d7f5b8;
+      --ink:#eef7e2;
+      --muted:#b9c9a8;
+      --bg:#0e1808;
+      --tint:#16240d;
+      --tint-2:#1d3011;
+      --card:#14210c;
+      --line:#2c451b;
+      --amber:#f2c14e;
+      --amber-bg:#2b2110;
+      --error:#ff9d94;
+      --shadow:0 18px 44px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{transition:none !important; animation:none !important}
+  }
+  body{
+    margin:0;
+    font-family:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+  }
+  h1,h2,h3{font-family:"Sora", "Public Sans", system-ui, sans-serif; line-height:1.15; margin:0}
+  p{margin:0}
+  a{color:var(--green-dark)}
+  img{max-width:100%; display:block}
+  .wrap{max-width:1120px; margin:0 auto; padding:0 20px}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:20;
+    background:color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{display:flex; align-items:center; justify-content:space-between; gap:14px; min-height:64px}
+  .wordmark{
+    font-family:"Sora", sans-serif; font-weight:800; font-size:1.45rem;
+    letter-spacing:-.02em; color:var(--green-dark); text-decoration:none;
+    display:inline-flex; align-items:baseline; padding:10px 2px;
+  }
+  .wordmark .i-dot{position:relative; display:inline-block}
+  .wordmark .i-dot::after{
+    content:"∞"; position:absolute; left:50%; top:-.72em;
+    transform:translateX(-50%); font-size:.62em; font-weight:800; color:var(--green);
+  }
+  .topbar nav{display:flex; gap:4px; align-items:center}
+  .topbar nav a{
+    text-decoration:none; color:var(--ink); font-weight:600; font-size:.95rem;
+    padding:12px 12px; border-radius:999px;
+  }
+  .topbar nav a:hover{background:var(--tint)}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:9px;
+    min-height:52px; padding:13px 26px; border-radius:999px;
+    font:inherit; font-weight:700; font-size:1rem; text-decoration:none;
+    border:2px solid transparent; cursor:pointer; text-align:center;
+    transition:transform .15s ease, background .15s ease, border-color .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn-primary{background:var(--green); color:#142b02}
+  .btn-primary:hover{background:color-mix(in srgb, var(--green) 86%, #ffffff)}
+  .btn-ghost{background:transparent; color:var(--green-dark); border-color:var(--green)}
+  .btn-ghost:hover{background:var(--tint)}
+  .btn-small{min-height:46px; padding:10px 20px; font-size:.95rem}
+  .topbar .btn{min-height:46px; padding:10px 20px}
+  @media (max-width:640px){ .topbar nav a.navlink{display:none} }
+
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 8px; background:linear-gradient(180deg, var(--tint) 0%, var(--bg) 88%)}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:center}
+  .pill{
+    display:inline-flex; align-items:center; gap:8px;
+    background:var(--card); border:1px solid var(--line); color:var(--green-deep);
+    font-weight:700; font-size:.88rem; padding:8px 16px; border-radius:999px;
+  }
+  .pill .dot{width:9px; height:9px; border-radius:50%; background:var(--green); flex:none}
+  .hero h1{font-size:clamp(2.1rem, 5.2vw, 3.4rem); font-weight:800; letter-spacing:-.02em; margin:20px 0 16px}
+  .hero h1 .hl{color:var(--green-dark)}
+  .hero .lede{font-size:1.13rem; color:var(--muted); max-width:34rem}
+  .hero .lede strong{color:var(--ink)}
+  .hero-ctas{display:flex; flex-wrap:wrap; gap:12px; margin:26px 0 8px}
+  .hero-note{font-size:.93rem; color:var(--muted)}
+  .hero-art{border-radius:28px; overflow:hidden; box-shadow:var(--shadow); border:1px solid var(--line)}
+  .hero-art img{width:100%; height:100%; object-fit:cover; aspect-ratio:4/3}
+  @media (max-width:860px){
+    .hero{padding-top:30px}
+    .hero-grid{grid-template-columns:1fr; gap:26px}
+    .hero-art img{aspect-ratio:16/10}
+  }
+
+  /* countdown */
+  .countdown{
+    margin:34px 0 6px; background:var(--card); border:1px solid var(--line);
+    border-radius:var(--radius); box-shadow:var(--shadow);
+    padding:22px 24px; display:flex; flex-wrap:wrap; align-items:center; gap:18px 34px;
+  }
+  .countdown .cd-label{font-weight:700; font-size:1.02rem; max-width:16rem}
+  .countdown .cd-label span{display:block; font-weight:500; color:var(--muted); font-size:.92rem; margin-top:3px}
+  .cd-units{display:flex; gap:10px; flex-wrap:wrap}
+  .cd-unit{
+    min-width:74px; text-align:center; background:var(--tint);
+    border:1px solid var(--line); border-radius:14px; padding:10px 8px 8px;
+  }
+  .cd-unit b{display:block; font-family:"Sora",sans-serif; font-size:1.7rem; line-height:1.1; color:var(--green-deep); font-variant-numeric:tabular-nums}
+  .cd-unit span{font-size:.78rem; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--muted)}
+  .cd-pilot{margin-left:auto; text-align:right}
+  .cd-pilot b{font-family:"Sora",sans-serif; font-size:1.7rem; color:var(--green-dark); display:block; line-height:1.1}
+  .cd-pilot span{font-size:.9rem; color:var(--muted); font-weight:600}
+  @media (max-width:640px){
+    .cd-pilot{margin-left:0; text-align:left}
+    .cd-unit{min-width:64px; flex:1}
+    .cd-units{width:100%}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:56px 0 8px}
+  .sec-head{max-width:42rem; margin-bottom:28px}
+  .sec-head h2{font-size:clamp(1.6rem, 3.6vw, 2.2rem); font-weight:800; letter-spacing:-.015em; margin-bottom:10px}
+  .sec-head p{color:var(--muted); font-size:1.05rem}
+
+  .streams{display:flex; flex-wrap:wrap; gap:10px; margin-top:4px}
+  .stream{
+    display:inline-flex; align-items:center; gap:9px; font-weight:700;
+    background:var(--tint); border:1px solid var(--line); border-radius:999px; padding:11px 18px;
+  }
+  .stream svg{flex:none}
+
+  .benefits{display:grid; grid-template-columns:repeat(2, 1fr); gap:18px}
+  .benefit{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:24px 24px 22px; display:flex; gap:18px;
+  }
+  .benefit .num{
+    flex:none; width:44px; height:44px; border-radius:14px;
+    background:var(--tint-2); color:var(--green-deep);
+    font-family:"Sora",sans-serif; font-weight:800; font-size:1.1rem;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .benefit h3{font-size:1.12rem; margin-bottom:6px}
+  .benefit p{color:var(--muted); font-size:.99rem}
+  .benefit.wide{grid-column:1 / -1; background:var(--tint)}
+  @media (max-width:760px){ .benefits{grid-template-columns:1fr} }
+
+  /* ---------- pricing ---------- */
+  .pricing{display:grid; grid-template-columns:repeat(3, 1fr); gap:18px}
+  .price-card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px 24px; display:flex; flex-direction:column; position:relative;
+  }
+  .price-card.featured{border:2px solid var(--green); box-shadow:var(--shadow)}
+  .badge{
+    position:absolute; top:-14px; left:22px;
+    background:var(--green); color:#142b02; font-weight:800; font-size:.76rem;
+    letter-spacing:.07em; padding:6px 14px; border-radius:999px;
+  }
+  .price-card h3{font-size:1.15rem; margin-bottom:4px}
+  .price-card .who{color:var(--muted); font-size:.94rem; margin-bottom:16px}
+  .price{font-family:"Sora",sans-serif; font-weight:800; font-size:2rem; color:var(--green-deep); line-height:1}
+  .price small{font-size:.95rem; font-weight:600; color:var(--muted)}
+  .price-card ul{list-style:none; margin:18px 0 22px; padding:0; display:grid; gap:10px}
+  .price-card li{display:flex; gap:10px; font-size:.97rem; color:var(--muted)}
+  .price-card li svg{flex:none; margin-top:4px}
+  .price-card .btn{margin-top:auto; width:100%}
+  .pricing-note{margin-top:18px; color:var(--muted); font-size:.95rem}
+  @media (max-width:960px){ .pricing{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:620px){ .pricing{grid-template-columns:1fr} }
+
+  /* ---------- steps ---------- */
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; counter-reset:step}
+  .step{background:var(--tint); border:1px solid var(--line); border-radius:var(--radius); padding:24px}
+  .step .s-num{
+    font-family:"Sora",sans-serif; font-weight:800; font-size:.85rem; letter-spacing:.08em;
+    color:var(--green-dark); text-transform:uppercase; margin-bottom:10px; display:block;
+  }
+  .step h3{font-size:1.08rem; margin-bottom:6px}
+  .step p{color:var(--muted); font-size:.97rem}
+  @media (max-width:760px){ .steps{grid-template-columns:1fr} }
+
+  /* ---------- signup ---------- */
+  .signup-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:36px; align-items:start}
+  .signup-copy h2{font-size:clamp(1.6rem,3.6vw,2.2rem); font-weight:800; letter-spacing:-.015em; margin-bottom:12px}
+  .signup-copy p{color:var(--muted); font-size:1.05rem; margin-bottom:14px}
+  .signup-copy ol{margin:0; padding-left:1.35rem; display:grid; gap:10px; color:var(--muted)}
+  .signup-copy ol strong{color:var(--ink)}
+  .form-card{
+    background:var(--card); border:1px solid var(--line); border-radius:24px;
+    box-shadow:var(--shadow); padding:28px;
+  }
+  .field{margin-bottom:18px}
+  label.flabel{display:block; font-weight:700; margin-bottom:7px; font-size:.98rem}
+  label.flabel .opt{font-weight:500; color:var(--muted); font-size:.88rem}
+  input[type="text"], input[type="email"], input[type="tel"], select{
+    width:100%; min-height:54px; padding:13px 16px; font:inherit; font-size:1rem;
+    color:var(--ink); background:var(--bg);
+    border:1.5px solid var(--line); border-radius:14px; appearance:none;
+  }
+  select{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%233d7a08' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 16px center; padding-right:44px;
+  }
+  input:focus, select:focus{outline:3px solid color-mix(in srgb, var(--green) 45%, transparent); border-color:var(--green-dark)}
+  input[aria-invalid="true"], select[aria-invalid="true"]{border-color:var(--error)}
+  .err{display:none; color:var(--error); font-size:.9rem; font-weight:600; margin-top:6px}
+  .err.show{display:block}
+  .consent{
+    display:flex; gap:13px; align-items:flex-start; cursor:pointer;
+    background:var(--tint); border:1px solid var(--line); border-radius:14px; padding:16px;
+    font-size:.96rem; color:var(--muted); margin-bottom:20px; min-height:44px;
+  }
+  .consent input{width:24px; height:24px; flex:none; margin:2px 0 0; accent-color:var(--green-dark)}
+  .consent strong{color:var(--ink)}
+  .form-card .btn-primary{width:100%; min-height:58px; font-size:1.05rem}
+  .form-fine{font-size:.9rem; color:var(--muted); margin-top:14px; text-align:center}
+  @media (max-width:860px){ .signup-grid{grid-template-columns:1fr; gap:24px} .form-card{padding:22px} }
+
+  /* confirmation */
+  .confirm{
+    display:none; margin-top:22px; border:2px solid var(--green);
+    background:var(--tint); border-radius:var(--radius); padding:24px;
+  }
+  .confirm.show{display:block}
+  .confirm h3{font-size:1.25rem; margin-bottom:8px}
+  .confirm p{color:var(--muted); margin-bottom:12px}
+  .confirm p strong{color:var(--ink)}
+  .confirm .btn{width:100%; margin-bottom:12px}
+  .wa-link{
+    word-break:break-all; font-size:.92rem; background:var(--card);
+    border:1px dashed var(--green-dark); border-radius:12px; padding:12px 14px; margin-bottom:14px;
+  }
+  .wa-link a{font-weight:600}
+  .confirm-actions{display:flex; flex-wrap:wrap; gap:10px}
+  .confirm-actions .btn{flex:1; min-width:180px; margin-bottom:0}
+
+  /* ---------- owner view ---------- */
+  .owner{
+    margin-top:56px; background:var(--amber-bg); border:1px solid color-mix(in srgb, var(--amber) 45%, transparent);
+    border-radius:var(--radius); padding:26px 28px;
+  }
+  .owner h2{font-size:1.3rem; margin-bottom:10px}
+  .owner p{color:var(--muted); margin-bottom:12px; max-width:52rem}
+  .owner p strong{color:var(--ink)}
+  .owner ol{margin:0 0 16px; padding-left:1.35rem; display:grid; gap:8px; color:var(--muted)}
+  .owner ol strong{color:var(--ink)}
+  .owner .mail-line{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+  .owner code{
+    font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:.95rem;
+    background:var(--card); border:1px solid var(--line); border-radius:10px; padding:11px 14px;
+    word-break:break-all;
+  }
+
+  footer{padding:48px 0 40px; margin-top:56px; border-top:1px solid var(--line)}
+  .foot{display:flex; flex-wrap:wrap; gap:16px 40px; align-items:flex-start; justify-content:space-between}
+  .foot p{color:var(--muted); font-size:.92rem; max-width:34rem}
+  .foot .wordmark{font-size:1.25rem; padding-top:2px}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="wordmark" href="#top" aria-label="Think Tank — back to top">th<span class="i-dot">ı</span>nk&nbsp;tank</a>
+    <nav aria-label="Page sections">
+      <a class="navlink" href="#benefits">What you get</a>
+      <a class="navlink" href="#pricing">Pricing</a>
+      
+      <a class="btn btn-primary" href="#join">Join the waitlist</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="pill"><span class="dot" aria-hidden="true"></span> Reopening 1 January 2027 &middot; 199-student pilot</span>
+          <h1>Your schoolwork, explained <span class="hl">clearly</span> — topic by topic.</h1>
+          <p class="lede">
+            Think Tank is a learning platform for Nigerian <strong>JSS1–SS3</strong> students across
+            <strong>Science, Arts, Commercial and Vocational</strong> subjects. Clear lesson notes,
+            audio lessons you can listen to anywhere, and video recommendations for every topic —
+            so revision finally makes sense.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#join">Join the waitlist</a>
+            <a class="btn btn-ghost" href="#pricing">See pricing</a>
+          </div>
+          <p class="hero-note">Registration is not open yet. Join the waitlist now and we will email you first when the pilot opens on 1 January 2027.</p>
+        </div>
+        <div class="hero-art" style="background:linear-gradient(135deg,#73c219,#224d04);color:white;padding:48px 32px;min-height:320px;display:flex;flex-direction:column;justify-content:center"><h2 style="color:white;font-size:2rem">JSS1–SS3</h2><p style="margin-top:12px">Science · Arts · Commercial · Vocational<br>Notes, audio and video for every topic.<br><strong>Parents oversee progress.</strong></p></div></div>
+
+      <div class="countdown" role="timer" aria-label="Countdown to reopening on 1 January 2027">
+        <p class="cd-label">Counting down to reopening
+          <span id="cd-sub">1 January 2027 &middot; pilot opens to the waitlist first</span>
+        </p>
+        <div class="cd-units" aria-hidden="true">
+          <div class="cd-unit"><b id="cd-days">–</b><span>Days</span></div>
+          <div class="cd-unit"><b id="cd-hours">–</b><span>Hours</span></div>
+          <div class="cd-unit"><b id="cd-mins">–</b><span>Minutes</span></div>
+          <div class="cd-unit"><b id="cd-secs">–</b><span>Seconds</span></div>
+        </div>
+        <p class="cd-pilot"><b>199</b><span>student places in the pilot</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENEFITS -->
+  <section id="benefits">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Built for how Nigerian students actually study</h2>
+        <p>Every subject, every topic — organised for JSS1 to SS3, whether you are in Science, Arts, Commercial or Vocational class.</p>
+      </div>
+      <div class="streams" aria-label="Subject streams covered">
+        <span class="stream"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/></svg>Science</span>
+        <span class="stream"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Arts</span>
+        <span class="stream"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>Commercial</span>
+        <span class="stream"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18v3h3l5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>Vocational</span>
+      </div>
+
+      <div class="benefits" style="margin-top:26px">
+        <article class="benefit">
+          <span class="num" aria-hidden="true">1</span>
+          <div>
+            <h3>Lesson notes for every topic</h3>
+            <p>Clear, well-organised notes you can read before class, after class, and again the night before a test. No more copying from a friend&rsquo;s incomplete notebook.</p>
+          </div>
+        </article>
+        <article class="benefit">
+          <span class="num" aria-hidden="true">2</span>
+          <div>
+            <h3>Audio lessons — Normal and Podcast</h3>
+            <p>Listen on the bus, at home, or while doing chores. Choose the straight Normal lesson, or the Podcast style that explains the topic like a conversation.</p>
+          </div>
+        </article>
+        <article class="benefit">
+          <span class="num" aria-hidden="true">3</span>
+          <div>
+            <h3>Video recommendations</h3>
+            <p>Hand-picked videos for each topic in Short, Medium and Long lengths — so you can watch a quick recap or sit down for the full explanation.</p>
+          </div>
+        </article>
+        <article class="benefit">
+          <span class="num" aria-hidden="true">4</span>
+          <div>
+            <h3>Fun Zone</h3>
+            <p>Learning that does not feel like punishment. Fun challenges and activities that keep you coming back to revise, even on the days motivation is low.</p>
+          </div>
+        </article>
+        <article class="benefit">
+          <span class="num" aria-hidden="true">5</span>
+          <div>
+            <h3>Study Partners</h3>
+            <p>Study alongside other serious students. It is easier to stay consistent when somebody else is also showing up and putting in the work.</p>
+          </div>
+        </article>
+        <article class="benefit">
+          <span class="num" aria-hidden="true">6</span>
+          <div>
+            <h3>Exam Plan</h3>
+            <p>A clear plan that spreads your revision before exams, so you are not trying to read everything in one panicked night.</p>
+          </div>
+        </article>
+        <article class="benefit wide">
+          <span class="num" aria-hidden="true">7</span>
+          <div>
+            <h3>Parents section with progress reports</h3>
+            <p>Parents get their own section with progress reports on their child&rsquo;s learning. Support at home can be based on evidence — what has been studied, and where help is needed — not guesswork.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Simple pricing, no surprises</h2>
+        <p>Pay per topic for the exact lesson you need, or take a weekly plan. These are the prices when the pilot reopens on 1 January 2027.</p>
+      </div>
+
+      <div class="pricing">
+        <article class="price-card">
+          <h3>Normal</h3>
+          <p class="who">For one topic at a time</p>
+          <p class="price">₦999 <small>/ topic</small></p>
+          <ul>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Lesson notes for the topic</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Normal audio lesson</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Short video recommendation</li>
+          </ul>
+          <a class="btn btn-ghost" href="#join">Join the waitlist</a>
+        </article>
+
+        <article class="price-card featured">
+          <span class="badge">RECOMMENDED</span>
+          <h3>Podcast</h3>
+          <p class="who">The full topic experience</p>
+          <p class="price">₦1,999 <small>/ topic</small></p>
+          <ul>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Everything in Normal</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Podcast-style audio lesson</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Short, Medium and Long video recommendations</li>
+          </ul>
+          <a class="btn btn-primary" href="#join">Join the waitlist</a>
+        </article>
+
+        <article class="price-card">
+          <h3>All-Access</h3>
+          <p class="who">For steady weekly study</p>
+          <p class="price">₦3,999 <small>/ week</small></p>
+          <ul>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Weekly access across your subjects</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Study topic after topic, no per-topic buying</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Best for students revising every week</li>
+          </ul>
+          <a class="btn btn-ghost" href="#join">Join the waitlist</a>
+        </article>
+
+        <article class="price-card">
+          <h3>Fun Zone</h3>
+          <p class="who">Make revision lively</p>
+          <p class="price">₦1,999 <small>/ week</small></p>
+          <ul>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Fun Zone challenges and activities</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Keeps revision consistent and enjoyable</li>
+          </ul>
+          <a class="btn btn-ghost" href="#join">Join the waitlist</a>
+        </article>
+
+        <article class="price-card">
+          <h3>Exam Practice</h3>
+          <p class="who">Per exam, per week</p>
+          <p class="price">₦4,999 <small>/ week each</small></p>
+          <ul>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Timed exam-style practice questions</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Original practice questions in exam style</li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#3d7a08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>₦4,999 per week for each exam you choose</li>
+          </ul>
+          <a class="btn btn-ghost" href="#join">Join the waitlist</a>
+        </article>
+
+        <article class="price-card" style="background:var(--tint)">
+          <h3>Not sure yet?</h3>
+          <p class="who">That is exactly what the waitlist is for</p>
+          <p style="color:var(--muted); font-size:.98rem; margin-bottom:18px">
+            Join free today. When we reopen on 1 January 2027, waitlist students hear first —
+            before the 199 pilot places fill up. You choose your plan only when registration opens.
+          </p>
+          <a class="btn btn-primary" href="#join">Reserve my place</a>
+        </article>
+      </div>
+      <p class="pricing-note">No payment is taken on this page. Joining the waitlist is free.</p>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How the waitlist works</h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="s-num">Step 1</span>
+          <h3>Fill the short form</h3>
+          <p>Your name, email, class, and phone number if you want. It takes less than a minute.</p>
+        </article>
+        <article class="step">
+          <span class="s-num">Step 2</span>
+          <h3>Press Send in your email app</h3>
+          <p>The form opens a ready-made email to the Think Tank team. Press <strong>Send</strong> — that email is your waitlist registration.</p>
+        </article>
+        <article class="step">
+          <span class="s-num">Step 3</span>
+          <h3>Join the WhatsApp group</h3>
+          <p>After sending, join the waitlist WhatsApp group for updates, and watch your email for reopening news on 1 January 2027.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP -->
+  <section id="join">
+    <div class="wrap signup-grid">
+      <div class="signup-copy">
+        <h2>Join the waitlist</h2>
+        <p>
+          We reopen on <strong>1 January 2027</strong> with only <strong>199 student places</strong> in the pilot.
+          Waitlist students are emailed first, in the order they joined.
+        </p>
+        <ol>
+          <li><strong>Fill the form</strong> with your correct email — that is where your reopening invite will go.</li>
+          <li><strong>Press the green button.</strong> Your email app will open with everything already written.</li>
+          <li><strong>Press Send</strong> in your email app to complete your registration, then join the WhatsApp group.</li>
+        </ol>
+      </div>
+
+      <div>
+        <form class="form-card" id="waitlist-form" novalidate>
+          <div class="field">
+            <label class="flabel" for="f-name">Full name</label>
+            <input type="text" id="f-name" name="name" autocomplete="name" placeholder="e.g. Adaeze Okafor" required />
+            <p class="err" id="e-name">Please enter your full name.</p>
+          </div>
+
+          <div class="field">
+            <label class="flabel" for="f-email">Email address</label>
+            <input type="email" id="f-email" name="email" autocomplete="email" inputmode="email" placeholder="e.g. adaeze@example.com" required />
+            <p class="err" id="e-email">Please enter a valid email address.</p>
+          </div>
+
+          <div class="field">
+            <label class="flabel" for="f-class">Class</label>
+            <select id="f-class" name="class" required>
+              <option value="">Select your class</option>
+              <option>JSS1</option>
+              <option>JSS2</option>
+              <option>JSS3</option>
+              <option>SS1</option>
+              <option>SS2</option>
+              <option>SS3</option>
+            </select>
+            <p class="err" id="e-class">Please select your class.</p>
+          </div>
+
+          <div class="field">
+            <label class="flabel" for="f-phone">Phone number <span class="opt">(optional, WhatsApp preferred)</span></label>
+            <input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="e.g. 0803 000 0000" />
+          </div>
+
+          <label class="consent" for="f-consent">
+            <input type="checkbox" id="f-consent" name="consent" required />
+            <span><strong>I agree</strong> to receive Think Tank waitlist emails about the 1 January 2027 reopening and the 199-student pilot. I can unsubscribe at any time.</span>
+          </label>
+          <p class="err" id="e-consent" style="margin:-10px 0 16px">Please tick the box so we can email you when we reopen.</p>
+
+          <button type="submit" class="btn btn-primary">Join the waitlist — open my email</button>
+          <p class="form-fine">Free to join. No payment now. Your details go by email to the Think Tank team when you press Send in your email app.</p>
+        </form>
+
+        <div class="confirm" id="confirm" role="status" aria-live="polite">
+          <h3>Almost done — one more tap</h3>
+          <p>Your email app should now be open with your waitlist details ready. <strong>Press Send in your email app</strong> to complete your registration. If it did not open, use the buttons below.</p>
+          <p><strong>Then join the waitlist WhatsApp group</strong> so you do not miss any update:</p>
+          <a class="btn btn-primary" href="https://chat.whatsapp.com/KzxQ8omzx9T6Jx2fRViVPw?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join the WhatsApp group</a>
+          <p class="wa-link">WhatsApp group link:<br />
+            <a href="https://chat.whatsapp.com/KzxQ8omzx9T6Jx2fRViVPw?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">https://chat.whatsapp.com/KzxQ8omzx9T6Jx2fRViVPw?s=cl&amp;p=a&amp;iam=2</a>
+          </p>
+          <div class="confirm-actions">
+            <a class="btn btn-ghost" id="reopen-email" href="#">Open my email again</a>
+            <button type="button" class="btn btn-ghost" id="copy-details">Copy my details</button>
+          </div>
+          <p class="form-fine" id="copy-note" style="text-align:left"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <span class="wordmark">th<span class="i-dot">ı</span>nk&nbsp;tank</span>
+      <p style="margin-top:8px">A learning platform for Nigerian JSS1–SS3 students — Science, Arts, Commercial and Vocational subjects. Reopening 1 January 2027 for a 199-student pilot.</p>
+    </div>
+    <p>
+      Questions? Email the Think Tank team at<br />
+      <a href="mailto:thinktankacademynigeria@gmail.com">thinktankacademynigeria@gmail.com</a><br /><br />
+      Lesson material is AI-drafted, unofficial, and not NERDC-authorised.
+    </p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Countdown to 1 Jan 2027 (WAT, UTC+1) ---------- */
+  var target = new Date("2027-01-01T00:00:00+01:00").getTime();
+  var elDays = document.getElementById("cd-days");
+  var elHours = document.getElementById("cd-hours");
+  var elMins = document.getElementById("cd-mins");
+  var elSecs = document.getElementById("cd-secs");
+  var elSub = document.getElementById("cd-sub");
+
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+
+  function tick() {
+    var diff = target - Date.now();
+    if (diff <= 0) {
+      elDays.textContent = "0";
+      elHours.textContent = "00";
+      elMins.textContent = "00";
+      elSecs.textContent = "00";
+      elSub.textContent = "Reopening day is here — waitlist students, check your email for your invite.";
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    elDays.textContent = Math.floor(s / 86400);
+    elHours.textContent = pad(Math.floor((s % 86400) / 3600));
+    elMins.textContent = pad(Math.floor((s % 3600) / 60));
+    elSecs.textContent = pad(s % 60);
+    setTimeout(tick, 1000);
+  }
+  tick();
+
+  /* ---------- Waitlist form -> prefilled email ---------- */
+  var form = document.getElementById("waitlist-form");
+  var confirmBox = document.getElementById("confirm");
+  var reopenBtn = document.getElementById("reopen-email");
+  var copyBtn = document.getElementById("copy-details");
+  var copyNote = document.getElementById("copy-note");
+  var lastBody = "";
+
+  function setError(inputId, errorId, bad) {
+    var input = document.getElementById(inputId);
+    var err = document.getElementById(errorId);
+    if (input) input.setAttribute("aria-invalid", bad ? "true" : "false");
+    if (err) err.classList.toggle("show", bad);
+    return !bad;
+  }
+
+  ["f-name", "f-email", "f-class", "f-consent"].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener("input", function () {
+      el.setAttribute("aria-invalid", "false");
+      var err = document.getElementById("e-" + id.slice(2));
+      if (err) err.classList.remove("show");
+    });
+    el.addEventListener("change", function () {
+      el.setAttribute("aria-invalid", "false");
+      var err = document.getElementById("e-" + id.slice(2));
+      if (err) err.classList.remove("show");
+    });
+  });
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    var name = document.getElementById("f-name").value.trim();
+    var email = document.getElementById("f-email").value.trim();
+    var klass = document.getElementById("f-class").value;
+    var phone = document.getElementById("f-phone").value.trim();
+    var consent = document.getElementById("f-consent").checked;
+
+    var ok = true;
+    var firstBad = null;
+    function check(inputId, errorId, bad) {
+      if (!setError(inputId, errorId, bad)) {
+        ok = false;
+        if (!firstBad) firstBad = document.getElementById(inputId);
+      }
+    }
+    check("f-name", "e-name", name.length < 2);
+    check("f-email", "e-email", !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email));
+    check("f-class", "e-class", !klass);
+    check("f-consent", "e-consent", !consent);
+
+    if (!ok) {
+      confirmBox.classList.remove("show");
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    lastBody = [
+      "Hello Think Tank team,",
+      "",
+      "I want to join the Think Tank waitlist for the 199-student pilot reopening on 1 January 2027.",
+      "",
+      "Name: " + name,
+      "Email: " + email,
+      "Class: " + klass,
+      "Phone: " + (phone || "Not provided"),
+      "Consent: Yes, I agree to receive Think Tank waitlist emails about the reopening and the pilot. I can unsubscribe at any time.",
+      "",
+      "Please keep my place on the waitlist and email me first when registration opens.",
+      "",
+      "Thank you."
+    ].join("\n");
+
+    var mailto = "mailto:thinktankacademynigeria@gmail.com"
+      + "?subject=" + encodeURIComponent("Think Tank Waitlist")
+      + "&body=" + encodeURIComponent(lastBody);
+
+    reopenBtn.setAttribute("href", mailto);
+    copyNote.textContent = "";
+    confirmBox.classList.add("show");
+    confirmBox.scrollIntoView({ behavior: "smooth", block: "center" });
+
+    reopenBtn.click();
+  });
+
+  function copyText(text, done) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) { /* ignore */ }
+      document.body.removeChild(ta);
+      done();
+    }
+  }
+
+  copyBtn.addEventListener("click", function () {
+    if (!lastBody) return;
+    copyText(
+      "To: thinktankacademynigeria@gmail.com\nSubject: Think Tank Waitlist\n\n" + lastBody,
+      function () {
+        copyNote.textContent = "Copied. Paste it into an email to thinktankacademynigeria@gmail.com and press Send.";
+      }
+    );
+  });
+
+  var copyInbox = document.getElementById("copy-inbox"); if(copyInbox){
+  var copyInboxNote = document.getElementById("copy-inbox-note");
+  copyInbox.addEventListener("click", function () {
+    copyText("thinktankacademynigeria@gmail.com", function () {
+      copyInboxNote.textContent = "Copied.";
+      setTimeout(function () { copyInboxNote.textContent = ""; }, 3000);
+    });
+  });
+  }
+})();
+</script>
+</body>
+</html>

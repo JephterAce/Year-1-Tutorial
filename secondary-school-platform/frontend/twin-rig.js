@@ -93,8 +93,10 @@
       var bt = (t - blinkStart) / 160;
       if (bt >= 0 && bt <= 1) p.blink = Math.sin(bt * Math.PI);
       if (!reduced) {
-        p.sway = Math.sin(t / 1400) * 0.011;
+        p.sway = Math.sin(t / 1400) * 0.011 +
+                 Math.sin(t / 5300) * 0.010;      // slow look-around at rest
         p.nod = Math.sin(t / 2100) * 0.004;
+        if (Math.sin(t / 6700) > 0.86) p.smile = 0.75;  // warm smile pulse
       }
       if (t < speakingUntil) {
         var s = (t - speakStart) / 1000;
@@ -104,6 +106,17 @@
       }
       if (t < smileUntil) p.smile = 0.9;
       var mt = (t - modeStart) / 1000;           // seconds into gesture
+      if (t < speakingUntil && (mode === 'idle' || mode === 'explain' ||
+          mode === 'encourage' || mode === 'thinking')) {
+        // gesticulate while speaking: hands beat the emphasis, head nods along
+        var beat = Math.sin((t - speakStart) / 1000 * 6.8);
+        var beat2 = Math.sin((t - speakStart) / 1000 * 6.8 + 2.4);
+        p.armAlpha = Math.max(p.armAlpha, 0.92);
+        if (mode !== 'explain')
+          p.armR = { x: 0.82, y: 0.58 - Math.max(0, beat) * 0.10, hand: 'open' };
+        p.armL = { x: 0.18, y: 0.62 - Math.max(0, beat2) * 0.07, hand: 'open' };
+        p.sway += beat * 0.004;
+      }
       var env2 = clamp(Math.min(mt / 0.25, 1), 0, 1);   // fade arms in
       if (mode === 'greet' && mt < 2.6) {
         p.armAlpha = env2; p.smile = 0.9;
@@ -127,6 +140,38 @@
         p.armL = { x: 0.18, y: 0.45, hand: 'open' };
         p.armR = { x: 0.82, y: 0.45, hand: 'open' };
         p.bounce = Math.sin(clamp(mt / 0.4, 0, 1) * Math.PI) * 0.02;
+      } else if (mode === 'battle' && mt < 3.4) {
+        // quiz battle ready stance: guard fists, bounce, alternating jab
+        p.armAlpha = env2; p.smile = 0.35; p.brow = -0.6;
+        p.bounce = Math.abs(Math.sin(mt * 7.5)) * 0.022;
+        var jab = Math.max(0, Math.sin(mt * 5.2));
+        p.armL = { x: 0.24, y: 0.52 - jab * 0.05, hand: 'fist' };
+        p.armR = { x: 0.76 + jab * 0.07, y: 0.50 - (1 - jab) * 0.05, hand: 'fist' };
+        p.sway += Math.sin(mt * 7.5) * 0.008;
+      } else if (mode === 'waiting' && mt < 7) {
+        // waiting patiently: arms folded low, slow look-around, soft sigh
+        p.armAlpha = env2 * 0.95; p.smile = 0.3;
+        p.armL = { x: 0.38, y: 0.74, hand: 'fist' };
+        p.armR = { x: 0.62, y: 0.74, hand: 'fist' };
+        p.sway += Math.sin(mt * 0.9) * 0.020;
+        p.nod += Math.sin(mt * 1.7) * 0.006;
+        if (mt > 3 && mt < 3.7) p.mouth = Math.max(p.mouth, 0.35);
+      } else if (mode === 'thinking' && mt < 4.5) {
+        // working it out: hand to chin, head tilt, slow nods
+        p.armAlpha = env2;
+        p.armR = { x: face.cx + 0.10, y: face.mouthY + 0.16, hand: 'fist' };
+        p.sway += 0.016 + Math.sin(mt * 1.4) * 0.006;
+        p.nod += Math.sin(mt * 2.6) * 0.007; p.brow = 0.5;
+      } else if (mode === 'waking' && mt < 2.8) {
+        // waking stretch, then a wave
+        p.armAlpha = env2; p.smile = 0.8;
+        if (mt < 1.4) {
+          p.armL = { x: 0.20, y: 0.30, hand: 'open' };
+          p.armR = { x: 0.80, y: 0.30, hand: 'open' };
+          p.bounce = Math.sin(mt / 1.4 * Math.PI) * 0.018;
+        } else {
+          p.armR = { x: 0.84 + Math.sin(mt * 9) * 0.04, y: 0.50, hand: 'wave' };
+        }
       } else if (mode !== 'idle') { mode = 'idle'; }
       return p;
     }
@@ -282,7 +327,8 @@
       isLive: function () { return live; },
       play: function (name) {
         if (!live) return false;
-        mode = name; modeStart = performance.now();
+        mode = ({levelup:'celebrate',connecting:'greet',working:'thinking'})[name] || name;
+        modeStart = performance.now();
         smileUntil = modeStart + 2600; start(); return true;
       },
       speak: function (text, voiceCfg) {

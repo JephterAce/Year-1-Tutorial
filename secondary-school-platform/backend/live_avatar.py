@@ -3,12 +3,14 @@
 Plain terms: a student uploads their own decent photo, with consent.
 Free plan: a neat static avatar, silent, text only.
 Fun Zone paid: the avatar comes alive -- it moves, gestures and speaks
-(greet, celebrate, encourage, explain, react) with a voice the student
+(greet, celebrate, encourage, explain, react, quiz battle, waiting,
+thinking, waking) with a voice the student
 chooses. Parents can view their child's avatar and progress with a code
 the student shares. Safety first, always (see RESTRICTIONS).
 
-Free-plan friendly: no paid AI. Movement is CSS/SVG animation on the
-student's own image; voice is the browser's built-in speech synthesis.
+Free-plan friendly: no paid AI. Movement is an in-browser canvas mesh rig on the
+student's own image: the photo itself blinks, breathes, bends its
+head, opens its mouth while speaking and gestures with its arms; voice is the browser's built-in speech synthesis.
 """
 import base64
 import binascii
@@ -71,6 +73,14 @@ ANIMATIONS = {
                 "speech": "Look here. This is the key point. Watch it well."},
     "react": {"label": "React", "css": "alive-react",
               "speech": "Sharp! See how far you have come."},
+    "battle": {"label": "Quiz battle ready", "css": "alive-battle",
+               "speech": "Battle time. Fast brain, sharp answers. Bring it on."},
+    "waiting": {"label": "Waiting with you", "css": "alive-waiting",
+                "speech": "I am here with you. Take your time, then we move."},
+    "thinking": {"label": "Thinking it out", "css": "alive-thinking",
+                 "speech": "Hmm, let us think it out together, step by step."},
+    "waking": {"label": "Waking up", "css": "alive-waking",
+               "speech": "Good morning champion. Stretch small, then we learn."},
 }
 
 RESTRICTIONS = [
@@ -94,7 +104,8 @@ PERK_SUMMARY = (
     f"{SECTION_NAME}: your own face, alive inside Think Tank. "
     "Free plan: a neat static avatar. Fun Zone: it moves, gestures "
     "and speaks to you -- greeting you, celebrating your streak, "
-    "encouraging you, pointing at the key point. Parents can watch "
+    "encouraging you, pointing at the key point, standing ready in "
+    "quiz battle and waiting with you. Parents can watch "
     "your progress with it too. Others are reading alone. "
     "You will learn with yourself cheering you on."
 )

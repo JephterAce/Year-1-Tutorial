@@ -120,6 +120,14 @@ PACKAGES[FUNZONE_LEVEL] = {"level": 5, "name": "Fun Zone",
     "price": PRICE_FUNZONE, "days": DAYS_FUNZONE, "amount_kobo": PRICE_FUNZONE * 100}
 for _lvl,_name,_price,_days in ((6,"Exam Crash Pass",PRICE_CRASH,7),(7,"Practical Mastery",PRICE_PRACTICAL,30),(8,"SIWES/Project Support",PRICE_SIWES,30)):
     PACKAGES[_lvl]={"level":_lvl,"name":_name,"group_id":"","channel_id":"","price":_price,"days":_days,"amount_kobo":_price*100}
+# Combo-pack freebie engine (owner 2026-12-31): generic, ready for packs
+# Emmanuel approves later. NO live combo packs/prices yet and Offers is
+# unchanged. A future pack is added here keyed by its plan name (or
+# "level:plan"), e.g. {"name": "...", "freebies": [{"type": "...",
+# "title": "..."}]}; after a VERIFIED payment for that plan the listed
+# freebies are granted automatically into the student's My Freebies
+# wallet. Freebies never expire.
+COMBO_PACKS = {}
 
 
 def package(level):
@@ -197,6 +205,9 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS helpers (tg_id INTEGER PRIMARY KEY, points INTEGER DEFAULT 0, answers INTEGER DEFAULT 0, thanks INTEGER DEFAULT 0, updated TEXT)",
     "CREATE TABLE IF NOT EXISTS mod_queue (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, chat_id INTEGER, category TEXT, text TEXT, draft TEXT, status TEXT DEFAULT 'open', created TEXT)",
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
+    # Freebies: no expiry column by design - they never expire.
+    "CREATE TABLE IF NOT EXISTS freebies (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, type TEXT, title TEXT, source_pack TEXT, payment_ref TEXT, granted_at TEXT, used_at TEXT, announced_at TEXT, announcement_count INTEGER DEFAULT 0, last_reminded_at TEXT, reminder_count INTEGER DEFAULT 0)",
+    "CREATE UNIQUE INDEX IF NOT EXISTS freebies_payment_type ON freebies(payment_ref, type) WHERE payment_ref IS NOT NULL AND payment_ref<>''",
 ):
     db(_ddl)
 
@@ -529,6 +540,10 @@ def process_payment(ref):
     send_access(uid, f"You are in, my friend. Payment confirmed, and your seat is secured.\n\nPackage: <b>{pkg['name']}</b>\n"
                      f"Amount: {naira(paid_price)}\n"
                      f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>", level=pkg["level"])
+    try:
+        grant_freebies_for_payment(uid, pkg["level"], row["plan"] or "monthly", ref)
+    except Exception:
+        err_alert("freebie grant")  # payment/access already granted; never fail it
     reward_referral(uid, pkg["level"], paid_price, ref)
     if pkg["level"] in (1,2,3,4):
         send(uid, UNMUTE_NOTICE)
@@ -589,6 +604,7 @@ SUGGEST_BTN = "Suggest a topic"
 PROFILE_BTN = "My profile"
 OFFERS_BTN = "Offers"
 EXPLAINER_BTN = "Watch explainer"
+FREEBIES_BTN = "My Freebies"
 MAIN_KEYBOARD = {"keyboard": [[{"text": OFFERS_BTN}, {"text": PAY_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": STATUS_BTN}, {"text": HELP_BTN}], [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
 
@@ -607,7 +623,7 @@ def main_keyboard(uid=None):
           [{"text": LINKS_BTN}, {"text": fun_btn_label(uid)}],
           [{"text": STATUS_BTN}, {"text": HELP_BTN}],
           [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}],
-          [{"text": EXPLAINER_BTN}]]
+          [{"text": EXPLAINER_BTN}, {"text": FREEBIES_BTN}]]
     if uid in ADMIN_IDS:
         rows.insert(0,[{"text":"REFINERY"}])
     return {"keyboard": rows,"resize_keyboard": True, "is_persistent": True}
@@ -617,6 +633,175 @@ def is_fun_btn(text):
     if text == FUN_BTN:
         return True
     return any(text == f"{icon} {FUN_BTN}" for icon, _ in globals().get("AVATARS", []))
+
+# ============================ My Freebies wallet ============================
+def _freebie_title(ftype, title=""):
+    return (title or str(ftype or "Freebie").replace("_", " ").replace("-", " ").title()).strip()
+
+def freebies_of(uid, unused_only=False):
+    q = "SELECT * FROM freebies WHERE tg_id=?" + (" AND used_at IS NULL" if unused_only else "") + " ORDER BY used_at IS NOT NULL, granted_at, id"
+    return db(q, (uid,), "all")
+
+def freebie_counts():
+    r = db("SELECT COUNT(*) total, SUM(used_at IS NULL) unused, SUM(used_at IS NOT NULL) used, "
+           "COUNT(DISTINCT tg_id) students FROM freebies", (), "one")
+    return {"total": r["total"] or 0, "unused": r["unused"] or 0,
+            "used": r["used"] or 0, "students": r["students"] or 0}
+
+def _freebie_lines(rows):
+    return "\n".join(f"    {i}. <b>{esc(_freebie_title(r['type'], r['title']))}</b>"
+                     + (f" (from {esc(r['source_pack'])})" if r["source_pack"] else "")
+                     for i, r in enumerate(rows, 1))
+
+def announce_freebies(uid, rows, repeat=False):
+    """Immediate announcement on grant; repeated by the daily job while
+    any freebie is still unused."""
+    if not rows:
+        return False
+    head = ("<b>Your freebies are still waiting, my friend.</b>" if repeat else
+            "<b>Good news - freebies don land for your wallet.</b>")
+    ok = send(uid, head + "\n\n" + _freebie_lines(rows) +
+              "\n\nThey live in your <b>My Freebies</b> wallet in this bot and they "
+              "<b>never expire</b> - use them when you are ready, no rush and no loss. "
+              "Tap <b>My Freebies</b> below anytime to see them or mark one used.",
+              {"inline_keyboard": [[{"text": "Open My Freebies", "callback_data": "stu:freebies"}]]})
+    if ok:
+        for r in rows:
+            db("UPDATE freebies SET announced_at=?, announcement_count=announcement_count+1 WHERE id=?",
+               (now().isoformat(), r["id"]))
+    return bool(ok)
+
+def grant_freebie(uid, ftype, source_pack="", payment_ref="", title="", announce=True):
+    """Grant one freebie. Idempotent per payment reference + type, so a
+    repeated verified-payment hook can never double-grant. Returns the
+    new row, or None if it already existed."""
+    ftype = str(ftype or "").strip()
+    if not uid or not ftype:
+        return None
+    if payment_ref:
+        old = db("SELECT * FROM freebies WHERE payment_ref=? AND type=?", (payment_ref, ftype), "one")
+        if old:
+            return None
+    try:
+        db("INSERT INTO freebies (tg_id,type,title,source_pack,payment_ref,granted_at) VALUES (?,?,?,?,?,?)",
+           (uid, ftype, _freebie_title(ftype, title), source_pack or "", payment_ref or None,
+            now().isoformat()))
+    except Exception:
+        return None
+    row = db("SELECT * FROM freebies WHERE tg_id=? AND type=? ORDER BY id DESC LIMIT 1",
+             (uid, ftype), "one")
+    audit(uid, "freebie_granted", uid, f"{ftype} from {source_pack or '-'} ref {payment_ref or '-'}")
+    if announce and row:
+        announce_freebies(uid, [row])
+    return row
+
+def combo_pack_definition(level, plan):
+    for key in (plan, f"{level}:{plan}", (level, plan)):
+        try:
+            if key in COMBO_PACKS:
+                return COMBO_PACKS[key] or {}
+        except TypeError:
+            pass
+    return {}
+
+def grant_freebies_for_payment(uid, level, plan, ref):
+    """Post-verified-payment hook: auto-grant a combo pack's freebies.
+    No live packs are defined yet, so today this grants nothing."""
+    pack = combo_pack_definition(level, plan)
+    items = pack.get("freebies") or []
+    granted = []
+    for item in items:
+        if isinstance(item, dict):
+            ftype, title = item.get("type", ""), item.get("title", "")
+        else:
+            ftype, title = item, ""
+        row = grant_freebie(uid, ftype, pack.get("name") or str(plan), ref, title, announce=False)
+        if row:
+            granted.append(row)
+    if granted:
+        announce_freebies(uid, granted)  # immediate announcement, more than once via daily job
+    return granted
+
+def do_freebies(uid):
+    rows = freebies_of(uid)
+    unused = [r for r in rows if not r["used_at"]]
+    used = [r for r in rows if r["used_at"]]
+    if not rows:
+        send(uid, "<b>My Freebies</b>\n\nYour wallet is empty for now, my friend. When a combo pack "
+                  "you buy carries freebies, they land here automatically the moment your payment is "
+                  "verified - and they <b>never expire</b>. I will announce them here more than once "
+                  "and remind you while any is unused, so nothing hides from you.",
+             {"inline_keyboard": [[{"text": "See Offers 1-8", "callback_data": "stu:offers"}],
+                                  [{"text": "Back", "callback_data": "stu:help"}]]})
+        return
+    text = "<b>My Freebies wallet</b>\n\n"
+    if unused:
+        text += f"<b>Ready to use ({len(unused)}) - these never expire:</b>\n" + _freebie_lines(unused) + "\n\n"
+    if used:
+        text += f"<b>Already used ({len(used)}):</b>\n" + _freebie_lines(used) + "\n\n"
+    text += "Tap a button below when you have used one, and I will mark it for you."
+    kb = [[{"text": f"Mark used: {_freebie_title(r['type'], r['title'])}"[:60],
+            "callback_data": f"freebie:use:{r['id']}"}] for r in unused[:10]]
+    kb.append([{"text": "See Offers 1-8", "callback_data": "stu:offers"}])
+    send(uid, text, {"inline_keyboard": kb})
+
+def mark_freebie_used(uid, fid):
+    row = db("SELECT * FROM freebies WHERE id=? AND tg_id=?", (fid, uid), "one")
+    if not row:
+        send(uid, "I could not find that freebie in your wallet, my friend.", main_keyboard(uid))
+        return False
+    if row["used_at"]:
+        send(uid, f"<b>{esc(_freebie_title(row['type'], row['title']))}</b> is already marked used.")
+        do_freebies(uid)
+        return False
+    db("UPDATE freebies SET used_at=? WHERE id=? AND used_at IS NULL", (now().isoformat(), fid))
+    audit(uid, "freebie_used", uid, row["type"])
+    send(uid, f"Done, my friend. <b>{esc(_freebie_title(row['type'], row['title']))}</b> is marked used. "
+              "Any freebie still in your wallet never expires, and I will keep reminding you about it.")
+    do_freebies(uid)
+    return True
+
+def freebie_reminder_job():
+    """Daily: repeat the announcement and remind frequently while any
+    freebie is unused; stop for each freebie once it is used. Not sent
+    on grant day (the immediate announcement already landed)."""
+    sent = 0
+    rows = db("SELECT * FROM freebies WHERE used_at IS NULL ORDER BY tg_id, granted_at, id", (), "all")
+    by_user = {}
+    for r in rows:
+        granted_day = (r["granted_at"] or "")[:10]
+        reminded_day = (r["last_reminded_at"] or "")[:10]
+        if granted_day >= today().isoformat() or reminded_day == today().isoformat():
+            continue
+        by_user.setdefault(r["tg_id"], []).append(r)
+    for uid, items in by_user.items():
+        if announce_freebies(uid, items, repeat=True):
+            for r in items:
+                db("UPDATE freebies SET last_reminded_at=?, reminder_count=reminder_count+1 WHERE id=?",
+                   (now().isoformat(), r["id"]))
+            sent += 1
+    return sent
+
+def admin_freebies_text():
+    c = freebie_counts()
+    lines = [f"<b>Freebies - REFINERY</b>\n\nTotal granted: <b>{c['total']}</b> | "
+             f"Unused: <b>{c['unused']}</b> | Used: <b>{c['used']}</b> | Students: <b>{c['students']}</b>"]
+    by_type = db("SELECT type, COUNT(*) n, SUM(used_at IS NULL) unused FROM freebies GROUP BY type ORDER BY n DESC", (), "all")
+    if by_type:
+        lines.append("\n<b>By type:</b>\n" + "\n".join(
+            f"    {esc(_freebie_title(r['type']))}: {r['n']} ({r['unused'] or 0} unused)" for r in by_type))
+    recent = db("SELECT * FROM freebies ORDER BY id DESC LIMIT 20", (), "all")
+    if recent:
+        lines.append("\n<b>Latest 20:</b>")
+        for r in recent:
+            state = "used" if r["used_at"] else "unused"
+            lines.append(f"    {label(r['tg_id'])} (<code>{r['tg_id']}</code>) - "
+                         f"{esc(_freebie_title(r['type'], r['title']))} - {state} - "
+                         f"from {esc(r['source_pack'] or '-')} - granted {(r['granted_at'] or '')[:10]}")
+    else:
+        lines.append("\nNone granted yet, Emmanuel. The engine is ready; freebies appear here "
+                     "automatically once an approved combo pack carries them.")
+    return "\n".join(lines)
 
 def _fz_card_seen(uid):
     return bool(db("SELECT v FROM meta WHERE k=?", (f"fz_card_seen:{uid}",), "one"))
@@ -670,6 +855,8 @@ def onboarding_text(name="friend"):
       "<b>Offers:</b> every package sits in one numbered list in this bot. Tap Offers, read numbers 1 to 8, "
       "then tap a number or type it, for example 1 or 1,4. Semester is best value, Bundle is your year plus Fun Zone, "
       "Exam Crash is 7 focused exam days, Practical Mastery fixes practical reports, SIWES/Project Support guides Years 3-4 logbook, report and defence.\n\n"
+      "<b>My Freebies:</b> your wallet in this bot. When a combo pack carries freebies, they land there "
+      "automatically after verified payment, are announced more than once, and never expire.\n\n"
       "Now choose your year below, or tap Offers to compare everything first.")
 
 def _explainer_seen(uid):
@@ -891,6 +1078,7 @@ def do_help(uid):
               "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
               "<b>Your profile:</b> tap <b>My profile</b> or /profile so we know your name, level, school and weak courses and can guide you personally. It never blocks your access.\n\n"
               "<b>Fun Zone:</b> tap your avatar <b>Fun Zone</b> button below anytime - it is always on your keyboard - then tap <b>CHOOSE MY AVATAR</b> first and <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Privacy: Telegram Settings, Privacy and Security, Phone Number Nobody, Forwarded Messages Nobody. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
+              "<b>My Freebies:</b> tap <b>My Freebies</b> or /freebies for your wallet. Combo-pack freebies land there automatically after verified payment and never expire; I remind you while any is unused.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
@@ -1300,7 +1488,8 @@ def admin_markup():
         [{"text": "Export members", "callback_data": "a:export"},
          {"text": "Backup", "callback_data": "a:backup"}],
         [{"text": "Announce new drop", "callback_data": "a:newdrop"},
-         {"text": "Side Hustle payouts", "callback_data": "a:payouts"}]]}
+         {"text": "Side Hustle payouts", "callback_data": "a:payouts"}],
+        [{"text": f"Freebies ({freebie_counts()['unused']} unused)", "callback_data": "a:freebies"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -1660,6 +1849,8 @@ def handle_admin_callback(uid, data):
 def handle_admin_plain(uid, text):
     """Plain-English admin intents. Always returns True (admins never get a dead end)."""
     low = " " + text.lower().strip() + " "
+    if "freebie" in low:
+        send_long(uid, admin_freebies_text()); return True
     if "fun zone" in low or "funzone" in low:
         do_funzone_hub(uid); return True
     if "refinery" in low:
@@ -1739,6 +1930,8 @@ def handle_admin_plain(uid, text):
 def handle_student_text(uid, text):
     """Keyword intents for students; True if routed."""
     low = " " + text.lower().strip() + " "
+    if "freebie" in low:
+        do_freebies(uid); return True
     if "side hustle" in low or "sidehustle" in low:
         do_refer(uid); return True
     if " offer" in low:
@@ -1778,7 +1971,8 @@ def student_markup():
                                  {"text": "My status", "callback_data": "stu:status"}],
                                 [{"text": "My links", "callback_data": "stu:links"},
                                  {"text": "Fun Zone - begin your journey", "callback_data": "fz:hub"}],
-                                [{"text": "Help", "callback_data": "stu:help"}]]}
+                                [{"text": "My Freebies", "callback_data": "stu:freebies"},
+                                 {"text": "Help", "callback_data": "stu:help"}]]}
 
 
 def do_admin_menu(uid):
@@ -3896,6 +4090,9 @@ GROUP_DEEP_LINKS = {
     "/explainer": ("explainer", "WATCH EXPLAINER IN BOT",
               "<b>Watch the full explainer inside the bot chat</b>, my friend.\n\n"
               "Every section explained before payment: Years 1-4, Fun Zone, Free Demo Access, Offers 1-8 and Side Hustle. Tap below."),
+    "/freebies": ("freebies", "OPEN MY FREEBIES IN BOT",
+              "<b>Your My Freebies wallet opens inside the bot chat</b>, my friend.\n\n"
+              "Combo-pack freebies land there automatically after verified payment and never expire. Tap below."),
     "/start": ("start", "OPEN BOT",
                "<b>Welcome.</b> Your lessons, Fun Zone and payment all live inside the bot chat.\n\n"
                "This group is for discussion and announcements. Tap the button below to begin."),
@@ -4017,6 +4214,8 @@ def on_message(msg):
             do_funzone_tasting(uid)
         elif param == "explainer":
             do_explainer(uid)
+        elif param == "freebies":
+            do_freebies(uid)
         else:
             do_start(uid, frm)
     elif cmd == "/profile" or text == PROFILE_BTN:
@@ -4037,6 +4236,8 @@ def on_message(msg):
         do_funzone_tasting(uid)
     elif cmd == "/explainer" or text == EXPLAINER_BTN:
         do_explainer(uid)
+    elif cmd == "/freebies" or text == FREEBIES_BTN:
+        do_freebies(uid)
     elif cmd == "/birthday":
         do_birthday(uid)
     elif cmd == "/quiz":
@@ -4217,6 +4418,20 @@ def on_callback(cq):
             do_funzone_hub(uid, (cq.get("message") or {}).get("message_id"))
         elif what == "help":
             do_help(uid)
+        elif what == "freebies":
+            do_freebies(uid)
+    elif data.startswith("freebie:use:"):
+        fid = int(data.split(":")[-1])
+        row = db("SELECT * FROM freebies WHERE id=? AND tg_id=? AND used_at IS NULL", (fid, uid), "one")
+        if row:
+            send(uid, f"Mark <b>{esc(_freebie_title(row['type'], row['title']))}</b> as used?\n\n"
+                      "Only tap Yes after you have truly used it. Keeping it is fine too - it never expires.",
+                 {"inline_keyboard": [[{"text": "Yes, mark it used", "callback_data": f"freebie:confirm:{fid}"}],
+                                      [{"text": "Keep it for later", "callback_data": "stu:freebies"}]]})
+        else:
+            do_freebies(uid)
+    elif data.startswith("freebie:confirm:"):
+        mark_freebie_used(uid, int(data.split(":")[-1]))
     elif data.startswith("mod:") and uid in ADMIN_IDS:
         handle_mod_callback(uid,data)
     elif data.startswith("adm:") and uid in ADMIN_IDS:
@@ -4235,6 +4450,8 @@ def on_callback(cq):
             _ask_broadcast_body(uid, "announce")
         elif what == "payouts":
             admin_payouts(uid)
+        elif what == "freebies":
+            send_long(uid, admin_freebies_text())
         elif what == "modqueue":
             send(uid,mod_queue_text(),mod_queue_markup())
         elif what == "helpers":
@@ -4435,6 +4652,10 @@ def daily_job():
         wallet_daily_reminder()
     except Exception:
         err_alert("wallet reminder")
+    try:
+        freebie_reminder_job()
+    except Exception:
+        err_alert("freebie reminders")
     summary = f"\u2600\ufe0f <b>Daily summary - {fdate(t)}</b>\n\n" + stats_text()
     if removed_today:
         summary += "\n\n\U0001F6AA Removed today: " + ", ".join(f"<code>{x}</code>" for x in removed_today)
@@ -4656,6 +4877,7 @@ def setup():
         {"command": "birthday", "description": "Birthday shoutout setup"},
         {"command": "suggest", "description": "Suggest a course or topic"},
         {"command": "explainer", "description": "Watch explainer - every section before payment"},
+        {"command": "freebies", "description": "My Freebies wallet - never expires"},
         {"command": "profile", "description": "Your student profile"}])
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[
@@ -4684,6 +4906,7 @@ def setup():
         {"command": "perks", "description": "See Fun Zone perks in the bot chat"},
         {"command": "help", "description": "Open help in the bot chat"},
         {"command": "explainer", "description": "Watch explainer in the bot chat"},
+        {"command": "freebies", "description": "My Freebies wallet in the bot chat"},
         {"command": "start", "description": "Open the bot"}])
     tg("setMyName", name="PSB Tutorials Years 1-4")
     tg("setMyShortDescription", short_description=f"{BUSINESS}: PSB Years 1-4 audio, notes and Fun Zone. Study with advantage."[:120])

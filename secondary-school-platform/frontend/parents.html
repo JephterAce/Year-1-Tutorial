@@ -21,7 +21,7 @@ button.ghost{background:#eaffd8}input,textarea,select{width:100%;padding:12px;bo
 <div class="card" id="twin"><h2>Your FREE live AI Twin</h2>
 <p>Children pay Fun Zone for theirs. Yours is <b>free and alive</b>, to encourage you.</p>
 <ol id="twinGuide" style="line-height:1.65"></ol>
-<img id="twinFace" alt="Your free live AI Twin" hidden style="width:190px;height:190px;object-fit:cover;border-radius:50%;border:8px solid #73c219">
+<canvas id="twinFace" width="420" height="525" role="img" aria-label="Your free live AI Twin" hidden style="width:min(84vw,320px);height:auto;aspect-ratio:4/5;border-radius:24px;border:6px solid #73c219;background:#eaffd8"></canvas>
 <p id="twinSpeech" style="font-weight:800"></p>
 <label>Your best photo (face camera, good light, only you)<input type="file" id="twinPhoto" accept="image/png,image/jpeg,image/webp"></label>
 <label><input type="checkbox" id="tConsent"> This is my photo, for my twin.</label>
@@ -67,7 +67,7 @@ button.ghost{background:#eaffd8}input,textarea,select{width:100%;padding:12px;bo
 <button class="ghost" id="cancel">Cancel my access</button></div>
 </div>
 <p><a href="/">Back to Think Tank home</a></p>
-</main><script>
+</main><script src="/assets/twin-rig.js"></script><script>
 const $=id=>document.getElementById(id);let code='';
 async function api(path,body){const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw new Error(d.message||'Try again.');return d}
 $('open').onclick=async()=>{code=$('code').value.trim();try{const d=await api('/api/v1/parents/home',{code});
@@ -81,13 +81,13 @@ document.querySelectorAll('[data-opt]').forEach(b=>b.onclick=async()=>{try{const
 }catch(e){$('msg').textContent=e.message}};
 async function loadNotifs(){try{const d=await api('/api/v1/parents/notifications',{code});$('badge').textContent=d.unread_count;$('notifs').innerHTML=d.notifications.map(n=>'<p><b>'+n.title+'</b><br>'+n.body+'</p>').join('')||'<p>No new notifications.</p>'}catch(e){}}
 async function loadTwin(){try{const d=await api('/api/v1/parents/twin',{code});$('twinGuide').innerHTML=d.guide.map(g=>'<li>'+g+'</li>').join('');$('twinMsg').textContent=d.message;
- if(d.has_twin){const r=await fetch('/api/v1/parents/twin/photo-view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code})});if(r.ok){$('twinFace').hidden=false;$('twinFace').src=URL.createObjectURL(await r.blob())}}}catch(e){}}
+ if(d.has_twin){const r=await fetch('/api/v1/parents/twin/photo-view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code})});if(r.ok){$('twinFace').hidden=false;window._twinRig=TwinRig.create($('twinFace'),{live:true});await window._twinRig.setPhoto(URL.createObjectURL(await r.blob()));window._twinRig.play('greet')}}}catch(e){}}
 async function loadChat(){try{const d=await api('/api/v1/parents/chat',{code});$('chatList').innerHTML=d.messages.map(m=>'<p><b>'+(m.sender==='parent'?'You':'Your child')+':</b> '+m.body+'</p>').join('')||'<p>No messages yet. Say hello.</p>'}catch(e){}}
 $('bell').onclick=async()=>{await loadNotifs();await api('/api/v1/parents/notifications',{code,mark_seen:true});$('badge').textContent='0'};
 $('twinCreate').onclick=async()=>{const fd=new FormData();fd.append('code',code);fd.append('photo',$('twinPhoto').files[0]);fd.append('style',$('tStyle').value);fd.append('voice',$('tVoice').value);fd.append('consent',$('tConsent').checked);fd.append('own_photo',$('tConsent').checked);fd.append('decent',$('tDecent').checked);fd.append('no_impersonation',$('tConsent').checked);
  try{const r=await fetch('/api/v1/parents/twin/photo',{method:'POST',body:fd});const d=await r.json();$('twinMsg').textContent=d.message;loadTwin()}catch(e){$('twinMsg').textContent='Try again.'}};
 function speak(t){try{speechSynthesis.speak(new SpeechSynthesisUtterance(t))}catch(e){}}
-$('twinGreet').onclick=async()=>{try{const d=await api('/api/v1/parents/twin/animation',{code,animation:'greet'});$('twinSpeech').textContent=d.speech;speak(d.speech)}catch(e){$('twinMsg').textContent=e.message}};
+$('twinGreet').onclick=async()=>{try{const d=await api('/api/v1/parents/twin/animation',{code,animation:'greet'});$('twinSpeech').textContent=d.speech;if(window._twinRig){window._twinRig.play('greet');window._twinRig.speak(d.speech,{})}else speak(d.speech)}catch(e){$('twinMsg').textContent=e.message}};
 $('chatSend').onclick=async()=>{try{const d=await api('/api/v1/parents/chat',{code,body:$('chatBody').value});$('chatMsg').textContent=d.message;speak(d.speak);$('chatBody').value='';loadChat()}catch(e){$('chatMsg').textContent=e.message}};
 const _origOpen=$('open').onclick;$('open').onclick=async()=>{await _origOpen();perkBoardParent('perkBoard',code);loadNotifs();loadTwin();loadChat()};
 $('techSave').onclick=async()=>{try{const d=await api('/api/v1/parents/tech-level',{code,tech_level:$('techLevel').value});$('techMsg').textContent=d.message+' '+d.tech_guidance.note}catch(e){$('techMsg').textContent=e.message}};

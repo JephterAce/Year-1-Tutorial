@@ -48,7 +48,7 @@
    <h2 style="margin:0 0 4px">My Space</h2>
    <p id="mySpaceGreeting" style="margin:0 0 10px">Your own corner: your twin, your streak, your progress, your settings.</p>
    <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
-    <img id="mySpaceFace" alt="My AI Twin" hidden style="width:110px;height:110px;object-fit:cover;border-radius:50%;border:6px solid #73c219">
+    <canvas id="mySpaceFace" width="300" height="375" role="img" aria-label="My AI Twin" hidden style="width:150px;height:188px;border-radius:18px;border:5px solid #73c219;background:#eaffd8"></canvas>
     <div><p id="mySpaceWho" style="margin:0;font-weight:850"></p>
     <p id="mySpaceProgress" style="margin:4px 0"></p>
     <p id="mySpaceTwin" style="margin:4px 0"></p></div>
@@ -519,7 +519,9 @@ document.getElementById('ownerNumbers').textContent='Students '+d.students.regis
  document.getElementById('mySpaceTwin').textContent=t.has_avatar?
   ('My AI Twin: '+t.style.replace(/_/g,' ')+' style, '+t.voice.replace(/_/g,' ')+' voice'+(t.live?', alive and speaking.':', not moving yet.')):
   'My AI Twin: not created yet. Upload your photo and meet yourself.';
- if(t.has_avatar&&t.photo_url){var img=document.getElementById('mySpaceFace');img.hidden=false;img.src=t.photo_url}
+ if(t.has_avatar&&t.photo_url){var cv=document.getElementById('mySpaceFace');cv.hidden=false;
+  var startRig=function(){var rig=TwinRig.create(cv,{live:!!t.live});rig.setPhoto(t.photo_url).then(function(){if(t.live)rig.play('greet')})};
+  if(window.TwinRig)startRig();else{var sc=document.createElement('script');sc.src='/assets/twin-rig.js';sc.onload=startRig;document.head.appendChild(sc)}}
  document.getElementById('mySpaceUpsell').textContent=d.upsell||'';
  document.getElementById('mySpaceActions').innerHTML=(d.actions||[]).map(a=>
   '<a href="'+a.href+'" style="background:#eaffd8;border:2px solid #73c219;border-radius:12px;padding:10px 13px;font-weight:800;text-decoration:none;color:#10281a">'+a.label+'</a>').join('');

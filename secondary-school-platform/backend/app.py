@@ -4287,3 +4287,119 @@ def _growth_today():
 if __name__ == "__main__":
     # Local development only. Use a production WSGI server in deployment.
     app.run(host="127.0.0.1", port=8000, debug=False)
+
+# --- Combo offers: class first, hand/smart/surprise, swaps, freebies ---
+@app.get("/combos")
+@app.get("/combos.html")
+def combos_page():
+    return send_from_directory(_FRONTEND_DIR, "combos.html")
+
+@app.get("/api/v1/combos")
+def combos_catalog():
+    from combo_offers import catalog
+    return jsonify(catalog()), 200
+
+@app.post("/api/v1/combos/pick")
+def combos_pick():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "sign_in_first"}), 401
+    from combo_offers import ComboError, pack_terms, smart_pick, surprise_pick
+    from database import list_published_topics
+    data = request.get_json(silent=True) or {}
+    try:
+        terms = pack_terms(data.get("pack_key"))
+        subjects = data.get("subjects") or []
+        pool = []
+        for slug in subjects:
+            pool += [str(t["id"]) for t in list_published_topics(
+                data.get("class_level"), slug)]
+        mode = data.get("pick_mode")
+        if mode == "surprise":
+            picked = surprise_pick(pool, terms["topics"])
+        elif mode == "smart":
+            from discovery import weak_topic_coach
+            weak = weak_topic_coach(student["student_id"],
+                                    data.get("class_level"))
+            weak_ids = [str(x.get("id")) for x in
+                        (weak.get("topics") or weak.get("weak_topics")
+                         or []) if isinstance(x, dict)]
+            picked = smart_pick(weak_ids, pool, terms["topics"])
+        else:
+            picked = pool[:terms["topics"]]
+        return jsonify({"topic_ids": picked, "pick_mode": mode}), 200
+    except ComboError as e:
+        return jsonify({"error": e.code, "message": str(e)}), e.status
+
+@app.post("/api/v1/combos/checkout")
+def combos_checkout():
+    if not _feature_enabled("PAYMENTS_ENABLED"):
+        return jsonify({"error": "payments_temporarily_disabled"}), 503
+    from payment_orders import PaymentOrderError, create_combo_checkout
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    data = request.get_json(silent=True) or {}
+    try:
+        return jsonify(create_combo_checkout(
+            student["student_id"], data.get("pack_key"),
+            data.get("class_level"), data.get("subjects"),
+            data.get("topic_ids"), data.get("pick_mode") or "hand")), 201
+    except PaymentOrderError as exc:
+        return jsonify({"error": exc.code, "message": str(exc)}), exc.status
+
+@app.post("/api/v1/combos/swap")
+def combos_swap():
+    student = _current_student(require_csrf=True)
+    if not student:
+        return jsonify({"error": "unauthenticated_or_csrf_failed"}), 401
+    from combo_offers import ComboError, swap_topics
+    from database import connection
+    import json as _json
+    data = request.get_json(silent=True) or {}
+    try:
+        with connection() as conn:
+            row = conn.execute(
+                """SELECT id,topic_ids,swaps_left FROM combo_purchases
+                   WHERE id=%s AND student_id=%s FOR UPDATE""",
+                (data.get("purchase_id"),
+                 student["student_id"])).fetchone()
+            if not row:
+                return jsonify({"error": "not_found"}), 404
+            swaps = data.get("swaps") or []
+            if len(swaps) > row["swaps_left"]:
+                raise ComboError("no_swaps_left",
+                                 "Your swaps don finish.")
+            new = swap_topics(list(row["topic_ids"]), swaps)
+            from psycopg.types.json import Jsonb
+            conn.execute(
+                """UPDATE combo_purchases SET topic_ids=%s,
+                   swaps_left=swaps_left-%s WHERE id=%s""",
+                (Jsonb(new), len(swaps), row["id"]))
+            for s in swaps:
+                conn.execute(
+                    """UPDATE entitlements SET topic_id=%s
+                       WHERE student_id=%s AND topic_id=%s
+                         AND grant_reason='combo'""",
+                    (s["in"], student["student_id"], s["out"]))
+        return jsonify({"topic_ids": new,
+                        "message": "Done. New topics don open."}), 200
+    except ComboError as e:
+        return jsonify({"error": e.code, "message": str(e)}), e.status
+
+@app.get("/api/v1/admin/combos")
+def admin_combos():
+    session, error = _broadcast_admin()
+    if error:
+        return error
+    from combo_offers import catalog
+    from database import connection
+    try:
+        with connection() as conn:
+            rows = conn.execute(
+                """SELECT pack_key,count(*) AS sold FROM combo_purchases
+                   GROUP BY pack_key ORDER BY sold DESC""").fetchall()
+        return jsonify({"catalog": catalog(),
+                        "sold": [dict(r) for r in rows or []]}), 200
+    except Exception:
+        return jsonify({"catalog": catalog(), "sold": []}), 200

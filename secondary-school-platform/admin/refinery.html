@@ -67,6 +67,7 @@ async function shLoad(){const r=await fetch('/api/v1/admin/side-hustle',{credent
  shWallets.innerHTML='<h3>Wallets</h3>'+((d.wallets||[]).map(w=>'<p>'+(w.display_name||'')+' '+(w.email||'')+(w.frozen_at?' FROZEN':'')+' <button onclick="shAct(\''+(w.frozen_at?'unfreeze':'freeze')+'\',null,\''+w.student_id+'\')">'+(w.frozen_at?'Unfreeze':'Freeze')+'</button></p>').join('')||'<p>None yet.</p>');}
 shLoad();
 </script>
+<section class="control" id="combosAdmin"><h2>Combo offers</h2><p>5 approved packs, branch-only until restore + migration 052. Sales and parent grants: /api/v1/admin/combos. Freebies auto-grant, My Freebies wallet, reminders while unused, never expire.</p></section>
 <section class="control" id="freebiesAdmin" aria-label="My Freebies engine">
 <h2>My Freebies engine</h2>
 <p>Freebies are granted automatically after verified payment, announced more than once, reminded while unused, and never expire. No combo pack or price is live: rules stay off until Emmanuel approves the exact pack and price.</p>

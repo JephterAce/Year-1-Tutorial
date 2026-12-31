@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combo offers — Think Tank</title><style>body{font-family:system-ui;margin:0;background:#f4fbf0;color:#10281a}main{max-width:760px;margin:auto;padding:20px}.card{background:#fff;border:2px solid #73c219;border-radius:18px;padding:18px;margin:14px 0}button{background:#73c219;border:0;border-radius:12px;padding:13px 18px;font-weight:800;width:100%;cursor:pointer;margin:6px 0}select,input{width:100%;padding:12px;border-radius:10px;border:1px solid #bbb;margin:6px 0}.price{font-size:26px;font-weight:900}</style></head>
+<body><main><h1>Combo offers, pick your own topics</h1>
+<p>No need to buy everything. Pick wetin you need, freebies follow join, and dem never expire. We go remind you again and again so dem no hide.</p>
+<label>Step 1: pick your class first</label>
+<select id="cls"><option>JSS1</option><option>JSS2</option><option>JSS3</option><option>SS1</option><option>SS2</option><option>SS3</option></select>
+<label>Step 2: your subject(s), comma separate, e.g. mathematics, english-language</label>
+<input id="subs" placeholder="mathematics">
+<label>Step 3: how you wan pick topics?</label>
+<select id="mode"><option value="hand">I go pick myself</option><option value="smart">Smart pick, my weak areas</option><option value="surprise">Surprise pick for me</option></select>
+<div id="packs">Loading combos...</div>
+<p><a href="/my-freebies.html">Open My Freebies wallet</a> — freebies never expire.</p></main>
+<script>
+let packs=[];
+fetch('/api/v1/combos').then(r=>r.json()).then(d=>{packs=d.packs;
+document.getElementById('packs').innerHTML=packs.map((p,i)=>`<div class="card"><h2>${p.name}</h2><div class="price">${p.price_label}</div><p>${p.plain}</p><p>${p.freebies_plain}</p><p>Free join: ${p.freebies.join(', ')}</p><button onclick="buy(${i})">Pick this combo</button></div>`).join('');});
+async function buy(i){const p=packs[i];const subs=document.getElementById('subs').value.split(',').map(s=>s.trim()).filter(Boolean);
+const csrf=(document.cookie.match(/csrf[^=]*=([^;]+)/)||[])[1]||'';
+let topics=[];
+if(p.topics){const r=await fetch('/api/v1/combos/pick',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf},body:JSON.stringify({pack_key:p.pack_key,class_level:document.getElementById('cls').value,subjects:subs,pick_mode:document.getElementById('mode').value})});
+const d=await r.json();if(!r.ok){alert(d.message||'Sign in first, then try again.');return;}topics=d.topic_ids;
+if(!confirm('Topics picked. You fit change 1-2 before you start. Continue to pay '+p.price_label+'?'))return;}
+const r=await fetch('/api/v1/combos/checkout',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf},body:JSON.stringify({pack_key:p.pack_key,class_level:document.getElementById('cls').value,subjects:subs,topic_ids:topics,pick_mode:document.getElementById('mode').value})});
+const d=await r.json();if(d.authorization_url)location.href=d.authorization_url;else alert(d.message||'Checkout no ready yet.');}
+</script></body></html>

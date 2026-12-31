@@ -413,8 +413,10 @@ def control_room_summary(conn=None):
         out["never_expires"] = True
         out["note"] = ("My Freebies: auto-granted after verified "
                        "payment, announced repeatedly, reminded "
-                       "while unused, never expire. No combo price "
-                       "live; rules inactive until Emmanuel approves.")
+                       "while unused, never expire. 5 combo offers approved "
+                       "2026-12-31 branch-only; live at restore + "
+                       "migration 052. REFINERY: check combo sales, "
+                       "parent grants to activate, unused freebies.")
         return out
 
     def system():

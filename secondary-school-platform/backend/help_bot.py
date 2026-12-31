@@ -6,6 +6,14 @@ prices. Unknown questions escalate to the suggestion system.
 import re
 
 HELP = [
+    (r"combo|weekend catch|two subjects|waec.jamb ready|brain gym|parent.*duo|surprise pick|smart pick|swap",
+     "Combo offers: pick your class first, pick subject(s), then pick "
+     "topics yourself, smart pick from weak areas, or surprise pick. "
+     "Change 1-2 topics before you start. Weekend Catch-Up ₦2,999, "
+     "Two Subjects One Plan ₦9,999, WAEC/JAMB Ready ₦19,999, Holiday "
+     "Brain Gym ₦7,999, Parent + Child Duo ₦24,999. Freebies land in "
+     "My Freebies automatically, we remind you again and again, dem "
+     "never expire. Tap Combo offers on your first page."),
     (r"freebie|my freebies|free gift|gift wallet|unused",
      "My Freebies is your wallet on the first page. Freebies are "
      "added automatically after a verified payment, we announce "

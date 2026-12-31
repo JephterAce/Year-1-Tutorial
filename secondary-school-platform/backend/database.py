@@ -311,6 +311,7 @@ def fulfil_verified_payment(reference, verified_transaction):
             raise ValueError("Verified transaction does not match the Learnwise order")
         if payment["status"] not in ("initialized", "pending", "successful"):
             raise ValueError("Learnwise order is not eligible for fulfilment")
+        is_combo = payment.get("product_code") == "combo_offer"
         is_bundle = payment.get("product_code") == WEEKLY_BUNDLE_PRODUCT_CODE
         is_refinery = payment.get("product_code") == "refinery_skills"
         is_parent_refinery = payment.get("product_code") == "parent_refinery"
@@ -330,6 +331,13 @@ def fulfil_verified_payment(reference, verified_transaction):
                     or payment["currency"] != "NGN"
                     or payment["amount_kobo"] != refinery_terms["amount_kobo"]):
                 raise ValueError("Refinery order has invalid payment terms")
+        elif is_combo:
+            from combo_offers import pack_terms
+            _cp = payment.get("provider_payload") or {}
+            _ct = pack_terms(_cp.get("combo_pack_key"))
+            if payment["topic_id"] is not None or payment["currency"] != "NGN" \
+                    or payment["amount_kobo"] != _ct["amount_kobo"]:
+                raise ValueError("Combo order has invalid payment terms")
         elif is_bundle:
             service_code = _validate_bundle_terms(payment)
         elif payment["topic_id"] is None:
@@ -385,6 +393,11 @@ def fulfil_verified_payment(reference, verified_transaction):
             product_label = "Think Tank Refinery - %s" % refinery_terms["label"]
             if refinery_terms["skill"]:
                 product_label += " (%s)" % refinery_terms["skill"]
+        elif is_combo:
+            from combo_offers import fulfil_combo, pack_terms
+            _res = fulfil_combo(conn, payment)
+            product_label = "Think Tank combo - %s" % pack_terms(
+                _res["pack_key"])["name"]
         elif is_bundle:
             # Serialise stacking per student so two different bundle payments
             # fulfilled concurrently cannot both start from the same expiry.

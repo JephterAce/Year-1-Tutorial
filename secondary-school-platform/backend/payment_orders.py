@@ -652,3 +652,54 @@ def create_parent_checkout(code, option_id=None, plan=None, skill=None,
                        "comes to you and to your child. Please check "
                        "your email after paying.",
             **checkout}
+
+
+def create_combo_checkout(student_id, pack_key, class_level, subjects,
+                          topic_ids, pick_mode="hand", opener=urlopen):
+    """Combo checkout; server-priced exact approved packs, never client
+    amount. Selection stored in provider_payload incl. freebie_keys so
+    verified fulfilment grants topics/services + My Freebies."""
+    from combo_offers import ComboError, PRODUCT_CODE, validate_selection
+    secret, base_url = _checkout_config()
+    try:
+        sel = validate_selection(pack_key, class_level, subjects,
+                                 topic_ids, pick_mode)
+    except ComboError as exc:
+        raise PaymentOrderError(exc.code, str(exc), exc.status) from exc
+    amount, reference = sel["amount_kobo"], "lw_" + uuid4().hex
+    with connection() as conn:
+        student = _require_eligible_student(conn, student_id)
+        payload = {"product_code": PRODUCT_CODE,
+                   "combo_pack_key": sel["pack_key"],
+                   "class_level": sel["class_level"],
+                   "subjects": sel["subjects"],
+                   "topic_ids": sel["topic_ids"],
+                   "pick_mode": sel["pick_mode"],
+                   "freebie_keys": sel["freebie_keys"],
+                   "currency": "NGN", "amount_minor": amount}
+        try:
+            from psycopg.types.json import Jsonb
+            payload = Jsonb(payload)
+        except Exception:
+            payload = json.dumps(payload)
+        conn.execute(
+            """INSERT INTO payment_transactions
+               (student_id,topic_id,product_code,provider,
+                provider_reference,amount_kobo,currency,status,
+                provider_payload)
+               VALUES(%s,NULL,%s,'paystack',%s,%s,'NGN',
+                      'initialized',%s)""",
+            (student_id, PRODUCT_CODE, reference, amount, payload))
+        email = student["email"]
+    try:
+        checkout = _initialise_with_paystack(
+            email, reference, amount, base_url + "/payment-return",
+            secret, opener=opener, currency="NGN",
+            metadata={"product_code": PRODUCT_CODE,
+                      "combo_pack_key": sel["pack_key"]})
+    except Exception:
+        _mark_order_failed(reference)
+        raise
+    return {"reference": reference, "amount_kobo": amount,
+            "currency": "NGN", "product_code": PRODUCT_CODE,
+            "pack_key": sel["pack_key"], **checkout}

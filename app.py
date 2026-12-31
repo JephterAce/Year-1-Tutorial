@@ -250,6 +250,9 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
     # Freebies: no expiry column by design - they never expire.
     "CREATE TABLE IF NOT EXISTS freebies (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, type TEXT, title TEXT, source_pack TEXT, payment_ref TEXT, granted_at TEXT, used_at TEXT, announced_at TEXT, announcement_count INTEGER DEFAULT 0, last_reminded_at TEXT, reminder_count INTEGER DEFAULT 0)",
+    "CREATE TABLE IF NOT EXISTS tool_entries (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, kind TEXT, title TEXT, body TEXT, created TEXT)",
+    "CREATE TABLE IF NOT EXISTS complaints (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, category TEXT, text TEXT, status TEXT DEFAULT 'open', created TEXT, reply TEXT, replied_at TEXT)",
+    "CREATE TABLE IF NOT EXISTS human_queue (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, kind TEXT, text TEXT, status TEXT DEFAULT 'open', created TEXT, answered TEXT)",
     "CREATE TABLE IF NOT EXISTS combo_orders (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, combo TEXT, year INTEGER, friend_id INTEGER, friend_year INTEGER, pick_style TEXT, picks TEXT DEFAULT '[]', swaps_used INTEGER DEFAULT 0, started INTEGER DEFAULT 0, payment_ref TEXT, status TEXT DEFAULT 'draft', created TEXT, updated TEXT)",
 ):
     db(_ddl)
@@ -463,16 +466,18 @@ def grant(tg_id, days, email=None, level=1):
 def send_access(uid, headline, level=1):
     if package(level)["level"] in BOT_ONLY_LEVELS:
         ok = send(uid, headline + "\n\nThis package lives <b>right here inside the bot</b> - there is no Fun Zone group to join. "
-                                  "Tap below, choose your avatar, and begin your journey.",
-                  {"inline_keyboard": [[{"text": "OPEN FUN ZONE", "callback_data": "fz:hub"}]]})
+                                  "Tap below, choose your avatar, and begin your journey.\n\n" + COMPLAINT_LINE,
+                  {"inline_keyboard": [[{"text": "OPEN FUN ZONE", "callback_data": "fz:hub"},
+                                        {"text": "Complaint", "callback_data": "comp:open"}]]})
         try: prompt_profile(uid)
         except Exception: pass
         return ok
     links, errs = invite_links(level)
     if links:
         markup = {"inline_keyboard": [[{"text": t, "url": u}] for t, u in links]}
+        markup["inline_keyboard"].append([{"text": "Complaint - talk to Emmanuel", "callback_data": "comp:open"}])
         ok = send(uid, headline + "\n\nTap below and come inside. Each link works <b>once</b> and expires in 24 hours. "
-                                    "Lost it? No wahala, tap <b>My links</b>.", markup)
+                                    "Lost it? No wahala, tap <b>My links</b>.\n\n" + COMPLAINT_LINE, markup)
         try: prompt_profile(uid)
         except Exception: pass
         return ok
@@ -670,6 +675,8 @@ PROFILE_BTN = "My profile"
 OFFERS_BTN = "Offers"
 EXPLAINER_BTN = "Watch explainer"
 FREEBIES_BTN = "My Freebies"
+COMPLAINT_BTN = "Complaint"
+COMPLAINT_LINE = "Any wahala at all? No suffer in silence - tap <b>Complaint</b> below or type /complaint, write am as e be, and Emmanuel go see am direct and reply you here."
 MAIN_KEYBOARD = {"keyboard": [[{"text": OFFERS_BTN}, {"text": PAY_BTN}], [{"text": LINKS_BTN}, {"text": FUN_BTN}], [{"text": STATUS_BTN}, {"text": HELP_BTN}], [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}]],
                  "resize_keyboard": True, "is_persistent": True}
 
@@ -688,7 +695,8 @@ def main_keyboard(uid=None):
           [{"text": LINKS_BTN}, {"text": fun_btn_label(uid)}],
           [{"text": STATUS_BTN}, {"text": HELP_BTN}],
           [{"text": SUGGEST_BTN}, {"text": PROFILE_BTN}],
-          [{"text": EXPLAINER_BTN}, {"text": FREEBIES_BTN}]]
+          [{"text": EXPLAINER_BTN}, {"text": FREEBIES_BTN}],
+          [{"text": COMPLAINT_BTN}, {"text": "Contact me"}]]
     if uid in ADMIN_IDS:
         rows.insert(0,[{"text":"REFINERY"}])
     return {"keyboard": rows,"resize_keyboard": True, "is_persistent": True}
@@ -728,8 +736,9 @@ def announce_freebies(uid, rows, repeat=False):
     ok = send(uid, head + "\n\n" + _freebie_lines(rows) +
               "\n\nThey live in your <b>My Freebies</b> wallet in this bot and they "
               "<b>never expire</b> - use them when you are ready, no rush and no loss. "
-              "Tap <b>My Freebies</b> below anytime to see them or mark one used.",
-              {"inline_keyboard": [[{"text": "Open My Freebies", "callback_data": "stu:freebies"}]]})
+              "Tap <b>My Freebies</b> below anytime to see them or mark one used.\n\n" + COMPLAINT_LINE,
+              {"inline_keyboard": [[{"text": "Open My Freebies", "callback_data": "stu:freebies"},
+                                    {"text": "Complaint", "callback_data": "comp:open"}]]})
     if ok:
         for r in rows:
             db("UPDATE freebies SET announced_at=?, announcement_count=announcement_count+1 WHERE id=?",
@@ -971,6 +980,11 @@ def combo_grants(uid, email, plan, row):
                         f"and your seat don open.\n\nYear {o['friend_year'] or year} + Fun Zone until <b>{fdate(fexp)}</b>. "
                         "Your freebies dey your My Freebies wallet - dem never expire.",
                         level=o["friend_year"] or year)
+            send(o["friend_id"], "<b>First steps, padi:</b>\n    1. Tap My links - join your year group + materials channel.\n"
+                 "    2. Tap Fun Zone - choose avatar, begin journey, play Daily Quiz with your padi.\n"
+                 "    3. Tap Offers - see Side Hustle, earn 10% even before you pay your own money.",
+                 {"inline_keyboard":[[{"text":"My links","callback_data":"stu:links"},{"text":"Fun Zone","callback_data":"stu:fun"}],
+                  [{"text":"Offers / Side Hustle","callback_data":"stu:offers"}]]})
     else:  # carryover 30d, first class 90d: level + Fun Zone
         exp = grant(uid, days, email, level=year)
         grant(uid, days, email, level=FUNZONE_LEVEL)
@@ -1220,6 +1234,7 @@ def onboarding_text(name="friend"):
       "<b>Combos:</b> inside Offers, tap Combos for 5 fresh packs - Carryover Clearance, Lab Report Saver, "
       "Read With Your Padi, SIWES/Project Buddy, First Class Journey. Pick courses by hand, smart pick or surprise, "
       "swap 1-2 before you start.\n"
+      "<b>Complaint:</b> any wahala at all - payment, access, lessons, payout - tap the <b>Complaint</b> button below or type /complaint. E go reach Emmanuel direct for REFINERY and he go reply you here. No suffer in silence.\n\n"
       "<b>My Freebies:</b> your wallet in this bot. Combo freebies land there "
       "automatically after verified payment, are announced more than once, reminded frequently, and never expire.\n\n"
       "Now choose your year below, or tap Offers to compare everything first.")
@@ -1367,8 +1382,8 @@ def support_markup():
 
 
 def do_contact(uid):
-    send(uid, "<b>Talk to me, I dey hear you.</b>\n\nWhatever is worrying you, tap below and message me directly on "
-              "Telegram. If it is about a payment, include your receipt or reference so I can help you faster.", support_markup())
+    send(uid, "<b>Talk to me, I dey hear you.</b>\n\nFastest way: tap <b>Complaint</b> below, pick the category, write am as e be - e go reach me direct for REFINERY and I go reply you here. If it is about a payment, include your receipt or reference so I can help you faster.",
+         {"inline_keyboard":[[{"text":"Complaint - talk to Emmanuel","callback_data":"comp:open"}]]})
 
 
 def do_status(uid):
@@ -1447,6 +1462,7 @@ def do_help(uid):
               "<b>Fun Zone:</b> tap your avatar <b>Fun Zone</b> button below anytime - it is always on your keyboard - then tap <b>CHOOSE MY AVATAR</b> first and <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Privacy: Telegram Settings, Privacy and Security, Phone Number Nobody, Forwarded Messages Nobody. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
               "<b>Combos:</b> tap <b>Offers</b>, then <b>Combos</b> - 5 fresh packs with freebies. /combos opens them, /mycombos shows your pack, swaps and start button.\n\n"
               "<b>My Freebies:</b> tap <b>My Freebies</b> or /freebies for your wallet. Combo-pack freebies land there automatically after verified payment and never expire; I remind you while any is unused.\n\n"
+              "<b>Complaint:</b> any wahala - payment, access, lessons, Fun Zone, payout, person matter - tap <b>Complaint</b> below or type /complaint. Write am as e be; Emmanuel go see am for REFINERY and reply you here.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
 
@@ -1492,6 +1508,7 @@ def offers_text():
         lines.append(f"            {_c['brief']}")
         lines.append("            Free: " + ", ".join(f["title"].lower() for f in _c["freebies"]) + ".")
     lines += [
+              "", COMPLAINT_LINE,
               "", "My honest advice: number <b>1</b> if you want peace all semester, number <b>3</b> if you want lessons plus drilling, and number <b>8</b> if you want your reading to start paying you back."]
     return "\n".join(lines)
 
@@ -1503,6 +1520,7 @@ def offers_markup():
         rows.append([{"text": labels[i], "callback_data": f"offer:{i+1}"},
                      {"text": labels[i+1], "callback_data": f"offer:{i+2}"}])
     rows.append([{"text": "Combos - 5 fresh packs + freebies", "callback_data": "combo:list"}])
+    rows.append([{"text": "Complaint - talk to Emmanuel", "callback_data": "comp:open"}])
     return {"inline_keyboard": rows}
 
 def do_offers(uid):
@@ -1868,7 +1886,9 @@ def admin_markup():
          {"text": "Backup", "callback_data": "a:backup"}],
         [{"text": "Announce new drop", "callback_data": "a:newdrop"},
          {"text": "Side Hustle payouts", "callback_data": "a:payouts"}],
-        [{"text": f"Freebies / Combos ({freebie_counts()['unused']} unused)", "callback_data": "a:freebies"}]]}
+        [{"text": f"Freebies / Combos ({freebie_counts()['unused']} unused)", "callback_data": "a:freebies"},
+         {"text": f"Human queue ({db('SELECT COUNT(*) c FROM human_queue WHERE status=?',('open',),'one')['c']})", "callback_data": "a:humanqueue"}],
+        [{"text": f"Complaints ({db('SELECT COUNT(*) c FROM complaints WHERE status=?',('open',),'one')['c']} open)", "callback_data": "a:complaints"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -3845,9 +3865,7 @@ def handle_funzone_callback(uid, action, message_id=None):
     elif action == "suggest":
         do_suggest(uid)
     elif action == "templates":
-        if has_access(uid,PRACTICAL_LEVEL) or has_funzone(uid):
-            send(uid, TEMPLATES["/templates"]+"\n\n"+PRACTICAL_CONTENT, funzone_back_markup())
-        else: package_upsell(uid,PRACTICAL_LEVEL)
+        do_practical_tools(uid)
     elif action in ("checklist", "topicmap"):
         send(uid, TEMPLATES["/" + action], funzone_back_markup())
     elif action == "crash":
@@ -3855,20 +3873,16 @@ def handle_funzone_callback(uid, action, message_id=None):
             send(uid,"<b>Exam Crash Pass is active.</b> Tap Mock Exam or Viva Drill and begin. Marking guidance follows every mock answer.",{"inline_keyboard":[[_fz_btn("Mock Exam","mock"),_fz_btn("Viva Drill","viva")],[_fz_btn("Back to Fun Zone","hub")]]})
         else: package_upsell(uid,CRASH_LEVEL)
     elif action == "practical":
-        if has_access(uid,PRACTICAL_LEVEL) or has_funzone(uid):
-            send(uid,PRACTICAL_CONTENT,funzone_back_markup())
-        else: package_upsell(uid,PRACTICAL_LEVEL)
+        do_practical_tools(uid)
     elif action == "siwes":
-        if has_access(uid,SIWES_LEVEL):
-            send(uid,SIWES_CONTENT,{"inline_keyboard":[[_fz_btn("Suggest a topic (priority)","suggest")],[_fz_btn("Back to Fun Zone","hub")]]})
-        else: package_upsell(uid,SIWES_LEVEL)
+        do_siwes_tools(uid)
     elif action == "certcv":
         if has_funzone(uid):
-            send(uid,"<b>Certificate + CV Clinic</b>\n\nYour Fun Zone Pass includes your completion certificate PDF and CV guidance. Tap one below.",{"inline_keyboard":[[_fz_btn("Get my certificate","certificate"),_fz_btn("CV Clinic","cv")],[_fz_btn("Back to Fun Zone","hub")]]})
+            send(uid,"<b>Certificate + CV Clinic</b>\n\nYour Fun Zone Pass includes your completion certificate PDF and a CV builder wey go arrange your draft. Tap one below.",{"inline_keyboard":[[_fz_btn("Get my certificate","certificate"),{"text":"Build my CV","callback_data":"tool:cv"}],[_fz_btn("Back to Fun Zone","hub")]]})
         else: funzone_upsell(uid)
     elif action == "cv":
         if has_funzone(uid):
-            send(uid, TEMPLATES["/cv"], funzone_back_markup())
+            send(uid, TEMPLATES["/cv"], {"inline_keyboard":[[{"text":"Build my CV","callback_data":"tool:cv"}],[_fz_btn("Back to Fun Zone","hub")]]})
         else:
             funzone_upsell(uid)
     elif action == "cbt":
@@ -4142,7 +4156,11 @@ def _ask(uid):
         mins = max(1, round((time.time() - s["started"]) / 60))
         add_score(uid, s["score"] * 10, quiz=True)
         streak = record_quiz_streak(uid) if s.get("daily") else streak_of(uid)
-        send(uid, f"Daily quiz streak: <b>{streak} day(s)</b>. Finished, {avatar_of(uid)} - well done for showing up. Score: <b>{s['score']}/{len(s['qs'])}</b> in about {mins} minute(s). "
+        pct=round(100*s["score"]/max(1,len(s["qs"])))
+        grade=("First-class level" if pct>=70 else "Strong, keep pushing" if pct>=50 else "Foundation dey build - revise weak areas")
+        missed=sorted(set(s.get("missed",[])))
+        weak=("\nWeak areas to revise: <b>"+esc(", ".join(missed))+"</b>. Open those topics in your channel, then drill again.") if missed else "\nNo weak area this round - clean work."
+        send(uid, f"Daily quiz streak: <b>{streak} day(s)</b>. Finished, {avatar_of(uid)} - well done for showing up. Score: <b>{s['score']}/{len(s['qs'])} ({pct}%)</b> in about {mins} minute(s). {grade}.{weak}\n"
                   "Consistency beats cramming every time. Come back tomorrow and beat this score.",
              funzone_back_markup())
         _sessions.pop(uid, None); return
@@ -4160,9 +4178,12 @@ def drill_answer(uid, text):
     ok = _answer_matches(text, q.get("answer", ""))
     if ok:
         s["score"] += 1
-        send(uid, "Correct. Na so, well done.")
+        send(uid, f"Correct. Na so, well done.\nMarking scheme: {esc(q.get('answer',''))}")
     else:
-        send(uid, f"Not quite, but no shame here; this is how we learn. Marking scheme: {esc(q.get('answer',''))}")
+        s.setdefault("missed",[]).append(q.get("course","PSB"))
+        send(uid, "Not quite, but no shame here; this is how we learn.\n"
+                  f"<b>Marking scheme:</b> {esc(q.get('answer',''))}\n"
+                  "Exam tip: define the key term first, then explain with one example - na there marks dey.")
     s["idx"] += 1
     _ask(uid)
     return True
@@ -4271,7 +4292,7 @@ def birthday_photo(uid, file_id):
 
 # ---- AI Tutor (Gemini, grounded in notes) ----
 def notes_search(query, limit=3):
-    words = {w for w in re.findall(r"[a-z]{4,}", query.lower())}
+    words = {w for w in re.findall(r"[a-z]{4,}", query.lower())} - {"topic","what","explain","please","unknown","nowhere","about","with","from","this","that","help"}
     scored = []
     for n in notes_index():
         hay = (n.get("title", "") + " " + n.get("text", "")).lower()
@@ -4286,7 +4307,15 @@ def ai_tutor(uid, question):
     row = db("SELECT count FROM ai_usage WHERE tg_id=? AND day=?", (uid, day), "one")
     used = row["count"] if row else 0
     if used >= AI_DAILY_LIMIT:
-        send(uid, f"You don use today's {AI_DAILY_LIMIT} AI Tutor questions well. Rest small, revise what you learnt, and return tomorrow with sharper questions.")
+        hits0 = notes_search(question)
+        if hits0:
+            ctx0 = "\n\n".join(f"[{h.get('course','')} {h.get('title','')}] {h.get('text','')[:500]}" for h in hits0)
+            send(uid, f"Today AI Tutor limit ({AI_DAILY_LIMIT}) don reach, but I no go leave you hanging. From your PSB notes:\n\n{esc(ctx0[:3000])}",
+                 {"inline_keyboard":[[{"text":"Ask Emmanuel (human)","callback_data":"tool:human"}],[_fz_btn("Back to Fun Zone","hub")]]})
+        else:
+            qid=queue_human(uid,"ai-tutor-limit",question)
+            send(uid, f"Today AI Tutor limit don reach and notes no cover this one. I don queue am for Emmanuel as <b>#{qid}</b> - answer go come here.",
+                 funzone_back_markup())
         return
     hits = notes_search(question)
     context = "\n\n".join(f"[{h.get('course','')} {h.get('title','')}] {h.get('text','')[:600]}" for h in hits)
@@ -4295,7 +4324,9 @@ def ai_tutor(uid, question):
             send(uid, "I searched your PSB course material for you. Here is what I found:\n\n" + context[:3000] +
                       "\n\nAI Tutor full answers open once the tutor is switched on.")
         else:
-            send(uid, "I searched well, but I could not find that in your PSB material yet. Try naming the course or topic, and I will dig again.")
+            qid=queue_human(uid,"ai-tutor-no-notes",question)
+            send(uid, f"I searched well, but I could not find that in your PSB material yet. I don queue am for Emmanuel as <b>#{qid}</b>, and answer go come here. Meanwhile try naming the course or topic.",
+                 funzone_back_markup())
         return
     db("INSERT INTO ai_usage (tg_id,day,count) VALUES (?,?,1) ON CONFLICT(tg_id,day) DO UPDATE SET count=count+1",
        (uid, day))
@@ -4310,13 +4341,22 @@ def ai_tutor(uid, question):
             json={"contents": [{"parts": [{"text": prompt}]}]}, timeout=30).json()
         text = r["candidates"][0]["content"]["parts"][0]["text"]
     except Exception:
-        send(uid, "The AI Tutor is resting for a moment, my friend. Please try again shortly."); return
+        if hits:
+            send(uid, "AI Tutor network rest small, but your notes answer dey here:\n\n"+esc(context[:3000]),
+                 {"inline_keyboard":[[{"text":"Ask Emmanuel (human)","callback_data":"tool:human"}],[_fz_btn("Back to Fun Zone","hub")]]})
+        else:
+            qid=queue_human(uid,"ai-tutor-error",question)
+            send(uid, f"AI Tutor rest small and notes no cover this one. Queued for Emmanuel as <b>#{qid}</b> - no worry, answer go come.",
+                 funzone_back_markup())
+        return
     send(uid, esc(text)[:3800])
 
 # ---- certificate / study plan / offline / templates ----
 def certificate_pdf(name, points):
     lines = ["PSB TUTORIALS", "Certificate of Achievement", "", name,
-             f"Leaderboard points: {points}", f"Date: {fdate(today())}"]
+             "For consistent study and Fun Zone practice",
+             f"Leaderboard points: {points}", f"Date: {fdate(today())}",
+             "Signed: PSB Tutorials (unofficial, not a university certificate)"]
     content = "BT /F1 20 Tf 72 720 Td " + " ".join(
         f"({re.sub(r'[()]', '', l)}) Tj 0 -32 Td " for l in lines) + "ET"
     objs = ["<< /Type /Catalog /Pages 2 0 R >>",
@@ -4340,18 +4380,25 @@ def do_certificate(uid):
     send_document(uid, "PSB_Certificate.pdf",
                   certificate_pdf(first_name(uid), row["points"] if row else 0),
                   "Your PSB certificate, proof that your consistency is showing. Keep earning it.")
-def do_studyplan(uid):
+def do_studyplan(uid, days=7):
     if not has_funzone(uid):
         funzone_upsell(uid); return
     act = active_subs(uid)
     lvl = level_of(act[0]) if act else 1
-    send(uid, f"Your personal study plan, Year {lvl}. No more waking up and wondering what to read:\n\n"
-              "    1. Monday to Friday — one audio lesson and its notes daily.\n"
-              "    2. Daily — five quiz questions before you sleep.\n"
-              "    3. Wednesday — one CBT drill, timed.\n"
-              "    4. Saturday — mock exam or flashcard battle with your study partner.\n"
-              "    5. Sunday — rest, then review your weekly checklist.\n\n"
-              "Small daily wins beat last-minute panic, every single time.")
+    prof=db("SELECT * FROM students WHERE tg_id=?",(uid,),"one")
+    weak=[w.strip() for w in re.split(r"[,;]",(prof["weak_courses"] or "") if prof else "") if w.strip()]
+    courses=weak or COMBO_COURSES.get(lvl,["BIO101"])[:4]
+    days=max(1,min(30,int(days or 7)))
+    lines=[f"<b>Your personal study plan, Year {lvl} - {days} day(s)</b>",
+           ("Weak courses first: <b>"+esc(", ".join(weak))+"</b>." if weak else "No weak courses on your profile yet - update /profile make plan sharp pass."),
+           ""]
+    for d in range(1,days+1):
+        c=courses[(d-1)%len(courses)]
+        lines.append(f"    Day {d}: <b>{esc(c)}</b> - 1 audio lesson + notes, 5 quiz questions, write 3 exam points from memory.")
+        if d%3==0: lines.append("        Plus: timed CBT drill for that course (/cbt "+esc(c)+").")
+        if d%7==0: lines.append("        Plus: mock exam + review every missed answer marking scheme.")
+    lines += ["", "Small daily wins beat last-minute panic, every single time. Type /studyplan 14 for a 14-day plan."]
+    send_long(uid,"\n".join(lines))
 PRACTICAL_CONTENT=("<b>Practical Mastery</b>\n\n"
  "    1. <b>Report template:</b> title, aim, apparatus, procedure, results table, calculations, discussion, conclusion, precautions.\n"
  "    2. <b>Sample data:</b> record raw readings first, never invent neat numbers; show mean, range and units.\n"
@@ -4379,6 +4426,331 @@ TIPS = ["Define every term before you explain it. Examiners reward clarity.",
         "State units in every calculation, every time.",
         "Answer the question asked, not the one you revised for.",
         "Revise weak topics first while your mind is fresh."]
+# ================= Scale-up tools: builders, defence, human queue =================
+_tool_state = {}  # uid -> {kind, step, data{}}
+def text_pdf(title, body):
+    lines=[title,""]
+    for para in str(body).split("\n"):
+        while len(para)>92:
+            cut=para.rfind(" ",0,92); cut=cut if cut>40 else 92
+            lines.append(para[:cut]); para=para[cut:].strip()
+        lines.append(para)
+    esc_pdf=lambda x: x.replace("\\","").replace("(","").replace(")","").encode("latin-1","replace").decode("latin-1")
+    pages=[lines[i:i+44] for i in range(0,len(lines),44)] or [[title]]
+    objs=["<< /Type /Catalog /Pages 2 0 R >>"]
+    kids=" ".join(f"{3+i*2} 0 R" for i in range(len(pages)))
+    objs.append(f"<< /Type /Pages /Kids [{kids}] /Count {len(pages)} >>")
+    font_id=3+len(pages)*2
+    for i,pg in enumerate(pages):
+        content="BT /F1 11 Tf 56 790 Td 15 TL " + " ".join(f"({esc_pdf(l)}) Tj T* " for l in pg) + "ET"
+        objs.append(f"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents {4+i*2} 0 R /Resources << /Font << /F1 {font_id} 0 R >> >> >>")
+        objs.append(f"<< /Length {len(content)} >>\nstream\n{content}\nendstream")
+    objs.append("<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>")
+    out,offsets=b"%PDF-1.4\n",[]
+    for i,o in enumerate(objs,1):
+        offsets.append(len(out)); out+=f"{i} 0 obj\n{o}\nendobj\n".encode("latin-1","replace")
+    xref=len(out)
+    out+=f"xref\n0 {len(objs)+1}\n0000000000 65535 f \n".encode()
+    out+=b"".join(f"{o:010d} 00000 n \n".encode() for o in offsets)
+    out+=f"trailer << /Size {len(objs)+1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF".encode()
+    return out
+
+def queue_human(uid, kind, text, notify=True):
+    db("INSERT INTO human_queue (tg_id,kind,text,created) VALUES (?,?,?,?)",(uid,kind,text[:1500],now().isoformat()))
+    if notify:
+        alert_admins(f"Human help needed ({esc(kind)}) from {label(uid)} (<code>{uid}</code>):\n{esc(text[:800])}\nOpen REFINERY - Human queue.")
+    return db("SELECT MAX(id) m FROM human_queue WHERE tg_id=?",(uid,),"one")["m"]
+
+def human_queue_text():
+    rows=db("SELECT * FROM human_queue WHERE status='open' ORDER BY id DESC LIMIT 20",(),"all")
+    if not rows: return "<b>Human queue</b>\n\nEmpty, Emmanuel. No student waiting for human help."
+    return "<b>Human queue - students waiting for you</b>\n\n"+"\n\n".join(
+        f"#{r['id']} {label(r['tg_id'])} (<code>{r['tg_id']}</code>) - {esc(r['kind'])}\n{esc(r['text'][:400])}" for r in rows)
+
+def _tool_gate(uid, level):
+    if has_access(uid,level) or has_funzone(uid) or uid in ADMIN_IDS: return True
+    package_upsell(uid,level); return False
+
+def do_siwes_tools(uid):
+    if not _tool_gate(uid,SIWES_LEVEL): return
+    send(uid,"<b>SIWES / Project Support - your tools</b>\n\nTap one, I go guide you step by step. Honest talk: I fit build your logbook, report and defence prep, but I no fit sign logbook or replace your supervisor. For those ones, tap <b>Ask Emmanuel (human)</b>.\n\n"+SIWES_CONTENT,
+     {"inline_keyboard":[[{"text":"Logbook builder","callback_data":"tool:logbook"},{"text":"Report builder","callback_data":"tool:report"}],
+      [{"text":"Defence simulator","callback_data":"tool:defence"},{"text":"Supervisor visit prep","callback_data":"tool:visit"}],
+      [{"text":"Project topic + chapters","callback_data":"tool:project"},{"text":"Ask Emmanuel (human)","callback_data":"tool:human"}],
+      [_fz_btn("Back to Fun Zone","hub")]]})
+
+def do_practical_tools(uid):
+    if not _tool_gate(uid,PRACTICAL_LEVEL): return
+    send(uid,"<b>Practical Mastery - your tools</b>\n\nTap your report format, then answer my small questions. I go arrange the full report for you, ready to copy or download as PDF.\n\n"+PRACTICAL_CONTENT,
+     {"inline_keyboard":[[{"text":"Standard lab format","callback_data":"tool:prac:standard"},{"text":"Microbiology format","callback_data":"tool:prac:micro"}],
+      [{"text":"Field / farm format","callback_data":"tool:prac:field"},{"text":"Biochemistry format","callback_data":"tool:prac:biochem"}],
+      [{"text":"Calculation helper","callback_data":"tool:calc"},{"text":"Viva drill","callback_data":"fz:viva"}],
+      [{"text":"Ask Emmanuel (human)","callback_data":"tool:human"}],[_fz_btn("Back to Fun Zone","hub")]]})
+
+TOOL_FLOWS={
+ "logbook":[("date","Which date? Type <b>today</b>, or the date like 12/01/2026."),
+   ("org","Organisation / place of attachment name?"),
+   ("task","Wetin you do today? Write am as e happen, no polish needed."),
+   ("method","How you do am? Tools, steps, who supervise you?"),
+   ("learned","Wetin you learn today, and any challenge?")],
+ "report":[("org","Organisation name and wetin dem dey do?"),
+   ("unit","Your department / unit there?"),
+   ("weeks","How many weeks you spend (or go spend)?"),
+   ("skills","Main skills and tasks you handle - list dem.")],
+ "project":[("area","Which area sweet you pass? e.g. tissue culture, plant breeding, soil, microbiology, environment."),
+   ("interest","Any crop, plant or problem wey you wan work on? Type <b>any</b> if you never decide.")],
+ "practical":[("title","Practical title?"),
+   ("aim","Aim of the practical?"),
+   ("apparatus","Apparatus and materials - list dem."),
+   ("procedure","Procedure - how you do am, step by step."),
+   ("results","Results / observations - your readings and wetin you see."),
+   ("calc","Calculations - write your working, or type <b>none</b>.")],
+ "cv":[("skills","Your strongest PSB skills? e.g. tissue culture, microscopy, field survey, data analysis."),
+   ("experience","Experience - SIWES, lab, farm, teaching, volunteering. List with place."),
+   ("target","Wetin you dey apply for? e.g. internship, lab assistant, NYSC PPA.")],
+ "human":[("text","Write wetin you need Emmanuel (human) for. Signing, placement, supervisor matter, anything bot no fit do - write am clear.")],
+}
+def tool_start(uid, kind, fmt=""):
+    if kind in ("logbook","report","project") and not _tool_gate(uid,SIWES_LEVEL): return
+    if kind=="practical" and not _tool_gate(uid,PRACTICAL_LEVEL): return
+    if kind=="cv" and not has_funzone(uid): funzone_upsell(uid); return
+    _tool_state[uid]={"kind":kind,"step":0,"data":{"format":fmt}}
+    _awaiting[uid]="tool"
+    send(uid,f"<b>{esc(kind.title())} builder</b>\n\n{TOOL_FLOWS[kind][0][1]}\n\nType /cancel to stop.")
+
+def _save_tool(uid,kind,title,body):
+    db("INSERT INTO tool_entries (tg_id,kind,title,body,created) VALUES (?,?,?,?,?)",(uid,kind,title[:200],body,now().isoformat()))
+    return db("SELECT MAX(id) m FROM tool_entries WHERE tg_id=?",(uid,),"one")["m"]
+
+def _tool_done(uid,kind,title,body):
+    eid=_save_tool(uid,kind,title,body)
+    send_long(uid,f"<b>{esc(title)}</b>\n\n{esc(body)}")
+    send(uid,"Saved for you. Download am as PDF, or continue below.",
+     {"inline_keyboard":[[{"text":"Download PDF","callback_data":f"tool:pdf:{eid}"},{"text":"Download text","callback_data":f"tool:txt:{eid}"}],
+      [{"text":"Weekly logbook summary","callback_data":"tool:weekly"},{"text":"Ask Emmanuel (human)","callback_data":"tool:human"}],
+      [_fz_btn("Back to Fun Zone","hub")]]})
+
+def tool_text(uid,text):
+    st=_tool_state.get(uid)
+    if not st: return False
+    kind=st["kind"]; flow=TOOL_FLOWS[kind]
+    key=flow[st["step"]][0]; st["data"][key]=text.strip()
+    st["step"]+=1
+    if st["step"]<len(flow):
+        send(uid,flow[st["step"]][1]); return True
+    d=st["data"]; _tool_state.pop(uid,None); _awaiting.pop(uid,None)
+    if kind=="logbook":
+        date=today().strftime("%d/%m/%Y") if d["date"].lower()=="today" else d["date"]
+        body=(f"SIWES LOGBOOK ENTRY - {date}\nOrganisation: {d['org']}\n\n"
+          f"Activities carried out:\nI was involved in the following work: {d['task']}\n\n"
+          f"Method / procedure:\n{d['method']}\n\nSkills and knowledge gained:\n{d['learned']}\n\n"
+          "Supervisor's comment / signature: ____________________\n"
+          "Note: copy this into your official logbook the same day and get it signed weekly. The bot cannot sign for your supervisor - tap Ask Emmanuel if signing becomes a problem.")
+        _tool_done(uid,kind,f"Logbook entry {date}",body)
+    elif kind=="report":
+        body=(f"SIWES TECHNICAL REPORT - OUTLINE AND DRAFT GUIDE\nOrganisation: {d['org']}\nUnit: {d['unit']}\nDuration: {d['weeks']}\n\n"
+          "CHAPTER ONE - INTRODUCTION\nDraft start: This report presents the activities carried out during my Students Industrial Work Experience Scheme (SIWES) at "
+          f"{d['org']}, where I was attached to {d['unit']}. The scheme bridges the gap between classroom theory and real workplace practice.\n"
+          "Write next: objectives of SIWES, why you chose the organisation, scope of the report.\n\n"
+          f"CHAPTER TWO - ORGANISATION PROFILE\nWrite: history, structure, departments, products/services of {d['org']}. Use their official profile, no guesswork.\n\n"
+          f"CHAPTER THREE - ACTIVITIES AND SKILLS\nYour main work: {d['skills']}\nWrite week by week from your logbook entries (use Logbook builder weekly summary). For each task: what, how, tools, result.\n\n"
+          "CHAPTER FOUR - CHALLENGES AND SOLUTIONS\nWrite: real challenges, how you solved them, what you would do better.\n\n"
+          "CHAPTER FIVE - CONCLUSION AND RECOMMENDATIONS\nDraft start: The SIWES programme exposed me to practical applications of Plant Science and Biotechnology and improved my professional conduct, teamwork and technical skills.\n"
+          "Write next: recommendations to school, organisation and future students. Add references and appendix (logbook pages, photos with permission).")
+        _tool_done(uid,kind,"SIWES report outline + draft",body)
+    elif kind=="project":
+        topics=project_topics(d["area"],d["interest"])
+        body=("PROJECT TOPIC + CHAPTER GUIDE\nArea: "+d["area"]+"\nInterest: "+d["interest"]+"\n\nSuggested topics (pick one you can truly do and defend):\n"
+          +"\n".join(f"    {i}. {t}" for i,t in enumerate(topics,1))
+          +"\n\nCHAPTER GUIDE\nChapter 1 Introduction: background, problem, aim, objectives, significance.\n"
+          "Chapter 2 Literature review: 15-25 recent sources, grouped by theme, not copied.\n"
+          "Chapter 3 Materials and methods: design, treatments, replications, data analysis - simple enough to defend.\n"
+          "Chapter 4 Results: tables/figures first, then interpretation.\n"
+          "Chapter 5 Discussion, conclusion, recommendations, references.\n\n"
+          "Confirm the topic with your supervisor before you start spending money. Need human guidance? Tap Ask Emmanuel.")
+        _tool_done(uid,kind,"Project topics + chapter guide",body)
+    elif kind=="practical":
+        fmt=d.get("format") or "standard"
+        extra={"micro":"Sterility: flame loops, disinfect bench, incubate at stated temperature, record colony morphology before Gram stain.",
+         "field":"Field notes: plot size, spacing, weather, soil type; photograph stages with dates.",
+         "biochem":"Reagents: state concentrations, blank/control readings, standard curve where used.",
+         "standard":"Label every table and diagram; state units in every result."}[fmt]
+        body=(f"PRACTICAL REPORT ({fmt} format)\nTitle: {d['title']}\nDate: {today().strftime('%d/%m/%Y')}\n\n"
+          f"1. AIM\n{d['aim']}\n\n2. APPARATUS AND MATERIALS\n{d['apparatus']}\n\n3. PROCEDURE\n{d['procedure']}\n\n"
+          f"4. OBSERVATIONS AND RESULTS\n{d['results']}\n\n5. CALCULATIONS\n{d['calc'] if d['calc'].lower()!='none' else 'No calculation for this practical.'}\n"
+          "Show formula, substitution with units, answer with unit.\n\n"
+          "6. DISCUSSION\nExplain your results with theory: what happened, why, sources of error, how you reduced them. "
+          f"{extra}\n\n7. CONCLUSION\nState whether the aim was achieved, in 2-3 sentences.\n\n"
+          "8. PRECAUTIONS\nHandle glassware/chemicals safely, wear lab coat and gloves where needed, dispose waste properly, wash hands after.")
+        _tool_done(uid,kind,f"Practical report: {d['title']}",body)
+    elif kind=="cv":
+        prof=db("SELECT * FROM students WHERE tg_id=?",(uid,),"one")
+        name=(prof["full_name"] if prof and prof["full_name"] else first_name(uid))
+        body=(f"{name.upper()}\nPlant Science and Biotechnology\nTarget: {d['target']}\n\n"
+          f"PROFILE\nPSB graduate/student with practical strength in {d['skills']}. Careful with records, quick to learn, ready to contribute from day one.\n\n"
+          f"CORE SKILLS\n{d['skills']}\n\nEXPERIENCE\n{d['experience']}\n\nEDUCATION\nPlant Science and Biotechnology"
+          + (f", {prof['school']}" if prof and prof["school"] else "") +
+          "\n\nREFEREES\nAvailable on request (ask them first).\n\nTip: one page, honest claims only - everything here, you must fit defend am for interview.")
+        _tool_done(uid,kind,"CV draft",body)
+    elif kind=="human":
+        qid=queue_human(uid,"human-help",d["text"])
+        send(uid,f"Done, my friend. Your matter don enter Emmanuel human queue as <b>#{qid}</b>. "
+                 "He go see am for REFINERY and reply you here. Meanwhile, the bot tools still dey for you.",
+             funzone_back_markup())
+    return True
+
+def project_topics(area,interest):
+    a=(area+" "+interest).lower()
+    bank=[("tissue","Effect of different media compositions on in vitro regeneration of "+(interest if interest.lower()!="any" else "a selected crop")),
+      ("breed","Evaluation of growth and yield traits of selected genotypes of "+(interest if interest.lower()!="any" else "a local crop")),
+      ("soil","Effect of organic amendments on soil properties and growth of a test crop"),
+      ("micro","Isolation and characterisation of microorganisms from a selected plant/soil source"),
+      ("environ","Assessment of plant diversity and environmental quality in a selected site"),
+      ("patho","Incidence and severity of a selected plant disease and its management"),
+      ("physio","Effect of water stress on growth and physiological responses of a selected crop"),
+      ("biotech","Molecular/biochemical characterisation of a selected plant species")]
+    picked=[t for k,t in bank if k in a]
+    rest=[t for k,t in bank if t not in picked]
+    return (picked+rest)[:5]
+
+def logbook_weekly(uid):
+    rows=db("SELECT * FROM tool_entries WHERE tg_id=? AND kind='logbook' ORDER BY id DESC LIMIT 7",(uid,),"all")
+    if not rows:
+        send(uid,"No logbook entries yet, my friend. Tap Logbook builder and write today own first - small small, na so report dey build.",
+             {"inline_keyboard":[[{"text":"Logbook builder","callback_data":"tool:logbook"}]]}); return
+    body="SIWES WEEKLY SUMMARY\n\n"+"\n\n".join(r["body"] for r in reversed(rows))
+    _tool_done(uid,"weekly","Weekly logbook summary",body)
+
+DEFENCE_QS=[
+ ("Tell us about your place of SIWES attachment and your unit.","Name the organisation, unit, duration and your main duties in 3 minutes, with examples."),
+ ("What was your most important task during SIWES?","Pick one task: what, how, tools, result, what you learned."),
+ ("What challenge did you face and how did you solve it?","Real challenge, your action, outcome - no blame story."),
+ ("How did SIWES connect to your PSB courses?","Link 2-3 tasks to named courses and theory."),
+ ("Show us evidence of your work.","Logbook pages, report chapters, photos with permission, supervisor remarks."),
+ ("What would you do differently if you repeated SIWES?","Honest reflection plus one concrete improvement."),
+]
+def do_defence(uid):
+    if not _tool_gate(uid,SIWES_LEVEL): return
+    _sessions[uid]={"kind":"defence","qs":[{"course":"SIWES Defence","question":q,"answer":a} for q,a in DEFENCE_QS],
+                    "idx":0,"score":0,"started":time.time(),"daily":False,"missed":[]}
+    send(uid,"<b>SIWES Defence Simulator</b>\n\nI go ask you like panel. Answer in your own words, one message per question. "
+             "After each answer I show marking guidance - wetin panel wan hear.")
+    _ask(uid)
+
+def do_visit_prep(uid):
+    if not _tool_gate(uid,SIWES_LEVEL): return
+    send(uid,"<b>Supervisor Visit Prep</b>\n\n"
+      "    1. Logbook up to date, signed weekly, no blank weeks.\n"
+      "    2. Know your unit, your supervisor name, and your daily duties.\n"
+      "    3. Prepare 3-minute summary: place, tasks, skills, challenge.\n"
+      "    4. Dress neat, ID card ready, be at your duty post.\n"
+      "    5. If visit date shifts, inform your school coordinator early - human matter, tap Ask Emmanuel if e hard.\n\n"
+      "Practise now with the Defence Simulator.",
+     {"inline_keyboard":[[{"text":"Defence simulator","callback_data":"tool:defence"}],
+      [{"text":"Ask Emmanuel (human)","callback_data":"tool:human"}],[_fz_btn("Back to Fun Zone","hub")]]})
+
+def do_calc(uid):
+    _awaiting[uid]="calc"
+    send(uid,"<b>Calculation helper</b>\n\nType numbers separated by space or comma, e.g. <b>12 15 13 14</b>. "
+             "I go give mean, range and standard deviation - for your results table.")
+
+def calc_text(uid,text):
+    nums=[float(x) for x in re.findall(r"-?\d+(?:\.\d+)?",text)]
+    if len(nums)<2:
+        send(uid,"Give me at least 2 numbers, my friend, e.g. 12 15 13 14."); return
+    mean=sum(nums)/len(nums)
+    var=sum((x-mean)**2 for x in nums)/len(nums)
+    send(uid,f"<b>Calculation result</b>\n\nValues: {esc(', '.join(str(x) for x in nums))}\n"
+             f"Count: {len(nums)}\nMean: <b>{mean:.2f}</b>\nRange: <b>{min(nums)} - {max(nums)}</b>\n"
+             f"Standard deviation: <b>{var**0.5:.2f}</b>\n\nWrite am for report as mean plus/minus SD, with unit.",
+         funzone_back_markup())
+
+def handle_tool_callback(uid,data):
+    what=data[5:]
+    if what=="logbook": tool_start(uid,"logbook")
+    elif what=="report": tool_start(uid,"report")
+    elif what=="project": tool_start(uid,"project")
+    elif what=="cv": tool_start(uid,"cv")
+    elif what=="human": tool_start(uid,"human")
+    elif what=="defence": do_defence(uid)
+    elif what=="visit": do_visit_prep(uid)
+    elif what=="weekly": logbook_weekly(uid)
+    elif what=="calc": do_calc(uid)
+    elif what.startswith("prac:"): tool_start(uid,"practical",what[5:])
+    elif what.startswith("pdf:") or what.startswith("txt:"):
+        eid=int(what.split(":")[1])
+        r=db("SELECT * FROM tool_entries WHERE id=? AND tg_id=?",(eid,uid),"one")
+        if not r: send(uid,"That file no dey again, my friend. Build am again from the tools."); return
+        if what.startswith("pdf:"):
+            send_document(uid,f"PSB_{r['kind']}_{eid}.pdf",text_pdf(r["title"],r["body"]),"Your PSB document, ready to print or submit after your own check.")
+        else:
+            send_document(uid,f"PSB_{r['kind']}_{eid}.txt",(r["title"]+"\n\n"+r["body"]).encode(),"Your PSB document as text.")
+    else: do_siwes_tools(uid)
+
+
+# ================= Complaint tab: reach Emmanuel direct =================
+COMPLAINT_CATS=["Payment / access","Lessons / materials","Fun Zone","SIWES / practical","Side Hustle payout","Person / group wahala","Other"]
+_complaint_state={}; _complaint_reply_state={}
+def do_complaint(uid):
+    send(uid,"<b>Complaint - talk to Emmanuel direct</b>\n\nMy friend, if anything no sweet you - payment, access, lessons, Fun Zone, payout, person wahala - no keep am for mind. "
+             "Tap wetin the matter be, write am as e happen, and e go land for Emmanuel REFINERY queue sharp-sharp. He go reply you right here for bot.\n\nWetin happen?",
+     {"inline_keyboard":[[{"text":c,"callback_data":f"comp:cat:{i}"}] for i,c in enumerate(COMPLAINT_CATS)]
+      +[[_fz_btn("Back to Fun Zone","hub")]]})
+def complaint_category(uid,idx):
+    cat=COMPLAINT_CATS[idx] if 0<=idx<len(COMPLAINT_CATS) else "Other"
+    _complaint_state[uid]=cat
+    send(uid,f"<b>{esc(cat)}</b> - noted. Now write the full matter in one message: wetin happen, when, and wetin you want make we do. "
+             "If na payment, add your reference. No fear, nobody else go see am.\n\nType /cancel to stop.")
+def complaint_text(uid,text):
+    cat=_complaint_state.pop(uid,None)
+    if not cat: return False
+    if len(text.strip())<5:
+        _complaint_state[uid]=cat
+        send(uid,"Write am small more, my friend, make Emmanuel understand the matter well."); return True
+    db("INSERT INTO complaints (tg_id,category,text,created) VALUES (?,?,?,?)",(uid,cat,text.strip()[:2000],now().isoformat()))
+    cid=db("SELECT MAX(id) m FROM complaints WHERE tg_id=?",(uid,),"one")["m"]
+    audit(uid,"complaint",uid,f"#{cid} {cat}")
+    alert_admins(f"<b>New complaint #{cid}</b> - {esc(cat)}\nFrom {label(uid)} (<code>{uid}</code>):\n{esc(text.strip()[:900])}\nOpen REFINERY - Complaints to reply.")
+    send(uid,f"Done, my friend. Your complaint don reach Emmanuel as <b>#{cid}</b> ({esc(cat)}). "
+             "He go read am for REFINERY and reply you right here. Thank you for telling us - na so we dey improve.",
+     {"inline_keyboard":[[{"text":"Write another complaint","callback_data":"comp:open"}],[_fz_btn("Back to Fun Zone","hub")]]})
+    return True
+def complaints_text():
+    rows=db("SELECT * FROM complaints WHERE status='open' ORDER BY id DESC LIMIT 20",(),"all")
+    if not rows: return "<b>Complaints</b>\n\nEmpty, Emmanuel. No student complaint waiting. House dey sweet."
+    return "<b>Complaints - students waiting for your reply</b>\n\n"+"\n\n".join(
+        f"#{r['id']} {label(r['tg_id'])} (<code>{r['tg_id']}</code>) - {esc(r['category'])}\n{esc(r['text'][:500])}" for r in rows)
+def complaints_markup():
+    rows=db("SELECT id FROM complaints WHERE status='open' ORDER BY id DESC LIMIT 10",(),"all")
+    kb=[[{"text":f"Reply #{r['id']}","callback_data":f"comp:reply:{r['id']}"},
+         {"text":f"Close #{r['id']}","callback_data":f"comp:close:{r['id']}"}] for r in rows]
+    return {"inline_keyboard":kb} if kb else admin_markup()
+def handle_complaint_callback(uid,data):
+    parts=data.split(":"); what=parts[1] if len(parts)>1 else ""
+    if what=="open": do_complaint(uid)
+    elif what=="cat": complaint_category(uid,int(parts[2]))
+    elif what=="reply" and uid in ADMIN_IDS:
+        cid=int(parts[2]); r=db("SELECT * FROM complaints WHERE id=?",(cid,),"one")
+        if not r: send(uid,"That complaint no dey again, Emmanuel.",admin_markup()); return
+        _complaint_reply_state[uid]=cid
+        send(uid,f"Replying complaint <b>#{cid}</b> from {label(r['tg_id'])} ({esc(r['category'])}):\n{esc(r['text'][:600])}\n\nType your reply now, Emmanuel. E go reach the student for bot, warm and direct. /cancel to stop.")
+    elif what=="close" and uid in ADMIN_IDS:
+        cid=int(parts[2])
+        db("UPDATE complaints SET status='closed' WHERE id=?",(cid,))
+        send(uid,f"Complaint #{cid} closed, Emmanuel.",admin_markup())
+def complaint_reply_text(uid,text):
+    cid=_complaint_reply_state.pop(uid,None)
+    if not cid: return False
+    r=db("SELECT * FROM complaints WHERE id=?",(cid,),"one")
+    if not r: return True
+    db("UPDATE complaints SET status='answered',reply=?,replied_at=? WHERE id=?",(text.strip()[:2000],now().isoformat(),cid))
+    send(r["tg_id"],f"<b>Emmanuel don reply your complaint #{cid}</b> ({esc(r['category'])}):\n\n{esc(text.strip())}\n\n"
+         "If e never solve finish, tap Complaint again and tell us - we no go tire.",
+         {"inline_keyboard":[[{"text":"Complaint","callback_data":"comp:open"}],[_fz_btn("Back to Fun Zone","hub")]]})
+    send(uid,f"Reply sent to {label(r['tg_id'])} for complaint #{cid}, Emmanuel. Queue updated.",admin_markup())
+    return True
+
+
 def daily_funzone_posts():
     """Daily quiz/plant/tip to level groups; birthday shoutouts; weekly perks/unmute; reminders."""
     t = today()
@@ -4557,6 +4929,8 @@ def on_message(msg):
         do_admin_menu(uid); return
     if uid not in ADMIN_IDS and cmd not in ("/cancel",) and uid not in _payout_state and uid not in _profile_state and private_moderator_check(uid,text):
         return
+    if uid in _complaint_reply_state and cmd != "/cancel":
+        complaint_reply_text(uid, text); return
     if uid in _reject_state and cmd != "/cancel":
         pid=_reject_state.pop(uid); r=db("SELECT * FROM payouts WHERE id=?",(pid,),"one")
         if r and r["status"] not in ("paid","rejected"):
@@ -4597,6 +4971,8 @@ def on_message(msg):
             do_freebies(uid)
         elif param == "combos":
             do_combos(uid)
+        elif param == "complaint":
+            do_complaint(uid)
         else:
             do_start(uid, frm)
     elif cmd == "/profile" or text == PROFILE_BTN:
@@ -4623,6 +4999,8 @@ def on_message(msg):
         do_combos(uid)
     elif cmd == "/mycombos":
         do_my_combos(uid)
+    elif cmd == "/complaint" or text == COMPLAINT_BTN:
+        do_complaint(uid)
     elif cmd == "/birthday":
         do_birthday(uid)
     elif cmd == "/quiz":
@@ -4655,7 +5033,20 @@ def on_message(msg):
     elif cmd == "/certificate":
         do_certificate(uid)
     elif cmd == "/studyplan":
-        do_studyplan(uid)
+        do_studyplan(uid, int(rest[0]) if rest and rest[0].isdigit() else 7)
+    elif cmd in ("/logbook","/siwes"):
+        do_siwes_tools(uid)
+    elif cmd == "/practical":
+        do_practical_tools(uid)
+    elif cmd == "/report":
+        tool_start(uid,"report")
+    elif cmd == "/defence":
+        do_defence(uid)
+    elif cmd == "/human":
+        tool_start(uid,"human")
+    elif cmd == "/calc":
+        if arg_text: calc_text(uid,arg_text)
+        else: do_calc(uid)
     elif cmd == "/offline":
         do_offline(uid)
     elif cmd in TEMPLATES:
@@ -4688,7 +5079,7 @@ def on_message(msg):
         do_contact(uid)
     elif cmd == "/cancel":
         awaiting_email.pop(uid, None); _suggest_state.pop(uid, None); _profile_state.pop(uid, None)
-        _awaiting.pop(uid, None); _payout_state.pop(uid,None); _reject_state.pop(uid,None); _combo_state.pop(uid, None)
+        _awaiting.pop(uid, None); _payout_state.pop(uid,None); _reject_state.pop(uid,None); _combo_state.pop(uid, None); _tool_state.pop(uid, None); _complaint_state.pop(uid, None); _complaint_reply_state.pop(uid, None)
         _admin_state.pop(uid, None)
         if uid in ADMIN_IDS:
             send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
@@ -4698,6 +5089,8 @@ def on_message(msg):
         admin_command(uid, cmd, rest, arg_text)
     elif uid in _profile_state and handle_profile_text(uid, text):
         pass
+    elif uid in _complaint_state:
+        complaint_text(uid, text)
     elif uid in _combo_state:
         combo_friend_text(uid, text)
     elif uid in _suggest_state:
@@ -4708,6 +5101,10 @@ def on_message(msg):
         _awaiting.pop(uid, None); ai_tutor(uid, text)
     elif _awaiting.get(uid) == "battle_code":
         _awaiting.pop(uid, None); battle_join(uid, text)
+    elif _awaiting.get(uid) == "tool":
+        tool_text(uid, text)
+    elif _awaiting.get(uid) == "calc":
+        _awaiting.pop(uid, None); calc_text(uid, text)
     elif uid in _sessions:
         drill_answer(uid, text)
     elif battle_answer(uid, text):
@@ -4755,6 +5152,10 @@ def on_callback(cq):
         choose_offers(uid, [int(data.split(":")[1])])
     elif data.startswith("combo:"):
         handle_combo_callback(uid, data)
+    elif data.startswith("tool:"):
+        handle_tool_callback(uid, data)
+    elif data.startswith("comp:"):
+        handle_complaint_callback(uid, data)
     elif data == "bundle:choose":
         send(uid,f"<b>Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month</b>\nYear package {naira(4999)} + Fun Zone {naira(PRICE_FUNZONE)} = {naira(4999+PRICE_FUNZONE)} separately. Bundle saves you {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)} every month. Choose your year:",
           {"inline_keyboard":[[{"text":f"Year {l} + Fun Zone {naira(PRICE_BUNDLE)}","callback_data":f"pay:{l}:bundle"}] for l in (1,2,3,4)]})
@@ -4846,6 +5247,10 @@ def on_callback(cq):
             admin_payouts(uid)
         elif what == "freebies":
             send_long(uid, admin_freebies_text())
+        elif what == "humanqueue":
+            send_long(uid, human_queue_text())
+        elif what == "complaints":
+            send_long(uid, complaints_text()); send(uid,"Tap Reply to answer a student direct, Emmanuel.",complaints_markup())
         elif what == "modqueue":
             send(uid,mod_queue_text(),mod_queue_markup())
         elif what == "helpers":
@@ -5108,6 +5513,8 @@ def private_upsell_job():
                 "Tap below now and pick your number; your future self is already thanking you.")
             markup={"inline_keyboard":[[{"text":"See Offers 1-8","callback_data":"stu:offers"}],
                                        [{"text":"8 - Side Hustle","callback_data":"offer:8"}]]}
+        text += "\n\n" + COMPLAINT_LINE
+        markup["inline_keyboard"].append([{"text":"Complaint - talk to Emmanuel","callback_data":"comp:open"}])
         send(uid,text,markup)
         for k,v in ((f"upsell_last:{uid}",today().isoformat()),(f"upsell_idx:{uid}",str(idx+1))):
             db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=excluded.v",(k,v))
@@ -5191,6 +5598,8 @@ def group_notice_job():
                                              "url": "https://t.me/Ustpaymentbot?start=offers"}],
                                             [{"text": "FREE DEMO ACCESS",
                                               "url": "https://t.me/Ustpaymentbot?start=tasting"}]]}
+        text += "\n\nAny wahala at all? Tap Complaint for bot or type /complaint - Emmanuel go see am direct and reply you. No suffer in silence: https://t.me/Ustpaymentbot?start=complaint"
+        markup["inline_keyboard"].append([{"text": "COMPLAINT - TALK TO EMMANUEL", "url": "https://t.me/Ustpaymentbot?start=complaint"}])
         send(gid, text, markup)
     for k, v in (("group_notice_last", now().isoformat()), ("group_notice_idx", str(idx + 1))):
         db("INSERT INTO meta (k,v) VALUES (?,?) ON CONFLICT(k) DO UPDATE SET v=?", (k, v, v))
@@ -5272,6 +5681,10 @@ def setup():
         {"command": "suggest", "description": "Suggest a course or topic"},
         {"command": "explainer", "description": "Watch explainer - every section before payment"},
         {"command": "freebies", "description": "My Freebies wallet - never expires"},
+        {"command": "logbook", "description": "SIWES logbook, report, defence tools"},
+        {"command": "practical", "description": "Practical report builder"},
+        {"command": "human", "description": "Ask Emmanuel (human help)"},
+        {"command": "complaint", "description": "Complaint - talk to Emmanuel direct"},
         {"command": "profile", "description": "Your student profile"}])
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[

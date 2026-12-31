@@ -81,7 +81,7 @@ def build_actions(s):
                                "to check their email.",
                      "target": "summaryParents"})
     if n.get("avatars_flagged"):
-        acts.append({"priority": 3, "label": "My AI Twin avatars flagged",
+        acts.append({"priority": 3, "label": "My Avatar avatars flagged",
                      "count": n["avatars_flagged"],
                      "detail": "Check safety, clear or remove with one tap.",
                      "target": "summaryAliveMe"})

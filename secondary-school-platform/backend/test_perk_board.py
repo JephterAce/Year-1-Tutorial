@@ -28,8 +28,8 @@ class T(unittest.TestCase):
     def test_parent_welcome_tour_first_entry(self):
         tour = tour_payload("parent", "beginner")
         text = " ".join(s["title"] + " " + s["say"] for s in tour["steps"])
-        for needle in ("Welcome, parent", "FREE live AI Twin",
-                       "best photo", "deeper weekly report is free",
+        for needle in ("Welcome, parent", "preset avatar",
+                       "preset avatar", "deeper weekly report is free",
                        "check your email", "Parent Pay", "₦1,999",
                        "₦3,999", "Chat only your own child",
                        "red number", "Write Admin", "Refinery",
@@ -82,7 +82,7 @@ class T(unittest.TestCase):
     def test_no_ambiguous_or_still_wording(self):
         text = str(PERKS) + str(PARENT_WELCOME_TOUR)
         self.assertNotIn("twin is still", text.lower())
-        self.assertIn("not moving yet", text)
+        self.assertIn("preset", text)
         self.assertIn("Out of sight is out of mind",
                       board("student")["note"])
 

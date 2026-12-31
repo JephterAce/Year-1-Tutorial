@@ -1,157 +1,31 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>My AI Twin — Think Tank</title><style>
-body{font-family:system-ui;margin:0;background:#f4fbf0;color:#10281a}main{max-width:720px;margin:auto;padding:20px}
-.card{background:#fff;border:2px solid #73c219;border-radius:18px;padding:18px;margin:14px 0}
-button{background:#73c219;border:0;border-radius:12px;padding:12px 16px;font-weight:800;margin:4px 4px 4px 0;cursor:pointer}
-button.ghost{background:#eaffd8}button.danger{background:#fde8e8;color:#8a1f1f}
-label{display:block;margin:10px 0}.stage{text-align:center;padding:18px}
-#face{width:min(84vw,340px);height:auto;aspect-ratio:4/5;border-radius:24px;border:6px solid #142342;background:#eaffd8;touch-action:manipulation}
-.alive-exact{border-color:#142342}.alive-exact-green{border-color:#73c219}
-.alive-playful{border-color:#f4c66a}.alive-champion{border-color:#6d28d9}
-.speech{font-size:19px;font-weight:750;min-height:28px}.muted{color:#4b5b4f}
-</style></head><body><main>
-<h1>My AI Twin</h1>
-<p><b>Your own face, alive inside Think Tank.</b> Free plan: your twin is not moving yet, silent.
-Fun Zone: it moves, gestures and speaks -- greeting you, celebrating your streak,
-encouraging you, pointing at the key point. Parents can oversee your progress with your code.</p>
-
-<div class="card stage"><h2>See yourself</h2>
-<canvas id="face" class="alive-exact" width="420" height="525" role="img" aria-label="Your My AI Twin avatar" hidden></canvas>
-<p class="muted" id="faceHint" hidden>Live twin: watch the eyes blink, the mouth move as it speaks, the head turn and the arms gesture. If the eyes or mouth look off, tap <b>Place my eyes and mouth</b>, then tap your eyes, then your mouth.</p>
-<button class="ghost" id="calibrate" hidden>Place my eyes and mouth</button>
-<p class="speech" id="speech" aria-live="polite">Sign in, upload your photo, and meet yourself.</p>
-<p class="muted" id="upsell"></p>
-<div id="moves"></div></div>
-
-<div class="card"><h2>Step 1: Your photo, your consent</h2>
-<p>Only your own decent photo, face looking at the camera, head and shoulders filling the frame. That is how your twin blinks and speaks well. No other person, no celebrity, no sexualised outfit or pose.
-Private by default. Delete anytime.</p>
-<label>Choose photo (PNG, JPEG or WebP, 512KB or smaller)
-<input type="file" id="photo" accept="image/png,image/jpeg,image/webp"></label>
-<label><input type="checkbox" id="consent"> I agree: this is my photo, for my avatar.</label>
-<label><input type="checkbox" id="own"> This is me. I am not impersonating anybody.</label>
+<title>My Avatar — Think Tank</title><style>body{font-family:system-ui;margin:0;background:#f4fbf0;color:#10281a}main{max-width:720px;margin:auto;padding:20px}.card{background:#fff;border:2px solid #73c219;border-radius:18px;padding:18px;margin:14px 0}button{background:#73c219;border:0;border-radius:12px;padding:12px 16px;font-weight:800;margin:4px;cursor:pointer}label{display:block;margin:10px 0}</style></head><body><main>
+<h1>My Avatar</h1>
+<p><b>Preset avatars for everyone.</b> Pick any preset avatar you like. Fun Zone members can use their own picture instead. Parents pick a preset avatar too.</p>
+<div class="card"><h2>Pick a preset avatar</h2><div id="presets"></div><p id="msg" aria-live="polite"></p></div>
+<div class="card"><h2>Fun Zone: your own picture</h2>
+<p>Only Fun Zone members can use their own picture instead of a preset. Only your own decent photo. Private by default. Delete anytime.</p>
+<label>Choose photo <input type="file" id="photo" accept="image/png,image/jpeg,image/webp"></label>
+<label><input type="checkbox" id="consent"> This is my photo, for my avatar.</label>
 <label><input type="checkbox" id="decent"> My photo is decent and befitting for students.</label>
 <label><input type="checkbox" id="parentConsent"> Under 18: my parent or guardian agrees.</label>
-</div>
-
-<div class="card"><h2>Step 2: Pick your style</h2><p class="muted">Exact-professional or playful student style. Your choice, your prerogative.</p><div id="styles"></div></div>
-
-<div class="card"><h2>Step 3: Pick your voice</h2>
-<p class="muted">Preview each voice. Your choice. Fun Zone My AI Twin speaks with it;
-free twin is not moving yet, silent, text only.</p><div id="voices"></div></div>
-
-<div class="card"><h2>Step 4: Come alive</h2>
-<button id="upload">Create my My AI Twin</button>
-<button class="ghost" id="saveChoice">Save style and voice</button>
-<p id="msg" aria-live="polite"></p></div>
-
-<div class="card"><h2>Invite my parent</h2>
-<ol style="line-height:1.65">
-<li>Type your parent's name and email. Tap Invite.</li>
-<li><b>Tell your parent yourself:</b> "Please check your email. Think Tank sent you my invite." Many parents do not check email every day.</li>
-<li>Your parent opens the email, taps the link, types the code. No password.</li>
-<li>Your parent sees your progress, gets your free deeper weekly report, can encourage you, pay for you, gift one month, and Write Admin.</li>
-</ol>
-<label>Parent name<input id="pName" style="width:100%;padding:11px"></label>
-<label>Parent email<input id="pEmail" type="email" style="width:100%;padding:11px"></label>
-<button id="inviteParent">Invite my parent</button>
-<p id="inviteMsg" aria-live="polite"></p></div>
-<div class="card"><h2>Parents and safety</h2>
-<p>Parents see your avatar and progress only with a code you share.
-You can revoke it anytime. Sharing publicly is off unless you choose it.</p>
-<button class="ghost" id="parentCode">Create parent code</button>
-<button class="ghost" id="revokeCode">Revoke parent code</button>
-<button class="ghost" id="shareOff">Keep private</button>
-<button class="danger" id="del">Delete my photo and avatar</button>
-<p id="parentMsg" aria-live="polite"></p>
-<details><summary>Rules that keep everybody safe</summary><ul id="rules"></ul></details></div>
-<div class="card" id="notifications"><h2>🔔 Notifications <span id="badge" style="background:#b3261e;color:#fff;border-radius:50%;padding:2px 9px">0</span></h2>
-<div id="notifs"></div><button class="ghost" id="markSeen">Mark all seen</button></div>
-<div class="card"><h2>Chat my parent</h2><p>Only you and your parent see this.</p>
-<div id="chatList"></div>
-<label>Message<textarea id="chatBody" rows="3" style="width:100%"></textarea></label>
-<button id="chatSend">Send to my parent</button><p id="chatMsg" aria-live="polite"></p></div>
+<button id="upload">Use my own picture (Fun Zone)</button>
+<button id="del">Delete my photo</button><p id="upMsg" aria-live="polite"></p></div>
+<div class="card"><h2>Parents and safety</h2><p>Parents see your avatar and progress only with a code you share. Revoke anytime.</p>
+<button id="parentCode">Create parent code</button><button id="revokeCode">Revoke parent code</button><p id="parentMsg" aria-live="polite"></p></div>
 <p><a href="fun.html">Open Fun Zone</a> · <a href="/">Back to Think Tank home</a></p>
-</main><script>
+</main><script src="/assets/avatars.js"></script><script>
 const csrf=()=>decodeURIComponent(document.cookie.match(/learnwise_csrf=([^;]+)/)?.[1]||'');
-async function loadNotifs(){try{const r=await fetch('/api/v1/my-notifications',{credentials:'same-origin'});const d=await r.json();
-document.getElementById('badge').textContent=d.unread_count||0;
-document.getElementById('notifs').innerHTML=(d.notifications||[]).map(n=>'<p><b>'+n.title+'</b><br>'+n.body+'</p>').join('')||'<p>No new notifications.</p>'}catch(e){}}
-async function loadChat(){try{const r=await fetch('/api/v1/my-parent-chat',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:'{}'});const d=await r.json();
-document.getElementById('chatList').innerHTML=d.messages.map(m=>'<p><b>'+(m.sender==='parent'?'Parent':'You')+':</b> '+m.body+'</p>').join('')||'<p>No messages yet.</p>'}catch(e){}}
-document.getElementById('markSeen').onclick=async()=>{await fetch('/api/v1/my-notifications?mark_seen=1',{credentials:'same-origin'});loadNotifs()};
-document.getElementById('chatSend').onclick=async()=>{try{const r=await fetch('/api/v1/my-parent-chat',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({body:document.getElementById('chatBody').value})});const d=await r.json();if(!r.ok)throw d;
-document.getElementById('chatMsg').textContent=d.message;document.getElementById('chatBody').value='';loadChat()}catch(e){document.getElementById('chatMsg').textContent=e.message}};
-loadNotifs();loadChat();
-</script><script src="/assets/twin-rig.js"></script><script>
-let S=null,style='exact_professional',voice='warm_teacher';
 const $=id=>document.getElementById(id);
-const rig=TwinRig.create($('face'),{live:false});
-let calibStep=0;
-$('calibrate').onclick=()=>{calibStep=1;$('speech').textContent='Tap your eyes on the picture.'};
-$('face').onclick=e=>{if(!calibStep)return;const r=$('face').getBoundingClientRect();
- const y=(e.clientY-r.top)/r.height,x=(e.clientX-r.left)/r.width;
- if(calibStep===1){rig.calibrate(y,rig.face().mouthY,x);calibStep=2;$('speech').textContent='Now tap your mouth.'}
- else{rig.calibrate(rig.face().eyeY,y,rig.face().cx);calibStep=0;$('speech').textContent='Saved. Your twin blinks and speaks from the right place.'}};
-function speak(text,v){if(rig.isLive()){rig.speak(text,v);return}
- try{const u=new SpeechSynthesisUtterance(text);
- const vs=speechSynthesis.getVoices();
- const pick=(v.prefer||['en']).map(p=>vs.find(x=>x.lang&&x.lang.toLowerCase().startsWith(p.toLowerCase()))).find(Boolean);
- if(pick)u.voice=pick;u.rate=v.rate;u.pitch=v.pitch;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
-async function api(u,opt){const r=await fetch(u,Object.assign({credentials:'same-origin'},opt||{}));
- const d=await r.json().catch(()=>({}));if(!r.ok)throw d;return d}
-function render(){if(!S)return;style=S.style;voice=S.voice;
- $('upsell').textContent=S.upsell||'Fun Zone is on: your My AI Twin moves and speaks.';
- $('rules').innerHTML=S.restrictions.map(r=>'<li>'+r+'</li>').join('');
- $('styles').innerHTML=S.styles.map(s=>'<button class="ghost" data-style="'+s.id+'">'+s.label+'</button><span class="muted">'+s.note+'</span><br>').join('');
- $('voices').innerHTML=S.voices.map(v=>'<button class="ghost" data-voice="'+v.id+'">'+v.label+'</button>'+
-  '<button data-preview="'+v.id+'">Preview voice</button><span class="muted">'+v.note+'</span><br>').join('');
- $('moves').innerHTML=S.animations.map(a=>'<button data-move="'+a.id+'">'+a.label+'</button>').join('');
- document.querySelectorAll('[data-style]').forEach(b=>b.onclick=()=>{style=b.dataset.style;$('msg').textContent='Style picked. Save it, or create your My AI Twin.'});
- document.querySelectorAll('[data-voice]').forEach(b=>b.onclick=()=>{voice=b.dataset.voice;$('msg').textContent='Voice picked. Save it, or create your My AI Twin.'});
- document.querySelectorAll('[data-preview]').forEach(b=>b.onclick=()=>{
-   const v=S.voices.find(x=>x.id===b.dataset.preview);voice=v.id;speak(S.voice_sample,v)});
- document.querySelectorAll('[data-move]').forEach(b=>b.onclick=()=>move(b.dataset.move));
- if(S.has_avatar){const cv=$('face');cv.hidden=false;
-  cv.className=(S.styles.find(s=>s.id===S.style)||{}).css||'alive-exact';
-  $('calibrate').hidden=!S.live;$('faceHint').hidden=!S.live;
-  rig.setLive(!!S.live);
-  rig.setPhoto(S.photo_url+'?v='+Date.now()).then(()=>{if(S.live)rig.play('greet')});
-  $('speech').textContent=S.live?'I am alive. Watch me blink. Tap a movement and hear me.':
-   'Your twin is not moving yet. Make your twin alive with Fun Zone.'}}
-async function load(){try{S=await api('/api/v1/live-avatar');render()}
- catch(e){$('speech').textContent=e.message||'Sign in first, then meet your My AI Twin.'}}
-async function move(name){try{const d=await api('/api/v1/live-avatar/animation',{method:'POST',
- headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({animation:name})});
- rig.setLive(true);rig.play(name);$('speech').textContent=d.speech;speak(d.speech,d.voice)}
- catch(e){$('speech').textContent=e.message||'Fun Zone makes your avatar come alive.';$('upsell').textContent=e.message||''}}
-$('photo').onchange=()=>{const f=$('photo').files[0];if(!f)return;
- const cv=$('face');cv.hidden=false;rig.setLive(false);
- rig.setPhoto(URL.createObjectURL(f));
- $('speech').textContent='That is you, neat and static. Create your twin, then Fun Zone makes it blink, speak and gesture.'};
-$('upload').onclick=async()=>{const f=$('photo').files[0];if(!f){$('msg').textContent='Choose your photo first.';return}
- const fd=new FormData();fd.append('photo',f);fd.append('style',style);fd.append('voice',voice);
- fd.append('consent',$('consent').checked);fd.append('own_photo',$('own').checked);
- fd.append('decent',$('decent').checked);fd.append('no_impersonation',$('own').checked);
- fd.append('parent_consent',$('parentConsent').checked);
- try{S=await api('/api/v1/live-avatar/photo',{method:'POST',headers:{'X-CSRF-Token':csrf()},body:fd});
-  $('msg').textContent=S.message||'Your My AI Twin is ready.';render()}
- catch(e){$('msg').textContent=e.message||'That photo could not be used.'}};
-$('saveChoice').onclick=async()=>{try{S=await api('/api/v1/live-avatar/choose',{method:'POST',
- headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},
- body:JSON.stringify({style:style,voice:voice})});$('msg').textContent='Saved. Your style, your voice.';render()}
- catch(e){$('msg').textContent=e.message||'Upload your photo first.'}};
-$('inviteParent').onclick=async()=>{try{const d=await api('/api/v1/parents/invite',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({parent_name:$('pName').value,parent_email:$('pEmail').value})});$('inviteMsg').textContent=d.tell_your_parent+' Ready message: '+d.ready_message}catch(e){$('inviteMsg').textContent=e.message||'Sign in first, then invite.'}};
-$('parentCode').onclick=async()=>{try{const d=await api('/api/v1/live-avatar/parent-code',{method:'POST',
- headers:{'X-CSRF-Token':csrf()}});$('parentMsg').textContent=d.message+' Code: '+d.parent_code}
- catch(e){$('parentMsg').textContent=e.message||'Create your avatar first.'}};
-$('revokeCode').onclick=async()=>{const d=await api('/api/v1/live-avatar/parent-code',{method:'DELETE',
- headers:{'X-CSRF-Token':csrf()}});$('parentMsg').textContent=d.message};
-$('shareOff').onclick=async()=>{try{S=await api('/api/v1/live-avatar/sharing',{method:'POST',
- headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},
- body:JSON.stringify({share_public:false})});$('parentMsg').textContent='Private. Nobody sees it publicly.';render()}catch(e){}};
-$('del').onclick=async()=>{if(!confirm('Delete your photo and avatar for good?'))return;
- S=await api('/api/v1/live-avatar',{method:'DELETE',headers:{'X-CSRF-Token':csrf()}});
- $('face').hidden=true;$('calibrate').hidden=true;$('faceHint').hidden=true;rig.setLive(false);$('msg').textContent=S.message;render()};
-load();
+try{const list=(window.ThinkTankAvatars&&ThinkTankAvatars.list)||[];$('presets').innerHTML=list.map(a=>'<button data-preset="'+a.id+'">'+a.label+'</button>').join('')||'Preset avatars are in Fun Zone: tap Choose My Avatar.';}catch(e){$('presets').textContent='Preset avatars are in Fun Zone: tap Choose My Avatar.'}
+document.querySelectorAll('[data-preset]').forEach(b=>b.onclick=()=>{$('msg').textContent='Preset picked: '+b.textContent+'. Save it in Fun Zone, Choose My Avatar.'});
+$('upload').onclick=async()=>{const f=$('photo').files[0];if(!f){$('upMsg').textContent='Choose your photo first.';return}
+const fd=new FormData();fd.append('photo',f);fd.append('style','exact_professional');fd.append('voice','warm_teacher');
+fd.append('consent',$('consent').checked);fd.append('own_photo',$('consent').checked);fd.append('decent',$('decent').checked);
+fd.append('no_impersonation',$('consent').checked);fd.append('parent_consent',$('parentConsent').checked);
+const r=await fetch('/api/v1/live-avatar/photo',{method:'POST',headers:{'X-CSRF-Token':csrf()},body:fd});const d=await r.json().catch(()=>({}));
+$('upMsg').textContent=d.message||d.error||'Done.'};
+$('del').onclick=async()=>{await fetch('/api/v1/live-avatar',{method:'DELETE',headers:{'X-CSRF-Token':csrf()}});$('upMsg').textContent='Deleted.'};
+$('parentCode').onclick=async()=>{const r=await fetch('/api/v1/live-avatar/parent-code',{method:'POST',headers:{'X-CSRF-Token':csrf()}});const d=await r.json().catch(()=>({}));$('parentMsg').textContent=(d.message||'')+' '+(d.parent_code||'')};
+$('revokeCode').onclick=async()=>{await fetch('/api/v1/live-avatar/parent-code',{method:'DELETE',headers:{'X-CSRF-Token':csrf()}});$('parentMsg').textContent='Parent code revoked.'};
 </script></body></html>

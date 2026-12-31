@@ -23,7 +23,7 @@ HELP = [
     (r"perk|teach me|tour|show me everything|what can i do|guide me|first page|homepage",
      "Everything available to you sits on your first page, so "
      "nothing hides. Tap Teach me and I guide you step by step: "
-     "My AI Twin, My Space, Fun Zone free taste, Side Hustle, "
+     "My Avatar, My Space, Fun Zone free taste, Side Hustle, "
      "Refinery, parent section, notifications bell, TEST DRILLER, "
      "Search Bank, Updates, Suggestions and your tech level. "
      "Parents get a welcome tour the moment they arrive, plus "
@@ -75,17 +75,11 @@ HELP = [
      "from basic to pro with questions and answers, ₦1,999 per topic with "
      "Short, Medium and Long videos. Both play inside Think Tank after "
      "payment, stream only."),
-    (r"my AI twin|live avatar|my face|my photo|avatar voice|speaking avatar",
-     "My AI Twin is your own face inside Think Tank. Upload your own "
-     "decent photo, pick exact-professional or playful style, pick "
-     "your voice. Free plan: your twin is not moving yet, silent. Fun Zone from "
-     "NGN 1,999/week: it moves, gestures and speaks -- greeting you, "
-     "celebrating your streak, encouraging you. Parents oversee your "
-     "progress with a code you share. Private by default, delete "
-     "anytime. Open My AI Twin and meet yourself."),
+    (r"my avatar|preset avatar|my face|my photo|avatar picture",
+     "My Avatar: preset avatars for everyone. Pick any preset. Fun Zone members can use their own picture instead. Parents pick a preset too and oversee progress with a code you share. Private by default, delete anytime."),
     (r"fun zone|game|battle|streak|leaderboard",
      "Fun Zone na where learning turn play: daily challenges, battles, "
-     "streaks, badges, leaderboards and your My AI Twin avatar moving " "and speaking, ₦1,999 per week per service. "
+     "streaks, badges, leaderboards and your own picture as avatar in Fun Zone, ₦1,999 per week per service. "
      "Open Fun Zone from the menu and start with today's challenge."),
     (r"exam|jamb|waec|bece|neco|test driller|practice",
      "TEST DRILLER is your exam practice ground: original exam-style "

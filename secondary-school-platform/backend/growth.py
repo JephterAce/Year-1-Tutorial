@@ -1511,20 +1511,15 @@ TEMPLATES.update({
     },
     "alive_me": {
         "sequence": "feature_spotlight", "category": "weekly_value",
-        "subject": "Meet yourself inside Think Tank, {first_name}",
+        "subject": "Pick your avatar inside Think Tank, {first_name}",
         "body": (
-            "New: My AI Twin, your own face inside Think Tank.\n\n"
-            "1. Upload your own decent photo, with your consent.\n"
-            "2. Pick exact-professional or playful style, and your voice.\n"
-            "3. Free plan: your twin is not moving yet, silent.\n"
-            "4. Fun Zone: it moves, gestures and speaks -- greeting you, "
-            "celebrating your streak, encouraging you.\n"
-            "5. Parents oversee your progress with a code you share. "
-            "Private by default, delete anytime.\n\n"
-            "Others read alone. You learn with yourself cheering you on.\n\n"
+            "My Avatar: preset avatars for everyone.\n\n"
+            "1. Pick any preset avatar you like.\n"
+            "2. Fun Zone members can use their own picture instead.\n"
+            "3. Parents pick a preset too and oversee your progress with a code you share.\n\n"
             "{offers}"
         ),
-        "cta_label": "Meet my My AI Twin", "cta_path": "/my-ai-twin.html",
+        "cta_label": "Open My Avatar", "cta_path": "/my-ai-twin.html",
         "offers": ["all_access", "fun_service"],
     },
     "offline_low_data": {

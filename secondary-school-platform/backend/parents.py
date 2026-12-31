@@ -20,14 +20,14 @@ from database import connection
 FUN_ZONE_KOBO = 199900        # NGN 1,999/week
 ALL_ACCESS_KOBO = 399900      # NGN 3,999/week, recommended
 GIFT_WEEKS = 4
-TWIN_NOT_MOVING = "Your twin is not moving yet. Make your twin alive."
+TWIN_NOT_MOVING = "Pick a preset avatar. Fun Zone members can use their own picture instead."
 
 # Three clear options, middle recommended. Deeper weekly report is FREE.
 PARENT_OPTIONS = [
     {"id": "fun_zone", "label": "Fun Zone for your child",
      "amount_kobo": FUN_ZONE_KOBO, "service_code": "study_partners",
-     "note": "NGN 1,999 for 7 days. Your child's twin comes alive: "
-             "moving, gesturing, speaking. Battles, streaks, joy."},
+     "note": "NGN 1,999 for 7 days. Fun Zone members can use their own picture as avatar. "
+             "Battles, streaks, joy."},
     {"id": "all_access", "label": "All-Access for your child",
      "amount_kobo": ALL_ACCESS_KOBO, "service_code": "all_access",
      "recommended": True,
@@ -269,7 +269,7 @@ def parent_home(code):
         "pay_options": PARENT_OPTIONS,
         "refinery_for_parents": REFINERY_FOR_PARENTS,
         "write_admin": {"label": "Write Admin", "note": WRITE_ADMIN_NOTE},
-        "parent_twin": {"free": True, "live": True,
+        "parent_twin": {"free": True, "live": False,
                         "guide": PARENT_TWIN_GUIDE},
         "notifications_button": NOTIFICATION_BUTTON,
         "chat": {"label": "Chat my child",
@@ -325,7 +325,7 @@ def encourage(code, message=None):
         _audit(conn, link["student_id"], "encouragement_sent")
     return {"message": "Sent. Your child will see it in My Space, "
                        "with a notification badge and email nudge. "
-                       "Your twin can speak it. Kind words build "
+                       "Kind words build "
                        "champions.", "speak": text}
 
 
@@ -610,19 +610,11 @@ def record_parent_fulfilment(conn, payment, product_label):
             "receipt": "queued_to_parent_and_child"}
 
 
-# --- Parent FREE live AI Twin, parent-child chat, notifications ---
+# --- Parent preset Avatar, parent-child chat, notifications ---
 PARENT_TWIN_GUIDE = [
-    "Welcome, parent. Your own AI Twin is FREE and alive for you. "
-    "Children pay Fun Zone for theirs; yours is free, to encourage you.",
-    "Step 1: Choose your best photo. Face the camera, good light, "
-    "smile small. Only you in the photo. Decent and neat.",
-    "Step 2: Tap Choose photo, pick that photo from your phone.",
-    "Step 3: Tick the boxes: this is my photo, it is decent.",
-    "Step 4: Pick your style and voice. Tap a voice to hear it first.",
-    "Step 5: Tap Create my free live twin. It will move, gesture "
-    "and speak for you, free.",
-    "Your twin can speak your encouragement to your child. "
-    "Private by default. Delete anytime.",
+    "Welcome, parent. Pick any preset avatar. Parents use preset avatars.",
+    "Fun Zone student members can use their own picture instead.",
+    "You can follow your child's progress here with your code.",
 ]
 NOTIFICATION_BUTTON = {"label": "Notifications", "icon": "bell",
                        "note": "Tap the bell. The number shows how "
@@ -669,20 +661,20 @@ def parent_twin_state(code):
                            "parent_twins WHERE link_id=%s",
                            (link["id"],)).fetchone()
     has = bool(row) and row.get("moderation_status") == "approved"
-    return {"free": True, "live": has, "has_twin": has,
+    return {"free": True, "live": False, "has_twin": has,
             "guide": PARENT_TWIN_GUIDE, "styles": STYLES,
             "voices": VOICES, "voice_sample": VOICE_SAMPLE,
             "animations": [{"id": k, **v} for k, v in ANIMATIONS.items()],
             "style": row.get("style") if row else "exact_professional",
             "voice": row.get("voice") if row else "warm_teacher",
-            "message": ("Your free live twin is alive. It moves, "
-                        "gestures and speaks for you."
+            "message": ("Your preset avatar is ready."
                         if has else
-                        "Set up your free live twin below, step by step.")}
+                        "Set up your preset avatar below, step by step.")}
 
 
 def save_parent_twin(code, data, style="exact_professional",
                      voice="warm_teacher", **attest):
+    raise ParentError("preset_avatar", "Parents use preset avatars. Fun Zone student members can use their own picture instead.", 402)
     import base64 as _b64
     from live_avatar import (STYLE_IDS, VOICE_IDS, moderate_upload,
                              LiveAvatarError)
@@ -711,7 +703,7 @@ def save_parent_twin(code, data, style="exact_professional",
              style, voice, status, ",".join(flags) or None))
         _audit(conn, link["student_id"], "parent_twin_saved", status)
     out = parent_twin_state(code)
-    out["message"] = ("Your free live twin is ready and alive."
+    out["message"] = ("Your preset avatar is ready."
                       if status == "approved" else
                       "Photo received for a quick safety check. "
                       "It stays hidden until Admin clears it.")
@@ -727,24 +719,13 @@ def parent_twin_photo(code):
                            "moderation_status='approved'",
                            (link["id"],)).fetchone()
     if not row:
-        raise ParentError("photo_not_found", "No twin photo yet.", 404)
+        raise ParentError("photo_not_found", "No avatar photo yet.", 404)
     return _b64.b64decode(row["photo_data"]), row["photo_mime"]
 
 
 def parent_twin_animation(code, name, speech=None):
-    """Free live movement + speech for parents. No Fun Zone gate."""
-    from live_avatar import ANIMATIONS, VOICES
-    if name not in ANIMATIONS:
-        raise ParentError("invalid_animation", "Pick a movement shown.")
-    state = parent_twin_state(code)
-    if not state["has_twin"]:
-        raise ParentError("no_twin",
-                          "Create your free live twin first, step by "
-                          "step above.", 404)
-    voice = next(v for v in VOICES if v["id"] == state["voice"])
-    return {"animation": name, **ANIMATIONS[name], "voice": voice,
-            "live": True, "free": True,
-            "speech": str(speech or ANIMATIONS[name]["speech"])[:300]}
+    """No live animation promised."""
+    raise ParentError("preset_avatar", "Parents use preset avatars. Fun Zone student members can use their own picture instead.", 402)
 
 
 def delete_parent_twin(code):
@@ -753,7 +734,7 @@ def delete_parent_twin(code):
         conn.execute("DELETE FROM parent_twins WHERE link_id=%s",
                      (link["id"],))
         _audit(conn, link["student_id"], "parent_twin_deleted")
-    return {"message": "Deleted. Your photo and twin are gone."}
+    return {"message": "Deleted. Your photo and avatar are gone."}
 
 
 def _chat_body(body):
@@ -770,7 +751,7 @@ def _chat_body(body):
 
 
 def chat_send_parent(code, body):
-    """Parent chats ONLY their own child. Twin can speak it."""
+    """Parent chats ONLY their own child. """
     body = _chat_body(body)
     with connection() as conn:
         link = _link_by_code(conn, code)
@@ -781,7 +762,7 @@ def chat_send_parent(code, body):
         _notify(conn, "child", link, "parent_message",
                 "Message from your parent", body[:160])
         _audit(conn, link["student_id"], "parent_chat_sent")
-    return {"message": "Sent to your child only. Your twin can speak "
+    return {"message": "Sent to your child only. Your avatar can speak "
                        "it to them in Fun Zone; they also get a "
                        "notification and an email nudge.",
             "speak": body}

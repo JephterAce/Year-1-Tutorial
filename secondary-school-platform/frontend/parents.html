@@ -18,21 +18,11 @@ button.ghost{background:#eaffd8}input,textarea,select{width:100%;padding:12px;bo
 <div class="card" id="perkBoard"><h2>Welcome, parent. Everything available to you is here.</h2><p>Loading your perks and welcome tour, one moment…</p></div>
 <div class="card" id="notifications"><button id="bell" style="position:relative;font-size:18px">🔔 Notifications <span id="badge" style="background:#b3261e;color:#fff;border-radius:50%;padding:2px 9px;font-weight:900">0</span></button>
 <div id="notifs"></div></div>
-<div class="card" id="twin"><h2>Your FREE live AI Twin</h2>
-<p>Children pay Fun Zone for theirs. Yours is <b>free and alive</b>, to encourage you.</p>
-<ol id="twinGuide" style="line-height:1.65"></ol>
-<canvas id="twinFace" width="420" height="525" role="img" aria-label="Your free live AI Twin" hidden style="width:min(84vw,320px);height:auto;aspect-ratio:4/5;border-radius:24px;border:6px solid #73c219;background:#eaffd8"></canvas>
-<p id="twinSpeech" style="font-weight:800"></p>
-<label>Your best photo (face camera, good light, only you)<input type="file" id="twinPhoto" accept="image/png,image/jpeg,image/webp"></label>
-<label><input type="checkbox" id="tConsent"> This is my photo, for my twin.</label>
-<label><input type="checkbox" id="tDecent"> My photo is decent and neat.</label>
-<label>Style<select id="tStyle"><option value="exact_professional">Exact and professional</option><option value="playful_student">Playful</option><option value="playful_champion">Playful champion</option></select></label>
-<label>Voice<select id="tVoice"><option value="warm_teacher">Warm teacher</option><option value="playful_friend">Playful friend</option><option value="calm_coach">Calm coach</option><option value="energetic_champion">Energetic champion</option><option value="nigerian_friendly">Nigerian-friendly</option></select></label>
-<button id="twinCreate">Create my free live twin</button>
-<button class="ghost" id="twinGreet">Make my twin greet me</button>
-<p id="twinMsg" aria-live="polite"></p></div>
+<div class="card" id="twin"><h2>Your preset avatar</h2>
+<p>Everyone can pick a preset avatar, parents too. Fun Zone student members can use their own picture instead.</p>
+<ol id="twinGuide" style="line-height:1.65"></ol><p id="twinMsg" aria-live="polite"></p></div>
 <div class="card"><h2>Chat my child</h2>
-<p>Only you and your child see this. Nobody else. Your twin can speak your encouragement.</p>
+<p>Only you and your child see this. Nobody else. </p>
 <div id="chatList" style="line-height:1.6"></div>
 <label>Message<textarea id="chatBody" rows="3" placeholder="Kind words build champions."></textarea></label>
 <button id="chatSend">Send to my child</button><p id="chatMsg" aria-live="polite"></p></div>
@@ -74,20 +64,18 @@ $('open').onclick=async()=>{code=$('code').value.trim();try{const d=await api('/
 $('home').hidden=false;$('who').textContent='Hello '+(d.parent_name||'Parent')+'. This is '+d.student_name+' ('+(d.class_level||'')+').';
 $('steps').innerHTML=d.steps.map(s=>'<li>'+s+'</li>').join('');
 const p=d.progress;$('progress').textContent='Streak: '+(p.streak_days??'—')+' day(s) · XP: '+(p.xp??'—')+' · Level: '+(p.level??'—')+' · Fun Zone: '+(p.fun_zone_active?'ON':'OFF');
-$('twin').textContent=d.twin.note||'Your child\'s twin is alive and speaking in Fun Zone.';
+$('twin').textContent=d.twin.note||'Preset avatars for everyone; Fun Zone members can use their own picture.';
 $('refinery').textContent=d.refinery_for_parents;$('cannot').textContent=d.cannot.join(' ')+' '+d.cancel;
 $('options').innerHTML=d.pay_options.map(o=>'<div class="card '+(o.recommended?'rec':'')+'"><h3>'+o.label+(o.recommended?' — Recommended':'')+'</h3><p>'+o.note+'</p><button data-opt="'+o.id+'">Pay NGN '+(o.amount_kobo/100).toLocaleString()+'</button></div>').join('');
 document.querySelectorAll('[data-opt]').forEach(b=>b.onclick=async()=>{try{const c=await api('/api/v1/parents/checkout',{code,option:b.dataset.opt});$('payMsg').textContent=c.message;location.href=c.authorization_url}catch(e){$('payMsg').textContent=e.message}});
 }catch(e){$('msg').textContent=e.message}};
 async function loadNotifs(){try{const d=await api('/api/v1/parents/notifications',{code});$('badge').textContent=d.unread_count;$('notifs').innerHTML=d.notifications.map(n=>'<p><b>'+n.title+'</b><br>'+n.body+'</p>').join('')||'<p>No new notifications.</p>'}catch(e){}}
 async function loadTwin(){try{const d=await api('/api/v1/parents/twin',{code});$('twinGuide').innerHTML=d.guide.map(g=>'<li>'+g+'</li>').join('');$('twinMsg').textContent=d.message;
- if(d.has_twin){const r=await fetch('/api/v1/parents/twin/photo-view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code})});if(r.ok){$('twinFace').hidden=false;window._twinRig=TwinRig.create($('twinFace'),{live:true});await window._twinRig.setPhoto(URL.createObjectURL(await r.blob()));window._twinRig.play('greet')}}}catch(e){}}
+ }catch(e){}}
 async function loadChat(){try{const d=await api('/api/v1/parents/chat',{code});$('chatList').innerHTML=d.messages.map(m=>'<p><b>'+(m.sender==='parent'?'You':'Your child')+':</b> '+m.body+'</p>').join('')||'<p>No messages yet. Say hello.</p>'}catch(e){}}
 $('bell').onclick=async()=>{await loadNotifs();await api('/api/v1/parents/notifications',{code,mark_seen:true});$('badge').textContent='0'};
-$('twinCreate').onclick=async()=>{const fd=new FormData();fd.append('code',code);fd.append('photo',$('twinPhoto').files[0]);fd.append('style',$('tStyle').value);fd.append('voice',$('tVoice').value);fd.append('consent',$('tConsent').checked);fd.append('own_photo',$('tConsent').checked);fd.append('decent',$('tDecent').checked);fd.append('no_impersonation',$('tConsent').checked);
  try{const r=await fetch('/api/v1/parents/twin/photo',{method:'POST',body:fd});const d=await r.json();$('twinMsg').textContent=d.message;loadTwin()}catch(e){$('twinMsg').textContent='Try again.'}};
 function speak(t){try{speechSynthesis.speak(new SpeechSynthesisUtterance(t))}catch(e){}}
-$('twinGreet').onclick=async()=>{try{const d=await api('/api/v1/parents/twin/animation',{code,animation:'greet'});$('twinSpeech').textContent=d.speech;if(window._twinRig){window._twinRig.play('greet');window._twinRig.speak(d.speech,{})}else speak(d.speech)}catch(e){$('twinMsg').textContent=e.message}};
 $('chatSend').onclick=async()=>{try{const d=await api('/api/v1/parents/chat',{code,body:$('chatBody').value});$('chatMsg').textContent=d.message;speak(d.speak);$('chatBody').value='';loadChat()}catch(e){$('chatMsg').textContent=e.message}};
 const _origOpen=$('open').onclick;$('open').onclick=async()=>{await _origOpen();perkBoardParent('perkBoard',code);loadNotifs();loadTwin();loadChat()};
 $('techSave').onclick=async()=>{try{const d=await api('/api/v1/parents/tech-level',{code,tech_level:$('techLevel').value});$('techMsg').textContent=d.message+' '+d.tech_guidance.note}catch(e){$('techMsg').textContent=e.message}};

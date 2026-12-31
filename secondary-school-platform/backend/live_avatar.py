@@ -1,16 +1,8 @@
-"""My AI Twin: your own face, alive inside Think Tank.
+"""My Avatar: preset avatars for everyone.
 
-Plain terms: a student uploads their own decent photo, with consent.
-Free plan: a neat static avatar, silent, text only.
-Fun Zone paid: the avatar comes alive -- it moves, gestures and speaks
-(greet, celebrate, encourage, explain, react, quiz battle, waiting,
-thinking, waking) with a voice the student
-chooses. Parents can view their child's avatar and progress with a code
-the student shares. Safety first, always (see RESTRICTIONS).
-
-Free-plan friendly: no paid AI. Movement is an in-browser canvas mesh rig on the
-student's own image: the photo itself blinks, breathes, bends its
-head, opens its mouth while speaking and gestures with its arms; voice is the browser's built-in speech synthesis.
+Everyone can use any preset avatar. Fun Zone paid members can use
+their own picture instead. No live/moving/speaking avatar promised.
+Parents view child avatar/progress with student-shared code.
 """
 import base64
 import binascii
@@ -22,7 +14,7 @@ from database import connection
 from profile_photo import validate_photo, detect_image_type, ProfilePhotoError
 
 # One config string: rename the whole section here.
-SECTION_NAME = "My AI Twin"  # Emmanuel chose this name
+SECTION_NAME = "My Avatar"  # Emmanuel chose this name
 FUN_ZONE_PRICE_KOBO = 199900  # Fun Zone from NGN 1,999/week
 
 STYLES = [
@@ -59,29 +51,10 @@ VOICES = [
      "rate": 1.0, "pitch": 1.0, "prefer": ["en-NG", "en"]},
 ]
 VOICE_IDS = tuple(v["id"] for v in VOICES)
-VOICE_SAMPLE = ("Hello champion, I am your AI Twin. "
+VOICE_SAMPLE = ("Hello champion, I am your Avatar. "
                 "We learn small small, and we win big.")
 
-ANIMATIONS = {
-    "greet": {"label": "Greet", "css": "alive-greet",
-              "speech": "Hello champion. Good to see you. Let us learn."},
-    "celebrate": {"label": "Celebrate streak or win", "css": "alive-celebrate",
-                  "speech": "Yes! You did it. Your streak is shining."},
-    "encourage": {"label": "Encourage", "css": "alive-encourage",
-                  "speech": "No wahala. One more try. I believe in you."},
-    "explain": {"label": "Explain pointer", "css": "alive-explain",
-                "speech": "Look here. This is the key point. Watch it well."},
-    "react": {"label": "React", "css": "alive-react",
-              "speech": "Sharp! See how far you have come."},
-    "battle": {"label": "Quiz battle ready", "css": "alive-battle",
-               "speech": "Battle time. Fast brain, sharp answers. Bring it on."},
-    "waiting": {"label": "Waiting with you", "css": "alive-waiting",
-                "speech": "I am here with you. Take your time, then we move."},
-    "thinking": {"label": "Thinking it out", "css": "alive-thinking",
-                 "speech": "Hmm, let us think it out together, step by step."},
-    "waking": {"label": "Waking up", "css": "alive-waking",
-               "speech": "Good morning champion. Stretch small, then we learn."},
-}
+ANIMATIONS = {}  # no live animation promised
 
 RESTRICTIONS = [
     "Only your own photo. No impersonation of another person, "
@@ -101,43 +74,27 @@ RESTRICTIONS = [
 
 # Plain terms, brief, master salesman. Show what they are missing.
 PERK_SUMMARY = (
-    f"{SECTION_NAME}: your own face, alive inside Think Tank. "
-    "Free plan: a neat static avatar. Fun Zone: it moves, gestures "
-    "and speaks to you -- greeting you, celebrating your streak, "
-    "encouraging you, pointing at the key point, standing ready in "
-    "quiz battle and waiting with you. Parents can watch "
-    "your progress with it too. Others are reading alone. "
-    "You will learn with yourself cheering you on."
+    f"{SECTION_NAME}: preset avatars for everyone. Pick any preset. "
+    "Fun Zone members can use their own picture instead. Parents "
+    "can watch your progress too."
 )
 UPSELL = (
-    "Your twin is not moving yet. Make your twin alive. "
-    "Switch on Fun Zone from NGN 1,999/week and watch yourself "
-    "come alive: moving, gesturing, speaking in a voice you choose. "
-    "Do not just read. Learn with your AI Twin beside you."
+    "Everyone can use a preset avatar. Fun Zone members can use "
+    "their own picture instead, from NGN 1,999/week."
 )
 NOTIFICATION_TEXTS = [
-    f"Your {SECTION_NAME} is waiting. Free: static and neat. "
-    "Fun Zone: alive, moving and speaking. Come and see yourself.",
-    "Your streak deserves a celebration from your own face. "
-    "Fun Zone makes your avatar jump, gesture and cheer for you.",
-    "Parents love seeing progress. Share your parent code and let "
-    "them watch your avatar and your growth, with your permission. "
-    "In Fun Zone it even moves and speaks for them.",
-    "Still reading alone? Your AI Twin can greet you, encourage "
-    "you and point at the key point. That is Fun Zone power.",
+    "Pick a preset avatar today. Fun Zone members can use their own picture instead.",
+    "Parents love seeing progress. Share your parent code and let them watch your avatar and growth, with your permission. Fun Zone members can use their own picture.",
 ]
 GROUP_TEXT = (
-    f"New in Think Tank: {SECTION_NAME}. Upload your own decent photo, "
-    "pick exact-professional or playful style, pick your voice. "
-    "Free twin is not moving yet. Fun Zone twin moves, "
-    "gestures and speaks. Parents can follow progress with your code. "
-    "Private by default, delete anytime. Come alive inside your learning."
+    f"{SECTION_NAME}: everyone can pick a preset avatar. Fun Zone "
+    "members can use their own picture instead. Parents can follow "
+    "progress with your code. Private by default."
 )
 EMAIL_SNIPPET = (
-    f"Meet {SECTION_NAME}: your own face inside Think Tank. "
-    "Static and neat on free plan. Alive, moving and speaking "
-    "in Fun Zone, in a voice you choose. Parents oversee your "
-    "progress with the code you share. You stay in control."
+    f"{SECTION_NAME}: preset avatars for everyone; Fun Zone members "
+    "can use their own picture instead. Parents oversee progress "
+    "with the code you share."
 )
 
 
@@ -287,9 +244,9 @@ def state(student_id, paid=None):
         "styles": STYLES, "voices": VOICES,
         "voice_sample": VOICE_SAMPLE,
         "animations": [{"id": k, **v} for k, v in ANIMATIONS.items()],
-        "live": bool(has and paid),
+        "live": False, "preset_for_everyone": True, "own_picture_fun_zone_only": True,
         "paid_fun_zone": bool(paid),
-        "silent": not paid,
+        "silent": True,
         "photo_url": "/api/v1/live-avatar/photo" if has else None,
         "share_public": bool(row.get("share_public")) if row else False,
         "parent_view_enabled": bool(row.get("parent_code_hash")) if row else False,
@@ -305,6 +262,8 @@ def state(student_id, paid=None):
 
 def save_photo(student_id, data, style="exact_professional",
                voice="warm_teacher", **attest):
+    if not is_fun_zone_paid(student_id):
+        raise LiveAvatarError("fun_zone_required", UPSELL, 402)
     if style not in STYLE_IDS:
         raise LiveAvatarError("invalid_style", "Pick one of the styles shown.")
     if voice not in VOICE_IDS:
@@ -333,8 +292,7 @@ def save_photo(student_id, data, style="exact_professional",
                f"style={style} voice={voice} status={status}")
     out = state(student_id)
     out["message"] = (
-        "Your AI Twin is ready, not moving yet. Switch on Fun Zone "
-        "and it comes alive: moving, gesturing and speaking."
+        "Your own picture is set as your avatar."
         if status == "approved" else
         "Photo received and held for a quick safety check. "
         "It stays hidden until admin clears it.")
@@ -404,23 +362,8 @@ def get_photo(student_id):
 
 
 def animation(student_id, name, paid=None):
-    """Live movement + speech. Fun Zone paid only, enforced server-side."""
-    if name not in ANIMATIONS:
-        raise LiveAvatarError("invalid_animation", "Pick a movement shown.")
-    if paid is None:
-        paid = is_fun_zone_paid(student_id)
-    if not paid:
-        raise LiveAvatarError("fun_zone_required", UPSELL, 402)
-    with connection() as conn:
-        row = _row(conn, student_id)
-    if not row or row.get("moderation_status") != "approved":
-        raise LiveAvatarError(
-            "no_avatar", "Upload your photo first, then come alive.", 404)
-    voice = next(v for v in VOICES if v["id"] == row.get("voice"))
-    return {"section_name": SECTION_NAME, "animation": name,
-            **ANIMATIONS[name], "voice": voice, "live": True,
-            "photo_url": "/api/v1/live-avatar/photo",
-            "style": row.get("style")}
+    """No live animation promised."""
+    raise LiveAvatarError("preset_avatar", UPSELL, 402)
 
 
 def new_parent_code(student_id):
@@ -483,7 +426,7 @@ def parent_view(code):
             "student_name": row.get("display_name"),
             "class_level": row.get("class_level"),
             "style": row.get("style"), "voice": row.get("voice"),
-            "live": paid, "progress": progress,
+            "live": False, "progress": progress,
             "message": "You are overseeing your child's progress. "
                        "Encourage them; your support builds champions."}
 
@@ -513,7 +456,7 @@ def admin_flag(student_id, action, reason=None):
 def my_space(student_id):
     """My Space: the student's own him/her corner, homepage first screen.
 
-    Avatar/twin, name, class, streak, progress, settings, voice and
+    Avatar, name, class, streak, progress, settings, voice and
     style choice, parent view. Guided tap, plain English.
     """
     twin = state(student_id)
@@ -551,12 +494,11 @@ def my_space(student_id):
                   "parent_view_enabled")},
         "upsell": twin["upsell"],
         "actions": [
-            {"label": "Open My AI Twin", "href": "/my-ai-twin.html",
+            {"label": "Open My Avatar", "href": "/my-ai-twin.html",
              "note": "Your face, your style, your voice."},
-            {"label": "Make my twin come alive", "href": "fun.html",
-             "note": "Fun Zone from NGN 1,999/week: it moves, "
-                     "gestures and speaks."},
-            {"label": "Choose style and voice", "href": "/my-ai-twin.html",
+            {"label": "Use my own picture in Fun Zone", "href": "fun.html",
+             "note": "Fun Zone: use your own picture instead of a preset."},
+            {"label": "Pick a preset avatar", "href": "/my-ai-twin.html",
              "note": "Exact-professional or playful. Your prerogative."},
             {"label": "Invite my parent", "href": "/my-ai-twin.html",
              "note": "Step by step. Then tell your parent to check "

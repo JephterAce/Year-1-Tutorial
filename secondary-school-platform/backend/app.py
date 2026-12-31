@@ -2709,7 +2709,7 @@ def admin_freebies_action():
     except FreebieError as e: return jsonify({"error":e.code,"message":str(e)}),e.status
 
 
-# --- ALIVE ME live avatar: static free, live+speaking in Fun Zone ---
+# --- ALIVE ME preset avatar: static free, live+speaking in Fun Zone ---
 @app.get("/alive-me")
 @app.get("/alive-me.html")
 @app.get("/my-ai-twin")
@@ -3010,7 +3010,7 @@ def parents_twin_photo_view():
 
 @app.post("/api/v1/parents/twin/animation")
 def parents_twin_animation():
-    # Parents: FREE live twin. No Fun Zone gate, by Emmanuel's order.
+    # Parents: preset twin. No Fun Zone gate, by Emmanuel's order.
     from parents import parent_twin_animation, ParentError
     data = request.get_json(silent=True) or {}
     try: return jsonify(parent_twin_animation(

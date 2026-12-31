@@ -30,7 +30,7 @@
  <a class="nav" href="modules.html"><span class="ico">9</span><span>All topics</span></a>
  <a class="nav" href="test-centre.html"><span class="ico">10</span><span>TEST DRILLER</span></a>
  <a class="nav" href="fun.html"><span class="ico">11</span><span>Fun Zone</span></a>
- <a class="nav" href="my-ai-twin.html"><span class="ico">A</span><span>My AI Twin</span></a>
+ <a class="nav" href="my-ai-twin.html"><span class="ico">A</span><span>My Avatar</span></a>
   <a class="nav" href="side-hustle.html"><span class="ico">₦</span><span>Side Hustle — earn 10%</span></a>
   <a class="nav" href="my-freebies.html"><span class="ico">🎁</span><span>My Freebies — never expire</span></a>
   <a class="nav" href="combos.html"><span class="ico">🧺</span><span>Combo offers — pick your topics</span></a>
@@ -47,9 +47,9 @@
  <section class="page active" id="home">
   <section id="mySpace" style="background:#fff;border:3px solid #73c219;border-radius:20px;padding:18px;margin-bottom:14px">
    <h2 style="margin:0 0 4px">My Space</h2>
-   <p id="mySpaceGreeting" style="margin:0 0 10px">Your own corner: your twin, your streak, your progress, your settings.</p>
+   <p id="mySpaceGreeting" style="margin:0 0 10px">Your own corner: your avatar, your streak, your progress, your settings.</p>
    <div style="display:flex;gap:16px;flex-wrap:wrap;align-items:center">
-    <canvas id="mySpaceFace" width="300" height="375" role="img" aria-label="My AI Twin" hidden style="width:150px;height:188px;border-radius:18px;border:5px solid #73c219;background:#eaffd8"></canvas>
+    <canvas id="mySpaceFace" width="300" height="375" role="img" aria-label="My Avatar" hidden style="width:150px;height:188px;border-radius:18px;border:5px solid #73c219;background:#eaffd8"></canvas>
     <div><p id="mySpaceWho" style="margin:0;font-weight:850"></p>
     <p id="mySpaceProgress" style="margin:4px 0"></p>
     <p id="mySpaceTwin" style="margin:4px 0"></p></div>
@@ -350,7 +350,7 @@ function renderStudentProgress(data){
  const subjects=document.getElementById('progressSubjects');
  subjects.replaceChildren();
  const subjectItems=data.subjects||[];
- if(!subjectItems.length){subjects.textContent='No subject progress yet. Finish your first lesson and watch this place come alive.'}
+ if(!subjectItems.length){subjects.textContent='No subject progress yet. Finish your first lesson and watch this place use your own picture.'}
  subjectItems.forEach(item=>{
   const row=document.createElement('div');row.style.cssText='padding:11px 0;border-top:1px solid #e7ebf2';
   const heading=document.createElement('div');heading.style.cssText='display:flex;justify-content:space-between;gap:10px;font-size:12px';
@@ -510,16 +510,16 @@ document.getElementById('ownerNumbers').textContent='Students '+d.students.regis
 <script>
 (function(){fetch('/api/v1/my-space',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{
  var g=document.getElementById('mySpaceGreeting');
- if(d.error){g.textContent='Sign in and this becomes your space: your twin, streak, progress and settings, all here first.';
-  document.getElementById('mySpaceActions').innerHTML='<a href="account.html"><b>Sign in to My Space</b></a> · <a href="my-ai-twin.html"><b>Meet My AI Twin</b></a>';return}
+ if(d.error){g.textContent='Sign in and this becomes your space: your avatar, streak, progress and settings, all here first.';
+  document.getElementById('mySpaceActions').innerHTML='<a href="account.html"><b>Sign in to My Space</b></a> · <a href="my-ai-twin.html"><b>Open My Avatar</b></a>';return}
  g.textContent=d.greeting;
  document.getElementById('mySpaceWho').textContent=d.name+(d.class_level?' · '+d.class_level:'');
  var pr=d.progress||{};
  document.getElementById('mySpaceProgress').textContent='Streak: '+(pr.streak_days??'—')+' day(s) · XP: '+(pr.xp??'—')+' · Level: '+(pr.level??'—');
  var t=d.twin||{};
  document.getElementById('mySpaceTwin').textContent=t.has_avatar?
-  ('My AI Twin: '+t.style.replace(/_/g,' ')+' style, '+t.voice.replace(/_/g,' ')+' voice'+(t.live?', alive and speaking.':', not moving yet.')):
-  'My AI Twin: not created yet. Upload your photo and meet yourself.';
+  ('My Avatar: '+t.style.replace(/_/g,' ')+' style, '+t.voice.replace(/_/g,' ')+' voice'+'. Preset avatars for everyone; Fun Zone members can use their own picture.'):
+  'My Avatar: not created yet. Upload your photo and pick your avatar.';
  if(t.has_avatar&&t.photo_url){var cv=document.getElementById('mySpaceFace');cv.hidden=false;
   var startRig=function(){var rig=TwinRig.create(cv,{live:!!t.live});rig.setPhoto(t.photo_url).then(function(){if(t.live)rig.play('greet')})};
   if(window.TwinRig)startRig();else{var sc=document.createElement('script');sc.src='/assets/twin-rig.js';sc.onload=startRig;document.head.appendChild(sc)}}

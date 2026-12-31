@@ -27,40 +27,34 @@ OUT_OF_SIGHT = ("Out of sight is out of mind, so we keep every perk "
 # on; when the pool finishes it stays finished, never repeats).
 PERKS = [
     {"id": "my_ai_twin", "audience": "both", "icon": "🪞",
-     "title": "My AI Twin",
-     "plain": "Your own face inside Think Tank. Free: not moving yet. "
-              "Fun Zone: alive, moving and speaking. Parents: free "
-              "and alive.",
+     "title": "My Avatar",
+     "plain": "Preset avatars for everyone. Fun Zone members can "
+              "use their own picture instead. Parents pick a preset too.",
      "href_student": "my-ai-twin.html", "href_parent": "parents.html#twin",
-     "steps": ["Tap My AI Twin.",
-               "Upload your own decent photo. Only you in the photo.",
-               "Pick your style: exact and professional, or playful.",
-               "Pick your voice. Tap play to hear each voice first.",
-               "Your twin greets you. Fun Zone makes it move and speak. "
-               "Parents get the live twin free."],
-     "video_script": "Scene 1: a student uploads a clear photo. "
-                     "Scene 2: the twin appears, neat and smiling. "
-                     "Scene 3: free twin is not moving yet; Fun Zone "
-                     "twin waves, gestures and says: You can do this. "
-                     "Scene 4: a parent creates a free live twin. "
-                     "Closing line: Meet yourself. Make your twin alive.",
+     "steps": ["Tap My Avatar.",
+               "Pick any preset avatar you like.",
+               "Fun Zone members can use their own picture instead.",
+               "Parents pick a preset avatar too."],
+     "video_script": "Scene 1: a student picks a preset avatar. "
+                     "Scene 2: the preset sits neat on the first page. "
+                     "Scene 3: a Fun Zone member uses their own picture instead. "
+                     "Scene 4: a parent picks a preset avatar. "
+                     "Closing line: Your avatar, your choice.",
      "reminders": [
-         "Your twin is waiting for your photo. One clear photo, and "
-         "you meet yourself inside Think Tank.",
-         "Free twin is not moving yet. Fun Zone makes your twin "
-         "alive: moving, gesturing, speaking your encouragement.",
-         "Pick a voice for your twin today. Warm teacher, playful "
-         "friend, calm coach, or energetic champion."]},
+         "Pick a preset avatar today. Fun Zone members can use "
+         "their own picture instead.",
+         "Parents can pick a preset avatar too, and follow "
+         "progress with your code."]},
     {"id": "my_space", "audience": "student", "icon": "🏠",
      "title": "My Space",
-     "plain": "Your own corner on the first page: your twin, streak, "
+     "plain": "Your own corner on the first page: your avatar, streak, "
               "progress and settings.",
      "href_student": "/#mySpace", "href_parent": "parents.html",
      "steps": ["Open Think Tank. My Space is the first thing you see.",
                "See your name, class, streak and progress.",
                "Tap any button there to go straight to that perk."],
      "video_script": "Scene 1: phone opens Think Tank. Scene 2: My "
-                     "Space first: twin, streak, progress. Scene 3: "
+                     "Space first: avatar, streak, progress. Scene 3: "
                      "one tap to every perk. Closing line: Everything "
                      "about you, first page, no searching.",
      "reminders": [
@@ -78,7 +72,7 @@ PERKS = [
      "steps": ["Tap Fun Zone.",
                "Take your free taste for today: quiz and battle.",
                "Win XP, badges and streaks.",
-               "Fun Zone pass opens everything, plus your live twin."],
+               "Fun Zone pass opens everything, plus your own picture as your avatar."],
      "video_script": "Scene 1: tired student, long notes. Scene 2: "
                      "Fun Zone quiz, timer, correct answer, XP burst. "
                      "Scene 3: battle with a friend, badge won. "
@@ -89,8 +83,7 @@ PERKS = [
          "XP. Come and collect it before the day ends.",
          "Streaks grow when you show up daily. Fun Zone makes "
          "showing up feel like play.",
-         "Your twin comes alive inside Fun Zone. Free taste first, "
-         "then decide."]},
+         "Fun Zone members can use their own picture as avatar. Free taste first, then decide."]},
     {"id": "side_hustle", "audience": "student", "icon": "₦",
      "title": "Side Hustle — earn 10%",
      "plain": "Share your link. Earn 10% of a friend's first payment, "
@@ -328,12 +321,9 @@ PARENT_WELCOME_TOUR = [
             "progress, plain and clear. No password. Just your code. "
             "We will show you everything available to you, step by "
             "step. Tap Next."},
-    {"perk": "my_ai_twin", "title": "Your FREE live AI Twin",
-     "say": "Children pay Fun Zone for a live twin. Yours is free "
-            "and alive, to encourage you. Use your best photo: face "
-            "the camera, good light, only you in the photo. Pick "
-            "style and voice. Your twin will greet you and speak "
-            "your encouragement to your child."},
+    {"perk": "my_ai_twin", "title": "Your preset avatar",
+     "say": "Everyone can pick a preset avatar, parents too. "
+            "Fun Zone members can use their own picture instead."},
     {"perk": "parent_section", "title": "Progress and free weekly report",
      "say": "See your child's streak, XP, level and weak areas here. "
             "Your deeper weekly report is free and comes to your "
@@ -369,12 +359,11 @@ PARENT_WELCOME_TOUR = [
 STUDENT_TOUR = [
     {"perk": "my_space", "title": "Welcome. This is your first page",
      "say": "Welcome. Everything available to you sits here. "
-            "My Space first: your twin, streak and progress. "
+            "My Space first: your avatar, streak and progress. "
             "Tap Next. Short tour, about 2 minutes."},
-    {"perk": "my_ai_twin", "title": "My AI Twin",
-     "say": "Upload your own decent photo. Pick style and voice. "
-            "Free twin is not moving yet. Fun Zone makes it alive, "
-            "moving and speaking."},
+    {"perk": "my_ai_twin", "title": "My Avatar",
+     "say": "Pick any preset avatar. Fun Zone members can use "
+            "their own picture instead."},
     {"perk": "fun_zone", "title": "Fun Zone + TEST DRILLER",
      "say": "Fun Zone: free taste every day, quiz and battle. "
             "Pass is ₦1,999 a week. TEST DRILLER: timed exam "

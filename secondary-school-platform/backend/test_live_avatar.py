@@ -19,16 +19,13 @@ OK = dict(consent=True, own_photo=True, decent=True, no_impersonation=True)
 
 class T(unittest.TestCase):
     def test_name_config_and_options(self):
-        self.assertEqual(SECTION_NAME, "My AI Twin")
+        self.assertEqual(SECTION_NAME, "My Avatar")
         self.assertTrue(any(s["id"].startswith("exact") for s in STYLES))
         self.assertTrue(any(s["id"].startswith("playful") for s in STYLES))
         self.assertEqual({v["id"] for v in VOICES},
                          {"warm_teacher", "playful_friend", "calm_coach",
                           "energetic_champion", "nigerian_friendly"})
-        self.assertEqual(set(ANIMATIONS),
-                         {"greet", "celebrate", "encourage", "explain", "react"})
-        for a in ANIMATIONS.values():
-            self.assertTrue(a["css"] and a["speech"])
+        self.assertEqual(ANIMATIONS, {})  # no live animation promised
 
     def test_moderation_accepts_decent_own_photo(self):
         raw, mime, flags = moderate_upload(png(), **OK)
@@ -63,13 +60,13 @@ class T(unittest.TestCase):
                      *NOTIFICATION_TEXTS):
             self.assertIn("Fun Zone", text)
         self.assertIn("1,999", UPSELL)
-        self.assertIn("Your twin is not moving yet. Make your twin alive.", UPSELL)
+        self.assertIn("preset avatar", UPSELL); self.assertIn("own picture", UPSELL)
         self.assertIn("parents", PERK_SUMMARY.lower())
 
     def test_help_bot(self):
-        r = answer("What is My AI Twin live avatar voice?")
-        self.assertIn("My AI Twin", r["reply"])
-        self.assertIn("not moving yet", r["reply"])
+        r = answer("What is My Avatar preset avatar?")
+        self.assertIn("My Avatar", r["reply"])
+        self.assertIn("preset", r["reply"])
         self.assertIn("Fun Zone", r["reply"])
 
     def test_wiring(self):
@@ -85,12 +82,12 @@ class T(unittest.TestCase):
         growth = (ROOT / "backend/growth.py").read_text()
         self.assertIn('"alive_me"', growth)
         page = (ROOT / "frontend/my-ai-twin.html").read_text()
-        for word in ("Preview voice", "speechSynthesis", "alive-celebrate",
-                     "Delete my photo", "parent code", "Exact-professional"):
+        for word in ("Preset avatars for everyone", "own picture",
+                     "Delete my photo", "parent code", "Fun Zone"):
             self.assertIn(word, page)
         self.assertTrue((ROOT / "backend/migrations/047_live_avatar.sql").exists())
-        self.assertIn("My AI Twin", (ROOT / "frontend/index.html").read_text())
-        self.assertIn("My AI Twin", (ROOT / "frontend/fun.html").read_text())
+        self.assertIn("My Avatar", (ROOT / "frontend/index.html").read_text())
+        self.assertIn("My Avatar", (ROOT / "frontend/fun.html").read_text())
         self.assertIn("summaryAliveMe", (ROOT / "admin/refinery.html").read_text())
         index = (ROOT / "frontend/index.html").read_text()
         self.assertIn("My Space", index); self.assertIn("/api/v1/my-space", index)

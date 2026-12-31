@@ -56,14 +56,14 @@ class T(unittest.TestCase):
         self.assertIn("Write Admin", home)
         self.assertIn("No stories", home)
         self.assertEqual(TWIN_NOT_MOVING,
-                         "Your twin is not moving yet. "
-                         "Make your twin alive.")
+                         "Pick a preset avatar. Fun Zone members can use "
+                         "their own picture instead.")
 
     def test_parent_twin_free_guide(self):
         guide = " ".join(PARENT_TWIN_GUIDE)
-        self.assertIn("FREE", guide)
-        self.assertIn("best photo", guide)
-        self.assertIn("Children pay Fun Zone", guide)
+        self.assertIn("preset", guide)
+        self.assertIn("preset avatar", guide)
+        self.assertIn("Fun Zone student members", guide)
 
     def test_chat_safety(self):
         self.assertEqual(_chat_body(" Well done! "), "Well done!")
@@ -135,7 +135,7 @@ class T(unittest.TestCase):
                       "/api/v1/admin/parent-inbox"):
             self.assertIn(route, app)
         parents_html = (ROOT / "frontend/parents.html").read_text()
-        for text in ("Write Admin", "FREE live AI Twin", "Chat my child",
+        for text in ("Write Admin", "preset avatar", "Chat my child",
                      "Notifications", "check your email"):
             self.assertIn(text, parents_html)
         for f in ("frontend/parents.html", "backend/parents.py"):

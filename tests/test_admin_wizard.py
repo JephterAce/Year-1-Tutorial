@@ -112,7 +112,7 @@ class AdminWizardTest(unittest.TestCase):
         self.assertIn("REFINERY", self.last())
         app.on_message(msg(ADMIN, "open refinery"))
         self.assertIn("REFINERY", self.last())
-        app.on_message(msg(ADMIN, "/admin"))
+        app.on_message(msg(ADMIN, "/refinery"))
         for label in ("Give free access", "Remove access", "Find a person", "Stats",
                       "Members", "Expiring", "Message active members", "Suggestions",
                       "Students", "Export", "Backup"):

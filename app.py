@@ -1695,7 +1695,7 @@ def next_script(pool, audience, guide, cta):
 
 
 # ============================== Admin tools ==============================
-ADMIN_CMDS = {"/admin", "/refinery", "/stats", "/members", "/expiring", "/find", "/grant", "/extend", "/revoke",
+ADMIN_CMDS = {"/refinery", "/stats", "/members", "/expiring", "/find", "/grant", "/extend", "/revoke",
               "/broadcast", "/announce", "/export", "/backup", "/suggestions", "/students", "/exportstudents"}
 
 
@@ -2379,7 +2379,7 @@ def do_admin_menu(uid):
     send(uid, refinery_dashboard_text(), admin_markup())
 
 def admin_command(uid, cmd, rest, arg_text):
-    if cmd in ("/admin", "/refinery"):
+    if cmd == "/refinery":
         do_admin_menu(uid)
     elif cmd == "/stats":
         send(uid, stats_text(), admin_markup())
@@ -5689,7 +5689,6 @@ def setup():
     for a in ADMIN_IDS:
         tg("setMyCommands", scope={"type": "chat", "chat_id": a}, commands=[
             {"command": "refinery", "description": "REFINERY - admin control room"},
-            {"command": "admin", "description": "REFINERY - admin control room"},
             {"command": "stats", "description": "Stats and money at a glance"},
             {"command": "members", "description": "Members (tap, choose level)"},
             {"command": "expiring", "description": "Who expires soon (tap, choose days)"},

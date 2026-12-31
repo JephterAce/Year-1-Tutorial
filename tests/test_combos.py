@@ -85,3 +85,23 @@ class T(unittest.TestCase):
   self.assertIsNone(app.get_sub(50,7))
   self.assertIn("Combo orders",app.admin_freebies_text())
 if __name__=="__main__":unittest.main()
+
+class Briefs(unittest.TestCase):
+ def setUp(self):
+  self.sent=[];self._s=app.send
+  app.send=lambda c,t,m=None,html_mode=True:self.sent.append((c,t,m)) or True
+ def tearDown(self):app.send=self._s
+ def test_every_offer_and_combo_has_indented_writeup(self):
+  for n,title,brief in app.offers_list():
+   self.assertGreater(len(brief),80,(n,title))
+  text=app.offers_text()
+  for n,title,brief in app.offers_list():
+   self.assertIn(f"    {n}. <b>{title}</b>\n        {brief}",text)
+  for key in app.COMBO_ORDER:
+   c=app.COMBO_PACKS[key]
+   self.assertGreater(len(c["brief"]),80,key)
+   self.assertIn(f"            {c['brief']}",text)  # indented under combo in Offers
+  app.do_combos(99);ct=self.sent[-1][1]
+  for i,key in enumerate(app.COMBO_ORDER,1):
+   c=app.COMBO_PACKS[key]
+   self.assertIn(f"    {i}. <b>{c['name']} - {app.naira(c['price'])}</b>\n        {c['brief']}\n        Free:",ct)

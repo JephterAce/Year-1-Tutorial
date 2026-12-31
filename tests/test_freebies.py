@@ -16,8 +16,8 @@ class T(unittest.TestCase):
   app.db("DELETE FROM freebies")
  def tearDown(self):app.send=self._s
 
- def test_no_live_combo_packs_offers_unchanged(self):
-  self.assertEqual(app.COMBO_PACKS,{})
+ def test_combo_packs_live_offers_unchanged(self):
+  self.assertEqual(len(app.COMBO_PACKS),5)
   self.assertEqual(len(app.offers_list()),8)
   self.assertEqual(app.grant_freebies_for_payment(11,1,"monthly","ref_none"),[])
 
@@ -71,6 +71,6 @@ class T(unittest.TestCase):
   text=app.admin_freebies_text()
   self.assertIn("Total granted: <b>1</b>",text);self.assertIn("Unused: <b>1</b>",text)
   kb=[b["text"] for row in app.admin_markup()["inline_keyboard"] for b in row]
-  self.assertTrue(any(t.startswith("Freebies (") for t in kb))
+  self.assertTrue(any(t.startswith("Freebies / Combos (") for t in kb))
 
 if __name__=="__main__":unittest.main()

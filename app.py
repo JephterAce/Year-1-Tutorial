@@ -127,7 +127,50 @@ for _lvl,_name,_price,_days in ((6,"Exam Crash Pass",PRICE_CRASH,7),(7,"Practica
 # "title": "..."}]}; after a VERIFIED payment for that plan the listed
 # freebies are granted automatically into the student's My Freebies
 # wallet. Freebies never expire.
-COMBO_PACKS = {}
+# Approved combo offers (Emmanuel, 2026-12-31): exact packs/prices/freebies
+# from combo-offers-fresh-2026-12-31.md (PSB section). Server-priced here;
+# the student never sets the amount. Sewes = SIWES (pronounced see-wess).
+COMBO_PACKS = {
+ "combo_carryover": {"name": "Carryover Clearance", "price": 5999, "days": 30,
+   "brief": "1 month of your level focused on your carryover courses + Fun Zone. That carryover no go hold you again.",
+   "freebies": [{"type":"carryover_study_plan","title":"Carryover study plan"},
+                {"type":"mock_exam_x2","title":"2 free mock exams"},
+                {"type":"viva_drills","title":"Free viva drills"},
+                {"type":"revision_checklist","title":"Revision checklist"}]},
+ "combo_lab": {"name": "Lab Report Saver", "price": 3499, "days": 30,
+   "brief": "Practical Mastery 1 month + report templates. Lab report wahala, sorted small-small.",
+   "freebies": [{"type":"viva_drills_x2","title":"2 free viva drills"},
+                {"type":"revision_checklist","title":"Revision checklist"},
+                {"type":"offline_taste","title":"Offline pack taste"},
+                {"type":"lab_badge","title":"Lab Report Saver badge"}]},
+ "combo_padi": {"name": "Read With Your Padi", "price": 11999, "days": 30,
+   "brief": "For two students: 1 month each + Fun Zone for both. Reading alone fit tire person - carry your padi join.",
+   "freebies": [{"type":"study_partner_plan","title":"Study-partner plan"},
+                {"type":"battle_pass","title":"Battle pass"},
+                {"type":"flashcards","title":"Free flashcards"},
+                {"type":"score_card","title":"Score card"}]},
+ "combo_sewes": {"name": "Sewes/Project Buddy", "price": 9999, "days": 60,
+   "brief": "Sewes/Project support 2 months + Fun Zone 2 months. Logbook, report, defence - we dey with you.",
+   "freebies": [{"type":"project_checklist","title":"Project checklist"},
+                {"type":"cv_clinic_taste","title":"CV clinic taste"},
+                {"type":"viva_drills","title":"Free viva drills"},
+                {"type":"certificate_showcase","title":"Certificate showcase"}]},
+ "combo_firstclass": {"name": "First Class Journey", "price": 24999, "days": 90,
+   "brief": "Semester 3 months + Fun Zone 3 months + personal study plan. First class no be luck, na plan.",
+   "freebies": [{"type":"mock_exam_x4","title":"4 free mock exams"},
+                {"type":"practical_templates","title":"Practical templates"},
+                {"type":"ai_tutor_extra","title":"AI Tutor extra questions"},
+                {"type":"certificate_taste","title":"Certificate taste"},
+                {"type":"side_hustle_kit","title":"Side Hustle kit"}]},
+}
+COMBO_ORDER = ["combo_carryover","combo_lab","combo_padi","combo_sewes","combo_firstclass"]
+# Course codes per year for hand/smart/surprise picks (real course maps).
+COMBO_COURSES = {
+ 1: "BIO101 BIO102 BIO103 BIO107 BIO108 BOT105 CHM101 CHM102 CHM107 CHM108 CHM132 CSC101 CSC107 GLY101 MTH101 MTH102 PHY101 PHY102 PHY107 PHY108".split(),
+ 2: "ANAT213 BCH201 BCH211 BIO201 CHM203 DEV204 FSB201 GEN211 MCB201 MOL206 MOR202 PHYS208 PRAC214 PSB201 PSB202 PSB203 PSB204 PSB205 PSB207 RES210 SEED212 SOIL201 STAT264 SUP201 SUP211 TAX212 TECH212 ZLY201".split(),
+ 3: "ANAT323 BIOT307 BRYO327 ECOL301 GEN301 HORT303 ITREP396 ITSEM398 MYC300 PHYCO308 PHYS304 PRAC314 SIWES311 STAT305 STOR306 SYST303 WEED307".split(),
+ 4: "ANAT403 AQUA418 BIOREM421 BIOS413 BIOT404 BREED401 CONS406 CONS410 CYTO411 ECON402 ECON408 EMB414 ENT415 ENTP400 ENVB413 ENVP417 ENVPHYS410 ETHNO416 EVOL409 FIELD403 GENO420 GROW415 LIMN407 MOL411 MOL417 MYC405 PALEO412 PATH401 POPECO402 POPECO404 PRAC414 PRAC424 PROJ412 REPRO413 SEM403 SEM409 SOIL402 TCUL400 VEG408 VIRO414".split(),
+}
 
 
 def package(level):
@@ -207,7 +250,7 @@ for _ddl in (
     "CREATE TABLE IF NOT EXISTS students (tg_id INTEGER PRIMARY KEY, full_name TEXT, gender TEXT, dob TEXT, age INTEGER, school TEXT, department TEXT, study_level INTEGER, state TEXT, phone TEXT, weak_courses TEXT, target TEXT, referral_source TEXT, profile_complete INTEGER DEFAULT 0, created TEXT, updated TEXT)",
     # Freebies: no expiry column by design - they never expire.
     "CREATE TABLE IF NOT EXISTS freebies (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, type TEXT, title TEXT, source_pack TEXT, payment_ref TEXT, granted_at TEXT, used_at TEXT, announced_at TEXT, announcement_count INTEGER DEFAULT 0, last_reminded_at TEXT, reminder_count INTEGER DEFAULT 0)",
-    "CREATE UNIQUE INDEX IF NOT EXISTS freebies_payment_type ON freebies(payment_ref, type) WHERE payment_ref IS NOT NULL AND payment_ref<>''",
+    "CREATE TABLE IF NOT EXISTS combo_orders (id INTEGER PRIMARY KEY AUTOINCREMENT, tg_id INTEGER, combo TEXT, year INTEGER, friend_id INTEGER, friend_year INTEGER, pick_style TEXT, picks TEXT DEFAULT '[]', swaps_used INTEGER DEFAULT 0, started INTEGER DEFAULT 0, payment_ref TEXT, status TEXT DEFAULT 'draft', created TEXT, updated TEXT)",
 ):
     db(_ddl)
 
@@ -245,7 +288,8 @@ def _migrate_db():
             ("refs", "days", "ALTER TABLE refs ADD COLUMN days INTEGER"),
             ("refs", "plan", "ALTER TABLE refs ADD COLUMN plan TEXT DEFAULT 'monthly'"),
             ("users", "last_active", "ALTER TABLE users ADD COLUMN last_active TEXT"),
-            ("commissions", "flagged", "ALTER TABLE commissions ADD COLUMN flagged TEXT")):
+            ("commissions", "flagged", "ALTER TABLE commissions ADD COLUMN flagged TEXT"),
+            ("refs", "combo_order_id", "ALTER TABLE refs ADD COLUMN combo_order_id INTEGER")):
         if col not in _columns(table):
             try:
                 db(ddl)
@@ -254,6 +298,10 @@ def _migrate_db():
     db("UPDATE subs SET level=1 WHERE level IS NULL")
     db("UPDATE refs SET level=1 WHERE level IS NULL")
     db("UPDATE payments SET level=1 WHERE level IS NULL")
+    # Freebies unique per student+payment+type (Padi grants both students
+    # from one payment). Recreate the old payment+type index if present.
+    db("DROP INDEX IF EXISTS freebies_payment_type")
+    db("CREATE UNIQUE INDEX IF NOT EXISTS freebies_user_payment_type ON freebies(tg_id, payment_ref, type) WHERE payment_ref IS NOT NULL AND payment_ref<>''")
 
 
 _migrate_db()
@@ -455,6 +503,8 @@ def ps_headers():
 
 
 def plan_terms(level, plan="monthly"):
+    if plan in COMBO_PACKS:
+        c = COMBO_PACKS[plan]; return c["price"], c["days"]
     pkg = package(level)
     if plan == "semester" and pkg["level"] in (1, 2, 3, 4):
         return PRICE_SEMESTER, DAYS_SEMESTER
@@ -463,7 +513,7 @@ def plan_terms(level, plan="monthly"):
     return pkg["price"], pkg["days"]
 
 
-def start_payment(tg_id, email, level=1, plan="monthly"):
+def start_payment(tg_id, email, level=1, plan="monthly", combo_order_id=None):
     recent = db("SELECT COUNT(*) c FROM refs WHERE tg_id=? AND created>?",
                 (tg_id, (now()-timedelta(hours=1)).isoformat()), "one")["c"]
     if recent >= 5:
@@ -473,6 +523,7 @@ def start_payment(tg_id, email, level=1, plan="monthly"):
     ref = f"sub_y{pkg['level']}_" + uuid.uuid4().hex[:16]
     body = {"email": email, "amount": price * 100, "currency": "NGN", "reference": ref,
             "metadata": {"telegram_id": tg_id, "level": pkg["level"], "plan": plan,
+                         "combo_order_id": combo_order_id or "",
                          "package": f"psb_year_{pkg['level']}"}}
     if BOT_USERNAME:
         body["callback_url"] = f"https://t.me/{BOT_USERNAME}"
@@ -484,8 +535,11 @@ def start_payment(tg_id, email, level=1, plan="monthly"):
     if not r.get("status"):
         print("initialize failed", r)
         return None
-    db("INSERT INTO refs (ref,tg_id,email,created,level,amount_kobo,days,plan) VALUES (?,?,?,?,?,?,?,?)",
-       (ref, tg_id, email, now().isoformat(), pkg["level"], price * 100, days, plan))
+    db("INSERT INTO refs (ref,tg_id,email,created,level,amount_kobo,days,plan,combo_order_id) VALUES (?,?,?,?,?,?,?,?,?)",
+       (ref, tg_id, email, now().isoformat(), pkg["level"], price * 100, days, plan, combo_order_id))
+    if combo_order_id:
+        db("UPDATE combo_orders SET payment_ref=?, status='awaiting_payment', updated=? WHERE id=? AND tg_id=?",
+           (ref, now().isoformat(), combo_order_id, tg_id))
     return r["data"]["authorization_url"]
 
 
@@ -531,25 +585,36 @@ def process_payment(ref):
     if db("UPDATE refs SET processed=1 WHERE ref=? AND processed=0", (ref,)) != 1:
         return "duplicate"
     uid, email = row["tg_id"], row["email"]
-    exp = grant(uid, paid_days, email, level=pkg["level"])
-    if (row["plan"] or "") == "bundle" and pkg["level"] in (1,2,3,4):
-        grant(uid, paid_days, email, level=FUNZONE_LEVEL)
+    plan = row["plan"] or "monthly"
+    if plan in COMBO_PACKS:
+        exp = combo_grants(uid, email, plan, row)
+    else:
+        exp = grant(uid, paid_days, email, level=pkg["level"])
+        if plan == "bundle" and pkg["level"] in (1,2,3,4):
+            grant(uid, paid_days, email, level=FUNZONE_LEVEL)
     channel = d.get("channel") or "n/a"
     db("INSERT OR IGNORE INTO payments (ref,tg_id,email,amount,channel,paid_at,level) VALUES (?,?,?,?,?,?,?)",
        (ref, uid, email, paid_price, channel, now().isoformat(), pkg["level"]))
-    send_access(uid, f"You are in, my friend. Payment confirmed, and your seat is secured.\n\nPackage: <b>{pkg['name']}</b>\n"
+    send_access(uid, f"You are in, my friend. Payment confirmed, and your seat is secured.\n\nPackage: <b>{esc(COMBO_PACKS[plan]['name']) if plan in COMBO_PACKS else pkg['name']}</b>\n"
                      f"Amount: {naira(paid_price)}\n"
                      f"Reference: <code>{esc(ref)}</code>\nAccess until: <b>{fdate(exp)}</b>", level=pkg["level"])
     try:
-        grant_freebies_for_payment(uid, pkg["level"], row["plan"] or "monthly", ref)
+        grant_freebies_for_payment(uid, pkg["level"], plan, ref)
+        if plan == "combo_padi":
+            _ord = combo_order(row["combo_order_id"]) if "combo_order_id" in row.keys() else None
+            if _ord and _ord["friend_id"]:
+                grant_freebies_for_payment(_ord["friend_id"], pkg["level"], plan, ref)
+        if plan in COMBO_PACKS:
+            combo_paid_announce(uid, plan, row)
     except Exception:
         err_alert("freebie grant")  # payment/access already granted; never fail it
     reward_referral(uid, pkg["level"], paid_price, ref)
     if pkg["level"] in (1,2,3,4):
         send(uid, UNMUTE_NOTICE)
         send(uid, BIRTHDAY_ASK)
-        funzone_upsell(uid)
-    alert_admins(f"\U0001F4B0 <b>Payment received</b>: {naira(paid_price)} ({pkg['name']})\n"
+        if plan not in COMBO_PACKS:
+            funzone_upsell(uid)
+    alert_admins(f"\U0001F4B0 <b>Payment received</b>: {naira(paid_price)} ({esc(COMBO_PACKS[plan]['name']) if plan in COMBO_PACKS else pkg['name']})\n"
                  f"Student: {label(uid)} (<code>{uid}</code>)\n"
                  f"Email: {esc(email)}\nVia: {esc(channel)}\nActive until: {fdate(exp)}")
     return "ok"
@@ -679,7 +744,7 @@ def grant_freebie(uid, ftype, source_pack="", payment_ref="", title="", announce
     if not uid or not ftype:
         return None
     if payment_ref:
-        old = db("SELECT * FROM freebies WHERE payment_ref=? AND type=?", (payment_ref, ftype), "one")
+        old = db("SELECT * FROM freebies WHERE tg_id=? AND payment_ref=? AND type=?", (uid, payment_ref, ftype), "one")
         if old:
             return None
     try:
@@ -708,7 +773,7 @@ def grant_freebies_for_payment(uid, level, plan, ref):
     """Post-verified-payment hook: auto-grant a combo pack's freebies.
     No live packs are defined yet, so today this grants nothing."""
     pack = combo_pack_definition(level, plan)
-    items = pack.get("freebies") or []
+    items = pack.get("freebies") or []  # auto-grant into My Freebies, never expire
     granted = []
     for item in items:
         if isinstance(item, dict):
@@ -721,6 +786,293 @@ def grant_freebies_for_payment(uid, level, plan, ref):
     if granted:
         announce_freebies(uid, granted)  # immediate announcement, more than once via daily job
     return granted
+
+
+# ============================ Combo offers ============================
+_combo_state = {}   # uid -> order_id while typing friend username
+
+def combo_order(oid):
+    try: oid = int(oid)
+    except (TypeError, ValueError): return None
+    return db("SELECT * FROM combo_orders WHERE id=?", (oid,), "one")
+
+def _combo_picks(order):
+    try: return list(json.loads(order["picks"] or "[]"))
+    except Exception: return []
+
+def _combo_save(order_id, **kw):
+    kw["updated"] = now().isoformat()
+    sets = ", ".join(f"{k}=?" for k in kw)
+    db(f"UPDATE combo_orders SET {sets} WHERE id=?", tuple(kw.values()) + (order_id,))
+
+def combo_level(order):
+    return {"combo_lab": PRACTICAL_LEVEL, "combo_sewes": SIWES_LEVEL}.get(
+        order["combo"], order["year"] or 1)
+
+def do_combos(uid):
+    lines = ["<b>COMBOS - fresh packs, no long story</b>", "",
+             "Pick one, choose your year and courses your own way, pay once. "
+             "Freebies land in <b>My Freebies</b> automatically, I go remind you again and again, and they <b>never expire</b>.", ""]
+    rows = []
+    for i, key in enumerate(COMBO_ORDER, 1):
+        c = COMBO_PACKS[key]
+        lines.append(f"    {i}. <b>{c['name']} - {naira(c['price'])}</b>")
+        lines.append(f"        {c['brief']}")
+        lines.append("        Free: " + ", ".join(f["title"].lower() for f in c["freebies"]) + ".")
+        rows.append([{"text": f"{i} {c['name']} {naira(c['price'])}", "callback_data": f"combo:start:{key}"}])
+    lines += ["", "You fit pick courses by hand, make we pick your weak ones (smart pick), or surprise pick. "
+              "Before you start using am, you fit swap 1-2 courses - no wahala."]
+    rows.append([{"text": "Back to Offers 1-8", "callback_data": "stu:offers"}])
+    send(uid, "\n".join(lines), {"inline_keyboard": rows})
+
+def combo_start(uid, key):
+    if key not in COMBO_PACKS:
+        do_combos(uid); return
+    db("INSERT INTO combo_orders (tg_id,combo,created,updated) VALUES (?,?,?,?)",
+       (uid, key, now().isoformat(), now().isoformat()))
+    oid = db("SELECT MAX(id) m FROM combo_orders WHERE tg_id=?", (uid,), "one")["m"]
+    c = COMBO_PACKS[key]
+    years = (3, 4) if key == "combo_sewes" else (1, 2, 3, 4)
+    send(uid, f"<b>{c['name']} - {naira(c['price'])}</b>\n{c['brief']}\n\nFirst, which year you dey?",
+         {"inline_keyboard": [[{"text": f"Year {y}", "callback_data": f"combo:year:{oid}:{y}"} for y in years],
+                              [{"text": "Back to Combos", "callback_data": "combo:list"}]]})
+
+def combo_year(uid, oid, year, friend=False):
+    o = combo_order(oid)
+    if not o or o["tg_id"] != uid or o["status"] == "paid": return
+    if friend:
+        _combo_save(oid, friend_year=year)
+        _combo_state[uid] = oid
+        send(uid, "Now type your padi Telegram <b>@username</b> (or their Telegram ID number). "
+                  "Make sure dem don open this bot and tap Start first, so I fit find dem. /cancel to stop.")
+        return
+    _combo_save(oid, year=year)
+    if o["combo"] == "combo_padi" and not o["friend_year"]:
+        send(uid, "Your year don set. Which year your padi dey?",
+             {"inline_keyboard": [[{"text": f"Year {y}", "callback_data": f"combo:fyear:{oid}:{y}"} for y in (1,2,3,4)]]})
+        return
+    combo_pick_style(uid, oid)
+
+def combo_friend_text(uid, text):
+    oid = _combo_state.get(uid); o = combo_order(oid) if oid else None
+    if not o or o["tg_id"] != uid:
+        _combo_state.pop(uid, None); return False
+    q = text.strip()
+    row = None
+    if q.lstrip("@").isdigit():
+        row = db("SELECT tg_id FROM users WHERE tg_id=?", (int(q.lstrip("@")),), "one")
+    elif q.startswith("@") or re.fullmatch(r"[A-Za-z0-9_]{3,}", q):
+        row = db("SELECT tg_id FROM users WHERE lower(username)=?", (q.lstrip("@").lower(),), "one")
+    if not row:
+        send(uid, "I no fit find your padi yet. Tell dem make dem open @Ustpaymentbot, tap Start, then type their @username here again.")
+        return True
+    if row["tg_id"] == uid:
+        send(uid, "Na yourself be that o. Type your padi own @username - two students, two seats.")
+        return True
+    _combo_state.pop(uid, None)
+    _combo_save(oid, friend_id=row["tg_id"])
+    send(uid, f"Padi locked in: {label(row['tg_id'])}. Una two go enter together.")
+    combo_pick_style(uid, oid)
+    return True
+
+def combo_pick_style(uid, oid):
+    o = combo_order(oid); c = COMBO_PACKS[o["combo"]]
+    send(uid, f"<b>{c['name']}</b> - now choose your focus courses, your way:\n\n"
+              "    1. <b>Hand pick:</b> tap the courses yourself.\n"
+              "    2. <b>Smart pick:</b> we pick your weak ones for you.\n"
+              "    3. <b>Surprise pick:</b> we surprise you with a strong mix.\n\n"
+              "Any style, you fit swap 1-2 courses before you start using am.",
+         {"inline_keyboard": [[{"text": "Hand pick - I go tap am", "callback_data": f"combo:style:{oid}:hand"}],
+                              [{"text": "Smart pick - my weak ones", "callback_data": f"combo:style:{oid}:smart"}],
+                              [{"text": "Surprise pick", "callback_data": f"combo:style:{oid}:surprise"}]]})
+
+def _smart_picks(uid, year):
+    courses = COMBO_COURSES.get(year, [])
+    weak = []
+    r = db("SELECT weak_courses FROM students WHERE tg_id=?", (uid,), "one")
+    if r and r["weak_courses"]:
+        weak = [w.upper() for w in re.findall(r"[A-Za-z]{2,6}\d{3}", r["weak_courses"])]
+    picks = [w for w in weak if w in courses]
+    for c in courses:
+        if len(picks) >= 4: break
+        if c not in picks: picks.append(c)
+    return picks[:4]
+
+def combo_style(uid, oid, style):
+    o = combo_order(oid)
+    if not o or o["tg_id"] != uid or o["status"] == "paid": return
+    year = o["year"] or 1
+    if style == "hand":
+        _combo_save(oid, pick_style="hand", picks="[]")
+        combo_hand(uid, oid); return
+    if style == "smart":
+        picks = _smart_picks(uid, year)
+    else:
+        style = "surprise"
+        picks = random.Random(oid * 7919 + uid).sample(COMBO_COURSES.get(year, []),
+                                                        min(4, len(COMBO_COURSES.get(year, []))))
+    _combo_save(oid, pick_style=style, picks=json.dumps(picks))
+    combo_summary(uid, oid)
+
+def combo_hand(uid, oid):
+    o = combo_order(oid); picks = _combo_picks(o)
+    courses = COMBO_COURSES.get(o["year"] or 1, [])
+    rows = []
+    for i in range(0, len(courses), 3):
+        rows.append([{"text": ("[x] " if c in picks else "") + c,
+                      "callback_data": f"combo:course:{oid}:{c}"} for c in courses[i:i+3]])
+    rows.append([{"text": f"Done - {len(picks)} picked (max 4)", "callback_data": f"combo:done:{oid}"}])
+    send(uid, f"Tap your focus courses, max 4. Picked: <b>{esc(', '.join(picks) or 'none yet')}</b>",
+         {"inline_keyboard": rows})
+
+def combo_course(uid, oid, course):
+    o = combo_order(oid)
+    if not o or o["tg_id"] != uid or o["status"] == "paid": return
+    picks = _combo_picks(o)
+    if course in picks: picks.remove(course)
+    elif len(picks) < 4: picks.append(course)
+    else:
+        send(uid, "4 don full, my friend. Tap one picked course to remove am first."); return
+    _combo_save(oid, picks=json.dumps(picks))
+    combo_hand(uid, oid)
+
+def combo_summary(uid, oid):
+    o = combo_order(oid); c = COMBO_PACKS[o["combo"]]; picks = _combo_picks(o)
+    if not picks:
+        send(uid, "Pick at least 1 course first, make the pack focus well."); combo_hand(uid, oid); return
+    friend = f"\nPadi: {label(o['friend_id'])} (Year {o['friend_year']})" if o["friend_id"] else ""
+    send(uid, f"<b>{c['name']} - {naira(c['price'])}</b>\n{c['brief']}\n\n"
+              f"Year: <b>{o['year']}</b>{friend}\nPick style: <b>{esc(o['pick_style'] or '')}</b>\n"
+              f"Focus courses: <b>{esc(', '.join(picks))}</b>\n"
+              "Freebies (auto, never expire): " + ", ".join(f["title"] for f in c["freebies"]) + "\n\n"
+              "Before you start using am after payment, you fit swap 1-2 courses from My Combos.",
+         {"inline_keyboard": [[{"text": f"Pay {naira(c['price'])}", "callback_data": f"combo:pay:{oid}"}],
+                              [{"text": "Change picks", "callback_data": f"combo:style2:{oid}"}],
+                              [{"text": "Back to Combos", "callback_data": "combo:list"}]]})
+
+def combo_grants(uid, email, plan, row):
+    """Verified-payment grants per combo. Returns buyer expiry date."""
+    o = combo_order(row["combo_order_id"]) if "combo_order_id" in row.keys() else None
+    year = (o["year"] if o and o["year"] else level_of(row))
+    days = COMBO_PACKS[plan]["days"]
+    if plan == "combo_lab":
+        exp = grant(uid, days, email, level=PRACTICAL_LEVEL)
+    elif plan == "combo_sewes":
+        exp = grant(uid, days, email, level=SIWES_LEVEL)
+        grant(uid, days, email, level=FUNZONE_LEVEL)
+    elif plan == "combo_padi":
+        exp = grant(uid, days, email, level=year)
+        grant(uid, days, email, level=FUNZONE_LEVEL)
+        if o and o["friend_id"]:
+            fexp = grant(o["friend_id"], days, None, level=o["friend_year"] or year)
+            grant(o["friend_id"], days, None, level=FUNZONE_LEVEL)
+            send_access(o["friend_id"],
+                        f"Good news, my friend. Your padi {label(uid)} don pay for <b>Read With Your Padi</b> "
+                        f"and your seat don open.\n\nYear {o['friend_year'] or year} + Fun Zone until <b>{fdate(fexp)}</b>. "
+                        "Your freebies dey your My Freebies wallet - dem never expire.",
+                        level=o["friend_year"] or year)
+    else:  # carryover 30d, first class 90d: level + Fun Zone
+        exp = grant(uid, days, email, level=year)
+        grant(uid, days, email, level=FUNZONE_LEVEL)
+    if o:
+        _combo_save(o["id"], status="paid", payment_ref=row["ref"])
+    return exp
+
+def combo_paid_announce(uid, plan, row):
+    o = combo_order(row["combo_order_id"]) if "combo_order_id" in row.keys() else None
+    c = COMBO_PACKS[plan]
+    picks = _combo_picks(o) if o else []
+    send(uid, f"<b>{c['name']} don land.</b> Focus courses: <b>{esc(', '.join(picks) or 'your year')}</b>.\n"
+              "Your freebies don enter <b>My Freebies</b> automatically - I go remind you again and again while dem never use, and dem <b>never expire</b>.\n\n"
+              "Before you start: you fit swap 1-2 courses. Tap <b>My Combos</b> to swap, or tap Start using when you ready (swaps lock after that).",
+         {"inline_keyboard": [[{"text": "My Combos - swap / start", "callback_data": "combo:my"}],
+                              [{"text": "Open My Freebies", "callback_data": "stu:freebies"}]]})
+
+def do_my_combos(uid):
+    rows = db("SELECT * FROM combo_orders WHERE tg_id=? AND status='paid' ORDER BY id DESC", (uid,), "all")
+    if not rows:
+        send(uid, "<b>My Combos</b>\n\nNo combo pack yet, my friend. Tap below, pick one wey fit your level and pocket.",
+             {"inline_keyboard": [[{"text": "See Combos", "callback_data": "combo:list"}],
+                                  [{"text": "See Offers 1-8", "callback_data": "stu:offers"}]]})
+        return
+    for o in rows:
+        c = COMBO_PACKS[o["combo"]]; picks = _combo_picks(o)
+        swaps_left = max(0, 2 - (o["swaps_used"] or 0))
+        state = "started - swaps locked" if o["started"] else f"not started - {swaps_left} swap(s) left"
+        kb = []
+        if not o["started"] and swaps_left:
+            kb.append([{"text": "Swap a course", "callback_data": f"combo:swap:{o['id']}"}])
+        if not o["started"]:
+            kb.append([{"text": "Start using", "callback_data": f"combo:begin:{o['id']}"}])
+        kb.append([{"text": "Open My Freebies", "callback_data": "stu:freebies"}])
+        send(uid, f"<b>{c['name']}</b> - Year {o['year']}\nFocus courses: <b>{esc(', '.join(picks))}</b>\n"
+                  f"Pick style: {esc(o['pick_style'] or '-')}\nStatus: {state}",
+             {"inline_keyboard": kb})
+
+def combo_swap_menu(uid, oid):
+    o = combo_order(oid)
+    if not o or o["tg_id"] != uid or o["status"] != "paid" or o["started"] or (o["swaps_used"] or 0) >= 2:
+        send(uid, "Swaps don lock for this pack, my friend - either you don start, or 2 swaps don finish.")
+        do_my_combos(uid); return
+    picks = _combo_picks(o)
+    send(uid, "Which course you wan comot? Tap am, then tap the replacement.",
+         {"inline_keyboard": [[{"text": f"Remove {c}", "callback_data": f"combo:swapout:{oid}:{c}"}] for c in picks]
+          + [[{"text": "Back to My Combos", "callback_data": "combo:my"}]]})
+
+def combo_swap_out(uid, oid, course):
+    o = combo_order(oid)
+    if not o or o["tg_id"] != uid: return
+    picks = _combo_picks(o)
+    repl = [c for c in COMBO_COURSES.get(o["year"] or 1, []) if c not in picks]
+    rows = []
+    for i in range(0, len(repl), 3):
+        rows.append([{"text": c, "callback_data": f"combo:swapin:{oid}:{course}:{c}"} for c in repl[i:i+3]])
+    send(uid, f"Replace <b>{esc(course)}</b> with which one? Tap am.",
+         {"inline_keyboard": rows})
+
+def combo_swap_in(uid, oid, old, new):
+    o = combo_order(oid)
+    if not o or o["tg_id"] != uid or o["status"] != "paid" or o["started"] or (o["swaps_used"] or 0) >= 2:
+        send(uid, "Swaps don lock for this pack, my friend."); return
+    picks = _combo_picks(o)
+    if old not in picks or new in picks or new not in COMBO_COURSES.get(o["year"] or 1, []):
+        send(uid, "That swap no clear. Open My Combos and try again."); return
+    picks[picks.index(old)] = new
+    _combo_save(oid, picks=json.dumps(picks), swaps_used=(o["swaps_used"] or 0) + 1)
+    audit(uid, "combo_swap", uid, f"order {oid}: {old}->{new}")
+    send(uid, f"Swap done: <b>{esc(old)}</b> comot, <b>{esc(new)}</b> enter. "
+              f"Swaps left: <b>{max(0, 1 - (o['swaps_used'] or 0))}</b>. Focus now: <b>{esc(', '.join(picks))}</b>")
+    do_my_combos(uid)
+
+def combo_begin(uid, oid):
+    o = combo_order(oid)
+    if not o or o["tg_id"] != uid or o["status"] != "paid": return
+    _combo_save(oid, started=1)
+    send(uid, "You don start. Swaps don lock, but your freebies still dey My Freebies and dem never expire. "
+              "Read small-small every day - na so first class dey happen.")
+    do_my_combos(uid)
+
+def handle_combo_callback(uid, data):
+    parts = data.split(":")
+    what = parts[1] if len(parts) > 1 else ""
+    if what == "list": do_combos(uid)
+    elif what == "my": do_my_combos(uid)
+    elif what == "start": combo_start(uid, parts[2])
+    elif what == "year": combo_year(uid, int(parts[2]), int(parts[3]))
+    elif what == "fyear": combo_year(uid, int(parts[2]), int(parts[3]), friend=True)
+    elif what == "style": combo_style(uid, int(parts[2]), parts[3])
+    elif what == "style2": combo_pick_style(uid, int(parts[2]))
+    elif what == "course": combo_course(uid, int(parts[2]), parts[3])
+    elif what == "done": combo_summary(uid, int(parts[2]))
+    elif what == "pay":
+        o = combo_order(int(parts[2]))
+        if o and o["tg_id"] == uid and o["status"] != "paid":
+            do_pay(uid, level=combo_level(o), plan=o["combo"], combo_order_id=o["id"])
+    elif what == "swap": combo_swap_menu(uid, int(parts[2]))
+    elif what == "swapout": combo_swap_out(uid, int(parts[2]), parts[3])
+    elif what == "swapin": combo_swap_in(uid, int(parts[2]), parts[3], parts[4])
+    elif what == "begin": combo_begin(uid, int(parts[2]))
+
 
 def do_freebies(uid):
     rows = freebies_of(uid)
@@ -799,8 +1151,18 @@ def admin_freebies_text():
                          f"{esc(_freebie_title(r['type'], r['title']))} - {state} - "
                          f"from {esc(r['source_pack'] or '-')} - granted {(r['granted_at'] or '')[:10]}")
     else:
-        lines.append("\nNone granted yet, Emmanuel. The engine is ready; freebies appear here "
-                     "automatically once an approved combo pack carries them.")
+        lines.append("\nNone granted yet, Emmanuel.")
+    try:
+        co = db("SELECT status, COUNT(*) n FROM combo_orders GROUP BY status", (), "all")
+        lines.append("\n<b>Combo orders:</b> " + (", ".join(f"{r['status']} {r['n']}" for r in co) or "none yet"))
+        recent_co = db("SELECT * FROM combo_orders ORDER BY id DESC LIMIT 10", (), "all")
+        for r in recent_co:
+            lines.append(f"    #{r['id']} {esc(COMBO_PACKS.get(r['combo'],{}).get('name',r['combo']))} - "
+                         f"{label(r['tg_id'])} - Year {r['year'] or '-'} - {r['status']} - "
+                         f"picks {esc(', '.join(_combo_picks(r)) or '-')} - swaps {r['swaps_used'] or 0}/2"
+                         + (" - started" if r["started"] else ""))
+    except Exception:
+        pass
     return "\n".join(lines)
 
 def _fz_card_seen(uid):
@@ -855,8 +1217,11 @@ def onboarding_text(name="friend"):
       "<b>Offers:</b> every package sits in one numbered list in this bot. Tap Offers, read numbers 1 to 8, "
       "then tap a number or type it, for example 1 or 1,4. Semester is best value, Bundle is your year plus Fun Zone, "
       "Exam Crash is 7 focused exam days, Practical Mastery fixes practical reports, SIWES/Project Support guides Years 3-4 logbook, report and defence.\n\n"
-      "<b>My Freebies:</b> your wallet in this bot. When a combo pack carries freebies, they land there "
-      "automatically after verified payment, are announced more than once, and never expire.\n\n"
+      "<b>Combos:</b> inside Offers, tap Combos for 5 fresh packs - Carryover Clearance, Lab Report Saver, "
+      "Read With Your Padi, Sewes/Project Buddy, First Class Journey. Pick courses by hand, smart pick or surprise, "
+      "swap 1-2 before you start.\n"
+      "<b>My Freebies:</b> your wallet in this bot. Combo freebies land there "
+      "automatically after verified payment, are announced more than once, reminded frequently, and never expire.\n\n"
       "Now choose your year below, or tap Offers to compare everything first.")
 
 def _explainer_seen(uid):
@@ -942,13 +1307,14 @@ def do_start(uid, frm):
         try: prompt_profile(uid)
         except Exception: pass
 
-def ask_email(uid, level=1, plan="monthly"):
-    awaiting_email[uid] = (package(level)["level"], plan)
-    send(uid, f"Almost there. Type the email address for your {package(level)['name']} payment receipt, so your proof of payment reaches you safely.",
+def ask_email(uid, level=1, plan="monthly", combo_order_id=None):
+    awaiting_email[uid] = (package(level)["level"], plan, combo_order_id) if combo_order_id else (package(level)["level"], plan)
+    name = COMBO_PACKS[plan]["name"] if plan in COMBO_PACKS else package(level)["name"]
+    send(uid, f"Almost there. Type the email address for your {name} payment receipt, so your proof of payment reaches you safely.",
          main_keyboard(uid))
 
 
-def do_pay(uid, email=None, level=None, plan="monthly"):
+def do_pay(uid, email=None, level=None, plan="monthly", combo_order_id=None):
     if level is None:
         choose_level(uid)
         return
@@ -957,7 +1323,7 @@ def do_pay(uid, email=None, level=None, plan="monthly"):
     if not valid_email(email):
         if email:
             send(uid, "Hmm, that email does not look complete. Check it well, my friend, so your receipt does not go to the wrong place.")
-        ask_email(uid, pkg["level"], plan)
+        ask_email(uid, pkg["level"], plan, combo_order_id)
         return
     save_email(uid, email)
     awaiting_email.pop(uid, None)
@@ -967,11 +1333,12 @@ def do_pay(uid, email=None, level=None, plan="monthly"):
         note = (f"Good news: you are active for Year {pkg['level']} until <b>{fdate(parse_date(row['expiry']))}</b>. "
                 f"Renewing now <b>adds {pkg['days']} days on top</b>, so you lose nothing.\n\n")
     price, days = plan_terms(pkg["level"], plan)
-    url = start_payment(uid, email, level=pkg["level"], plan=plan)
+    url = start_payment(uid, email, level=pkg["level"], plan=plan, combo_order_id=combo_order_id)
     if not url:
         send(uid, "Sorry, my friend, the payment link did not open just now. Give it one minute and try again; your place is still here.", main_keyboard(uid))
         return
-    send(uid, note + f"One tap and you are inside. Pay <b>{naira(price)}</b> for <b>{pkg['name']}</b> "
+    _pname = COMBO_PACKS[plan]["name"] if plan in COMBO_PACKS else pkg["name"]
+    send(uid, note + f"One tap and you are inside. Pay <b>{naira(price)}</b> for <b>{_pname}</b> "
                      f"({days} days). Card, bank transfer and USSD all work.\n"
                      f"Receipt email: {esc(email)}\n\nAfter paying, your join links "
                      "arrive here automatically. If they do not show up within a few minutes, tap <b>I have paid</b> and I will check for you.",
@@ -1078,6 +1445,7 @@ def do_help(uid):
               "<b>Your voice matters.</b> Tap <b>Suggest a topic</b> or type /suggest to tell us the course or topic you need most. We read every one and build what students ask for.\n\n"
               "<b>Your profile:</b> tap <b>My profile</b> or /profile so we know your name, level, school and weak courses and can guide you personally. It never blocks your access.\n\n"
               "<b>Fun Zone:</b> tap your avatar <b>Fun Zone</b> button below anytime - it is always on your keyboard - then tap <b>CHOOSE MY AVATAR</b> first and <b>BEGIN YOUR JOURNEY</b> on the card that pops up. Privacy: Telegram Settings, Privacy and Security, Phone Number Nobody, Forwarded Messages Nobody. Free daily quiz, leaderboard and study partner first; CBT drills, battles and AI Tutor on the Pass.\n\n"
+              "<b>Combos:</b> tap <b>Offers</b>, then <b>Combos</b> - 5 fresh packs with freebies. /combos opens them, /mycombos shows your pack, swaps and start button.\n\n"
               "<b>My Freebies:</b> tap <b>My Freebies</b> or /freebies for your wallet. Combo-pack freebies land there automatically after verified payment and never expire; I remind you while any is unused.\n\n"
               "<b>Reminders:</b> I will gently remind you before each level ends and for a few days after, so access never catches you unawares."
               + (f"\n\nNeed a human? {esc(SUPPORT)}" if SUPPORT else ""), support_markup())
@@ -1114,7 +1482,8 @@ def offers_text():
     for n, title, brief in offers_list():
         lines.append(f"    {n}. <b>{title}</b>")
         lines.append(f"        {brief}")
-    lines += ["", "My honest advice: number <b>1</b> if you want peace all semester, number <b>3</b> if you want lessons plus drilling, and number <b>8</b> if you want your reading to start paying you back."]
+    lines += ["", "<b>Combos:</b> 5 fresh packs (Carryover Clearance, Lab Report Saver, Read With Your Padi, Sewes/Project Buddy, First Class Journey) with freebies wey never expire. Tap <b>Combos</b> below - no crowd, na their own small corner.",
+              "", "My honest advice: number <b>1</b> if you want peace all semester, number <b>3</b> if you want lessons plus drilling, and number <b>8</b> if you want your reading to start paying you back."]
     return "\n".join(lines)
 
 def offers_markup():
@@ -1124,6 +1493,7 @@ def offers_markup():
     for i in range(0, 8, 2):
         rows.append([{"text": labels[i], "callback_data": f"offer:{i+1}"},
                      {"text": labels[i+1], "callback_data": f"offer:{i+2}"}])
+    rows.append([{"text": "Combos - 5 fresh packs + freebies", "callback_data": "combo:list"}])
     return {"inline_keyboard": rows}
 
 def do_offers(uid):
@@ -1489,7 +1859,7 @@ def admin_markup():
          {"text": "Backup", "callback_data": "a:backup"}],
         [{"text": "Announce new drop", "callback_data": "a:newdrop"},
          {"text": "Side Hustle payouts", "callback_data": "a:payouts"}],
-        [{"text": f"Freebies ({freebie_counts()['unused']} unused)", "callback_data": "a:freebies"}]]}
+        [{"text": f"Freebies / Combos ({freebie_counts()['unused']} unused)", "callback_data": "a:freebies"}]]}
 
 def _cancel_markup(rows):
     return {"inline_keyboard": rows + [[{"text": "Cancel", "callback_data": "adm:cancel"}]]}
@@ -4216,6 +4586,8 @@ def on_message(msg):
             do_explainer(uid)
         elif param == "freebies":
             do_freebies(uid)
+        elif param == "combos":
+            do_combos(uid)
         else:
             do_start(uid, frm)
     elif cmd == "/profile" or text == PROFILE_BTN:
@@ -4238,6 +4610,10 @@ def on_message(msg):
         do_explainer(uid)
     elif cmd == "/freebies" or text == FREEBIES_BTN:
         do_freebies(uid)
+    elif cmd == "/combos" or text.lower() == "combos":
+        do_combos(uid)
+    elif cmd == "/mycombos":
+        do_my_combos(uid)
     elif cmd == "/birthday":
         do_birthday(uid)
     elif cmd == "/quiz":
@@ -4303,7 +4679,7 @@ def on_message(msg):
         do_contact(uid)
     elif cmd == "/cancel":
         awaiting_email.pop(uid, None); _suggest_state.pop(uid, None); _profile_state.pop(uid, None)
-        _awaiting.pop(uid, None); _payout_state.pop(uid,None); _reject_state.pop(uid,None)
+        _awaiting.pop(uid, None); _payout_state.pop(uid,None); _reject_state.pop(uid,None); _combo_state.pop(uid, None)
         _admin_state.pop(uid, None)
         if uid in ADMIN_IDS:
             send(uid, "Cancelled, Emmanuel. Nothing was changed. What next?", admin_markup())
@@ -4313,6 +4689,8 @@ def on_message(msg):
         admin_command(uid, cmd, rest, arg_text)
     elif uid in _profile_state and handle_profile_text(uid, text):
         pass
+    elif uid in _combo_state:
+        combo_friend_text(uid, text)
     elif uid in _suggest_state:
         save_suggestion(uid, _suggest_state.pop(uid), text)
     elif _awaiting.get(uid) == "birthday_date":
@@ -4330,9 +4708,10 @@ def on_message(msg):
     elif uid in awaiting_email:
         email = text.strip().lower()
         if valid_email(email):
-            lvl, plan = awaiting_email.get(uid, (1, "monthly")) if isinstance(
-                awaiting_email.get(uid), tuple) else (awaiting_email.get(uid, 1), "monthly")
-            do_pay(uid, email, level=lvl, plan=plan)
+            _ae = awaiting_email.get(uid, (1, "monthly"))
+            lvl, plan = (_ae[0], _ae[1]) if isinstance(_ae, tuple) else (_ae, "monthly")
+            do_pay(uid, email, level=lvl, plan=plan,
+                   combo_order_id=_ae[2] if isinstance(_ae, tuple) and len(_ae) > 2 else None)
             offer_continue_prompt(uid)
         else:
             send(uid, "That does not look like an email, my friend. Please type it again, e.g. name@gmail.com (or /cancel).")
@@ -4365,6 +4744,8 @@ def on_callback(cq):
         _p = data.split(":"); offer_year_chosen(uid, int(_p[2]), int(_p[3]))
     elif data.startswith("offer:"):
         choose_offers(uid, [int(data.split(":")[1])])
+    elif data.startswith("combo:"):
+        handle_combo_callback(uid, data)
     elif data == "bundle:choose":
         send(uid,f"<b>Year + Fun Zone Bundle - {naira(PRICE_BUNDLE)}/month</b>\nYear package {naira(4999)} + Fun Zone {naira(PRICE_FUNZONE)} = {naira(4999+PRICE_FUNZONE)} separately. Bundle saves you {naira(4999+PRICE_FUNZONE-PRICE_BUNDLE)} every month. Choose your year:",
           {"inline_keyboard":[[{"text":f"Year {l} + Fun Zone {naira(PRICE_BUNDLE)}","callback_data":f"pay:{l}:bundle"}] for l in (1,2,3,4)]})

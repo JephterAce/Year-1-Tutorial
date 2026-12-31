@@ -30,7 +30,8 @@ class T(unittest.TestCase):
   self.assertEqual(len(app.offers_list()),8)
   self.assertIn("12,999",app.offers_text());self.assertIn("Combos",app.offers_text())
   app.do_combos(1);t=self.sent[-1][1]
-  for x in ("Carryover Clearance","5,999","Lab Report Saver","3,499","Read With Your Padi","11,999","Sewes/Project Buddy","9,999","First Class Journey","24,999","never expire","swap 1-2"):self.assertIn(x,t)
+  for x in ("Carryover Clearance","5,999","Lab Report Saver","3,499","Read With Your Padi","11,999","SIWES/Project Buddy","9,999","First Class Journey","24,999","never expire","swap 1-2"):self.assertIn(x,t)
+  self.assertNotIn("Sewes",t);self.assertNotIn("Sewes",app.offers_text())  # written SIWES caps; Sewes is spoken only
  def test_hand_smart_surprise_picks_recorded(self):
   app.combo_start(10,"combo_carryover");oid=app.db("SELECT MAX(id) m FROM combo_orders WHERE tg_id=10",(),"one")["m"]
   app.combo_year(10,oid,2);app.combo_style(10,oid,"hand")

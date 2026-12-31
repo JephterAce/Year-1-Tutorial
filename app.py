@@ -129,7 +129,7 @@ for _lvl,_name,_price,_days in ((6,"Exam Crash Pass",PRICE_CRASH,7),(7,"Practica
 # wallet. Freebies never expire.
 # Approved combo offers (Emmanuel, 2026-12-31): exact packs/prices/freebies
 # from combo-offers-fresh-2026-12-31.md (PSB section). Server-priced here;
-# the student never sets the amount. Sewes = SIWES (pronounced see-wess).
+# the student never sets the amount. Written SIWES; spoken pronunciation Sewes (see-wess).
 COMBO_PACKS = {
  "combo_carryover": {"name": "Carryover Clearance", "price": 5999, "days": 30,
    "brief": "For students wey carryover dey worry: 1 month of your full level (audio, notes, video aids, community, materials channel) focused on your carryover courses, plus Fun Zone drilling for 1 month. Pick your carryover courses by hand, smart pick or surprise.",
@@ -149,8 +149,8 @@ COMBO_PACKS = {
                 {"type":"battle_pass","title":"Battle pass"},
                 {"type":"flashcards","title":"Free flashcards"},
                 {"type":"score_card","title":"Score card"}]},
- "combo_sewes": {"name": "Sewes/Project Buddy", "price": 9999, "days": 60,
-   "brief": "For Years 3-4: Sewes/Project support for 2 months (logbook, report, seminar, defence and project guidance) plus Fun Zone for 2 months to keep drilling while you work.",
+ "combo_sewes": {"name": "SIWES/Project Buddy", "price": 9999, "days": 60,
+   "brief": "For Years 3-4: SIWES/Project support for 2 months (logbook, report, seminar, defence and project guidance) plus Fun Zone for 2 months to keep drilling while you work.",
    "freebies": [{"type":"project_checklist","title":"Project checklist"},
                 {"type":"cv_clinic_taste","title":"CV clinic taste"},
                 {"type":"viva_drills","title":"Free viva drills"},
@@ -1218,7 +1218,7 @@ def onboarding_text(name="friend"):
       "then tap a number or type it, for example 1 or 1,4. Semester is best value, Bundle is your year plus Fun Zone, "
       "Exam Crash is 7 focused exam days, Practical Mastery fixes practical reports, SIWES/Project Support guides Years 3-4 logbook, report and defence.\n\n"
       "<b>Combos:</b> inside Offers, tap Combos for 5 fresh packs - Carryover Clearance, Lab Report Saver, "
-      "Read With Your Padi, Sewes/Project Buddy, First Class Journey. Pick courses by hand, smart pick or surprise, "
+      "Read With Your Padi, SIWES/Project Buddy, First Class Journey. Pick courses by hand, smart pick or surprise, "
       "swap 1-2 before you start.\n"
       "<b>My Freebies:</b> your wallet in this bot. Combo freebies land there "
       "automatically after verified payment, are announced more than once, reminded frequently, and never expire.\n\n"
@@ -1473,7 +1473,7 @@ def offers_list():
         (6, f"Practical Mastery - {naira(PRICE_PRACTICAL)}/month",
          "For practical marks, for 30 days: report templates, sample data, calculations and viva answers, step by step, so your practical report presentation no go leak marks. Best if practicals and lab reports are your weak side."),
         (7, f"SIWES/Project Support - {naira(PRICE_SIWES)}/month",
-         "For Years 3-4 SIWES and final project, for 30 days: logbook writing, report structure, seminar and defence preparation, and project guidance, with priority answers first. Best if Sewes or project wahala dey near."),
+         "For Years 3-4 SIWES and final project, for 30 days: logbook writing, report structure, seminar and defence preparation, and project guidance, with priority answers first. Best if SIWES or project wahala dey near."),
         (8, "Side Hustle - earn 10% cash",
          "Earn money by inviting friends: share your personal link, and 10% of their first payment enters your wallet in this bot, plus 7 days free for you. You can earn even if you are not currently subscribed. Payout from " + naira(2000) + " available, after a 7-day hold."),
     ]

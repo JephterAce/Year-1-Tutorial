@@ -71,7 +71,7 @@ REFINERY_FOR_PARENTS = (
     "Parents, you can learn tech skills too: Graphic Design, Data "
     "Analysis, Video Editing, Virtual Assistance, AI Automation. "
     "Basic NGN 9,999, Advanced NGN 24,999, Pro NGN 49,999, one-time "
-    "per skill. Advanced and Pro earn double certificate. "
+    "per skill. Advanced and Pro include external certificates/badges where marked, portfolio proof, a completion record and CV help. "
     "Your child is rising; rise with them.")
 # Emmanuel asked to be reminded from time to time about parents paying
 # for tech skills; control room carries this reminder every load.

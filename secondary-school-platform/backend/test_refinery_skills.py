@@ -20,7 +20,7 @@ class RefinerySkillsTest(unittest.TestCase):
         self.assertEqual(r.PLANS["pro"]["amount_kobo"], 4999900)
         self.assertTrue(r.PLANS["pro"]["best_value"])
         self.assertFalse(r.PLANS["basic"]["certificate"])
-        self.assertTrue(r.PLANS["advanced"]["certificate"])
+        self.assertFalse(r.PLANS["advanced"]["certificate"])  # no Think Tank certificate promised
         self.assertTrue(r.PLANS["pro"]["bonus"])
 
     def test_free_basic_tasting_only(self):

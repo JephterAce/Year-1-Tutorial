@@ -112,17 +112,17 @@ PERKS = [
      "href_student": "refinery.html", "href_parent": "parents.html#refinery",
      "steps": ["Tap Refinery. Pick one skill.",
                "Taste the free first Basic lesson.",
-               "Basic is head knowledge, no certificate.",
-               "Advanced and Pro give double certificate and community."],
+               "Basic is foundation across many apps.",
+               "Advanced and Pro give external certificates/badges where marked, portfolio proof and community."],
      "video_script": "Scene 1: five skill doors open. Scene 2: free "
-                     "Basic lesson plays. Scene 3: certificate arrives "
-                     "by email. Closing line: School gives you grades. "
+                     "Basic lesson plays. Scene 3: external certificate/badge "
+                     "proof and portfolio ready. Closing line: School gives you grades. "
                      "Refinery gives you a skill that pays.",
      "reminders": [
          "Refinery free Basic lesson is open. Taste one tech skill "
          "today, pay nothing.",
-         "Advanced and Pro students get double certificate: the "
-         "provider's own, plus Think Tank's, sent to your email.",
+         "Advanced and Pro students earn external certificates/badges "
+         "where marked, plus portfolio proof and CV help.",
          "Parents can learn Refinery tech skills too. Your child "
          "sees you learning; that is strong motivation."]},
     {"id": "parent_section", "audience": "both", "icon": "👨‍👩‍👧",

@@ -9,9 +9,10 @@ one-time per skill. Multi-app bundles, automated helps, locked
 Pro reserve: refinery_capacity.py (Alison/Coursera removed
 2027-01-02).
 Free tasting: first lesson of each Basic module, signed-in students.
-Think Tank certificate is automated to the student's site email on
-Advanced/Pro completion (queued in refinery_certificate_emails and
-shown in-app; sending uses the existing Brevo sender when live).
+No Think Tank certificate is promised (Emmanuel, 2027-01-02):
+Advanced/Pro copy offers external certificates/badges where marked,
+plus portfolio proof, a completion record and CV help. The dormant
+certificate-issuing code below is not offered in student copy.
 
 Content: deep notes are ours (refinery_content_*.py). Audio/video lesson
 slots follow the existing stream-only pattern: a slot is only playable
@@ -35,21 +36,21 @@ PLANS = {
               "levels": ["basic"], "certificate": False,
               "community": False,
               "blurb": "Foundation across many apps, not one app alone. "
-                       "All Basic bundle links included free. No Think "
-                       "Tank certificate, no community. Automated "
+                       "All Basic bundle links included free. No "
+                       "community. Automated "
                        "reminders and summaries included."},
     "advanced": {"plan": "advanced", "label": "Advanced",
                  "amount_kobo": 2499900, "days": None, "per": "one-time",
                  "needs_skill": True, "levels": ["basic", "advanced"],
-                 "certificate": True, "community": True,
+                 "certificate": False, "community": True,
                  "blurb": "Basic plus Advanced, many apps with a "
-                          "specialisation. All free bundle links, Think "
-                          "Tank certificate after practical assessment, "
+                          "specialisation. All free bundle links, "
                           "external certificates/badges where marked, "
+                          "portfolio proof, completion record, CV help, "
                           "community, reminders and summaries. Recommended."},
     "pro": {"plan": "pro", "label": "Pro", "amount_kobo": 4999900,
             "days": None, "per": "one-time", "needs_skill": True,
-            "levels": ["basic", "advanced", "pro"], "certificate": True,
+            "levels": ["basic", "advanced", "pro"], "certificate": False,
             "best_value": True, "bonus": True, "community": True,
             "blurb": "Everything: Basic, Advanced and Pro, many apps, "
                      "specialisation, all free bundle links plus one "
@@ -191,7 +192,8 @@ def require_community_access(entitlements):
             "The Refinery community is for Advanced and Pro students. "
             "Advanced is NGN 24,999 one-time per skill and includes "
             "the community, Ask Emmanuel live Wednesdays 7:00 to "
-            "8:00pm and the Think Tank certificate. Pro NGN 49,999 "
+            "8:00pm, external certificates/badges where marked and "
+            "portfolio proof. Pro NGN 49,999 "
             "includes everything.", 402)
 
 
@@ -240,8 +242,8 @@ def level_lesson_ids(skill, level_slug):
 
 
 def certificate_ready(skill, completed_ids, level_slug="pro"):
-    # Basic: no Think Tank certificate. Advanced/Pro: Think Tank
-    # certificate after assessment + external awards where marked.
+    # Dormant completion check; not offered in student copy.
+    # External awards stay where marked in the bundle.
     if level_slug == "basic":
         return False
     needed = set(level_lesson_ids(skill, level_slug))
@@ -457,14 +459,15 @@ def issue_certificate(student_id, skill, display_name=None, level_slug="pro", em
     if level_slug == "basic":
         raise RefineryError(
             "basic_no_certificate",
-            "Basic has no Think Tank certificate. Advanced and Pro "
-            "carry the Think Tank certificate after assessment.", 409)
+            "Basic is foundation only. Advanced and Pro include "
+            "external certificates/badges where marked, portfolio "
+            "proof, a completion record and CV help.", 409)
     if not certificate_ready(skill, completed_for(student_id), level_slug):
         raise RefineryError(
             "level_not_complete",
-            "Finish every %s lesson first, then your Think Tank "
-            "certificate will be ready here and sent to your site "
-            "email." % level_slug.title(), 409)
+            "Finish every %s lesson first, then your completion "
+            "record and portfolio proof will be ready here."
+            % level_slug.title(), 409)
     code = certificate_code(student_id, skill)
     with _db()() as conn:
         row = conn.execute(

@@ -200,11 +200,12 @@ def bundle_for(skill, plan):
             "rating": b["ratings"][plan], "links": unique, "paid_course": paid,
             "free_links_total_kobo": 0, "money": money_split(plan, skill),
             "automated_helps": AUTOMATED_HELPS,
-            "honest_note": ("Basic: no Think Tank certificate; a free provider "
-                            "may still give its own certificate/badge."
+            "honest_note": ("A free provider may give its own "
+                            "certificate/badge where marked."
                             if plan == "basic" else
-                            "Think Tank certificate after practical assessment, "
-                            "plus external awards marked Certificate/Badge.")}
+                            "External awards marked Certificate/Badge, "
+                            "plus portfolio proof, completion record "
+                            "and CV help.")}
 
 
 def checklist_items(skill, plan):

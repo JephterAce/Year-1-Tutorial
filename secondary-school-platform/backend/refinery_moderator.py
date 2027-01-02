@@ -110,10 +110,10 @@ def moderate_text(body):
 _AUTO_ANSWERS = [
     (re.compile(r"\b(price|cost|how much|pay|payment|fee)\b", re.I),
      "Refinery prices, one-time per skill: Basic NGN 9,999 "
-     "(inspiration, no certificate, no community), Advanced "
-     "NGN 24,999 (double certificate, community, a few of Emmanuel's "
+     "(foundation, no community), Advanced "
+     "NGN 24,999 (external certificates/badges where marked, community, a few of Emmanuel's "
      "curated links), Pro NGN 49,999 best value (everything, all "
-     "curated links in the bonus section, double certificate, "
+     "curated links in the bonus section, external certificates/badges where marked, portfolio proof, "
      "community). Pay with the Start button on your plan; payment is "
      "confirmed automatically."),
     (re.compile(r"\b(how (do i|to) start|begin|join|register|"
@@ -127,13 +127,15 @@ _AUTO_ANSWERS = [
      "Every lesson has deep notes with practice and a self-check. "
      "Audio and video recordings stream in the lesson as each one is "
      "ready; a lesson never pretends a recording exists before it "
-     "does. You also get free Alison, Coursera and Udemy courses "
-     "arranged by level."),
+     "does. You also get a multi-app bundle of external course "
+     "links for your level, each labelled Certificate, Badge or "
+     "Learning only."),
     (re.compile(r"\b(certificate|certified|diploma)\b", re.I),
-     "Advanced and Pro carry a double certificate: the provider "
-     "certificate course plus your Think Tank certificate, sent "
-     "automatically to the email you use on Think Tank when you "
-     "finish the level. Basic has no certificate."),
+     "Advanced and Pro include external certificates/badges where "
+     "marked in your bundle, plus portfolio proof, a completion "
+     "record and CV help. Basic bundle links are labelled "
+     "Certificate, Badge or Learning only, so you can see what "
+     "each provider gives."),
     (re.compile(r"\b(when|schedule|emmanuel|live|session|wednesday|"
                 r"ask)\b", re.I),
      "Emmanuel meets Refinery students live here every Wednesday, "
@@ -399,7 +401,7 @@ def reengagement_nudge(days_inactive, skill_title="your skill"):
         return ""
     if days_inactive < 7:
         return ("We missed you in Refinery. One lesson in %s today "
-                "keeps your streak and your certificate close."
+                "keeps your streak and your portfolio close."
                 % skill_title)
     return ("Welcome back whenever you are ready. Your Refinery "
             "lessons are waiting, and Emmanuel is live Wednesdays "

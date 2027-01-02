@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Government",
+  "subject_slug": "government",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Meaning and scope of government",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Government touches daily life in Nigeria through schools, roads, policing, taxes and elections, so citizens need to understand how public power is organised.",
+        "learning_objectives": [
+          "Explain what government means.",
+          "Describe scope and functions.",
+          "Apply ideas from meaning and scope of government to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "What government means",
+            "body": "Government is the institution or group of people authorised to make and enforce laws, maintain order and provide public services for a society. It can also mean the process of ruling. A school prefect body governs small matters, but national government controls defence, currency, courts and relations with other countries on behalf of all citizens."
+          },
+          {
+            "heading": "Scope and functions",
+            "body": "Government maintains law and order, protects life and property, provides infrastructure, education and health services, regulates the economy and represents the country abroad. In Nigeria these duties are shared among federal, state and local governments. When any level fails, citizens feel it in bad roads, unpaid salaries, insecurity or poor water supply."
+          },
+          {
+            "heading": "Government and politics",
+            "body": "Politics is the struggle for power and influence over public decisions, while government is the machinery through which decisions are implemented. Political parties campaign, voters choose, and the winning party forms government. Studying government helps students distinguish campaign promises from constitutional duties and hold leaders accountable through lawful civic action."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Government",
+            "definition": "Institution authorised to make and enforce laws for a society."
+          },
+          {
+            "term": "Politics",
+            "definition": "Struggle for power and influence over public decisions."
+          },
+          {
+            "term": "Public service",
+            "definition": "Service provided for the community, such as roads or health care."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A state builds a hospital and enforces traffic laws. Which functions of government are shown?",
+            "steps": [
+              "Hospital shows welfare provision",
+              "Traffic laws show order and regulation",
+              "Name both functions"
+            ],
+            "answer": "Provision of social services and maintenance of law and order."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a function of government?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Arranging private parties"
+            },
+            {
+              "id": "b",
+              "text": "Maintaining law and order"
+            },
+            {
+              "id": "c",
+              "text": "Choosing a family's meals"
+            },
+            {
+              "id": "d",
+              "text": "Naming children"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Maintaining order is a core government function."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Politics and government mean exactly the same thing.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Politics is the struggle for power; government is the machinery of ruling."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Nigeria has federal, state and local tiers. How many tiers are named?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Federal, state and local make 3 tiers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "State, nation and sovereignty",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Words like state, nation and sovereignty are often confused, yet they explain why Nigeria can make laws and why other countries must respect its borders.",
+        "learning_objectives": [
+          "Explain the state.",
+          "Describe nation and nation-state.",
+          "Apply ideas from state, nation and sovereignty to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "The state",
+            "body": "A state is a political community occupying a definite territory, with a population, government and sovereignty. Nigeria, Ghana and Kenya are states in this sense, even though Nigeria also has federating units called states. The four elements must exist together: people without territory or government do not form a recognised state."
+          },
+          {
+            "heading": "Nation and nation-state",
+            "body": "A nation is a group sharing language, culture, history or identity, such as the Yoruba, Hausa or Igbo peoples, who may live across borders. A nation-state ideally unites one nation within one state, but most African states contain many nations because colonial borders grouped different peoples together, creating challenges of unity and fairness."
+          },
+          {
+            "heading": "Sovereignty",
+            "body": "Sovereignty is the supreme authority of a state to govern itself without external control. Internal sovereignty means the government is highest within the territory; external sovereignty means other states recognise its independence. Treaties and membership of bodies like ECOWAS limit action by agreement, but they do not erase Nigeria's sovereign status."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "State",
+            "definition": "Political community with territory, population, government and sovereignty."
+          },
+          {
+            "term": "Nation",
+            "definition": "Group sharing culture, language, history or identity."
+          },
+          {
+            "term": "Sovereignty",
+            "definition": "Supreme authority of a state to govern itself."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A cultural group lives in two countries but shares language and history. Is it a nation or a state?",
+            "steps": [
+              "It shares culture and identity",
+              "It lacks one territory and government",
+              "Classify it"
+            ],
+            "answer": "It is a nation, not a state, because it lacks a single sovereign territory and government."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is NOT an element of a state?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A single language"
+            },
+            {
+              "id": "b",
+              "text": "Territory"
+            },
+            {
+              "id": "c",
+              "text": "Population"
+            },
+            {
+              "id": "d",
+              "text": "Sovereignty"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "States can contain many languages."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: External sovereignty means other states recognise a country's independence.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It is independence recognised internationally."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A state is described with territory, population, government and sovereignty. How many elements are listed?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "Four elements are listed."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Forms of government: monarchy and republic",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Countries organise leadership differently: some inherit a throne, while others elect a president, and each system raises questions of legitimacy and accountability.",
+        "learning_objectives": [
+          "Explain monarchy.",
+          "Describe republic.",
+          "Apply ideas from forms of government: monarchy and republic to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Monarchy",
+            "body": "In a monarchy, a king, queen or emperor is head of state, usually by heredity. Absolute monarchs hold extensive power, while constitutional monarchs, as in Britain, reign under a constitution and elected parliament governs. Nigerian traditional rulers are respected cultural leaders, but they do not rule the Federal Republic as sovereign monarchs."
+          },
+          {
+            "heading": "Republic",
+            "body": "In a republic, the head of state is elected directly or indirectly for a fixed term and is not hereditary. Nigeria is a republic with an elected president. Republics claim authority comes from citizens, so leaders can be removed through elections or constitutional processes. A republic may still be undemocratic if elections are rigged or rights suppressed."
+          },
+          {
+            "heading": "Comparing the systems",
+            "body": "Monarchy offers continuity and national symbolism but limits choice of head of state. Republics offer citizen choice and fixed terms but may suffer costly elections and partisan conflict. The key test is not the title but whether power is limited by law, rights are protected and leaders answer to the people they govern."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Monarchy",
+            "definition": "System where a hereditary ruler is head of state."
+          },
+          {
+            "term": "Republic",
+            "definition": "System where the head of state is elected for a term."
+          },
+          {
+            "term": "Constitutional monarchy",
+            "definition": "Monarchy limited by a constitution and parliament."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A country elects its president for four years. Which form is it?",
+            "steps": [
+              "Head of state is elected",
+              "Term is fixed, not hereditary",
+              "Classify"
+            ],
+            "answer": "A republic, because the head of state is elected for a fixed term."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria's head of state is a",
+          "options": [
+            {
+              "id": "a",
+              "text": "military governor"
+            },
+            {
+              "id": "b",
+              "text": "traditional ruler"
+            },
+            {
+              "id": "c",
+              "text": "hereditary king"
+            },
+            {
+              "id": "d",
+              "text": "elected president"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Nigeria is a republic with an elected president."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A republic is automatically democratic.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Elections and rights must be genuinely protected."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A president serves 2 terms of 4 years. How many years are served in total?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "2 x 4 = 8 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Democracy: meaning, features and challenges",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Democracy promises that Nigerians choose their leaders and can remove them peacefully, but the promise depends on honest elections and protected freedoms.",
+        "learning_objectives": [
+          "Explain meaning of democracy.",
+          "Describe features of democracy.",
+          "Apply ideas from democracy: meaning, features and challenges to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning of democracy",
+            "body": "Democracy is government by the people, exercised directly or through elected representatives. In direct democracy citizens vote on laws themselves, possible in small communities. In representative democracy, used in Nigeria, citizens elect legislators and executives who decide on their behalf and must return to voters at regular elections for judgement."
+          },
+          {
+            "heading": "Features of democracy",
+            "body": "Features include free and fair elections, universal adult suffrage, rule of law, separation of powers, fundamental human rights, political parties, independent judiciary and free press. Majority rule must respect minority rights; winning an election does not permit a government to silence opponents, seize property unlawfully or ignore court orders."
+          },
+          {
+            "heading": "Challenges in Nigeria",
+            "body": "Challenges include electoral malpractice, vote buying, political violence, corruption, weak institutions and voter apathy. Poverty can make citizens sell votes, while ethnic and religious appeals may replace policy debate. Strengthening electoral administration, civic education, transparent courts and peaceful party competition helps democracy deliver security, jobs and services rather than slogans."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Democracy",
+            "definition": "Government by the people through elections or direct participation."
+          },
+          {
+            "term": "Suffrage",
+            "definition": "The right to vote in elections."
+          },
+          {
+            "term": "Rule of law",
+            "definition": "Principle that law governs rulers and citizens alike."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A governor ignores a court order because his party won the election. Which democratic feature is violated?",
+            "steps": [
+              "Election victory does not override law",
+              "Court orders bind government",
+              "Name the feature"
+            ],
+            "answer": "Rule of law, because rulers must obey the constitution and courts."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Universal adult suffrage means",
+          "options": [
+            {
+              "id": "a",
+              "text": "only men vote"
+            },
+            {
+              "id": "b",
+              "text": "only elders vote"
+            },
+            {
+              "id": "c",
+              "text": "all qualified adults may vote"
+            },
+            {
+              "id": "d",
+              "text": "only graduates vote"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Qualified adults generally have the vote."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Majority rule permits suppression of minority rights.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Democracy protects minority rights under law."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Elections are held every 4 years. How many elections occur in 20 years?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "20 divided by 4 = 5 elections."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Constitution: meaning, types and functions",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The constitution is Nigeria's supreme rulebook, defining offices, rights and limits so that power does not depend on one person's mood.",
+        "learning_objectives": [
+          "Explain meaning and supremacy.",
+          "Describe types of constitution.",
+          "Apply ideas from constitution: meaning, types and functions to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and supremacy",
+            "body": "A constitution is the fundamental law establishing government structure, powers, citizen rights and procedures for change. In Nigeria the 1999 Constitution, as amended, is supreme: any law inconsistent with it is void to the extent of inconsistency. Leaders swear to uphold it, and courts can declare government actions unconstitutional."
+          },
+          {
+            "heading": "Types of constitution",
+            "body": "Constitutions may be written or unwritten, rigid or flexible, unitary or federal. A written constitution is codified in a document, as in Nigeria and the United States. Britain relies partly on unwritten conventions. Rigid constitutions require special amendment procedures, protecting rights and federal balance from temporary majorities or executive pressure."
+          },
+          {
+            "heading": "Functions and amendment",
+            "body": "A constitution creates institutions, distributes power, protects rights, defines citizenship and provides peaceful succession. Amendment allows society to correct defects, such as electoral or judicial reforms, but procedures must prevent abuse. Citizens should know basic provisions on rights and duties so they can recognise unlawful detention, censorship or seizure of property."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Constitution",
+            "definition": "Fundamental law establishing government and rights."
+          },
+          {
+            "term": "Supremacy",
+            "definition": "Highest legal authority above other laws."
+          },
+          {
+            "term": "Amendment",
+            "definition": "Formal change to a constitution."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A state law contradicts the constitution on citizens' rights. Which prevails?",
+            "steps": [
+              "Constitution is supreme",
+              "Inconsistent law is void",
+              "State the result"
+            ],
+            "answer": "The constitution prevails and the inconsistent law is void."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria's constitution is best described as",
+          "options": [
+            {
+              "id": "a",
+              "text": "a party manifesto"
+            },
+            {
+              "id": "b",
+              "text": "unwritten"
+            },
+            {
+              "id": "c",
+              "text": "written and rigid"
+            },
+            {
+              "id": "d",
+              "text": "flexible and oral"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "It is codified and requires special amendment procedures."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Any law inconsistent with the constitution is void to that extent.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Constitutional supremacy invalidates inconsistent laws."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A constitution has 8 chapters and a class studies 2 chapters a week. How many weeks are needed?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "8 divided by 2 = 4 weeks."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Arms of government and separation of powers",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Dividing power among legislature, executive and judiciary prevents one person or group from making, enforcing and judging laws without check.",
+        "learning_objectives": [
+          "Explain the three arms.",
+          "Describe separation of powers.",
+          "Apply ideas from arms of government and separation of powers to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "The three arms",
+            "body": "The legislature makes laws, the executive implements laws and runs administration, and the judiciary interprets laws and settles disputes. In Nigeria, the National Assembly legislates, the President heads the federal executive, and courts headed by the Supreme Court exercise judicial power. States have Houses of Assembly, governors and state courts."
+          },
+          {
+            "heading": "Separation of powers",
+            "body": "Montesquieu argued that liberty is endangered when the same hands make and execute laws or judge cases. Separation assigns distinct functions and personnel, though complete isolation is impossible. Ministers may present bills, and courts may review legislation. The aim is balance, not paralysis, so government can act while remaining lawful."
+          },
+          {
+            "heading": "Checks and balances",
+            "body": "Each arm checks others: the legislature approves budgets and can impeach, the executive assents to bills and appoints judges subject to confirmation, and the judiciary declares actions unconstitutional. Weak checks invite corruption and dictatorship. Strong checks require independent institutions, free media and citizens who defend constitutional limits even against popular leaders."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Legislature",
+            "definition": "Arm of government that makes laws."
+          },
+          {
+            "term": "Executive",
+            "definition": "Arm that implements laws and administers the state."
+          },
+          {
+            "term": "Judiciary",
+            "definition": "Arm that interprets laws and settles disputes."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A court declares a governor's order unconstitutional. Which check is operating?",
+            "steps": [
+              "Court reviews executive action",
+              "Judiciary limits executive",
+              "Name the check"
+            ],
+            "answer": "Judicial review: the judiciary checks the executive."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which arm makes laws?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Judiciary"
+            },
+            {
+              "id": "b",
+              "text": "Legislature"
+            },
+            {
+              "id": "c",
+              "text": "Civil service"
+            },
+            {
+              "id": "d",
+              "text": "Executive"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The legislature makes laws."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Separation of powers means arms never interact.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They interact through checks and balances."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "There are 3 arms of government at federal and state levels. How many arm-instances is that in total?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "3 x 2 = 6."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Political parties and party systems",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Political parties organise choices for voters, recruit leaders and connect citizens in villages and cities to national decision-making.",
+        "learning_objectives": [
+          "Explain meaning and functions.",
+          "Describe party systems.",
+          "Apply ideas from political parties and party systems to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and functions",
+            "body": "A political party is an organised group seeking to win elections and control government to implement its programme. Parties recruit candidates, educate voters, aggregate interests, form government or opposition and provide accountability. A party without a manifesto or internal democracy may become a vehicle for personal ambition rather than public service."
+          },
+          {
+            "heading": "Party systems",
+            "body": "A one-party system allows only one legal party, a two-party system is dominated by two major parties, and a multi-party system has several parties competing, as in Nigeria. Multi-party politics offers choice but can fragment votes along ethnic or regional lines. Electoral rules and party discipline shape how stable governments become."
+          },
+          {
+            "heading": "Parties in Nigeria",
+            "body": "Nigerian parties must register with the electoral commission and show national spread to reduce purely ethnic parties. Challenges include godfatherism, imposition of candidates, defection for personal gain and weak ideology. Internal primaries, transparent funding and issue-based campaigns would help voters choose policies on jobs, security and education rather than slogans."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Political party",
+            "definition": "Organised group seeking election to control government."
+          },
+          {
+            "term": "Manifesto",
+            "definition": "Public statement of a party's programme."
+          },
+          {
+            "term": "Opposition",
+            "definition": "Party or parties not in government that scrutinise it."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A party publishes plans for jobs and holds primaries to choose candidates. Which functions are shown?",
+            "steps": [
+              "Plans show programme formulation",
+              "Primaries show candidate recruitment",
+              "Name both"
+            ],
+            "answer": "Formulating a programme and recruiting candidates."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria operates mainly a",
+          "options": [
+            {
+              "id": "a",
+              "text": "multi-party system"
+            },
+            {
+              "id": "b",
+              "text": "no-party system"
+            },
+            {
+              "id": "c",
+              "text": "hereditary system"
+            },
+            {
+              "id": "d",
+              "text": "one-party system"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Several parties compete in Nigeria."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A manifesto states a party's programme.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It presents policies to voters."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Five parties each field 20 candidates. How many candidates are fielded?",
+          "answer_key": {
+            "value": 100
+          },
+          "explanation": "5 x 20 = 100 candidates."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Elections and electoral systems",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Elections translate citizens' preferences into leadership; their credibility decides whether losers accept results and democracy survives.",
+        "learning_objectives": [
+          "Explain meaning and importance.",
+          "Describe electoral systems.",
+          "Apply ideas from elections and electoral systems to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and importance",
+            "body": "An election is a formal process by which citizens choose representatives or decide issues. Elections confer legitimacy, allow peaceful change, hold leaders accountable and educate citizens on public affairs. Where results are manipulated, violence and apathy grow. Secret ballot protects voters from intimidation by employers, traditional authorities, party agents or security personnel."
+          },
+          {
+            "heading": "Electoral systems",
+            "body": "In simple majority or first-past-the-post, the candidate with most votes wins, as in many Nigerian legislative elections. Proportional representation allocates seats according to party vote share. The Nigerian presidential winner also needs spread of votes across states to encourage national support. Each system balances local representation, fairness and stable government differently."
+          },
+          {
+            "heading": "Conduct of elections in Nigeria",
+            "body": "The Independent National Electoral Commission registers voters and parties, conducts elections and declares results, while courts resolve disputes. Biometric accreditation and electronic transmission aim to reduce fraud, but logistics, violence and vote buying remain challenges. Citizens should register, vote peacefully, observe lawfully and reject inducements that mortgage their future."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Election",
+            "definition": "Formal process of choosing representatives by voting."
+          },
+          {
+            "term": "Secret ballot",
+            "definition": "Voting privately so choices cannot be punished."
+          },
+          {
+            "term": "Proportional representation",
+            "definition": "Seats allocated according to share of votes."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A candidate wins a constituency with 40 percent while others split the rest. Which system is used?",
+            "steps": [
+              "Most votes wins",
+              "No majority required",
+              "Name the system"
+            ],
+            "answer": "Simple majority or first-past-the-post."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The body conducting federal elections in Nigeria is",
+          "options": [
+            {
+              "id": "a",
+              "text": "EFCC"
+            },
+            {
+              "id": "b",
+              "text": "NEMA"
+            },
+            {
+              "id": "c",
+              "text": "JAMB"
+            },
+            {
+              "id": "d",
+              "text": "INEC"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "INEC conducts elections."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Secret ballot protects voters from intimidation.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Private voting reduces coercion."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A polling unit has 600 voters and 4 voting points. How many voters use each point if shared equally?",
+          "answer_key": {
+            "value": 150
+          },
+          "explanation": "600 divided by 4 = 150 voters."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Federalism in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Federalism shares power between the centre and states so a diverse country can unite for defence while governing local matters closer to home.",
+        "learning_objectives": [
+          "Explain meaning and features.",
+          "Describe division of powers in nigeria.",
+          "Apply ideas from federalism in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and features",
+            "body": "Federalism divides powers constitutionally between central and component governments, each independent within its sphere. Features include a written rigid constitution, division of powers, bicameral legislature often representing states, and a supreme court to settle disputes. Nigeria, the United States and India are federations; unitary states concentrate authority at the centre."
+          },
+          {
+            "heading": "Division of powers in Nigeria",
+            "body": "The Exclusive Legislative List reserves matters such as defence, currency and foreign affairs to the federal government. The Concurrent List covers shared areas like education and health, while residual matters fall to states. Disputes over resource control, policing and local government show why clear constitutional allocation and fiscal fairness matter."
+          },
+          {
+            "heading": "Merits, demerits and restructuring debates",
+            "body": "Federalism accommodates diversity, brings government closer and allows policy experiments by states. It can also duplicate bureaucracy, create disputes and leave poorer states dependent on federal allocations. Debates on restructuring concern devolving powers, state police and revenue sharing. Any reform must protect minorities and national unity while improving accountability."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Federalism",
+            "definition": "Constitutional division of power between centre and units."
+          },
+          {
+            "term": "Exclusive List",
+            "definition": "Matters reserved to the federal government."
+          },
+          {
+            "term": "Residual powers",
+            "definition": "Powers not assigned to the centre, left to states."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Defence is handled only by the federal government. Which list covers it?",
+            "steps": [
+              "Defence is national",
+              "Only centre legislates",
+              "Name the list"
+            ],
+            "answer": "The Exclusive Legislative List."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In a federation, powers are divided by",
+          "options": [
+            {
+              "id": "a",
+              "text": "the president's wish"
+            },
+            {
+              "id": "b",
+              "text": "party manifesto"
+            },
+            {
+              "id": "c",
+              "text": "custom only"
+            },
+            {
+              "id": "d",
+              "text": "the constitution"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "The constitution divides powers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Unitary states concentrate authority at the centre.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Power is centralised in unitary systems."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Nigeria has 36 states and the FCT. How many units is that in total?",
+          "answer_key": {
+            "value": 37
+          },
+          "explanation": "36 + 1 = 37."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Local government in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Local governments are closest to markets, primary schools and rural roads, so their performance shapes citizens' daily experience of the state.",
+        "learning_objectives": [
+          "Explain structure and functions.",
+          "Describe finance and autonomy.",
+          "Apply ideas from local government in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Structure and functions",
+            "body": "Local government areas are administered by elected chairmen and councillors, with departments for works, health, education and agriculture. Functions include primary health care, markets, motor parks, local roads, refuse disposal and birth registration. Nigeria has 774 local government areas, intended to bring development and participation to grassroots communities."
+          },
+          {
+            "heading": "Finance and autonomy",
+            "body": "Local governments receive allocations from the federation account through states, plus internally generated revenue from rates and fees. State interference, joint accounts and caretaker committees have weakened autonomy and accountability. Direct funding, elected councils and transparent budgets are debated reforms to ensure money reaches clinics, water projects and rural roads."
+          },
+          {
+            "heading": "Problems and solutions",
+            "body": "Problems include corruption, poor staff capacity, low revenue, political interference and unclear boundaries with state agencies. Solutions include regular elections, auditing, community participation in budgeting, training and digital records. Citizens can attend council meetings, demand project lists and report abandoned projects, turning local government into a school of democracy."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Local government",
+            "definition": "Government at grassroots level for local services."
+          },
+          {
+            "term": "Autonomy",
+            "definition": "Freedom of a unit to govern its affairs within law."
+          },
+          {
+            "term": "Internally generated revenue",
+            "definition": "Revenue raised by a government from its own sources."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A council repairs a market road and runs a primary health centre. Which level is acting?",
+            "steps": [
+              "Services are grassroots",
+              "Market and primary health are local functions",
+              "Name the level"
+            ],
+            "answer": "Local government."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "How many local government areas does Nigeria have?",
+          "options": [
+            {
+              "id": "a",
+              "text": "109"
+            },
+            {
+              "id": "b",
+              "text": "360"
+            },
+            {
+              "id": "c",
+              "text": "774"
+            },
+            {
+              "id": "d",
+              "text": "36"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Nigeria has 774 LGAs."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Caretaker committees strengthen local democracy.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Unelected committees weaken accountability."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A council budgets 12 million naira for 4 clinics equally. How many million naira does each clinic get?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "12 divided by 4 = 3 million naira."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "The legislature: National Assembly and state assemblies",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Legislators represent constituencies, make laws and watch public money, from Abuja's National Assembly to state Houses of Assembly.",
+        "learning_objectives": [
+          "Explain composition.",
+          "Describe law-making process.",
+          "Apply ideas from the legislature: national assembly and state assemblies to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Composition",
+            "body": "Nigeria's National Assembly is bicameral: the Senate represents states equally, while the House of Representatives reflects population. State Houses of Assembly are unicameral. Bicameralism allows second review of bills and balances state and population interests, though it can slow legislation and increase cost. Members are elected for four-year terms."
+          },
+          {
+            "heading": "Law-making process",
+            "body": "A bill is introduced, read, debated, examined in committee with public input, passed by both chambers where applicable, and sent for presidential or gubernatorial assent. If assent is withheld, the legislature may override by special majority. Committees investigate ministries and summon officials, linking law-making to oversight of implementation."
+          },
+          {
+            "heading": "Functions and challenges",
+            "body": "Legislatures represent constituents, approve budgets, confirm appointments, investigate corruption and can impeach executives. Challenges include executive dominance, party switching, poor research support and constituency projects used for patronage. Effective legislators consult constituents, study bills and publish voting records so citizens can judge performance beyond sharing money at events."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bicameral",
+            "definition": "Legislature with two chambers."
+          },
+          {
+            "term": "Bill",
+            "definition": "Proposed law presented to a legislature."
+          },
+          {
+            "term": "Oversight",
+            "definition": "Legislative supervision of executive implementation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A bill passes both Senate and House, then goes to the President. What is next?",
+            "steps": [
+              "Both chambers have passed it",
+              "Executive assent is required",
+              "State next step"
+            ],
+            "answer": "Presidential assent, or a legislative override if assent is withheld."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria's National Assembly is",
+          "options": [
+            {
+              "id": "a",
+              "text": "unicameral"
+            },
+            {
+              "id": "b",
+              "text": "bicameral"
+            },
+            {
+              "id": "c",
+              "text": "tricameral"
+            },
+            {
+              "id": "d",
+              "text": "appointed"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It has Senate and House of Representatives."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Committees can summon officials for oversight.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Oversight includes investigations and hearings."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "The Senate has 109 members and the House 360. How many federal legislators are there?",
+          "answer_key": {
+            "value": 469
+          },
+          "explanation": "109 + 360 = 469."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "The executive and the presidency",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The executive turns laws and budgets into action through ministries, agencies and security services under presidential or gubernatorial leadership.",
+        "learning_objectives": [
+          "Explain composition and roles.",
+          "Describe powers and limits.",
+          "Apply ideas from the executive and the presidency to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Composition and roles",
+            "body": "The federal executive comprises the President, Vice-President, ministers and agencies. The President is head of state, head of government and commander-in-chief, appoints ministers subject to Senate confirmation, assents to bills and conducts foreign policy. Governors perform similar roles in states, while local chairmen lead grassroots administration."
+          },
+          {
+            "heading": "Powers and limits",
+            "body": "Executive power includes implementing laws, preparing budgets, maintaining security and issuing lawful orders. Limits come from the constitution, legislature, courts, media and elections. Emergency powers must follow constitutional procedures and cannot abolish rights at will. Delegated legislation allows agencies to make detailed rules, but such rules must stay within parent laws."
+          },
+          {
+            "heading": "Accountability",
+            "body": "Ministers answer to the President and legislature; civil servants implement policy neutrally. Anti-corruption agencies, audits and legislative probes check abuse, though selective enforcement undermines trust. Citizens hold executives accountable through elections, courts, freedom of information requests and peaceful protest. Good leadership combines decisiveness with respect for law and evidence."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Executive",
+            "definition": "Arm implementing laws and administering government."
+          },
+          {
+            "term": "Commander-in-chief",
+            "definition": "Supreme head of the armed forces."
+          },
+          {
+            "term": "Delegated legislation",
+            "definition": "Rules made by bodies authorised by a legislature."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A minister implements a new education law through state offices. Which arm is acting?",
+            "steps": [
+              "Implementation is executive work",
+              "Ministries administer policy",
+              "Name the arm"
+            ],
+            "answer": "The executive."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria's President is also",
+          "options": [
+            {
+              "id": "a",
+              "text": "commander-in-chief"
+            },
+            {
+              "id": "b",
+              "text": "Senate President"
+            },
+            {
+              "id": "c",
+              "text": "Chief Justice"
+            },
+            {
+              "id": "d",
+              "text": "head of judiciary"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "The President commands the armed forces."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Emergency powers can abolish all rights at will.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Constitutional procedures and limits apply."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A cabinet has 36 ministers and each supervises 2 agencies. How many agencies are supervised?",
+          "answer_key": {
+            "value": 72
+          },
+          "explanation": "36 x 2 = 72 agencies."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Judiciary, rule of law and judicial independence",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Courts protect citizens against unlawful power when judges decide by law and evidence rather than by fear, bribe or party loyalty.",
+        "learning_objectives": [
+          "Explain structure and functions.",
+          "Describe rule of law.",
+          "Apply ideas from judiciary, rule of law and judicial independence to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Structure and functions",
+            "body": "Nigeria's judiciary includes the Supreme Court, Court of Appeal, Federal and State High Courts, magistrates' and customary or Sharia courts of appeal where applicable. Courts interpret laws, settle disputes, protect rights, review government action and punish offences after fair trial. Election tribunals resolve many electoral disputes within set timelines."
+          },
+          {
+            "heading": "Rule of law",
+            "body": "Rule of law means government and citizens are subject to known laws, applied equally, with fair hearing and no punishment without law. It rejects arbitrary arrest, torture and executive disobedience of court orders. A trader, governor and student should face the same legal standards, though wealth must not buy a different justice."
+          },
+          {
+            "heading": "Judicial independence",
+            "body": "Independence requires secure tenure, adequate funding, transparent appointments and freedom from executive threats. Judges must also avoid corruption and political partisanship, give reasoned judgements and manage cases promptly. Delayed justice in land, family or business disputes harms the poor most, so reforms include digital filing, alternative dispute resolution and more courts."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Judiciary",
+            "definition": "Arm interpreting laws and settling disputes."
+          },
+          {
+            "term": "Fair hearing",
+            "definition": "Right to be heard impartially before decision."
+          },
+          {
+            "term": "Judicial review",
+            "definition": "Court power to declare actions unconstitutional."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A citizen is detained without charge and a court orders release. Which principle is defended?",
+            "steps": [
+              "Detention without charge is arbitrary",
+              "Court protects liberty",
+              "Name principle"
+            ],
+            "answer": "Rule of law and personal liberty."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The highest court in Nigeria is the",
+          "options": [
+            {
+              "id": "a",
+              "text": "Supreme Court"
+            },
+            {
+              "id": "b",
+              "text": "Magistrates' Court"
+            },
+            {
+              "id": "c",
+              "text": "High Court"
+            },
+            {
+              "id": "d",
+              "text": "Court of Appeal"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "The Supreme Court is highest."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Rule of law applies to rulers as well as citizens.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "No one is above the law."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A court hears 15 cases a week for 8 weeks. How many cases are heard?",
+          "answer_key": {
+            "value": 120
+          },
+          "explanation": "15 x 8 = 120 cases."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Fundamental human rights",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Human rights protect every Nigerian's life, dignity, expression and fair trial, whether the person is rich, poor, majority or minority.",
+        "learning_objectives": [
+          "Explain meaning and sources.",
+          "Describe limits and duties.",
+          "Apply ideas from fundamental human rights to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and sources",
+            "body": "Fundamental human rights are basic freedoms guaranteed by the constitution and international law because of human dignity. Nigeria's constitution protects life, dignity, personal liberty, fair hearing, privacy, thought and religion, expression, assembly, association, movement and freedom from discrimination. Rights belong to citizens and, in many cases, to all persons in Nigeria."
+          },
+          {
+            "heading": "Limits and duties",
+            "body": "Rights are not absolute licences to harm others. Freedom of expression does not protect incitement to violence or defamation; assembly may be regulated for public safety. Restrictions must be lawful, necessary and proportionate. Citizens also have duties to obey laws, pay taxes, respect others' rights and protect public property."
+          },
+          {
+            "heading": "Enforcement and violations",
+            "body": "Victims can seek court enforcement, legal aid, media exposure and help from the National Human Rights Commission. Violations include torture, unlawful detention, child labour, discrimination and suppression of peaceful protest. Education helps citizens document abuse, identify officers where safe, contact lawyers or rights groups and pursue remedies without revenge."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Human rights",
+            "definition": "Basic freedoms belonging to people by virtue of humanity."
+          },
+          {
+            "term": "Discrimination",
+            "definition": "Unfair treatment based on group identity."
+          },
+          {
+            "term": "Legal aid",
+            "definition": "Free or assisted legal help for those who cannot afford it."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Police ban a peaceful march without lawful reason. Which rights are threatened?",
+            "steps": [
+              "March involves assembly",
+              "Speech involves expression",
+              "Name rights"
+            ],
+            "answer": "Freedom of assembly and expression."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a fundamental right in Nigeria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Free private jet"
+            },
+            {
+              "id": "b",
+              "text": "Exemption from all taxes"
+            },
+            {
+              "id": "c",
+              "text": "Right to bribe"
+            },
+            {
+              "id": "d",
+              "text": "Fair hearing"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Fair hearing is constitutionally protected."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Freedom of expression protects incitement to violence.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Lawful limits prevent harm to others."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A rights workshop trains 25 students in each of 6 schools. How many students are trained?",
+          "answer_key": {
+            "value": 150
+          },
+          "explanation": "25 x 6 = 150 students."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Pressure groups, civil society and public opinion",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Between elections, unions, student associations, professional bodies and community groups press government to listen and change policy.",
+        "learning_objectives": [
+          "Explain pressure groups.",
+          "Describe civil society and media.",
+          "Apply ideas from pressure groups, civil society and public opinion to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Pressure groups",
+            "body": "A pressure group seeks to influence government policy without contesting elections to rule. Trade unions defend workers, the Nigerian Bar Association speaks on law, and farmers' associations demand fair prices. Groups use lobbying, petitions, strikes, litigation and media campaigns. Unlike parties, they focus on particular interests rather than forming government."
+          },
+          {
+            "heading": "Civil society and media",
+            "body": "Civil society includes non-governmental organisations, faith bodies, town unions and community associations that provide services and monitor power. Independent media investigate corruption and give voice to citizens, though misinformation on social media can inflame ethnic or religious tension. Verification, professional ethics and media literacy protect public debate."
+          },
+          {
+            "heading": "Public opinion",
+            "body": "Public opinion is the collective view of citizens on issues, measured through elections, surveys, protests and media discussion. Leaders ignore it at electoral risk, but majority opinion can be misinformed or hostile to minorities. Democratic government should listen, explain evidence and protect rights even when popular passion demands unlawful action."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Pressure group",
+            "definition": "Group influencing policy without seeking to govern."
+          },
+          {
+            "term": "Civil society",
+            "definition": "Voluntary organisations outside government and business."
+          },
+          {
+            "term": "Public opinion",
+            "definition": "Collective citizen views on public issues."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Doctors' association negotiates better hospital funding but does not contest elections. What is it?",
+            "steps": [
+              "It influences policy",
+              "It does not seek to govern",
+              "Classify"
+            ],
+            "answer": "A pressure group."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A pressure group differs from a party because it",
+          "options": [
+            {
+              "id": "a",
+              "text": "controls courts"
+            },
+            {
+              "id": "b",
+              "text": "never speaks"
+            },
+            {
+              "id": "c",
+              "text": "does not seek to form government"
+            },
+            {
+              "id": "d",
+              "text": "has no members"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "It influences policy without ruling."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Public opinion is always correct.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It can be misinformed and must respect rights."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A survey interviews 400 people in each of 5 states. How many people are interviewed?",
+          "answer_key": {
+            "value": 2000
+          },
+          "explanation": "400 x 5 = 2000 people."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Political ideologies: capitalism, socialism and communism",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Ideologies are maps of how society should organise property, markets and equality, influencing parties and policies across the world.",
+        "learning_objectives": [
+          "Explain capitalism.",
+          "Describe socialism.",
+          "Apply ideas from political ideologies: capitalism, socialism and communism to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Capitalism",
+            "body": "Capitalism emphasises private ownership, free markets, competition and profit. Supporters argue it rewards innovation and efficiency, as seen in Nigerian private telecoms and banking growth. Critics note inequality, monopoly and neglect of public goods. Most capitalist states regulate markets, tax incomes and provide welfare, producing mixed economies rather than pure laissez-faire."
+          },
+          {
+            "heading": "Socialism",
+            "body": "Socialism seeks greater equality through public or cooperative ownership of key resources and strong welfare services. Democratic socialists accept elections and civil liberties while expanding public health, education and workers' rights. Supporters value fairness; critics warn about bureaucracy, debt and reduced incentives if the state controls too much economic activity."
+          },
+          {
+            "heading": "Communism and mixed economy",
+            "body": "Communism, in Marxist theory, aims at a classless society where means of production are commonly owned; historically, communist states used one-party rule and central planning. Nigeria operates a mixed economy: private enterprise coexists with public ownership, regulation and social programmes. Policy debates concern the right balance for jobs, poverty and growth."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Capitalism",
+            "definition": "System emphasising private ownership and markets."
+          },
+          {
+            "term": "Socialism",
+            "definition": "System emphasising equality and public or cooperative ownership."
+          },
+          {
+            "term": "Mixed economy",
+            "definition": "Economy combining private enterprise and state involvement."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Private firms compete while government runs public hospitals and regulates banks. Which system is this?",
+            "steps": [
+              "Private enterprise exists",
+              "State provides and regulates",
+              "Classify"
+            ],
+            "answer": "A mixed economy."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Capitalism emphasises",
+          "options": [
+            {
+              "id": "a",
+              "text": "state ownership of all farms"
+            },
+            {
+              "id": "b",
+              "text": "private ownership and markets"
+            },
+            {
+              "id": "c",
+              "text": "abolition of money"
+            },
+            {
+              "id": "d",
+              "text": "one-party rule only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Private ownership and competition are central."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nigeria operates a mixed economy.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Private and public sectors coexist."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A mixed economy has 70 private firms and 30 public enterprises in a sample. How many organisations are sampled?",
+          "answer_key": {
+            "value": 100
+          },
+          "explanation": "70 + 30 = 100."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Pre-colonial political systems in Nigeria",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Before colonial rule, Nigerian peoples governed themselves through emirates, kingdoms, city-states and village democracies with varied checks on power.",
+        "learning_objectives": [
+          "Explain hausa states and sokoto caliphate.",
+          "Describe yoruba kingdoms.",
+          "Apply ideas from pre-colonial political systems in nigeria to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Hausa states and Sokoto Caliphate",
+            "body": "Hausa city-states such as Kano and Zaria had kings, councils, officials and Islamic scholarship before the nineteenth-century jihad created the Sokoto Caliphate. Emirs governed provinces under the Sultan, with judges, tax systems and military organisation. Centralisation aided administration, though succession disputes and taxation could provoke resistance."
+          },
+          {
+            "heading": "Yoruba kingdoms",
+            "body": "Yoruba polities such as Oyo and Ife combined kingship with councils of chiefs and checks on royal power. The Alaafin of Oyo was powerful, but the Oyo Mesi council could restrain or reject a tyrannical ruler. Age grades, guilds and town assemblies involved citizens in defence, festivals and dispute settlement."
+          },
+          {
+            "heading": "Igbo and other decentralised systems",
+            "body": "Many Igbo communities governed through village assemblies, elders, age grades, women's associations and title societies rather than a single king. Decisions sought consensus, and oracles or masquerade societies enforced norms. Decentralisation encouraged participation but could slow large-scale coordination. Other peoples, including Benin and Kanem-Bornu, developed their own state traditions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Caliphate",
+            "definition": "State governed by a caliph or sultan under Islamic law."
+          },
+          {
+            "term": "Council",
+            "definition": "Body advising or checking a ruler."
+          },
+          {
+            "term": "Decentralisation",
+            "definition": "Distribution of authority among local units."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A council can restrain a king who becomes tyrannical. What principle is shown?",
+            "steps": [
+              "Council limits royal power",
+              "Power is checked",
+              "Name principle"
+            ],
+            "answer": "Checks and balances within traditional government."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Many pre-colonial Igbo communities were governed mainly through",
+          "options": [
+            {
+              "id": "a",
+              "text": "a single emperor"
+            },
+            {
+              "id": "b",
+              "text": "village assemblies and elders"
+            },
+            {
+              "id": "c",
+              "text": "colonial governors"
+            },
+            {
+              "id": "d",
+              "text": "political parties"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Authority was decentralised and participatory."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Pre-colonial Nigeria had only one type of political system.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Systems ranged from emirates to village assemblies."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A kingdom has 9 provinces and each sends 3 councillors. How many councillors are sent?",
+          "answer_key": {
+            "value": 27
+          },
+          "explanation": "9 x 3 = 27 councillors."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Colonial administration and indirect rule",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "British colonial government ruled Nigeria for imperial interests, using indirect rule through traditional authorities where it suited administration.",
+        "learning_objectives": [
+          "Explain establishment of colonial rule.",
+          "Describe indirect rule.",
+          "Apply ideas from colonial administration and indirect rule to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Establishment of colonial rule",
+            "body": "Britain acquired Lagos in 1861, chartered companies and protectorates expanded inland, and the Northern and Southern Protectorates were amalgamated in 1914 under Lord Lugard. Colonial aims included raw materials, markets, strategic control and order at low cost. Conquest, taxation and forced labour met resistance from communities across Nigeria."
+          },
+          {
+            "heading": "Indirect rule",
+            "body": "Indirect rule governed through emirs, obas and appointed chiefs supervised by British residents. It worked more smoothly where centralised authorities existed in the north and parts of the south-west, but warrant chiefs imposed on decentralised Igbo communities lacked legitimacy. The system preserved some customs while making chiefs agents of colonial taxation and courts."
+          },
+          {
+            "heading": "Effects and resistance",
+            "body": "Colonialism introduced Western education, railways, ports, cash crops and new legal systems, but distorted economies toward exports and created regional inequalities. Women protested taxation in Aba in 1929, workers struck, and educated elites demanded representation. These pressures, with global change after the Second World War, pushed Britain toward decolonisation."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Indirect rule",
+            "definition": "Colonial governing through traditional authorities."
+          },
+          {
+            "term": "Amalgamation",
+            "definition": "Union of Northern and Southern Protectorates in 1914."
+          },
+          {
+            "term": "Warrant chief",
+            "definition": "Colonial-appointed chief in decentralised communities."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "British officers rule through emirs supervised by residents. Name the system.",
+            "steps": [
+              "Traditional rulers administer",
+              "British supervise them",
+              "Classify"
+            ],
+            "answer": "Indirect rule."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Amalgamation of Northern and Southern Nigeria occurred in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1914"
+            },
+            {
+              "id": "b",
+              "text": "1960"
+            },
+            {
+              "id": "c",
+              "text": "1861"
+            },
+            {
+              "id": "d",
+              "text": "1900"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "It occurred in 1914."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Warrant chiefs were always legitimate traditional rulers.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Many lacked traditional legitimacy."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1914 to 1960 is how many years?",
+          "answer_key": {
+            "value": 46
+          },
+          "explanation": "1960 - 1914 = 46 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Nigerian constitutional development",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "From colonial councils to the 1999 Constitution, Nigerian constitutions record struggles over representation, federalism and military power.",
+        "learning_objectives": [
+          "Explain early constitutions.",
+          "Describe independence and republican constitutions.",
+          "Apply ideas from nigerian constitutional development to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Early constitutions",
+            "body": "The Clifford Constitution of 1922 introduced limited elected representation in Lagos and Calabar. The Richards Constitution of 1946 created regional councils, the Macpherson Constitution of 1951 expanded elections and ministerial government, and the Lyttleton Constitution of 1954 established a clearer federation. Each step responded to nationalist pressure and regional rivalry."
+          },
+          {
+            "heading": "Independence and republican constitutions",
+            "body": "The 1960 Independence Constitution kept the British monarch as head of state, represented by a governor-general, with parliamentary government. The 1963 Republican Constitution made Nigeria a republic with a ceremonial president and strengthened federal arrangements. Regional crises, disputed elections and military intervention exposed weaknesses in party politics and electoral administration."
+          },
+          {
+            "heading": "Military era to 1999",
+            "body": "Military regimes ruled by decree, suspended parts of constitutions and created states and local governments. The 1979 Constitution introduced presidential government modelled partly on the United States. After aborted transitions, the 1999 Constitution restored civilian rule. Amendments continue on elections, judiciary, local government and rights, showing constitutionalism as ongoing work."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Constitutional development",
+            "definition": "Historical evolution of a country's fundamental law."
+          },
+          {
+            "term": "Parliamentary system",
+            "definition": "Government where executive depends on legislature."
+          },
+          {
+            "term": "Presidential system",
+            "definition": "System with separately elected president as executive."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A constitution introduces elected members for Lagos and Calabar in 1922. Which constitution is it?",
+            "steps": [
+              "Recall early constitutions",
+              "1922 and limited election",
+              "Name it"
+            ],
+            "answer": "The Clifford Constitution."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria became a republic in",
+          "options": [
+            {
+              "id": "a",
+              "text": "1979"
+            },
+            {
+              "id": "b",
+              "text": "1999"
+            },
+            {
+              "id": "c",
+              "text": "1960"
+            },
+            {
+              "id": "d",
+              "text": "1963"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "The Republican Constitution took effect in 1963."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The 1979 Constitution introduced presidential government.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It replaced parliamentary government."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1922 to 1960 is how many years?",
+          "answer_key": {
+            "value": 38
+          },
+          "explanation": "1960 - 1922 = 38 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Nationalism and the struggle for independence",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nationalists united students, workers, journalists, market women and political parties to demand self-government and end colonial rule.",
+        "learning_objectives": [
+          "Explain meaning and causes.",
+          "Describe nationalist movements and leaders.",
+          "Apply ideas from nationalism and the struggle for independence to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and causes",
+            "body": "Nationalism is loyalty to one's nation and desire for self-rule. Causes included racial discrimination, economic exploitation, taxation, denial of political rights and exposure to democratic ideas through education and wartime service. Returning soldiers and students questioned why Nigerians could fight for Britain yet not govern themselves at home."
+          },
+          {
+            "heading": "Nationalist movements and leaders",
+            "body": "Herbert Macaulay, Nnamdi Azikiwe, Obafemi Awolowo, Ahmadu Bello and many women organisers built parties, newspapers and unions. The NCNC, Action Group and Northern People's Congress mobilised regions, while conferences negotiated constitutional advance. Regional rivalry complicated unity, but shared opposition to colonial rule and electoral pressure forced concessions."
+          },
+          {
+            "heading": "Achievement of independence",
+            "body": "Elections in 1959 led to a coalition government, and Nigeria gained independence on 1 October 1960. Independence brought sovereignty, a flag, anthem and control of policy, but also challenges of unity, development and honest leadership. Remembering nationalist sacrifice should inspire civic responsibility rather than ethnic competition for public resources."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Nationalism",
+            "definition": "Loyalty to nation and desire for self-government."
+          },
+          {
+            "term": "Self-government",
+            "definition": "Rule of a people by their own representatives."
+          },
+          {
+            "term": "Coalition",
+            "definition": "Alliance of parties forming government together."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Workers, students and parties demand an end to colonial rule. What movement is this?",
+            "steps": [
+              "Demand is self-rule",
+              "Loyalty to nation drives action",
+              "Name it"
+            ],
+            "answer": "Nationalism."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria gained independence on",
+          "options": [
+            {
+              "id": "a",
+              "text": "29 May 1999"
+            },
+            {
+              "id": "b",
+              "text": "15 January 1966"
+            },
+            {
+              "id": "c",
+              "text": "1 October 1960"
+            },
+            {
+              "id": "d",
+              "text": "1 October 1963"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Independence was 1 October 1960."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nationalism was driven only by politicians.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Workers, women, students and journalists participated."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1944 to 1960 is how many years?",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "1960 - 1944 = 16 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Political parties and elections in Nigeria since independence",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Party competition since 1960 shows both democratic hope and recurring dangers of ethnic mobilisation, rigging and military intervention.",
+        "learning_objectives": [
+          "Explain first and second republics.",
+          "Describe transition and fourth republic.",
+          "Apply ideas from political parties and elections in nigeria since independence to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "First and Second Republics",
+            "body": "First Republic parties were strongly regional: NPC in the north, Action Group in the west and NCNC in the east, though each sought national alliances. Crises and the 1966 coups ended the republic. Second Republic parties such as NPN, UPN and NPP operated under presidential government until military takeover in 1983 amid corruption allegations."
+          },
+          {
+            "heading": "Transition and Fourth Republic",
+            "body": "Aborted transition programmes under military rule culminated in the annulled 12 June 1993 election, widely regarded as free and fair. The Fourth Republic began in 1999 with parties including PDP, APP and AD; later APC emerged from merger and won power in 2015, the first defeat of an incumbent president at the polls."
+          },
+          {
+            "heading": "Reform lessons",
+            "body": "Lessons include independent electoral administration, transparent results, internal party democracy, campaign finance control and swift election courts. Voters should judge parties by manifestos and records on security, economy and education. Peaceful acceptance of verified results and opposition scrutiny keep competition democratic rather than a struggle for capture of state resources."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Republic",
+            "definition": "Period of civilian constitutional government in Nigeria."
+          },
+          {
+            "term": "Incumbent",
+            "definition": "Current holder of an office."
+          },
+          {
+            "term": "Annulment",
+            "definition": "Cancellation of an election result."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An incumbent president loses an election and hands over power. Why is this significant?",
+            "steps": [
+              "Power changes by ballot",
+              "Loser accepts result",
+              "State significance"
+            ],
+            "answer": "It shows democratic consolidation through peaceful alternation of power."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The annulled election widely discussed in Nigeria was held on",
+          "options": [
+            {
+              "id": "a",
+              "text": "29 May 1999"
+            },
+            {
+              "id": "b",
+              "text": "15 January 1966"
+            },
+            {
+              "id": "c",
+              "text": "12 June 1993"
+            },
+            {
+              "id": "d",
+              "text": "1 October 1960"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "It was the 12 June 1993 election."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The Fourth Republic began in 1999.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Civilian rule returned in 1999."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1999 to 2015 is how many years?",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "2015 - 1999 = 16 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Military rule and democratic transition",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Military intervention promised order and anti-corruption, but long rule by decree weakened institutions and delayed accountable government.",
+        "learning_objectives": [
+          "Explain causes of military intervention.",
+          "Describe features and effects.",
+          "Apply ideas from military rule and democratic transition to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Causes of military intervention",
+            "body": "Coups were justified by corruption, electoral crises, ethnic conflict and economic mismanagement. Junior officers also sought power, promotion and control of resources. Once in office, military rulers faced the same governing problems without electoral legitimacy, and internal coups replaced one junta with another, as Nigeria experienced repeatedly between 1966 and 1999."
+          },
+          {
+            "heading": "Features and effects",
+            "body": "Military government rules by decrees, suspends constitutions, restricts parties and press, and governs through command. It may build infrastructure or create states quickly, but accountability is weak and human rights abuses occur. Long military rule militarised politics, encouraged corruption around contracts and left civilian institutions inexperienced when democracy returned."
+          },
+          {
+            "heading": "Transition to democracy",
+            "body": "Transition requires a credible timetable, electoral law, independent commission, release of political prisoners, party registration and military return to barracks under civilian control. Nigeria's 1999 handover followed pressure from civil society and international isolation. Consolidation needs security sector reform, respect for courts and politicians who refuse to invite soldiers into politics."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Coup d'etat",
+            "definition": "Sudden seizure of government, often by military."
+          },
+          {
+            "term": "Decree",
+            "definition": "Law made by military government."
+          },
+          {
+            "term": "Transition",
+            "definition": "Process of moving from military to civilian rule."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Soldiers suspend the constitution and rule by decree. What form of government is this?",
+            "steps": [
+              "Rule is by soldiers",
+              "Decrees replace constitution",
+              "Classify"
+            ],
+            "answer": "Military government."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Military governments typically rule by",
+          "options": [
+            {
+              "id": "a",
+              "text": "acts of parliament"
+            },
+            {
+              "id": "b",
+              "text": "decrees"
+            },
+            {
+              "id": "c",
+              "text": "referendums"
+            },
+            {
+              "id": "d",
+              "text": "customary law only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "They legislate by decree."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Long military rule can weaken civilian institutions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Parties, courts and legislatures lose practice and independence."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Military rule from 1983 to 1999 lasted how many years?",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "1999 - 1983 = 16 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "International organisations: UN, AU and ECOWAS",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria works through global, continental and regional bodies to pursue peace, trade, health and development beyond its borders.",
+        "learning_objectives": [
+          "Explain united nations.",
+          "Describe african union.",
+          "Apply ideas from international organisations: un, au and ecowas to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "United Nations",
+            "body": "The United Nations, founded in 1945, promotes peace, human rights, development and international law. Its organs include the General Assembly, Security Council, International Court of Justice and agencies such as WHO and UNICEF. Nigeria contributes peacekeepers and diplomats, but Security Council veto power by five permanent members raises reform debates."
+          },
+          {
+            "heading": "African Union",
+            "body": "The African Union, launched in 2002 to replace the Organisation of African Unity, promotes unity, peace, democracy and development. It mediates conflicts, observes elections, coordinates disease control and advances the African Continental Free Trade Area. Challenges include funding, coups, weak enforcement and dependence on external partners for security operations."
+          },
+          {
+            "heading": "ECOWAS",
+            "body": "The Economic Community of West African States, founded in 1975 with headquarters in Abuja, promotes regional trade, free movement, infrastructure and peacekeeping. ECOWAS citizens may travel within the region under protocols, though border closures and coups strain integration. Nigeria's size gives it influence and responsibility to lead by example on democracy and trade."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "United Nations",
+            "definition": "Global organisation for peace, rights and development."
+          },
+          {
+            "term": "African Union",
+            "definition": "Continental organisation of African states."
+          },
+          {
+            "term": "ECOWAS",
+            "definition": "West African regional economic community."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "West African states agree on free movement and regional trade. Which body is responsible?",
+            "steps": [
+              "Region is West Africa",
+              "Trade and movement are its aims",
+              "Name body"
+            ],
+            "answer": "ECOWAS."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "ECOWAS headquarters is in",
+          "options": [
+            {
+              "id": "a",
+              "text": "Abuja"
+            },
+            {
+              "id": "b",
+              "text": "Addis Ababa"
+            },
+            {
+              "id": "c",
+              "text": "New York"
+            },
+            {
+              "id": "d",
+              "text": "Accra"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "ECOWAS headquarters is in Abuja."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The African Union replaced the OAU.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It was launched in 2002 as successor."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "The UN was founded in 1945. How many years after that was ECOWAS founded in 1975?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "1975 - 1945 = 30 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Nigeria's foreign policy",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Foreign policy is how Nigeria protects its citizens, promotes trade and supports African liberation and peace in a changing world.",
+        "learning_objectives": [
+          "Explain objectives and principles.",
+          "Describe africa as centrepiece.",
+          "Apply ideas from nigeria's foreign policy to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Objectives and principles",
+            "body": "Nigeria's foreign policy seeks national security, economic development, protection of citizens abroad, African unity, peaceful settlement of disputes and respect for international law. Principles include non-alignment historically, good neighbourliness and support for self-determination. Domestic strength matters: a country with insecurity and weak economy negotiates from a weaker position."
+          },
+          {
+            "heading": "Africa as centrepiece",
+            "body": "Africa has been described as the centrepiece of Nigeria's foreign policy, shown in support for liberation movements, ECOWAS leadership, peacekeeping in Liberia and Sierra Leone, and mediation in regional crises. Nigeria also uses oil diplomacy through OPEC and engages global powers, China and the diaspora for investment, technology and markets."
+          },
+          {
+            "heading": "Challenges and citizen role",
+            "body": "Challenges include terrorism, migration pressures, border disputes, climate change, debt and negative stereotypes affecting Nigerians abroad. Embassies should protect citizens and promote trade, while citizens uphold laws and represent the country well. Students should follow foreign affairs critically, distinguishing national interest from partisan propaganda or social media rumours."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Foreign policy",
+            "definition": "State policy toward other countries and international issues."
+          },
+          {
+            "term": "Non-alignment",
+            "definition": "Not formally joining rival power blocs."
+          },
+          {
+            "term": "Diaspora",
+            "definition": "Citizens living outside their homeland."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Nigeria mediates a West African crisis and sends peacekeepers. Which policy focus is shown?",
+            "steps": [
+              "Action is in Africa",
+              "Peace and unity are aims",
+              "Name focus"
+            ],
+            "answer": "Africa as centrepiece of foreign policy."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria's foreign policy seeks all EXCEPT",
+          "options": [
+            {
+              "id": "a",
+              "text": "national security"
+            },
+            {
+              "id": "b",
+              "text": "African unity"
+            },
+            {
+              "id": "c",
+              "text": "protection of citizens abroad"
+            },
+            {
+              "id": "d",
+              "text": "colonising neighbours"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Nigeria does not seek to colonise neighbours."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Domestic strength affects foreign policy influence.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Security and economy shape negotiating power."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An embassy assists 40 citizens a month for 12 months. How many citizens are assisted in a year?",
+          "answer_key": {
+            "value": 480
+          },
+          "explanation": "40 x 12 = 480 citizens."
+        }
+      ]
+    }
+  ]
+}

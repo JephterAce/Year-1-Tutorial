@@ -1,0 +1,487 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised. Original practice questions in WAEC style - not past questions",
+  "subject": "History",
+  "subject_slug": "history",
+  "questions": [
+    {
+      "id": "his-waec-001",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2015,
+      "topic": "Sources",
+      "prompt": "Which is a primary source?",
+      "options": [
+        "Novel",
+        "Letter written during event",
+        "Later textbook",
+        "Modern film"
+      ],
+      "answer_index": 1,
+      "explanation": "Created during period."
+    },
+    {
+      "id": "his-waec-002",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2016,
+      "topic": "Stone Age",
+      "prompt": "Iwo Eleru evidences",
+      "options": [
+        "early occupation",
+        "oil refining",
+        "colonial rule",
+        "printing"
+      ],
+      "answer_index": 0,
+      "explanation": "Early human occupation."
+    },
+    {
+      "id": "his-waec-003",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2017,
+      "topic": "Nok",
+      "prompt": "Nok culture is famous for",
+      "options": [
+        "bronze plaques only",
+        "pyramids",
+        "coins",
+        "terracotta"
+      ],
+      "answer_index": 3,
+      "explanation": "Terracotta heads."
+    },
+    {
+      "id": "his-waec-004",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2018,
+      "topic": "Benin",
+      "prompt": "Benin bronzes were looted in",
+      "options": [
+        "1960",
+        "1807",
+        "1897",
+        "1914"
+      ],
+      "answer_index": 2,
+      "explanation": "1897 expedition."
+    },
+    {
+      "id": "his-waec-005",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2019,
+      "topic": "Hausa states",
+      "prompt": "Mai Idris Alooma ruled",
+      "options": [
+        "Benin",
+        "Ife",
+        "Bornu",
+        "Oyo"
+      ],
+      "answer_index": 2,
+      "explanation": "Bornu."
+    },
+    {
+      "id": "his-waec-006",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2020,
+      "topic": "Yoruba",
+      "prompt": "Alaafin ruled",
+      "options": [
+        "Benin",
+        "Oyo",
+        "Kano",
+        "Bornu"
+      ],
+      "answer_index": 1,
+      "explanation": "Oyo."
+    },
+    {
+      "id": "his-waec-007",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2021,
+      "topic": "Igbo society",
+      "prompt": "Nri influence was mainly",
+      "options": [
+        "ritual",
+        "naval",
+        "industrial",
+        "colonial"
+      ],
+      "answer_index": 0,
+      "explanation": "Ritual and moral."
+    },
+    {
+      "id": "his-waec-008",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2022,
+      "topic": "Trade",
+      "prompt": "Trans-Saharan trade linked West Africa to",
+      "options": [
+        "America",
+        "India only",
+        "Europe by sea only",
+        "North Africa"
+      ],
+      "answer_index": 3,
+      "explanation": "North Africa."
+    },
+    {
+      "id": "his-waec-009",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2023,
+      "topic": "Slave trade",
+      "prompt": "Middle Passage was",
+      "options": [
+        "desert route",
+        "river trade",
+        "pilgrimage",
+        "Atlantic voyage of enslaved Africans"
+      ],
+      "answer_index": 3,
+      "explanation": "Forced Atlantic voyage."
+    },
+    {
+      "id": "his-waec-010",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2024,
+      "topic": "History",
+      "prompt": "Bias in source means",
+      "options": [
+        "date",
+        "artefact",
+        "perspective shaping account",
+        "exact truth"
+      ],
+      "answer_index": 2,
+      "explanation": "Perspective or prejudice."
+    },
+    {
+      "id": "his-waec-011",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2025,
+      "topic": "Legitimate trade",
+      "prompt": "Legitimate trade centred on",
+      "options": [
+        "ivory only",
+        "palm oil",
+        "slaves",
+        "guns only"
+      ],
+      "answer_index": 1,
+      "explanation": "Palm oil and goods."
+    },
+    {
+      "id": "his-waec-012",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2026,
+      "topic": "Amalgamation",
+      "prompt": "Amalgamation occurred in",
+      "options": [
+        "1914",
+        "1861",
+        "1960",
+        "1903"
+      ],
+      "answer_index": 0,
+      "explanation": "1914."
+    },
+    {
+      "id": "his-waec-013",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2015,
+      "topic": "Indirect rule",
+      "prompt": "Aba Women's War occurred in",
+      "options": [
+        "1929",
+        "1914",
+        "1960",
+        "1897"
+      ],
+      "answer_index": 0,
+      "explanation": "1929."
+    },
+    {
+      "id": "his-waec-014",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2016,
+      "topic": "Nationalism",
+      "prompt": "Nigeria independence was in",
+      "options": [
+        "1963",
+        "1954",
+        "1999",
+        "1960"
+      ],
+      "answer_index": 3,
+      "explanation": "1960."
+    },
+    {
+      "id": "his-waec-015",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2017,
+      "topic": "First Republic",
+      "prompt": "First prime minister was",
+      "options": [
+        "Awolowo",
+        "Bello",
+        "Tafawa Balewa",
+        "Azikiwe"
+      ],
+      "answer_index": 2,
+      "explanation": "Balewa."
+    },
+    {
+      "id": "his-waec-016",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2018,
+      "topic": "Civil War",
+      "prompt": "Biafra leader was",
+      "options": [
+        "Obasanjo",
+        "Ojukwu",
+        "Gowon",
+        "Murtala"
+      ],
+      "answer_index": 1,
+      "explanation": "Ojukwu."
+    },
+    {
+      "id": "his-waec-017",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2019,
+      "topic": "Military rule",
+      "prompt": "Annulled election was",
+      "options": [
+        "15 Jan 1966",
+        "12 June 1993",
+        "1 Oct 1960",
+        "29 May 1999"
+      ],
+      "answer_index": 1,
+      "explanation": "12 June 1993."
+    },
+    {
+      "id": "his-waec-018",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2020,
+      "topic": "Fourth Republic",
+      "prompt": "Fourth Republic began",
+      "options": [
+        "1999",
+        "1979",
+        "1963",
+        "2015"
+      ],
+      "answer_index": 0,
+      "explanation": "1999."
+    },
+    {
+      "id": "his-waec-019",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2021,
+      "topic": "Colonial economy",
+      "prompt": "Cash crops were grown mainly for",
+      "options": [
+        "local ritual",
+        "school fees",
+        "seed only",
+        "export"
+      ],
+      "answer_index": 3,
+      "explanation": "Export sale."
+    },
+    {
+      "id": "his-waec-020",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2022,
+      "topic": "Missions",
+      "prompt": "Mission schools helped produce",
+      "options": [
+        "slave traders",
+        "emirs",
+        "nationalist elites",
+        "colonial governors"
+      ],
+      "answer_index": 2,
+      "explanation": "Educated leaders."
+    },
+    {
+      "id": "his-waec-021",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2023,
+      "topic": "Empires",
+      "prompt": "Mansa Musa ruled",
+      "options": [
+        "Ghana",
+        "Benin",
+        "Mali",
+        "Songhai"
+      ],
+      "answer_index": 2,
+      "explanation": "Mali."
+    },
+    {
+      "id": "his-waec-022",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2024,
+      "topic": "Egypt",
+      "prompt": "Hieroglyphics were used in",
+      "options": [
+        "Benin",
+        "Egypt",
+        "Axum",
+        "Mali"
+      ],
+      "answer_index": 1,
+      "explanation": "Ancient Egypt."
+    },
+    {
+      "id": "his-waec-023",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2025,
+      "topic": "Partition",
+      "prompt": "Berlin Conference was in",
+      "options": [
+        "1884-85",
+        "1914",
+        "1960",
+        "1807"
+      ],
+      "answer_index": 0,
+      "explanation": "1884-85."
+    },
+    {
+      "id": "his-waec-024",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2026,
+      "topic": "Decolonisation",
+      "prompt": "Ghana independence was in",
+      "options": [
+        "1960",
+        "1945",
+        "1975",
+        "1957"
+      ],
+      "answer_index": 3,
+      "explanation": "1957."
+    },
+    {
+      "id": "his-waec-025",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2015,
+      "topic": "Pan-Africanism",
+      "prompt": "OAU founded in",
+      "options": [
+        "2002",
+        "1945",
+        "1975",
+        "1963"
+      ],
+      "answer_index": 3,
+      "explanation": "1963."
+    },
+    {
+      "id": "his-waec-026",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2016,
+      "topic": "Cold War",
+      "prompt": "Cold War rivals were US and",
+      "options": [
+        "France",
+        "China only",
+        "Soviet Union",
+        "Britain"
+      ],
+      "answer_index": 2,
+      "explanation": "USSR."
+    },
+    {
+      "id": "his-waec-027",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2017,
+      "topic": "Oil",
+      "prompt": "Oil discovered at Oloibiri in",
+      "options": [
+        "1914",
+        "1956",
+        "1960",
+        "1970"
+      ],
+      "answer_index": 1,
+      "explanation": "1956."
+    },
+    {
+      "id": "his-waec-028",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2018,
+      "topic": "Heritage",
+      "prompt": "Restitution means return of",
+      "options": [
+        "looted cultural property",
+        "taxes",
+        "soldiers",
+        "loans"
+      ],
+      "answer_index": 0,
+      "explanation": "Looted heritage."
+    },
+    {
+      "id": "his-waec-029",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2019,
+      "topic": "Songhai",
+      "prompt": "Askia Muhammad ruled",
+      "options": [
+        "Songhai",
+        "Mali",
+        "Ghana",
+        "Bornu"
+      ],
+      "answer_index": 0,
+      "explanation": "Songhai."
+    },
+    {
+      "id": "his-waec-030",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2020,
+      "topic": "African Union",
+      "prompt": "AU replaced",
+      "options": [
+        "UN",
+        "ECOWAS",
+        "Commonwealth",
+        "OAU"
+      ],
+      "answer_index": 3,
+      "explanation": "OAU."
+    }
+  ]
+}

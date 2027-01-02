@@ -1,0 +1,2791 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Security Education",
+ "subject_slug": "security-education",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Meaning and Types of Security",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Security is protection of life, property and information from threats, covering personal, home, school, community and national levels. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in meaning and types of security.",
+     "Use the key terms security, threat and vulnerability correctly.",
+     "Apply lessons from meaning and types of security to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Meaning and Types of Security",
+      "body": "Personal security involves awareness, safe routes and protecting body and belongings. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'security': Protection from threats and harm. When answering questions on meaning and types of security, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Meaning and Types of Security",
+      "body": "Physical security uses locks, lighting, fences and guards; information security protects data and passwords. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'threat': Possible source of harm. When answering questions on meaning and types of security, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Meaning and Types of Security",
+      "body": "Human security includes food, health, education and freedom from fear, not only armed protection. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'vulnerability': Weakness that can be exploited. When answering questions on meaning and types of security, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "security",
+      "definition": "Protection from threats and harm."
+     },
+     {
+      "term": "threat",
+      "definition": "Possible source of harm."
+     },
+     {
+      "term": "vulnerability",
+      "definition": "Weakness that can be exploited."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Identify a school security weakness and fix.",
+      "steps": [
+       "Identify the key idea: security — Protection from threats and harm.",
+       "Recall the main teaching: Security is protection of life, property and information from threats, covering personal, home, school, community and national levels.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Dark corridor with broken light; report and replace bulb, keep area supervised."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is an example of information security?",
+     "options": [
+      {
+       "id": "a",
+       "text": "locking a gate"
+      },
+      {
+       "id": "b",
+       "text": "using strong passwords"
+      },
+      {
+       "id": "c",
+       "text": "wearing helmet"
+      },
+      {
+       "id": "d",
+       "text": "fencing a compound"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Passwords protect data."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'security' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Possible source of harm."
+      },
+      {
+       "id": "b",
+       "text": "Weakness that can be exploited."
+      },
+      {
+       "id": "c",
+       "text": "Protection from threats and harm."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "security: Protection from threats and harm."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Security concerns only soldiers and police.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Everyone practises security daily."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Personal Safety at Home and School",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Personal safety means knowing safe places, trusted adults, boundaries and routines that reduce risk. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in personal safety at home and school.",
+     "Use the key terms trusted adult, boundary and routine correctly.",
+     "Apply lessons from personal safety at home and school to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Personal Safety at Home and School",
+      "body": "Tell parents or guardians where you are going, with whom and when you will return. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'trusted adult': Responsible adult a child can seek help from. When answering questions on personal safety at home and school, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Personal Safety at Home and School",
+      "body": "Keep doors locked, do not admit strangers, and know neighbours or relatives to run to in danger. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'boundary': Limit protecting personal safety and comfort. When answering questions on personal safety at home and school, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Personal Safety at Home and School",
+      "body": "At school, report bullying, unsafe equipment and suspicious persons to teachers promptly. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'routine': Regular safe pattern of activities. When answering questions on personal safety at home and school, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "trusted adult",
+      "definition": "Responsible adult a child can seek help from."
+     },
+     {
+      "term": "boundary",
+      "definition": "Limit protecting personal safety and comfort."
+     },
+     {
+      "term": "routine",
+      "definition": "Regular safe pattern of activities."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Make a personal safety plan for after school.",
+      "steps": [
+       "Identify the key idea: trusted adult — Responsible adult a child can seek help from.",
+       "Recall the main teaching: Personal safety means knowing safe places, trusted adults, boundaries and routines that reduce risk.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Walk with friends on lit route, inform parent, go straight home, report concerns."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Before going out, a child should tell guardians...",
+     "options": [
+      {
+       "id": "a",
+       "text": "nothing"
+      },
+      {
+       "id": "b",
+       "text": "only friends"
+      },
+      {
+       "id": "c",
+       "text": "destination and return time"
+      },
+      {
+       "id": "d",
+       "text": "strangers online"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Guardians need to know whereabouts."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'trusted adult' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Limit protecting personal safety and comfort."
+      },
+      {
+       "id": "b",
+       "text": "Regular safe pattern of activities."
+      },
+      {
+       "id": "c",
+       "text": "A word with no meaning in this topic."
+      },
+      {
+       "id": "d",
+       "text": "Responsible adult a child can seek help from."
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "trusted adult: Responsible adult a child can seek help from."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Opening door to unknown strangers is safe if they smile.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Verify identity through adults first."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Road Safety",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Road safety requires pedestrian care, obeying traffic signs, seat belts, helmets and avoiding distractions. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in road safety.",
+     "Use the key terms zebra crossing, helmet and traffic sign correctly.",
+     "Apply lessons from road safety to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Road Safety",
+      "body": "Pedestrians should use zebra crossings, look left-right-left and avoid phones while crossing. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'zebra crossing': Marked pedestrian crossing. When answering questions on road safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Road Safety",
+      "body": "Passengers wear seat belts; motorcyclists and cyclists wear helmets correctly. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'helmet': Protective headgear. When answering questions on road safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Road Safety",
+      "body": "Drivers must avoid speeding, alcohol, phone use and overloading, and obey traffic lights. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'traffic sign': Road symbol giving instruction or warning. When answering questions on road safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "zebra crossing",
+      "definition": "Marked pedestrian crossing."
+     },
+     {
+      "term": "helmet",
+      "definition": "Protective headgear."
+     },
+     {
+      "term": "traffic sign",
+      "definition": "Road symbol giving instruction or warning."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Advise a cyclist friend.",
+      "steps": [
+       "Identify the key idea: zebra crossing — Marked pedestrian crossing.",
+       "Recall the main teaching: Road safety requires pedestrian care, obeying traffic signs, seat belts, helmets and avoiding distractions.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Wear helmet, ride with traffic, use lights at night, signal turns, avoid phone."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Pedestrians should cross roads by...",
+     "options": [
+      {
+       "id": "a",
+       "text": "running while phoning"
+      },
+      {
+       "id": "b",
+       "text": "crossing behind buses blindly"
+      },
+      {
+       "id": "c",
+       "text": "ignoring lights"
+      },
+      {
+       "id": "d",
+       "text": "looking both ways at safe crossing"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Check traffic carefully."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'zebra crossing' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Marked pedestrian crossing."
+      },
+      {
+       "id": "b",
+       "text": "Protective headgear."
+      },
+      {
+       "id": "c",
+       "text": "Road symbol giving instruction or warning."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "zebra crossing: Marked pedestrian crossing."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Seat belts reduce injury in crashes.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Belts restrain occupants."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Fire Safety",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Fire safety involves prevention, alarms, escape plans and correct use of extinguishers by trained adults. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in fire safety.",
+     "Use the key terms flammable, assembly point and extinguisher correctly.",
+     "Apply lessons from fire safety to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Fire Safety",
+      "body": "Keep matches, candles and fuel away from children and flammable materials; switch off appliances. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'flammable': Easily catches fire. When answering questions on fire safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Fire Safety",
+      "body": "Know two escape routes, assembly point and how to crawl low under smoke. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'assembly point': Safe meeting place after evacuation. When answering questions on fire safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Fire Safety",
+      "body": "Never use water on electrical or fuel fires; raise alarm and call fire service. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'extinguisher': Device for putting out small fires. When answering questions on fire safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "flammable",
+      "definition": "Easily catches fire."
+     },
+     {
+      "term": "assembly point",
+      "definition": "Safe meeting place after evacuation."
+     },
+     {
+      "term": "extinguisher",
+      "definition": "Device for putting out small fires."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Design a home fire escape plan.",
+      "steps": [
+       "Identify the key idea: flammable — Easily catches fire.",
+       "Recall the main teaching: Fire safety involves prevention, alarms, escape plans and correct use of extinguishers by trained adults.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Two exits, keys accessible to adults, assembly point outside, practice drill."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Water should not be used on...",
+     "options": [
+      {
+       "id": "a",
+       "text": "electrical fire"
+      },
+      {
+       "id": "b",
+       "text": "wood fire"
+      },
+      {
+       "id": "c",
+       "text": "paper fire"
+      },
+      {
+       "id": "d",
+       "text": "cloth fire"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Water conducts electricity."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'flammable' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Safe meeting place after evacuation."
+      },
+      {
+       "id": "b",
+       "text": "Easily catches fire."
+      },
+      {
+       "id": "c",
+       "text": "Device for putting out small fires."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "flammable: Easily catches fire."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Crawling low helps avoid smoke.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Smoke rises; cleaner air is lower."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Stranger Awareness and Safe Adults",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Children should recognise unsafe requests from strangers or known persons and seek help without feeling shame. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in stranger awareness and safe adults.",
+     "Use the key terms lure, secret and consent correctly.",
+     "Apply lessons from stranger awareness and safe adults to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Stranger Awareness and Safe Adults",
+      "body": "Safe adults respect boundaries, do not ask children to keep harmful secrets and accept 'no'. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'lure': Trick to attract someone into danger. When answering questions on stranger awareness and safe adults, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Stranger Awareness and Safe Adults",
+      "body": "Refuse rides, gifts or private meetings offered to lure a child, and tell a trusted adult immediately. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'secret': Hidden information; harmful secrets must be told. When answering questions on stranger awareness and safe adults, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Stranger Awareness and Safe Adults",
+      "body": "If grabbed or threatened, shout, run to a public place and report; it is never the child's fault. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'consent': Free agreement; children cannot consent to abuse. When answering questions on stranger awareness and safe adults, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "lure",
+      "definition": "Trick to attract someone into danger."
+     },
+     {
+      "term": "secret",
+      "definition": "Hidden information; harmful secrets must be told."
+     },
+     {
+      "term": "consent",
+      "definition": "Free agreement; children cannot consent to abuse."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A stranger offers a lift and sweets. What do you do?",
+      "steps": [
+       "Identify the key idea: lure — Trick to attract someone into danger.",
+       "Recall the main teaching: Children should recognise unsafe requests from strangers or known persons and seek help without feeling shame.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Refuse, move away, shout if followed, tell trusted adult and report description."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A safe adult will...",
+     "options": [
+      {
+       "id": "a",
+       "text": "ask for harmful secrets"
+      },
+      {
+       "id": "b",
+       "text": "respect boundaries"
+      },
+      {
+       "id": "c",
+       "text": "offer secret rides"
+      },
+      {
+       "id": "d",
+       "text": "touch privately"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Safe adults protect boundaries."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'lure' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hidden information; harmful secrets must be told."
+      },
+      {
+       "id": "b",
+       "text": "Free agreement; children cannot consent to abuse."
+      },
+      {
+       "id": "c",
+       "text": "Trick to attract someone into danger."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "lure: Trick to attract someone into danger."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Abuse is the child's fault if they accepted a gift.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Responsibility lies with offender."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Emergency Help and Communication",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "In emergencies, stay calm, call appropriate services, give clear location and follow instructions. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in emergency help and communication.",
+     "Use the key terms emergency, 112 and false alarm correctly.",
+     "Apply lessons from emergency help and communication to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Emergency Help and Communication",
+      "body": "Nigeria's general emergency number is 112 in many areas; know local police, fire and hospital contacts too. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'emergency': Sudden dangerous situation needing urgent action. When answering questions on emergency help and communication, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Emergency Help and Communication",
+      "body": "Give name, location, what happened, number of injured and dangers present, then stay on line. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term '112': Nigeria emergency number. When answering questions on emergency help and communication, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Emergency Help and Communication",
+      "body": "False alarms waste resources and may delay help to real victims; they are punishable. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'false alarm': Untrue report of emergency. When answering questions on emergency help and communication, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "emergency",
+      "definition": "Sudden dangerous situation needing urgent action."
+     },
+     {
+      "term": "112",
+      "definition": "Nigeria emergency number."
+     },
+     {
+      "term": "false alarm",
+      "definition": "Untrue report of emergency."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Report a fire clearly.",
+      "steps": [
+       "Identify the key idea: emergency — Sudden dangerous situation needing urgent action.",
+       "Recall the main teaching: In emergencies, stay calm, call appropriate services, give clear location and follow instructions.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "My name is..., fire at..., people inside..., nearest landmark..., my phone number is..."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Nigeria's emergency number is commonly...",
+     "options": [
+      {
+       "id": "a",
+       "text": "999 only"
+      },
+      {
+       "id": "b",
+       "text": "12345"
+      },
+      {
+       "id": "c",
+       "text": "112"
+      },
+      {
+       "id": "d",
+       "text": "000"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "112 works for emergencies in Nigeria."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'emergency' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Nigeria emergency number."
+      },
+      {
+       "id": "b",
+       "text": "Untrue report of emergency."
+      },
+      {
+       "id": "c",
+       "text": "A word with no meaning in this topic."
+      },
+      {
+       "id": "d",
+       "text": "Sudden dangerous situation needing urgent action."
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "emergency: Sudden dangerous situation needing urgent action."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: False emergency calls are harmless jokes.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "They waste resources and endanger others."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Bullying Prevention and Reporting",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Bullying is repeated intentional harm using power imbalance, and schools must prevent, report and support victims. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in bullying prevention and reporting.",
+     "Use the key terms bullying, bystander and cyberbullying correctly.",
+     "Apply lessons from bullying prevention and reporting to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Bullying Prevention and Reporting",
+      "body": "Bullying can be physical, verbal, social exclusion or cyberbullying through messages and images. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'bullying': Repeated intentional harm with power imbalance. When answering questions on bullying prevention and reporting, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Bullying Prevention and Reporting",
+      "body": "Bystanders should not join or record for fun; support victim and report to teacher or counsellor. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'bystander': Person present but not directly involved. When answering questions on bullying prevention and reporting, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Bullying Prevention and Reporting",
+      "body": "Schools need clear rules, safe reporting, counselling and consequences that stop behaviour. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'cyberbullying': Bullying using digital technology. When answering questions on bullying prevention and reporting, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "bullying",
+      "definition": "Repeated intentional harm with power imbalance."
+     },
+     {
+      "term": "bystander",
+      "definition": "Person present but not directly involved."
+     },
+     {
+      "term": "cyberbullying",
+      "definition": "Bullying using digital technology."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Help a bullied classmate.",
+      "steps": [
+       "Identify the key idea: bullying — Repeated intentional harm with power imbalance.",
+       "Recall the main teaching: Bullying is repeated intentional harm using power imbalance, and schools must prevent, report and support victims.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Listen, walk with them, report to teacher, do not share harmful posts."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is cyberbullying?",
+     "options": [
+      {
+       "id": "a",
+       "text": "kind message"
+      },
+      {
+       "id": "b",
+       "text": "team selection fair"
+      },
+      {
+       "id": "c",
+       "text": "teacher correction"
+      },
+      {
+       "id": "d",
+       "text": "posting mocking photos repeatedly"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Online mockery harms repeatedly."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'bullying' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Repeated intentional harm with power imbalance."
+      },
+      {
+       "id": "b",
+       "text": "Person present but not directly involved."
+      },
+      {
+       "id": "c",
+       "text": "Bullying using digital technology."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "bullying: Repeated intentional harm with power imbalance."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Bystanders who laugh encourage bullying.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Audience rewards bully."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Protecting Valuables and Documents",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Protecting money, phones, certificates and identity documents prevents theft, fraud and identity misuse. This original AI-drafted lesson is for JSS1 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in protecting valuables and documents.",
+     "Use the key terms identity theft, document and fraud correctly.",
+     "Apply lessons from protecting valuables and documents to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Protecting Valuables and Documents",
+      "body": "Keep valuables out of sight, use bags with zips, and avoid displaying cash in public. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'identity theft': Misuse of personal information for fraud. When answering questions on protecting valuables and documents, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Protecting Valuables and Documents",
+      "body": "Store birth certificates and documents safely; share copies only with trusted institutions. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'document': Official paper or digital record. When answering questions on protecting valuables and documents, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Protecting Valuables and Documents",
+      "body": "Report lost SIM, ATM card or documents quickly to provider, bank or police. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'fraud': Deception for unlawful gain. When answering questions on protecting valuables and documents, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "identity theft",
+      "definition": "Misuse of personal information for fraud."
+     },
+     {
+      "term": "document",
+      "definition": "Official paper or digital record."
+     },
+     {
+      "term": "fraud",
+      "definition": "Deception for unlawful gain."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Protect your school bag in a crowded bus.",
+      "steps": [
+       "Identify the key idea: identity theft — Misuse of personal information for fraud.",
+       "Recall the main teaching: Protecting money, phones, certificates and identity documents prevents theft, fraud and identity misuse.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Keep zipped, hold in front, valuables inside pocket, stay alert."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Lost ATM card should be reported...",
+     "options": [
+      {
+       "id": "a",
+       "text": "immediately to bank"
+      },
+      {
+       "id": "b",
+       "text": "next year"
+      },
+      {
+       "id": "c",
+       "text": "to strangers"
+      },
+      {
+       "id": "d",
+       "text": "never"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Quick report prevents misuse."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'identity theft' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Official paper or digital record."
+      },
+      {
+       "id": "b",
+       "text": "Misuse of personal information for fraud."
+      },
+      {
+       "id": "c",
+       "text": "Deception for unlawful gain."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "identity theft: Misuse of personal information for fraud."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Sharing BVN or PIN with callers is safe.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Never share PIN or sensitive codes."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Community Policing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Community policing builds trust between police and residents to prevent crime and solve local problems together. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in community policing.",
+     "Use the key terms community policing, patrol and due process correctly.",
+     "Apply lessons from community policing to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Community Policing",
+      "body": "Police patrols, town hall meetings and neighbourhood contacts help identify risks early. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'community policing': Partnership between police and community for safety. When answering questions on community policing, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Community Policing",
+      "body": "Residents provide information lawfully; police must respect human rights and due process. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'patrol': Moving through area to deter crime. When answering questions on community policing, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Community Policing",
+      "body": "Youth can join school safety clubs and report hazards without taking enforcement into own hands. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'due process': Fair legal procedures protecting rights. When answering questions on community policing, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "community policing",
+      "definition": "Partnership between police and community for safety."
+     },
+     {
+      "term": "patrol",
+      "definition": "Moving through area to deter crime."
+     },
+     {
+      "term": "due process",
+      "definition": "Fair legal procedures protecting rights."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan a school-community safety meeting.",
+      "steps": [
+       "Identify the key idea: community policing — Partnership between police and community for safety.",
+       "Recall the main teaching: Community policing builds trust between police and residents to prevent crime and solve local problems together.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Invite police, parents, teachers; list risks, agree actions and contacts."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Community policing mainly builds...",
+     "options": [
+      {
+       "id": "a",
+       "text": "fear only"
+      },
+      {
+       "id": "b",
+       "text": "trust and cooperation"
+      },
+      {
+       "id": "c",
+       "text": "vigilante violence"
+      },
+      {
+       "id": "d",
+       "text": "secrecy"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Partnership prevents crime."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'community policing' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Moving through area to deter crime."
+      },
+      {
+       "id": "b",
+       "text": "Fair legal procedures protecting rights."
+      },
+      {
+       "id": "c",
+       "text": "Partnership between police and community for safety."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "community policing: Partnership between police and community for safety."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Residents should punish suspects themselves.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Report to lawful authorities."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Crime Prevention at Home and School",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Crime prevention uses lighting, locks, visibility, property marking and routines to reduce opportunities for offenders. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in crime prevention at home and school.",
+     "Use the key terms burglary, deterrence and serial number correctly.",
+     "Apply lessons from crime prevention at home and school to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Crime Prevention at Home and School",
+      "body": "Burglars avoid well-lit, occupied and observable places; trim bushes hiding entrances. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'burglary': Unlawful entry to steal or commit crime. When answering questions on crime prevention at home and school, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Crime Prevention at Home and School",
+      "body": "Mark property, record serial numbers and photograph valuables for recovery and insurance. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'deterrence': Discouraging crime by increasing risk/effort. When answering questions on crime prevention at home and school, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Crime Prevention at Home and School",
+      "body": "Schools control visitor entry, secure laboratories and stores, and supervise dismissal. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'serial number': Unique identifier on equipment. When answering questions on crime prevention at home and school, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "burglary",
+      "definition": "Unlawful entry to steal or commit crime."
+     },
+     {
+      "term": "deterrence",
+      "definition": "Discouraging crime by increasing risk/effort."
+     },
+     {
+      "term": "serial number",
+      "definition": "Unique identifier on equipment."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Secure a school computer room.",
+      "steps": [
+       "Identify the key idea: burglary — Unlawful entry to steal or commit crime.",
+       "Recall the main teaching: Crime prevention uses lighting, locks, visibility, property marking and routines to reduce opportunities for offenders.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Strong locks, visitor log, asset register, alarm, supervised access."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Good lighting helps prevent crime by...",
+     "options": [
+      {
+       "id": "a",
+       "text": "hiding offenders"
+      },
+      {
+       "id": "b",
+       "text": "attracting thieves"
+      },
+      {
+       "id": "c",
+       "text": "increasing visibility"
+      },
+      {
+       "id": "d",
+       "text": "replacing locks"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Visibility deters offenders."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'burglary' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Discouraging crime by increasing risk/effort."
+      },
+      {
+       "id": "b",
+       "text": "Unique identifier on equipment."
+      },
+      {
+       "id": "c",
+       "text": "A word with no meaning in this topic."
+      },
+      {
+       "id": "d",
+       "text": "Unlawful entry to steal or commit crime."
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "burglary: Unlawful entry to steal or commit crime."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Recording serial numbers helps recovery.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Police can identify property."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Cyber Safety and Passwords",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Cyber safety protects accounts and privacy through strong passwords, two-factor authentication and cautious sharing. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in cyber safety and passwords.",
+     "Use the key terms phishing, OTP and two-factor authentication correctly.",
+     "Apply lessons from cyber safety and passwords to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Cyber Safety and Passwords",
+      "body": "Use long unique passphrases, enable two-factor authentication and never share OTP codes. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'phishing': Fraudulent messages stealing information. When answering questions on cyber safety and passwords, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Cyber Safety and Passwords",
+      "body": "Phishing messages imitate banks or schools to steal data; check sender and links carefully. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'OTP': One-time password code. When answering questions on cyber safety and passwords, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Cyber Safety and Passwords",
+      "body": "Think before posting location, school uniform photos or personal details publicly. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'two-factor authentication': Extra verification beyond password. When answering questions on cyber safety and passwords, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "phishing",
+      "definition": "Fraudulent messages stealing information."
+     },
+     {
+      "term": "OTP",
+      "definition": "One-time password code."
+     },
+     {
+      "term": "two-factor authentication",
+      "definition": "Extra verification beyond password."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Spot a phishing message.",
+      "steps": [
+       "Identify the key idea: phishing — Fraudulent messages stealing information.",
+       "Recall the main teaching: Cyber safety protects accounts and privacy through strong passwords, two-factor authentication and cautious sharing.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Urgent threat, strange link, sender mismatch; do not click, verify officially."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "An OTP code should be...",
+     "options": [
+      {
+       "id": "a",
+       "text": "shared with callers"
+      },
+      {
+       "id": "b",
+       "text": "posted online"
+      },
+      {
+       "id": "c",
+       "text": "sent to friends"
+      },
+      {
+       "id": "d",
+       "text": "kept secret"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "OTP proves identity; never share."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'phishing' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fraudulent messages stealing information."
+      },
+      {
+       "id": "b",
+       "text": "One-time password code."
+      },
+      {
+       "id": "c",
+       "text": "Extra verification beyond password."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "phishing: Fraudulent messages stealing information."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Strong passwords are reused everywhere.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Use unique passwords per account."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Disaster Safety: Floods and Storms",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Flood safety involves early warning, avoiding floodwater, protecting documents and moving to higher ground. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in disaster safety: floods and storms.",
+     "Use the key terms flood, evacuation and emergency kit correctly.",
+     "Apply lessons from disaster safety: floods and storms to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Disaster Safety: Floods and Storms",
+      "body": "Never walk or drive through floodwater; hidden drains and currents can sweep people away. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'flood': Overflow of water onto normally dry land. When answering questions on disaster safety: floods and storms, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Disaster Safety: Floods and Storms",
+      "body": "Keep emergency kit with water, torch, documents in waterproof bag and phone power bank. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'evacuation': Moving people from danger to safety. When answering questions on disaster safety: floods and storms, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Disaster Safety: Floods and Storms",
+      "body": "Clear drains, avoid building on waterways and heed weather warnings from authorities. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'emergency kit': Supplies for disaster response. When answering questions on disaster safety: floods and storms, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "flood",
+      "definition": "Overflow of water onto normally dry land."
+     },
+     {
+      "term": "evacuation",
+      "definition": "Moving people from danger to safety."
+     },
+     {
+      "term": "emergency kit",
+      "definition": "Supplies for disaster response."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Prepare a family flood kit.",
+      "steps": [
+       "Identify the key idea: flood — Overflow of water onto normally dry land.",
+       "Recall the main teaching: Flood safety involves early warning, avoiding floodwater, protecting documents and moving to higher ground.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Water, torch, medicines, documents sealed, whistle, power bank, dry food."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Floodwater is dangerous because it may hide...",
+     "options": [
+      {
+       "id": "a",
+       "text": "open drains and currents"
+      },
+      {
+       "id": "b",
+       "text": "only fish"
+      },
+      {
+       "id": "c",
+       "text": "clean water"
+      },
+      {
+       "id": "d",
+       "text": "roads signs"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Hidden hazards cause drowning."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'flood' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Moving people from danger to safety."
+      },
+      {
+       "id": "b",
+       "text": "Overflow of water onto normally dry land."
+      },
+      {
+       "id": "c",
+       "text": "Supplies for disaster response."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "flood: Overflow of water onto normally dry land."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Building on waterways increases flood risk.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Blocked channels worsen flooding."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "First Response and Scene Safety",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "First responders protect life, call help, control crowds and preserve evidence without contaminating a scene. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in first response and scene safety.",
+     "Use the key terms evidence, crowd control and witness correctly.",
+     "Apply lessons from first response and scene safety to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: First Response and Scene Safety",
+      "body": "Check danger, shout for help, call emergency services and give first aid within training. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'evidence': Material helping investigation. When answering questions on first response and scene safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: First Response and Scene Safety",
+      "body": "Keep bystanders back, note witnesses and avoid touching possible evidence unnecessarily. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'crowd control': Managing bystanders for safety/access. When answering questions on first response and scene safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: First Response and Scene Safety",
+      "body": "Do not spread unverified photos or names of victims on social media. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'witness': Person who saw an event. When answering questions on first response and scene safety, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "evidence",
+      "definition": "Material helping investigation."
+     },
+     {
+      "term": "crowd control",
+      "definition": "Managing bystanders for safety/access."
+     },
+     {
+      "term": "witness",
+      "definition": "Person who saw an event."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Respond to a road crash as a student.",
+      "steps": [
+       "Identify the key idea: evidence — Material helping investigation.",
+       "Recall the main teaching: First responders protect life, call help, control crowds and preserve evidence without contaminating a scene.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Stay safe off road, call 112, alert adults, do not move seriously injured unless danger."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Preserving evidence means...",
+     "options": [
+      {
+       "id": "a",
+       "text": "cleaning scene"
+      },
+      {
+       "id": "b",
+       "text": "avoiding unnecessary touching"
+      },
+      {
+       "id": "c",
+       "text": "taking souvenirs"
+      },
+      {
+       "id": "d",
+       "text": "moving bodies"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Investigators need untouched scene."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'evidence' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Managing bystanders for safety/access."
+      },
+      {
+       "id": "b",
+       "text": "Person who saw an event."
+      },
+      {
+       "id": "c",
+       "text": "Material helping investigation."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "evidence: Material helping investigation."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Posting victim photos online is helpful.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It harms dignity and investigation."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Neighbourhood Watch",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Neighbourhood watch organises residents to observe, report suspicious activity and support vulnerable neighbours lawfully. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in neighbourhood watch.",
+     "Use the key terms neighbourhood watch, profiling and suspicious activity correctly.",
+     "Apply lessons from neighbourhood watch to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Neighbourhood Watch",
+      "body": "Members know normal patterns, watch for unusual activity and report descriptions, time and direction. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'neighbourhood watch': Resident group observing and reporting crime. When answering questions on neighbourhood watch, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Neighbourhood Watch",
+      "body": "Watch groups must not profile by tribe or religion, carry weapons or confront suspects. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'profiling': Suspecting people by group identity rather than behaviour. When answering questions on neighbourhood watch, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Neighbourhood Watch",
+      "body": "Street lighting, house numbering and emergency contact lists improve response. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'suspicious activity': Behaviour suggesting possible crime. When answering questions on neighbourhood watch, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "neighbourhood watch",
+      "definition": "Resident group observing and reporting crime."
+     },
+     {
+      "term": "profiling",
+      "definition": "Suspecting people by group identity rather than behaviour."
+     },
+     {
+      "term": "suspicious activity",
+      "definition": "Behaviour suggesting possible crime."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Report suspicious activity usefully.",
+      "steps": [
+       "Identify the key idea: neighbourhood watch — Resident group observing and reporting crime.",
+       "Recall the main teaching: Neighbourhood watch organises residents to observe, report suspicious activity and support vulnerable neighbours lawfully.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Time, place, description, vehicle plate if safe, direction of movement."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Neighbourhood watch members should mainly...",
+     "options": [
+      {
+       "id": "a",
+       "text": "confront armed suspects"
+      },
+      {
+       "id": "b",
+       "text": "punish offenders"
+      },
+      {
+       "id": "c",
+       "text": "observe and report"
+      },
+      {
+       "id": "d",
+       "text": "carry weapons"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Observe and report safely."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'neighbourhood watch' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Suspecting people by group identity rather than behaviour."
+      },
+      {
+       "id": "b",
+       "text": "Behaviour suggesting possible crime."
+      },
+      {
+       "id": "c",
+       "text": "A word with no meaning in this topic."
+      },
+      {
+       "id": "d",
+       "text": "Resident group observing and reporting crime."
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "neighbourhood watch: Resident group observing and reporting crime."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Profiling by tribe is fair security.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Focus on behaviour, not identity."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Conflict De-escalation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "De-escalation uses calm voice, listening, space and mediation to prevent arguments becoming violence. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in conflict de-escalation.",
+     "Use the key terms de-escalation, mediation and win-win correctly.",
+     "Apply lessons from conflict de-escalation to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Conflict De-escalation",
+      "body": "Slow down, breathe, avoid insults and threats, and give the other person physical space. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'de-escalation': Reducing tension and preventing violence. When answering questions on conflict de-escalation, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Conflict De-escalation",
+      "body": "Listen to concerns, restate them, and seek win-win solutions or mediator help. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'mediation': Neutral help to resolve dispute. When answering questions on conflict de-escalation, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Conflict De-escalation",
+      "body": "Walk away and get adult or security help if weapons, intoxication or mob anger appear. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'win-win': Solution benefiting both sides. When answering questions on conflict de-escalation, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "de-escalation",
+      "definition": "Reducing tension and preventing violence."
+     },
+     {
+      "term": "mediation",
+      "definition": "Neutral help to resolve dispute."
+     },
+     {
+      "term": "win-win",
+      "definition": "Solution benefiting both sides."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Calm a dispute over a queue.",
+      "steps": [
+       "Identify the key idea: de-escalation — Reducing tension and preventing violence.",
+       "Recall the main teaching: De-escalation uses calm voice, listening, space and mediation to prevent arguments becoming violence.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Separate parties, listen, agree order by arrival, involve teacher if needed."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "De-escalation begins with...",
+     "options": [
+      {
+       "id": "a",
+       "text": "insults"
+      },
+      {
+       "id": "b",
+       "text": "crowding opponent"
+      },
+      {
+       "id": "c",
+       "text": "threats"
+      },
+      {
+       "id": "d",
+       "text": "calm voice and listening"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Calm reduces tension."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'de-escalation' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Reducing tension and preventing violence."
+      },
+      {
+       "id": "b",
+       "text": "Neutral help to resolve dispute."
+      },
+      {
+       "id": "c",
+       "text": "Solution benefiting both sides."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "de-escalation: Reducing tension and preventing violence."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Walking away from a dangerous fight is cowardice.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It is wise safety."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Safe Travel",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Safe travel planning includes route, transport choice, documents, communication and awareness in terminals. This original AI-drafted lesson is for JSS2 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in safe travel.",
+     "Use the key terms itinerary, terminal and luggage correctly.",
+     "Apply lessons from safe travel to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Safe Travel",
+      "body": "Use recognised motor parks and transport companies, note vehicle plate and share trip details. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'itinerary': Travel plan and schedule. When answering questions on safe travel, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Safe Travel",
+      "body": "Keep luggage close, avoid accepting parcels from strangers and stay alert at stops. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'terminal': Station or park for transport. When answering questions on safe travel, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Safe Travel",
+      "body": "Plan arrival time, money for emergencies and contacts at destination. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'luggage': Bags carried when travelling. When answering questions on safe travel, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "itinerary",
+      "definition": "Travel plan and schedule."
+     },
+     {
+      "term": "terminal",
+      "definition": "Station or park for transport."
+     },
+     {
+      "term": "luggage",
+      "definition": "Bags carried when travelling."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan a safe intercity trip.",
+      "steps": [
+       "Identify the key idea: itinerary — Travel plan and schedule.",
+       "Recall the main teaching: Safe travel planning includes route, transport choice, documents, communication and awareness in terminals.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Recognised park, plate number shared, luggage secured, arrival contact ready."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sharing trip details with family helps because...",
+     "options": [
+      {
+       "id": "a",
+       "text": "they can trace you if delayed"
+      },
+      {
+       "id": "b",
+       "text": "it guarantees speed"
+      },
+      {
+       "id": "c",
+       "text": "it replaces ticket"
+      },
+      {
+       "id": "d",
+       "text": "it avoids traffic"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Contacts aid emergency response."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'itinerary' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Station or park for transport."
+      },
+      {
+       "id": "b",
+       "text": "Travel plan and schedule."
+      },
+      {
+       "id": "c",
+       "text": "Bags carried when travelling."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "itinerary: Travel plan and schedule."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Accepting unknown parcels for strangers is safe.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Parcels may contain contraband."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "National Security Agencies",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nigeria's security agencies include Police, Armed Forces, DSS, NSCDC, FRSC, NDLEA, EFCC and Immigration, each with defined roles. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in national security agencies.",
+     "Use the key terms NSCDC, FRSC and jurisdiction correctly.",
+     "Apply lessons from national security agencies to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: National Security Agencies",
+      "body": "Nigeria Police Force maintains law and order, prevents and investigates crime. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'NSCDC': Nigeria Security and Civil Defence Corps. When answering questions on national security agencies, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: National Security Agencies",
+      "body": "Armed Forces defend territorial integrity; DSS gathers intelligence on internal threats. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'FRSC': Federal Road Safety Corps. When answering questions on national security agencies, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: National Security Agencies",
+      "body": "FRSC promotes road safety, NDLEA fights drug trafficking, EFCC tackles economic crimes. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'jurisdiction': Authority and area of responsibility. When answering questions on national security agencies, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "NSCDC",
+      "definition": "Nigeria Security and Civil Defence Corps."
+     },
+     {
+      "term": "FRSC",
+      "definition": "Federal Road Safety Corps."
+     },
+     {
+      "term": "jurisdiction",
+      "definition": "Authority and area of responsibility."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Match agency to problem: drug trafficking, road crash, burglary.",
+      "steps": [
+       "Identify the key idea: NSCDC — Nigeria Security and Civil Defence Corps.",
+       "Recall the main teaching: Nigeria's security agencies include Police, Armed Forces, DSS, NSCDC, FRSC, NDLEA, EFCC and Immigration, each with defined roles.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "NDLEA, FRSC/police, Police."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "FRSC mainly handles...",
+     "options": [
+      {
+       "id": "a",
+       "text": "drug trafficking"
+      },
+      {
+       "id": "b",
+       "text": "road safety"
+      },
+      {
+       "id": "c",
+       "text": "border immigration"
+      },
+      {
+       "id": "d",
+       "text": "military defence"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Federal Road Safety Corps."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'NSCDC' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Federal Road Safety Corps."
+      },
+      {
+       "id": "b",
+       "text": "Authority and area of responsibility."
+      },
+      {
+       "id": "c",
+       "text": "Nigeria Security and Civil Defence Corps."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "NSCDC: Nigeria Security and Civil Defence Corps."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: EFCC fights economic and financial crimes.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "EFCC investigates corruption and fraud."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Extremism Awareness and Prevention",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Extremist groups recruit through grievance, misinformation and promises; prevention uses education, inclusion and reporting concerns. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in extremism awareness and prevention.",
+     "Use the key terms extremism, radicalisation and propaganda correctly.",
+     "Apply lessons from extremism awareness and prevention to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Extremism Awareness and Prevention",
+      "body": "Warning signs include glorifying violence, isolating from family and secretive online contacts urging harm. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'extremism': Ideology justifying violence for beliefs. When answering questions on extremism awareness and prevention, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Extremism Awareness and Prevention",
+      "body": "Counter-speech, religious literacy, jobs and youth inclusion reduce vulnerability to recruitment. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'radicalisation': Process adopting extremist views. When answering questions on extremism awareness and prevention, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Extremism Awareness and Prevention",
+      "body": "Report credible threats to trusted adults or authorities; do not engage extremist content or share propaganda. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'propaganda': Biased information promoting a cause. When answering questions on extremism awareness and prevention, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "extremism",
+      "definition": "Ideology justifying violence for beliefs."
+     },
+     {
+      "term": "radicalisation",
+      "definition": "Process adopting extremist views."
+     },
+     {
+      "term": "propaganda",
+      "definition": "Biased information promoting a cause."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A friend praises a violent group online. What do you do?",
+      "steps": [
+       "Identify the key idea: extremism — Ideology justifying violence for beliefs.",
+       "Recall the main teaching: Extremist groups recruit through grievance, misinformation and promises; prevention uses education, inclusion and reporting concerns.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Do not share posts, talk to trusted adult, encourage counselling and report threats."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sharing extremist propaganda online is...",
+     "options": [
+      {
+       "id": "a",
+       "text": "harmless fun"
+      },
+      {
+       "id": "b",
+       "text": "required research always"
+      },
+      {
+       "id": "c",
+       "text": "dangerous and possibly unlawful"
+      },
+      {
+       "id": "d",
+       "text": "good awareness"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Do not spread propaganda."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'extremism' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Process adopting extremist views."
+      },
+      {
+       "id": "b",
+       "text": "Biased information promoting a cause."
+      },
+      {
+       "id": "c",
+       "text": "A word with no meaning in this topic."
+      },
+      {
+       "id": "d",
+       "text": "Ideology justifying violence for beliefs."
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "extremism: Ideology justifying violence for beliefs."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Inclusion and education help prevent radicalisation.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Belonging reduces recruitment appeal."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Kidnapping Prevention and Response",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Kidnapping prevention uses route variation, communication, awareness and rapid reporting to police. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in kidnapping prevention and response.",
+     "Use the key terms kidnapping, surveillance and ransom correctly.",
+     "Apply lessons from kidnapping prevention and response to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Kidnapping Prevention and Response",
+      "body": "Avoid predictable routines, share movements with family and be alert to surveillance or unusual enquiries. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'kidnapping': Unlawful seizure and detention of a person. When answering questions on kidnapping prevention and response, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Kidnapping Prevention and Response",
+      "body": "Children should not accept rides or follow instructions from strangers claiming family emergency without verification. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'surveillance': Watching a target to plan crime. When answering questions on kidnapping prevention and response, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Kidnapping Prevention and Response",
+      "body": "If abduction occurs, witnesses should note descriptions, vehicle and direction and call police immediately. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'ransom': Money demanded for release. When answering questions on kidnapping prevention and response, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "kidnapping",
+      "definition": "Unlawful seizure and detention of a person."
+     },
+     {
+      "term": "surveillance",
+      "definition": "Watching a target to plan crime."
+     },
+     {
+      "term": "ransom",
+      "definition": "Money demanded for release."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Make a family code word plan.",
+      "steps": [
+       "Identify the key idea: kidnapping — Unlawful seizure and detention of a person.",
+       "Recall the main teaching: Kidnapping prevention uses route variation, communication, awareness and rapid reporting to police.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Agree secret code for genuine messengers; children verify before going with anyone."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Verifying a claimed family emergency helps prevent...",
+     "options": [
+      {
+       "id": "a",
+       "text": "homework"
+      },
+      {
+       "id": "b",
+       "text": "traffic"
+      },
+      {
+       "id": "c",
+       "text": "illness"
+      },
+      {
+       "id": "d",
+       "text": "luring by kidnappers"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Check with family directly."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'kidnapping' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Unlawful seizure and detention of a person."
+      },
+      {
+       "id": "b",
+       "text": "Watching a target to plan crime."
+      },
+      {
+       "id": "c",
+       "text": "Money demanded for release."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "kidnapping: Unlawful seizure and detention of a person."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Witnesses should chase kidnappers' vehicle alone.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Observe safely and report immediately."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Fake News and Information Verification",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Verifying information through source, date, evidence and multiple reputable outlets prevents panic and manipulation. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in fake news and information verification.",
+     "Use the key terms misinformation, source and verification correctly.",
+     "Apply lessons from fake news and information verification to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Fake News and Information Verification",
+      "body": "Check who published, when, whether images are old or from elsewhere, and what evidence supports claims. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'misinformation': False information spread, intentionally or not. When answering questions on fake news and information verification, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Fake News and Information Verification",
+      "body": "Emotional headlines urging instant sharing are red flags for manipulation. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'source': Origin of information. When answering questions on fake news and information verification, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Fake News and Information Verification",
+      "body": "Correcting misinformation respectfully with sources protects community peace. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'verification': Checking accuracy of claims. When answering questions on fake news and information verification, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "misinformation",
+      "definition": "False information spread, intentionally or not."
+     },
+     {
+      "term": "source",
+      "definition": "Origin of information."
+     },
+     {
+      "term": "verification",
+      "definition": "Checking accuracy of claims."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Verify a school closure rumour.",
+      "steps": [
+       "Identify the key idea: misinformation — False information spread, intentionally or not.",
+       "Recall the main teaching: Verifying information through source, date, evidence and multiple reputable outlets prevents panic and manipulation.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Check school official channel, date, and ask teacher before spreading."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "First check for a viral claim is...",
+     "options": [
+      {
+       "id": "a",
+       "text": "source and evidence"
+      },
+      {
+       "id": "b",
+       "text": "share quickly"
+      },
+      {
+       "id": "c",
+       "text": "believe comments"
+      },
+      {
+       "id": "d",
+       "text": "forward to family"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Verify before sharing."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'misinformation' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Origin of information."
+      },
+      {
+       "id": "b",
+       "text": "False information spread, intentionally or not."
+      },
+      {
+       "id": "c",
+       "text": "Checking accuracy of claims."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "misinformation: False information spread, intentionally or not."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Old photos can be reused to mislead.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Reverse image checks reveal context."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Human Trafficking Awareness",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Human trafficking exploits people through force, fraud or coercion for labour, sex or organ removal, and victims need protection. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in human trafficking awareness.",
+     "Use the key terms human trafficking, NAPTIP and coercion correctly.",
+     "Apply lessons from human trafficking awareness to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Human Trafficking Awareness",
+      "body": "Traffickers lure with fake jobs, scholarships, travel or romance, then seize documents and control victims. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'human trafficking': Exploitation of people through force, fraud or coercion. When answering questions on human trafficking awareness, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Human Trafficking Awareness",
+      "body": "Warning signs include inability to speak freely, debt bondage and restricted movement. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'NAPTIP': National Agency for Prohibition of Trafficking in Persons. When answering questions on human trafficking awareness, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Human Trafficking Awareness",
+      "body": "Report suspected trafficking to NAPTIP or police and support victims without stigma. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'coercion': Forcing through threats or pressure. When answering questions on human trafficking awareness, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "human trafficking",
+      "definition": "Exploitation of people through force, fraud or coercion."
+     },
+     {
+      "term": "NAPTIP",
+      "definition": "National Agency for Prohibition of Trafficking in Persons."
+     },
+     {
+      "term": "coercion",
+      "definition": "Forcing through threats or pressure."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A stranger offers travel abroad without documents. Response?",
+      "steps": [
+       "Identify the key idea: human trafficking — Exploitation of people through force, fraud or coercion.",
+       "Recall the main teaching: Human trafficking exploits people through force, fraud or coercion for labour, sex or organ removal, and victims need protection.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Refuse, tell trusted adult, report to NAPTIP or police."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "NAPTIP fights...",
+     "options": [
+      {
+       "id": "a",
+       "text": "road crashes"
+      },
+      {
+       "id": "b",
+       "text": "human trafficking"
+      },
+      {
+       "id": "c",
+       "text": "exam malpractice only"
+      },
+      {
+       "id": "d",
+       "text": "flooding"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "NAPTIP is anti-trafficking agency."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'human trafficking' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "National Agency for Prohibition of Trafficking in Persons."
+      },
+      {
+       "id": "b",
+       "text": "Forcing through threats or pressure."
+      },
+      {
+       "id": "c",
+       "text": "Exploitation of people through force, fraud or coercion."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "human trafficking: Exploitation of people through force, fraud or coercion."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Fake job offers can lure trafficking victims.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Fraudulent recruitment is common."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Emergency Preparedness Plan",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Preparedness plans identify risks, roles, supplies, communication trees and drills for home and school. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in emergency preparedness plan.",
+     "Use the key terms preparedness, drill and roll call correctly.",
+     "Apply lessons from emergency preparedness plan to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Emergency Preparedness Plan",
+      "body": "Risk assessment lists likely hazards such as fire, flood, medical emergency and security threat. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'preparedness': Readiness to respond to emergencies. When answering questions on emergency preparedness plan, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Emergency Preparedness Plan",
+      "body": "Communication tree ensures everyone is contacted quickly even if networks fail. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'drill': Practice exercise for emergency response. When answering questions on emergency preparedness plan, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Emergency Preparedness Plan",
+      "body": "Drills practise evacuation, first aid and accountability through roll call at assembly point. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'roll call': Checking everyone is present. When answering questions on emergency preparedness plan, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "preparedness",
+      "definition": "Readiness to respond to emergencies."
+     },
+     {
+      "term": "drill",
+      "definition": "Practice exercise for emergency response."
+     },
+     {
+      "term": "roll call",
+      "definition": "Checking everyone is present."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Create a school evacuation drill plan.",
+      "steps": [
+       "Identify the key idea: preparedness — Readiness to respond to emergencies.",
+       "Recall the main teaching: Preparedness plans identify risks, roles, supplies, communication trees and drills for home and school.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Alarm, routes, class monitors, assembly point, roll call, report missing."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Drills help by...",
+     "options": [
+      {
+       "id": "a",
+       "text": "causing panic always"
+      },
+      {
+       "id": "b",
+       "text": "wasting time"
+      },
+      {
+       "id": "c",
+       "text": "practising response before real emergency"
+      },
+      {
+       "id": "d",
+       "text": "replacing equipment"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Practice builds speed and calm."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'preparedness' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Practice exercise for emergency response."
+      },
+      {
+       "id": "b",
+       "text": "Checking everyone is present."
+      },
+      {
+       "id": "c",
+       "text": "A word with no meaning in this topic."
+      },
+      {
+       "id": "d",
+       "text": "Readiness to respond to emergencies."
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "preparedness: Readiness to respond to emergencies."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Roll call after evacuation checks missing persons.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Accountability saves lives."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Rights, Responsibilities and the Law",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Citizens have rights to life, dignity, fair hearing and expression, with responsibilities to obey law and respect others. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in rights, responsibilities and the law.",
+     "Use the key terms constitution, fundamental rights and civic responsibility correctly.",
+     "Apply lessons from rights, responsibilities and the law to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Rights, Responsibilities and the Law",
+      "body": "Fundamental rights in Nigeria's Constitution protect life, personal liberty, dignity and fair hearing. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'constitution': Supreme law of a country. When answering questions on rights, responsibilities and the law, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Rights, Responsibilities and the Law",
+      "body": "Rights have limits where they harm others, public safety or national security under law. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'fundamental rights': Basic human rights protected by law. When answering questions on rights, responsibilities and the law, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Rights, Responsibilities and the Law",
+      "body": "Obeying traffic, tax, environmental and school rules is civic responsibility supporting security. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'civic responsibility': Duties of citizens to society. When answering questions on rights, responsibilities and the law, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "constitution",
+      "definition": "Supreme law of a country."
+     },
+     {
+      "term": "fundamental rights",
+      "definition": "Basic human rights protected by law."
+     },
+     {
+      "term": "civic responsibility",
+      "definition": "Duties of citizens to society."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Give one right and matching responsibility.",
+      "steps": [
+       "Identify the key idea: constitution — Supreme law of a country.",
+       "Recall the main teaching: Citizens have rights to life, dignity, fair hearing and expression, with responsibilities to obey law and respect others.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Right to expression; responsibility to avoid hate speech and falsehood."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Fair hearing means...",
+     "options": [
+      {
+       "id": "a",
+       "text": "punishment without trial"
+      },
+      {
+       "id": "b",
+       "text": "mob justice"
+      },
+      {
+       "id": "c",
+       "text": "secret accusation"
+      },
+      {
+       "id": "d",
+       "text": "chance to defend oneself before impartial court"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Due process protects accused."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'constitution' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Supreme law of a country."
+      },
+      {
+       "id": "b",
+       "text": "Basic human rights protected by law."
+      },
+      {
+       "id": "c",
+       "text": "Duties of citizens to society."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "constitution: Supreme law of a country."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Freedom of expression permits inciting violence.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Rights are limited by harm to others."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Security Careers and Civic Duty",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Security careers span policing, military, intelligence, cybersecurity, emergency management and private security with ethics and training. This original AI-drafted lesson is for JSS3 learners in Nigeria and should be reviewed by a qualified teacher before publication.",
+    "learning_objectives": [
+     "Explain the main ideas in security careers and civic duty.",
+     "Use the key terms cybersecurity, integrity and civic duty correctly.",
+     "Apply lessons from security careers and civic duty to a school, home or community situation."
+    ],
+    "sections": [
+     {
+      "heading": "Key ideas: Security Careers and Civic Duty",
+      "body": "Careers require education, fitness, integrity, background checks and continuous training. Security education teaches learners to recognise risks, prevent harm, respond calmly and seek help from trusted adults and lawful authorities. Remember the key term 'cybersecurity': Protecting digital systems and data. When answering questions on security careers and civic duty, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Going deeper: Security Careers and Civic Duty",
+      "body": "Cybersecurity specialists protect networks and data from attacks and fraud. Prevention is better than reaction: awareness, safe habits, good communication and community cooperation reduce crime and accidents. Remember the key term 'integrity': Honesty and moral uprightness. When answering questions on security careers and civic duty, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     },
+     {
+      "heading": "Applying it in daily life: Security Careers and Civic Duty",
+      "body": "Civic duty includes voting, community service, reporting crime and protecting public property. Never take the law into your own hands; report danger, preserve life first, and respect rights of others while staying safe. Remember the key term 'civic duty': Responsibility of citizens to community and nation. When answering questions on security careers and civic duty, state the main point clearly, give a fitting example, and explain why it matters rather than only memorising words."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "cybersecurity",
+      "definition": "Protecting digital systems and data."
+     },
+     {
+      "term": "integrity",
+      "definition": "Honesty and moral uprightness."
+     },
+     {
+      "term": "civic duty",
+      "definition": "Responsibility of citizens to community and nation."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Choose a security career and preparation path.",
+      "steps": [
+       "Identify the key idea: cybersecurity — Protecting digital systems and data.",
+       "Recall the main teaching: Security careers span policing, military, intelligence, cybersecurity, emergency management and private security with ethics and training.",
+       "Apply that teaching to the facts in the problem, step by step.",
+       "Check that the conclusion is respectful, safe and supported by the lesson."
+      ],
+      "answer": "Cybersecurity: mathematics, computer studies, certifications, ethical practice."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Cybersecurity protects...",
+     "options": [
+      {
+       "id": "a",
+       "text": "networks and data"
+      },
+      {
+       "id": "b",
+       "text": "roads"
+      },
+      {
+       "id": "c",
+       "text": "farms only"
+      },
+      {
+       "id": "d",
+       "text": "buildings only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Digital protection is cybersecurity."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement best defines 'cybersecurity' in this topic?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Honesty and moral uprightness."
+      },
+      {
+       "id": "b",
+       "text": "Protecting digital systems and data."
+      },
+      {
+       "id": "c",
+       "text": "Responsibility of citizens to community and nation."
+      },
+      {
+       "id": "d",
+       "text": "A word with no meaning in this topic."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "cybersecurity: Protecting digital systems and data."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Integrity is essential in security careers.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Trust and lawfulness are core."
+    }
+   ]
+  }
+ ]
+}

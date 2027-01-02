@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Think Tank Suggestions</title><style>body{font-family:system-ui;margin:0;background:#f6f7fb;color:#14213d}main{max-width:980px;margin:auto;padding:20px}.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 12px #0001}table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #eee;text-align:left}.pill{display:inline-block;background:#eef;padding:4px 9px;border-radius:99px;margin:3px}button,a.btn{background:#14213d;color:#fff;border:0;padding:10px 14px;border-radius:10px;text-decoration:none}</style></head>
+<body><main><h1>Student suggestions</h1><p>Compressed, analysed, ranked and brief. Juno receives the same digest daily.</p>
+<p><button onclick="load(7)">7 days</button> <button onclick="load(30)">30 days</button> <a class="btn" href="/api/v1/admin/suggestions/export.csv">Export CSV</a></p>
+<section class="card"><h2>Brief</h2><p id="brief">Loading...</p><div id="themes"></div><div id="counts"></div></section>
+<section class="card"><h2>Top ranked asks</h2><table><thead><tr><th>#</th><th>Ask</th><th>Students</th><th>Category</th><th>Subject</th></tr></thead><tbody id="ranked"></tbody></table></section>
+<section class="card"><h2>Newest</h2><div id="newest"></div></section></main>
+<script>const e=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+async function load(days){const r=await fetch("/api/v1/admin/suggestions/summary?days="+days,{credentials:"same-origin"});const d=await r.json();
+brief.textContent=d.brief||d.error;themes.innerHTML=(d.themes||[]).map(t=>`<span class="pill">${e(t.theme)}: ${t.count} (${t.percent}%)</span>`).join("");
+counts.innerHTML=["by_category","by_class","by_subject","by_section"].map(k=>`<p><b>${k.replace("by_","")}:</b> `+Object.entries(d[k]||{}).map(([a,b])=>`${e(a)} ${b}`).join(" · ")+"</p>").join("");
+ranked.innerHTML=(d.top_ranked||[]).map(x=>`<tr><td>${x.rank}</td><td>${e(x.title)}</td><td>${x.students}</td><td>${e(x.category)}</td><td>${e(x.subject||"")}</td></tr>`).join("")||"<tr><td colspan=5>No suggestions yet.</td></tr>";
+newest.innerHTML=(d.newest||[]).map(x=>`<p><b>${e(x.title)}</b> — ${e(x.category)} · ${e(x.class_level||"")} ${e(x.subject||"")} · ${e(x.section)}<br>${e(x.details||"")}</p>`).join("");}
+load(30);</script></body></html>

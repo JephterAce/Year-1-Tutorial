@@ -1,0 +1,907 @@
+{
+  "label": "Original practice questions in JAMB/WAEC style - not past questions",
+  "subject": "General Mathematics",
+  "subject_slug": "general-mathematics",
+  "questions": [
+    {
+      "id": "general-mathematics-001",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Number bases",
+      "prompt": "What is 1011 in base two, expressed in base ten?",
+      "options": [
+        "10",
+        "13",
+        "11",
+        "9"
+      ],
+      "answer_index": 2,
+      "explanation": "1011 base two = 8+0+2+1 = 11."
+    },
+    {
+      "id": "general-mathematics-002",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Indices",
+      "prompt": "Evaluate 2^3 × 2^4.",
+      "options": [
+        "64",
+        "128",
+        "256",
+        "32"
+      ],
+      "answer_index": 1,
+      "explanation": "Add the powers: 2^(3+4)=2^7=128."
+    },
+    {
+      "id": "general-mathematics-003",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Logarithms",
+      "prompt": "Evaluate log10 1000.",
+      "options": [
+        "3",
+        "2",
+        "100",
+        "10"
+      ],
+      "answer_index": 0,
+      "explanation": "10^3=1000, so log10 1000 = 3."
+    },
+    {
+      "id": "general-mathematics-004",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Surds",
+      "prompt": "Simplify √50.",
+      "options": [
+        "25√2",
+        "5√2",
+        "2√5",
+        "10√5"
+      ],
+      "answer_index": 1,
+      "explanation": "√50 = √(25×2) = 5√2."
+    },
+    {
+      "id": "general-mathematics-005",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Sets",
+      "prompt": "If A={1,2,3} and B={3,4}, find A∩B.",
+      "options": [
+        "{4}",
+        "{3}",
+        "{1,2,3,4}",
+        "{1,2}"
+      ],
+      "answer_index": 1,
+      "explanation": "The only common element is 3."
+    },
+    {
+      "id": "general-mathematics-006",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Percentages",
+      "prompt": "Find 15% of 200.",
+      "options": [
+        "45",
+        "20",
+        "30",
+        "15"
+      ],
+      "answer_index": 2,
+      "explanation": "15/100 × 200 = 30."
+    },
+    {
+      "id": "general-mathematics-007",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Ratio",
+      "prompt": "Share ₦60,000 in the ratio 2:3. What is the larger share?",
+      "options": [
+        "₦30,000",
+        "₦40,000",
+        "₦24,000",
+        "₦36,000"
+      ],
+      "answer_index": 3,
+      "explanation": "The larger share is 3/5 × 60,000 = ₦36,000."
+    },
+    {
+      "id": "general-mathematics-008",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Linear equations",
+      "prompt": "Solve 3x − 7 = 11.",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "answer_index": 3,
+      "explanation": "3x=18, so x=6."
+    },
+    {
+      "id": "general-mathematics-009",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Quadratic equations",
+      "prompt": "Find the roots of x² − 5x + 6 = 0.",
+      "options": [
+        "2 and 3",
+        "1 and 6",
+        "−1 and −6",
+        "−2 and −3"
+      ],
+      "answer_index": 0,
+      "explanation": "(x−2)(x−3)=0, so x=2 or x=3."
+    },
+    {
+      "id": "general-mathematics-010",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Arithmetic progression",
+      "prompt": "Find the 10th term of 3, 7, 11, ...",
+      "options": [
+        "47",
+        "39",
+        "43",
+        "35"
+      ],
+      "answer_index": 1,
+      "explanation": "a=3, d=4, so the 10th term is 3+9×4=39."
+    },
+    {
+      "id": "general-mathematics-011",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Geometric progression",
+      "prompt": "Find the 5th term of 2, 6, 18, ...",
+      "options": [
+        "486",
+        "108",
+        "162",
+        "54"
+      ],
+      "answer_index": 2,
+      "explanation": "a=2, r=3, so the 5th term is 2×3^4=162."
+    },
+    {
+      "id": "general-mathematics-012",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Trigonometry",
+      "prompt": "What is the value of sin 30°?",
+      "options": [
+        "1",
+        "√3/2",
+        "√2/2",
+        "1/2"
+      ],
+      "answer_index": 3,
+      "explanation": "sin 30° = 1/2."
+    },
+    {
+      "id": "general-mathematics-013",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Angles in a triangle",
+      "prompt": "Two angles of a triangle are 50° and 60°. Find the third angle.",
+      "options": [
+        "60°",
+        "110°",
+        "80°",
+        "70°"
+      ],
+      "answer_index": 3,
+      "explanation": "Angles in a triangle sum to 180°, so the third is 180−50−60=70°."
+    },
+    {
+      "id": "general-mathematics-014",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Circle mensuration",
+      "prompt": "Find the circumference of a circle of radius 7 cm. (Take π=22/7)",
+      "options": [
+        "22 cm",
+        "88 cm",
+        "44 cm",
+        "154 cm"
+      ],
+      "answer_index": 2,
+      "explanation": "C=2πr=2×(22/7)×7=44 cm."
+    },
+    {
+      "id": "general-mathematics-015",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Area",
+      "prompt": "Find the area of a rectangle 8 cm by 5 cm.",
+      "options": [
+        "26 cm²",
+        "80 cm²",
+        "40 cm²",
+        "13 cm²"
+      ],
+      "answer_index": 2,
+      "explanation": "Area = length × width = 8×5=40 cm²."
+    },
+    {
+      "id": "general-mathematics-016",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Statistics",
+      "prompt": "Find the mean of 2, 4, 6 and 8.",
+      "options": [
+        "20",
+        "5",
+        "6",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "Mean = (2+4+6+8)/4 = 20/4 = 5."
+    },
+    {
+      "id": "general-mathematics-017",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Statistics",
+      "prompt": "Find the median of 3, 7, 9, 11, 15.",
+      "options": [
+        "9",
+        "45",
+        "11",
+        "7"
+      ],
+      "answer_index": 0,
+      "explanation": "The middle value of the ordered list is 9."
+    },
+    {
+      "id": "general-mathematics-018",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Probability",
+      "prompt": "A bag contains 3 red and 7 blue balls. What is the probability of picking a red ball?",
+      "options": [
+        "3/7",
+        "1/3",
+        "3/10",
+        "7/10"
+      ],
+      "answer_index": 2,
+      "explanation": "There are 3 red balls out of 10, so the probability is 3/10."
+    },
+    {
+      "id": "general-mathematics-019",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Matrices",
+      "prompt": "Find the determinant of the matrix [[2,3],[1,4]].",
+      "options": [
+        "8",
+        "5",
+        "6",
+        "11"
+      ],
+      "answer_index": 1,
+      "explanation": "Determinant = 2×4 − 3×1 = 5."
+    },
+    {
+      "id": "general-mathematics-020",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Vectors",
+      "prompt": "Find the magnitude of the vector (3, 4).",
+      "options": [
+        "7",
+        "12",
+        "5",
+        "25"
+      ],
+      "answer_index": 2,
+      "explanation": "Magnitude = √(3²+4²)=√25=5."
+    },
+    {
+      "id": "general-mathematics-021",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Variation",
+      "prompt": "y varies directly as x. If y=12 when x=3, find y when x=5.",
+      "options": [
+        "15",
+        "24",
+        "60",
+        "20"
+      ],
+      "answer_index": 3,
+      "explanation": "y=4x, so when x=5, y=20."
+    },
+    {
+      "id": "general-mathematics-022",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Inequalities",
+      "prompt": "Solve 2x > 10.",
+      "options": [
+        "x < 5",
+        "x > 5",
+        "x > 20",
+        "x < 20"
+      ],
+      "answer_index": 1,
+      "explanation": "Dividing by 2 gives x > 5."
+    },
+    {
+      "id": "general-mathematics-023",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Functions",
+      "prompt": "If f(x)=2x+1, find f(4).",
+      "options": [
+        "9",
+        "6",
+        "8",
+        "10"
+      ],
+      "answer_index": 0,
+      "explanation": "f(4)=2×4+1=9."
+    },
+    {
+      "id": "general-mathematics-024",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Coordinate geometry",
+      "prompt": "Find the gradient of the line through (1,2) and (3,6).",
+      "options": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer_index": 2,
+      "explanation": "Gradient = (6−2)/(3−1)=4/2=2."
+    },
+    {
+      "id": "general-mathematics-025",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Pythagoras theorem",
+      "prompt": "Find the hypotenuse of a right-angled triangle with sides 6 cm and 8 cm.",
+      "options": [
+        "14 cm",
+        "48 cm",
+        "12 cm",
+        "10 cm"
+      ],
+      "answer_index": 3,
+      "explanation": "Hypotenuse = √(6²+8²)=√100=10 cm."
+    },
+    {
+      "id": "general-mathematics-026",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Algebraic fractions",
+      "prompt": "Simplify (x² − 9)/(x − 3), where x ≠ 3.",
+      "options": [
+        "x + 3",
+        "3 − x",
+        "x² + 3",
+        "x − 3"
+      ],
+      "answer_index": 0,
+      "explanation": "x²−9=(x−3)(x+3), so cancelling (x−3) gives x+3."
+    },
+    {
+      "id": "general-mathematics-027",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Simultaneous equations",
+      "prompt": "If x+y=10 and x−y=4, find x.",
+      "options": [
+        "7",
+        "3",
+        "14",
+        "6"
+      ],
+      "answer_index": 0,
+      "explanation": "Adding the equations gives 2x=14, so x=7."
+    },
+    {
+      "id": "general-mathematics-028",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Simple interest",
+      "prompt": "Find the simple interest on ₦50,000 at 10% per annum for 2 years.",
+      "options": [
+        "₦15,000",
+        "₦60,000",
+        "₦5,000",
+        "₦10,000"
+      ],
+      "answer_index": 3,
+      "explanation": "Interest = 50,000×10×2/100 = ₦10,000."
+    },
+    {
+      "id": "general-mathematics-029",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Bearings",
+      "prompt": "The bearing of A from B is 060°. What is the bearing of B from A?",
+      "options": [
+        "300°",
+        "120°",
+        "180°",
+        "240°"
+      ],
+      "answer_index": 3,
+      "explanation": "The reverse bearing differs by 180°: 60+180=240°."
+    },
+    {
+      "id": "general-mathematics-030",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Polygons",
+      "prompt": "Find the sum of the interior angles of a hexagon.",
+      "options": [
+        "540°",
+        "720°",
+        "900°",
+        "1080°"
+      ],
+      "answer_index": 1,
+      "explanation": "Sum = (6−2)×180° = 720°."
+    },
+    {
+      "id": "general-mathematics-031",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "HCF",
+      "prompt": "Find the highest common factor of 18 and 24.",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "72"
+      ],
+      "answer_index": 0,
+      "explanation": "The largest number dividing both 18 and 24 is 6."
+    },
+    {
+      "id": "general-mathematics-032",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "LCM",
+      "prompt": "Find the lowest common multiple of 6 and 8.",
+      "options": [
+        "48",
+        "16",
+        "24",
+        "12"
+      ],
+      "answer_index": 2,
+      "explanation": "Multiples of 6 and 8 first meet at 24."
+    },
+    {
+      "id": "general-mathematics-033",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Fractions",
+      "prompt": "Evaluate 3/4 + 1/8.",
+      "options": [
+        "5/8",
+        "4/12",
+        "1",
+        "7/8"
+      ],
+      "answer_index": 3,
+      "explanation": "3/4=6/8, so 6/8+1/8=7/8."
+    },
+    {
+      "id": "general-mathematics-034",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Percentages",
+      "prompt": "Express 0.75 as a percentage.",
+      "options": [
+        "0.75%",
+        "750%",
+        "7.5%",
+        "75%"
+      ],
+      "answer_index": 3,
+      "explanation": "0.75×100 = 75%."
+    },
+    {
+      "id": "general-mathematics-035",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Standard form",
+      "prompt": "Express 4,500 in standard form.",
+      "options": [
+        "0.45×10⁴",
+        "4.5×10³",
+        "4.5×10²",
+        "45×10²"
+      ],
+      "answer_index": 1,
+      "explanation": "4,500 = 4.5×1000 = 4.5×10³."
+    },
+    {
+      "id": "general-mathematics-036",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Indices",
+      "prompt": "Evaluate 9^(1/2).",
+      "options": [
+        "4.5",
+        "81",
+        "3",
+        "18"
+      ],
+      "answer_index": 2,
+      "explanation": "9^(1/2) is the square root of 9, which is 3."
+    },
+    {
+      "id": "general-mathematics-037",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Logarithms",
+      "prompt": "Evaluate log2 32.",
+      "options": [
+        "5",
+        "8",
+        "16",
+        "4"
+      ],
+      "answer_index": 0,
+      "explanation": "2^5=32, so log2 32 = 5."
+    },
+    {
+      "id": "general-mathematics-038",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Expansion",
+      "prompt": "Expand (x+3)(x−2).",
+      "options": [
+        "x²+5x−6",
+        "x²+x−6",
+        "x²−x−6",
+        "x²+x+6"
+      ],
+      "answer_index": 1,
+      "explanation": "(x+3)(x−2)=x²−2x+3x−6=x²+x−6."
+    },
+    {
+      "id": "general-mathematics-039",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Factorisation",
+      "prompt": "Factorise x²+7x+12.",
+      "options": [
+        "(x+2)(x+6)",
+        "(x+1)(x+12)",
+        "(x−3)(x−4)",
+        "(x+3)(x+4)"
+      ],
+      "answer_index": 3,
+      "explanation": "3 and 4 multiply to 12 and add to 7, giving (x+3)(x+4)."
+    },
+    {
+      "id": "general-mathematics-040",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Linear equations",
+      "prompt": "Solve x/3 + 2 = 6.",
+      "options": [
+        "12",
+        "24",
+        "10",
+        "8"
+      ],
+      "answer_index": 0,
+      "explanation": "x/3=4, so x=12."
+    },
+    {
+      "id": "general-mathematics-041",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Percentage change",
+      "prompt": "A price rises from ₦80 to ₦100. Find the percentage increase.",
+      "options": [
+        "25%",
+        "80%",
+        "20%",
+        "30%"
+      ],
+      "answer_index": 0,
+      "explanation": "Increase is ₦20, and 20/80×100 = 25%."
+    },
+    {
+      "id": "general-mathematics-042",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Speed",
+      "prompt": "A car travels 150 km in 3 hours. Find its average speed.",
+      "options": [
+        "45 km/h",
+        "450 km/h",
+        "30 km/h",
+        "50 km/h"
+      ],
+      "answer_index": 3,
+      "explanation": "Speed = distance/time = 150/3 = 50 km/h."
+    },
+    {
+      "id": "general-mathematics-043",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Area",
+      "prompt": "Find the area of a triangle with base 10 cm and height 6 cm.",
+      "options": [
+        "16 cm²",
+        "60 cm²",
+        "30 cm²",
+        "120 cm²"
+      ],
+      "answer_index": 2,
+      "explanation": "Area = ½×10×6 = 30 cm²."
+    },
+    {
+      "id": "general-mathematics-044",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Volume",
+      "prompt": "Find the volume of a cube of side 4 cm.",
+      "options": [
+        "96 cm³",
+        "32 cm³",
+        "64 cm³",
+        "16 cm³"
+      ],
+      "answer_index": 2,
+      "explanation": "Volume = 4³ = 64 cm³."
+    },
+    {
+      "id": "general-mathematics-045",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Perimeter",
+      "prompt": "Find the perimeter of a square of side 9 cm.",
+      "options": [
+        "45 cm",
+        "81 cm",
+        "36 cm",
+        "18 cm"
+      ],
+      "answer_index": 2,
+      "explanation": "Perimeter = 4×9 = 36 cm."
+    },
+    {
+      "id": "general-mathematics-046",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Angles on a straight line",
+      "prompt": "Angles on a straight line are 65° and x. Find x.",
+      "options": [
+        "180°",
+        "90°",
+        "115°",
+        "25°"
+      ],
+      "answer_index": 2,
+      "explanation": "Angles on a straight line sum to 180°, so x=115°."
+    },
+    {
+      "id": "general-mathematics-047",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Parallel lines",
+      "prompt": "Alternate angles formed by parallel lines are always ___.",
+      "options": [
+        "reflex",
+        "complementary",
+        "supplementary",
+        "equal"
+      ],
+      "answer_index": 3,
+      "explanation": "Alternate angles between parallel lines are equal."
+    },
+    {
+      "id": "general-mathematics-048",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Trigonometry",
+      "prompt": "What is the value of tan 45°?",
+      "options": [
+        "√3",
+        "1",
+        "0",
+        "1/2"
+      ],
+      "answer_index": 1,
+      "explanation": "tan 45° = 1."
+    },
+    {
+      "id": "general-mathematics-049",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Statistics",
+      "prompt": "Find the mode of 2, 3, 3, 5, 7.",
+      "options": [
+        "2",
+        "3",
+        "7",
+        "5"
+      ],
+      "answer_index": 1,
+      "explanation": "3 occurs most frequently, so it is the mode."
+    },
+    {
+      "id": "general-mathematics-050",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Statistics",
+      "prompt": "Find the range of 4, 9, 12, 19.",
+      "options": [
+        "15",
+        "8",
+        "12",
+        "23"
+      ],
+      "answer_index": 0,
+      "explanation": "Range = 19−4 = 15."
+    },
+    {
+      "id": "general-mathematics-051",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Probability",
+      "prompt": "What is the probability of obtaining an even number when a fair die is thrown?",
+      "options": [
+        "1/2",
+        "1/6",
+        "2/3",
+        "1/3"
+      ],
+      "answer_index": 0,
+      "explanation": "Three of the six outcomes (2,4,6) are even, giving 3/6=1/2."
+    },
+    {
+      "id": "general-mathematics-052",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Sets",
+      "prompt": "In a class of 30 students, 18 play football, 12 play basketball and 5 play both. How many play neither?",
+      "options": [
+        "5",
+        "0",
+        "25",
+        "10"
+      ],
+      "answer_index": 0,
+      "explanation": "Playing at least one = 18+12−5=25, so neither = 30−25=5."
+    },
+    {
+      "id": "general-mathematics-053",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Sequences",
+      "prompt": "The nth term of a sequence is 2n+1. Find the 10th term.",
+      "options": [
+        "25",
+        "21",
+        "20",
+        "19"
+      ],
+      "answer_index": 1,
+      "explanation": "2×10+1=21."
+    },
+    {
+      "id": "general-mathematics-054",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Proportion",
+      "prompt": "If 4 workers take 6 days to finish a job, how long will 8 workers take at the same rate?",
+      "options": [
+        "6 days",
+        "3 days",
+        "2 days",
+        "12 days"
+      ],
+      "answer_index": 1,
+      "explanation": "Doubling the workers halves the time: 6/2=3 days."
+    },
+    {
+      "id": "general-mathematics-055",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Discount",
+      "prompt": "A bag costing ₦15,000 is sold at a 20% discount. Find the selling price.",
+      "options": [
+        "₦12,000",
+        "₦18,000",
+        "₦3,000",
+        "₦10,000"
+      ],
+      "answer_index": 0,
+      "explanation": "Discount is ₦3,000, so the price is 15,000−3,000=₦12,000."
+    },
+    {
+      "id": "general-mathematics-056",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Profit and loss",
+      "prompt": "An article bought for ₦800 is sold for ₦1,000. Find the percentage profit.",
+      "options": [
+        "40%",
+        "30%",
+        "20%",
+        "25%"
+      ],
+      "answer_index": 3,
+      "explanation": "Profit is ₦200, and 200/800×100 = 25%."
+    },
+    {
+      "id": "general-mathematics-057",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Coordinate geometry",
+      "prompt": "Find the midpoint of (2,4) and (6,8).",
+      "options": [
+        "(4,6)",
+        "(2,2)",
+        "(3,5)",
+        "(8,12)"
+      ],
+      "answer_index": 0,
+      "explanation": "Midpoint = ((2+6)/2,(4+8)/2) = (4,6)."
+    },
+    {
+      "id": "general-mathematics-058",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Straight-line graphs",
+      "prompt": "What is the gradient of the line y=3x−2?",
+      "options": [
+        "3",
+        "−2",
+        "2",
+        "1/3"
+      ],
+      "answer_index": 0,
+      "explanation": "For y=mx+c, the gradient m is 3."
+    },
+    {
+      "id": "general-mathematics-059",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Inequalities",
+      "prompt": "Solve −2x < 8.",
+      "options": [
+        "x < 4",
+        "x > −4",
+        "x > 4",
+        "x < −4"
+      ],
+      "answer_index": 1,
+      "explanation": "Dividing by −2 reverses the inequality sign, giving x > −4."
+    },
+    {
+      "id": "general-mathematics-060",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Quadratic equations",
+      "prompt": "Solve x² = 49.",
+      "options": [
+        "x=7 only",
+        "x=7 or x=−7",
+        "x=24.5",
+        "x=−7 only"
+      ],
+      "answer_index": 1,
+      "explanation": "Both 7 and −7 square to 49."
+    }
+  ]
+}

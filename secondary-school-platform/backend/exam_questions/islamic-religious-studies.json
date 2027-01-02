@@ -1,0 +1,487 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised. Original practice questions in WAEC style - not past questions",
+  "subject": "Islamic Religious Studies",
+  "subject_slug": "islamic-religious-studies",
+  "questions": [
+    {
+      "id": "irs-waec-001",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2015,
+      "topic": "Qur'an",
+      "prompt": "Revelation began in Cave",
+      "options": [
+        "Hira",
+        "Thawr",
+        "Uhud",
+        "Badr"
+      ],
+      "answer_index": 0,
+      "explanation": "Cave Hira."
+    },
+    {
+      "id": "irs-waec-002",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2016,
+      "topic": "Hadith",
+      "prompt": "Chain of narrators is called",
+      "options": [
+        "matn",
+        "ijma",
+        "qiyas",
+        "isnad"
+      ],
+      "answer_index": 3,
+      "explanation": "Isnad."
+    },
+    {
+      "id": "irs-waec-003",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2017,
+      "topic": "Pillars",
+      "prompt": "First pillar of Islam is",
+      "options": [
+        "Zakat",
+        "Sawm",
+        "Shahadah",
+        "Hajj"
+      ],
+      "answer_index": 2,
+      "explanation": "Shahadah."
+    },
+    {
+      "id": "irs-waec-004",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2018,
+      "topic": "Salah",
+      "prompt": "Obligatory prayers daily are",
+      "options": [
+        "two",
+        "five",
+        "three",
+        "seven"
+      ],
+      "answer_index": 1,
+      "explanation": "Five."
+    },
+    {
+      "id": "irs-waec-005",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2019,
+      "topic": "Zakat",
+      "prompt": "Zakat is",
+      "options": [
+        "fasting",
+        "obligatory charity",
+        "voluntary only",
+        "pilgrimage"
+      ],
+      "answer_index": 1,
+      "explanation": "Obligatory charity."
+    },
+    {
+      "id": "irs-waec-006",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2020,
+      "topic": "Sawm",
+      "prompt": "Fasting Ramadan is from",
+      "options": [
+        "dawn to sunset",
+        "noon to midnight",
+        "sunrise to noon",
+        "midnight to dawn"
+      ],
+      "answer_index": 0,
+      "explanation": "Dawn to sunset."
+    },
+    {
+      "id": "irs-waec-007",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2021,
+      "topic": "Prophet in Makkah",
+      "prompt": "Muhammad was known as al-Amin meaning",
+      "options": [
+        "wealthy",
+        "poet",
+        "king",
+        "trustworthy"
+      ],
+      "answer_index": 3,
+      "explanation": "Trustworthy."
+    },
+    {
+      "id": "irs-waec-008",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2022,
+      "topic": "Hijrah",
+      "prompt": "Hijrah to Madinah occurred in",
+      "options": [
+        "632 CE",
+        "570 CE",
+        "622 CE",
+        "610 CE"
+      ],
+      "answer_index": 2,
+      "explanation": "622 CE."
+    },
+    {
+      "id": "irs-waec-009",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2023,
+      "topic": "Tawhid",
+      "prompt": "Tawhid means",
+      "options": [
+        "pilgrimage",
+        "consultation",
+        "oneness of Allah",
+        "charity"
+      ],
+      "answer_index": 2,
+      "explanation": "Oneness of Allah."
+    },
+    {
+      "id": "irs-waec-010",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2024,
+      "topic": "Wudu",
+      "prompt": "Ablution before prayer is",
+      "options": [
+        "adhan",
+        "wudu",
+        "ghusl only",
+        "tayammum only"
+      ],
+      "answer_index": 1,
+      "explanation": "Wudu."
+    },
+    {
+      "id": "irs-waec-011",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2025,
+      "topic": "Caliphs",
+      "prompt": "First caliph was",
+      "options": [
+        "Abu Bakr",
+        "Umar",
+        "Uthman",
+        "Ali"
+      ],
+      "answer_index": 0,
+      "explanation": "Abu Bakr."
+    },
+    {
+      "id": "irs-waec-012",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2026,
+      "topic": "Abbasids",
+      "prompt": "Abbasid capital was",
+      "options": [
+        "Damascus",
+        "Cairo",
+        "Cordoba",
+        "Baghdad"
+      ],
+      "answer_index": 3,
+      "explanation": "Baghdad."
+    },
+    {
+      "id": "irs-waec-013",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2015,
+      "topic": "West Africa",
+      "prompt": "Timbuktu was famous for",
+      "options": [
+        "oil",
+        "shipbuilding",
+        "printing",
+        "scholarship"
+      ],
+      "answer_index": 3,
+      "explanation": "Islamic scholarship."
+    },
+    {
+      "id": "irs-waec-014",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2016,
+      "topic": "Shariah",
+      "prompt": "Primary sources are Qur'an and",
+      "options": [
+        "dreams",
+        "politics",
+        "Sunnah",
+        "custom"
+      ],
+      "answer_index": 2,
+      "explanation": "Qur'an and Sunnah."
+    },
+    {
+      "id": "irs-waec-015",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2017,
+      "topic": "Family",
+      "prompt": "Mahr belongs to the",
+      "options": [
+        "witness",
+        "bride",
+        "groom",
+        "imam"
+      ],
+      "answer_index": 1,
+      "explanation": "Bride."
+    },
+    {
+      "id": "irs-waec-016",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2018,
+      "topic": "Economics",
+      "prompt": "Riba means prohibited",
+      "options": [
+        "interest",
+        "trade",
+        "charity",
+        "partnership"
+      ],
+      "answer_index": 0,
+      "explanation": "Interest or usury."
+    },
+    {
+      "id": "irs-waec-017",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2019,
+      "topic": "Sokoto",
+      "prompt": "Usman dan Fodio's hijrah was in",
+      "options": [
+        "1804",
+        "1903",
+        "1960",
+        "622"
+      ],
+      "answer_index": 0,
+      "explanation": "1804."
+    },
+    {
+      "id": "irs-waec-018",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2020,
+      "topic": "Education",
+      "prompt": "Seeking knowledge is",
+      "options": [
+        "forbidden",
+        "only for men",
+        "only for Arabs",
+        "obligatory"
+      ],
+      "answer_index": 3,
+      "explanation": "Obligatory."
+    },
+    {
+      "id": "irs-waec-019",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2021,
+      "topic": "Inheritance",
+      "prompt": "Islamic inheritance gives shares to",
+      "options": [
+        "elders only",
+        "rulers only",
+        "women and men",
+        "men only"
+      ],
+      "answer_index": 2,
+      "explanation": "Women and men."
+    },
+    {
+      "id": "irs-waec-020",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2022,
+      "topic": "Civilisation",
+      "prompt": "Al-Khwarizmi contributed to",
+      "options": [
+        "architecture",
+        "algebra",
+        "optics only",
+        "poetry"
+      ],
+      "answer_index": 1,
+      "explanation": "Algebra."
+    },
+    {
+      "id": "irs-waec-021",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2023,
+      "topic": "Contemporary issues",
+      "prompt": "Amanah means",
+      "options": [
+        "fame",
+        "trust",
+        "wealth",
+        "power"
+      ],
+      "answer_index": 1,
+      "explanation": "Trust."
+    },
+    {
+      "id": "irs-waec-022",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2024,
+      "topic": "Tolerance",
+      "prompt": "Qur'an teaches no compulsion in",
+      "options": [
+        "religion",
+        "trade",
+        "tax",
+        "travel"
+      ],
+      "answer_index": 0,
+      "explanation": "Religion."
+    },
+    {
+      "id": "irs-waec-023",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2025,
+      "topic": "Shura",
+      "prompt": "Shura means",
+      "options": [
+        "charity",
+        "fasting",
+        "pilgrimage",
+        "consultation"
+      ],
+      "answer_index": 3,
+      "explanation": "Consultation."
+    },
+    {
+      "id": "irs-waec-024",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2026,
+      "topic": "Women",
+      "prompt": "Aisha was a",
+      "options": [
+        "merchant only",
+        "poet only",
+        "scholar",
+        "queen"
+      ],
+      "answer_index": 2,
+      "explanation": "Scholar and teacher."
+    },
+    {
+      "id": "irs-waec-025",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2015,
+      "topic": "Environment",
+      "prompt": "Humans are khalifah meaning",
+      "options": [
+        "rulers above law",
+        "consumers only",
+        "stewards",
+        "owners without limit"
+      ],
+      "answer_index": 2,
+      "explanation": "Stewards."
+    },
+    {
+      "id": "irs-waec-026",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2016,
+      "topic": "Da'wah",
+      "prompt": "Da'wah should be with",
+      "options": [
+        "deception",
+        "wisdom",
+        "force",
+        "insult"
+      ],
+      "answer_index": 1,
+      "explanation": "Wisdom."
+    },
+    {
+      "id": "irs-waec-027",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2017,
+      "topic": "Civilisation",
+      "prompt": "Calligraphy is art of",
+      "options": [
+        "beautiful writing",
+        "building",
+        "medicine",
+        "astronomy"
+      ],
+      "answer_index": 0,
+      "explanation": "Beautiful writing."
+    },
+    {
+      "id": "irs-waec-028",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2018,
+      "topic": "Community",
+      "prompt": "Mosque funds require",
+      "options": [
+        "secrecy",
+        "personal use",
+        "no records",
+        "transparency"
+      ],
+      "answer_index": 3,
+      "explanation": "Transparency."
+    },
+    {
+      "id": "irs-waec-029",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2019,
+      "topic": "Justice",
+      "prompt": "Zakat helps to",
+      "options": [
+        "increase hoarding",
+        "fund luxury",
+        "avoid work",
+        "reduce poverty"
+      ],
+      "answer_index": 3,
+      "explanation": "Reduce poverty."
+    },
+    {
+      "id": "irs-waec-030",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2020,
+      "topic": "Leadership",
+      "prompt": "Obedience to rulers is conditional on",
+      "options": [
+        "tribe",
+        "age",
+        "not commanding sin",
+        "wealth"
+      ],
+      "answer_index": 2,
+      "explanation": "No obedience in sin."
+    }
+  ]
+}

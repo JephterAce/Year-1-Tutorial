@@ -1,0 +1,1526 @@
+{
+ "label": "Original practice questions in exam style — not past questions of any examination body",
+ "bank": "JUPEB",
+ "questions": [
+  {
+   "id": "jupeb-english-language-001",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The term that refers to a word that sounds like another word but differs in meaning or spelling is",
+   "options": [
+    "Apostrophe",
+    "Conditional sentence",
+    "Noun",
+    "Homophone"
+   ],
+   "answer_index": 3,
+   "explanation": "Homophone: a word that sounds like another word but differs in meaning or spelling. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-002",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Punctuation",
+   "prompt": "Which concept means a punctuation mark used to show possession or omitted letters in a contraction?",
+   "options": [
+    "Apostrophe",
+    "Reported speech",
+    "Phrasal verb",
+    "Pronoun"
+   ],
+   "answer_index": 0,
+   "explanation": "Apostrophe: a punctuation mark used to show possession or omitted letters in a contraction. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-003",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "Which option correctly matches this description: a way of reporting what someone said without quoting the exact words?",
+   "options": [
+    "Conditional sentence",
+    "Noun",
+    "Reported speech",
+    "Adjective"
+   ],
+   "answer_index": 2,
+   "explanation": "Reported speech: a way of reporting what someone said without quoting the exact words. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-004",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "Which of the following is best described as a sentence that expresses a condition and its possible result?",
+   "options": [
+    "Phrasal verb",
+    "Conditional sentence",
+    "Pronoun",
+    "Adverb"
+   ],
+   "answer_index": 1,
+   "explanation": "Conditional sentence: a sentence that expresses a condition and its possible result. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-005",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The term that refers to a verb combined with a particle to give a meaning different from the verb alone is",
+   "options": [
+    "Noun",
+    "Adjective",
+    "Conjunction",
+    "Phrasal verb"
+   ],
+   "answer_index": 3,
+   "explanation": "Phrasal verb: a verb combined with a particle to give a meaning different from the verb alone. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-006",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The term 'antonym' refers to",
+   "options": [
+    "A word opposite in meaning to another word",
+    "A word that sounds like another word but differs in meaning or spelling",
+    "A way of reporting what someone said without quoting the exact words",
+    "A verb combined with a particle to give a meaning different from the verb alone"
+   ],
+   "answer_index": 0,
+   "explanation": "Antonym: a word opposite in meaning to another word. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-007",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Vocabulary",
+   "prompt": "The best definition of 'homophone' is",
+   "options": [
+    "A punctuation mark used to show possession or omitted letters in a contraction",
+    "A sentence that expresses a condition and its possible result",
+    "A word that sounds like another word but differs in meaning or spelling",
+    "A word that names a person, place, thing or idea"
+   ],
+   "answer_index": 2,
+   "explanation": "Homophone: a word that sounds like another word but differs in meaning or spelling. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-008",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Punctuation",
+   "prompt": "What does the term 'apostrophe' mean?",
+   "options": [
+    "A way of reporting what someone said without quoting the exact words",
+    "A punctuation mark used to show possession or omitted letters in a contraction",
+    "A verb combined with a particle to give a meaning different from the verb alone",
+    "A word used in place of a noun"
+   ],
+   "answer_index": 1,
+   "explanation": "Apostrophe: a punctuation mark used to show possession or omitted letters in a contraction. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-009",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "Which statement best defines 'reported speech'?",
+   "options": [
+    "A sentence that expresses a condition and its possible result",
+    "A word that names a person, place, thing or idea",
+    "A word that describes or qualifies a noun",
+    "A way of reporting what someone said without quoting the exact words"
+   ],
+   "answer_index": 3,
+   "explanation": "Reported speech: a way of reporting what someone said without quoting the exact words. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-english-language-010",
+   "exam": "JUPEB",
+   "subject_slug": "english-language",
+   "subject": "English Language",
+   "year_style": 2024,
+   "topic": "Grammar",
+   "prompt": "The term 'conditional sentence' refers to",
+   "options": [
+    "A sentence that expresses a condition and its possible result",
+    "A verb combined with a particle to give a meaning different from the verb alone",
+    "A word used in place of a noun",
+    "A word that modifies a verb, adjective or another adverb"
+   ],
+   "answer_index": 0,
+   "explanation": "Conditional sentence: a sentence that expresses a condition and its possible result. The other options describe different English Language concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-001",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Mensuration",
+   "prompt": "A rectangle is 8 cm by 14 cm. What is its area in cm^2?",
+   "options": [
+    "104",
+    "112",
+    "120",
+    "44"
+   ],
+   "answer_index": 1,
+   "explanation": "Area = length x width = 8 x 14 = 112 cm^2.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-002",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Mensuration",
+   "prompt": "A rectangle is 9 cm by 13 cm. What is its perimeter in cm?",
+   "options": [
+    "42",
+    "46",
+    "117",
+    "44"
+   ],
+   "answer_index": 3,
+   "explanation": "Perimeter = 2(9 + 13) = 44 cm.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-003",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Statistics",
+   "prompt": "What is the mean of 7, 11 and 15?",
+   "options": [
+    "11",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer_index": 0,
+   "explanation": "Mean = (7 + 11 + 15)/3 = 33/3 = 11.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-004",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Ratio",
+   "prompt": "Share 100 in the ratio 8:2. What is the larger share if 8 > 2?",
+   "options": [
+    "70",
+    "90",
+    "80",
+    "20"
+   ],
+   "answer_index": 2,
+   "explanation": "There are 10 parts, each worth 10, so the 8-part share is 80.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-005",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Sequences",
+   "prompt": "What is the next term in the sequence 9, 18, 27, 36, ...?",
+   "options": [
+    "36",
+    "45",
+    "54",
+    "46"
+   ],
+   "answer_index": 1,
+   "explanation": "Each term increases by 9, so the next term is 36 + 9 = 45.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-006",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Geometry",
+   "prompt": "Two angles are supplementary. One angle is 110 degrees. What is the other angle in degrees?",
+   "options": [
+    "60",
+    "80",
+    "90",
+    "70"
+   ],
+   "answer_index": 3,
+   "explanation": "Supplementary angles sum to 180 degrees: 180 - 110 = 70.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-007",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Indices",
+   "prompt": "What is the value of 2^10?",
+   "options": [
+    "1024",
+    "512",
+    "2048",
+    "1026"
+   ],
+   "answer_index": 0,
+   "explanation": "2^10 means 2 multiplied by itself 10 times, giving 1024.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-008",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Logarithms",
+   "prompt": "If log10(x) = 9, what is x in index form?",
+   "options": [
+    "9^10",
+    "109",
+    "10^9",
+    "90"
+   ],
+   "answer_index": 2,
+   "explanation": "log10(x) = 9 means x = 10^9.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-009",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Coordinate geometry",
+   "prompt": "What is the gradient of the line y = 8x + 7?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "answer_index": 1,
+   "explanation": "For y = mx + c, the gradient m is the coefficient of x, which is 8.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-general-mathematics-010",
+   "exam": "JUPEB",
+   "subject_slug": "general-mathematics",
+   "subject": "General Mathematics",
+   "year_style": 2024,
+   "topic": "Simultaneous equations",
+   "prompt": "If x + y = 23 and x - y = 1, what is x?",
+   "options": [
+    "10",
+    "13",
+    "15",
+    "12"
+   ],
+   "answer_index": 3,
+   "explanation": "Adding the equations gives 2x = 24, so x = 12.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-001",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell division",
+   "prompt": "The term that refers to cell division that produces two genetically identical daughter cells is",
+   "options": [
+    "Meiosis",
+    "Producer",
+    "Mitosis",
+    "Mitochondrion"
+   ],
+   "answer_index": 2,
+   "explanation": "Mitosis: cell division that produces two genetically identical daughter cells. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-002",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell division",
+   "prompt": "Which concept means cell division that produces four genetically varied haploid cells?",
+   "options": [
+    "Ecosystem",
+    "Meiosis",
+    "Decomposer",
+    "Chloroplast"
+   ],
+   "answer_index": 1,
+   "explanation": "Meiosis: cell division that produces four genetically varied haploid cells. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-003",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Ecology",
+   "prompt": "Which option correctly matches this description: a community of organisms interacting with one another and with their physical environment?",
+   "options": [
+    "Producer",
+    "Mitochondrion",
+    "Ribosome",
+    "Ecosystem"
+   ],
+   "answer_index": 3,
+   "explanation": "Ecosystem: a community of organisms interacting with one another and with their physical environment. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-004",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Ecology",
+   "prompt": "Which of the following is best described as an organism that makes its own food, usually by photosynthesis?",
+   "options": [
+    "Producer",
+    "Decomposer",
+    "Chloroplast",
+    "Nucleus"
+   ],
+   "answer_index": 0,
+   "explanation": "Producer: an organism that makes its own food, usually by photosynthesis. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-005",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Ecology",
+   "prompt": "The term that refers to an organism that breaks down dead organic matter and recycles nutrients is",
+   "options": [
+    "Mitochondrion",
+    "Ribosome",
+    "Decomposer",
+    "Cell membrane"
+   ],
+   "answer_index": 2,
+   "explanation": "Decomposer: an organism that breaks down dead organic matter and recycles nutrients. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-006",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Genetics",
+   "prompt": "The term 'allele' refers to",
+   "options": [
+    "Cell division that produces two genetically identical daughter cells",
+    "An alternative form of a gene",
+    "A community of organisms interacting with one another and with their physical environment",
+    "An organism that breaks down dead organic matter and recycles nutrients"
+   ],
+   "answer_index": 1,
+   "explanation": "Allele: an alternative form of a gene. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-007",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell division",
+   "prompt": "The best definition of 'mitosis' is",
+   "options": [
+    "Cell division that produces four genetically varied haploid cells",
+    "An organism that makes its own food, usually by photosynthesis",
+    "The organelle where most aerobic respiration and ATP production occur",
+    "Cell division that produces two genetically identical daughter cells"
+   ],
+   "answer_index": 3,
+   "explanation": "Mitosis: cell division that produces two genetically identical daughter cells. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-008",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Cell division",
+   "prompt": "What does the term 'meiosis' mean?",
+   "options": [
+    "Cell division that produces four genetically varied haploid cells",
+    "A community of organisms interacting with one another and with their physical environment",
+    "An organism that breaks down dead organic matter and recycles nutrients",
+    "The organelle in plant cells where photosynthesis takes place"
+   ],
+   "answer_index": 0,
+   "explanation": "Meiosis: cell division that produces four genetically varied haploid cells. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-009",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Ecology",
+   "prompt": "Which statement best defines 'ecosystem'?",
+   "options": [
+    "An organism that makes its own food, usually by photosynthesis",
+    "The organelle where most aerobic respiration and ATP production occur",
+    "A community of organisms interacting with one another and with their physical environment",
+    "The cell structure where proteins are synthesised"
+   ],
+   "answer_index": 2,
+   "explanation": "Ecosystem: a community of organisms interacting with one another and with their physical environment. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-biology-010",
+   "exam": "JUPEB",
+   "subject_slug": "biology",
+   "subject": "Biology",
+   "year_style": 2024,
+   "topic": "Ecology",
+   "prompt": "The term 'producer' refers to",
+   "options": [
+    "An organism that breaks down dead organic matter and recycles nutrients",
+    "An organism that makes its own food, usually by photosynthesis",
+    "The organelle in plant cells where photosynthesis takes place",
+    "The cell structure that contains most of the genetic material and controls cell activities"
+   ],
+   "answer_index": 1,
+   "explanation": "Producer: an organism that makes its own food, usually by photosynthesis. The other options describe different Biology concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-001",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Mole concept",
+   "prompt": "The term that refers to the amount of substance containing 6.02 x 10^23 particles is",
+   "options": [
+    "Mole",
+    "Molar mass",
+    "Endothermic reaction",
+    "Atom"
+   ],
+   "answer_index": 0,
+   "explanation": "Mole: the amount of substance containing 6.02 x 10^23 particles. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-002",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Mole concept",
+   "prompt": "Which concept means the mass in grams of one mole of a substance?",
+   "options": [
+    "Exothermic reaction",
+    "Titration",
+    "Molar mass",
+    "Molecule"
+   ],
+   "answer_index": 2,
+   "explanation": "Molar mass: the mass in grams of one mole of a substance. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-003",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Energetics",
+   "prompt": "Which option correctly matches this description: a reaction that releases heat energy to the surroundings?",
+   "options": [
+    "Endothermic reaction",
+    "Exothermic reaction",
+    "Atom",
+    "Ion"
+   ],
+   "answer_index": 1,
+   "explanation": "Exothermic reaction: a reaction that releases heat energy to the surroundings. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-004",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Energetics",
+   "prompt": "Which of the following is best described as a reaction that absorbs heat energy from the surroundings?",
+   "options": [
+    "Titration",
+    "Molecule",
+    "Isotope",
+    "Endothermic reaction"
+   ],
+   "answer_index": 3,
+   "explanation": "Endothermic reaction: a reaction that absorbs heat energy from the surroundings. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-005",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Quantitative analysis",
+   "prompt": "The term that refers to a method of determining the concentration of a solution by reacting it with a solution of known concentration is",
+   "options": [
+    "Titration",
+    "Atom",
+    "Ion",
+    "Acid"
+   ],
+   "answer_index": 0,
+   "explanation": "Titration: a method of determining the concentration of a solution by reacting it with a solution of known concentration. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-006",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Rates of reaction",
+   "prompt": "The term 'catalyst' refers to",
+   "options": [
+    "The amount of substance containing 6.02 x 10^23 particles",
+    "A reaction that releases heat energy to the surroundings",
+    "A substance that speeds up a reaction without being permanently changed",
+    "A method of determining the concentration of a solution by reacting it with a solution of known concentration"
+   ],
+   "answer_index": 2,
+   "explanation": "Catalyst: a substance that speeds up a reaction without being permanently changed. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-007",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Mole concept",
+   "prompt": "The best definition of 'mole' is",
+   "options": [
+    "The mass in grams of one mole of a substance",
+    "The amount of substance containing 6.02 x 10^23 particles",
+    "A reaction that absorbs heat energy from the surroundings",
+    "The smallest particle of an element that retains the chemical properties of that element"
+   ],
+   "answer_index": 1,
+   "explanation": "Mole: the amount of substance containing 6.02 x 10^23 particles. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-008",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Mole concept",
+   "prompt": "What does the term 'molar mass' mean?",
+   "options": [
+    "A reaction that releases heat energy to the surroundings",
+    "A method of determining the concentration of a solution by reacting it with a solution of known concentration",
+    "Two or more atoms chemically joined together",
+    "The mass in grams of one mole of a substance"
+   ],
+   "answer_index": 3,
+   "explanation": "Molar mass: the mass in grams of one mole of a substance. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-009",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Energetics",
+   "prompt": "Which statement best defines 'exothermic reaction'?",
+   "options": [
+    "A reaction that releases heat energy to the surroundings",
+    "A reaction that absorbs heat energy from the surroundings",
+    "The smallest particle of an element that retains the chemical properties of that element",
+    "An atom or group of atoms with an overall electric charge"
+   ],
+   "answer_index": 0,
+   "explanation": "Exothermic reaction: a reaction that releases heat energy to the surroundings. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-chemistry-010",
+   "exam": "JUPEB",
+   "subject_slug": "chemistry",
+   "subject": "Chemistry",
+   "year_style": 2024,
+   "topic": "Energetics",
+   "prompt": "The term 'endothermic reaction' refers to",
+   "options": [
+    "A method of determining the concentration of a solution by reacting it with a solution of known concentration",
+    "Two or more atoms chemically joined together",
+    "A reaction that absorbs heat energy from the surroundings",
+    "Atoms of the same element with the same proton number but different neutron numbers"
+   ],
+   "answer_index": 2,
+   "explanation": "Endothermic reaction: a reaction that absorbs heat energy from the surroundings. The other options describe different Chemistry concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-001",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Light",
+   "prompt": "The term that refers to the bouncing back of light from a surface is",
+   "options": [
+    "Electric current",
+    "Resistance",
+    "Velocity",
+    "Reflection"
+   ],
+   "answer_index": 3,
+   "explanation": "Reflection: the bouncing back of light from a surface. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-002",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "Which concept means the rate of flow of electric charge?",
+   "options": [
+    "Electric current",
+    "Potential difference",
+    "Friction",
+    "Acceleration"
+   ],
+   "answer_index": 0,
+   "explanation": "Electric current: the rate of flow of electric charge. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-003",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "Which option correctly matches this description: the work done per unit charge in moving charge between two points?",
+   "options": [
+    "Resistance",
+    "Velocity",
+    "Potential difference",
+    "Force"
+   ],
+   "answer_index": 2,
+   "explanation": "Potential difference: the work done per unit charge in moving charge between two points. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-004",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "Which of the following is best described as the opposition a material offers to the flow of electric current?",
+   "options": [
+    "Friction",
+    "Resistance",
+    "Acceleration",
+    "Momentum"
+   ],
+   "answer_index": 1,
+   "explanation": "Resistance: the opposition a material offers to the flow of electric current. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-005",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Forces",
+   "prompt": "The term that refers to a force that opposes relative motion between surfaces in contact is",
+   "options": [
+    "Velocity",
+    "Force",
+    "Kinetic energy",
+    "Friction"
+   ],
+   "answer_index": 3,
+   "explanation": "Friction: a force that opposes relative motion between surfaces in contact. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-006",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Light",
+   "prompt": "The term 'refraction' refers to",
+   "options": [
+    "The bending of light as it passes from one medium to another of different density",
+    "The bouncing back of light from a surface",
+    "The work done per unit charge in moving charge between two points",
+    "A force that opposes relative motion between surfaces in contact"
+   ],
+   "answer_index": 0,
+   "explanation": "Refraction: the bending of light as it passes from one medium to another of different density. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-007",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Light",
+   "prompt": "The best definition of 'reflection' is",
+   "options": [
+    "The rate of flow of electric charge",
+    "The opposition a material offers to the flow of electric current",
+    "The bouncing back of light from a surface",
+    "The rate of change of displacement in a given direction"
+   ],
+   "answer_index": 2,
+   "explanation": "Reflection: the bouncing back of light from a surface. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-008",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "What does the term 'electric current' mean?",
+   "options": [
+    "The work done per unit charge in moving charge between two points",
+    "The rate of flow of electric charge",
+    "A force that opposes relative motion between surfaces in contact",
+    "The rate of change of velocity with time"
+   ],
+   "answer_index": 1,
+   "explanation": "Electric current: the rate of flow of electric charge. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-009",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "Which statement best defines 'potential difference'?",
+   "options": [
+    "The opposition a material offers to the flow of electric current",
+    "The rate of change of displacement in a given direction",
+    "A push or pull that can change the motion or shape of an object",
+    "The work done per unit charge in moving charge between two points"
+   ],
+   "answer_index": 3,
+   "explanation": "Potential difference: the work done per unit charge in moving charge between two points. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-physics-010",
+   "exam": "JUPEB",
+   "subject_slug": "physics",
+   "subject": "Physics",
+   "year_style": 2024,
+   "topic": "Electricity",
+   "prompt": "The term 'resistance' refers to",
+   "options": [
+    "The opposition a material offers to the flow of electric current",
+    "A force that opposes relative motion between surfaces in contact",
+    "The rate of change of velocity with time",
+    "The product of the mass and velocity of a moving object"
+   ],
+   "answer_index": 0,
+   "explanation": "Resistance: the opposition a material offers to the flow of electric current. The other options describe different Physics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-001",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Local government",
+   "prompt": "The term that refers to the tier of government closest to the people, responsible for local services is",
+   "options": [
+    "Citizenship",
+    "Local government",
+    "Military rule",
+    "Constitution"
+   ],
+   "answer_index": 1,
+   "explanation": "Local government: the tier of government closest to the people, responsible for local services. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-002",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "Which concept means the legal status of being a recognised member of a state with rights and duties?",
+   "options": [
+    "Fundamental human rights",
+    "Bicameral legislature",
+    "Democracy",
+    "Citizenship"
+   ],
+   "answer_index": 3,
+   "explanation": "Citizenship: the legal status of being a recognised member of a state with rights and duties. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-003",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Human rights",
+   "prompt": "Which option correctly matches this description: basic rights and freedoms guaranteed to every person, such as life and liberty?",
+   "options": [
+    "Fundamental human rights",
+    "Military rule",
+    "Constitution",
+    "Federalism"
+   ],
+   "answer_index": 0,
+   "explanation": "Fundamental human rights: basic rights and freedoms guaranteed to every person, such as life and liberty. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-004",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Systems of government",
+   "prompt": "Which of the following is best described as government by armed forces officers who take power outside constitutional processes?",
+   "options": [
+    "Bicameral legislature",
+    "Democracy",
+    "Military rule",
+    "Unitary system"
+   ],
+   "answer_index": 2,
+   "explanation": "Military rule: government by armed forces officers who take power outside constitutional processes. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-005",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Legislature",
+   "prompt": "The term that refers to a law-making body made up of two chambers is",
+   "options": [
+    "Constitution",
+    "Bicameral legislature",
+    "Federalism",
+    "Separation of powers"
+   ],
+   "answer_index": 1,
+   "explanation": "Bicameral legislature: a law-making body made up of two chambers. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-006",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Pressure groups",
+   "prompt": "The term 'pressure group' refers to",
+   "options": [
+    "The tier of government closest to the people, responsible for local services",
+    "Basic rights and freedoms guaranteed to every person, such as life and liberty",
+    "A law-making body made up of two chambers",
+    "An organised group that seeks to influence government policy without seeking to govern"
+   ],
+   "answer_index": 3,
+   "explanation": "Pressure group: an organised group that seeks to influence government policy without seeking to govern. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-007",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Local government",
+   "prompt": "The best definition of 'local government' is",
+   "options": [
+    "The tier of government closest to the people, responsible for local services",
+    "The legal status of being a recognised member of a state with rights and duties",
+    "Government by armed forces officers who take power outside constitutional processes",
+    "The fundamental body of rules that governs how a state is organised and run"
+   ],
+   "answer_index": 0,
+   "explanation": "Local government: the tier of government closest to the people, responsible for local services. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-008",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Citizenship",
+   "prompt": "What does the term 'citizenship' mean?",
+   "options": [
+    "Basic rights and freedoms guaranteed to every person, such as life and liberty",
+    "A law-making body made up of two chambers",
+    "The legal status of being a recognised member of a state with rights and duties",
+    "A system of government in which citizens choose their leaders through elections"
+   ],
+   "answer_index": 2,
+   "explanation": "Citizenship: the legal status of being a recognised member of a state with rights and duties. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-009",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Human rights",
+   "prompt": "Which statement best defines 'fundamental human rights'?",
+   "options": [
+    "Government by armed forces officers who take power outside constitutional processes",
+    "Basic rights and freedoms guaranteed to every person, such as life and liberty",
+    "The fundamental body of rules that governs how a state is organised and run",
+    "A system in which power is shared between a central government and regional units"
+   ],
+   "answer_index": 1,
+   "explanation": "Fundamental human rights: basic rights and freedoms guaranteed to every person, such as life and liberty. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-government-010",
+   "exam": "JUPEB",
+   "subject_slug": "government",
+   "subject": "Government",
+   "year_style": 2024,
+   "topic": "Systems of government",
+   "prompt": "The term 'military rule' refers to",
+   "options": [
+    "A law-making body made up of two chambers",
+    "A system of government in which citizens choose their leaders through elections",
+    "A system in which most governmental power is concentrated in the central government",
+    "Government by armed forces officers who take power outside constitutional processes"
+   ],
+   "answer_index": 3,
+   "explanation": "Military rule: government by armed forces officers who take power outside constitutional processes. The other options describe different Government concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-001",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "The term that refers to the next best alternative forgone when a choice is made is",
+   "options": [
+    "Scarcity",
+    "Balance of payments",
+    "Opportunity cost",
+    "Demand"
+   ],
+   "answer_index": 2,
+   "explanation": "Opportunity cost: the next best alternative forgone when a choice is made. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-002",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "Which concept means the limited nature of resources relative to unlimited human wants?",
+   "options": [
+    "Specialisation",
+    "Scarcity",
+    "Exchange rate",
+    "Supply"
+   ],
+   "answer_index": 1,
+   "explanation": "Scarcity: the limited nature of resources relative to unlimited human wants. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-003",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Production",
+   "prompt": "Which option correctly matches this description: concentrating on producing a limited range of goods or tasks to improve efficiency?",
+   "options": [
+    "Balance of payments",
+    "Demand",
+    "Equilibrium price",
+    "Specialisation"
+   ],
+   "answer_index": 3,
+   "explanation": "Specialisation: concentrating on producing a limited range of goods or tasks to improve efficiency. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-004",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "International trade",
+   "prompt": "Which of the following is best described as a record of all economic transactions between a country and the rest of the world over a period?",
+   "options": [
+    "Balance of payments",
+    "Exchange rate",
+    "Supply",
+    "Price elasticity of demand"
+   ],
+   "answer_index": 0,
+   "explanation": "Balance of payments: a record of all economic transactions between a country and the rest of the world over a period. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-005",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "International trade",
+   "prompt": "The term that refers to the price of one currency expressed in terms of another currency is",
+   "options": [
+    "Demand",
+    "Equilibrium price",
+    "Exchange rate",
+    "Inflation"
+   ],
+   "answer_index": 2,
+   "explanation": "Exchange rate: the price of one currency expressed in terms of another currency. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-006",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Market structures",
+   "prompt": "The term 'perfect competition' refers to",
+   "options": [
+    "The next best alternative forgone when a choice is made",
+    "A market structure with many buyers and sellers of identical products and free entry",
+    "Concentrating on producing a limited range of goods or tasks to improve efficiency",
+    "The price of one currency expressed in terms of another currency"
+   ],
+   "answer_index": 1,
+   "explanation": "Perfect competition: a market structure with many buyers and sellers of identical products and free entry. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-007",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "The best definition of 'opportunity cost' is",
+   "options": [
+    "The limited nature of resources relative to unlimited human wants",
+    "A record of all economic transactions between a country and the rest of the world over a period",
+    "The quantity of a good consumers are willing and able to buy at each price over a period",
+    "The next best alternative forgone when a choice is made"
+   ],
+   "answer_index": 3,
+   "explanation": "Opportunity cost: the next best alternative forgone when a choice is made. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-008",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Basic concepts",
+   "prompt": "What does the term 'scarcity' mean?",
+   "options": [
+    "The limited nature of resources relative to unlimited human wants",
+    "Concentrating on producing a limited range of goods or tasks to improve efficiency",
+    "The price of one currency expressed in terms of another currency",
+    "The quantity of a good producers are willing and able to offer for sale at each price over a period"
+   ],
+   "answer_index": 0,
+   "explanation": "Scarcity: the limited nature of resources relative to unlimited human wants. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-009",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "Production",
+   "prompt": "Which statement best defines 'specialisation'?",
+   "options": [
+    "A record of all economic transactions between a country and the rest of the world over a period",
+    "The quantity of a good consumers are willing and able to buy at each price over a period",
+    "Concentrating on producing a limited range of goods or tasks to improve efficiency",
+    "The price at which quantity demanded equals quantity supplied"
+   ],
+   "answer_index": 2,
+   "explanation": "Specialisation: concentrating on producing a limited range of goods or tasks to improve efficiency. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-economics-010",
+   "exam": "JUPEB",
+   "subject_slug": "economics",
+   "subject": "Economics",
+   "year_style": 2024,
+   "topic": "International trade",
+   "prompt": "The term 'balance of payments' refers to",
+   "options": [
+    "The price of one currency expressed in terms of another currency",
+    "A record of all economic transactions between a country and the rest of the world over a period",
+    "The quantity of a good producers are willing and able to offer for sale at each price over a period",
+    "The responsiveness of quantity demanded to a change in price"
+   ],
+   "answer_index": 1,
+   "explanation": "Balance of payments: a record of all economic transactions between a country and the rest of the world over a period. The other options describe different Economics concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-001",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Drama",
+   "prompt": "The term that refers to a play or work intended to amuse, usually with a happy ending is",
+   "options": [
+    "Comedy",
+    "Sonnet",
+    "Epic",
+    "Protagonist"
+   ],
+   "answer_index": 0,
+   "explanation": "Comedy: a play or work intended to amuse, usually with a happy ending. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-002",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry",
+   "prompt": "Which concept means a poem of fourteen lines, often in iambic pentameter?",
+   "options": [
+    "Ballad",
+    "Foreshadowing",
+    "Sonnet",
+    "Antagonist"
+   ],
+   "answer_index": 2,
+   "explanation": "Sonnet: a poem of fourteen lines, often in iambic pentameter. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-003",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry",
+   "prompt": "Which option correctly matches this description: a narrative poem, often in short stanzas, that tells a story and may be sung?",
+   "options": [
+    "Epic",
+    "Ballad",
+    "Protagonist",
+    "Plot"
+   ],
+   "answer_index": 1,
+   "explanation": "Ballad: a narrative poem, often in short stanzas, that tells a story and may be sung. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-004",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry",
+   "prompt": "Which of the following is best described as a long narrative poem celebrating the deeds of a hero?",
+   "options": [
+    "Foreshadowing",
+    "Antagonist",
+    "Setting",
+    "Epic"
+   ],
+   "answer_index": 3,
+   "explanation": "Epic: a long narrative poem celebrating the deeds of a hero. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-005",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Narrative",
+   "prompt": "The term that refers to hints in a work that suggest events that will occur later is",
+   "options": [
+    "Foreshadowing",
+    "Protagonist",
+    "Plot",
+    "Theme"
+   ],
+   "answer_index": 0,
+   "explanation": "Foreshadowing: hints in a work that suggest events that will occur later. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-006",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Drama",
+   "prompt": "The term 'tragedy' refers to",
+   "options": [
+    "A play or work intended to amuse, usually with a happy ending",
+    "A narrative poem, often in short stanzas, that tells a story and may be sung",
+    "A serious play in which the main character suffers a downfall, often through a fatal flaw",
+    "Hints in a work that suggest events that will occur later"
+   ],
+   "answer_index": 2,
+   "explanation": "Tragedy: a serious play in which the main character suffers a downfall, often through a fatal flaw. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-007",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Drama",
+   "prompt": "The best definition of 'comedy' is",
+   "options": [
+    "A poem of fourteen lines, often in iambic pentameter",
+    "A play or work intended to amuse, usually with a happy ending",
+    "A long narrative poem celebrating the deeds of a hero",
+    "The main character around whom the central action of a story revolves"
+   ],
+   "answer_index": 1,
+   "explanation": "Comedy: a play or work intended to amuse, usually with a happy ending. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-008",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry",
+   "prompt": "What does the term 'sonnet' mean?",
+   "options": [
+    "A narrative poem, often in short stanzas, that tells a story and may be sung",
+    "Hints in a work that suggest events that will occur later",
+    "The character or force that opposes the protagonist",
+    "A poem of fourteen lines, often in iambic pentameter"
+   ],
+   "answer_index": 3,
+   "explanation": "Sonnet: a poem of fourteen lines, often in iambic pentameter. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-009",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry",
+   "prompt": "Which statement best defines 'ballad'?",
+   "options": [
+    "A narrative poem, often in short stanzas, that tells a story and may be sung",
+    "A long narrative poem celebrating the deeds of a hero",
+    "The main character around whom the central action of a story revolves",
+    "The organised sequence of events in a story or play"
+   ],
+   "answer_index": 0,
+   "explanation": "Ballad: a narrative poem, often in short stanzas, that tells a story and may be sung. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  },
+  {
+   "id": "jupeb-literature-in-english-010",
+   "exam": "JUPEB",
+   "subject_slug": "literature-in-english",
+   "subject": "Literature in English",
+   "year_style": 2024,
+   "topic": "Poetry",
+   "prompt": "The term 'epic' refers to",
+   "options": [
+    "Hints in a work that suggest events that will occur later",
+    "The character or force that opposes the protagonist",
+    "A long narrative poem celebrating the deeds of a hero",
+    "The time and place in which the events of a work occur"
+   ],
+   "answer_index": 2,
+   "explanation": "Epic: a long narrative poem celebrating the deeds of a hero. The other options describe different Literature in English concepts.",
+   "source": "original_exam_style",
+   "label": "Original exam-style question, not a past question"
+  }
+ ]
+}

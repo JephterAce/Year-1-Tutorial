@@ -1,0 +1,3499 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Further Mathematics",
+  "subject_slug": "further-mathematics",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Sets",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Sets organise objects so that counting, logic and probability problems become clear and systematic.",
+        "learning_objectives": [
+          "Describe sets in roster and set-builder form",
+          "Find unions, intersections, complements and differences",
+          "Use Venn diagrams and n(A union B) to count elements"
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and notation",
+            "body": "A set is a well-defined collection of distinct objects, called elements or members. We write a in A to mean a belongs to A, and a not in A otherwise. Sets can be listed in roster form, such as A = {2, 3, 5, 7}, or described in set-builder form, such as A = {x : x is prime and x < 10}. The universal set, written U, contains every element under discussion, while the empty set contains none."
+          },
+          {
+            "heading": "Operations on sets",
+            "body": "The union A union B contains elements that are in A, in B, or in both. The intersection A intersect B contains only elements common to both sets. The complement A' contains elements of the universal set that are not in A. The difference A - B contains elements in A but not in B. Two sets are disjoint when their intersection is empty, and A is a subset of B when every element of A is also in B."
+          },
+          {
+            "heading": "Counting with Venn diagrams",
+            "body": "A Venn diagram shows overlapping regions, so each element is counted once. For finite sets, n(A union B) = n(A) + n(B) - n(A intersect B), because the common elements were counted twice. Start filling a diagram from the intersection, then complete the parts belonging to one set only, and finally the region outside both sets. Checking that all regions add to n(U) is a useful guard against arithmetic slips."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Subset",
+            "definition": "A set whose every element also belongs to another set."
+          },
+          {
+            "term": "Disjoint sets",
+            "definition": "Sets with no element in common."
+          },
+          {
+            "term": "Complement",
+            "definition": "Elements of the universal set not in the given set."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "If n(A) = 18, n(B) = 12 and n(A intersect B) = 5, find n(A union B).",
+            "steps": [
+              "Use n(A union B) = n(A) + n(B) - n(A intersect B).",
+              "Substitute: 18 + 12 - 5.",
+              "18 + 12 - 5 = 25."
+            ],
+            "answer": "25"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "If A = {1, 2, 3} and B = {3, 4}, what is A intersect B?",
+          "options": [
+            {
+              "id": "a",
+              "text": "{1, 2, 3, 4}"
+            },
+            {
+              "id": "b",
+              "text": "{3}"
+            },
+            {
+              "id": "c",
+              "text": "{1, 2}"
+            },
+            {
+              "id": "d",
+              "text": "{4}"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Only 3 belongs to both sets."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If n(A) = 20, n(B) = 15 and n(A intersect B) = 6, find n(A union B).",
+          "answer_key": {
+            "value": 29
+          },
+          "explanation": "20 + 15 - 6 = 29."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The empty set is a subset of every set.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It has no element that could fail to belong to the other set."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Indices/logarithms",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Indices compress repeated multiplication, and logarithms reverse that process to recover an unknown power.",
+        "learning_objectives": [
+          "Apply the laws of indices to simplify expressions",
+          "Convert between index form and logarithm form",
+          "Solve simple exponential and logarithmic equations"
+        ],
+        "sections": [
+          {
+            "heading": "Laws of indices",
+            "body": "For a positive base a, a^m x a^n = a^(m+n), a^m / a^n = a^(m-n), and (a^m)^n = a^(mn). Also a^0 = 1 for a not equal to 0, a^(-n) = 1 / a^n, and a^(1/n) is the nth root of a. These laws let us simplify products and quotients of powers by working with the exponents. Always check that bases match before adding or subtracting exponents; unlike bases must first be rewritten, when possible, using a common base."
+          },
+          {
+            "heading": "Logarithms as inverse powers",
+            "body": "The statement y = log_a x means exactly that a^y = x, provided a > 0, a is not 1, and x > 0. So log_2 32 = 5 because 2^5 = 32. Logarithms turn multiplication into addition: log_a (mn) = log_a m + log_a n. Similarly log_a (m/n) = log_a m - log_a n and log_a (m^k) = k log_a m. The change of base rule is log_a x = log_b x / log_b a."
+          },
+          {
+            "heading": "Solving equations",
+            "body": "To solve an exponential equation, first try to express both sides with the same base, then equate exponents. For example 2^(x+1) = 32 becomes 2^(x+1) = 2^5, so x + 1 = 5 and x = 4. When a common base is not available, take logarithms of both sides. For logarithmic equations, combine terms into one logarithm, convert to index form, solve, and reject any value that makes a logarithm argument zero or negative."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Index",
+            "definition": "The power to which a base is raised."
+          },
+          {
+            "term": "Logarithm",
+            "definition": "The power to which a base must be raised to give a number."
+          },
+          {
+            "term": "Common base",
+            "definition": "Rewriting powers using the same base so exponents can be compared."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Solve 3^(2x) = 81.",
+            "steps": [
+              "Write 81 as a power of 3: 81 = 3^4.",
+              "Equate exponents: 2x = 4.",
+              "Divide by 2: x = 2."
+            ],
+            "answer": "x = 2"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "What is log_3 27?",
+          "options": [
+            {
+              "id": "a",
+              "text": "3"
+            },
+            {
+              "id": "b",
+              "text": "9"
+            },
+            {
+              "id": "c",
+              "text": "27"
+            },
+            {
+              "id": "d",
+              "text": "81"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "3^3 = 27, so log_3 27 = 3."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Solve 2^x = 64. Give x.",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "2^6 = 64."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "log_a (m + n) = log_a m + log_a n for all positive m and n.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "The addition law applies to a product: log_a (mn) = log_a m + log_a n."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Surds",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Surds are exact irrational roots; keeping them in surd form avoids rounding errors in later work.",
+        "learning_objectives": [
+          "Simplify surds by extracting square factors",
+          "Add, subtract, multiply and divide surds",
+          "Rationalise denominators using conjugates"
+        ],
+        "sections": [
+          {
+            "heading": "Simplifying surds",
+            "body": "A surd such as sqrt(50) can be simplified by finding the largest square factor of the number under the root. Since 50 = 25 x 2, sqrt(50) = sqrt(25) x sqrt(2) = 5 sqrt(2). In general sqrt(ab) = sqrt(a) x sqrt(b) for non-negative a and b. A surd is in simplest form when the number under the root has no square factor greater than 1. Simplifying first makes later addition and comparison much easier."
+          },
+          {
+            "heading": "Operations with surds",
+            "body": "Only like surds, with the same number under the root, can be added or subtracted directly: 3 sqrt(2) + 5 sqrt(2) = 8 sqrt(2). Multiplication uses sqrt(a) x sqrt(b) = sqrt(ab), and expanding brackets works as in algebra, remembering that sqrt(a) x sqrt(a) = a. For example (2 + sqrt(3))(2 - sqrt(3)) = 4 - 3 = 1. Such pairs are called conjugates, and their product is always a rational number."
+          },
+          {
+            "heading": "Rationalising the denominator",
+            "body": "A fraction is usually written without a surd in the denominator. For 1 / sqrt(5), multiply numerator and denominator by sqrt(5) to get sqrt(5) / 5. For a denominator like 3 + sqrt(2), multiply by its conjugate 3 - sqrt(2); the denominator becomes 9 - 2 = 7. Always multiply the numerator by the same factor, expand carefully, and simplify the resulting surd terms before giving the final answer."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Surd",
+            "definition": "An irrational root left in exact form, such as sqrt(7)."
+          },
+          {
+            "term": "Conjugate",
+            "definition": "The partner expression with the sign changed, such as 3 - sqrt(2) for 3 + sqrt(2)."
+          },
+          {
+            "term": "Rationalise",
+            "definition": "Remove a surd from a denominator by multiplying by a suitable factor."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Simplify sqrt(72) + sqrt(8).",
+            "steps": [
+              "sqrt(72) = sqrt(36 x 2) = 6 sqrt(2).",
+              "sqrt(8) = sqrt(4 x 2) = 2 sqrt(2).",
+              "Add like surds: 6 sqrt(2) + 2 sqrt(2) = 8 sqrt(2)."
+            ],
+            "answer": "8 sqrt(2)"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "sqrt(48) simplified is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "4 sqrt(3)"
+            },
+            {
+              "id": "b",
+              "text": "3 sqrt(4)"
+            },
+            {
+              "id": "c",
+              "text": "6 sqrt(2)"
+            },
+            {
+              "id": "d",
+              "text": "2 sqrt(12)"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "48 = 16 x 3, so sqrt(48) = 4 sqrt(3)."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Find (sqrt(5))^2.",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "Squaring a square root returns the number under the root."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "sqrt(9) is a surd.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "sqrt(9) = 3, which is rational, so it is not a surd."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Linear inequalities",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Inequalities describe ranges of values, and their solutions are best shown on a number line.",
+        "learning_objectives": [
+          "Solve linear inequalities in one variable",
+          "Represent solutions on a number line and in interval form",
+          "Solve compound and double inequalities"
+        ],
+        "sections": [
+          {
+            "heading": "Rules for inequalities",
+            "body": "An inequality such as 3x - 5 < 10 is solved much like an equation: add 5 to both sides to get 3x < 15, then divide by 3 to get x < 5. Adding or subtracting the same number, and multiplying or dividing by a positive number, keep the inequality sign unchanged. The crucial exception is multiplying or dividing by a negative number, which reverses the sign: from -2x > 8 we obtain x < -4, not x > -4."
+          },
+          {
+            "heading": "Number lines and intervals",
+            "body": "Solutions are drawn on a number line with an open circle for a strict inequality, < or >, and a filled circle when equality is allowed, <= or >=. The shading shows every value that works. In interval notation x < 5 is (-infinity, 5), while -2 <= x < 4 is [-2, 4), where a square bracket includes the endpoint and a round bracket excludes it. Always test one value from the shaded region in the original inequality."
+          },
+          {
+            "heading": "Compound inequalities",
+            "body": "A compound inequality such as -3 < 2x + 1 <= 9 must satisfy both parts at once. Subtract 1 throughout to get -4 < 2x <= 8, then divide throughout by 2 to get -2 < x <= 4. Whatever operation is used must be applied to all three parts. If the parts are joined by or instead of and, solve each separately and combine the regions; the solution may then be two separate intervals on the number line."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Strict inequality",
+            "definition": "An inequality using < or >, excluding equality."
+          },
+          {
+            "term": "Interval notation",
+            "definition": "A compact way of writing a range, such as [-2, 4)."
+          },
+          {
+            "term": "Compound inequality",
+            "definition": "Two inequalities combined, such as -2 < x <= 4."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Solve 5 - 2x >= 11.",
+            "steps": [
+              "Subtract 5: -2x >= 6.",
+              "Divide by -2 and reverse the sign: x <= -3.",
+              "Check x = -3 gives 5 + 6 = 11, so equality holds."
+            ],
+            "answer": "x <= -3"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The solution of 2x + 3 > 11 is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "x > 4"
+            },
+            {
+              "id": "b",
+              "text": "x < 4"
+            },
+            {
+              "id": "c",
+              "text": "x > 7"
+            },
+            {
+              "id": "d",
+              "text": "x > 14"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "2x > 8, so x > 4."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "For -1 < x <= 6, how many integer values can x take?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "The integers are 0, 1, 2, 3, 4, 5, 6: seven values."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Dividing an inequality by a negative number reverses its sign.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "For example -x > 2 gives x < -2."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Sequences/series",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Sequences follow patterns; series add their terms, and formulae replace long repetitive addition.",
+        "learning_objectives": [
+          "Find terms of arithmetic and geometric sequences",
+          "Use nth-term formulae for AP and GP",
+          "Sum arithmetic and geometric series, including to infinity"
+        ],
+        "sections": [
+          {
+            "heading": "Arithmetic progressions",
+            "body": "In an arithmetic progression (AP) each term differs from the previous by a constant difference d. With first term a, the nth term is T_n = a + (n - 1)d. The sum of the first n terms is S_n = (n/2)(2a + (n - 1)d), which is also (n/2)(first term + last term). Identify a and d carefully from the given terms, and check whether a question asks for a single term or for a total."
+          },
+          {
+            "heading": "Geometric progressions",
+            "body": "In a geometric progression (GP) each term is obtained by multiplying the previous term by a constant ratio r. The nth term is T_n = a r^(n-1). The sum of the first n terms is S_n = a(1 - r^n) / (1 - r) when r is not 1. Find r by dividing a term by the one before it, and be careful with negative ratios, which make the terms alternate in sign while their sizes grow or shrink."
+          },
+          {
+            "heading": "Sum to infinity",
+            "body": "When -1 < r < 1, the terms of a GP shrink towards zero, so the sum approaches a finite limit: S_infinity = a / (1 - r). For example 8 + 4 + 2 + 1 + ... has a = 8 and r = 1/2, giving S_infinity = 8 / (1 - 1/2) = 16. If r is outside this range the terms do not shrink, the sum grows without bound, and the formula must not be used."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Common difference",
+            "definition": "The constant added between terms of an AP."
+          },
+          {
+            "term": "Common ratio",
+            "definition": "The constant multiplier between terms of a GP."
+          },
+          {
+            "term": "Sum to infinity",
+            "definition": "The limiting total of a GP with -1 < r < 1."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the 10th term of 3, 7, 11, 15, ...",
+            "steps": [
+              "Here a = 3 and d = 4.",
+              "T_10 = a + 9d = 3 + 9 x 4.",
+              "3 + 36 = 39."
+            ],
+            "answer": "39"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The next term of 2, 6, 18, 54, ... is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "108"
+            },
+            {
+              "id": "b",
+              "text": "162"
+            },
+            {
+              "id": "c",
+              "text": "72"
+            },
+            {
+              "id": "d",
+              "text": "60"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Each term is multiplied by 3: 54 x 3 = 162."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Find the sum of the first 5 terms of 1, 3, 5, 7, 9.",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "1 + 3 + 5 + 7 + 9 = 25."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A GP with r = 2 has a finite sum to infinity.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Its terms grow, so the sum has no finite limit."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Binary operations",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A binary operation combines two elements to produce one result, following a rule we define.",
+        "learning_objectives": [
+          "Evaluate a defined binary operation",
+          "Test for commutativity, associativity and identity",
+          "Find inverses under a given operation"
+        ],
+        "sections": [
+          {
+            "heading": "Defined operations",
+            "body": "A binary operation on a set takes two elements of the set and returns a single element. The rule may be familiar, like addition, or newly defined, for example a * b = a + b + ab. To evaluate, substitute the values in the correct positions: 2 * 3 = 2 + 3 + 2 x 3 = 11. The operation is closed on the set if the result always stays in the set; subtraction, for instance, is not closed on the natural numbers."
+          },
+          {
+            "heading": "Commutative and associative laws",
+            "body": "An operation is commutative if a * b = b * a for all a and b. It is associative if (a * b) * c = a * (b * c) for all a, b and c, so brackets do not matter. To disprove either property, one numerical counterexample is enough. To prove it, work with general symbols a, b and c rather than particular numbers, expanding both sides and showing they simplify to the same expression."
+          },
+          {
+            "heading": "Identity and inverses",
+            "body": "An identity element e satisfies a * e = e * a = a for every a. For a * b = a + b + ab, solving a + e + ae = a gives e(1 + a) = 0 for all a, so e = 0. An inverse of a is an element a^(-1) with a * a^(-1) = e. Not every element need have an inverse; here a = -1 has none, because a + b + ab = -1 for every b, never 0."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Closed",
+            "definition": "An operation whose result always stays in the set."
+          },
+          {
+            "term": "Identity element",
+            "definition": "An element e with a * e = a for all a."
+          },
+          {
+            "term": "Inverse",
+            "definition": "An element that combines with a to give the identity."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Given a * b = 2a - b, find 3 * 4.",
+            "steps": [
+              "Substitute a = 3 and b = 4.",
+              "3 * 4 = 2 x 3 - 4.",
+              "6 - 4 = 2."
+            ],
+            "answer": "2"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "If a * b = a^2 + b, then 2 * 3 equals:",
+          "options": [
+            {
+              "id": "a",
+              "text": "7"
+            },
+            {
+              "id": "b",
+              "text": "9"
+            },
+            {
+              "id": "c",
+              "text": "12"
+            },
+            {
+              "id": "d",
+              "text": "5"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "2^2 + 3 = 4 + 3 = 7."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If a * b = ab - 1, find 4 * 5.",
+          "answer_key": {
+            "value": 19
+          },
+          "explanation": "4 x 5 - 1 = 19."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Subtraction of real numbers is commutative.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "5 - 3 = 2 but 3 - 5 = -2."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Functions (inverse/composite)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Functions map inputs to outputs; composites chain them and inverses undo them.",
+        "learning_objectives": [
+          "Evaluate functions and state domain and range",
+          "Form composite functions in the correct order",
+          "Find inverse functions and verify them"
+        ],
+        "sections": [
+          {
+            "heading": "Functions, domain and range",
+            "body": "A function f assigns exactly one output f(x) to each input x in its domain. The range is the set of outputs actually obtained. For f(x) = 2x + 3 the domain and range are all real numbers, and f(4) = 11. For f(x) = 1/(x - 2), x = 2 is excluded from the domain because division by zero is impossible. Reading the rule carefully and noting excluded values prevents most errors when functions are combined or inverted."
+          },
+          {
+            "heading": "Composite functions",
+            "body": "The composite fg(x) means apply g first, then f: fg(x) = f(g(x)). Order matters, and fg is generally different from gf. If f(x) = x^2 and g(x) = x + 1, then fg(x) = (x + 1)^2 while gf(x) = x^2 + 1. To evaluate fg(2), either substitute into the composite expression or work in stages: g(2) = 3, then f(3) = 9. Writing the inner function inside the outer rule, with brackets, keeps the algebra correct."
+          },
+          {
+            "heading": "Inverse functions",
+            "body": "The inverse f^(-1) undoes f, so f^(-1)(f(x)) = x. To find it, write y = f(x), swap x and y, then make y the subject. For f(x) = 2x + 3, swapping gives x = 2y + 3, so y = (x - 3)/2 and f^(-1)(x) = (x - 3)/2. A function has an inverse function only when it is one-to-one; the graph of f^(-1) is the reflection of the graph of f in the line y = x."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Domain",
+            "definition": "The set of allowed input values."
+          },
+          {
+            "term": "Range",
+            "definition": "The set of output values obtained."
+          },
+          {
+            "term": "Composite function",
+            "definition": "One function applied after another, such as f(g(x))."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "If f(x) = 3x - 1 and g(x) = x + 4, find fg(2).",
+            "steps": [
+              "Apply g first: g(2) = 6.",
+              "Then apply f: f(6) = 3 x 6 - 1.",
+              "18 - 1 = 17."
+            ],
+            "answer": "17"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "If f(x) = x^2 - 1, then f(3) equals:",
+          "options": [
+            {
+              "id": "a",
+              "text": "5"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "9"
+            },
+            {
+              "id": "d",
+              "text": "10"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "3^2 - 1 = 9 - 1 = 8."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If f(x) = 5x + 2, find f^(-1)(17).",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Solve 5x + 2 = 17, giving 5x = 15 and x = 3."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "fg(x) always equals gf(x).",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Composition order usually matters; for example (x+1)^2 differs from x^2+1."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Polynomials",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Polynomials are sums of power terms; their degree and coefficients control their behaviour.",
+        "learning_objectives": [
+          "Identify degree, coefficients and terms of a polynomial",
+          "Add, subtract and multiply polynomials",
+          "Evaluate polynomials and divide by a linear factor"
+        ],
+        "sections": [
+          {
+            "heading": "Form and degree",
+            "body": "A polynomial in x is a sum of terms like 4x^3, -2x and 7, where powers of x are non-negative whole numbers. The degree is the highest power present, so 4x^3 - 2x + 7 has degree 3, leading coefficient 4 and constant term 7. Terms are usually written in descending powers. Expressions containing 1/x or sqrt(x) are not polynomials, because those are negative and fractional powers. Collecting like terms means combining terms with exactly the same power of x."
+          },
+          {
+            "heading": "Adding and multiplying",
+            "body": "To add or subtract polynomials, combine coefficients of like powers; when subtracting, change the sign of every term in the second polynomial. Multiplication uses the distributive law: every term of one factor multiplies every term of the other. For example (x + 2)(x^2 - 3x + 1) expands to x^3 - 3x^2 + x + 2x^2 - 6x + 2, which simplifies to x^3 - x^2 - 5x + 2. The degree of a product is the sum of the degrees of its factors."
+          },
+          {
+            "heading": "Evaluating and dividing",
+            "body": "Evaluating a polynomial means substituting a value for x and calculating carefully, respecting powers before multiplication. For p(x) = x^2 - 5x + 6, p(2) = 4 - 10 + 6 = 0, so x = 2 is a root and (x - 2) is a factor. Dividing p(x) by (x - 2) gives x - 3 with no remainder. In general, polynomial division produces a quotient and a remainder of lower degree than the divisor, just as with whole numbers."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Degree",
+            "definition": "The highest power of the variable in a polynomial."
+          },
+          {
+            "term": "Coefficient",
+            "definition": "The number multiplying a power of the variable."
+          },
+          {
+            "term": "Root",
+            "definition": "A value of x making the polynomial equal to zero."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "If p(x) = 2x^2 - 3x + 1, find p(3).",
+            "steps": [
+              "Substitute x = 3: 2 x 3^2 - 3 x 3 + 1.",
+              "2 x 9 - 9 + 1 = 18 - 9 + 1.",
+              "18 - 9 + 1 = 10."
+            ],
+            "answer": "10"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The degree of 5x^4 - x + 9 is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "4"
+            },
+            {
+              "id": "c",
+              "text": "5"
+            },
+            {
+              "id": "d",
+              "text": "9"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The highest power of x is 4."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If p(x) = x^2 + 2x, find p(4).",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "16 + 8 = 24."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "1/x + 3 is a polynomial in x.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "1/x = x^(-1) has a negative power, so it is not a polynomial."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Coordinate geometry (straight line)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Coordinates turn geometry into algebra, so lines can be described and compared by equations.",
+        "learning_objectives": [
+          "Find gradients, midpoints and distances between points",
+          "Write equations of straight lines in several forms",
+          "Use gradient conditions for parallel and perpendicular lines"
+        ],
+        "sections": [
+          {
+            "heading": "Gradient, midpoint and distance",
+            "body": "For points A(x1, y1) and B(x2, y2), the gradient is m = (y2 - y1)/(x2 - x1), the rise divided by the run. The midpoint is ((x1 + x2)/2, (y1 + y2)/2), the average of the coordinates. The distance AB = sqrt((x2 - x1)^2 + (y2 - y1)^2) comes from Pythagoras. Keep the order of subtraction consistent for gradient, and remember that a vertical line has undefined gradient while a horizontal line has gradient zero."
+          },
+          {
+            "heading": "Equations of lines",
+            "body": "A line with gradient m and y-intercept c has equation y = mx + c. Through a point (x1, y1) with gradient m, use y - y1 = m(x - x1). Rearranging into the form ax + by + d = 0 is sometimes required. To find where two lines meet, solve their equations simultaneously. The intercept is read where x = 0, and the x-intercept, where the line crosses the x-axis, is found by setting y = 0."
+          },
+          {
+            "heading": "Parallel and perpendicular lines",
+            "body": "Parallel lines have equal gradients, so a line parallel to y = 3x + 1 also has gradient 3. Perpendicular lines have gradients whose product is -1; thus a line perpendicular to gradient 3 has gradient -1/3. This negative reciprocal rule is the key test in many problems, including finding the perpendicular bisector of a segment: first find the midpoint, then use the negative reciprocal of the segment gradient in y - y1 = m(x - x1)."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Gradient",
+            "definition": "The steepness of a line, rise divided by run."
+          },
+          {
+            "term": "Midpoint",
+            "definition": "The point halfway between two points."
+          },
+          {
+            "term": "Perpendicular bisector",
+            "definition": "The line through a segment midpoint at right angles to it."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the equation of the line through (1, 2) with gradient 3.",
+            "steps": [
+              "Use y - y1 = m(x - x1): y - 2 = 3(x - 1).",
+              "Expand: y - 2 = 3x - 3.",
+              "Add 2: y = 3x - 1."
+            ],
+            "answer": "y = 3x - 1"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The gradient of the line through (0, 1) and (2, 7) is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "2"
+            },
+            {
+              "id": "b",
+              "text": "3"
+            },
+            {
+              "id": "c",
+              "text": "4"
+            },
+            {
+              "id": "d",
+              "text": "6"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "(7 - 1)/(2 - 0) = 6/2 = 3."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Find the distance between (0, 0) and (3, 4).",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "sqrt(3^2 + 4^2) = sqrt(25) = 5."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Lines with gradients 2 and -1/2 are perpendicular.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Their product is 2 x (-1/2) = -1."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Trigonometry (special/compound angles)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Special angles have exact ratios, and compound-angle formulae extend them to sums and differences.",
+        "learning_objectives": [
+          "Recall exact sine, cosine and tangent values for special angles",
+          "Apply compound-angle formulae for sin, cos and tan",
+          "Use double-angle identities to simplify expressions"
+        ],
+        "sections": [
+          {
+            "heading": "Special angles",
+            "body": "Angles 0, 30, 45, 60 and 90 degrees have exact trigonometric ratios worth memorising. sin 30 = 1/2, cos 30 = sqrt(3)/2, sin 45 = cos 45 = 1/sqrt(2), sin 60 = sqrt(3)/2 and cos 60 = 1/2. Also tan 45 = 1 and tan 60 = sqrt(3). These come from two standard triangles: half of an equilateral triangle and an isosceles right-angled triangle. Exact values avoid calculator rounding in proofs and further algebra."
+          },
+          {
+            "heading": "Compound-angle formulae",
+            "body": "For angles A and B, sin(A + B) = sin A cos B + cos A sin B and sin(A - B) = sin A cos B - cos A sin B. Cosine behaves differently: cos(A + B) = cos A cos B - sin A sin B, while cos(A - B) = cos A cos B + sin A sin B. Also tan(A + B) = (tan A + tan B)/(1 - tan A tan B). These formulae give exact values for angles like 75 = 45 + 30 degrees."
+          },
+          {
+            "heading": "Double angles and identities",
+            "body": "Setting B = A gives double-angle results: sin 2A = 2 sin A cos A and cos 2A = cos^2 A - sin^2 A. Using sin^2 A + cos^2 A = 1, cos 2A can also be written as 2cos^2 A - 1 or 1 - 2sin^2 A. Choosing the most useful form depends on the question. Identities hold for all angles, so they can be used to simplify expressions, prove results, or rewrite equations before solving them."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Special angle",
+            "definition": "An angle such as 30, 45 or 60 degrees with exact ratios."
+          },
+          {
+            "term": "Compound angle",
+            "definition": "A sum or difference of two angles, such as A + B."
+          },
+          {
+            "term": "Identity",
+            "definition": "An equation true for all values of the angle."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the exact value of sin 75 degrees.",
+            "steps": [
+              "Write 75 = 45 + 30.",
+              "sin 75 = sin 45 cos 30 + cos 45 sin 30.",
+              "= (1/sqrt(2))(sqrt(3)/2) + (1/sqrt(2))(1/2) = (sqrt(3) + 1)/(2 sqrt(2))."
+            ],
+            "answer": "(sqrt(3) + 1)/(2 sqrt(2))"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "cos 60 degrees equals:",
+          "options": [
+            {
+              "id": "a",
+              "text": "sqrt(3)/2"
+            },
+            {
+              "id": "b",
+              "text": "1/2"
+            },
+            {
+              "id": "c",
+              "text": "1/sqrt(2)"
+            },
+            {
+              "id": "d",
+              "text": "1"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "cos 60 = 1/2 is a standard exact value."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Find sin 90 degrees.",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "The sine of a right angle is 1."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "sin(A + B) = sin A + sin B for all A and B.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "For A = B = 30 degrees, sin 60 is not 1/2 + 1/2 = 1."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Logical reasoning",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Logic tests whether conclusions truly follow from statements, using precise rules for truth.",
+        "learning_objectives": [
+          "Distinguish statements and find their truth values",
+          "Form negations, converses, inverses and contrapositives",
+          "Use truth tables for and, or, not and implication"
+        ],
+        "sections": [
+          {
+            "heading": "Statements and negation",
+            "body": "A statement (proposition) is a sentence that is either true or false, such as 7 is prime. Questions and commands are not statements. The negation of p, written not p, has the opposite truth value: the negation of x > 5 is x <= 5, not x < 5, because equality must be included. Care with words like all and some matters: the negation of all students passed is at least one student did not pass."
+          },
+          {
+            "heading": "Connectives and truth tables",
+            "body": "Compound statements use connectives: p and q is true only when both are true; p or q is true when at least one is true; not p reverses the truth value. A truth table lists every combination of truth values for p and q and works out the result step by step. With two statements there are four rows; with three statements there are eight. Building the table in columns, one connective at a time, prevents mistakes."
+          },
+          {
+            "heading": "Implication and related forms",
+            "body": "The implication if p then q, written p => q, is false only when p is true and q is false. Its converse is q => p, its inverse is not p => not q, and its contrapositive is not q => not p. The contrapositive always has the same truth value as the original, so proving the contrapositive proves the implication. The converse and inverse need not be true even when the original implication is true."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Proposition",
+            "definition": "A statement that is either true or false."
+          },
+          {
+            "term": "Negation",
+            "definition": "The statement with the opposite truth value."
+          },
+          {
+            "term": "Contrapositive",
+            "definition": "Not q implies not p, equivalent to p implies q."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write the contrapositive of: if a number is divisible by 6, then it is divisible by 3.",
+            "steps": [
+              "Identify p: divisible by 6; q: divisible by 3.",
+              "Contrapositive: not q => not p.",
+              "So: if a number is not divisible by 3, then it is not divisible by 6."
+            ],
+            "answer": "If a number is not divisible by 3, then it is not divisible by 6."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "If p is true and q is false, then p and q is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "true"
+            },
+            {
+              "id": "b",
+              "text": "false"
+            },
+            {
+              "id": "c",
+              "text": "neither"
+            },
+            {
+              "id": "d",
+              "text": "both"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "And requires both statements to be true."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many rows does a truth table for 3 statements have?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "Each statement has 2 values, so 2^3 = 8 rows."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "An implication and its contrapositive have the same truth value.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "This is a standard logical equivalence."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Flow charts/calculating devices",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Flow charts show an algorithm step by step, so a calculation can be checked and repeated reliably.",
+        "learning_objectives": [
+          "Read and follow a flow chart with decisions and loops",
+          "Trace values through an algorithm in a table",
+          "Use calculating devices sensibly and check results"
+        ],
+        "sections": [
+          {
+            "heading": "Symbols and sequence",
+            "body": "A flow chart uses standard shapes: an oval for start and stop, a parallelogram for input or output, a rectangle for a process or calculation, and a diamond for a decision with yes and no branches. Arrows show the order of steps. Reading a chart means following the arrows exactly, not jumping to a familiar-looking step. Good charts name variables clearly, state initial values, and make every decision test a precise condition such as is x > 10?"
+          },
+          {
+            "heading": "Tracing and loops",
+            "body": "To trace a flow chart, make a table with a column for each variable and record values after every step. A loop repeats steps until a decision condition is met; for example, add 2 to x repeatedly while x < 10. Tracing reveals whether the loop ends, whether a counter increases correctly, and what is finally output. If a value never changes inside a loop that depends on it, the algorithm may run forever, which tracing exposes quickly."
+          },
+          {
+            "heading": "Calculating devices",
+            "body": "Calculators and computers follow the order of operations: brackets first, then powers, then multiplication and division, then addition and subtraction. Entering an expression in the wrong order, or forgetting brackets around a denominator, changes the answer. Sensible use includes estimating the size of the answer first, keeping full precision until the final step, and rounding only at the end. A result that disagrees strongly with the estimate should be re-entered and checked, not copied blindly."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Algorithm",
+            "definition": "A precise step-by-step method for solving a problem."
+          },
+          {
+            "term": "Loop",
+            "definition": "Steps repeated until a condition is met."
+          },
+          {
+            "term": "Trace table",
+            "definition": "A record of variable values as an algorithm runs."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A chart sets x = 1, then repeats x = x + 3 while x < 10. What is output when the loop stops?",
+            "steps": [
+              "Start x = 1; 1 < 10 so x becomes 4.",
+              "4 < 10 so x becomes 7; 7 < 10 so x becomes 10.",
+              "Now 10 < 10 is false, so output 10."
+            ],
+            "answer": "10"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In a flow chart, a diamond shape represents:",
+          "options": [
+            {
+              "id": "a",
+              "text": "input"
+            },
+            {
+              "id": "b",
+              "text": "a decision"
+            },
+            {
+              "id": "c",
+              "text": "start"
+            },
+            {
+              "id": "d",
+              "text": "a process"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Diamonds hold yes/no decision tests."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A counter starts at 0 and increases by 1 five times. What is its final value?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "0 + 5 x 1 = 5."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "In a calculation, brackets are worked out before powers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Brackets come first in the order of operations."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Vectors in 2D",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Vectors carry magnitude and direction, making displacement and force problems algebraic.",
+        "learning_objectives": [
+          "Write vectors in component and column form",
+          "Add, subtract and scale vectors",
+          "Find magnitude and use position vectors"
+        ],
+        "sections": [
+          {
+            "heading": "Components and notation",
+            "body": "A vector has both magnitude (size) and direction, unlike a scalar which has size only. In two dimensions a vector is written with components, for example (3, 4) or as a column, meaning 3 units in the x-direction and 4 units in the y-direction. It can also be written 3i + 4j, where i and j are unit vectors along the axes. Equal vectors have equal components, wherever they are drawn; position does not change a free vector."
+          },
+          {
+            "heading": "Vector arithmetic",
+            "body": "Vectors are added component by component: (2, 5) + (3, -1) = (5, 4). Subtraction works the same way, and multiplying by a scalar multiplies each component: 3(2, -1) = (6, -3). Geometrically, addition follows the triangle or parallelogram law, placing the tail of one vector at the head of the other. A scalar multiple is parallel to the original vector; a negative scalar reverses its direction. These rules let journeys and forces be combined algebraically."
+          },
+          {
+            "heading": "Magnitude and position vectors",
+            "body": "The magnitude of (x, y) is sqrt(x^2 + y^2) by Pythagoras, so |(3, 4)| = 5. A unit vector in the same direction is found by dividing by the magnitude. The position vector of a point P is the vector from the origin to P. Then the vector from A to B is AB = position of B minus position of A. This subtraction is the standard route to displacement, midpoint and section-formula problems in coordinates."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Scalar",
+            "definition": "A quantity with magnitude only."
+          },
+          {
+            "term": "Magnitude",
+            "definition": "The length or size of a vector."
+          },
+          {
+            "term": "Unit vector",
+            "definition": "A vector of magnitude 1 in a given direction."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "If a = (2, -1) and b = (3, 4), find a + b and |a + b|.",
+            "steps": [
+              "Add components: a + b = (2 + 3, -1 + 4) = (5, 3).",
+              "Magnitude = sqrt(5^2 + 3^2) = sqrt(34).",
+              "So a + b = (5, 3) with magnitude sqrt(34)."
+            ],
+            "answer": "(5, 3), magnitude sqrt(34)"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The magnitude of vector (6, 8) is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "10"
+            },
+            {
+              "id": "b",
+              "text": "14"
+            },
+            {
+              "id": "c",
+              "text": "48"
+            },
+            {
+              "id": "d",
+              "text": "100"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "sqrt(36 + 64) = sqrt(100) = 10."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If a = (1, 2), find the y-component of 4a.",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "4 x 2 = 8."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Multiplying a vector by -1 reverses its direction.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Each component changes sign, giving the opposite direction."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Quadratic equations (sum/product of roots)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The coefficients of a quadratic secretly store the sum and product of its roots.",
+        "learning_objectives": [
+          "State sum and product of roots from coefficients",
+          "Form a quadratic equation from given roots",
+          "Use the discriminant to describe the roots"
+        ],
+        "sections": [
+          {
+            "heading": "Sum and product of roots",
+            "body": "For ax^2 + bx + c = 0 with roots alpha and beta, the sum alpha + beta = -b/a and the product alpha x beta = c/a. For example x^2 - 5x + 6 = 0 has sum 5 and product 6, matching roots 2 and 3. These relations let us answer questions about roots without solving the equation, and they also help check solutions: if found roots do not give the required sum and product, an error has been made."
+          },
+          {
+            "heading": "Forming an equation",
+            "body": "Given roots alpha and beta, an equation is x^2 - (alpha + beta)x + alpha x beta = 0. So roots 4 and -3 give sum 1 and product -12, hence x^2 - x - 12 = 0. The same method builds equations with transformed roots: if alpha and beta are roots of a known equation, compute the sum and product of, say, alpha^2 and beta^2 using identities such as alpha^2 + beta^2 = (alpha + beta)^2 - 2 alpha beta."
+          },
+          {
+            "heading": "The discriminant",
+            "body": "The discriminant D = b^2 - 4ac decides the nature of the roots. If D > 0 there are two distinct real roots; if D = 0 the roots are equal (repeated); if D < 0 there are no real roots. For x^2 - 4x + 4 = 0, D = 16 - 16 = 0, so the repeated root is x = 2. Questions asking for a value of a constant giving equal roots are solved by setting D = 0."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Discriminant",
+            "definition": "b^2 - 4ac, which determines the nature of the roots."
+          },
+          {
+            "term": "Repeated root",
+            "definition": "A root occurring twice when the discriminant is zero."
+          },
+          {
+            "term": "Roots",
+            "definition": "Values of x satisfying the equation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the sum and product of roots of 2x^2 - 8x + 3 = 0.",
+            "steps": [
+              "Here a = 2, b = -8, c = 3.",
+              "Sum = -b/a = 8/2 = 4.",
+              "Product = c/a = 3/2."
+            ],
+            "answer": "Sum 4, product 3/2"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "For x^2 + 7x + 10 = 0, the product of roots is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "7"
+            },
+            {
+              "id": "b",
+              "text": "-7"
+            },
+            {
+              "id": "c",
+              "text": "10"
+            },
+            {
+              "id": "d",
+              "text": "-10"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Product = c/a = 10/1 = 10."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "For x^2 - 9x + 20 = 0, find the sum of roots.",
+          "answer_key": {
+            "value": 9
+          },
+          "explanation": "Sum = -(-9)/1 = 9."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "If b^2 - 4ac < 0, a quadratic has two distinct real roots.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "A negative discriminant means no real roots."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Tangents/normals",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Differentiation gives the gradient of a curve, from which tangent and normal lines follow.",
+        "learning_objectives": [
+          "Find the gradient of a curve at a point using dy/dx",
+          "Write the equation of a tangent to a curve",
+          "Write the equation of a normal using the negative reciprocal"
+        ],
+        "sections": [
+          {
+            "heading": "Gradient at a point",
+            "body": "The derivative dy/dx gives the gradient of the curve y = f(x) at any point. Substituting the x-coordinate of a particular point gives the gradient there. For y = x^2 - 3x, dy/dx = 2x - 3, so at x = 4 the gradient is 5. The y-coordinate must also be found from the original equation before writing a line equation; using only the gradient is a common source of incomplete answers in tangent and normal problems."
+          },
+          {
+            "heading": "Equation of a tangent",
+            "body": "The tangent at a point touches the curve there and has the same gradient as the curve at that point. Its equation uses y - y1 = m(x - x1) with m = dy/dx evaluated at the point. For y = x^2 at (2, 4), dy/dx = 2x gives m = 4, so the tangent is y - 4 = 4(x - 2), that is y = 4x - 4. Checking that the point satisfies the final equation confirms the algebra."
+          },
+          {
+            "heading": "Equation of a normal",
+            "body": "The normal at a point is the line through that point perpendicular to the tangent. Its gradient is the negative reciprocal of the tangent gradient: if the tangent gradient is m, the normal gradient is -1/m, provided m is not zero. For the curve y = x^2 at (2, 4), the normal gradient is -1/4, giving y - 4 = (-1/4)(x - 2). If the tangent is horizontal, the normal is the vertical line x = x1."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Tangent",
+            "definition": "A line touching a curve at a point with the same gradient there."
+          },
+          {
+            "term": "Normal",
+            "definition": "The line through a point perpendicular to the tangent."
+          },
+          {
+            "term": "Derivative",
+            "definition": "dy/dx, the gradient function of a curve."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the tangent to y = x^2 + 1 at x = 1.",
+            "steps": [
+              "Point: y = 1 + 1 = 2, so (1, 2). dy/dx = 2x, so m = 2 at x = 1.",
+              "Tangent: y - 2 = 2(x - 1).",
+              "Simplify: y = 2x."
+            ],
+            "answer": "y = 2x"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "For y = x^3, dy/dx at x = 2 is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "6"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "12"
+            },
+            {
+              "id": "d",
+              "text": "4"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "dy/dx = 3x^2, and 3 x 4 = 12."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A tangent has gradient 5. The normal gradient is -1/5; give the denominator when written as -1/n.",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "The negative reciprocal of 5 is -1/5."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The normal at a point is parallel to the tangent there.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "The normal is perpendicular to the tangent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Polynomials",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Remainder and factor theorems turn polynomial division into quick substitution tests.",
+        "learning_objectives": [
+          "Apply the remainder theorem",
+          "Apply the factor theorem to test and find factors",
+          "Factorise cubics and solve polynomial equations"
+        ],
+        "sections": [
+          {
+            "heading": "Remainder theorem",
+            "body": "When a polynomial p(x) is divided by (x - a), the remainder equals p(a). So dividing x^3 - 2x + 5 by (x - 2) leaves remainder 8 - 4 + 5 = 9, with no long division needed. Care is needed with divisors like (x + 3), which is (x - (-3)), so we evaluate p(-3). For a divisor (2x - 1), the relevant value is x = 1/2, since that is where the divisor equals zero."
+          },
+          {
+            "heading": "Factor theorem",
+            "body": "The factor theorem states that (x - a) is a factor of p(x) exactly when p(a) = 0. To test whether (x - 2) factors x^3 - 6x^2 + 11x - 6, evaluate at x = 2: 8 - 24 + 22 - 6 = 0, so it is a factor. Testing small whole-number factors of the constant term is an efficient way to find a first root of a cubic before dividing to obtain a quadratic factor."
+          },
+          {
+            "heading": "Factorising and solving",
+            "body": "Once one factor of a cubic is known, divide the cubic by that factor, using long division or comparing coefficients, to get a quadratic. Factorise the quadratic, then set each factor to zero to solve p(x) = 0. For x^3 - 6x^2 + 11x - 6 = (x - 1)(x - 2)(x - 3), the roots are 1, 2 and 3. Always check the number of roots found matches the degree, counting repeats, and verify by substitution when time allows."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Remainder theorem",
+            "definition": "The remainder on dividing p(x) by (x - a) is p(a)."
+          },
+          {
+            "term": "Factor theorem",
+            "definition": "(x - a) is a factor of p(x) exactly when p(a) = 0."
+          },
+          {
+            "term": "Cubic",
+            "definition": "A polynomial of degree 3."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Factorise p(x) = x^3 - 6x^2 + 11x - 6 fully.",
+            "steps": [
+              "Test x = 1: p(1) = 1 - 6 + 11 - 6 = 0, so (x - 1) is a factor.",
+              "Divide: p(x) = (x - 1)(x^2 - 5x + 6).",
+              "Factorise the quadratic: x^2 - 5x + 6 = (x - 2)(x - 3)."
+            ],
+            "answer": "(x - 1)(x - 2)(x - 3)"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The remainder when x^2 + 3x + 1 is divided by (x - 1) is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "3"
+            },
+            {
+              "id": "c",
+              "text": "5"
+            },
+            {
+              "id": "d",
+              "text": "7"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Evaluate at x = 1: 1 + 3 + 1 = 5."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If p(x) = x^3 - x, find p(2).",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "8 - 2 = 6."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "If p(3) = 0 then (x - 3) is a factor of p(x).",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "This is the factor theorem."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Trigonometric functions/graphs",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Sine, cosine and tangent graphs repeat in waves whose height, period and position can be read from the equation.",
+        "learning_objectives": [
+          "Sketch sine, cosine and tangent graphs",
+          "Read amplitude, period and phase shift from an equation",
+          "Solve simple trigonometric equations in a given range"
+        ],
+        "sections": [
+          {
+            "heading": "The basic graphs",
+            "body": "The graph of y = sin x starts at 0, rises to 1 at 90 degrees, returns to 0 at 180 degrees, falls to -1 at 270 degrees and repeats every 360 degrees. The graph of y = cos x starts at 1, crosses zero at 90 degrees, reaches -1 at 180 degrees and also has period 360 degrees. The tangent graph repeats every 180 degrees and has asymptotes where cos x = 0, such as x = 90 degrees, where tan x is undefined."
+          },
+          {
+            "heading": "Amplitude, period and shifts",
+            "body": "In y = A sin(Bx + C) + D, the amplitude is |A|, the period is 360/B degrees, the graph is shifted horizontally by -C/B, and D shifts it vertically. For y = 3 sin 2x, the amplitude is 3 and the period is 180 degrees. Reading these features before sketching prevents errors: mark the maximum and minimum values, the period endpoints, and any vertical shift of the centre line from y = 0 to y = D."
+          },
+          {
+            "heading": "Solving equations",
+            "body": "To solve sin x = 1/2 for 0 <= x < 360 degrees, first find the acute solution x = 30 degrees, then use symmetry of the sine graph to get x = 180 - 30 = 150 degrees. Cosine symmetry gives solutions symmetric about 360 degrees, while tangent repeats every 180 degrees. Sketching the graph and the horizontal line y = k in the required range shows how many solutions to expect, guarding against missing one."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Amplitude",
+            "definition": "Half the distance between maximum and minimum values."
+          },
+          {
+            "term": "Period",
+            "definition": "The angle after which a graph repeats."
+          },
+          {
+            "term": "Asymptote",
+            "definition": "A line the graph approaches but does not reach."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Solve cos x = 1/2 for 0 <= x < 360 degrees.",
+            "steps": [
+              "Acute solution: x = 60 degrees.",
+              "Cosine symmetry gives x = 360 - 60 = 300 degrees.",
+              "Both lie in the range."
+            ],
+            "answer": "x = 60 degrees or x = 300 degrees"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The period of y = sin 3x (in degrees) is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "360"
+            },
+            {
+              "id": "b",
+              "text": "180"
+            },
+            {
+              "id": "c",
+              "text": "120"
+            },
+            {
+              "id": "d",
+              "text": "90"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "360/3 = 120 degrees."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "What is the amplitude of y = 5 cos x?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "The amplitude is |5| = 5."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "tan x is undefined at x = 90 degrees.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "cos 90 = 0, and tan x = sin x / cos x."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Circle geometry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A circle's equation encodes its centre and radius, and tangents meet radii at right angles.",
+        "learning_objectives": [
+          "Find centre and radius from a circle equation",
+          "Write the equation of a circle from centre and radius",
+          "Use the radius-tangent perpendicular property"
+        ],
+        "sections": [
+          {
+            "heading": "Equation of a circle",
+            "body": "A circle with centre (a, b) and radius r has equation (x - a)^2 + (y - b)^2 = r^2, from Pythagoras applied to a general point (x, y). Expanding gives x^2 + y^2 - 2ax - 2by + (a^2 + b^2 - r^2) = 0. Conversely, completing the square on x and y recovers the centre and radius from the expanded form. The coefficients of x^2 and y^2 must be equal for the equation to represent a circle."
+          },
+          {
+            "heading": "Centre and radius from expanded form",
+            "body": "For x^2 + y^2 - 6x + 4y - 12 = 0, complete the square: (x - 3)^2 - 9 + (y + 2)^2 - 4 - 12 = 0, so (x - 3)^2 + (y + 2)^2 = 25. The centre is (3, -2) and the radius is 5. Watch the signs: (y + 2)^2 means the centre y-coordinate is -2. A point lies on, inside or outside the circle according as substitution gives equality, less than, or greater than r^2."
+          },
+          {
+            "heading": "Tangents to a circle",
+            "body": "The tangent at a point on a circle is perpendicular to the radius drawn to that point. So to find a tangent equation, first find the gradient of the radius from centre to point, take its negative reciprocal for the tangent gradient, then use y - y1 = m(x - x1). The distance from the centre to a tangent line equals the radius, a fact used to test whether a line touches, cuts or misses a circle entirely."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Centre",
+            "definition": "The fixed point equidistant from all points on the circle."
+          },
+          {
+            "term": "Radius",
+            "definition": "Distance from centre to any point on the circle."
+          },
+          {
+            "term": "Tangent",
+            "definition": "A line touching the circle at exactly one point."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the centre and radius of (x - 2)^2 + (y + 1)^2 = 16.",
+            "steps": [
+              "Compare with (x - a)^2 + (y - b)^2 = r^2.",
+              "Centre is (2, -1).",
+              "r^2 = 16, so r = 4."
+            ],
+            "answer": "Centre (2, -1), radius 4"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The radius of x^2 + y^2 = 49 is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "7"
+            },
+            {
+              "id": "b",
+              "text": "24.5"
+            },
+            {
+              "id": "c",
+              "text": "49"
+            },
+            {
+              "id": "d",
+              "text": "14"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "r^2 = 49, so r = 7."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A circle has centre (0, 0) and passes through (3, 4). Find its radius.",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "sqrt(3^2 + 4^2) = 5."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The tangent at a point on a circle is perpendicular to the radius there.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "This is a standard circle property."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Probability",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Probability measures uncertainty on a scale from 0 to 1, using counting of equally likely outcomes.",
+        "learning_objectives": [
+          "Calculate probabilities of single and combined events",
+          "Use addition and multiplication rules correctly",
+          "Distinguish independent, mutually exclusive and conditional events"
+        ],
+        "sections": [
+          {
+            "heading": "Basic probability",
+            "body": "When outcomes are equally likely, P(event) = number of favourable outcomes / total number of outcomes. Probabilities lie between 0 and 1, and P(not A) = 1 - P(A). For a fair die, P(even) = 3/6 = 1/2. Listing the sample space, or counting it carefully, is the foundation of every probability calculation. If outcomes are not equally likely, this simple fraction does not apply and given probabilities or relative frequencies must be used instead."
+          },
+          {
+            "heading": "Addition and multiplication rules",
+            "body": "For any events, P(A or B) = P(A) + P(B) - P(A and B), subtracting the overlap counted twice. If A and B are mutually exclusive, P(A and B) = 0. For independent events, where one does not affect the other, P(A and B) = P(A) x P(B); for example two heads with fair coins has probability 1/2 x 1/2 = 1/4. Tree diagrams organise multi-stage experiments and make these rules visual."
+          },
+          {
+            "heading": "Conditional probability",
+            "body": "Conditional probability P(A given B) is the probability of A when B is known to have occurred: P(A given B) = P(A and B) / P(B). Drawing balls without replacement is the classic example, because the first draw changes the contents of the bag for the second. With replacement, draws are independent and probabilities stay the same. Reading whether replacement happens is essential before choosing which rule to apply in any two-stage problem."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Sample space",
+            "definition": "The set of all possible outcomes."
+          },
+          {
+            "term": "Mutually exclusive",
+            "definition": "Events that cannot happen together."
+          },
+          {
+            "term": "Independent events",
+            "definition": "Events where one does not affect the other's probability."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A bag has 3 red and 2 blue balls. Two are drawn without replacement. Find P(both red).",
+            "steps": [
+              "P(first red) = 3/5.",
+              "After one red is removed, P(second red) = 2/4 = 1/2.",
+              "Multiply: 3/5 x 1/2 = 3/10."
+            ],
+            "answer": "3/10"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A fair coin is tossed twice. P(two tails) is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1/2"
+            },
+            {
+              "id": "b",
+              "text": "1/4"
+            },
+            {
+              "id": "c",
+              "text": "3/4"
+            },
+            {
+              "id": "d",
+              "text": "1"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "1/2 x 1/2 = 1/4."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If P(A) = 0.3, find P(not A).",
+          "answer_key": {
+            "value": 0.7
+          },
+          "explanation": "1 - 0.3 = 0.7."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Mutually exclusive events can happen at the same time.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "By definition they cannot both occur."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Permutation/combination",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Counting arrangements and selections systematically avoids listing every possibility by hand.",
+        "learning_objectives": [
+          "Use factorial notation and the multiplication principle",
+          "Calculate permutations when order matters",
+          "Calculate combinations when order does not matter"
+        ],
+        "sections": [
+          {
+            "heading": "Multiplication principle and factorials",
+            "body": "If one choice can be made in m ways and another in n ways, together they can be made in m x n ways. Arranging r distinct objects in a row can be done in r! ways, where r! = r x (r-1) x ... x 2 x 1, and 0! = 1. For example 4 books can be arranged in 4! = 24 ways. Restrictions, such as two people sitting together, are handled by treating them as one block first."
+          },
+          {
+            "heading": "Permutations",
+            "body": "A permutation is an ordered arrangement. The number of ways to arrange r objects chosen from n distinct objects is nPr = n! / (n - r)!. For example choosing a president, secretary and treasurer from 8 people gives 8P3 = 8 x 7 x 6 = 336, because the roles are different. The key question is always whether swapping two chosen objects creates a new outcome; if yes, order matters and permutations apply."
+          },
+          {
+            "heading": "Combinations",
+            "body": "A combination is a selection where order does not matter. The number of ways to choose r objects from n is nCr = n! / (r!(n - r)!). Choosing a committee of 3 from 8 people gives 8C3 = 56, since the same three people in a different order form the same committee. Note nCr = nC(n-r): choosing who is included is the same as choosing who is left out. Combinations also give binomial coefficients."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Factorial",
+            "definition": "n! means n x (n-1) x ... x 1."
+          },
+          {
+            "term": "Permutation",
+            "definition": "An ordered arrangement of objects."
+          },
+          {
+            "term": "Combination",
+            "definition": "A selection where order does not matter."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "How many committees of 2 can be chosen from 6 students?",
+            "steps": [
+              "Order does not matter, so use combinations: 6C2.",
+              "6C2 = 6! / (2! 4!) = (6 x 5)/2.",
+              "(6 x 5)/2 = 15."
+            ],
+            "answer": "15"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "5P2 equals:",
+          "options": [
+            {
+              "id": "a",
+              "text": "10"
+            },
+            {
+              "id": "b",
+              "text": "20"
+            },
+            {
+              "id": "c",
+              "text": "25"
+            },
+            {
+              "id": "d",
+              "text": "60"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "5P2 = 5 x 4 = 20."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Find 4! .",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "4 x 3 x 2 x 1 = 24."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Choosing a team of 3 from 10 players is a combination problem.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The order of team members does not matter."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Binomial expansion",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The binomial theorem expands powers of a sum using combination coefficients in a predictable pattern.",
+        "learning_objectives": [
+          "Expand (a + b)^n using binomial coefficients",
+          "Find a specified term in an expansion",
+          "Use the general term with powers and constants"
+        ],
+        "sections": [
+          {
+            "heading": "The binomial theorem",
+            "body": "For a positive whole number n, (a + b)^n = a^n + n a^(n-1) b + nC2 a^(n-2) b^2 + ... + b^n. The coefficients are combinations nCr and form Pascal's triangle. For example (x + 2)^3 = x^3 + 3x^2(2) + 3x(2^2) + 2^3 = x^3 + 6x^2 + 12x + 8. Powers of a decrease while powers of b increase, and each term has total degree n, which provides a quick check."
+          },
+          {
+            "heading": "The general term",
+            "body": "The term containing b^r in (a + b)^n is nCr a^(n-r) b^r; it is the (r+1)th term. To find a particular power of x, set up the general term and solve for r. In (x + 3)^5, the x^3 term has r = 2: 5C2 x^3 (3^2) = 10 x 9 x^3 = 90x^3. Remember to raise the constant to the power r as well; forgetting this is the most common error in binomial questions."
+          },
+          {
+            "heading": "Expansions with two variable terms",
+            "body": "When both parts contain x, such as (2x - 1/x)^6, write the general term with powers and simplify the exponent of x before solving. The sign also matters: a negative second term makes alternate terms negative. A constant term (independent of x) occurs when the total power of x is zero. Setting the exponent equation up carefully, then computing nCr and the constant powers, gives the required coefficient reliably."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Binomial coefficient",
+            "definition": "nCr, the coefficient in the expansion of (a + b)^n."
+          },
+          {
+            "term": "General term",
+            "definition": "nCr a^(n-r) b^r, giving any term of the expansion."
+          },
+          {
+            "term": "Pascal's triangle",
+            "definition": "The triangular array of binomial coefficients."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the coefficient of x^2 in (x + 4)^4.",
+            "steps": [
+              "The x^2 term has r = 2: 4C2 x^2 (4^2).",
+              "4C2 = 6 and 4^2 = 16.",
+              "Coefficient = 6 x 16 = 96."
+            ],
+            "answer": "96"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The coefficient of x^3 in (x + 1)^4 is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "4"
+            },
+            {
+              "id": "c",
+              "text": "6"
+            },
+            {
+              "id": "d",
+              "text": "12"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "4C1 = 4, giving 4x^3."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Find 6C2.",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "6C2 = (6 x 5)/2 = 15."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "(a + b)^2 = a^2 + b^2 for all a and b.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "The middle term 2ab is missing: (a+b)^2 = a^2 + 2ab + b^2."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Differentiation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Differentiation measures rate of change: how fast y changes as x changes.",
+        "learning_objectives": [
+          "Differentiate powers, sums and constant multiples",
+          "Apply product, quotient and chain rules",
+          "Use derivatives for gradients and stationary points"
+        ],
+        "sections": [
+          {
+            "heading": "Differentiating powers",
+            "body": "The derivative of x^n is n x^(n-1): bring the power down as a multiplier and reduce the power by one. So d/dx (x^5) = 5x^4 and d/dx (3x^2) = 6x. Constants differentiate to zero, and sums differentiate term by term. Rewrite roots and reciprocals as powers first: sqrt(x) = x^(1/2) differentiates to (1/2)x^(-1/2), and 1/x^2 = x^(-2) differentiates to -2x^(-3). The derivative dy/dx is itself a function giving gradient at each x."
+          },
+          {
+            "heading": "Product, quotient and chain rules",
+            "body": "For a product y = uv, dy/dx = u dv/dx + v du/dx. For a quotient y = u/v, dy/dx = (v du/dx - u dv/dx) / v^2. For a composite y = f(g(x)), the chain rule gives dy/dx = f'(g(x)) x g'(x): differentiate the outer function, keep the inner function unchanged, then multiply by the derivative of the inner function. For y = (3x + 1)^4, dy/dx = 4(3x + 1)^3 x 3 = 12(3x + 1)^3."
+          },
+          {
+            "heading": "Stationary points",
+            "body": "Stationary points occur where dy/dx = 0, so the tangent is horizontal. Solving dy/dx = 0 gives their x-coordinates; substituting back gives y. The second derivative d2y/dx2 classifies them: positive means a minimum, negative means a maximum, and zero needs further testing. For y = x^2 - 6x + 5, dy/dx = 2x - 6 = 0 gives x = 3, and d2y/dx2 = 2 > 0, so (3, -4) is a minimum point."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Derivative",
+            "definition": "The gradient function dy/dx."
+          },
+          {
+            "term": "Stationary point",
+            "definition": "A point where dy/dx = 0."
+          },
+          {
+            "term": "Chain rule",
+            "definition": "The rule for differentiating a function of a function."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Differentiate y = 4x^3 - 5x + 7.",
+            "steps": [
+              "Differentiate term by term.",
+              "d/dx (4x^3) = 12x^2; d/dx (-5x) = -5; d/dx (7) = 0.",
+              "So dy/dx = 12x^2 - 5."
+            ],
+            "answer": "dy/dx = 12x^2 - 5"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "d/dx (x^4) is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "4x^3"
+            },
+            {
+              "id": "b",
+              "text": "x^3"
+            },
+            {
+              "id": "c",
+              "text": "4x^5"
+            },
+            {
+              "id": "d",
+              "text": "x^5/5"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Bring down 4 and reduce the power: 4x^3."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If y = x^2, find dy/dx at x = 6.",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "dy/dx = 2x, so at x = 6 it is 12."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The derivative of a constant is zero.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "A constant does not change, so its rate of change is 0."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Integration",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Integration reverses differentiation and accumulates quantities such as area under a curve.",
+        "learning_objectives": [
+          "Integrate powers and sums, including the constant of integration",
+          "Evaluate definite integrals between limits",
+          "Find areas under curves using definite integrals"
+        ],
+        "sections": [
+          {
+            "heading": "Indefinite integration",
+            "body": "Integration is the reverse of differentiation: the integral of x^n dx is x^(n+1)/(n+1) + c, provided n is not -1. The constant c appears because differentiation destroys constants, so infinitely many functions share a derivative. Sums integrate term by term, and constant multiples can be taken outside. For example the integral of (6x^2 - 4x + 3) dx is 2x^3 - 2x^2 + 3x + c. Differentiating your answer is a reliable check."
+          },
+          {
+            "heading": "Definite integrals",
+            "body": "A definite integral between limits a and b is found by integrating, then substituting the upper limit minus the lower limit; the constant c cancels. The integral of x^2 dx from 0 to 3 is [x^3/3] from 0 to 3 = 27/3 - 0 = 9. Keep brackets around substituted values, especially with negative limits, and subtract in the correct order: value at the top limit minus value at the bottom limit."
+          },
+          {
+            "heading": "Area under a curve",
+            "body": "The definite integral of y dx from a to b gives the signed area between the curve and the x-axis. Where the curve is above the axis this is the ordinary area; where it is below, the integral is negative, so take the absolute value for area, splitting the interval at roots if the curve crosses the axis. Area between two curves is the integral of (top curve - bottom curve) dx between their intersection x-values."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Indefinite integral",
+            "definition": "An integral with a constant of integration c."
+          },
+          {
+            "term": "Definite integral",
+            "definition": "An integral evaluated between two limits."
+          },
+          {
+            "term": "Constant of integration",
+            "definition": "The arbitrary constant c added to an indefinite integral."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Evaluate the integral of 2x dx from 1 to 4.",
+            "steps": [
+              "Integrate: integral of 2x dx = x^2.",
+              "Substitute limits: 4^2 - 1^2.",
+              "16 - 1 = 15."
+            ],
+            "answer": "15"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The integral of x^3 dx is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "3x^2 + c"
+            },
+            {
+              "id": "b",
+              "text": "x^4/4 + c"
+            },
+            {
+              "id": "c",
+              "text": "x^4 + c"
+            },
+            {
+              "id": "d",
+              "text": "x^2/3 + c"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Increase the power by 1 and divide by the new power."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Evaluate the integral of 3 dx from 0 to 5.",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "3 x 5 - 3 x 0 = 15."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A definite integral always gives a positive value.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It can be negative when the curve lies below the x-axis."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Mechanics (work/energy/power, projectiles)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Mechanics links forces to motion; energy methods and projectile equations predict movement.",
+        "learning_objectives": [
+          "Calculate work done, kinetic and potential energy, and power",
+          "Apply conservation of mechanical energy",
+          "Resolve projectile motion into horizontal and vertical parts"
+        ],
+        "sections": [
+          {
+            "heading": "Work, energy and power",
+            "body": "Work done by a constant force is force x distance moved in the direction of the force, measured in joules. Kinetic energy is (1/2) m v^2 and gravitational potential energy is m g h, with g approximately 10 m/s^2 in many school problems. Power is the rate of doing work: power = work / time, measured in watts, and also power = force x velocity for a force moving its point of application at velocity v."
+          },
+          {
+            "heading": "Conservation of energy",
+            "body": "When only gravity does work, mechanical energy is conserved: loss in potential energy equals gain in kinetic energy. A mass falling from height h starting from rest reaches speed v where m g h = (1/2) m v^2, so v = sqrt(2 g h), independent of mass. With friction, some energy becomes heat, so work done against friction must be included in the energy balance. Stating the start and end energies clearly keeps the equation correct."
+          },
+          {
+            "heading": "Projectile motion",
+            "body": "A projectile moves horizontally with constant velocity (ignoring air resistance) and vertically with constant acceleration g downwards. Resolve the initial velocity u at angle theta into u cos theta horizontally and u sin theta vertically. Use s = u t + (1/2) a t^2 and v = u + a t separately for each direction, with a = 0 horizontally and a = -g vertically if upwards is positive. Time of flight is found from vertical motion; range then follows from horizontal distance."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Kinetic energy",
+            "definition": "Energy of motion, (1/2) m v^2."
+          },
+          {
+            "term": "Power",
+            "definition": "Rate of doing work, measured in watts."
+          },
+          {
+            "term": "Projectile",
+            "definition": "An object moving under gravity alone after projection."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A 2 kg mass moves at 3 m/s. Find its kinetic energy.",
+            "steps": [
+              "KE = (1/2) m v^2.",
+              "= (1/2) x 2 x 3^2 = 9.",
+              "So KE = 9 joules."
+            ],
+            "answer": "9 J"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Work done by a 10 N force moving an object 4 m in its direction is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "2.5 J"
+            },
+            {
+              "id": "b",
+              "text": "14 J"
+            },
+            {
+              "id": "c",
+              "text": "40 J"
+            },
+            {
+              "id": "d",
+              "text": "0.4 J"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Work = force x distance = 10 x 4 = 40 J."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A machine does 600 J of work in 3 s. Find its power in watts.",
+          "answer_key": {
+            "value": 200
+          },
+          "explanation": "Power = 600/3 = 200 W."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Ignoring air resistance, a projectile's horizontal velocity stays constant.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "There is no horizontal acceleration without air resistance."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Operational research intro",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Operational research uses mathematical models to make better decisions with limited resources.",
+        "learning_objectives": [
+          "Formulate simple linear programming problems",
+          "Graph constraints and identify the feasible region",
+          "Find optimal solutions at corner points"
+        ],
+        "sections": [
+          {
+            "heading": "Modelling decisions",
+            "body": "Operational research (OR) applies mathematics to decisions such as production planning, transport and scheduling. A model identifies decision variables (what we choose), an objective (what we maximise or minimise, such as profit or cost), and constraints (limits on labour, materials or money). Writing these three parts clearly in symbols is the essential first step. A good model is simple enough to solve but faithful enough that its answer is useful in the real situation."
+          },
+          {
+            "heading": "Linear programming",
+            "body": "In linear programming the objective and constraints are linear. For example, making x chairs and y tables with profit P = 30x + 40y, subject to 2x + y <= 100 (wood), x + 2y <= 80 (labour), x >= 0, y >= 0. Each constraint is graphed as a straight line; the side satisfying the inequality is kept. The overlap of all regions is the feasible region, containing every plan that obeys all the limits."
+          },
+          {
+            "heading": "Finding the optimum",
+            "body": "For a linear objective over a polygonal feasible region, the optimum occurs at a corner point (vertex) of the region. So evaluate the objective at each corner and choose the best. In the example, corners include (0, 40) giving P = 1600, (50, 0) giving P = 1500, and the intersection of 2x + y = 100 with x + 2y = 80, which is (40, 20), giving P = 2000. Hence making 40 chairs and 20 tables is optimal."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Objective function",
+            "definition": "The quantity to maximise or minimise."
+          },
+          {
+            "term": "Constraint",
+            "definition": "A limit that a feasible plan must obey."
+          },
+          {
+            "term": "Feasible region",
+            "definition": "The set of points satisfying all constraints."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Maximise P = 5x + 3y subject to x + y <= 10, x >= 0, y >= 0.",
+            "steps": [
+              "Corner points are (0, 0), (10, 0) and (0, 10).",
+              "P values: 0, 50 and 30.",
+              "Maximum is 50 at (10, 0)."
+            ],
+            "answer": "Maximum P = 50 at x = 10, y = 0"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In linear programming, an optimum of a linear objective over a polygon occurs:",
+          "options": [
+            {
+              "id": "a",
+              "text": "at the centre"
+            },
+            {
+              "id": "b",
+              "text": "at a corner point"
+            },
+            {
+              "id": "c",
+              "text": "outside the region"
+            },
+            {
+              "id": "d",
+              "text": "anywhere equally"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The optimum is attained at a vertex of the feasible region."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If P = 4x + 6y, find P when x = 5 and y = 2.",
+          "answer_key": {
+            "value": 32
+          },
+          "explanation": "20 + 12 = 32."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "x >= 0 and y >= 0 are typical constraints because quantities cannot be negative.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Production amounts cannot be negative."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Matrices",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Matrices store arrays of numbers and turn simultaneous equations and transformations into algebra.",
+        "learning_objectives": [
+          "Add, subtract and multiply matrices where defined",
+          "Find determinant and inverse of a 2x2 matrix",
+          "Solve simultaneous equations using matrix inverse"
+        ],
+        "sections": [
+          {
+            "heading": "Matrix arithmetic",
+            "body": "A matrix is a rectangular array; its order is rows x columns. Matrices of the same order add and subtract entry by entry, and multiplying by a scalar multiplies every entry. Matrix multiplication AB is defined when the number of columns of A equals the number of rows of B; each entry of AB is a row of A combined with a column of B. Multiplication is generally not commutative: AB and BA may differ, and one may exist while the other does not."
+          },
+          {
+            "heading": "Determinant and inverse",
+            "body": "For a 2x2 matrix with rows (a, b) and (c, d), the determinant is ad - bc. If the determinant is not zero, the inverse is 1/(ad - bc) times the matrix with rows (d, -b) and (-c, a): swap the leading diagonal entries and change the signs of the other two. A matrix with determinant zero is singular and has no inverse. The inverse satisfies A A^(-1) = A^(-1) A = I, the identity matrix."
+          },
+          {
+            "heading": "Solving simultaneous equations",
+            "body": "Equations such as 2x + y = 5 and x - y = 1 can be written as a matrix equation AX = B, where A holds the coefficients. Then X = A^(-1) B, provided A is not singular. Here A has determinant 2(-1) - 1(1) = -3, and solving gives x = 2, y = 1, which checks in both equations. The matrix method is systematic and extends to larger systems solved by computers in science and engineering."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Determinant",
+            "definition": "For rows (a,b),(c,d), the value ad - bc."
+          },
+          {
+            "term": "Singular matrix",
+            "definition": "A matrix with determinant zero, having no inverse."
+          },
+          {
+            "term": "Identity matrix",
+            "definition": "The matrix I with ones on the diagonal and zeros elsewhere."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the determinant of the matrix with rows (3, 2) and (1, 4).",
+            "steps": [
+              "Determinant = ad - bc with a = 3, b = 2, c = 1, d = 4.",
+              "= 3 x 4 - 2 x 1 = 12 - 2.",
+              "12 - 2 = 10."
+            ],
+            "answer": "10"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The determinant of the matrix with rows (2, 1) and (3, 4) is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "5"
+            },
+            {
+              "id": "b",
+              "text": "8"
+            },
+            {
+              "id": "c",
+              "text": "11"
+            },
+            {
+              "id": "d",
+              "text": "-5"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "2 x 4 - 1 x 3 = 8 - 3 = 5."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A matrix has order 3 x 4. How many entries does it have?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "3 rows x 4 columns = 12 entries."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Matrix multiplication is always commutative.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "In general AB is not equal to BA."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Partial fractions",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Partial fractions split a complicated fraction into simpler pieces that are easier to integrate.",
+        "learning_objectives": [
+          "Express proper fractions with linear factors as partial fractions",
+          "Handle repeated linear factors",
+          "Prepare fractions for integration"
+        ],
+        "sections": [
+          {
+            "heading": "Linear factors",
+            "body": "A proper fraction, where the numerator degree is less than the denominator degree, can be split into simpler fractions. For (5x - 1)/((x - 1)(x + 2)), write A/(x - 1) + B/(x + 2). Multiplying out gives 5x - 1 = A(x + 2) + B(x - 1). Setting x = 1 gives 4 = 3A, so A = 4/3; setting x = -2 gives -11 = -3B, so B = 11/3. Substituting these special values is the cover-up method."
+          },
+          {
+            "heading": "Repeated and quadratic factors",
+            "body": "A repeated factor needs a term for each power: for a denominator (x - 1)^2 (x + 3), use A/(x - 1) + B/(x - 1)^2 + C/(x + 3). An irreducible quadratic factor such as x^2 + 1 needs a linear numerator: (Ax + B)/(x^2 + 1). If the fraction is improper, first divide the numerator by the denominator to get a polynomial plus a proper fraction, then split the proper part. Checking the form before solving prevents missing terms."
+          },
+          {
+            "heading": "Why partial fractions matter",
+            "body": "Partial fractions turn integration of rational functions into standard pieces: the integral of A/(x - a) dx is A ln|x - a| + c. They also simplify series and Laplace transform work later. The method rests on an identity that holds for all x, so comparing coefficients of powers of x is an alternative to substituting special values; using both, and checking with a test value, gives confidence that constants A, B and C are correct."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Proper fraction",
+            "definition": "A fraction whose numerator degree is less than its denominator degree."
+          },
+          {
+            "term": "Cover-up method",
+            "definition": "Finding constants by substituting roots of denominator factors."
+          },
+          {
+            "term": "Repeated factor",
+            "definition": "A factor occurring more than once, such as (x - 1)^2."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Express 1/((x - 1)(x + 1)) in partial fractions.",
+            "steps": [
+              "Write A/(x - 1) + B/(x + 1), so 1 = A(x + 1) + B(x - 1).",
+              "x = 1 gives 1 = 2A, so A = 1/2. x = -1 gives 1 = -2B, so B = -1/2.",
+              "Hence 1/((x-1)(x+1)) = (1/2)/(x - 1) - (1/2)/(x + 1)."
+            ],
+            "answer": "(1/2)/(x - 1) - (1/2)/(x + 1)"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "For a denominator (x - 2)(x + 5), the partial fraction form is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "A/(x - 2) + B/(x + 5)"
+            },
+            {
+              "id": "b",
+              "text": "A/(x - 2)^2"
+            },
+            {
+              "id": "c",
+              "text": "(Ax + B)/(x - 2)"
+            },
+            {
+              "id": "d",
+              "text": "A/((x - 2)(x + 5))"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Each distinct linear factor gets its own constant numerator."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "In 3/(x - 1) + 2/(x + 4), what is the value of A in A/(x - 1) + B/(x + 4)?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "The coefficient over (x - 1) is 3."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "An improper fraction should be divided out before splitting into partial fractions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "First obtain a polynomial plus a proper fraction."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Correlation/regression",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Correlation measures how strongly two variables move together; regression predicts one from the other.",
+        "learning_objectives": [
+          "Interpret scatter diagrams and correlation strength",
+          "Calculate and interpret the correlation coefficient r",
+          "Find and use a least-squares regression line"
+        ],
+        "sections": [
+          {
+            "heading": "Scatter diagrams and correlation",
+            "body": "A scatter diagram plots paired data (x, y) to reveal association. Points rising to the right show positive correlation; points falling show negative correlation; a shapeless cloud shows little or no correlation. The closer points lie to a straight line, the stronger the correlation. Correlation does not prove causation: ice-cream sales and sunburn may rise together because both are linked to hot weather, not because one causes the other. Always look at the graph before quoting a number."
+          },
+          {
+            "heading": "Correlation coefficient",
+            "body": "The product-moment correlation coefficient r lies between -1 and 1. Values near 1 mean strong positive linear correlation, near -1 strong negative, and near 0 weak linear correlation. One formula is r = Sxy / sqrt(Sxx Syy), where Sxy = sum of (x - xbar)(y - ybar), and Sxx, Syy are the corresponding sums of squares. The sign of r matches the slope direction. A value like r = 0.92 indicates a very strong positive linear relationship in the data."
+          },
+          {
+            "heading": "Regression lines",
+            "body": "The least-squares regression line of y on x, y = a + bx, minimises the sum of squared vertical distances from points to the line. Its gradient is b = Sxy / Sxx, and it passes through the mean point (xbar, ybar), so a = ybar - b xbar. Use it to predict y for x values within, or near, the data range; extrapolating far beyond the data is unreliable because the relationship may change. State predictions as estimates, not exact values."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Correlation",
+            "definition": "The strength and direction of association between variables."
+          },
+          {
+            "term": "Regression line",
+            "definition": "The least-squares line used to predict y from x."
+          },
+          {
+            "term": "Extrapolation",
+            "definition": "Predicting outside the range of the data."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Data give xbar = 4, ybar = 10, Sxy = 30, Sxx = 15. Find the regression line of y on x.",
+            "steps": [
+              "Gradient b = Sxy / Sxx = 30/15 = 2.",
+              "Line passes through (4, 10): y - 10 = 2(x - 4).",
+              "Simplify: y = 2x + 2."
+            ],
+            "answer": "y = 2x + 2"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A correlation coefficient of r = -0.95 indicates:",
+          "options": [
+            {
+              "id": "a",
+              "text": "strong positive correlation"
+            },
+            {
+              "id": "b",
+              "text": "strong negative correlation"
+            },
+            {
+              "id": "c",
+              "text": "no correlation"
+            },
+            {
+              "id": "d",
+              "text": "weak negative correlation"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Values near -1 mean strong negative linear correlation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Using y = 2x + 2, predict y when x = 7.",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "2 x 7 + 2 = 16."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Correlation between two variables proves one causes the other.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "A third factor may explain both."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Variance",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Variance and standard deviation measure how spread out data are around their mean.",
+        "learning_objectives": [
+          "Calculate mean, variance and standard deviation",
+          "Use formulae with sums of x and x^2",
+          "Interpret spread and effects of coding data"
+        ],
+        "sections": [
+          {
+            "heading": "Measuring spread",
+            "body": "The mean alone does not describe data fully; two classes can share a mean while one is far more consistent. Variance measures the average squared distance from the mean: Var = sum of (x - xbar)^2 / n for a complete data set. Squaring makes all deviations positive and penalises large deviations heavily. Standard deviation is the square root of variance, returning the measure to the original units, which makes it easier to interpret alongside the mean."
+          },
+          {
+            "heading": "Computing variance",
+            "body": "An efficient formula is Var = (sum of x^2)/n - xbar^2: mean of squares minus square of mean. For data 2, 4, 6, the mean is 4, sum of x^2 = 4 + 16 + 36 = 56, so Var = 56/3 - 16 = 8/3, about 2.67, and standard deviation is about 1.63. For frequency tables, weight each value by its frequency. Keep full precision until the end to avoid rounding errors in the subtraction."
+          },
+          {
+            "heading": "Coding and interpretation",
+            "body": "Adding a constant to every value shifts the mean by that constant but leaves variance and standard deviation unchanged. Multiplying every value by k multiplies the mean by k, the standard deviation by |k|, and the variance by k^2. A smaller standard deviation means values cluster tightly around the mean. Comparing spread between data sets with very different means should be done cautiously; sometimes the coefficient of variation, standard deviation divided by mean, is fairer."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Variance",
+            "definition": "The mean of squared deviations from the mean."
+          },
+          {
+            "term": "Standard deviation",
+            "definition": "The square root of variance, in original units."
+          },
+          {
+            "term": "Mean",
+            "definition": "The sum of values divided by how many there are."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the variance of 1, 3, 5, 7.",
+            "steps": [
+              "Mean = (1 + 3 + 5 + 7)/4 = 4.",
+              "Deviations: -3, -1, 1, 3; squares 9, 1, 1, 9 sum to 20.",
+              "Variance = 20/4 = 5."
+            ],
+            "answer": "5"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "If variance is 25, standard deviation is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "5"
+            },
+            {
+              "id": "b",
+              "text": "12.5"
+            },
+            {
+              "id": "c",
+              "text": "625"
+            },
+            {
+              "id": "d",
+              "text": "25"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "sqrt(25) = 5."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Data have mean 10 and sum of x^2 over n equal to 116. Find the variance.",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "Var = 116 - 10^2 = 116 - 100 = 16."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Adding 5 to every data value increases the variance.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Shifting data changes the mean but not the spread."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Integration applications",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Integration computes areas, volumes of revolution and accumulated change in applied problems.",
+        "learning_objectives": [
+          "Find areas between curves and axes",
+          "Calculate volumes of revolution about an axis",
+          "Apply integration to motion and accumulation problems"
+        ],
+        "sections": [
+          {
+            "heading": "Areas between curves",
+            "body": "The area between two curves from x = a to x = b is the integral of (top function - bottom function) dx, where a and b are usually intersection points found by solving the equations simultaneously. Sketching first shows which curve is on top and whether the region splits into parts. For y = x and y = x^2 between 0 and 1, the line is on top, so area = integral of (x - x^2) dx from 0 to 1 = 1/2 - 1/3 = 1/6."
+          },
+          {
+            "heading": "Volumes of revolution",
+            "body": "Rotating the region under y = f(x), from a to b, about the x-axis generates a solid whose volume is pi times the integral of y^2 dx from a to b. Each thin slice is approximately a disc of radius y. For y = sqrt(x) from 0 to 4, y^2 = x, so volume = pi x [x^2/2] from 0 to 4 = pi x 8 = 8 pi. About the y-axis, use x as a function of y and integrate pi x^2 dy."
+          },
+          {
+            "heading": "Accumulation and motion",
+            "body": "Integration accumulates a rate: distance travelled is the integral of speed over time, and displacement is the integral of velocity, with sign indicating direction. Similarly, total cost or population change can be recovered from a rate function, using an initial condition to find the constant of integration. Distinguishing displacement from total distance matters when velocity changes sign; split the interval where v = 0 and add absolute values for distance."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Volume of revolution",
+            "definition": "Volume formed by rotating a region about an axis."
+          },
+          {
+            "term": "Disc method",
+            "definition": "Slicing a solid into thin discs to compute volume."
+          },
+          {
+            "term": "Displacement",
+            "definition": "Net change in position, with sign for direction."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the area under y = x^2 from x = 0 to x = 3.",
+            "steps": [
+              "Area = integral of x^2 dx from 0 to 3.",
+              "= [x^3/3] from 0 to 3 = 27/3 - 0.",
+              "27/3 = 9."
+            ],
+            "answer": "9 square units"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Volume of revolution about the x-axis uses the formula:",
+          "options": [
+            {
+              "id": "a",
+              "text": "pi x integral of y dx"
+            },
+            {
+              "id": "b",
+              "text": "pi x integral of y^2 dx"
+            },
+            {
+              "id": "c",
+              "text": "integral of y^2 dx"
+            },
+            {
+              "id": "d",
+              "text": "2 pi x integral of y dx"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Discs of radius y give pi y^2 per slice."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Velocity is v = 3t. Find displacement from t = 0 to t = 2.",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "Integral of 3t dt is 1.5t^2; at t = 2 this is 6, minus 0."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Displacement and total distance are always equal.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They differ when direction reverses."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Conic sections",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Conic sections are curves formed by slicing a cone: circles, ellipses, parabolas and hyperbolas.",
+        "learning_objectives": [
+          "Recognise equations of parabola, ellipse and hyperbola",
+          "Find centre, vertices and foci of standard conics",
+          "Sketch conics using intercepts and asymptotes"
+        ],
+        "sections": [
+          {
+            "heading": "Parabolas",
+            "body": "A parabola is the set of points equidistant from a focus and a directrix. The standard form y^2 = 4ax has vertex at the origin, focus (a, 0), directrix x = -a, and opens to the right if a > 0. Similarly x^2 = 4ay opens upwards with focus (0, a). Completing the square puts a general quadratic into vertex form, revealing the vertex and direction of opening, which is enough for an accurate sketch."
+          },
+          {
+            "heading": "Ellipses",
+            "body": "An ellipse has equation x^2/a^2 + y^2/b^2 = 1 with centre at the origin. It crosses the axes at (+/-a, 0) and (0, +/-b); the longer of a, b is the semi-major axis. Foci lie on the major axis at distance c from the centre, where c^2 = |a^2 - b^2|. For x^2/25 + y^2/9 = 1, a = 5, b = 3 and c = 4, so foci are (4, 0) and (-4, 0). A circle is the special case a = b."
+          },
+          {
+            "heading": "Hyperbolas",
+            "body": "A hyperbola x^2/a^2 - y^2/b^2 = 1 opens left and right, crossing the x-axis at (+/-a, 0), with asymptotes y = +/-(b/a)x that the branches approach. Foci are at (+/-c, 0) where c^2 = a^2 + b^2. For x^2/9 - y^2/16 = 1, a = 3, b = 4, c = 5 and asymptotes are y = +/-(4/3)x. The sign pattern in the equation distinguishes hyperbola (difference of squares) from ellipse (sum)."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Focus",
+            "definition": "A fixed point used in defining a conic."
+          },
+          {
+            "term": "Directrix",
+            "definition": "A fixed line used in defining a parabola."
+          },
+          {
+            "term": "Asymptote",
+            "definition": "A line a hyperbola branch approaches as x grows."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "For the ellipse x^2/16 + y^2/9 = 1, find the foci.",
+            "steps": [
+              "a^2 = 16 and b^2 = 9, so a = 4, b = 3.",
+              "c^2 = a^2 - b^2 = 16 - 9 = 7, so c = sqrt(7).",
+              "Foci lie on the x-axis at (sqrt(7), 0) and (-sqrt(7), 0)."
+            ],
+            "answer": "(sqrt(7), 0) and (-sqrt(7), 0)"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The curve x^2/4 + y^2/9 = 1 is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "a parabola"
+            },
+            {
+              "id": "b",
+              "text": "an ellipse"
+            },
+            {
+              "id": "c",
+              "text": "a hyperbola"
+            },
+            {
+              "id": "d",
+              "text": "a straight line"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "A sum of squares equal to 1 gives an ellipse."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "For y^2 = 12x, written as y^2 = 4ax, find a.",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "4a = 12, so a = 3."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A circle is a special case of an ellipse.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It occurs when a = b."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Statics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Statics studies bodies in equilibrium, where forces and moments exactly balance.",
+        "learning_objectives": [
+          "Resolve forces into horizontal and vertical components",
+          "Apply equilibrium conditions for a particle",
+          "Calculate moments and conditions for a rigid body"
+        ],
+        "sections": [
+          {
+            "heading": "Resolving forces",
+            "body": "A force can be split into perpendicular components: a force F at angle theta to the horizontal has horizontal component F cos theta and vertical component F sin theta. Resolving every force this way turns a diagram into algebra. The resultant of several forces is found by adding all horizontal components and all vertical components separately; its magnitude follows from Pythagoras and its direction from tan of the angle. Choosing axes along convenient directions often simplifies the equations."
+          },
+          {
+            "heading": "Equilibrium of a particle",
+            "body": "A particle in equilibrium has zero resultant force, so components balance in every direction: sum of horizontal components = 0 and sum of vertical components = 0. For a mass hanging from two strings, tension components must balance the weight m g vertically and cancel horizontally. Writing one equation per direction, with a clear sign convention, gives simultaneous equations for unknown tensions or angles. A closed triangle of forces is the geometric version of the same condition."
+          },
+          {
+            "heading": "Moments",
+            "body": "The moment of a force about a point is force x perpendicular distance from the point to the line of action, measured in newton-metres; it measures turning effect. For a rigid body in equilibrium, total clockwise moments equal total anticlockwise moments about any point, as well as forces balancing. A uniform beam's weight acts at its midpoint. Taking moments about a support eliminates that support's reaction from the equation, which is a standard strategy for ladder and beam problems."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Resultant",
+            "definition": "The single force equivalent to several forces combined."
+          },
+          {
+            "term": "Moment",
+            "definition": "Force multiplied by perpendicular distance from a point."
+          },
+          {
+            "term": "Equilibrium",
+            "definition": "Zero resultant force and zero resultant moment."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A 10 N force acts at 60 degrees above the horizontal. Find its vertical component.",
+            "steps": [
+              "Vertical component = F sin theta.",
+              "= 10 x sin 60 = 10 x sqrt(3)/2.",
+              "= 5 sqrt(3) N, about 8.66 N."
+            ],
+            "answer": "5 sqrt(3) N (about 8.66 N)"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The moment of a 20 N force at perpendicular distance 0.5 m from a pivot is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "10 Nm"
+            },
+            {
+              "id": "b",
+              "text": "20 Nm"
+            },
+            {
+              "id": "c",
+              "text": "40 Nm"
+            },
+            {
+              "id": "d",
+              "text": "0.025 Nm"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Moment = 20 x 0.5 = 10 Nm."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Forces of 3 N east and 4 N north act together. Find the resultant magnitude in newtons.",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "sqrt(3^2 + 4^2) = 5."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A body in equilibrium can have a non-zero resultant force.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Equilibrium requires zero resultant force."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Game theory",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Game theory models strategic choices where each player's outcome depends on others' decisions.",
+        "learning_objectives": [
+          "Read a payoff matrix for a two-player game",
+          "Find dominant strategies and saddle points",
+          "Explain mixed strategies when no saddle point exists"
+        ],
+        "sections": [
+          {
+            "heading": "Payoff matrices",
+            "body": "In a two-player zero-sum game, one player chooses a row and the other a column; the entry is the payoff to the row player, and the column player loses that amount. Each player aims to do as well as possible assuming the opponent also plays well. Writing the matrix with rows and columns clearly labelled, and stating whose payoff the entries represent, is essential. Real situations modelled this way include pricing competition, penalty kicks and security patrols."
+          },
+          {
+            "heading": "Dominant strategies and saddle points",
+            "body": "A strategy is dominant if it is at least as good as another strategy whatever the opponent does; dominated strategies can be eliminated. The row player can guarantee at least the row minimum, so chooses the largest row minimum (maximin). The column player limits losses to the column maximum, choosing the smallest column maximum (minimax). If maximin equals minimax, that entry is a saddle point: neither player gains by deviating, and it is the value of the game."
+          },
+          {
+            "heading": "Mixed strategies",
+            "body": "When no saddle point exists, playing one fixed strategy lets the opponent exploit it, so players randomise with chosen probabilities: a mixed strategy. For a 2x2 game, probabilities are chosen to make the opponent indifferent between their options, which guarantees a fixed expected payoff. The value of the game then lies between the maximin and minimax values. Mixed strategies explain unpredictable behaviour in sport and security, where being predictable is a disadvantage."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Zero-sum game",
+            "definition": "A game where one player's gain equals the other's loss."
+          },
+          {
+            "term": "Saddle point",
+            "definition": "An entry that is both its row minimum and column maximum."
+          },
+          {
+            "term": "Dominant strategy",
+            "definition": "A strategy at least as good as another against every reply."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Payoffs to the row player: row 1 gives 3, 1; row 2 gives 2, 4. Find the maximin value.",
+            "steps": [
+              "Row minima: row 1 minimum is 1; row 2 minimum is 2.",
+              "Maximin is the larger of these: 2.",
+              "Column maxima are 3 and 4, so minimax is 3; since 2 is not 3, there is no saddle point."
+            ],
+            "answer": "Maximin 2 (no saddle point)"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In a zero-sum game, if the row player gains 5, the column player:",
+          "options": [
+            {
+              "id": "a",
+              "text": "gains 5"
+            },
+            {
+              "id": "b",
+              "text": "loses 5"
+            },
+            {
+              "id": "c",
+              "text": "gains 0"
+            },
+            {
+              "id": "d",
+              "text": "loses 0"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Gains and losses balance in a zero-sum game."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Row minima are 4 and 7. What is the maximin value?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "Maximin is the largest row minimum, 7."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "At a saddle point, neither player benefits by changing strategy alone.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "That stability defines a saddle point."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Differential equations intro",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Differential equations relate a quantity to its rate of change and model growth, decay and motion.",
+        "learning_objectives": [
+          "Recognise order and form of simple differential equations",
+          "Solve dy/dx = f(x) and separable equations",
+          "Use an initial condition to find a particular solution"
+        ],
+        "sections": [
+          {
+            "heading": "What a differential equation is",
+            "body": "A differential equation involves derivatives, such as dy/dx = 3x^2 or dy/dx = 2y. Its order is the highest derivative present. A general solution contains arbitrary constants, one for each integration; a particular solution fixes them using initial conditions. Such equations model population growth, radioactive decay, cooling and motion, where the rate of change depends on the current state. Checking a proposed solution means differentiating it and verifying the equation holds."
+          },
+          {
+            "heading": "Solving by direct integration",
+            "body": "If dy/dx = f(x), integrate both sides with respect to x. For dy/dx = 6x - 2, y = 3x^2 - 2x + c. An initial condition such as y = 5 when x = 0 gives c = 5, so y = 3x^2 - 2x + 5. This is the same process as finding a curve from its gradient function through a given point. Always apply the condition after integrating, not before."
+          },
+          {
+            "heading": "Separable equations",
+            "body": "An equation is separable if it can be written with y terms on one side and x terms on the other. For dy/dx = 2y, separate as dy/y = 2 dx, integrate to ln|y| = 2x + c, and exponentiate to y = A e^(2x). The constant A is set by an initial condition. Growth models give positive exponents and decay models negative ones, as in dy/dx = -k y for radioactive decay with k > 0."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Order",
+            "definition": "The highest derivative appearing in the equation."
+          },
+          {
+            "term": "General solution",
+            "definition": "A solution containing arbitrary constants."
+          },
+          {
+            "term": "Separable equation",
+            "definition": "One that can be split into y terms and x terms on opposite sides."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Solve dy/dx = 4x given y = 3 when x = 1.",
+            "steps": [
+              "Integrate: y = 2x^2 + c.",
+              "Use x = 1, y = 3: 3 = 2 + c, so c = 1.",
+              "Hence y = 2x^2 + 1."
+            ],
+            "answer": "y = 2x^2 + 1"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The general solution of dy/dx = 2x is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "y = x^2 + c"
+            },
+            {
+              "id": "b",
+              "text": "y = 2 + c"
+            },
+            {
+              "id": "c",
+              "text": "y = x^2/2 + c"
+            },
+            {
+              "id": "d",
+              "text": "y = 2x^2 + c"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Integrating 2x gives x^2 + c."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "If dy/dx = 5 and y = 2 when x = 0, find y when x = 3.",
+          "answer_key": {
+            "value": 17
+          },
+          "explanation": "y = 5x + 2, so at x = 3, y = 17."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "dy/dx = -ky with k > 0 models exponential decay.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The quantity decreases at a rate proportional to itself."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Mechanics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Mechanics applies Newton's laws to predict motion under forces, including momentum and circular motion.",
+        "learning_objectives": [
+          "Apply Newton's second law F = ma to connected and single bodies",
+          "Use momentum and impulse in collisions",
+          "Describe uniform circular motion and centripetal force"
+        ],
+        "sections": [
+          {
+            "heading": "Newton's laws in problems",
+            "body": "Newton's second law, F = m a, links resultant force, mass and acceleration. Draw a diagram, mark all forces (weight m g, normal reaction, tension, friction), choose a positive direction, and write resultant force = m a in that direction. For a mass on a smooth slope at angle theta, the component of weight down the slope is m g sin theta, giving acceleration g sin theta. Connected particles share the same acceleration magnitude, with tension acting oppositely on each."
+          },
+          {
+            "heading": "Momentum and impulse",
+            "body": "Momentum is mass x velocity, a vector quantity measured in kg m/s. Impulse equals change in momentum and also force x time for a constant force. In collisions, total momentum is conserved when no external impulse acts: m1 u1 + m2 u2 = m1 v1 + m2 v2, with signs for direction. If bodies stick together, they share a common final velocity. Kinetic energy is conserved only in perfectly elastic collisions, not in general."
+          },
+          {
+            "heading": "Circular motion",
+            "body": "A particle moving in a circle of radius r at constant speed v has acceleration towards the centre of magnitude v^2/r, requiring a centripetal resultant force m v^2/r. This force is provided by real forces such as tension, friction or gravity, not an extra force. With angular speed omega, v = r omega, so centripetal force is also m r omega^2. Banking, roundabouts and satellites are standard applications; identify what provides the inward force first."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Momentum",
+            "definition": "Mass multiplied by velocity."
+          },
+          {
+            "term": "Impulse",
+            "definition": "Force multiplied by time, equal to change in momentum."
+          },
+          {
+            "term": "Centripetal force",
+            "definition": "Resultant force towards the centre in circular motion."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A 3 kg mass accelerates at 4 m/s^2. Find the resultant force.",
+            "steps": [
+              "Use F = m a.",
+              "F = 3 x 4 = 12.",
+              "Resultant force is 12 N."
+            ],
+            "answer": "12 N"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A 2 kg object moves at 5 m/s. Its momentum is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "2.5 kg m/s"
+            },
+            {
+              "id": "b",
+              "text": "7 kg m/s"
+            },
+            {
+              "id": "c",
+              "text": "10 kg m/s"
+            },
+            {
+              "id": "d",
+              "text": "25 kg m/s"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Momentum = 2 x 5 = 10 kg m/s."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Find centripetal acceleration v^2/r when v = 6 m/s and r = 4 m, in m/s^2.",
+          "answer_key": {
+            "value": 9
+          },
+          "explanation": "36/4 = 9."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "In a collision with no external impulse, total momentum is conserved.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "This is the principle of conservation of momentum."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Revision/mock",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Structured revision turns covered topics into exam-ready performance under timed conditions.",
+        "learning_objectives": [
+          "Plan revision across algebra, calculus, statistics and mechanics",
+          "Practise mixed questions and check answers by substitution",
+          "Review errors systematically after a mock examination"
+        ],
+        "sections": [
+          {
+            "heading": "Planning revision",
+            "body": "List every topic and rate confidence honestly, then schedule weakest topics first while keeping stronger ones ticking over with short mixed practice. Worked examples should be re-done without looking, not merely re-read, because recall under pressure is the skill being trained. Formulae such as sum and product of roots, binomial general term, and volume of revolution should be derived or recalled from memory. Short, frequent sessions with active problem solving beat long passive reading."
+          },
+          {
+            "heading": "Mixed practice technique",
+            "body": "In mixed questions, first identify the topic and the method it calls for: factor theorem, chain rule, conditional probability, or moments. Write given data, state the formula, substitute carefully, and keep units and signs explicit. Checking answers by substitution, estimation or an alternative method catches many slips; for instance roots should satisfy sum and product relations. If stuck, move on and return later rather than spending all the available time on one part."
+          },
+          {
+            "heading": "Using a mock examination",
+            "body": "Sit mocks timed, in one sitting, without notes, then mark strictly against a scheme. Classify every lost mark: knowledge gap, method choice, algebra slip, or time pressure. Each class has a different remedy: re-learn, practise recognition, slow down on sign handling, or improve pacing. Re-attempt the same questions a few days later to confirm the fix. Tracking scores by topic across mocks shows whether revision is working and where the next effort belongs."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Active recall",
+            "definition": "Retrieving methods from memory rather than re-reading."
+          },
+          {
+            "term": "Mark scheme",
+            "definition": "The official allocation of marks for a question."
+          },
+          {
+            "term": "Pacing",
+            "definition": "Allocating exam time in proportion to marks available."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A mock has 100 marks in 120 minutes. How long should a 15-mark question take?",
+            "steps": [
+              "Time per mark = 120/100 = 1.2 minutes.",
+              "For 15 marks: 15 x 1.2 = 18 minutes.",
+              "So allow about 18 minutes."
+            ],
+            "answer": "About 18 minutes"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The best check that found roots of a quadratic are correct is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "they look neat"
+            },
+            {
+              "id": "b",
+              "text": "their sum and product match -b/a and c/a"
+            },
+            {
+              "id": "c",
+              "text": "they are positive"
+            },
+            {
+              "id": "d",
+              "text": "they are integers"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Sum and product relations verify roots."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student scores 45 out of 60 in a mock. What percentage is this?",
+          "answer_key": {
+            "value": 75
+          },
+          "explanation": "45/60 = 0.75 = 75 percent."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Re-reading notes without solving problems is the most effective revision.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Active problem solving and recall are more effective."
+        }
+      ]
+    }
+  ]
+}

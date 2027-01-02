@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest School Updates - Think Tank Admin</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#fff;color:#223;margin:0}
+main{max-width:860px;margin:0 auto;padding:20px 16px 60px}
+h1{color:#2f4a12;font-size:24px}label{display:block;margin:12px 0 4px;font-weight:600;font-size:14px}
+input,select,textarea{width:100%;padding:10px;border:1px solid #ccd;border-radius:10px;font-size:15px;box-sizing:border-box}
+button{background:#73c219;color:#fff;border:0;border-radius:10px;padding:10px 18px;font-size:15px;cursor:pointer;margin:14px 8px 0 0}
+button.ghost{background:#fff;color:#3c610c;border:1px solid #cfe6ae}
+.card{border:1px solid #e3ecd6;border-radius:12px;padding:12px 14px;margin:10px 0}
+.tag{background:#eaf6d8;color:#3c610c;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;text-transform:uppercase}
+.meta{color:#667;font-size:13px}.row{display:flex;gap:10px;flex-wrap:wrap}.row>div{flex:1;min-width:180px}
+#msg{margin:12px 0;font-weight:600}
+</style></head><body><main>
+<p><a href="/admin">Admin home</a> &middot; <a href="/updates" target="_blank">Student view</a></p>
+<h1>Latest School Updates</h1>
+<p>Post daily JAMB / WAEC / NECO / BECE / school news, tips and deadlines. Deadlines must carry the official source link - no source, no deadline. Proposed dates no be confirmed dates: only post wetin official body don announce.</p>
+<form id="f">
+<input type="hidden" id="uid">
+<div class="row"><div><label>Category</label><select id="category">
+<option value="jamb">JAMB</option><option value="waec">WAEC</option><option value="neco">NECO</option>
+<option value="bece">BECE</option><option value="nabteb">NABTEB</option><option value="gce">GCE</option>
+<option value="post_utme">Post-UTME</option><option value="school_news">School News</option>
+<option value="tips">Tips</option><option value="deadlines">Deadlines</option><option value="general">General</option>
+</select></div>
+<div><label>Status</label><select id="status"><option value="published">Published</option><option value="draft">Draft</option></select></div>
+<div><label>Deadline date (optional)</label><input type="date" id="deadline"></div></div>
+<label>Title</label><input id="title" maxlength="160" required placeholder="e.g. JAMB announces UTME registration dates">
+<label>Update</label><textarea id="body" rows="5" maxlength="3000" required placeholder="Clear, brief, helpful. Wetin happen, who e concern, wetin student suppose do next."></textarea>
+<div class="row"><div><label>Source name</label><input id="sname" maxlength="120" placeholder="e.g. JAMB"></div>
+<div><label>Source link (official, https)</label><input id="surl" maxlength="500" placeholder="https://www.jamb.gov.ng"></div></div>
+<label><input type="checkbox" id="pinned" style="width:auto"> Pin to top</label>
+<label><input type="checkbox" id="notify" style="width:auto" checked> Notify students (Notification Centre) when published</label>
+<button type="submit" id="save">Post update</button>
+<button type="button" class="ghost" id="reset">Clear / new</button>
+<div id="msg"></div>
+</form>
+<h2>Posted updates</h2><section id="list"><p>Loading...</p></section>
+</main>
+<script>
+function csrf(){var m=document.cookie.match(/learnwise_admin_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):""}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function msg(t){document.getElementById("msg").textContent=t}
+function load(){fetch("/api/v1/admin/school-updates").then(function(r){return r.json()}).then(function(d){
+ var items=d.items||[];
+ document.getElementById("list").innerHTML=items.length?items.map(function(x){
+  return '<div class="card"><span class="tag">'+esc(x.category)+'</span> <span class="tag">'+esc(x.status)+"</span> <b>"+esc(x.title)+"</b><p>"+esc(x.body)+'</p><p class="meta">'+
+  esc((x.created_at||"").slice(0,10))+(x.deadline_date?" &middot; Deadline "+esc(x.deadline_date):"")+
+  (x.source_url?' &middot; <a href="'+esc(x.source_url)+'" target="_blank" rel="noopener">'+esc(x.source_name||"source")+"</a>":"")+
+  '</p><button class="ghost" onclick="editItem(\''+x.id+'\')">Edit</button>'+
+  '<button class="ghost" onclick="delItem(\''+x.id+'\')">Delete</button></div>'}).join(""):"<p>No updates posted yet.</p>";
+ window._items=items;
+}).catch(function(){document.getElementById("list").innerHTML="<p>Could not load. Sign in as admin and retry.</p>"})}
+function editItem(id){var x=(window._items||[]).filter(function(i){return i.id===id})[0];if(!x)return;
+ document.getElementById("uid").value=x.id;document.getElementById("category").value=x.category;
+ document.getElementById("status").value=x.status;document.getElementById("title").value=x.title;
+ document.getElementById("body").value=x.body;document.getElementById("sname").value=x.source_name||"";
+ document.getElementById("surl").value=x.source_url||"";document.getElementById("deadline").value=(x.deadline_date||"").slice(0,10);
+ document.getElementById("pinned").checked=!!x.pinned;document.getElementById("save").textContent="Save changes";
+ window.scrollTo(0,0)}
+function delItem(id){if(!confirm("Delete this update?"))return;
+ fetch("/api/v1/admin/school-updates/"+id,{method:"DELETE",headers:{"X-CSRF-Token":csrf()}})
+ .then(function(r){if(!r.ok)throw 0;msg("Deleted.");load()}).catch(function(){msg("Delete failed.")})}
+document.getElementById("reset").onclick=function(){document.getElementById("f").reset();
+ document.getElementById("uid").value="";document.getElementById("save").textContent="Post update";msg("")};
+document.getElementById("f").addEventListener("submit",function(ev){ev.preventDefault();
+ var id=document.getElementById("uid").value;
+ var payload={category:document.getElementById("category").value,status:document.getElementById("status").value,
+  title:document.getElementById("title").value,body:document.getElementById("body").value,
+  source_name:document.getElementById("sname").value,source_url:document.getElementById("surl").value,
+  deadline_date:document.getElementById("deadline").value||null,pinned:document.getElementById("pinned").checked,
+  notify:document.getElementById("notify").checked};
+ fetch("/api/v1/admin/school-updates"+(id?"/"+id:""),{method:id?"PUT":"POST",
+  headers:{"Content-Type":"application/json","X-CSRF-Token":csrf()},body:JSON.stringify(payload)})
+ .then(function(r){return r.json().then(function(d){if(!r.ok)throw d;return d})})
+ .then(function(d){msg("Saved."+(d.notification?" Notified "+d.notification.delivered_count+" student(s).":""));
+  document.getElementById("reset").click();load()})
+ .catch(function(d){msg("Could not save: "+((d&&d.error)||"check the form")+". Deadline needs an official https source link.")});
+});
+load();
+</script></body></html>

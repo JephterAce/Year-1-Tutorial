@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "Agricultural Science",
+ "subject_slug": "ss-agricultural-science",
+ "questions": [
+  {
+   "id": "ags-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Importance",
+   "prompt": "Which export crop earns foreign exchange for Nigeria?",
+   "options": [
+    "Cocoa",
+    "Cassava for home use",
+    "Yam for home use",
+    "Vegetables"
+   ],
+   "answer_index": 0,
+   "explanation": "Cocoa is a major agricultural export."
+  },
+  {
+   "id": "ags-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Land tenure",
+   "prompt": "Insecure land tenure discourages farmers from",
+   "options": [
+    "planting tree crops",
+    "weeding",
+    "harvesting",
+    "planting annuals"
+   ],
+   "answer_index": 0,
+   "explanation": "Long-term trees need secure land rights."
+  },
+  {
+   "id": "ags-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Soil",
+   "prompt": "The dark material from decayed organisms in soil is",
+   "options": [
+    "clay",
+    "gravel",
+    "sand",
+    "humus"
+   ],
+   "answer_index": 3,
+   "explanation": "Humus improves fertility and structure."
+  },
+  {
+   "id": "ags-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Soil fertility",
+   "prompt": "Urea mainly supplies",
+   "options": [
+    "calcium",
+    "phosphorus",
+    "potassium",
+    "nitrogen"
+   ],
+   "answer_index": 3,
+   "explanation": "Urea is a nitrogenous fertiliser."
+  },
+  {
+   "id": "ags-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Tools",
+   "prompt": "Which tool is used for pruning branches?",
+   "options": [
+    "Hoe",
+    "Secateurs",
+    "Rake",
+    "Watering can"
+   ],
+   "answer_index": 1,
+   "explanation": "Secateurs cut small branches cleanly."
+  },
+  {
+   "id": "ags-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Storage",
+   "prompt": "Raised, ventilated cribs mainly reduce losses from",
+   "options": [
+    "mould and rodents",
+    "rain only",
+    "wind",
+    "sunlight"
+   ],
+   "answer_index": 0,
+   "explanation": "Ventilation and elevation limit mould and pests."
+  },
+  {
+   "id": "ags-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Crops",
+   "prompt": "Which is a perennial crop?",
+   "options": [
+    "Oil palm",
+    "Groundnut",
+    "Maize",
+    "Beans"
+   ],
+   "answer_index": 0,
+   "explanation": "Oil palm lives and yields for many years."
+  },
+  {
+   "id": "ags-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Crop practices",
+   "prompt": "Thinning seedlings is done to",
+   "options": [
+    "attract pests",
+    "increase crowding",
+    "give proper spacing",
+    "stop growth"
+   ],
+   "answer_index": 2,
+   "explanation": "Thinning reduces competition."
+  },
+  {
+   "id": "ags-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Weeds",
+   "prompt": "A selective herbicide",
+   "options": [
+    "kills all plants",
+    "kills weeds but not crop",
+    "feeds weeds",
+    "kills insects"
+   ],
+   "answer_index": 1,
+   "explanation": "Selectivity spares the crop."
+  },
+  {
+   "id": "ags-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Pests",
+   "prompt": "Cassava mosaic disease is caused by a",
+   "options": [
+    "virus",
+    "bacterium",
+    "worm",
+    "fungus"
+   ],
+   "answer_index": 0,
+   "explanation": "Cassava mosaic is viral, spread by whiteflies."
+  },
+  {
+   "id": "ags-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Livestock",
+   "prompt": "West African Dwarf goats are valued in humid areas for",
+   "options": [
+    "wool",
+    "milk only",
+    "huge size",
+    "tolerance to trypanosomiasis"
+   ],
+   "answer_index": 3,
+   "explanation": "They tolerate tsetse-borne disease better."
+  },
+  {
+   "id": "ags-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Nutrition",
+   "prompt": "Layers need extra calcium mainly for",
+   "options": [
+    "flight",
+    "feathers",
+    "eggshell",
+    "beaks"
+   ],
+   "answer_index": 2,
+   "explanation": "Calcium forms strong eggshells."
+  },
+  {
+   "id": "ags-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Animal health",
+   "prompt": "Quarantine of new stock helps to",
+   "options": [
+    "spread disease",
+    "detect disease before mixing",
+    "increase feed cost",
+    "stop breeding"
+   ],
+   "answer_index": 1,
+   "explanation": "Isolation reveals hidden disease."
+  },
+  {
+   "id": "ags-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Pasture",
+   "prompt": "Hay is",
+   "options": [
+    "dried grass",
+    "fresh leaves",
+    "grain",
+    "fermented forage"
+   ],
+   "answer_index": 0,
+   "explanation": "Hay is cut and dried forage."
+  },
+  {
+   "id": "ags-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Irrigation",
+   "prompt": "Drip irrigation is most suitable where water is",
+   "options": [
+    "salty",
+    "frozen",
+    "plentiful",
+    "scarce"
+   ],
+   "answer_index": 3,
+   "explanation": "Drip uses water efficiently."
+  },
+  {
+   "id": "ags-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Records",
+   "prompt": "An inventory lists farm",
+   "options": [
+    "songs",
+    "assets and liabilities",
+    "rainfall only",
+    "pests"
+   ],
+   "answer_index": 1,
+   "explanation": "Inventory records what the farm owns and owes."
+  },
+  {
+   "id": "ags-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Economics",
+   "prompt": "If demand exceeds supply, price tends to",
+   "options": [
+    "fall",
+    "rise",
+    "vanish",
+    "stay zero"
+   ],
+   "answer_index": 1,
+   "explanation": "Scarcity bids prices up."
+  },
+  {
+   "id": "ags-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Marketing",
+   "prompt": "Grading produce helps farmers to",
+   "options": [
+    "earn premium prices",
+    "spoil produce",
+    "avoid buyers",
+    "hide quality"
+   ],
+   "answer_index": 0,
+   "explanation": "Uniform quality attracts better prices."
+  },
+  {
+   "id": "ags-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Extension",
+   "prompt": "Extension workers mainly",
+   "options": [
+    "sell land",
+    "collect tax",
+    "arrest farmers",
+    "link research and farmers"
+   ],
+   "answer_index": 3,
+   "explanation": "They carry knowledge both ways."
+  },
+  {
+   "id": "ags-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Mechanisation",
+   "prompt": "Appropriate technology must be",
+   "options": [
+    "fuel-free always",
+    "locally maintainable",
+    "always imported",
+    "very large"
+   ],
+   "answer_index": 1,
+   "explanation": "Local repair and parts are essential."
+  },
+  {
+   "id": "ags-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Fisheries",
+   "prompt": "Young fish for stocking are called",
+   "options": [
+    "fry only",
+    "fingerlings",
+    "smolts of salmon",
+    "broodstock"
+   ],
+   "answer_index": 1,
+   "explanation": "Fingerlings are stocked in ponds."
+  },
+  {
+   "id": "ags-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Forestry",
+   "prompt": "Planting trees on land never forested is",
+   "options": [
+    "afforestation",
+    "reforestation",
+    "agroforestry",
+    "deforestation"
+   ],
+   "answer_index": 0,
+   "explanation": "Afforestation creates new forest."
+  },
+  {
+   "id": "ags-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Climate",
+   "prompt": "Contour ridging on slopes reduces",
+   "options": [
+    "sunlight",
+    "seed germination",
+    "rainfall",
+    "soil erosion"
+   ],
+   "answer_index": 3,
+   "explanation": "Ridges slow runoff."
+  },
+  {
+   "id": "ags-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Planning",
+   "prompt": "A farm budget is prepared to",
+   "options": [
+    "replace records",
+    "estimate income and expenses",
+    "avoid planning",
+    "hide profit"
+   ],
+   "answer_index": 1,
+   "explanation": "Budgets guide enterprise choices."
+  },
+  {
+   "id": "ags-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Soil",
+   "prompt": "Clay soil is known for",
+   "options": [
+    "fast drainage",
+    "waterlogging tendency",
+    "no nutrients",
+    "gritty feel"
+   ],
+   "answer_index": 1,
+   "explanation": "Fine clay particles hold water."
+  },
+  {
+   "id": "ags-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Fertilisers",
+   "prompt": "NPK 15-15-15 contains equal percentages of",
+   "options": [
+    "sand, silt, clay",
+    "protein, fat, fibre",
+    "calcium, iron, zinc",
+    "nitrogen, phosphorus, potassium"
+   ],
+   "answer_index": 3,
+   "explanation": "The figures show N, P and K content."
+  },
+  {
+   "id": "ags-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Animal health",
+   "prompt": "Newcastle disease affects mainly",
+   "options": [
+    "fish",
+    "goats",
+    "cattle",
+    "poultry"
+   ],
+   "answer_index": 3,
+   "explanation": "It is a devastating poultry virus."
+  },
+  {
+   "id": "ags-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Marketing",
+   "prompt": "Cooperatives buy inputs in bulk to",
+   "options": [
+    "stop farming",
+    "raise prices",
+    "lower unit cost",
+    "waste money"
+   ],
+   "answer_index": 2,
+   "explanation": "Bulk buying reduces cost per member."
+  },
+  {
+   "id": "ags-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Pests",
+   "prompt": "Integrated pest management emphasises",
+   "options": [
+    "only spraying",
+    "combining control methods",
+    "ignoring pests",
+    "burning farms"
+   ],
+   "answer_index": 1,
+   "explanation": "IPM combines cultural, biological and chemical methods."
+  },
+  {
+   "id": "ags-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Economics",
+   "prompt": "Diminishing returns occur when",
+   "options": [
+    "output doubles forever",
+    "land increases",
+    "price rises",
+    "extra input gives smaller extra output"
+   ],
+   "answer_index": 3,
+   "explanation": "Fixed land limits extra input gains."
+  }
+ ]
+}

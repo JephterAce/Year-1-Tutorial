@@ -1,0 +1,2342 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "generated_from": "free-curriculum-topics-ss1-ss3.md (2026-12-22)",
+ "groups": [
+  {
+   "subject": "English Language",
+   "subject_slug": "english-language",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/english-studies-scheme-of-work-for-ss1-ss2-ss3-in-nigeria/",
+    "https://lessonplan.com.ng/english-studies-scheme-of-work-jss1-ss3/",
+    "https://edudelight.com/english-scheme-of-work-lagos-state-jss1-ss3-all-terms/",
+    "https://lessonnotes.ng/subject/english/"
+   ],
+   "topics": [
+    "Comprehension (main ideas, context meanings)",
+    "Summary",
+    "Parts of speech",
+    "Noun number/gender",
+    "Phrases/clauses",
+    "Phrasal verbs",
+    "Idioms",
+    "Vocabulary themes (home, family, agriculture, library, entertainment, advertising)",
+    "Oral English (monophthongs, diphthongs, consonants, stress)",
+    "Narrative/descriptive/expository essays",
+    "Formal/informal letters",
+    "Debate/speech",
+    "Literature terms and set texts"
+   ]
+  },
+  {
+   "subject": "English Language",
+   "subject_slug": "english-language",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/english-studies-scheme-of-work-for-ss1-ss2-ss3-in-nigeria/",
+    "https://lessonplan.com.ng/english-studies-scheme-of-work-jss1-ss3/",
+    "https://edudelight.com/english-scheme-of-work-lagos-state-jss1-ss3-all-terms/",
+    "https://lessonnotes.ng/subject/english/"
+   ],
+   "topics": [
+    "Nominalisation",
+    "Noun/pronoun/adverb phrases",
+    "Concord",
+    "Direct/indirect speech",
+    "Active/passive",
+    "Summary and comprehension (inference, main points)",
+    "Argumentative/expository essays",
+    "Report writing",
+    "Vocabulary themes (body/health, building, colour/smell/taste)",
+    "Consonant clusters",
+    "Word/emphatic stress",
+    "Intonation",
+    "Literary analysis"
+   ]
+  },
+  {
+   "subject": "English Language",
+   "subject_slug": "english-language",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/english-studies-scheme-of-work-for-ss1-ss2-ss3-in-nigeria/",
+    "https://lessonplan.com.ng/english-studies-scheme-of-work-jss1-ss3/",
+    "https://edudelight.com/english-scheme-of-work-lagos-state-jss1-ss3-all-terms/",
+    "https://lessonnotes.ng/subject/english/"
+   ],
+   "topics": [
+    "Revision",
+    "Reading for inference",
+    "Clauses and complex sentences",
+    "Spelling (British/American)",
+    "Commonly misspelt words",
+    "Advanced comprehension/summary",
+    "Essay/letter/speech exam formats",
+    "Oral English revision",
+    "Mock/WAEC-NECO preparation"
+   ]
+  },
+  {
+   "subject": "General Mathematics",
+   "subject_slug": "general-mathematics",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/ss-mathematics-scheme-of-work/",
+    "https://www.lessonnote.com.ng/2025/05/comprehensive-mathematics-scheme-of.html",
+    "https://lessonnotes.ng/subject/mathematics/",
+    "https://waecsyllabus.com/wassce-topics/"
+   ],
+   "topics": [
+    "Number bases",
+    "Modular arithmetic",
+    "Indices",
+    "Logarithms",
+    "Sets",
+    "Simple equations",
+    "Variation",
+    "Quadratic equations/graphs",
+    "Logical reasoning",
+    "Constructions/locus",
+    "Proofs/riders",
+    "Trigonometric ratios/graphs",
+    "Mensuration (arcs/sectors)",
+    "Statistics intro"
+   ]
+  },
+  {
+   "subject": "General Mathematics",
+   "subject_slug": "general-mathematics",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/ss-mathematics-scheme-of-work/",
+    "https://www.lessonnote.com.ng/2025/05/comprehensive-mathematics-scheme-of.html",
+    "https://lessonnotes.ng/subject/mathematics/",
+    "https://waecsyllabus.com/wassce-topics/"
+   ],
+   "topics": [
+    "Logarithms (numbers <1)",
+    "Approximation/accuracy",
+    "Sequences/series",
+    "Quadratic/simultaneous equations",
+    "Graphical solutions",
+    "Straight-line/coordinate geometry",
+    "Circle theorems",
+    "Mensuration (cones/spheres)",
+    "Trigonometry (sine/cosine rules)",
+    "Statistics",
+    "Probability intro"
+   ]
+  },
+  {
+   "subject": "General Mathematics",
+   "subject_slug": "general-mathematics",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/ss-mathematics-scheme-of-work/",
+    "https://www.lessonnote.com.ng/2025/05/comprehensive-mathematics-scheme-of.html",
+    "https://lessonnotes.ng/subject/mathematics/",
+    "https://waecsyllabus.com/wassce-topics/"
+   ],
+   "topics": [
+    "Logic",
+    "Surds",
+    "Matrices/determinants",
+    "Linear/quadratic equations",
+    "Surface area/volume of sphere",
+    "Longitude/latitude",
+    "Binary operations",
+    "Financial mathematics",
+    "Coordinate geometry",
+    "Differentiation",
+    "Integration/kinematics",
+    "Revision/mock"
+   ]
+  },
+  {
+   "subject": "Further Mathematics",
+   "subject_slug": "further-mathematics",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/further-mathematics-scheme-of-work/",
+    "https://lessonnotes.ng/subject/further-mathematics/",
+    "https://acadora.netlify.app/subjects/further-mathematics.html"
+   ],
+   "topics": [
+    "Sets",
+    "Indices/logarithms",
+    "Surds",
+    "Linear inequalities",
+    "Sequences/series",
+    "Binary operations",
+    "Functions (inverse/composite)",
+    "Polynomials",
+    "Coordinate geometry (straight line)",
+    "Trigonometry (special/compound angles)",
+    "Logical reasoning",
+    "Flow charts/calculating devices",
+    "Vectors in 2D"
+   ]
+  },
+  {
+   "subject": "Further Mathematics",
+   "subject_slug": "further-mathematics",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/further-mathematics-scheme-of-work/",
+    "https://lessonnotes.ng/subject/further-mathematics/",
+    "https://acadora.netlify.app/subjects/further-mathematics.html"
+   ],
+   "topics": [
+    "Quadratic equations (sum/product of roots)",
+    "Tangents/normals",
+    "Polynomials",
+    "Trigonometric functions/graphs",
+    "Circle geometry",
+    "Probability",
+    "Permutation/combination",
+    "Binomial expansion",
+    "Differentiation",
+    "Integration",
+    "Mechanics (work/energy/power, projectiles)",
+    "Operational research intro"
+   ]
+  },
+  {
+   "subject": "Further Mathematics",
+   "subject_slug": "further-mathematics",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/further-mathematics-scheme-of-work/",
+    "https://lessonnotes.ng/subject/further-mathematics/",
+    "https://acadora.netlify.app/subjects/further-mathematics.html"
+   ],
+   "topics": [
+    "Matrices",
+    "Partial fractions",
+    "Correlation/regression",
+    "Variance",
+    "Integration applications",
+    "Conic sections",
+    "Statics",
+    "Game theory",
+    "Differential equations intro",
+    "Mechanics",
+    "Revision/mock"
+   ]
+  },
+  {
+   "subject": "Biology",
+   "subject_slug": "biology",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/biology-scheme-of-work/",
+    "https://edudelight.com/biology-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://lessonnotes.ng/subject/biology/",
+    "https://ebisclass.com.ng/biology-learning-pathway/"
+   ],
+   "topics": [
+    "Introduction/branches/careers",
+    "Characteristics of living things",
+    "Classification (kingdoms)",
+    "Organisation of life",
+    "Cell structure",
+    "Cell and environment (diffusion/osmosis)",
+    "Nutrition in plants/animals",
+    "Transport in plants/animals",
+    "Tissues/supporting systems",
+    "Basic ecology",
+    "Growth/irritability/movement"
+   ]
+  },
+  {
+   "subject": "Biology",
+   "subject_slug": "biology",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/biology-scheme-of-work/",
+    "https://edudelight.com/biology-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://lessonnotes.ng/subject/biology/",
+    "https://ebisclass.com.ng/biology-learning-pathway/"
+   ],
+   "topics": [
+    "Reproduction (asexual/sexual, plants/animals, reproductive health)",
+    "Growth/germination",
+    "Respiration",
+    "Excretion",
+    "Digestion",
+    "Transport",
+    "Flowering plants/fruits",
+    "Habitats/ecology",
+    "Population studies"
+   ]
+  },
+  {
+   "subject": "Biology",
+   "subject_slug": "biology",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/biology-scheme-of-work/",
+    "https://edudelight.com/biology-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://lessonnotes.ng/subject/biology/",
+    "https://ebisclass.com.ng/biology-learning-pathway/"
+   ],
+   "topics": [
+    "Regulation of internal environment/homeostasis",
+    "Endocrine glands",
+    "Nervous system/eye",
+    "Genetics/heredity",
+    "Chromosomes/genes",
+    "Sex determination/linked traits",
+    "Variation",
+    "Evolution/adaptation",
+    "Reproductive behaviour",
+    "Practical drawing/specimens",
+    "Revision"
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "subject_slug": "chemistry",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://examquestions.ng/chemistry-scheme-of-work/",
+    "https://lessonplan.com.ng/chemistry-scheme-of-work-ss1-ss3/",
+    "https://edudelight.com/chemistry-scheme-of-work-jss1-jss3-napps/",
+    "https://lessonnotes.ng/subject/chemistry/",
+    "https://ebisclass.com.ng/chemistry-learning-pathway/"
+   ],
+   "topics": [
+    "Introduction/branches",
+    "Chemical industries",
+    "Laboratory apparatus/safety",
+    "Nature/particulate matter",
+    "Separation techniques",
+    "Elements/symbols/valency",
+    "Compounds/mixtures",
+    "Atomic structure",
+    "Periodic table intro",
+    "Chemical combination/bonding",
+    "Acids/bases/salts",
+    "Quantitative/qualitative analysis intro",
+    "Mole concept/stoichiometry",
+    "Carbon/organic intro",
+    "Alkanes/alkenes/alkynes",
+    "Air/water"
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "subject_slug": "chemistry",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://examquestions.ng/chemistry-scheme-of-work/",
+    "https://lessonplan.com.ng/chemistry-scheme-of-work-ss1-ss3/",
+    "https://edudelight.com/chemistry-scheme-of-work-jss1-jss3-napps/",
+    "https://lessonnotes.ng/subject/chemistry/",
+    "https://ebisclass.com.ng/chemistry-learning-pathway/"
+   ],
+   "topics": [
+    "Periodic table/families",
+    "Oxidation-reduction",
+    "Electrolysis/Faraday laws",
+    "Environmental chemistry",
+    "Gas laws",
+    "Energetics",
+    "Rates/equilibrium",
+    "Non-metals (sulphur compounds etc.)",
+    "Solubility",
+    "Saponification/detergents",
+    "Organic families"
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "subject_slug": "chemistry",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://examquestions.ng/chemistry-scheme-of-work/",
+    "https://lessonplan.com.ng/chemistry-scheme-of-work-ss1-ss3/",
+    "https://edudelight.com/chemistry-scheme-of-work-jss1-jss3-napps/",
+    "https://lessonnotes.ng/subject/chemistry/",
+    "https://ebisclass.com.ng/chemistry-learning-pathway/"
+   ],
+   "topics": [
+    "Alkanoic acids",
+    "Alkanoates/esters",
+    "Food chemistry",
+    "Fats/oils/soaps",
+    "Drugs",
+    "Industrial chemistry (petroleum, cement, soap, paint)",
+    "Metals/alloys",
+    "Polymers",
+    "Nuclear chemistry",
+    "Qualitative/volumetric analysis",
+    "Practical techniques",
+    "Revision/mock"
+   ]
+  },
+  {
+   "subject": "Physics",
+   "subject_slug": "physics",
+   "class_level": "SS1",
+   "source_urls": [
+    "https://edudelight.com/physics-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://www.lessonnote.com.ng/2023/01/Physics-note.html",
+    "https://lessonnotes.ng/subject/physics/",
+    "https://ebisclass.com.ng/physics-learning-pathway/"
+   ],
+   "topics": [
+    "Introduction/branches/careers",
+    "Physical quantities/units/measurement",
+    "Motion",
+    "Scalars/vectors",
+    "Force",
+    "Circular motion",
+    "Work/energy/power",
+    "Heat/temperature/change of state",
+    "Fields intro (gravitational/electric)",
+    "Particulate nature of matter",
+    "Fluids/surface tension",
+    "Electricity intro"
+   ]
+  },
+  {
+   "subject": "Physics",
+   "subject_slug": "physics",
+   "class_level": "SS2",
+   "source_urls": [
+    "https://edudelight.com/physics-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://www.lessonnote.com.ng/2023/01/Physics-note.html",
+    "https://lessonnotes.ng/subject/physics/",
+    "https://ebisclass.com.ng/physics-learning-pathway/"
+   ],
+   "topics": [
+    "Position/displacement",
+    "Vectors",
+    "Equations of motion",
+    "Projectiles",
+    "Newton's laws/momentum",
+    "Equilibrium",
+    "Simple harmonic motion",
+    "Mechanical energy/machines",
+    "Heat measurement/gas laws",
+    "Waves",
+    "Sound",
+    "Light/lenses/human eye"
+   ]
+  },
+  {
+   "subject": "Physics",
+   "subject_slug": "physics",
+   "class_level": "SS3",
+   "source_urls": [
+    "https://edudelight.com/physics-scheme-of-work-lagos-napps-ss1-ss3/",
+    "https://www.lessonnote.com.ng/2023/01/Physics-note.html",
+    "https://lessonnotes.ng/subject/physics/",
+    "https://ebisclass.com.ng/physics-learning-pathway/"
+   ],
+   "topics": [
+    "Electromagnetic waves/spectrum",
+    "Dispersion",
+    "Gravitational field/escape velocity",
+    "Electric fields/capacitors",
+    "Magnetism",
+    "Electromagnetic induction",
+    "Generators/transformers/power transmission",
+    "AC circuits",
+    "Atomic models",
+    "Radioactivity",
+    "Quantum effects/photoelectric",
+    "Semiconductors/electronics",
+    "Lasers/fibre optics",
+    "Rockets/satellites (Nigerian satellites)",
+    "Dams/power",
+    "Revision/mock"
+   ]
+  },
+  {
+   "subject": "English Studies",
+   "subject_slug": "english-studies",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Nouns and Pronouns",
+    "Verbs and the Present Tense",
+    "Adjectives and Adverbs",
+    "Sentence Types and Punctuation",
+    "Reading Comprehension Skills",
+    "Summary Writing Basics",
+    "Narrative Writing",
+    "Descriptive Writing",
+    "Informal Letter Writing",
+    "Synonyms, Antonyms and Homophones"
+   ]
+  },
+  {
+   "subject": "English Studies",
+   "subject_slug": "english-studies",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Subject-Verb Concord",
+    "Past and Future Tenses",
+    "Prepositions and Conjunctions",
+    "Active and Passive Voice",
+    "Direct and Indirect Speech",
+    "Comprehension: Inference",
+    "Formal Letter Writing",
+    "Argumentative Writing",
+    "Figures of Speech",
+    "Oral English: Sounds of English"
+   ]
+  },
+  {
+   "subject": "English Studies",
+   "subject_slug": "english-studies",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Clauses and Complex Sentences",
+    "Conditional Sentences",
+    "Question Tags and Indirect Questions",
+    "Phrasal Verbs and Idioms",
+    "Reading for Main Idea and Tone",
+    "Summary Writing for BECE",
+    "Expository Writing",
+    "Debate and Speech Writing",
+    "Literature: Prose, Poetry and Drama",
+    "Examination Skills: Comprehension and Lexis"
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "subject_slug": "mathematics",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Whole Numbers and Place Value",
+    "Factors, Multiples, HCF and LCM",
+    "Fractions",
+    "Decimals and Percentages",
+    "Integers and Directed Numbers",
+    "Ratio and Proportion",
+    "Algebraic Expressions",
+    "Simple Equations",
+    "Angles and Lines",
+    "Perimeter and Area"
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "subject_slug": "mathematics",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Indices and Standard Form",
+    "Algebraic Expansion and Factorisation",
+    "Linear Equations and Inequalities",
+    "Simultaneous Equations",
+    "Pythagoras Theorem",
+    "Circles: Parts and Theorems",
+    "Volume and Surface Area",
+    "Statistics: Mean, Median and Mode",
+    "Probability Basics",
+    "Coordinates and Graphs"
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "subject_slug": "mathematics",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Number Bases",
+    "Sets",
+    "Variation",
+    "Quadratic Equations",
+    "Trigonometric Ratios",
+    "Bearings and Scale Drawing",
+    "Circle Theorems",
+    "Mensuration: Cylinders, Cones and Spheres",
+    "Statistics: Frequency Tables and Charts",
+    "Simple Interest and Financial Mathematics"
+   ]
+  },
+  {
+   "subject": "Basic Science",
+   "subject_slug": "basic-science",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Living and Non-living Things",
+    "Cells and Microscopes",
+    "Classification of Living Things",
+    "Human Body Systems Overview",
+    "Food and Nutrition",
+    "States of Matter",
+    "Energy Forms and Transformations",
+    "Water and Air",
+    "Soil and Farming",
+    "Personal Hygiene and Disease Prevention"
+   ]
+  },
+  {
+   "subject": "Basic Science",
+   "subject_slug": "basic-science",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Photosynthesis and Plant Nutrition",
+    "Respiration and Breathing",
+    "Digestion and Enzymes",
+    "Reproduction in Plants",
+    "Acids, Bases and Indicators",
+    "Heat and Temperature",
+    "Light and Reflection",
+    "Sound",
+    "Electricity Basics",
+    "Ecosystems and Food Chains"
+   ]
+  },
+  {
+   "subject": "Basic Science",
+   "subject_slug": "basic-science",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Human Reproduction and Adolescent Health",
+    "Genetics and Heredity Basics",
+    "Microorganisms and Disease",
+    "Chemical Reactions and Equations",
+    "Atoms, Elements and Compounds",
+    "Forces, Motion and Friction",
+    "Magnetism and Electromagnetism",
+    "Refraction, Lenses and the Eye",
+    "Environmental Pollution and Conservation",
+    "Renewable Energy and Climate"
+   ]
+  },
+  {
+   "subject": "Basic Technology",
+   "subject_slug": "basic-technology",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Safety in the Workshop",
+    "Drawing Instruments and Lines",
+    "Geometric Construction",
+    "Woodwork Hand Tools",
+    "Metalwork Hand Tools",
+    "Building Materials",
+    "Simple Electrical Circuits",
+    "ICT Basics: Computer Parts",
+    "Lettering and Dimensioning",
+    "Maintenance of Tools and Equipment"
+   ]
+  },
+  {
+   "subject": "Basic Technology",
+   "subject_slug": "basic-technology",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Orthographic Projection",
+    "Isometric Drawing",
+    "Wood Joints",
+    "Metal Joining and Soldering",
+    "Bricklaying and Blockwork",
+    "Plumbing Tools and Fittings",
+    "Electrical Wiring and Accessories",
+    "Electronics Components",
+    "Automobile Basics",
+    "Entrepreneurship and Craft Production"
+   ]
+  },
+  {
+   "subject": "Basic Technology",
+   "subject_slug": "basic-technology",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Scale Drawing and Building Plans",
+    "Sectional Views",
+    "Building Construction Stages",
+    "Concrete and Mortar Technology",
+    "Electrical Installation Safety",
+    "Simple Machines and Mechanisms",
+    "Energy Conversion Devices",
+    "Computer-Aided Drawing Basics",
+    "Woodwork Project and Finishing",
+    "Technical Careers and Practical Skills"
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "subject_slug": "social-studies",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and Scope of Social Studies",
+    "Family and Kinship",
+    "Culture and Cultural Diversity in Nigeria",
+    "Socialisation and Its Agents",
+    "Citizenship: Rights and Responsibilities",
+    "Nigerian Peoples and Early History",
+    "Environment and Human Activities",
+    "Maps, Globes and Direction",
+    "Community Development",
+    "Values: Honesty, Discipline and Hard Work"
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "subject_slug": "social-studies",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Government: Arms and Levels in Nigeria",
+    "Democracy and Elections",
+    "Constitution and Rule of Law",
+    "Human Rights and Child Rights",
+    "Population, Distribution and Migration",
+    "Urbanisation and Rural Development",
+    "Resources and Agriculture in Nigeria",
+    "Trade, Transport and Communication",
+    "Social Problems: Drug Abuse and Cultism",
+    "Conflict Resolution and Peace Building"
+   ]
+  },
+  {
+   "subject": "Social Studies",
+   "subject_slug": "social-studies",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Nationalism and Nigerian Independence",
+    "Political Parties and Electoral Process",
+    "Federalism and Local Government",
+    "Economy: Sectors, Unemployment and Poverty",
+    "Globalisation and International Organisations",
+    "Environmental Issues in Nigeria",
+    "Gender Equality and Social Inclusion",
+    "Civic Responsibilities and Taxation",
+    "Contemporary Issues: Corruption and Insecurity",
+    "National Unity and Integration"
+   ]
+  },
+  {
+   "subject": "Civic Education",
+   "subject_slug": "civic-education",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and Importance of Civic Education",
+    "Citizenship and How It Is Acquired",
+    "Fundamental Human Rights",
+    "Duties and Obligations of Citizens",
+    "National Symbols and Identity",
+    "Values for Responsible Citizenship",
+    "The Family as a Social Unit",
+    "Community Development and Self-Help",
+    "Road Safety and Responsible Behaviour",
+    "Preventing Drug Abuse and Social Vices"
+   ]
+  },
+  {
+   "subject": "Civic Education",
+   "subject_slug": "civic-education",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "The Constitution and Its Importance",
+    "Democracy and Democratic Values",
+    "Arms of Government",
+    "Rule of Law",
+    "Human Rights Protection and Agencies",
+    "Elections and the Electoral Process",
+    "Political Parties and Campaigns",
+    "Local Government and Grassroots Governance",
+    "National Unity and Diversity",
+    "Peace, Conflict Resolution and Tolerance"
+   ]
+  },
+  {
+   "subject": "Civic Education",
+   "subject_slug": "civic-education",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Federalism and the Nigerian State",
+    "Electoral Malpractice and Credible Elections",
+    "Corruption and Anti-Corruption Agencies",
+    "Human Trafficking and Child Protection",
+    "Leadership and Followership",
+    "Public Service and Accountability",
+    "Consumer Rights and Responsibilities",
+    "Nigeria and International Organisations",
+    "Media Literacy and Freedom of the Press",
+    "Environmental Civic Responsibility"
+   ]
+  },
+  {
+   "subject": "Computer Studies/ICT",
+   "subject_slug": "computer-studies-ict",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Introduction to Computers and Their History",
+    "Types and Classification of Computers",
+    "Computer Hardware: Input and Output Devices",
+    "The System Unit, CPU and Memory",
+    "Computer Software and Its Types",
+    "Operating Systems and the Graphical User Interface",
+    "Keyboard and Mouse Skills",
+    "Files, Folders and Storage Organisation",
+    "Introduction to Word Processing",
+    "Computer Room Safety and Ethics"
+   ]
+  },
+  {
+   "subject": "Computer Studies/ICT",
+   "subject_slug": "computer-studies-ict",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Storage Devices and Media",
+    "Data Representation and the Binary System",
+    "The Internet and the World Wide Web",
+    "Electronic Mail and Online Communication",
+    "Search Engines and Online Research",
+    "Introduction to Spreadsheets",
+    "Presentation Software",
+    "Computer Viruses and Security",
+    "Computer Networks: LAN and WAN",
+    "Algorithms and Flowcharts"
+   ]
+  },
+  {
+   "subject": "Computer Studies/ICT",
+   "subject_slug": "computer-studies-ict",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Advanced Word Processing",
+    "Spreadsheet Formulas, Functions and Charts",
+    "Database Concepts",
+    "Introduction to HTML and Web Pages",
+    "Programming Concepts with Scratch and Python",
+    "Social Media and Digital Citizenship",
+    "E-Commerce and Online Safety",
+    "Emerging Technologies: AI, Robotics and IoT",
+    "Computer Careers and Entrepreneurship",
+    "Computer Troubleshooting and Maintenance"
+   ]
+  },
+  {
+   "subject": "Agricultural Science",
+   "subject_slug": "agricultural-science",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and Importance of Agricultural Science",
+    "Branches of Agriculture",
+    "Farm Tools and Equipment",
+    "Soil Formation and Types",
+    "Classification of Crops",
+    "Land Preparation for Planting",
+    "Planting Methods and Seed Selection",
+    "Introduction to Farm Animals",
+    "Weather, Climate and Farming",
+    "Safety and Health on the Farm"
+   ]
+  },
+  {
+   "subject": "Agricultural Science",
+   "subject_slug": "agricultural-science",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Soil Fertility, Manures and Fertilisers",
+    "Irrigation and Drainage",
+    "Crop Pests, Diseases and Weeds",
+    "Cultural Practices in Crop Production",
+    "Livestock Housing and Feeding",
+    "Poultry Production",
+    "Fish Farming and Fisheries",
+    "Farm Records and Accounts",
+    "Agricultural Marketing and Pricing",
+    "Soil Erosion and Conservation"
+   ]
+  },
+  {
+   "subject": "Agricultural Science",
+   "subject_slug": "agricultural-science",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Production of Maize and Cassava",
+    "Animal Health and Disease Control",
+    "Farm Machinery and Mechanisation",
+    "Agricultural Extension and Rural Development",
+    "Agricultural Credit and Co-operatives",
+    "Agro-Processing, Storage and Preservation",
+    "Forestry and Agroforestry",
+    "Bee Keeping, Snail and Rabbit Farming",
+    "Climate Change and Sustainable Agriculture",
+    "Agribusiness Planning and Careers"
+   ]
+  },
+  {
+   "subject": "Home Economics",
+   "subject_slug": "home-economics",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and Branches of Home Economics",
+    "Personal Hygiene and Grooming",
+    "Family Needs, Wants and Resources",
+    "Food Nutrients and Their Functions",
+    "Balanced Diet and Meal Planning Basics",
+    "Kitchen Safety and Food Hygiene",
+    "Sewing Tools and Basic Stitches",
+    "Care of Clothing and Laundry",
+    "Cleaning and Care of the Home",
+    "Consumer Choices and Simple Budgeting"
+   ]
+  },
+  {
+   "subject": "Home Economics",
+   "subject_slug": "home-economics",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Meal Planning for Different Family Members",
+    "Food Preservation and Storage",
+    "Methods of Cooking",
+    "Baking and Flour Mixtures",
+    "Textiles: Fibres and Fabrics",
+    "The Sewing Machine and Its Care",
+    "Pattern Drafting and Garment Construction Basics",
+    "Child Care and Development",
+    "Home Management: Time, Energy and Money",
+    "First Aid and Home Accidents"
+   ]
+  },
+  {
+   "subject": "Home Economics",
+   "subject_slug": "home-economics",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Nutrition Deficiency Diseases",
+    "Special Diets and Food for Invalids",
+    "Food Labelling, Safety and Consumer Protection",
+    "Garment Construction and Fashion Design",
+    "Interior Decoration and Housing",
+    "Household Budgeting, Saving and Investment",
+    "Entrepreneurship in Home Economics",
+    "Family Health, Care of Elderly and Special Needs",
+    "Waste Management and Environmental Health",
+    "Catering, Event Planning and Careers"
+   ]
+  },
+  {
+   "subject": "Business Studies",
+   "subject_slug": "business-studies",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and Scope of Business Studies",
+    "Occupation, Work and Career Choices",
+    "Commerce and Aids to Trade",
+    "Home Trade and Foreign Trade",
+    "Production and Factors of Production",
+    "Sole Proprietorship",
+    "Partnerships and Limited Companies",
+    "Office Organisation and Functions",
+    "Filing, Correspondence and Office Documents",
+    "Money and Introduction to Banking"
+   ]
+  },
+  {
+   "subject": "Business Studies",
+   "subject_slug": "business-studies",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Bookkeeping and Double Entry Principle",
+    "Ledger Accounts and Trial Balance",
+    "Cash Book and Bank Transactions",
+    "Bank Services, Cheques and Electronic Payments",
+    "Insurance and Risk Management",
+    "Advertising and Sales Promotion",
+    "Transport and Communication in Business",
+    "Warehousing and Stock Control",
+    "Consumer Protection and Rights",
+    "Entrepreneurship Qualities and Small Business"
+   ]
+  },
+  {
+   "subject": "Business Studies",
+   "subject_slug": "business-studies",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Business Documents: Invoices, Receipts and Orders",
+    "Profit, Loss and Financial Statements Basics",
+    "Business Budgeting and Cash Flow",
+    "Marketing Mix and Market Research",
+    "E-Commerce and Digital Business",
+    "Business Ethics and Law",
+    "Taxation and Public Finance",
+    "Co-operative Societies",
+    "Careers in Business and Office Practice",
+    "Business Plan and Starting a Small Business"
+   ]
+  },
+  {
+   "subject": "Christian Religious Studies JSS",
+   "subject_slug": "jss-christian-religious-studies",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "The Bible as God's Word",
+    "Creation and Human Responsibility",
+    "The Fall and God's Promise",
+    "Abraham: Faith and Obedience",
+    "Moses and the Exodus",
+    "The Ten Commandments",
+    "Birth and Childhood of Jesus",
+    "Baptism and Temptation of Jesus"
+   ]
+  },
+  {
+   "subject": "Christian Religious Studies JSS",
+   "subject_slug": "jss-christian-religious-studies",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Parables of Jesus",
+    "Miracles of Jesus",
+    "The Sermon on the Mount",
+    "Prayer and the Lord's Prayer",
+    "The Call of the Disciples",
+    "The Last Supper and Betrayal",
+    "Death and Resurrection of Jesus",
+    "Pentecost and the Early Church"
+   ]
+  },
+  {
+   "subject": "Christian Religious Studies JSS",
+   "subject_slug": "jss-christian-religious-studies",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Christian Family and Marriage Values",
+    "Forgiveness and Reconciliation",
+    "Honesty and Integrity",
+    "Service and Godly Leadership",
+    "Courage under Persecution",
+    "Giving and Stewardship",
+    "Peace, Justice and Conflict Resolution",
+    "The Church in Nigeria and Mission"
+   ]
+  },
+  {
+   "subject": "Islamic Religious Studies JSS",
+   "subject_slug": "jss-islamic-religious-studies",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning of Islam and Articles of Faith",
+    "Revelation of the Qur'an",
+    "Early Life of Prophet Muhammad",
+    "The Five Pillars of Islam",
+    "Wudu and Salah",
+    "Sawm: Fasting in Ramadan",
+    "Zakat and Charity",
+    "Akhlaq: Good Character"
+   ]
+  },
+  {
+   "subject": "Islamic Religious Studies JSS",
+   "subject_slug": "jss-islamic-religious-studies",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Hadith and Sunnah",
+    "Hijrah and the Madinah Community",
+    "Treaties and Peaceful Coexistence",
+    "Family Life in Islam",
+    "Hajj and Umrah",
+    "Halal Earning and Food",
+    "Ummah and Brotherhood",
+    "Stories of the Prophets"
+   ]
+  },
+  {
+   "subject": "Islamic Religious Studies JSS",
+   "subject_slug": "jss-islamic-religious-studies",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Purposes of Shariah",
+    "Marriage and Family Rights",
+    "Justice and Honesty in Trade",
+    "Environment and Stewardship",
+    "Peace and Tolerance",
+    "Islamic Civilisation and Learning",
+    "Death, Akhirah and Accountability",
+    "Youth, Media and Contemporary Issues"
+   ]
+  },
+  {
+   "subject": "French JSS",
+   "subject_slug": "jss-french",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Greetings and Introductions",
+    "Alphabet and Pronunciation",
+    "Numbers 0 to 100",
+    "Family Members",
+    "School Objects and Classroom Language",
+    "Colours and Descriptions",
+    "Days, Months and Dates",
+    "Food and Likes"
+   ]
+  },
+  {
+   "subject": "French JSS",
+   "subject_slug": "jss-french",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Present Tense of Regular -er Verbs",
+    "Être and Avoir",
+    "Home and Rooms",
+    "Daily Routine",
+    "Weather and Seasons",
+    "At the Market: Shopping and Prices",
+    "Town, Places and Directions",
+    "Past Tense: Passé Composé Introduction"
+   ]
+  },
+  {
+   "subject": "French JSS",
+   "subject_slug": "jss-french",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Near Future: Futur Proche",
+    "Body and Health",
+    "Professions and Ambitions",
+    "Transport and Travel",
+    "Environment and Community",
+    "Comparisons",
+    "Questions and Negation",
+    "Letter Writing and Dialogue Skills"
+   ]
+  },
+  {
+   "subject": "Yoruba Language JSS",
+   "subject_slug": "jss-yoruba-language",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Alphabets, Sounds and Tones (Àbídí àti Ohùn)",
+    "Greetings and Respect (Ìkíni àti Ọ̀wọ̀)",
+    "Numbers (Òǹkà)",
+    "Family and Kinship (Ẹbí)",
+    "Parts of the Body (Ẹ̀yà Ara)",
+    "Colours and Common Objects (Àwọ̀ àti Ohun Èlò)",
+    "Home and School Vocabulary (Ilé àti Ilé-Ìwé)",
+    "Simple Sentences and Pronouns (Gbólóhùn Rírọrùn)"
+   ]
+  },
+  {
+   "subject": "Yoruba Language JSS",
+   "subject_slug": "jss-yoruba-language",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Proverbs (Òwe)",
+    "Folktales (Àlọ́)",
+    "Naming Ceremony and Names (Ìsọmọlórúkọ)",
+    "Traditional Occupations (Iṣẹ́ Ìbílẹ̀)",
+    "Food and Farming (Oúnjẹ àti Oko)",
+    "Verbs and Tense Markers (Ọ̀rọ̀-Ìṣe)",
+    "Reading Comprehension (Ìkàwé Ìmọ̀)",
+    "Festivals (Àwọn Ọdún Ìbílẹ̀)"
+   ]
+  },
+  {
+   "subject": "Yoruba Language JSS",
+   "subject_slug": "jss-yoruba-language",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Oríkì: Praise Poetry (Oríkì)",
+    "Traditional Marriage (Ìgbéyàwó Ìbílẹ̀)",
+    "Community Leadership (Olórí àti Ìjọba Ìbílẹ̀)",
+    "Drama and Songs (Eré àti Orin)",
+    "Letter Writing in Yoruba (Lẹ́tà Kíkọ)",
+    "Idioms and Figurative Language (Àkànlò Èdè)",
+    "Translation Skills (Ìtumọ̀ Èdè)",
+    "Yoruba Culture in Modern Life (Àṣà Yorùbá Lónìí)"
+   ]
+  },
+  {
+   "subject": "Cultural and Creative Arts",
+   "subject_slug": "cultural-creative-arts",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Elements of Art: Line, Shape and Colour",
+    "Drawing from Observation",
+    "Colour Mixing and the Colour Wheel",
+    "Pattern and Motif Design",
+    "Music: Sound, Rhythm and Beat",
+    "Dance and Movement",
+    "Introduction to Drama",
+    "Craft Materials and Safety"
+   ]
+  },
+  {
+   "subject": "Cultural and Creative Arts",
+   "subject_slug": "cultural-creative-arts",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Nigerian Traditional Art Forms",
+    "Sculpture and Modelling",
+    "Textiles: Tie-Dye and Adire",
+    "Printmaking",
+    "Nigerian Musical Instruments",
+    "Folk Dance and Cultural Costume",
+    "Play Script and Stagecraft",
+    "Poster and Graphic Design"
+   ]
+  },
+  {
+   "subject": "Cultural and Creative Arts",
+   "subject_slug": "cultural-creative-arts",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Art History: Nok, Ife and Benin",
+    "Contemporary Nigerian Art",
+    "Photography and Media Arts",
+    "Theatre Production",
+    "Music Composition",
+    "Cultural Heritage Preservation",
+    "Creative Entrepreneurship",
+    "Portfolio and Exhibition"
+   ]
+  },
+  {
+   "subject": "Physical and Health Education JSS",
+   "subject_slug": "jss-physical-health-education",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and Components of Physical Fitness",
+    "Personal Hygiene",
+    "Balanced Diet and Nutrition",
+    "Warm-Up, Cool-Down and Stretching",
+    "Athletics: Running Events",
+    "Ball Games Basics",
+    "Posture and Body Mechanics",
+    "Safety and Basic First Aid"
+   ]
+  },
+  {
+   "subject": "Physical and Health Education JSS",
+   "subject_slug": "jss-physical-health-education",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Determinants of Health",
+    "Communicable Diseases and Prevention",
+    "Puberty and Adolescent Health",
+    "Fitness Training Principles",
+    "Football and Netball Skills",
+    "Gymnastics and Balance",
+    "Recreation and Leisure",
+    "Drug, Alcohol and Tobacco Avoidance"
+   ]
+  },
+  {
+   "subject": "Physical and Health Education JSS",
+   "subject_slug": "jss-physical-health-education",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "Non-Communicable Diseases",
+    "HIV, STIs and Sexual Health",
+    "Mental and Emotional Health",
+    "Designing a Personal Training Programme",
+    "Athletics Field Events",
+    "Team Tactics and Officiating",
+    "Environmental Health",
+    "Careers in PHE and Emergency Care"
+   ]
+  },
+  {
+   "subject": "Security Education",
+   "subject_slug": "security-education",
+   "class_level": "JSS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and Types of Security",
+    "Personal Safety at Home and School",
+    "Road Safety",
+    "Fire Safety",
+    "Stranger Awareness and Safe Adults",
+    "Emergency Help and Communication",
+    "Bullying Prevention and Reporting",
+    "Protecting Valuables and Documents"
+   ]
+  },
+  {
+   "subject": "Security Education",
+   "subject_slug": "security-education",
+   "class_level": "JSS2",
+   "source_urls": [],
+   "topics": [
+    "Community Policing",
+    "Crime Prevention at Home and School",
+    "Cyber Safety and Passwords",
+    "Disaster Safety: Floods and Storms",
+    "First Response and Scene Safety",
+    "Neighbourhood Watch",
+    "Conflict De-escalation",
+    "Safe Travel"
+   ]
+  },
+  {
+   "subject": "Security Education",
+   "subject_slug": "security-education",
+   "class_level": "JSS3",
+   "source_urls": [],
+   "topics": [
+    "National Security Agencies",
+    "Extremism Awareness and Prevention",
+    "Kidnapping Prevention and Response",
+    "Fake News and Information Verification",
+    "Human Trafficking Awareness",
+    "Emergency Preparedness Plan",
+    "Rights, Responsibilities and the Law",
+    "Security Careers and Civic Duty"
+   ]
+  },
+  {
+   "subject": "Literature in English",
+   "subject_slug": "literature-in-english",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Introduction to literature and its genres",
+    "Literary devices: simile, metaphor and personification",
+    "Plot, character and setting",
+    "Elements of poetry",
+    "Elements of prose fiction",
+    "Elements of drama",
+    "Oral literature and Nigerian folklore",
+    "Analysing an unseen passage"
+   ]
+  },
+  {
+   "subject": "Literature in English",
+   "subject_slug": "literature-in-english",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "African prose: society, tradition and change",
+    "Non-African prose and universal themes",
+    "Poetic forms: sonnet, ballad, ode and elegy",
+    "Irony, satire, symbolism and allegory",
+    "Tragedy and comedy in drama",
+    "Characterisation and point of view",
+    "Appreciating unseen poetry",
+    "Style, diction, tone and mood"
+   ]
+  },
+  {
+   "subject": "Literature in English",
+   "subject_slug": "literature-in-english",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Comparative study of themes",
+    "Satire and social criticism in African literature",
+    "The tragic hero and catharsis",
+    "Symbolism and imagery in depth",
+    "Gender perspectives in literature",
+    "Postcolonial literature and identity",
+    "Writing essays on set texts",
+    "Revision: unseen prose, poetry and drama"
+   ]
+  },
+  {
+   "subject": "Government",
+   "subject_slug": "government",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and scope of government",
+    "State, nation and sovereignty",
+    "Forms of government: monarchy and republic",
+    "Democracy: meaning, features and challenges",
+    "Constitution: meaning, types and functions",
+    "Arms of government and separation of powers",
+    "Political parties and party systems",
+    "Elections and electoral systems"
+   ]
+  },
+  {
+   "subject": "Government",
+   "subject_slug": "government",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Federalism in Nigeria",
+    "Local government in Nigeria",
+    "The legislature: National Assembly and state assemblies",
+    "The executive and the presidency",
+    "Judiciary, rule of law and judicial independence",
+    "Fundamental human rights",
+    "Pressure groups, civil society and public opinion",
+    "Political ideologies: capitalism, socialism and communism"
+   ]
+  },
+  {
+   "subject": "Government",
+   "subject_slug": "government",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Pre-colonial political systems in Nigeria",
+    "Colonial administration and indirect rule",
+    "Nigerian constitutional development",
+    "Nationalism and the struggle for independence",
+    "Political parties and elections in Nigeria since independence",
+    "Military rule and democratic transition",
+    "International organisations: UN, AU and ECOWAS",
+    "Nigeria's foreign policy"
+   ]
+  },
+  {
+   "subject": "Christian Religious Studies",
+   "subject_slug": "christian-religious-studies",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "The Bible: origin, divisions and authority",
+    "Creation and God's purpose for humanity",
+    "The Fall, God's promise and Abraham",
+    "Moses, the Exodus and the Ten Commandments",
+    "Kings of Israel: Samuel, Saul, David and Solomon",
+    "Prophets Elijah and Elisha",
+    "Birth and early life of Jesus",
+    "Parables of Jesus"
+   ]
+  },
+  {
+   "subject": "Christian Religious Studies",
+   "subject_slug": "christian-religious-studies",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Miracles of Jesus",
+    "Sermon on the Mount",
+    "Discipleship and the call of the apostles",
+    "Passion, death and resurrection of Jesus",
+    "Holy Spirit, Pentecost and the early church",
+    "Paul's conversion and missionary journeys",
+    "Christian living: love, forgiveness and honesty",
+    "Christian view of family, marriage and citizenship"
+   ]
+  },
+  {
+   "subject": "Christian Religious Studies",
+   "subject_slug": "christian-religious-studies",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Christianity in Nigeria: missions and indigenous churches",
+    "Church denominations, worship and ecumenism",
+    "Christian response to corruption, poverty and injustice",
+    "Prayer, worship and spiritual disciplines",
+    "Christian ethics: work, honesty and sexual morality",
+    "Death, judgement and Christian hope",
+    "Religious tolerance and peaceful coexistence",
+    "Christian leadership, service and contemporary issues"
+   ]
+  },
+  {
+   "subject": "Islamic Religious Studies",
+   "subject_slug": "islamic-religious-studies",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "The Qur'an: revelation, compilation and authority",
+    "Hadith and Sunnah of the Prophet",
+    "Tawhid and the pillars of Islam",
+    "Salah: prayer, purity and congregation",
+    "Zakat, charity and care for the poor",
+    "Sawm: fasting in Ramadan",
+    "Life of Prophet Muhammad in Makkah",
+    "Hijrah and the Madinan community"
+   ]
+  },
+  {
+   "subject": "Islamic Religious Studies",
+   "subject_slug": "islamic-religious-studies",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "The rightly guided caliphs",
+    "Umayyad and Abbasid contributions to civilisation",
+    "Islam in West Africa and Nigeria",
+    "Shariah: sources, objectives and application",
+    "Family, marriage and inheritance in Islam",
+    "Islamic economics: trade, riba and social justice",
+    "Sokoto Caliphate and Usman dan Fodio",
+    "Islamic education and scholarship"
+   ]
+  },
+  {
+   "subject": "Islamic Religious Studies",
+   "subject_slug": "islamic-religious-studies",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Islam and contemporary social issues",
+    "Religious tolerance and interfaith relations",
+    "Islamic political system and shura",
+    "Women in Islam: rights, education and leadership",
+    "Environment and social justice in Islam",
+    "Da'wah: calling to Islam with wisdom",
+    "Islamic civilisation: science, arts and architecture",
+    "Muslim community development and leadership"
+   ]
+  },
+  {
+   "subject": "History",
+   "subject_slug": "history",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning, sources and importance of history",
+    "Early humans and the Stone Age in Nigeria",
+    "Ancient Nok, Ife and Benin civilisations",
+    "Hausa states and Kanem-Bornu",
+    "Yoruba kingdoms: Oyo, Ife and Ijebu",
+    "Igbo society, Nri and Arochukwu",
+    "Trans-Saharan trade and West African commerce",
+    "Trans-Atlantic slave trade and its impact"
+   ]
+  },
+  {
+   "subject": "History",
+   "subject_slug": "history",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "European contact, missions and legitimate trade",
+    "Colonial conquest and amalgamation of Nigeria",
+    "Indirect rule and colonial economy",
+    "Nationalism and independence movements",
+    "First Republic, crises and military intervention",
+    "Nigerian Civil War 1967 to 1970",
+    "Military regimes and transition programmes",
+    "Fourth Republic and democratic development since 1999"
+   ]
+  },
+  {
+   "subject": "History",
+   "subject_slug": "history",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "West African empires: Ghana, Mali and Songhai",
+    "Ancient Egypt, Axum and African civilisations",
+    "Partition of Africa and Berlin Conference",
+    "Decolonisation of Africa",
+    "Pan-Africanism and the African Union",
+    "Cold War and Africa",
+    "Globalisation, oil economy and modern Nigeria",
+    "Historical heritage, museums and research skills"
+   ]
+  },
+  {
+   "subject": "Geography",
+   "subject_slug": "geography",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning and branches of geography",
+    "Earth: shape, rotation, revolution and seasons",
+    "Maps: scale, direction, grid references and symbols",
+    "Relief and landforms",
+    "Weather and climate: elements and instruments",
+    "Rocks: types, formation and uses",
+    "Rivers: erosion, transportation and deposition",
+    "Population distribution and density in Nigeria"
+   ]
+  },
+  {
+   "subject": "Geography",
+   "subject_slug": "geography",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Climate types and seasons in Nigeria",
+    "Vegetation zones of Nigeria",
+    "Soil formation, types and erosion",
+    "Agriculture in Nigeria: types, problems and prospects",
+    "Mineral and energy resources of Nigeria",
+    "Industries and industrial location in Nigeria",
+    "Transport and trade in Nigeria",
+    "Settlements and urbanisation"
+   ]
+  },
+  {
+   "subject": "Geography",
+   "subject_slug": "geography",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Environmental hazards: desertification, flooding and erosion",
+    "Climate change impacts and adaptation in Nigeria",
+    "Map interpretation: relief, drainage and settlement",
+    "Statistical diagrams and population data",
+    "Regional geography: Niger Delta and Middle Belt",
+    "World climates and biomes",
+    "International trade, ECOWAS and globalisation",
+    "Fieldwork, GIS and remote sensing"
+   ]
+  },
+  {
+   "subject": "Economics",
+   "subject_slug": "economics",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Basic concepts: scarcity, choice and opportunity cost",
+    "Economic systems",
+    "Demand",
+    "Supply",
+    "Price determination and market equilibrium",
+    "Production and factors of production",
+    "Division of labour and specialisation",
+    "Consumer behaviour: utility and rational choice"
+   ]
+  },
+  {
+   "subject": "Economics",
+   "subject_slug": "economics",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Market structures",
+    "Costs and revenue of the firm",
+    "Money and banking",
+    "Inflation",
+    "Unemployment",
+    "National income",
+    "Public finance and taxation",
+    "Agriculture and industrialisation in Nigeria"
+   ]
+  },
+  {
+   "subject": "Economics",
+   "subject_slug": "economics",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "International trade",
+    "Balance of payments",
+    "Exchange rates and foreign exchange",
+    "Economic growth and development",
+    "Economic integration and ECOWAS",
+    "Petroleum and the Nigerian economy",
+    "Poverty, income distribution and social welfare",
+    "Fiscal and monetary policy"
+   ]
+  },
+  {
+   "subject": "Commerce",
+   "subject_slug": "commerce",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Introduction to commerce",
+    "Home and foreign trade",
+    "Aids to trade",
+    "Retail trade",
+    "Wholesale trade",
+    "Business units: sole proprietorship and partnership",
+    "Limited liability companies",
+    "Cooperative societies and public enterprises"
+   ]
+  },
+  {
+   "subject": "Commerce",
+   "subject_slug": "commerce",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Transport in commerce",
+    "Warehousing",
+    "Insurance",
+    "Banking and finance in commerce",
+    "Advertising and sales promotion",
+    "Business documents in home trade",
+    "Consumer protection",
+    "E-commerce and ICT in commerce"
+   ]
+  },
+  {
+   "subject": "Commerce",
+   "subject_slug": "commerce",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Foreign trade documents and procedures",
+    "Customs, ports and trade policy",
+    "Stock exchange and capital market",
+    "Money market and financial institutions",
+    "Sources of business finance",
+    "Entrepreneurship and small businesses",
+    "Trade associations and chambers of commerce",
+    "Contract and sale of goods"
+   ]
+  },
+  {
+   "subject": "Financial Accounting",
+   "subject_slug": "financial-accounting",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Introduction to bookkeeping and accounting",
+    "Source documents and books of original entry",
+    "Double entry and ledger accounts",
+    "Trial balance and errors",
+    "Cash book",
+    "Petty cash book and imprest system",
+    "Trading and profit and loss account",
+    "Balance sheet (statement of financial position)"
+   ]
+  },
+  {
+   "subject": "Financial Accounting",
+   "subject_slug": "financial-accounting",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Bank reconciliation statement",
+    "Correction of errors and suspense account",
+    "Depreciation of fixed assets",
+    "Bad debts and provision for doubtful debts",
+    "Accruals, prepayments and adjustments",
+    "Control accounts",
+    "Incomplete records and single entry",
+    "Partnership accounts: appropriation"
+   ]
+  },
+  {
+   "subject": "Financial Accounting",
+   "subject_slug": "financial-accounting",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Partnership goodwill, admission and dissolution",
+    "Limited company accounts",
+    "Manufacturing accounts",
+    "Departmental and branch accounts",
+    "Not-for-profit organisations",
+    "Ratio analysis and interpretation",
+    "Cash flow statement",
+    "Consignment and joint venture accounts"
+   ]
+  },
+  {
+   "subject": "Marketing",
+   "subject_slug": "marketing",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Introduction to marketing",
+    "Marketing environment",
+    "Consumer behaviour",
+    "Market segmentation, targeting and positioning",
+    "Product and branding",
+    "Pricing strategies",
+    "Place: distribution channels",
+    "Promotion mix basics"
+   ]
+  },
+  {
+   "subject": "Marketing",
+   "subject_slug": "marketing",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Extended marketing mix for services",
+    "Product life cycle",
+    "Packaging, labelling and product support",
+    "Advertising media and message",
+    "Personal selling and salesforce management",
+    "Sales promotion and public relations",
+    "Market research",
+    "E-marketing and social media"
+   ]
+  },
+  {
+   "subject": "Marketing",
+   "subject_slug": "marketing",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Marketing planning and strategy",
+    "SWOT and competitor analysis",
+    "Services marketing and customer satisfaction",
+    "Retail and wholesale marketing",
+    "International marketing and exporting",
+    "Marketing ethics and consumer protection",
+    "Customer relationship management and service quality",
+    "Marketing careers, entrepreneurship and digital analytics"
+   ]
+  },
+  {
+   "subject": "Civic Education",
+   "subject_slug": "ss-civic-education",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Citizenship and national identity",
+    "Rights, duties and obligations of citizens",
+    "Constitution and rule of law",
+    "Democracy and democratic values",
+    "Human rights and protection",
+    "National values: integrity, honesty and discipline",
+    "Cultism and social vices prevention",
+    "Drug abuse and prevention"
+   ]
+  },
+  {
+   "subject": "Civic Education",
+   "subject_slug": "ss-civic-education",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Electoral process and INEC",
+    "Political parties and pressure groups",
+    "Arms and tiers of government and federalism",
+    "Public service and civil service",
+    "Conflict resolution and peaceful coexistence",
+    "Youth empowerment and employment",
+    "Environmental sanitation and civic responsibility",
+    "Road safety and public order"
+   ]
+  },
+  {
+   "subject": "Civic Education",
+   "subject_slug": "ss-civic-education",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Nigerian constitutional development",
+    "Federalism, revenue allocation and resource control",
+    "Human trafficking and child protection",
+    "Corruption and anti-corruption agencies",
+    "International organisations: UN, AU and ECOWAS",
+    "Peacebuilding, national unity and integration",
+    "Gender, social inclusion and disability rights",
+    "Civic engagement and political participation"
+   ]
+  },
+  {
+   "subject": "Computer Studies",
+   "subject_slug": "computer-studies",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Introduction, history and generations of computers",
+    "Computer hardware components",
+    "Software: system and application",
+    "Data representation and number systems",
+    "Input and output devices",
+    "Storage devices and media",
+    "Operating systems and file management",
+    "Word processing and presentation basics"
+   ]
+  },
+  {
+   "subject": "Computer Studies",
+   "subject_slug": "computer-studies",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Spreadsheet applications",
+    "Database concepts",
+    "Internet and World Wide Web",
+    "Computer networks",
+    "Algorithms and flowcharts",
+    "Programming languages and basics",
+    "Computer security, ethics and viruses",
+    "Data communication and cloud services"
+   ]
+  },
+  {
+   "subject": "Computer Studies",
+   "subject_slug": "computer-studies",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Advanced programming and problem solving",
+    "Database design and SQL basics",
+    "Web design with HTML and CSS",
+    "System development life cycle",
+    "Artificial intelligence and emerging technologies",
+    "Computer maintenance and troubleshooting",
+    "Logic gates and Boolean algebra",
+    "ICT careers and entrepreneurship"
+   ]
+  },
+  {
+   "subject": "Data Processing",
+   "subject_slug": "data-processing",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Introduction to data processing",
+    "Data sources, types and quality",
+    "Data collection methods",
+    "Data entry, validation and verification",
+    "File organisation and storage",
+    "Word processing for data presentation",
+    "Spreadsheet basics and formulas",
+    "Charts and data presentation"
+   ]
+  },
+  {
+   "subject": "Data Processing",
+   "subject_slug": "data-processing",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Database management: tables and queries",
+    "Sorting, filtering and pivot analysis",
+    "Statistical functions and data analysis",
+    "Data security, backup and recovery",
+    "Internet data, cloud storage and collaboration",
+    "Mail merge, reports and business documents",
+    "Data quality, errors and cleansing",
+    "ICT tools for business records"
+   ]
+  },
+  {
+   "subject": "Data Processing",
+   "subject_slug": "data-processing",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Advanced spreadsheet modelling",
+    "Database design, relationships and integrity",
+    "Data visualisation and dashboards",
+    "Big data and data analytics",
+    "Data protection, privacy and ethics",
+    "Business information systems",
+    "E-commerce data and point-of-sale analytics",
+    "Project: processing school or business data"
+   ]
+  },
+  {
+   "subject": "Agricultural Science",
+   "subject_slug": "ss-agricultural-science",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning, branches and importance of agriculture",
+    "Land tenure and land use in Nigeria",
+    "Soil formation, types and properties",
+    "Soil fertility, manures and fertilisers",
+    "Farm tools, implements and machinery",
+    "Simple farm structures and storage",
+    "Classification and importance of crops",
+    "Crop production practices: land preparation to harvesting"
+   ]
+  },
+  {
+   "subject": "Agricultural Science",
+   "subject_slug": "ss-agricultural-science",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Weeds and weed control",
+    "Pests and diseases of crops",
+    "Livestock classification, breeds and systems",
+    "Animal nutrition and feeds",
+    "Animal health, diseases and parasites",
+    "Pasture, forage and rangeland management",
+    "Irrigation, drainage and water management",
+    "Farm records, accounts and budgeting"
+   ]
+  },
+  {
+   "subject": "Agricultural Science",
+   "subject_slug": "ss-agricultural-science",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Agricultural economics: demand, supply and price",
+    "Agricultural marketing and cooperatives",
+    "Agricultural extension and rural development",
+    "Farm mechanisation and appropriate technology",
+    "Fisheries and aquaculture",
+    "Forestry, wildlife and environmental conservation",
+    "Climate change, erosion and sustainable farming",
+    "Farm planning, budgeting and agricultural policies"
+   ]
+  },
+  {
+   "subject": "Food and Nutrition",
+   "subject_slug": "food-and-nutrition",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning, scope and careers in food and nutrition",
+    "Food groups and classes of nutrients",
+    "Carbohydrates: sources, functions and deficiency",
+    "Proteins: sources, functions and deficiency",
+    "Fats and oils: sources, functions and health",
+    "Vitamins, minerals and water",
+    "Balanced diet and meal planning",
+    "Kitchen safety, hygiene and sanitation"
+   ]
+  },
+  {
+   "subject": "Food and Nutrition",
+   "subject_slug": "food-and-nutrition",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Cereals, roots and tubers as food commodities",
+    "Legumes, fruits and vegetables",
+    "Meat, fish, eggs and milk",
+    "Cooking methods and nutrient retention",
+    "Food preservation and storage",
+    "Food spoilage, poisoning and quality control",
+    "Special diets for vulnerable groups",
+    "Kitchen equipment, layout and labour saving"
+   ]
+  },
+  {
+   "subject": "Food and Nutrition",
+   "subject_slug": "food-and-nutrition",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Diet-related diseases and healthy eating",
+    "Food additives, labelling and consumer protection",
+    "Catering, food service and hospitality",
+    "Menu planning, costing and portion control",
+    "Food hygiene laws and inspection",
+    "Nutrition education and community health",
+    "Food processing, packaging and entrepreneurship",
+    "Practical meal production and project work"
+   ]
+  },
+  {
+   "subject": "Technical Drawing",
+   "subject_slug": "technical-drawing",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Drawing instruments, materials and care",
+    "Lettering, line types and title blocks",
+    "Plane geometry constructions",
+    "Angles, triangles and their construction",
+    "Quadrilaterals and regular polygons",
+    "Circles, tangents and arcs",
+    "Scales and dimensioning",
+    "Orthographic projection: first and third angle"
+   ]
+  },
+  {
+   "subject": "Technical Drawing",
+   "subject_slug": "technical-drawing",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Isometric drawing",
+    "Oblique projection",
+    "Sectional views",
+    "Auxiliary views",
+    "Intersections and developments",
+    "Conic sections: ellipse, parabola, hyperbola",
+    "Loci: mechanisms and moving points",
+    "Building drawing: plans, symbols and elevations"
+   ]
+  },
+  {
+   "subject": "Technical Drawing",
+   "subject_slug": "technical-drawing",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Perspective drawing",
+    "Assembly and detail drawings",
+    "Screw threads, bolts and nuts",
+    "Gears, cams and linkages in drawing",
+    "Electrical and electronic symbols and circuit diagrams",
+    "Roof, foundation and structural details",
+    "Blueprint reading, estimating and setting out",
+    "Design project: brief, sketches and presentation"
+   ]
+  },
+  {
+   "subject": "Visual Art",
+   "subject_slug": "visual-art",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning, branches and careers in visual art",
+    "Elements of art: line, shape, form, colour, texture, space, value",
+    "Principles of design: balance, rhythm, emphasis, unity, contrast",
+    "Drawing and shading techniques",
+    "Colour theory and colour mixing",
+    "Painting media and techniques",
+    "Nigerian traditional art forms",
+    "Art appreciation and criticism"
+   ]
+  },
+  {
+   "subject": "Visual Art",
+   "subject_slug": "visual-art",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Sculpture: carving, modelling and casting",
+    "Ceramics: pottery techniques and firing",
+    "Textile design: tie-dye, batik and weaving",
+    "Printmaking techniques",
+    "Graphic design, lettering and poster design",
+    "Photography and digital art",
+    "Art history: Nok, Ife, Benin and Igbo-Ukwu",
+    "Museums, galleries and cultural heritage"
+   ]
+  },
+  {
+   "subject": "Visual Art",
+   "subject_slug": "visual-art",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Composition: still life and life drawing",
+    "Mural, mosaic and public art",
+    "Advertising, packaging and branding design",
+    "Fashion, costume and textile surface design",
+    "Interior, product and environmental design",
+    "Contemporary Nigerian artists and movements",
+    "Exhibition, portfolio and art presentation",
+    "Art business, copyright and professional practice"
+   ]
+  },
+  {
+   "subject": "Music",
+   "subject_slug": "music",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning, branches and careers in music",
+    "Sound, pitch and staff notation",
+    "Rhythm, metre and time signatures",
+    "Major scales and scale degrees",
+    "Intervals: measuring pitch distance",
+    "Nigerian traditional instruments",
+    "Singing, voice production and choral skills",
+    "Listening, appreciation and musical forms in everyday life"
+   ]
+  },
+  {
+   "subject": "Music",
+   "subject_slug": "music",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Minor scales and key signatures",
+    "Chords, triads and inversions",
+    "Melody writing and phrasing",
+    "Harmony, cadences and part writing basics",
+    "Musical forms: binary, ternary, rondo, variation",
+    "African and Nigerian popular music styles",
+    "Orchestral, band and ensemble instruments",
+    "Music technology, recording and production"
+   ]
+  },
+  {
+   "subject": "Music",
+   "subject_slug": "music",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Modulation and transposition",
+    "Counterpoint and part writing",
+    "Composition and arrangement techniques",
+    "History of Western music periods",
+    "Nigerian art music composers and choral traditions",
+    "Performance practice, conducting and ensemble skills",
+    "Music business, copyright and digital distribution",
+    "Aural skills, sight singing and WAEC practical preparation"
+   ]
+  },
+  {
+   "subject": "French",
+   "subject_slug": "ss-french",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Se présenter: greetings and introductions",
+    "La famille et les descriptions",
+    "Les nombres, les dates et l'heure",
+    "L'école et la classe",
+    "Le présent: être, avoir et verbes en -er",
+    "Articles, gender and plurals",
+    "La maison et les pièces",
+    "Les loisirs, les sports et les goûts"
+   ]
+  },
+  {
+   "subject": "French",
+   "subject_slug": "ss-french",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Le passé composé",
+    "Le futur proche et le futur simple",
+    "L'imparfait et la description au passé",
+    "Les pronoms COD et COI",
+    "Le comparatif et le superlatif",
+    "Au marché: nourriture et achats",
+    "La santé et le corps humain",
+    "Voyages, transports et directions"
+   ]
+  },
+  {
+   "subject": "French",
+   "subject_slug": "ss-french",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Le subjonctif: introduction",
+    "Le conditionnel et les hypothèses",
+    "Les pronoms relatifs: qui, que, où, dont",
+    "Le discours rapporté",
+    "L'environnement et les problèmes sociaux",
+    "Le travail, les métiers et l'avenir",
+    "Culture francophone et littérature",
+    "Rédaction, compréhension et préparation à l'examen"
+   ]
+  },
+  {
+   "subject": "Yoruba Language",
+   "subject_slug": "yoruba-language",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Èdè Yorùbá: ìfihàn àti àmì ohùn (tones and introduction)",
+    "Alfabẹ́ẹ̀tì àti ìró Yorùbá (alphabet and sounds)",
+    "Ẹ̀yà ọ̀rọ̀: orúkọ, ọ̀rọ̀-ìṣe, àpèjúwe (parts of speech)",
+    "Ìkíni àti ìfihàn ara (greetings and self-introduction)",
+    "Ìdílé, ilé àti àyíká (family, home and environment)",
+    "Oúnjẹ, ọjà àti ìṣòwò (food, market and trading)",
+    "Àṣà ìbílẹ̀: aṣọ, ìlù àti eré (clothing, drums, entertainment)",
+    "Àlọ́ àti ìtàn àròsọ (folktales and oral narratives)"
+   ]
+  },
+  {
+   "subject": "Yoruba Language",
+   "subject_slug": "yoruba-language",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Gbólóhùn Yorùbá (sentence structure)",
+    "Àfihàn ìgbà: ń, ti, máa, yóò (tense/aspect markers)",
+    "Òwe Yorùbá (proverbs)",
+    "Àròkọ Yorùbá (essay writing)",
+    "Ewì Yorùbá (poetry: oríkì, ijálá, ẹ̀sà)",
+    "Eré oníṣe (drama and theatre)",
+    "Ìgbéyàwó, ìsọmọlórúkọ àti ayẹyẹ (marriage, naming, celebrations)",
+    "Ìsìn ìbílẹ̀ àti ọdún (traditional religion and festivals)"
+   ]
+  },
+  {
+   "subject": "Yoruba Language",
+   "subject_slug": "yoruba-language",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Ìtumọ̀-èdè: Yorùbá sí Gẹ̀ẹ́sì (translation)",
+    "Ìjíròrò àti ìfọ̀rọ̀wánilẹ́nuwò (debate and interview)",
+    "Lẹ́tà àti ìròyìn (letter and report writing)",
+    "Ònkọ̀wé Yorùbá (Yorùbá authors and literature)",
+    "Ìtàn Yorùbá (Yorùbá history and kingdoms)",
+    "Èdè Yorùbá ní àwùjọ òde-òní (Yorùbá in modern society)",
+    "Ìṣàyẹ̀wò lítírésọ̀ (literary analysis)",
+    "Ìmúrasílẹ̀ fún ìdánwò Yorùbá (examination preparation)"
+   ]
+  },
+  {
+   "subject": "Physical and Health Education",
+   "subject_slug": "ss-physical-health-education",
+   "class_level": "SS1",
+   "source_urls": [],
+   "topics": [
+    "Meaning, scope and careers in physical and health education",
+    "Components of physical fitness",
+    "Warm-up, conditioning and cool-down",
+    "Athletics: track events",
+    "Athletics: field events",
+    "Football: skills, rules and officiating",
+    "Volleyball: skills, rules and tactics",
+    "Personal hygiene, nutrition and healthy habits"
+   ]
+  },
+  {
+   "subject": "Physical and Health Education",
+   "subject_slug": "ss-physical-health-education",
+   "class_level": "SS2",
+   "source_urls": [],
+   "topics": [
+    "Basketball: skills, rules and tactics",
+    "Handball: skills, rules and tactics",
+    "Badminton and table tennis",
+    "Swimming and water safety",
+    "Gymnastics: floor, apparatus and safety",
+    "First aid and safety education",
+    "Communicable diseases and prevention",
+    "Drug abuse, alcohol and tobacco prevention"
+   ]
+  },
+  {
+   "subject": "Physical and Health Education",
+   "subject_slug": "ss-physical-health-education",
+   "class_level": "SS3",
+   "source_urls": [],
+   "topics": [
+    "Training principles and periodisation",
+    "Sports injuries: prevention, treatment, rehabilitation",
+    "Officiating, sports administration and organisation",
+    "Recreation, leisure and outdoor education",
+    "Environmental and community health",
+    "Family life and reproductive health education",
+    "HIV, STIs and non-communicable diseases",
+    "Sports marketing, media and careers in sport"
+   ]
+  }
+ ]
+}

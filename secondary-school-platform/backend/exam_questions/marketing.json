@@ -1,0 +1,457 @@
+{
+  "label": "Original practice questions in WAEC style - not past questions",
+  "subject": "Marketing",
+  "subject_slug": "marketing",
+  "questions": [
+    {
+      "id": "marketing-waec-001",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Marketing basics",
+      "prompt": "Marketing starts with.",
+      "options": [
+        "production",
+        "customer needs",
+        "selling",
+        "advertising"
+      ],
+      "answer_index": 1,
+      "explanation": "Customer orientation defines marketing."
+    },
+    {
+      "id": "marketing-waec-002",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Environment",
+      "prompt": "Inflation is which environmental force?",
+      "options": [
+        "economic macro force",
+        "micro force",
+        "internal strength",
+        "supplier factor"
+      ],
+      "answer_index": 0,
+      "explanation": "Economy is macro environment."
+    },
+    {
+      "id": "marketing-waec-003",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Consumer behaviour",
+      "prompt": "Reference group influence is.",
+      "options": [
+        "personal factor only",
+        "legal factor",
+        "technological factor",
+        "social factor"
+      ],
+      "answer_index": 3,
+      "explanation": "Groups influence behaviour socially."
+    },
+    {
+      "id": "marketing-waec-004",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Segmentation",
+      "prompt": "Dividing market by age is.",
+      "options": [
+        "geographic segmentation",
+        "behavioural segmentation",
+        "demographic segmentation",
+        "psychographic segmentation"
+      ],
+      "answer_index": 2,
+      "explanation": "Age is demographic variable."
+    },
+    {
+      "id": "marketing-waec-005",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Product",
+      "prompt": "Core product of soap is.",
+      "options": [
+        "packaging",
+        "cleanliness benefit",
+        "brand name",
+        "warranty"
+      ],
+      "answer_index": 1,
+      "explanation": "Core benefit satisfies need."
+    },
+    {
+      "id": "marketing-waec-006",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Pricing",
+      "prompt": "Low initial price to gain share is.",
+      "options": [
+        "penetration pricing",
+        "skimming",
+        "prestige pricing",
+        "cost-plus"
+      ],
+      "answer_index": 0,
+      "explanation": "Penetration enters market quickly."
+    },
+    {
+      "id": "marketing-waec-007",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Distribution",
+      "prompt": "Intensive distribution suits.",
+      "options": [
+        "luxury cars",
+        "industrial machines",
+        "specialty goods",
+        "convenience goods"
+      ],
+      "answer_index": 3,
+      "explanation": "Wide availability for frequent purchases."
+    },
+    {
+      "id": "marketing-waec-008",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Promotion",
+      "prompt": "Push strategy promotes to.",
+      "options": [
+        "final consumers only",
+        "government",
+        "intermediaries",
+        "competitors"
+      ],
+      "answer_index": 2,
+      "explanation": "Trade push through channel."
+    },
+    {
+      "id": "marketing-waec-009",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Services",
+      "prompt": "Service perishability means.",
+      "options": [
+        "service is tangible",
+        "unused capacity cannot be stored",
+        "quality never varies",
+        "production separate from consumption"
+      ],
+      "answer_index": 1,
+      "explanation": "Capacity lost if unused."
+    },
+    {
+      "id": "marketing-waec-010",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Life cycle",
+      "prompt": "Rapid sales growth and competitor entry indicate.",
+      "options": [
+        "growth stage",
+        "introduction",
+        "decline",
+        "maturity only"
+      ],
+      "answer_index": 0,
+      "explanation": "Growth characteristics."
+    },
+    {
+      "id": "marketing-waec-011",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Packaging",
+      "prompt": "Labelling should show.",
+      "options": [
+        "advertising budget",
+        "competitor price",
+        "factory rent",
+        "expiry date"
+      ],
+      "answer_index": 3,
+      "explanation": "Consumer safety information."
+    },
+    {
+      "id": "marketing-waec-012",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Advertising",
+      "prompt": "AIDA final stage is.",
+      "options": [
+        "attention",
+        "interest",
+        "action",
+        "desire"
+      ],
+      "answer_index": 2,
+      "explanation": "Action prompts purchase."
+    },
+    {
+      "id": "marketing-waec-013",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Personal selling",
+      "prompt": "Prospecting means.",
+      "options": [
+        "closing sale",
+        "identifying potential customers",
+        "handling objections",
+        "follow-up"
+      ],
+      "answer_index": 1,
+      "explanation": "First selling step."
+    },
+    {
+      "id": "marketing-waec-014",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Sales promotion",
+      "prompt": "Free sample is.",
+      "options": [
+        "sales promotion",
+        "public relations",
+        "advertising medium",
+        "personal selling"
+      ],
+      "answer_index": 0,
+      "explanation": "Incentive for trial."
+    },
+    {
+      "id": "marketing-waec-015",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Market research",
+      "prompt": "Primary data is collected.",
+      "options": [
+        "from old records",
+        "from textbooks only",
+        "by guessing",
+        "firsthand for research"
+      ],
+      "answer_index": 3,
+      "explanation": "Original collection."
+    },
+    {
+      "id": "marketing-waec-016",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "E-marketing",
+      "prompt": "Conversion rate measures.",
+      "options": [
+        "total followers",
+        "advert views only",
+        "visitors taking desired action",
+        "website size"
+      ],
+      "answer_index": 2,
+      "explanation": "Action percentage."
+    },
+    {
+      "id": "marketing-waec-017",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Planning",
+      "prompt": "SMART objective must be.",
+      "options": [
+        "vague",
+        "measurable",
+        "unachievable",
+        "secret"
+      ],
+      "answer_index": 1,
+      "explanation": "Measurability enables control."
+    },
+    {
+      "id": "marketing-waec-018",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "SWOT",
+      "prompt": "Opportunity is.",
+      "options": [
+        "external favourable factor",
+        "internal strength",
+        "internal weakness",
+        "external threat"
+      ],
+      "answer_index": 0,
+      "explanation": "External positive force."
+    },
+    {
+      "id": "marketing-waec-019",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Service quality",
+      "prompt": "Reliability means.",
+      "options": [
+        "beautiful premises",
+        "low price",
+        "frequent advertising",
+        "performing promised service accurately"
+      ],
+      "answer_index": 3,
+      "explanation": "Dependable performance."
+    },
+    {
+      "id": "marketing-waec-020",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Retail",
+      "prompt": "Franchising grants right to use.",
+      "options": [
+        "government office",
+        "competitor stock",
+        "brand and business system",
+        "customs licence"
+      ],
+      "answer_index": 2,
+      "explanation": "Licensed business format."
+    },
+    {
+      "id": "marketing-waec-021",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "International marketing",
+      "prompt": "Licensing earns.",
+      "options": [
+        "dividend",
+        "royalty",
+        "interest",
+        "rent"
+      ],
+      "answer_index": 1,
+      "explanation": "Licensee pays royalty."
+    },
+    {
+      "id": "marketing-waec-022",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Ethics",
+      "prompt": "Bait-and-switch is.",
+      "options": [
+        "unethical deceptive practice",
+        "ethical pricing",
+        "consumer right",
+        "public relations"
+      ],
+      "answer_index": 0,
+      "explanation": "Deceptive lure tactic."
+    },
+    {
+      "id": "marketing-waec-023",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "CRM",
+      "prompt": "Customer lifetime value estimates.",
+      "options": [
+        "single purchase price",
+        "advertising cost only",
+        "number of followers",
+        "profit over relationship"
+      ],
+      "answer_index": 3,
+      "explanation": "Long-term customer worth."
+    },
+    {
+      "id": "marketing-waec-024",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Careers",
+      "prompt": "Brand manager is responsible for.",
+      "options": [
+        "auditing accounts",
+        "manufacturing only",
+        "developing and promoting brand",
+        "customs clearance"
+      ],
+      "answer_index": 2,
+      "explanation": "Brand stewardship role."
+    },
+    {
+      "id": "marketing-waec-025",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Pricing",
+      "prompt": "Mark-up is profit as percentage of.",
+      "options": [
+        "selling price",
+        "cost",
+        "sales volume",
+        "capital"
+      ],
+      "answer_index": 1,
+      "explanation": "Cost base calculation."
+    },
+    {
+      "id": "marketing-waec-026",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Distribution",
+      "prompt": "Exclusive distribution grants.",
+      "options": [
+        "sole rights in territory",
+        "many outlets",
+        "no outlets",
+        "online only"
+      ],
+      "answer_index": 0,
+      "explanation": "Single authorised seller."
+    },
+    {
+      "id": "marketing-waec-027",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Promotion",
+      "prompt": "Public relations builds.",
+      "options": [
+        "immediate discount",
+        "personal selling",
+        "distribution",
+        "goodwill"
+      ],
+      "answer_index": 3,
+      "explanation": "Reputation management."
+    },
+    {
+      "id": "marketing-waec-028",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Segmentation",
+      "prompt": "Positioning creates.",
+      "options": [
+        "new factory",
+        "lower cost always",
+        "distinct image in customers minds",
+        "government approval"
+      ],
+      "answer_index": 2,
+      "explanation": "Perceived differentiation."
+    },
+    {
+      "id": "marketing-waec-029",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Product",
+      "prompt": "Trademark provides.",
+      "options": [
+        "packaging material",
+        "legal brand protection",
+        "price discount",
+        "distribution channel"
+      ],
+      "answer_index": 1,
+      "explanation": "Legal ownership protection."
+    },
+    {
+      "id": "marketing-waec-030",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Analytics",
+      "prompt": "Cost per acquisition is marketing cost divided by.",
+      "options": [
+        "new customers acquired",
+        "total revenue",
+        "followers",
+        "website visits"
+      ],
+      "answer_index": 0,
+      "explanation": "Acquisition efficiency metric."
+    }
+  ]
+}

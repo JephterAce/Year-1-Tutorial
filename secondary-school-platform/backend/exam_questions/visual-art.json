@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "Visual Art",
+ "subject_slug": "visual-art",
+ "questions": [
+  {
+   "id": "var-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Elements",
+   "prompt": "Which element is surface quality?",
+   "options": [
+    "Texture",
+    "Line",
+    "Shape",
+    "Space"
+   ],
+   "answer_index": 0,
+   "explanation": "Texture is rough/smooth surface."
+  },
+  {
+   "id": "var-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Principles",
+   "prompt": "Focal point is created by",
+   "options": [
+    "unity only",
+    "pattern",
+    "proportion",
+    "emphasis"
+   ],
+   "answer_index": 3,
+   "explanation": "Emphasis attracts attention."
+  },
+  {
+   "id": "var-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Drawing",
+   "prompt": "Cross-hatching builds tone by",
+   "options": [
+    "blending",
+    "washing",
+    "crossed lines",
+    "dots"
+   ],
+   "answer_index": 2,
+   "explanation": "Crossed parallel lines darken tone."
+  },
+  {
+   "id": "var-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Colour",
+   "prompt": "Secondary colours are",
+   "options": [
+    "pink, brown, gold",
+    "orange, green, violet",
+    "red, blue, yellow",
+    "black, white, grey"
+   ],
+   "answer_index": 1,
+   "explanation": "Mixed from primaries."
+  },
+  {
+   "id": "var-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Painting",
+   "prompt": "Watercolour is characteristically",
+   "options": [
+    "transparent",
+    "thick impasto",
+    "metallic",
+    "dry"
+   ],
+   "answer_index": 0,
+   "explanation": "Transparency is its hallmark."
+  },
+  {
+   "id": "var-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Traditional art",
+   "prompt": "Adire is associated with",
+   "options": [
+    "Benin bronze",
+    "Nok clay",
+    "Hausa leather only",
+    "Yoruba resist dyeing"
+   ],
+   "answer_index": 3,
+   "explanation": "Adire is Yoruba dyed cloth."
+  },
+  {
+   "id": "var-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Criticism",
+   "prompt": "First step in criticism is",
+   "options": [
+    "pricing",
+    "selling",
+    "description",
+    "judgement"
+   ],
+   "answer_index": 2,
+   "explanation": "Describe before judging."
+  },
+  {
+   "id": "var-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Sculpture",
+   "prompt": "Carving wood is",
+   "options": [
+    "printing",
+    "subtractive",
+    "additive",
+    "casting"
+   ],
+   "answer_index": 1,
+   "explanation": "Material is removed."
+  },
+  {
+   "id": "var-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Ceramics",
+   "prompt": "Wedging clay removes",
+   "options": [
+    "air bubbles",
+    "colour",
+    "glaze",
+    "water only"
+   ],
+   "answer_index": 0,
+   "explanation": "Air removal prevents cracking."
+  },
+  {
+   "id": "var-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Textiles",
+   "prompt": "Batik resist uses",
+   "options": [
+    "sand",
+    "starch only",
+    "oil",
+    "hot wax"
+   ],
+   "answer_index": 3,
+   "explanation": "Wax blocks dye."
+  },
+  {
+   "id": "var-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Printmaking",
+   "prompt": "Linocut image prints",
+   "options": [
+    "upside down always",
+    "in colour only",
+    "reversed",
+    "same"
+   ],
+   "answer_index": 2,
+   "explanation": "Matrix reverses image."
+  },
+  {
+   "id": "var-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Graphics",
+   "prompt": "Poster headline must be",
+   "options": [
+    "decorative only",
+    "readable at distance",
+    "tiny",
+    "hidden"
+   ],
+   "answer_index": 1,
+   "explanation": "Distance legibility is essential."
+  },
+  {
+   "id": "var-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Photography",
+   "prompt": "Exposure depends on aperture, shutter and",
+   "options": [
+    "ISO",
+    "tripod colour",
+    "frame",
+    "caption"
+   ],
+   "answer_index": 0,
+   "explanation": "ISO is sensitivity."
+  },
+  {
+   "id": "var-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Art history",
+   "prompt": "Nok sculptures are made of",
+   "options": [
+    "bronze",
+    "ivory",
+    "glass",
+    "terracotta"
+   ],
+   "answer_index": 3,
+   "explanation": "Nok heads are fired clay."
+  },
+  {
+   "id": "var-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Museums",
+   "prompt": "Conservation aims to",
+   "options": [
+    "copy objects",
+    "hide objects",
+    "preserve objects",
+    "sell objects"
+   ],
+   "answer_index": 2,
+   "explanation": "Preservation for future."
+  },
+  {
+   "id": "var-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Still life",
+   "prompt": "Still life depicts",
+   "options": [
+    "landscapes",
+    "inanimate objects",
+    "battles",
+    "portraits only"
+   ],
+   "answer_index": 1,
+   "explanation": "Objects arranged for study."
+  },
+  {
+   "id": "var-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Mural",
+   "prompt": "Mosaic image pieces are",
+   "options": [
+    "tesserae",
+    "pixels",
+    "threads",
+    "beads only"
+   ],
+   "answer_index": 0,
+   "explanation": "Tesserae compose mosaic."
+  },
+  {
+   "id": "var-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Advertising",
+   "prompt": "Brand identity includes logo, colour and",
+   "options": [
+    "weather",
+    "soil",
+    "kiln",
+    "typography"
+   ],
+   "answer_index": 3,
+   "explanation": "Type is part of identity."
+  },
+  {
+   "id": "var-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Fashion",
+   "prompt": "Pattern drafting uses",
+   "options": [
+    "paint",
+    "clay",
+    "body measurements",
+    "guesswork"
+   ],
+   "answer_index": 2,
+   "explanation": "Measurements ensure fit."
+  },
+  {
+   "id": "var-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Interior",
+   "prompt": "Ergonomics fits design to",
+   "options": [
+    "tradition",
+    "human body",
+    "budget only",
+    "colour"
+   ],
+   "answer_index": 1,
+   "explanation": "Comfort and use."
+  },
+  {
+   "id": "var-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Contemporary",
+   "prompt": "Natural synthesis blends",
+   "options": [
+    "tradition and modern techniques",
+    "oil and water",
+    "clay and bronze",
+    "text and music"
+   ],
+   "answer_index": 0,
+   "explanation": "Zaria Art Society concept."
+  },
+  {
+   "id": "var-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Portfolio",
+   "prompt": "Portfolio should show",
+   "options": [
+    "all sketches",
+    "copied work",
+    "unlabelled work",
+    "best varied work"
+   ],
+   "answer_index": 3,
+   "explanation": "Quality and variety matter."
+  },
+  {
+   "id": "var-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Business",
+   "prompt": "Copyright owner controls",
+   "options": [
+    "frame",
+    "gallery",
+    "reproduction",
+    "materials"
+   ],
+   "answer_index": 2,
+   "explanation": "Rights over copying."
+  },
+  {
+   "id": "var-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Colour",
+   "prompt": "Complement of red is",
+   "options": [
+    "violet",
+    "green",
+    "blue",
+    "yellow"
+   ],
+   "answer_index": 1,
+   "explanation": "Green opposite red."
+  },
+  {
+   "id": "var-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Design",
+   "prompt": "White space improves",
+   "options": [
+    "clarity",
+    "clutter",
+    "cost",
+    "weight"
+   ],
+   "answer_index": 0,
+   "explanation": "Space aids reading."
+  },
+  {
+   "id": "var-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Ceramics",
+   "prompt": "Bisque firing occurs",
+   "options": [
+    "after glazing",
+    "without kiln",
+    "in water",
+    "before glazing"
+   ],
+   "answer_index": 3,
+   "explanation": "First firing precedes glaze."
+  },
+  {
+   "id": "var-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Sculpture",
+   "prompt": "Relief projects from",
+   "options": [
+    "floor only",
+    "frame",
+    "background",
+    "ceiling"
+   ],
+   "answer_index": 2,
+   "explanation": "Relief attached to surface."
+  },
+  {
+   "id": "var-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Textiles",
+   "prompt": "Warp threads run",
+   "options": [
+    "in circles",
+    "lengthwise",
+    "crosswise",
+    "diagonally"
+   ],
+   "answer_index": 1,
+   "explanation": "Warp set lengthwise."
+  },
+  {
+   "id": "var-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Photography",
+   "prompt": "Rule of thirds aids",
+   "options": [
+    "composition",
+    "exposure",
+    "printing",
+    "storage"
+   ],
+   "answer_index": 0,
+   "explanation": "Placement at intersections."
+  },
+  {
+   "id": "var-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Heritage",
+   "prompt": "Restitution means",
+   "options": [
+    "sale of artefacts",
+    "copying bronzes",
+    "closing museums",
+    "return of cultural property"
+   ],
+   "answer_index": 3,
+   "explanation": "Return to origin community/country."
+  }
+ ]
+}

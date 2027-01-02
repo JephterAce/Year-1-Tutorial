@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "Technical Drawing",
+ "subject_slug": "technical-drawing",
+ "questions": [
+  {
+   "id": "tdr-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Instruments",
+   "prompt": "Which instrument draws horizontal lines on board?",
+   "options": [
+    "T-square",
+    "Compasses",
+    "Protractor",
+    "Divider"
+   ],
+   "answer_index": 0,
+   "explanation": "T-square slides on board edge."
+  },
+  {
+   "id": "tdr-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Lines",
+   "prompt": "Hidden edges are shown by",
+   "options": [
+    "dashed line",
+    "chain line",
+    "freehand",
+    "thick line"
+   ],
+   "answer_index": 0,
+   "explanation": "Dashed lines show hidden detail."
+  },
+  {
+   "id": "tdr-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Construction",
+   "prompt": "Perpendicular bisector divides line into",
+   "options": [
+    "angles",
+    "arcs",
+    "equal parts at 90 degrees",
+    "three parts"
+   ],
+   "answer_index": 2,
+   "explanation": "It bisects at right angle."
+  },
+  {
+   "id": "tdr-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Triangles",
+   "prompt": "Triangle with all sides equal is",
+   "options": [
+    "obtuse",
+    "scalene",
+    "isosceles",
+    "equilateral"
+   ],
+   "answer_index": 3,
+   "explanation": "Equilateral has equal sides."
+  },
+  {
+   "id": "tdr-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Polygons",
+   "prompt": "Regular octagon has sides numbering",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer_index": 2,
+   "explanation": "Octagon means eight."
+  },
+  {
+   "id": "tdr-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Circles",
+   "prompt": "Tangent is perpendicular to",
+   "options": [
+    "radius at contact",
+    "diameter only",
+    "arc",
+    "chord"
+   ],
+   "answer_index": 0,
+   "explanation": "Radius to tangent is 90 degrees."
+  },
+  {
+   "id": "tdr-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Scale",
+   "prompt": "Scale 1:50, 2 cm represents",
+   "options": [
+    "25 cm",
+    "200 cm",
+    "50 cm",
+    "100 cm"
+   ],
+   "answer_index": 3,
+   "explanation": "2x50=100 cm."
+  },
+  {
+   "id": "tdr-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Projection",
+   "prompt": "First angle plan is placed",
+   "options": [
+    "inside front",
+    "above front view",
+    "below front view",
+    "left always"
+   ],
+   "answer_index": 2,
+   "explanation": "First angle: plan below elevation."
+  },
+  {
+   "id": "tdr-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Isometric",
+   "prompt": "Isometric axes are at",
+   "options": [
+    "30 degrees to each other",
+    "120 degrees apart",
+    "90 degrees apart",
+    "180 degrees"
+   ],
+   "answer_index": 1,
+   "explanation": "Axes divide 360 by 3."
+  },
+  {
+   "id": "tdr-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Oblique",
+   "prompt": "Cabinet projection depth is usually",
+   "options": [
+    "half scale",
+    "double",
+    "zero",
+    "full scale"
+   ],
+   "answer_index": 0,
+   "explanation": "Half depth reduces distortion."
+  },
+  {
+   "id": "tdr-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Sections",
+   "prompt": "Hatching indicates",
+   "options": [
+    "centre",
+    "dimension",
+    "cut material",
+    "hidden edge"
+   ],
+   "answer_index": 2,
+   "explanation": "Hatch marks solid cut."
+  },
+  {
+   "id": "tdr-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Auxiliary",
+   "prompt": "Auxiliary view shows true shape of",
+   "options": [
+    "text",
+    "inclined surface",
+    "horizontal only",
+    "circle"
+   ],
+   "answer_index": 1,
+   "explanation": "Projection perpendicular to inclined face."
+  },
+  {
+   "id": "tdr-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Development",
+   "prompt": "Cone development uses",
+   "options": [
+    "radial lines",
+    "parallel lines",
+    "perspective",
+    "oblique"
+   ],
+   "answer_index": 0,
+   "explanation": "Generators radiate from apex."
+  },
+  {
+   "id": "tdr-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Conics",
+   "prompt": "Parabola is used in",
+   "options": [
+    "wheel",
+    "nut",
+    "spring",
+    "satellite dish"
+   ],
+   "answer_index": 3,
+   "explanation": "Parabolic reflector focuses signals."
+  },
+  {
+   "id": "tdr-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Loci",
+   "prompt": "Locus equidistant from two points is",
+   "options": [
+    "parallel line",
+    "ellipse",
+    "circle",
+    "perpendicular bisector"
+   ],
+   "answer_index": 3,
+   "explanation": "Points lie on perpendicular bisector."
+  },
+  {
+   "id": "tdr-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Building",
+   "prompt": "Floor plan scale commonly",
+   "options": [
+    "5:1",
+    "1:100",
+    "10:1",
+    "1:1"
+   ],
+   "answer_index": 1,
+   "explanation": "Buildings reduced to fit sheet."
+  },
+  {
+   "id": "tdr-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Perspective",
+   "prompt": "Vanishing point lies on",
+   "options": [
+    "horizon line",
+    "border",
+    "title block",
+    "ground only"
+   ],
+   "answer_index": 0,
+   "explanation": "Parallel lines meet at horizon."
+  },
+  {
+   "id": "tdr-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Assembly",
+   "prompt": "Tolerance means permitted",
+   "options": [
+    "error in spelling",
+    "delay",
+    "cost",
+    "variation in size"
+   ],
+   "answer_index": 3,
+   "explanation": "Manufacturing variation allowed."
+  },
+  {
+   "id": "tdr-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Threads",
+   "prompt": "M10 thread diameter is",
+   "options": [
+    "100 mm",
+    "pitch",
+    "10 mm",
+    "1 mm"
+   ],
+   "answer_index": 2,
+   "explanation": "M10 means 10 mm major diameter."
+  },
+  {
+   "id": "tdr-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Gears",
+   "prompt": "Module equals pitch diameter divided by",
+   "options": [
+    "radius",
+    "teeth number",
+    "speed",
+    "torque"
+   ],
+   "answer_index": 1,
+   "explanation": "m = D/T."
+  },
+  {
+   "id": "tdr-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Electrical",
+   "prompt": "Fuse melts when current is",
+   "options": [
+    "excessive",
+    "zero",
+    "normal",
+    "alternating"
+   ],
+   "answer_index": 0,
+   "explanation": "Excess current heats fuse wire."
+  },
+  {
+   "id": "tdr-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Structures",
+   "prompt": "Raft foundation suits",
+   "options": [
+    "rock only",
+    "roof",
+    "stairs",
+    "weak soil"
+   ],
+   "answer_index": 3,
+   "explanation": "Raft spreads load widely."
+  },
+  {
+   "id": "tdr-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Estimating",
+   "prompt": "Concrete volume equals",
+   "options": [
+    "area only",
+    "perimeter",
+    "length x width x thickness",
+    "length + width"
+   ],
+   "answer_index": 2,
+   "explanation": "Volume of slab product of dimensions."
+  },
+  {
+   "id": "tdr-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Design",
+   "prompt": "Prototype is used to",
+   "options": [
+    "replace brief",
+    "test design",
+    "sell immediately",
+    "avoid evaluation"
+   ],
+   "answer_index": 1,
+   "explanation": "Testing reveals faults."
+  },
+  {
+   "id": "tdr-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Dimensioning",
+   "prompt": "Dimension figures show",
+   "options": [
+    "true size",
+    "scaled size",
+    "paper size",
+    "guess"
+   ],
+   "answer_index": 0,
+   "explanation": "Figures give actual dimensions."
+  },
+  {
+   "id": "tdr-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Triangles",
+   "prompt": "Hypotenuse is opposite",
+   "options": [
+    "acute angle",
+    "base",
+    "vertex",
+    "right angle"
+   ],
+   "answer_index": 3,
+   "explanation": "Longest side opposite 90 degrees."
+  },
+  {
+   "id": "tdr-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Circles",
+   "prompt": "Chord through centre is",
+   "options": [
+    "tangent",
+    "arc",
+    "radius",
+    "diameter"
+   ],
+   "answer_index": 3,
+   "explanation": "Diameter passes through centre."
+  },
+  {
+   "id": "tdr-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Sections",
+   "prompt": "Ribs are not hatched when cut",
+   "options": [
+    "always",
+    "lengthwise",
+    "crosswise",
+    "never"
+   ],
+   "answer_index": 1,
+   "explanation": "Convention for ribs/webs lengthwise."
+  },
+  {
+   "id": "tdr-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Building",
+   "prompt": "Lintel spans",
+   "options": [
+    "opening",
+    "foundation",
+    "roof",
+    "drain"
+   ],
+   "answer_index": 0,
+   "explanation": "Lintel carries load over opening."
+  },
+  {
+   "id": "tdr-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Linkages",
+   "prompt": "Slider-crank converts rotary to",
+   "options": [
+    "light",
+    "heat",
+    "sound",
+    "reciprocating motion"
+   ],
+   "answer_index": 3,
+   "explanation": "Piston motion is reciprocating."
+  }
+ ]
+}

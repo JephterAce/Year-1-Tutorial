@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Literature in English",
+  "subject_slug": "literature-in-english",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction to literature and its genres",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Literature uses language imaginatively to entertain, teach and preserve experience, from a grandmother's tale in Enugu to a printed novel read in a Lagos classroom.",
+        "learning_objectives": [
+          "Explain what literature is.",
+          "Describe the three main genres.",
+          "Apply ideas from introduction to literature and its genres to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "What literature is",
+            "body": "Literature is imaginative writing or oral performance valued for its language, ideas and emotional effect, not only for information. A market notice gives facts, but a story about a trader can reveal ambition, fear and kindness. Literature helps readers understand other lives, question injustice and enjoy the music and precision of words."
+          },
+          {
+            "heading": "The three main genres",
+            "body": "The main genres are prose, poetry and drama. Prose is written in ordinary sentences and paragraphs, as in novels and short stories. Poetry uses concentrated language, rhythm and imagery, often in lines and stanzas. Drama is written mainly in dialogue and stage directions for performance before an audience, whether on stage, radio or screen."
+          },
+          {
+            "heading": "Why Nigerians read literature",
+            "body": "Nigerian literature records histories, languages, beliefs and struggles that official documents may ignore. Reading widely builds vocabulary for examinations and public life, strengthens empathy across ethnic and religious differences, and sharpens judgement. A student who follows a character's choices learns to weigh motives and consequences before acting in real life."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Genre",
+            "definition": "A category of literature, such as prose, poetry or drama."
+          },
+          {
+            "term": "Prose",
+            "definition": "Writing in ordinary sentences and paragraphs."
+          },
+          {
+            "term": "Drama",
+            "definition": "Literature written mainly for performance through dialogue and action."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A text is arranged in stanzas, uses rhyme and creates pictures with words. Identify its genre.",
+            "steps": [
+              "Look at the layout in lines and stanzas",
+              "Notice rhyme and concentrated imagery",
+              "Match these features to a genre"
+            ],
+            "answer": "It is poetry, because line arrangement, rhyme and imagery are central poetic features."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which work is mainly written for performance before an audience?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A play"
+            },
+            {
+              "id": "b",
+              "text": "An essay"
+            },
+            {
+              "id": "c",
+              "text": "A short story"
+            },
+            {
+              "id": "d",
+              "text": "A novel"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Drama is written in dialogue and stage directions for performance."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Poetry must always rhyme before it can be called poetry.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Much modern poetry uses free verse without regular rhyme, while still using imagery and rhythm."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A class reads 4 poems, 3 short stories and 2 plays. How many texts are read in total?",
+          "answer_key": {
+            "value": 9
+          },
+          "explanation": "4 + 3 + 2 = 9 texts."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Literary devices: simile, metaphor and personification",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Figurative language makes abstract feelings visible, so a poet can compare courage to a harmattan fire or give the Niger a human voice.",
+        "learning_objectives": [
+          "Explain simile.",
+          "Describe metaphor.",
+          "Apply ideas from literary devices: simile, metaphor and personification to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Simile",
+            "body": "A simile compares two unlike things using words such as like or as, for example, her voice was soft as evening rain. The comparison must share a clear quality, such as softness. In examination answers, name the device, quote the words, then explain the quality transferred and the feeling created for the reader."
+          },
+          {
+            "heading": "Metaphor",
+            "body": "A metaphor states that one thing is another, as in the classroom was a beehive during group work. It does not use like or as. The classroom is not literally full of bees; the image suggests noise, movement and busy cooperation. Strong metaphors compress meaning and can praise, mock or warn without long explanation."
+          },
+          {
+            "heading": "Personification",
+            "body": "Personification gives human qualities to animals, objects or ideas, such as hunger knocked at the door. It makes forces feel active and close, which suits oral tales where tortoise speaks and the wind argues. When analysing, ask what human action is given, to what, and whether the effect is comic, frightening or sympathetic."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Simile",
+            "definition": "A comparison using like or as."
+          },
+          {
+            "term": "Metaphor",
+            "definition": "A direct comparison stating one thing is another."
+          },
+          {
+            "term": "Personification",
+            "definition": "Giving human qualities to non-human things or ideas."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify the device in: The old generator coughed all night.",
+            "steps": [
+              "Find the human action, coughed",
+              "Note it is given to a machine",
+              "Name the device"
+            ],
+            "answer": "Personification: the generator is given the human action of coughing, suggesting it is weak and unreliable."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In 'his words were a sharp knife', the device is",
+          "options": [
+            {
+              "id": "a",
+              "text": "rhyme"
+            },
+            {
+              "id": "b",
+              "text": "setting"
+            },
+            {
+              "id": "c",
+              "text": "simile"
+            },
+            {
+              "id": "d",
+              "text": "metaphor"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "The words are directly called a knife, so it is a metaphor."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A simile normally uses 'like' or 'as'.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Those words signal an explicit comparison in a simile."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A poem has 3 similes, 2 metaphors and 1 personification. How many of these devices are there altogether?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "3 + 2 + 1 = 6 devices."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Plot, character and setting",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Every story a Nigerian student tells about a journey, a match or a family quarrel depends on what happens, who acts, and where and when events occur.",
+        "learning_objectives": [
+          "Explain plot.",
+          "Describe character.",
+          "Apply ideas from plot, character and setting to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Plot",
+            "body": "Plot is the organised sequence of events in a story, linked by cause and effect rather than mere accident. It often moves from exposition through rising action and climax to falling action and resolution. A good plot creates suspense: readers ask what will happen next and whether a character's decision will bring success or disaster."
+          },
+          {
+            "heading": "Character",
+            "body": "A character is a person, animal or figure taking part in the action. Writers reveal character through speech, actions, thoughts, appearance and other people's comments. Flat characters show one main trait, while round characters change and surprise us. Judging a character requires evidence from the text, not only whether we like the person."
+          },
+          {
+            "heading": "Setting",
+            "body": "Setting is the time and place of the action, including social conditions such as poverty, school life or village custom. A flooded street in Yenagoa or a dry-season farm in Sokoto can limit choices and create conflict. Setting also builds mood: a quiet shrine at dawn feels different from a crowded motor park at noon."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Plot",
+            "definition": "The organised sequence of events in a narrative."
+          },
+          {
+            "term": "Climax",
+            "definition": "The turning point of highest tension in a story."
+          },
+          {
+            "term": "Setting",
+            "definition": "The time, place and social background of the action."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A trader loses her savings, borrows from a cooperative, then rebuilds her shop. Identify the climax.",
+            "steps": [
+              "List the main events in order",
+              "Find the point of greatest tension or turning",
+              "Check what changes after it"
+            ],
+            "answer": "The loss of her savings is the turning point that forces the borrowing and rebuilding that follow."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The time and place of a story's action is its",
+          "options": [
+            {
+              "id": "a",
+              "text": "prologue"
+            },
+            {
+              "id": "b",
+              "text": "theme"
+            },
+            {
+              "id": "c",
+              "text": "setting"
+            },
+            {
+              "id": "d",
+              "text": "rhyme scheme"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Setting covers time, place and social background."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Plot is simply a list of unrelated events.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Plot links events by cause and effect toward a climax and resolution."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A story has 5 chapters and each chapter has 4 scenes. How many scenes are there?",
+          "answer_key": {
+            "value": 20
+          },
+          "explanation": "5 x 4 = 20 scenes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Elements of poetry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A poem may be short enough to memorise on a bus ride, yet its sound, images and structure can carry grief, praise or protest for generations.",
+        "learning_objectives": [
+          "Explain speaker, subject and tone.",
+          "Describe imagery and sound.",
+          "Apply ideas from elements of poetry to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Speaker, subject and tone",
+            "body": "The speaker is the voice in the poem, who may differ from the poet. The subject is what the poem concerns, such as love, death or a river. Tone is the speaker's attitude, shown by word choice: tender, bitter, joyful or mocking. Confusing speaker with poet can lead to wrong conclusions about the poet's own life."
+          },
+          {
+            "heading": "Imagery and sound",
+            "body": "Imagery appeals to the senses through sight, sound, smell, taste and touch, helping readers experience a scene. Sound devices include rhyme, alliteration, assonance and onomatopoeia, where words imitate sounds like the patter of rain on a zinc roof. Sound is not decoration only; it can quicken pace, create harmony or suggest disorder."
+          },
+          {
+            "heading": "Structure and form",
+            "body": "Poems are arranged in lines and stanzas, and forms such as the sonnet, ballad, ode and elegy have recognised patterns. A ballad tells a story in song-like stanzas, an ode praises its subject, and an elegy mourns the dead. Structure guides emphasis: a short final line, for example, can land like a verdict."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Speaker",
+            "definition": "The voice that speaks in a poem."
+          },
+          {
+            "term": "Imagery",
+            "definition": "Language that appeals to the senses."
+          },
+          {
+            "term": "Elegy",
+            "definition": "A poem of mourning for the dead."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A poem praises a great river in elevated language. Name its likely form.",
+            "steps": [
+              "Note the praise of a subject",
+              "Recall forms: ode praises, elegy mourns",
+              "Choose the matching form"
+            ],
+            "answer": "It is an ode, a poem of praise addressed to its subject."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Words that imitate sounds, such as 'buzz', illustrate",
+          "options": [
+            {
+              "id": "a",
+              "text": "characterisation"
+            },
+            {
+              "id": "b",
+              "text": "onomatopoeia"
+            },
+            {
+              "id": "c",
+              "text": "setting"
+            },
+            {
+              "id": "d",
+              "text": "climax"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Onomatopoeia imitates the sound it names."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: The speaker of a poem is always the poet.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "The speaker is a created voice and may differ from the poet."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A poem has 6 stanzas of 4 lines each. How many lines does it have?",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "6 x 4 = 24 lines."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Elements of prose fiction",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Novels and short stories, from village tales retold in print to city fiction, build believable worlds through narration, conflict and theme.",
+        "learning_objectives": [
+          "Explain narration and point of view.",
+          "Describe conflict.",
+          "Apply ideas from elements of prose fiction to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Narration and point of view",
+            "body": "The narrator tells the story. In first-person narration, an 'I' character speaks and may be biased or ignorant. Third-person narration uses he, she or they and may be omniscient, knowing all thoughts, or limited to one mind. Point of view controls what readers know and whose side they are encouraged to take."
+          },
+          {
+            "heading": "Conflict",
+            "body": "Conflict is the struggle that drives a story: person against person, society, nature or self. A girl resisting early marriage faces society; a farmer battling drought faces nature; a boy torn between honesty and loyalty faces himself. Without conflict, events have little tension and characters have no reason to change or reveal their values."
+          },
+          {
+            "heading": "Theme",
+            "body": "Theme is the central idea or insight about life that a work explores, such as the corrupting power of greed. It is not the same as topic: 'money' is a topic, while 'greed destroys family trust' is a theme. Themes must be proved from events, dialogue and outcomes, not guessed from the title alone."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Narrator",
+            "definition": "The voice that tells a story."
+          },
+          {
+            "term": "Conflict",
+            "definition": "The struggle between opposing forces in a work."
+          },
+          {
+            "term": "Theme",
+            "definition": "The central idea about life explored in a work."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A narrator says 'I hid the letter because I feared my uncle.' What point of view is used?",
+            "steps": [
+              "Notice the pronoun I",
+              "The narrator is a character in events",
+              "Name the viewpoint"
+            ],
+            "answer": "First-person narration, which may limit or bias what readers know."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a theme rather than a topic?",
+          "options": [
+            {
+              "id": "a",
+              "text": "A village market"
+            },
+            {
+              "id": "b",
+              "text": "Greed destroys family trust"
+            },
+            {
+              "id": "c",
+              "text": "A young trader"
+            },
+            {
+              "id": "d",
+              "text": "Money"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It states an insight about life, not merely a subject."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: An omniscient narrator knows the thoughts of all characters.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Omniscient means all-knowing."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A novel has 18 chapters. A student reads 3 chapters a day. In how many days will she finish?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "18 divided by 3 = 6 days."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Elements of drama",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "From school plays in assembly halls to professional theatre in Ibadan and Lagos, drama turns conflict into speech and action before an audience.",
+        "learning_objectives": [
+          "Explain dialogue and stage directions.",
+          "Describe acts, scenes and structure.",
+          "Apply ideas from elements of drama to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Dialogue and stage directions",
+            "body": "Dialogue is what characters say to each other and reveals motive, status and conflict. A soliloquy is a speech by a character alone, revealing inner thoughts, while an aside is heard by the audience but not other characters. Stage directions, usually in brackets or italics, guide movement, costume, lighting and tone of voice."
+          },
+          {
+            "heading": "Acts, scenes and structure",
+            "body": "Plays are divided into acts and scenes. A scene usually keeps one place and continuous time; a new scene may shift location or time. Tragedy moves toward the fall or death of a central figure, comedy toward harmony or marriage, and tragicomedy mixes serious and comic elements. Structure builds tension toward a decisive climax."
+          },
+          {
+            "heading": "Audience and performance",
+            "body": "Unlike a novel read silently, drama is completed in performance. Actors' voices, gestures, costume, music and set design shape meaning, and audience laughter or silence feeds back into the show. Nigerian travelling theatre and television drama show how performance can teach, satirise leaders and preserve proverbs, songs and dance for new generations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Soliloquy",
+            "definition": "A speech by a character alone revealing inner thoughts."
+          },
+          {
+            "term": "Aside",
+            "definition": "Words heard by the audience but not other characters."
+          },
+          {
+            "term": "Tragedy",
+            "definition": "Drama moving toward the fall or death of a central figure."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A king alone on stage confesses his fear of betrayal. Name this speech.",
+            "steps": [
+              "He is alone",
+              "He reveals inner thoughts",
+              "Match to drama terms"
+            ],
+            "answer": "A soliloquy, which reveals the king's hidden thoughts to the audience."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Stage directions mainly tell actors",
+          "options": [
+            {
+              "id": "a",
+              "text": "how to move and speak"
+            },
+            {
+              "id": "b",
+              "text": "the author's biography"
+            },
+            {
+              "id": "c",
+              "text": "the ticket price"
+            },
+            {
+              "id": "d",
+              "text": "the theme"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "They guide movement, delivery and staging."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Comedy in literature must contain jokes in every scene.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Literary comedy mainly moves toward harmony; it need not joke constantly."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A play has 3 acts with 4 scenes in each act. How many scenes are there in all?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "3 x 4 = 12 scenes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Oral literature and Nigerian folklore",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Long before printing, Nigerian communities preserved history and values through tales, proverbs, songs, riddles and praise poetry performed for listeners.",
+        "learning_objectives": [
+          "Explain forms of oral literature.",
+          "Describe performance and audience.",
+          "Apply ideas from oral literature and nigerian folklore to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Forms of oral literature",
+            "body": "Oral literature includes folktales, myths, legends, proverbs, riddles, songs, chants and praise names. A myth explains origins, such as how death came to the world; a legend attaches to a remembered hero or place. Proverbs compress wisdom into memorable images, while riddles train quick thinking and careful listening among children and elders."
+          },
+          {
+            "heading": "Performance and audience",
+            "body": "Oral performance depends on voice, gesture, facial expression, music and audience response. Call-and-response songs invite listeners to join, correct or encourage the performer. Because texts are remembered rather than printed, details may vary between tellings, yet the core lesson and characters, such as clever Tortoise, remain recognisable across communities and generations."
+          },
+          {
+            "heading": "Functions in society",
+            "body": "Folklore entertains, teaches morals, explains customs, praises heroes and criticises greed or arrogance indirectly. A tale about a selfish hunter warns children without naming a real neighbour. Recording oral literature today, with permission from custodians, protects languages and knowledge, but students must respect sacred or restricted material and credit the community source."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Myth",
+            "definition": "A traditional story explaining origins or natural phenomena."
+          },
+          {
+            "term": "Proverb",
+            "definition": "A short saying expressing widely held wisdom."
+          },
+          {
+            "term": "Folktale",
+            "definition": "A traditional story passed down orally."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An elder says a proverb to warn a proud youth without naming him. What function is served?",
+            "steps": [
+              "Recall folklore teaches morals",
+              "It criticises indirectly",
+              "Link to the warning"
+            ],
+            "answer": "Moral instruction and indirect criticism: the proverb warns while avoiding open confrontation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Call-and-response is most associated with",
+          "options": [
+            {
+              "id": "a",
+              "text": "silent reading"
+            },
+            {
+              "id": "b",
+              "text": "printing"
+            },
+            {
+              "id": "c",
+              "text": "indexing"
+            },
+            {
+              "id": "d",
+              "text": "oral performance"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "It depends on a performer and responding audience."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Oral literature can change slightly between performances.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Memory and audience response allow variation while the core remains."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A storyteller tells 5 tales each evening for 7 evenings. How many tales are told?",
+          "answer_key": {
+            "value": 35
+          },
+          "explanation": "5 x 7 = 35 tales."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Analysing an unseen passage",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Examinations often give a passage you have never seen; success comes from reading closely, not from memorising notes about other texts.",
+        "learning_objectives": [
+          "Explain first reading for sense.",
+          "Describe evidence and inference.",
+          "Apply ideas from analysing an unseen passage to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "First reading for sense",
+            "body": "Read the whole passage once to grasp who is involved, what happens and the general mood. Then read the questions so you know what to search for. Underline key words in each question, such as why, how or effect, because many wrong answers are true statements that do not answer the exact question asked."
+          },
+          {
+            "heading": "Evidence and inference",
+            "body": "Inference means reaching a conclusion from clues. If a character hides a letter and trembles, we infer fear, but we must cite the action as evidence. Separate what the passage states from what you assume from your own experience. In Nigerian examination passages, customs or places may be unfamiliar; trust the words given."
+          },
+          {
+            "heading": "Answering in your own words",
+            "body": "Use short quotations or close paraphrase to support each point, then explain the effect. For language questions, name the device, quote it, and state what it suggests or makes the reader feel. Avoid retelling the whole passage. A clear answer follows the order of the questions and keeps each point separate and complete."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Inference",
+            "definition": "A conclusion drawn from clues in a text."
+          },
+          {
+            "term": "Paraphrase",
+            "definition": "Restating meaning in your own words."
+          },
+          {
+            "term": "Evidence",
+            "definition": "Words or details from a text supporting a point."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A passage says a girl 'counted her coins three times before buying bread.' What can we infer?",
+            "steps": [
+              "Note the repeated counting",
+              "Link it to limited money or care",
+              "State the inference with evidence"
+            ],
+            "answer": "She is careful with money, probably because she has little; counting three times shows anxiety about spending."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A good literature answer should mainly",
+          "options": [
+            {
+              "id": "a",
+              "text": "discuss the author's life"
+            },
+            {
+              "id": "b",
+              "text": "retell the story"
+            },
+            {
+              "id": "c",
+              "text": "support points with evidence"
+            },
+            {
+              "id": "d",
+              "text": "copy the passage"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Evidence linked to explanation earns marks."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Inference must be based on clues in the text.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Unsupported guesses are not valid inference."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A passage has 40 lines. A student annotates 8 lines every 5 minutes. How many minutes will annotation take?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "40 divided by 8 = 5 sets; 5 x 5 = 25 minutes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "African prose: society, tradition and change",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "African novelists write about villages and cities where inherited customs meet schools, churches, mosques, markets and new political power.",
+        "learning_objectives": [
+          "Explain tradition and modernity.",
+          "Describe colonial and postcolonial experience.",
+          "Apply ideas from african prose: society, tradition and change to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Tradition and modernity",
+            "body": "A common tension is between communal tradition and modern individual ambition. Elders may defend marriage customs, land rules or religious duties, while educated youths seek new careers and freedoms. Good analysis avoids calling tradition simply backward or modernity simply good; each can protect dignity or cause harm depending on how people use it."
+          },
+          {
+            "heading": "Colonial and postcolonial experience",
+            "body": "Many African prose works examine colonial conquest, missionary education, forced labour and the disappointment that followed independence when corruption replaced foreign rule. Writers ask who holds power, whose language counts and how ordinary farmers, traders and mothers survive. Nigerian settings, from palm-oil villages to crowded cities, ground these large questions in daily life."
+          },
+          {
+            "heading": "Language and storytelling",
+            "body": "African writers often blend English or French with proverbs, songs, folktale patterns and words from indigenous languages. This is a deliberate style, not poor grammar: it carries worldviews that colonial languages alone may flatten. When analysing, note how a proverb settles an argument or how a repeated song marks grief, celebration or communal memory."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Postcolonial",
+            "definition": "Relating to the period and effects after colonial rule."
+          },
+          {
+            "term": "Tradition",
+            "definition": "Inherited customs, beliefs and practices."
+          },
+          {
+            "term": "Proverb",
+            "definition": "A concise saying expressing communal wisdom."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An educated son refuses a marriage arranged by elders. Identify the central tension.",
+            "steps": [
+              "Name the two value systems",
+              "Show each side's claim",
+              "State the tension"
+            ],
+            "answer": "Tradition, represented by the elders' arrangement, conflicts with modern individual choice claimed by the son."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "African writers use proverbs in English novels mainly to",
+          "options": [
+            {
+              "id": "a",
+              "text": "avoid dialogue"
+            },
+            {
+              "id": "b",
+              "text": "fill pages"
+            },
+            {
+              "id": "c",
+              "text": "carry communal wisdom and worldview"
+            },
+            {
+              "id": "d",
+              "text": "confuse readers"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Proverbs carry values and ways of reasoning."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Postcolonial writing can criticise both colonial rule and later corruption.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Many works examine failures after independence too."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A novel has 240 pages. A student reads 30 pages daily. How many days will reading take?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "240 divided by 30 = 8 days."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Non-African prose and universal themes",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Stories from other continents still speak to Nigerian readers when they explore ambition, love, injustice, family duty and the search for identity.",
+        "learning_objectives": [
+          "Explain reading across cultures.",
+          "Describe universal themes.",
+          "Apply ideas from non-african prose and universal themes to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Reading across cultures",
+            "body": "Non-African prose may present unfamiliar landscapes, laws or customs, such as snowbound villages or industrial cities. Students should use context clues rather than reject what is strange. Comparing a foreign character's duty to family with Nigerian expectations can deepen understanding, provided differences are respected and not forced into a single pattern."
+          },
+          {
+            "heading": "Universal themes",
+            "body": "Themes such as pride before a fall, the corrupting effect of wealth, or courage under oppression appear across cultures. Universality does not mean every society is identical; it means human motives recur in different settings. Examination answers should show how the particular setting shapes the theme, for example how class rules limit a poor heroine's choices."
+          },
+          {
+            "heading": "Character and society",
+            "body": "Many classic novels test an individual against social rank, marriage markets, racial prejudice or rigid religion. The hero may conform, rebel or compromise. Tracking key decisions and their costs reveals the author's judgement. A character who gains wealth but loses conscience invites criticism, while quiet endurance may be presented as moral victory."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Universal theme",
+            "definition": "An idea about life found across cultures."
+          },
+          {
+            "term": "Context",
+            "definition": "The circumstances surrounding a text or event."
+          },
+          {
+            "term": "Social rank",
+            "definition": "A person's position in a society's hierarchy."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A poor clerk forges a cheque to impress rich friends and is jailed. State a theme.",
+            "steps": [
+              "Identify motive: status and wealth",
+              "Note the costly outcome",
+              "Phrase an insight"
+            ],
+            "answer": "The desire for status can corrupt conscience and destroy freedom."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A universal theme is one that",
+          "options": [
+            {
+              "id": "a",
+              "text": "occurs in only one village"
+            },
+            {
+              "id": "b",
+              "text": "concerns human experience across cultures"
+            },
+            {
+              "id": "c",
+              "text": "has no setting"
+            },
+            {
+              "id": "d",
+              "text": "is always comic"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It recurs across cultures in different forms."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Comparing texts requires ignoring their different settings.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Setting shapes how a theme appears and must be considered."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Two novels have 180 and 220 pages. How many pages are there in total?",
+          "answer_key": {
+            "value": 400
+          },
+          "explanation": "180 + 220 = 400 pages."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Poetic forms: sonnet, ballad, ode and elegy",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Recognising a poem's form helps a reader predict its movement, whether it argues, tells a story, praises or mourns.",
+        "learning_objectives": [
+          "Explain sonnet and ballad.",
+          "Describe ode and elegy.",
+          "Apply ideas from poetic forms: sonnet, ballad, ode and elegy to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Sonnet and ballad",
+            "body": "A sonnet has fourteen lines and often develops an argument about love, time or beauty, turning at a volta before the conclusion. A ballad tells a story in short rhyming stanzas with repetition and dialogue, suited to singing. Nigerian praise songs and narrative chants show similar public, memorable functions even when forms differ."
+          },
+          {
+            "heading": "Ode and elegy",
+            "body": "An ode is a formal poem of praise addressed to a person, place or idea, using elevated language. An elegy mourns the dead and moves from grief toward consolation or acceptance. Confusing them loses marks: ask first whether the poem celebrates a living subject or laments a loss, then examine tone and imagery."
+          },
+          {
+            "heading": "Free verse and modern forms",
+            "body": "Free verse abandons regular metre and rhyme but still uses line breaks, imagery and rhythm of speech. Modern African poets may use free verse to protest injustice or capture city noise. Form is a choice with meaning: broken lines can mirror a broken society, while a strict refrain can imitate chanting crowds."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Sonnet",
+            "definition": "A poem of fourteen lines, often argumentative."
+          },
+          {
+            "term": "Ballad",
+            "definition": "A narrative poem in song-like stanzas."
+          },
+          {
+            "term": "Volta",
+            "definition": "The turn in thought in a sonnet."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A fourteen-line poem argues that beauty fades but love endures. Name the form.",
+            "steps": [
+              "Count the lines: fourteen",
+              "Note the argument and turn",
+              "Match the form"
+            ],
+            "answer": "A sonnet, recognised by its fourteen lines and developing argument."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "An elegy is primarily a poem of",
+          "options": [
+            {
+              "id": "a",
+              "text": "mourning"
+            },
+            {
+              "id": "b",
+              "text": "instruction"
+            },
+            {
+              "id": "c",
+              "text": "comedy"
+            },
+            {
+              "id": "d",
+              "text": "praise"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "An elegy mourns the dead."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Free verse has no rhythm or structure at all.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It uses speech rhythm, imagery and deliberate line breaks."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A ballad has 12 stanzas of 4 lines. How many lines are there?",
+          "answer_key": {
+            "value": 48
+          },
+          "explanation": "12 x 4 = 48 lines."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Irony, satire, symbolism and allegory",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Writers often say one thing and mean another, using humour and symbols to criticise leaders, hypocrites and social habits safely.",
+        "learning_objectives": [
+          "Explain irony.",
+          "Describe satire.",
+          "Apply ideas from irony, satire, symbolism and allegory to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Irony",
+            "body": "Irony occurs when meaning or outcome contrasts with expectation. Verbal irony says the opposite of what is meant, as when a flooded classroom is called a fine swimming pool. Situational irony occurs when events mock intentions, and dramatic irony when the audience knows what a character does not. Each type creates tension or humour."
+          },
+          {
+            "heading": "Satire",
+            "body": "Satire ridicules folly, corruption or abuse of power to provoke reform. Satirists exaggerate a politician's promises, imitate official language or present absurd solutions. Nigerian cartoonists, musicians and playwrights use satire because direct accusation can be risky. Analysis should name the target, the method of ridicule and the change the writer desires."
+          },
+          {
+            "heading": "Symbolism and allegory",
+            "body": "A symbol is an object or action standing for a larger idea: a broken calabash may suggest a fractured community. Allegory extends symbolism across a whole story, where characters represent abstract qualities or historical forces. Readers must test symbolic readings against repeated details; not every object is a symbol merely because it appears."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Irony",
+            "definition": "Contrast between expectation and meaning or outcome."
+          },
+          {
+            "term": "Satire",
+            "definition": "Ridicule of folly or vice to provoke reform."
+          },
+          {
+            "term": "Allegory",
+            "definition": "A story whose elements represent abstract ideas."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A minister who stole school funds opens a library and praises honesty. Identify the irony.",
+            "steps": [
+              "Contrast his theft with his speech",
+              "Note the opposite meaning",
+              "Name the effect"
+            ],
+            "answer": "Verbal and situational irony expose his hypocrisy: he praises honesty while practising theft."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Satire mainly aims to",
+          "options": [
+            {
+              "id": "a",
+              "text": "record dates"
+            },
+            {
+              "id": "b",
+              "text": "describe scenery"
+            },
+            {
+              "id": "c",
+              "text": "praise corruption"
+            },
+            {
+              "id": "d",
+              "text": "ridicule folly to provoke reform"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Satire attacks vice through ridicule."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: In dramatic irony, the audience knows something a character does not.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "That knowledge gap creates tension."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A satirical play mocks 4 officials in each of 3 acts. How many officials are mocked?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "4 x 3 = 12 officials."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Tragedy and comedy in drama",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Audiences in Kano, Calabar or Jos recognise two great dramatic movements: the fall of a flawed hero and the restoration of harmony.",
+        "learning_objectives": [
+          "Explain the tragic hero.",
+          "Describe comic structure.",
+          "Apply ideas from tragedy and comedy in drama to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "The tragic hero",
+            "body": "A tragic hero is a significant figure whose flaw, such as pride, ambition or jealousy, combines with circumstances to bring disaster. The audience feels pity and fear because the hero is neither wholly evil nor innocent. Recognition often comes too late: the hero understands the error only when family, throne or life is already lost."
+          },
+          {
+            "heading": "Comic structure",
+            "body": "Comedy exposes foolishness through mistaken identity, witty dialogue, disguise and misunderstanding, then resolves conflict in reconciliation or marriage. Comic characters may be servants or youths who outwit pompous elders. Laughter is not empty; it can correct arrogance and remind a community that rigid pride blocks love, trade and peaceful coexistence."
+          },
+          {
+            "heading": "Catharsis and social comment",
+            "body": "Aristotle called the emotional release after tragedy catharsis: pity and fear are aroused and clarified. Nigerian drama may also use tragedy to warn against ethnic hatred or greedy leadership, and comedy to satirise corruption. In essays, link the ending to the flaw or folly shown earlier rather than merely retelling the plot."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Tragic hero",
+            "definition": "A significant figure brought to disaster partly by a flaw."
+          },
+          {
+            "term": "Catharsis",
+            "definition": "Emotional release or clarification through tragedy."
+          },
+          {
+            "term": "Disguise",
+            "definition": "Concealing identity, often creating comic confusion."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A proud general ignores warnings, loses his army, then admits his error. Why is he tragic?",
+            "steps": [
+              "Identify his flaw: pride",
+              "Link flaw to disaster",
+              "Note late recognition"
+            ],
+            "answer": "His pride causes disaster and he recognises his error too late, arousing pity and fear."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Comedy typically ends in",
+          "options": [
+            {
+              "id": "a",
+              "text": "silence"
+            },
+            {
+              "id": "b",
+              "text": "exile only"
+            },
+            {
+              "id": "c",
+              "text": "destruction"
+            },
+            {
+              "id": "d",
+              "text": "reconciliation or harmony"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Comic structure resolves conflict toward harmony."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A tragic hero must be completely evil.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "The hero is usually flawed but partly sympathetic."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A theatre seats 250 people and sells out 6 shows. How many tickets are sold?",
+          "answer_key": {
+            "value": 1500
+          },
+          "explanation": "250 x 6 = 1500 tickets."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Characterisation and point of view",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Readers judge characters not by labels alone but by choices under pressure, whether in a Lagos office or a village compound.",
+        "learning_objectives": [
+          "Explain direct and indirect characterisation.",
+          "Describe round, flat, static and dynamic characters.",
+          "Apply ideas from characterisation and point of view to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Direct and indirect characterisation",
+            "body": "Direct characterisation tells readers a trait, such as she was generous. Indirect characterisation shows it through action: she shared her last food with a stranger. Showing is usually more convincing because readers draw their own conclusion. Examiners reward students who quote actions and speech rather than repeating the author's labels without analysis."
+          },
+          {
+            "heading": "Round, flat, static and dynamic characters",
+            "body": "Round characters are complex and capable of surprise; flat characters embody one trait, such as the miserly landlord. Dynamic characters change through experience, while static characters remain the same. A heroine who moves from fear to public courage is dynamic. Minor flat characters still matter because they expose the main character's values."
+          },
+          {
+            "heading": "Point of view and reliability",
+            "body": "First-person narrators may hide facts or misunderstand others, making them unreliable. Third-person limited narration stays close to one consciousness, while omniscient narration moves among minds. Ask what the viewpoint hides: a story told by a colonial officer will differ from one told by the market women he taxes. Perspective shapes sympathy and judgement."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Characterisation",
+            "definition": "The methods used to create and reveal character."
+          },
+          {
+            "term": "Dynamic character",
+            "definition": "A character who changes through the story."
+          },
+          {
+            "term": "Unreliable narrator",
+            "definition": "A narrator whose account cannot be fully trusted."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A boy once stole mangoes but later returns a lost wallet. Classify his character.",
+            "steps": [
+              "Compare early and later actions",
+              "Note change through experience",
+              "Name the type"
+            ],
+            "answer": "He is a dynamic character because his behaviour changes from stealing to honesty."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Indirect characterisation reveals traits through",
+          "options": [
+            {
+              "id": "a",
+              "text": "chapter titles"
+            },
+            {
+              "id": "b",
+              "text": "author labels only"
+            },
+            {
+              "id": "c",
+              "text": "actions and speech"
+            },
+            {
+              "id": "d",
+              "text": "page numbers"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Readers infer traits from what characters do and say."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A flat character is always unimportant.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Flat characters can expose main characters and themes."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A class profiles 8 characters and writes 3 traits for each. How many traits are written?",
+          "answer_key": {
+            "value": 24
+          },
+          "explanation": "8 x 3 = 24 traits."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Appreciating unseen poetry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "An unseen poem rewards calm attention to title, speaker, images and sound before any attempt to state its meaning.",
+        "learning_objectives": [
+          "Explain reading the whole poem.",
+          "Describe images, diction and sound.",
+          "Apply ideas from appreciating unseen poetry to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Reading the whole poem",
+            "body": "Begin with the title, which may hint at subject or irony, then read the poem twice: once for the situation, once for feeling. Identify the speaker, addressee and any shift in tone. Mark unfamiliar words and use context; a single strange word rarely blocks the main meaning if images and verbs are followed carefully."
+          },
+          {
+            "heading": "Images, diction and sound",
+            "body": "Diction is word choice: harsh consonants and words of decay create a different mood from soft sounds and images of dawn. Note repeated words, contrasts and the strongest image. Explain effects precisely: instead of saying the poem is beautiful, show how rain imagery suggests cleansing after drought or grief after loss."
+          },
+          {
+            "heading": "Structure and conclusion",
+            "body": "Observe stanza length, rhyme, refrain and where lines break. A sudden short stanza may signal shock; a repeated refrain may imitate a chant or obsession. Conclude by linking form and content to theme. Examination answers should move from observation to interpretation, quoting short phrases and avoiding a line-by-line paraphrase without analysis."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Diction",
+            "definition": "The choice of words in a text."
+          },
+          {
+            "term": "Refrain",
+            "definition": "A repeated line or phrase in a poem or song."
+          },
+          {
+            "term": "Tone",
+            "definition": "The speaker's attitude toward subject or audience."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A poem repeats 'the river remembers' after each stanza about a drowned village. What is the effect?",
+            "steps": [
+              "Identify the refrain",
+              "Link river to memory and loss",
+              "State the effect"
+            ],
+            "answer": "The refrain makes the river a witness to loss, deepening grief and communal memory."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Diction refers to",
+          "options": [
+            {
+              "id": "a",
+              "text": "printing style"
+            },
+            {
+              "id": "b",
+              "text": "word choice"
+            },
+            {
+              "id": "c",
+              "text": "line length only"
+            },
+            {
+              "id": "d",
+              "text": "the poet's age"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Diction is the selection of words."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: A title can hint at a poem's subject or irony.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Titles often guide first interpretation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student spends 4 minutes on each of 7 stanzas. How many minutes are spent?",
+          "answer_key": {
+            "value": 28
+          },
+          "explanation": "4 x 7 = 28 minutes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Style, diction, tone and mood",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Two writers can describe the same Nigerian market, one with celebration and one with disgust; style is the fingerprint of those choices.",
+        "learning_objectives": [
+          "Explain style and diction.",
+          "Describe tone.",
+          "Apply ideas from style, diction, tone and mood to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Style and diction",
+            "body": "Style is the distinctive way a writer uses language: sentence length, vocabulary, imagery, dialogue and rhythm. Formal diction suits a court speech; colloquial diction and Nigerian Pidgin can capture street humour and identity. Code-switching between English and indigenous words may show character background, solidarity or exclusion, depending on who understands the words used."
+          },
+          {
+            "heading": "Tone",
+            "body": "Tone is the writer's or speaker's attitude, revealed by diction and detail. Calling officials servants of the people while listing their stolen cars creates a sarcastic tone. Tone may shift within a work from hopeful to bitter. Students should support tone labels with quoted words rather than guessing from the topic alone."
+          },
+          {
+            "heading": "Mood and atmosphere",
+            "body": "Mood is the feeling created in the reader, such as suspense, joy or dread. A dark compound, distant drums and a locked gate build unease before any event occurs. Tone belongs to the speaker; mood belongs to the audience's response. Distinguishing them prevents vague answers and helps explain how setting and imagery work."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Style",
+            "definition": "A writer's distinctive use of language."
+          },
+          {
+            "term": "Colloquial",
+            "definition": "Informal, everyday language."
+          },
+          {
+            "term": "Mood",
+            "definition": "The feeling created in the reader."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A narrator calls a bribe-taking clerk 'our honest servant' after describing his theft. Name the tone.",
+            "steps": [
+              "Contrast praise with theft",
+              "Recognise opposite meaning",
+              "Label the tone"
+            ],
+            "answer": "The tone is sarcastic or ironic, exposing the clerk's dishonesty."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Mood is best described as",
+          "options": [
+            {
+              "id": "a",
+              "text": "the feeling created in the reader"
+            },
+            {
+              "id": "b",
+              "text": "the author's age"
+            },
+            {
+              "id": "c",
+              "text": "the number of chapters"
+            },
+            {
+              "id": "d",
+              "text": "the speaker's attitude"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Mood is the reader's emotional response."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nigerian Pidgin in dialogue can show identity and humour.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It can mark background, solidarity and comic effect."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A writer uses 5 long sentences and 15 short ones. How many sentences are there in total?",
+          "answer_key": {
+            "value": 20
+          },
+          "explanation": "5 + 15 = 20 sentences."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Comparative study of themes",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Comparing two texts, perhaps an African novel and a non-African play, shows how similar human struggles take different shapes.",
+        "learning_objectives": [
+          "Explain choosing points of comparison.",
+          "Describe similarity and difference.",
+          "Apply ideas from comparative study of themes to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Choosing points of comparison",
+            "body": "Comparison must be organised by points, not by summarising one text then the other. Choose shared concerns such as power, love, duty or freedom, then examine how each writer presents them. A clear topic sentence names both texts and the point: both heroines resist forced marriage, but one uses law and the other uses flight."
+          },
+          {
+            "heading": "Similarity and difference",
+            "body": "Similarities may lie in theme while differences lie in setting, outcome or technique. One hero may die for honour; another may compromise and live. Ask why: religion, class, gender expectations or colonial power may explain the difference. Nigerian students should avoid ranking cultures; the aim is understanding how context shapes choices and consequences."
+          },
+          {
+            "heading": "Using evidence fairly",
+            "body": "Quote or refer to both texts for every major point and keep balance. A conclusion should judge which presentation is more convincing or moving and why, using criteria such as character depth or ending. Examiners penalise answers that discuss only one text, however detailed, when the question explicitly demands comparison."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Comparison",
+            "definition": "Examining similarities and differences between texts."
+          },
+          {
+            "term": "Criterion",
+            "definition": "A standard used for judging."
+          },
+          {
+            "term": "Context",
+            "definition": "Circumstances shaping a text's meaning."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Compare two heroines who resist forced marriage, one through court, one through flight.",
+            "steps": [
+              "State the shared resistance",
+              "Contrast methods",
+              "Explain context"
+            ],
+            "answer": "Both resist, but legal action suggests faith in institutions while flight suggests those institutions offer no protection."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A comparative essay should be organised mainly by",
+          "options": [
+            {
+              "id": "a",
+              "text": "points of comparison"
+            },
+            {
+              "id": "b",
+              "text": "page order"
+            },
+            {
+              "id": "c",
+              "text": "author birth dates"
+            },
+            {
+              "id": "d",
+              "text": "one text then the other"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Point-by-point organisation keeps both texts in view."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Comparison requires discussing both texts.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "One-sided discussion does not answer a comparative question."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An essay makes 4 comparison points with 2 quotations for each point. How many quotations are used?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "4 x 2 = 8 quotations."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Satire and social criticism in African literature",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "From market-day songs to modern novels, African writers laugh at power in order to expose theft, hypocrisy and empty promises.",
+        "learning_objectives": [
+          "Explain targets of satire.",
+          "Describe techniques of ridicule.",
+          "Apply ideas from satire and social criticism in african literature to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Targets of satire",
+            "body": "Common targets include corrupt politicians, greedy contractors, hypocritical religious leaders, colonial officials and citizens who sell votes. Satire works when readers recognise the type from real life. A fictional councillor who builds a road only on paper mirrors familiar scandals, so laughter carries anger and a demand for accountability in public office."
+          },
+          {
+            "heading": "Techniques of ridicule",
+            "body": "Satirists use exaggeration, irony, parody, absurd dialogue and animal allegory. A goat appointed to guard yams needs no explanation in a farming community. Parody imitates speeches or advertisements to reveal emptiness. Students should name the technique, quote an example, identify the target and explain the reform the writer wants from society."
+          },
+          {
+            "heading": "Limits and risks",
+            "body": "Satire can be misunderstood as mere comedy, or authorities may punish writers whose jokes strike too close. It can also stereotype groups unfairly if the target is identity rather than behaviour. Responsible satire attacks abuse of power and invites self-examination; readers should ask who is laughed at, who laughs, and who is silenced."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Parody",
+            "definition": "Imitation of a style to ridicule it."
+          },
+          {
+            "term": "Exaggeration",
+            "definition": "Deliberate overstatement for effect."
+          },
+          {
+            "term": "Accountability",
+            "definition": "Being answerable for actions and resources."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A novel appoints a goat to guard a yam barn and officials praise the choice. What is satirised?",
+            "steps": [
+              "Note the absurd appointment",
+              "Link goat and yams to theft",
+              "Identify target officials"
+            ],
+            "answer": "Corrupt or foolish leadership that entrusts public resources to those who will consume them."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Animal allegory in satire often",
+          "options": [
+            {
+              "id": "a",
+              "text": "avoids humour"
+            },
+            {
+              "id": "b",
+              "text": "praises officials"
+            },
+            {
+              "id": "c",
+              "text": "hides meaning completely"
+            },
+            {
+              "id": "d",
+              "text": "makes criticism memorable and indirect"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "It criticises recognisable behaviour indirectly."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Satire should attack behaviour and abuse of power rather than identity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Responsible satire targets conduct, not who people are."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A satirist writes 3 sketches a week for 9 weeks. How many sketches are written?",
+          "answer_key": {
+            "value": 27
+          },
+          "explanation": "3 x 9 = 27 sketches."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "The tragic hero and catharsis",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Great tragedy asks why admirable people destroy themselves and others, a question relevant to kings, generals and modern leaders alike.",
+        "learning_objectives": [
+          "Explain greatness and flaw.",
+          "Describe error, recognition and reversal.",
+          "Apply ideas from the tragic hero and catharsis to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Greatness and flaw",
+            "body": "The tragic hero usually holds high position or exceptional ability, so the fall affects a whole community. The flaw, often hubris or excessive pride, is an exaggeration of a strength: courage becomes recklessness, loyalty becomes blindness. This balance creates pity because the hero could have chosen otherwise, and fear because readers recognise similar temptations."
+          },
+          {
+            "heading": "Error, recognition and reversal",
+            "body": "Hamartia is the error of judgement that sets disaster in motion. Peripeteia is the reversal of fortune, and anagnorisis is recognition of truth. A ruler who banishes a loyal adviser, loses a war and then understands his mistake follows this pattern. Sequence matters in essays: flaw leads to error, error to reversal, recognition to suffering."
+          },
+          {
+            "heading": "Catharsis and moral insight",
+            "body": "Catharsis is the clarification or release of pity and fear as the audience watches consequences unfold. Tragedy does not merely depress; it warns communities to restrain pride, listen to counsel and respect limits. Nigerian audiences may connect this warning to leaders who ignore courts, elders or voters until crisis becomes unavoidable."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Hubris",
+            "definition": "Excessive pride leading to downfall."
+          },
+          {
+            "term": "Hamartia",
+            "definition": "An error of judgement by the tragic hero."
+          },
+          {
+            "term": "Anagnorisis",
+            "definition": "Recognition of truth by a character."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A queen's pride makes her reject counsel, lose her throne, then admit fault. Identify hubris and recognition.",
+            "steps": [
+              "Pride rejecting counsel is hubris",
+              "Loss of throne is reversal",
+              "Admission is recognition"
+            ],
+            "answer": "Hubris causes the fall; her admission is anagnorisis, recognition of her error."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Peripeteia means",
+          "options": [
+            {
+              "id": "a",
+              "text": "a praise song"
+            },
+            {
+              "id": "b",
+              "text": "recognition"
+            },
+            {
+              "id": "c",
+              "text": "reversal of fortune"
+            },
+            {
+              "id": "d",
+              "text": "comic relief"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "It is the turn from prosperity to disaster."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Catharsis involves pity and fear.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Tragedy arouses and clarifies these emotions."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A tragedy is performed for 5 nights with 120 people each night. How many attend in total?",
+          "answer_key": {
+            "value": 600
+          },
+          "explanation": "5 x 120 = 600 people."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Symbolism and imagery in depth",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Advanced reading follows repeated images across a whole work to see how a river, a road or a broken drum gathers meaning.",
+        "learning_objectives": [
+          "Explain tracking repeated images.",
+          "Describe image clusters and contrast.",
+          "Apply ideas from symbolism and imagery in depth to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Tracking repeated images",
+            "body": "A single image may be literal, but repetition signals symbolism. If doors close whenever a heroine seeks education, closed doors may symbolise blocked opportunity. Students should list occurrences, note changes and test the pattern against the ending. A symbol that opens at last, such as a gate, may mark freedom earned through struggle."
+          },
+          {
+            "heading": "Image clusters and contrast",
+            "body": "Writers cluster related images: light with truth and dawn, darkness with ignorance or danger, though meanings can reverse. Contrast sharpens theme, as feast scenes beside hunger expose inequality in a Nigerian city. Analysis should explain the cluster's emotional effect and its link to character or theme, not merely label images as vivid."
+          },
+          {
+            "heading": "Avoiding over-interpretation",
+            "body": "Not every colour or object is symbolic. Over-interpretation ignores context and turns reading into guessing. Strong answers use cautious language, such as suggests, and support claims with several details. If a red cloth appears once as ordinary dress, it may simply create realism. Evidence and repetition separate insight from invention in examination writing."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Symbol",
+            "definition": "Something representing a larger idea."
+          },
+          {
+            "term": "Image cluster",
+            "definition": "A group of related images reinforcing an idea."
+          },
+          {
+            "term": "Realism",
+            "definition": "Representation of life as it ordinarily appears."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Doors repeatedly close when a girl seeks schooling, then open at graduation. Interpret the symbol.",
+            "steps": [
+              "Track repetition of doors",
+              "Link closing to blocked opportunity",
+              "Link opening to freedom"
+            ],
+            "answer": "Closed doors symbolise barriers to education; the final open door marks freedom and achievement."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Repetition of an image often signals",
+          "options": [
+            {
+              "id": "a",
+              "text": "a printing error"
+            },
+            {
+              "id": "b",
+              "text": "symbolic importance"
+            },
+            {
+              "id": "c",
+              "text": "a new author"
+            },
+            {
+              "id": "d",
+              "text": "comedy"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Repeated images gather thematic meaning."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Every object in a story must be a symbol.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Some details simply create realism."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A symbol appears 2 times in each of 8 chapters. How many appearances are there?",
+          "answer_key": {
+            "value": 16
+          },
+          "explanation": "2 x 8 = 16 appearances."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Gender perspectives in literature",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Literature shows how expectations for women and men shape education, marriage, work and voice in Nigerian and other societies.",
+        "learning_objectives": [
+          "Explain representation of women.",
+          "Describe masculinity and pressure on men.",
+          "Apply ideas from gender perspectives in literature to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Representation of women",
+            "body": "Older texts may present women mainly as wives, mothers or temptresses, while many modern writers centre women's education, labour, faith and political courage. Students should examine who speaks, who decides, who owns property and whose suffering is taken seriously. A silent character may still be significant if silence itself exposes oppression."
+          },
+          {
+            "heading": "Masculinity and pressure on men",
+            "body": "Gender analysis also studies men: the provider who must not cry, the son forced into a family trade, or the husband shamed by unemployment. Such pressures can produce violence or quiet despair. Fair criticism avoids treating all men as villains or all women as victims; it examines systems, choices and individual responsibility."
+          },
+          {
+            "heading": "Feminist criticism",
+            "body": "Feminist criticism asks how texts construct gender roles and whether they challenge or reinforce inequality. It values women's writing and recovers neglected voices. In essays, define terms briefly, apply them to scenes and consider historical context: a heroine's small act of defiance may be radical in a society where obedience was legally and customarily enforced."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Gender roles",
+            "definition": "Social expectations for women and men."
+          },
+          {
+            "term": "Feminist criticism",
+            "definition": "Analysis of gender, power and representation in texts."
+          },
+          {
+            "term": "Representation",
+            "definition": "How people or groups are portrayed."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A heroine funds her schooling by trading while elders call it shameful. Analyse the gender issue.",
+            "steps": [
+              "Note her economic agency",
+              "Note elders' expectation",
+              "Link to education and voice"
+            ],
+            "answer": "Her trading challenges the expectation that women remain dependent; elders' shame shows how custom polices female ambition."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Feminist criticism mainly examines",
+          "options": [
+            {
+              "id": "a",
+              "text": "rhyme only"
+            },
+            {
+              "id": "b",
+              "text": "gender, power and representation"
+            },
+            {
+              "id": "c",
+              "text": "printing history"
+            },
+            {
+              "id": "d",
+              "text": "geography"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It studies how gender and power are represented."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Gender analysis can also examine pressures on men.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Masculinity expectations affect men's choices too."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A reading list has 6 novels by women and 6 by men. How many novels are on the list?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "6 + 6 = 12 novels."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Postcolonial literature and identity",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "After independence, writers asked what it means to be Nigerian, African or modern when colonial languages and borders remain.",
+        "learning_objectives": [
+          "Explain language and identity.",
+          "Describe history and memory.",
+          "Apply ideas from postcolonial literature and identity to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Language and identity",
+            "body": "Choosing English, French, Portuguese or an indigenous language is a political and artistic decision. English reaches wide audiences and examinations, but proverbs and untranslated words assert local identity. Some writers bend colonial grammar to carry African speech rhythms. Analysis should ask who is addressed, who is excluded and what worldview the language carries."
+          },
+          {
+            "heading": "History and memory",
+            "body": "Postcolonial texts revisit slavery, conquest, resistance and civil conflict to correct colonial accounts that called Africans passive. Memory may be carried by elders, songs, scars or family stories. Writers also criticise post-independence elites who imitate colonial arrogance. Identity is therefore not recovered unchanged; it is debated and rebuilt by each generation."
+          },
+          {
+            "heading": "Diaspora and hybridity",
+            "body": "Migration creates characters between homes: a Nigerian nurse in London or a student in Toronto may feel both belonging and estrangement. Hybridity means cultures mix to form new identities rather than pure originals. Literature of diaspora explores remittances, racism, faith and return. Students should avoid calling such characters simply lost; mixture can also create strength."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Diaspora",
+            "definition": "People dispersed from a homeland and their communities."
+          },
+          {
+            "term": "Hybridity",
+            "definition": "Mixing of cultures forming new identities."
+          },
+          {
+            "term": "Identity",
+            "definition": "A sense of who a person or group is."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A London-based Nigerian character cooks egusi, speaks Yoruba to her child and faces racism at work. Identify two identity themes.",
+            "steps": [
+              "Note cultural retention at home",
+              "Note exclusion abroad",
+              "Link to diaspora"
+            ],
+            "answer": "Cultural retention and belonging at home contrast with estrangement and racism in the diaspora."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Hybridity means",
+          "options": [
+            {
+              "id": "a",
+              "text": "mixing of cultures into new identities"
+            },
+            {
+              "id": "b",
+              "text": "loss of language only"
+            },
+            {
+              "id": "c",
+              "text": "colonial rule"
+            },
+            {
+              "id": "d",
+              "text": "cultural purity"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Hybrid identities blend cultural influences."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Postcolonial writers may criticise post-independence elites.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They examine corruption after colonial rule too."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A writer publishes 4 novels, 3 poetry collections and 2 plays. How many books are published?",
+          "answer_key": {
+            "value": 9
+          },
+          "explanation": "4 + 3 + 2 = 9 books."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Writing essays on set texts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Examination essays on prescribed African and non-African texts reward knowledge of the work, direct answers and well-chosen evidence.",
+        "learning_objectives": [
+          "Explain understanding the question.",
+          "Describe paragraphs and evidence.",
+          "Apply ideas from writing essays on set texts to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Understanding the question",
+            "body": "Underline command words such as discuss, compare or to what extent, and the focus, such as a character, theme or technique. A question on leadership is not answered by retelling the whole novel. Plan three or four points, each with a scene or quotation, before writing. Relevance from the first paragraph signals control to the examiner."
+          },
+          {
+            "heading": "Paragraphs and evidence",
+            "body": "Each paragraph should begin with a point, give evidence, explain its significance and link back to the question. Short quotations are better than long copied passages. For drama, quote dialogue and note stage action; for poetry, quote lines and discuss imagery and sound. Never invent quotations: close reference to a scene is safer."
+          },
+          {
+            "heading": "Conclusion and judgement",
+            "body": "A conclusion should answer the question directly, weighing evidence rather than repeating the introduction. If asked whether a hero is admirable, acknowledge flaws before judging. Time management matters: leave minutes to check names, spelling and paragraphing. A clear, relevant essay with accurate references usually scores above a long, memorised summary."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Relevance",
+            "definition": "Direct connection to the question asked."
+          },
+          {
+            "term": "Quotation",
+            "definition": "Exact words taken from a text."
+          },
+          {
+            "term": "Judgement",
+            "definition": "A reasoned conclusion based on evidence."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A question asks how a leader's pride causes disaster. What should the plan contain?",
+            "steps": [
+              "Underline pride and disaster",
+              "List scenes showing pride",
+              "Link each scene to consequences"
+            ],
+            "answer": "Points tracing proud decisions to their disastrous outcomes, each supported by a scene or quotation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The best evidence in a literature essay is",
+          "options": [
+            {
+              "id": "a",
+              "text": "invented quotations"
+            },
+            {
+              "id": "b",
+              "text": "the author's biography"
+            },
+            {
+              "id": "c",
+              "text": "long copied passages"
+            },
+            {
+              "id": "d",
+              "text": "short quotations explained"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Short, explained quotations support points effectively."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Inventing quotations is acceptable if they sound plausible.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "References must be accurate; paraphrase a scene instead."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An essay has 5 paragraphs and each paragraph uses 2 quotations. How many quotations are used?",
+          "answer_key": {
+            "value": 10
+          },
+          "explanation": "5 x 2 = 10 quotations."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Revision: unseen prose, poetry and drama",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Final revision should practise all three genres under timed conditions, using the same habits of evidence, terminology and clear judgement.",
+        "learning_objectives": [
+          "Explain a routine for any unseen text.",
+          "Describe terminology with purpose.",
+          "Apply ideas from revision: unseen prose, poetry and drama to a Nigerian example and support your view with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "A routine for any unseen text",
+            "body": "Read the title and whole text, identify genre, speaker or narrator, situation and mood. Annotate striking images, shifts and repeated words. Read questions carefully and answer with point, evidence and explanation. This routine works for a poem about harmattan, a prose extract about a market fire or a dramatic scene of family conflict."
+          },
+          {
+            "heading": "Terminology with purpose",
+            "body": "Terms such as metaphor, irony, soliloquy and climax earn marks only when linked to effect. Do not list devices without explaining meaning. A strong sentence names the device, quotes it and states what it reveals about character, theme or audience feeling. Precision with terms also prevents confusion between tone and mood or theme and topic."
+          },
+          {
+            "heading": "Timed practice and review",
+            "body": "Practise past-style questions in timed conditions, then review errors: misread question, weak evidence, retelling or poor time use. Keep a personal list of terms and essay plans for set texts. Sleep, calm reading and neat presentation matter in the examination hall. Revision is most effective when spaced over weeks, not crammed into one night."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Annotation",
+            "definition": "Notes made on a text while reading."
+          },
+          {
+            "term": "Terminology",
+            "definition": "Specialist words used in a subject."
+          },
+          {
+            "term": "Retelling",
+            "definition": "Repeating plot without analysis."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An answer lists five metaphors but explains none. How can it be improved?",
+            "steps": [
+              "Choose the strongest examples",
+              "Quote each briefly",
+              "Explain effect on meaning"
+            ],
+            "answer": "Explain what each metaphor reveals about character or theme instead of merely naming devices."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Literary terms earn marks best when",
+          "options": [
+            {
+              "id": "a",
+              "text": "used in every sentence"
+            },
+            {
+              "id": "b",
+              "text": "listed rapidly"
+            },
+            {
+              "id": "c",
+              "text": "linked to effect with evidence"
+            },
+            {
+              "id": "d",
+              "text": "spelled in capitals"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Terminology must support interpretation."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Spaced revision is more effective than one night of cramming.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Regular practice improves recall and skill."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A student practises 2 unseen texts daily for 14 days. How many texts are practised?",
+          "answer_key": {
+            "value": 28
+          },
+          "explanation": "2 x 14 = 28 texts."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "label": "Original practice questions in WAEC style - not past questions",
+  "subject": "Computer Studies",
+  "subject_slug": "computer-studies",
+  "questions": [
+    {
+      "id": "computer-studies-waec-001",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Generations",
+      "prompt": "Computers of the fourth generation are based on.",
+      "options": [
+        "vacuum tubes",
+        "microprocessors",
+        "transistors only",
+        "mechanical parts"
+      ],
+      "answer_index": 1,
+      "explanation": "Microprocessor era."
+    },
+    {
+      "id": "computer-studies-waec-002",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Hardware",
+      "prompt": "CPU consists of control unit, ALU and.",
+      "options": [
+        "registers",
+        "monitor",
+        "printer",
+        "keyboard"
+      ],
+      "answer_index": 0,
+      "explanation": "Registers hold data temporarily."
+    },
+    {
+      "id": "computer-studies-waec-003",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Software",
+      "prompt": "Operating system is.",
+      "options": [
+        "application software",
+        "hardware",
+        "firmware only",
+        "system software"
+      ],
+      "answer_index": 3,
+      "explanation": "Manages hardware."
+    },
+    {
+      "id": "computer-studies-waec-004",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Number systems",
+      "prompt": "Binary 1010 in decimal is.",
+      "options": [
+        "8",
+        "12",
+        "10",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "8 plus 2 equals 10."
+    },
+    {
+      "id": "computer-studies-waec-005",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Devices",
+      "prompt": "Scanner is.",
+      "options": [
+        "output device",
+        "input device",
+        "storage device",
+        "processing device"
+      ],
+      "answer_index": 1,
+      "explanation": "Converts paper to digital."
+    },
+    {
+      "id": "computer-studies-waec-006",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Storage",
+      "prompt": "Volatile memory is.",
+      "options": [
+        "RAM",
+        "ROM",
+        "SSD",
+        "DVD"
+      ],
+      "answer_index": 0,
+      "explanation": "RAM loses data without power."
+    },
+    {
+      "id": "computer-studies-waec-007",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "File management",
+      "prompt": "File extension indicates.",
+      "options": [
+        "file size",
+        "owner",
+        "location only",
+        "file type"
+      ],
+      "answer_index": 3,
+      "explanation": "Format identification."
+    },
+    {
+      "id": "computer-studies-waec-008",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Word processing",
+      "prompt": "Mail merge is used to.",
+      "options": [
+        "calculate sums",
+        "design circuits",
+        "personalise bulk documents",
+        "compress files"
+      ],
+      "answer_index": 2,
+      "explanation": "Bulk personalised letters."
+    },
+    {
+      "id": "computer-studies-waec-009",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Spreadsheet",
+      "prompt": "Function for average is.",
+      "options": [
+        "SUM",
+        "AVERAGE",
+        "MAX",
+        "COUNT"
+      ],
+      "answer_index": 1,
+      "explanation": "Average calculation."
+    },
+    {
+      "id": "computer-studies-waec-010",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Database",
+      "prompt": "Primary key must be.",
+      "options": [
+        "unique",
+        "duplicated",
+        "blank",
+        "text only"
+      ],
+      "answer_index": 0,
+      "explanation": "Uniquely identifies record."
+    },
+    {
+      "id": "computer-studies-waec-011",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Internet",
+      "prompt": "HTTPS provides.",
+      "options": [
+        "free access",
+        "fastest speed",
+        "government approval",
+        "secure encrypted connection"
+      ],
+      "answer_index": 3,
+      "explanation": "Encryption protection."
+    },
+    {
+      "id": "computer-studies-waec-012",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Networks",
+      "prompt": "Router connects.",
+      "options": [
+        "printer to paper",
+        "monitor to keyboard",
+        "different networks",
+        "user to chair"
+      ],
+      "answer_index": 2,
+      "explanation": "Directs traffic between networks."
+    },
+    {
+      "id": "computer-studies-waec-013",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Algorithms",
+      "prompt": "Flowchart diamond represents.",
+      "options": [
+        "process",
+        "decision",
+        "input",
+        "end"
+      ],
+      "answer_index": 1,
+      "explanation": "Branching symbol."
+    },
+    {
+      "id": "computer-studies-waec-014",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Programming",
+      "prompt": "Variable is.",
+      "options": [
+        "named storage location",
+        "fixed instruction",
+        "hardware part",
+        "error type"
+      ],
+      "answer_index": 0,
+      "explanation": "Holds changeable value."
+    },
+    {
+      "id": "computer-studies-waec-015",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Security",
+      "prompt": "Phishing aims to steal.",
+      "options": [
+        "electricity",
+        "hardware",
+        "paper",
+        "credentials through deception"
+      ],
+      "answer_index": 3,
+      "explanation": "Fraudulent deception."
+    },
+    {
+      "id": "computer-studies-waec-016",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Communication",
+      "prompt": "Bandwidth measures.",
+      "options": [
+        "screen size",
+        "storage capacity",
+        "data transfer rate",
+        "processor speed"
+      ],
+      "answer_index": 2,
+      "explanation": "Rate of transfer."
+    },
+    {
+      "id": "computer-studies-waec-017",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Programming",
+      "prompt": "Array elements accessed by.",
+      "options": [
+        "name only",
+        "index",
+        "password",
+        "file extension"
+      ],
+      "answer_index": 1,
+      "explanation": "Position identifier."
+    },
+    {
+      "id": "computer-studies-waec-018",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "SQL",
+      "prompt": "WHERE clause.",
+      "options": [
+        "filters rows",
+        "sorts rows",
+        "creates table",
+        "deletes database"
+      ],
+      "answer_index": 0,
+      "explanation": "Condition filtering."
+    },
+    {
+      "id": "computer-studies-waec-019",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Web design",
+      "prompt": "CSS controls.",
+      "options": [
+        "database storage",
+        "email sending",
+        "compilation",
+        "presentation and styling"
+      ],
+      "answer_index": 3,
+      "explanation": "Visual design."
+    },
+    {
+      "id": "computer-studies-waec-020",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "SDLC",
+      "prompt": "Feasibility study assesses.",
+      "options": [
+        "final testing only",
+        "user training only",
+        "system viability",
+        "maintenance only"
+      ],
+      "answer_index": 2,
+      "explanation": "Viability assessment."
+    },
+    {
+      "id": "computer-studies-waec-021",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "AI",
+      "prompt": "Machine learning learns from.",
+      "options": [
+        "manual rules only",
+        "data patterns",
+        "hardware",
+        "electricity"
+      ],
+      "answer_index": 1,
+      "explanation": "Pattern recognition."
+    },
+    {
+      "id": "computer-studies-waec-022",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Maintenance",
+      "prompt": "Surge protector guards against.",
+      "options": [
+        "voltage spikes",
+        "viruses",
+        "theft",
+        "dust only"
+      ],
+      "answer_index": 0,
+      "explanation": "Electrical protection."
+    },
+    {
+      "id": "computer-studies-waec-023",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Logic gates",
+      "prompt": "OR gate output 1 when.",
+      "options": [
+        "all inputs 0",
+        "inputs equal",
+        "input inverted",
+        "any input is 1"
+      ],
+      "answer_index": 3,
+      "explanation": "Any true input."
+    },
+    {
+      "id": "computer-studies-waec-024",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Careers",
+      "prompt": "Cybersecurity analyst protects.",
+      "options": [
+        "buildings",
+        "vehicles",
+        "systems and data",
+        "crops"
+      ],
+      "answer_index": 2,
+      "explanation": "Security professional."
+    },
+    {
+      "id": "computer-studies-waec-025",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Hardware",
+      "prompt": "Motherboard connects.",
+      "options": [
+        "users to internet only",
+        "computer components",
+        "printer paper",
+        "electricity grid"
+      ],
+      "answer_index": 1,
+      "explanation": "Main circuit board."
+    },
+    {
+      "id": "computer-studies-waec-026",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Software",
+      "prompt": "Open-source software allows.",
+      "options": [
+        "use and modification under licence",
+        "illegal copying",
+        "no licence terms",
+        "hardware manufacture"
+      ],
+      "answer_index": 0,
+      "explanation": "Source availability."
+    },
+    {
+      "id": "computer-studies-waec-027",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Networks",
+      "prompt": "LAN covers.",
+      "options": [
+        "whole world",
+        "city only",
+        "country",
+        "limited area"
+      ],
+      "answer_index": 3,
+      "explanation": "Local scope."
+    },
+    {
+      "id": "computer-studies-waec-028",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Database",
+      "prompt": "Query retrieves data meeting.",
+      "options": [
+        "random choice",
+        "hardware limits",
+        "specified criteria",
+        "user age"
+      ],
+      "answer_index": 2,
+      "explanation": "Filtered retrieval."
+    },
+    {
+      "id": "computer-studies-waec-029",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Internet",
+      "prompt": "Browser is used to.",
+      "options": [
+        "compile programs",
+        "access web pages",
+        "store electricity",
+        "print only"
+      ],
+      "answer_index": 1,
+      "explanation": "Web navigation."
+    },
+    {
+      "id": "computer-studies-waec-030",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Security",
+      "prompt": "Encryption converts data to.",
+      "options": [
+        "coded form",
+        "plain text",
+        "image",
+        "sound"
+      ],
+      "answer_index": 0,
+      "explanation": "Confidentiality protection."
+    }
+  ]
+}

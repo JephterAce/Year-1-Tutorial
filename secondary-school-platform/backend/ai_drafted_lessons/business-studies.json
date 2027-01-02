@@ -1,0 +1,3972 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Business Studies",
+ "subject_slug": "business-studies",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Meaning and Scope of Business Studies",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Business Studies explains how goods and services are produced, bought, sold and managed. It prepares learners for commerce, office work and entrepreneurship.",
+    "learning_objectives": [
+     "Explain what business means.",
+     "Describe scope of Business Studies.",
+     "Discuss importance."
+    ],
+    "sections": [
+     {
+      "heading": "What business means",
+      "body": "Business is activity involving production, buying and selling goods/services to satisfy needs and earn profit. A bakery, bank, farm and phone-repair shop are businesses. Non-profit organisations provide services without profit as main aim. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Scope of Business Studies",
+      "body": "It includes commerce, accounting/bookkeeping, office practice, marketing, business management and entrepreneurship. Learners study money, banking, insurance, transport, communication and consumer protection. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Importance",
+      "body": "Business creates jobs, provides goods/services, pays taxes and improves living standards. Business knowledge helps consumers make wise choices and students plan careers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Business",
+      "definition": "Activity producing/buying/selling goods or services for profit."
+     },
+     {
+      "term": "Profit",
+      "definition": "Income remaining after costs."
+     },
+     {
+      "term": "Commerce",
+      "definition": "Activities involved in distribution of goods/services."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Is a school tuck shop a business? Why?",
+      "steps": [
+       "It sells goods to satisfy needs.",
+       "It aims to cover costs/make profit."
+      ],
+      "answer": "It is a trading business."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Business mainly aims to satisfy needs and earn",
+     "options": [
+      {
+       "id": "a",
+       "text": "profit"
+      },
+      {
+       "id": "b",
+       "text": "loss"
+      },
+      {
+       "id": "c",
+       "text": "tax"
+      },
+      {
+       "id": "d",
+       "text": "debt"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Profit sustains business."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bookkeeping belongs to",
+     "options": [
+      {
+       "id": "a",
+       "text": "geography only"
+      },
+      {
+       "id": "b",
+       "text": "Business Studies"
+      },
+      {
+       "id": "c",
+       "text": "music"
+      },
+      {
+       "id": "d",
+       "text": "agriculture only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It records transactions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Businesses create",
+     "options": [
+      {
+       "id": "a",
+       "text": "only pollution"
+      },
+      {
+       "id": "b",
+       "text": "only taxes"
+      },
+      {
+       "id": "c",
+       "text": "jobs and goods"
+      },
+      {
+       "id": "d",
+       "text": "no services"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "They support economy."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Occupation, Work and Career Choices",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Occupation is work a person does to earn a living. Career choices should match interests, abilities, values and opportunities.",
+    "learning_objectives": [
+     "Explain types of occupation.",
+     "Describe choosing a career.",
+     "Discuss work ethics."
+    ],
+    "sections": [
+     {
+      "heading": "Types of occupation",
+      "body": "Occupations may be manual, clerical, professional, commercial or agricultural. Teachers, traders, farmers, nurses, drivers and programmers contribute differently. All honest work deserves respect. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Choosing a career",
+      "body": "Consider interest, aptitude, school subjects, training cost/duration, job availability and working conditions. Seek guidance from parents, teachers and professionals; avoid choosing only because friends do. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Work ethics",
+      "body": "Punctuality, honesty, diligence, teamwork and respect improve success. Workers should keep learning as technology changes. Unemployment can be reduced by skills and entrepreneurship. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Occupation",
+      "definition": "Work done to earn a living."
+     },
+     {
+      "term": "Aptitude",
+      "definition": "Natural ability to learn/do something well."
+     },
+     {
+      "term": "Career",
+      "definition": "Long-term path of work/profession."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student loves numbers and records. Which careers may suit?",
+      "steps": [
+       "Accounting/bookkeeping.",
+       "Banking/data work.",
+       "Check subjects/training."
+      ],
+      "answer": "Interest/aptitude guide choice."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Career choice should consider",
+     "options": [
+      {
+       "id": "a",
+       "text": "friends only"
+      },
+      {
+       "id": "b",
+       "text": "interest and ability"
+      },
+      {
+       "id": "c",
+       "text": "fashion only"
+      },
+      {
+       "id": "d",
+       "text": "luck only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Fit improves success."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "All honest work deserves",
+     "options": [
+      {
+       "id": "a",
+       "text": "mockery"
+      },
+      {
+       "id": "b",
+       "text": "low pay"
+      },
+      {
+       "id": "c",
+       "text": "respect"
+      },
+      {
+       "id": "d",
+       "text": "avoidance"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Dignity of labour."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Work ethics include",
+     "options": [
+      {
+       "id": "a",
+       "text": "lateness"
+      },
+      {
+       "id": "b",
+       "text": "stealing"
+      },
+      {
+       "id": "c",
+       "text": "laziness"
+      },
+      {
+       "id": "d",
+       "text": "honesty and punctuality"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Good conduct matters."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Commerce and Aids to Trade",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Commerce distributes goods from producers to consumers. Aids to trade such as banking, transport and insurance make distribution possible.",
+    "learning_objectives": [
+     "Explain meaning of commerce.",
+     "Describe aids to trade.",
+     "Discuss importance of commerce."
+    ],
+    "sections": [
+     {
+      "heading": "Meaning of commerce",
+      "body": "Commerce includes trade and aids to trade. Trade is buying/selling; aids help goods move, payments occur and risks reduce. Without commerce, farmers' produce may not reach city consumers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Aids to trade",
+      "body": "Transport moves goods, warehousing stores them, banking provides finance/payment, insurance covers risks, advertising informs buyers and communication links parties. Each aid adds value but also cost. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Importance of commerce",
+      "body": "Commerce widens markets, creates jobs, encourages specialisation and improves living standards. Efficient aids reduce spoilage and prices. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Trade",
+      "definition": "Buying and selling goods/services."
+     },
+     {
+      "term": "Warehousing",
+      "definition": "Storing goods until needed."
+     },
+     {
+      "term": "Advertising",
+      "definition": "Informing/persuading buyers about products."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cocoa from farm reaches exporter through lorry, warehouse and bank payment. Identify aids.",
+      "steps": [
+       "Transport moves cocoa.",
+       "Warehousing stores it.",
+       "Banking handles payment."
+      ],
+      "answer": "Aids support trade."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Commerce includes trade and",
+     "options": [
+      {
+       "id": "a",
+       "text": "only farming"
+      },
+      {
+       "id": "b",
+       "text": "only production"
+      },
+      {
+       "id": "c",
+       "text": "aids to trade"
+      },
+      {
+       "id": "d",
+       "text": "only consumption"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Distribution needs aids."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Insurance mainly helps by",
+     "options": [
+      {
+       "id": "a",
+       "text": "moving goods"
+      },
+      {
+       "id": "b",
+       "text": "storing goods"
+      },
+      {
+       "id": "c",
+       "text": "advertising"
+      },
+      {
+       "id": "d",
+       "text": "covering risks"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It compensates losses."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Warehousing prevents",
+     "options": [
+      {
+       "id": "a",
+       "text": "shortage/spoilage"
+      },
+      {
+       "id": "b",
+       "text": "production"
+      },
+      {
+       "id": "c",
+       "text": "demand"
+      },
+      {
+       "id": "d",
+       "text": "transport"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Storage balances supply."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Home Trade and Foreign Trade",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Home trade occurs within Nigeria; foreign trade crosses national borders. Both satisfy needs but foreign trade involves currencies, customs and international rules.",
+    "learning_objectives": [
+     "Explain home trade.",
+     "Describe foreign trade.",
+     "Discuss benefits and challenges."
+    ],
+    "sections": [
+     {
+      "heading": "Home trade",
+      "body": "Wholesale and retail trade within a country is home trade. Wholesalers buy in bulk from producers and sell to retailers; retailers sell in small quantities to consumers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Foreign trade",
+      "body": "Import trade brings goods into Nigeria; export trade sells Nigerian goods abroad; entrepot trade imports for re-export. Cocoa, crude oil and sesame are exports; machinery and some foods are imports. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Benefits and challenges",
+      "body": "Foreign trade earns foreign exchange, provides unavailable goods and widens markets. Challenges include exchange-rate changes, customs duties, transport cost and dependence on imports. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Wholesaler",
+      "definition": "Trader buying in bulk and selling to retailers."
+     },
+     {
+      "term": "Retailer",
+      "definition": "Trader selling in small quantities to consumers."
+     },
+     {
+      "term": "Import",
+      "definition": "Goods brought into a country from abroad."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A trader buys 500 bags of rice and sells 10 each to shops. What type of trader?",
+      "steps": [
+       "Buys bulk, sells to retailers.",
+       "Wholesaler."
+      ],
+      "answer": "Wholesale trade is bulk distribution."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Retailers sell mainly to",
+     "options": [
+      {
+       "id": "a",
+       "text": "producers only"
+      },
+      {
+       "id": "b",
+       "text": "exporters only"
+      },
+      {
+       "id": "c",
+       "text": "banks"
+      },
+      {
+       "id": "d",
+       "text": "consumers"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Final buyers are consumers."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Export trade involves selling goods",
+     "options": [
+      {
+       "id": "a",
+       "text": "abroad"
+      },
+      {
+       "id": "b",
+       "text": "within village"
+      },
+      {
+       "id": "c",
+       "text": "to retailers only"
+      },
+      {
+       "id": "d",
+       "text": "without payment"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Exports leave country."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Foreign exchange is earned through",
+     "options": [
+      {
+       "id": "a",
+       "text": "imports only"
+      },
+      {
+       "id": "b",
+       "text": "exports"
+      },
+      {
+       "id": "c",
+       "text": "retail only"
+      },
+      {
+       "id": "d",
+       "text": "warehousing"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Foreign buyers pay."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Production and Factors of Production",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Production creates goods/services to satisfy needs. Land, labour, capital and entrepreneur combine to produce.",
+    "learning_objectives": [
+     "Explain meaning and types of production.",
+     "Describe factors of production.",
+     "Discuss division of labour."
+    ],
+    "sections": [
+     {
+      "heading": "Meaning and types of production",
+      "body": "Primary production extracts raw materials (farming, mining); secondary manufactures goods; tertiary provides services such as banking/transport. Each stage adds value. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Factors of production",
+      "body": "Land includes natural resources, labour human effort, capital man-made aids such as machines/money, and entrepreneur organises/risk-takes. Rewards are rent, wages, interest and profit respectively. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Division of labour",
+      "body": "Specialisation allows workers to focus on tasks, increasing speed/skill and output. Excessive specialisation may cause boredom and dependence if one worker is absent. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Production",
+      "definition": "Creating goods/services to satisfy needs."
+     },
+     {
+      "term": "Capital",
+      "definition": "Man-made resources used in production."
+     },
+     {
+      "term": "Entrepreneur",
+      "definition": "Person organising production and bearing risk."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A bakery uses flour, workers, oven and owner organisation. Identify factors.",
+      "steps": [
+       "Flour/land resources.",
+       "Workers labour, oven capital.",
+       "Owner entrepreneur."
+      ],
+      "answer": "All factors combine."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Reward for labour is",
+     "options": [
+      {
+       "id": "a",
+       "text": "wages"
+      },
+      {
+       "id": "b",
+       "text": "rent"
+      },
+      {
+       "id": "c",
+       "text": "interest"
+      },
+      {
+       "id": "d",
+       "text": "profit"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Workers earn wages."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Manufacturing is",
+     "options": [
+      {
+       "id": "a",
+       "text": "primary"
+      },
+      {
+       "id": "b",
+       "text": "secondary production"
+      },
+      {
+       "id": "c",
+       "text": "tertiary"
+      },
+      {
+       "id": "d",
+       "text": "trade only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Raw materials are transformed."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Division of labour increases",
+     "options": [
+      {
+       "id": "a",
+       "text": "boredom only"
+      },
+      {
+       "id": "b",
+       "text": "cost always"
+      },
+      {
+       "id": "c",
+       "text": "specialisation/output"
+      },
+      {
+       "id": "d",
+       "text": "waste"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Focus improves skill."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Sole Proprietorship",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A sole proprietorship is owned and controlled by one person. It is common among Nigerian traders, artisans and small service providers.",
+    "learning_objectives": [
+     "Explain features.",
+     "Describe advantages.",
+     "Discuss disadvantages."
+    ],
+    "sections": [
+     {
+      "heading": "Features",
+      "body": "One owner provides capital, makes decisions, bears risks and receives profit. Business may have employees but owner is legally responsible. Formation is easy and inexpensive. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Advantages",
+      "body": "Owner enjoys profit, quick decisions, secrecy and personal contact with customers. Low start-up cost suits small businesses such as barbing salons and provision shops. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Disadvantages",
+      "body": "Capital is limited, owner bears unlimited liability, business may die with owner and workload is heavy. Illness can disrupt operations. Records and succession planning help. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Sole proprietor",
+      "definition": "Single owner of a business."
+     },
+     {
+      "term": "Unlimited liability",
+      "definition": "Owner personally responsible for business debts."
+     },
+     {
+      "term": "Capital",
+      "definition": "Money/assets invested in business."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A tailor owns shop, hires two assistants and bears losses. What business form?",
+      "steps": [
+       "One owner controls/bears risk.",
+       "Sole proprietorship."
+      ],
+      "answer": "Employees do not change ownership."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sole proprietor receives",
+     "options": [
+      {
+       "id": "a",
+       "text": "salary only"
+      },
+      {
+       "id": "b",
+       "text": "all profit"
+      },
+      {
+       "id": "c",
+       "text": "interest only"
+      },
+      {
+       "id": "d",
+       "text": "rent only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Owner keeps profit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Unlimited liability means owner may lose",
+     "options": [
+      {
+       "id": "a",
+       "text": "nothing"
+      },
+      {
+       "id": "b",
+       "text": "only shop sign"
+      },
+      {
+       "id": "c",
+       "text": "personal assets"
+      },
+      {
+       "id": "d",
+       "text": "customers"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Debts can reach owner."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Formation of sole proprietorship is generally",
+     "options": [
+      {
+       "id": "a",
+       "text": "very complex"
+      },
+      {
+       "id": "b",
+       "text": "impossible"
+      },
+      {
+       "id": "c",
+       "text": "government only"
+      },
+      {
+       "id": "d",
+       "text": "easy/cheap"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Few formalities."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Partnerships and Limited Companies",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Partnerships and companies pool capital and skills from several people. Legal structure affects liability, control and continuity.",
+    "learning_objectives": [
+     "Explain partnership.",
+     "Describe limited companies.",
+     "Discuss choosing business form."
+    ],
+    "sections": [
+     {
+      "heading": "Partnership",
+      "body": "Two or more people own business under agreement, sharing capital, profit and responsibilities. Partnership deed states contributions, profit sharing and duties. Partners may have unlimited liability. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Limited companies",
+      "body": "Companies are separate legal persons owned by shareholders. Private limited companies restrict share transfer; public companies sell shares to public. Shareholders have limited liability. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Choosing business form",
+      "body": "Consider capital needed, risk, control, tax, continuity and formation cost. Small family business may suit partnership; large factory needs company capital. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Partnership",
+      "definition": "Business owned by two or more people."
+     },
+     {
+      "term": "Shareholder",
+      "definition": "Owner of shares in a company."
+     },
+     {
+      "term": "Limited liability",
+      "definition": "Loss limited to amount invested."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Five friends pool money and share profit by written agreement. What form is likely?",
+      "steps": [
+       "Multiple owners sharing.",
+       "Partnership."
+      ],
+      "answer": "Agreement governs partnership."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Partnership deed states",
+     "options": [
+      {
+       "id": "a",
+       "text": "weather"
+      },
+      {
+       "id": "b",
+       "text": "school rules"
+      },
+      {
+       "id": "c",
+       "text": "profit sharing/duties"
+      },
+      {
+       "id": "d",
+       "text": "advertising"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It records terms."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Shareholders in limited company risk mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "all personal assets"
+      },
+      {
+       "id": "b",
+       "text": "nothing"
+      },
+      {
+       "id": "c",
+       "text": "customers' money"
+      },
+      {
+       "id": "d",
+       "text": "amount invested"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Limited liability protects."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Public companies can sell shares to",
+     "options": [
+      {
+       "id": "a",
+       "text": "general public"
+      },
+      {
+       "id": "b",
+       "text": "only family"
+      },
+      {
+       "id": "c",
+       "text": "only workers"
+      },
+      {
+       "id": "d",
+       "text": "government only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Public offering raises capital."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Office Organisation and Functions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "An office coordinates information, records and communication. Efficient offices support management and customer service.",
+    "learning_objectives": [
+     "Explain functions of an office.",
+     "Describe office layout and equipment.",
+     "Discuss office staff qualities."
+    ],
+    "sections": [
+     {
+      "heading": "Functions of an office",
+      "body": "Offices receive/send information, keep records, prepare documents, handle money/accounts and support decision-making. School office, bank and local government secretariat perform these functions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Office layout and equipment",
+      "body": "Layout should allow movement, light, ventilation, security and privacy. Equipment includes computers, printers, filing cabinets, telephones and photocopiers. Maintenance prevents breakdown. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Office staff qualities",
+      "body": "Clerks, secretaries and receptionists need accuracy, confidentiality, communication, computer skills and courtesy. Punctuality and neat appearance create good image. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Office",
+      "definition": "Place where administrative work is done."
+     },
+     {
+      "term": "Confidentiality",
+      "definition": "Keeping sensitive information private."
+     },
+     {
+      "term": "Receptionist",
+      "definition": "Staff receiving visitors/calls."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why must office staff keep records confidential?",
+      "steps": [
+       "Protects privacy/business secrets.",
+       "Prevents fraud/misuse."
+      ],
+      "answer": "Trust depends on confidentiality."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Office mainly handles",
+     "options": [
+      {
+       "id": "a",
+       "text": "farming"
+      },
+      {
+       "id": "b",
+       "text": "manufacturing only"
+      },
+      {
+       "id": "c",
+       "text": "transport only"
+      },
+      {
+       "id": "d",
+       "text": "information/records"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Administration coordinates work."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Good office layout allows",
+     "options": [
+      {
+       "id": "a",
+       "text": "movement/light/security"
+      },
+      {
+       "id": "b",
+       "text": "congestion"
+      },
+      {
+       "id": "c",
+       "text": "darkness"
+      },
+      {
+       "id": "d",
+       "text": "noise"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Efficiency/safety improve."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Accuracy is important because errors cause",
+     "options": [
+      {
+       "id": "a",
+       "text": "profit"
+      },
+      {
+       "id": "b",
+       "text": "wrong decisions/losses"
+      },
+      {
+       "id": "c",
+       "text": "speed"
+      },
+      {
+       "id": "d",
+       "text": "trust"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Records guide action."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Filing, Correspondence and Office Documents",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Filing stores documents for quick retrieval. Business letters and memos communicate formally inside and outside organisations.",
+    "learning_objectives": [
+     "Explain filing systems.",
+     "Describe business correspondence.",
+     "Discuss care of documents."
+    ],
+    "sections": [
+     {
+      "heading": "Filing systems",
+      "body": "Files may be arranged alphabetically, numerically, geographically or by subject/date. Cabinets, folders, shelves and electronic folders store records. Indexing and labelling aid retrieval. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Business correspondence",
+      "body": "Formal letters have sender address, date, recipient, salutation, subject, body and signature. Memos communicate internally. Emails should be clear, polite and proofread. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Care of documents",
+      "body": "Protect documents from fire, water, pests and unauthorised access. Backup electronic files and dispose confidential papers securely. Retention rules state how long records are kept. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Filing",
+      "definition": "Storing documents systematically for retrieval."
+     },
+     {
+      "term": "Memo",
+      "definition": "Internal written message in organisation."
+     },
+     {
+      "term": "Correspondence",
+      "definition": "Written communication by letters/email."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Student files arranged by surname A-Z use which system?",
+      "steps": [
+       "Order by names.",
+       "Alphabetical filing."
+      ],
+      "answer": "Alphabetical arrangement."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Memo is mainly for",
+     "options": [
+      {
+       "id": "a",
+       "text": "internal communication"
+      },
+      {
+       "id": "b",
+       "text": "foreign trade"
+      },
+      {
+       "id": "c",
+       "text": "advertising"
+      },
+      {
+       "id": "d",
+       "text": "banking"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Within organisation."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Electronic backups protect against",
+     "options": [
+      {
+       "id": "a",
+       "text": "paper cuts"
+      },
+      {
+       "id": "b",
+       "text": "data loss"
+      },
+      {
+       "id": "c",
+       "text": "noise"
+      },
+      {
+       "id": "d",
+       "text": "congestion"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Copies allow recovery."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Formal letter should include",
+     "options": [
+      {
+       "id": "a",
+       "text": "slang"
+      },
+      {
+       "id": "b",
+       "text": "no date"
+      },
+      {
+       "id": "c",
+       "text": "subject and signature"
+      },
+      {
+       "id": "d",
+       "text": "only greeting"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Completeness/professionalism."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Money and Introduction to Banking",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Money serves as medium of exchange, measure of value, store of value and standard for deferred payment. Banks safeguard money and provide payment services.",
+    "learning_objectives": [
+     "Explain functions and qualities of money.",
+     "Describe types of banks.",
+     "Discuss bank services."
+    ],
+    "sections": [
+     {
+      "heading": "Functions and qualities of money",
+      "body": "Money must be acceptable, durable, divisible, portable, scarce and stable in value. Cowries and barter had limitations; modern money includes coins, notes and electronic balances. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Types of banks",
+      "body": "Central Bank regulates banking/monetary policy; commercial banks accept deposits/give loans; microfinance banks serve small businesses; development banks finance long-term projects. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Bank services",
+      "body": "Accounts, transfers, ATM, loans, foreign exchange and safe custody are services. Customers should protect PINs and check statements. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Barter",
+      "definition": "Exchange of goods/services without money."
+     },
+     {
+      "term": "Deposit",
+      "definition": "Money placed in bank account."
+     },
+     {
+      "term": "Central Bank",
+      "definition": "Institution regulating banking/currency."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why is barter difficult for a farmer wanting phone?",
+      "steps": [
+       "Needs double coincidence of wants.",
+       "Goods may be indivisible/perishable."
+      ],
+      "answer": "Money solves barter problems."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Money as medium of exchange means it is used to",
+     "options": [
+      {
+       "id": "a",
+       "text": "measure only"
+      },
+      {
+       "id": "b",
+       "text": "buy/sell"
+      },
+      {
+       "id": "c",
+       "text": "store only"
+      },
+      {
+       "id": "d",
+       "text": "decorate"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Exchange is facilitated."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Central Bank mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "sells provisions"
+      },
+      {
+       "id": "b",
+       "text": "teaches students"
+      },
+      {
+       "id": "c",
+       "text": "regulates banking/currency"
+      },
+      {
+       "id": "d",
+       "text": "builds houses"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It oversees monetary system."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "PIN should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "shared"
+      },
+      {
+       "id": "b",
+       "text": "written on card"
+      },
+      {
+       "id": "c",
+       "text": "told to strangers"
+      },
+      {
+       "id": "d",
+       "text": "kept secret"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Secrecy prevents fraud."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Bookkeeping and Double Entry Principle",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Bookkeeping records financial transactions systematically. Double entry recognises every transaction has debit and credit aspects.",
+    "learning_objectives": [
+     "Explain meaning and importance.",
+     "Describe double entry rules.",
+     "Discuss source documents."
+    ],
+    "sections": [
+     {
+      "heading": "Meaning and importance",
+      "body": "Bookkeeping records receipts, payments, sales, purchases and debts. It shows profit/loss, controls cash, supports tax/loan applications and prevents fraud. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Double entry rules",
+      "body": "Debit receiver/assets/expenses; credit giver/liabilities/income. Buying goods for cash: debit Purchases, credit Cash. Selling on credit: debit customer, credit Sales. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Source documents",
+      "body": "Receipts, invoices, vouchers and bank statements provide evidence. Transactions should be recorded promptly and accurately from source documents. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Bookkeeping",
+      "definition": "Systematic recording of financial transactions."
+     },
+     {
+      "term": "Debit",
+      "definition": "Left side of account; receiver/asset/expense."
+     },
+     {
+      "term": "Credit",
+      "definition": "Right side; giver/liability/income."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Goods bought for cash N50,000. Give double entry.",
+      "steps": [
+       "Debit Purchases N50,000.",
+       "Credit Cash N50,000."
+      ],
+      "answer": "Expense/asset received, cash given."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Double entry means every transaction has",
+     "options": [
+      {
+       "id": "a",
+       "text": "debit and credit"
+      },
+      {
+       "id": "b",
+       "text": "one entry"
+      },
+      {
+       "id": "c",
+       "text": "no evidence"
+      },
+      {
+       "id": "d",
+       "text": "only cash"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Two aspects recorded."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Source documents provide",
+     "options": [
+      {
+       "id": "a",
+       "text": "profit"
+      },
+      {
+       "id": "b",
+       "text": "evidence"
+      },
+      {
+       "id": "c",
+       "text": "capital"
+      },
+      {
+       "id": "d",
+       "text": "advertising"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They support entries."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bookkeeping helps determine",
+     "options": [
+      {
+       "id": "a",
+       "text": "weather"
+      },
+      {
+       "id": "b",
+       "text": "market size only"
+      },
+      {
+       "id": "c",
+       "text": "profit/loss"
+      },
+      {
+       "id": "d",
+       "text": "staff morale only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Records reveal performance."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Ledger Accounts and Trial Balance",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Ledger accounts summarise transactions by category. Trial balance checks arithmetic accuracy of double entry.",
+    "learning_objectives": [
+     "Explain ledger accounts.",
+     "Describe balancing accounts.",
+     "Discuss trial balance."
+    ],
+    "sections": [
+     {
+      "heading": "Ledger accounts",
+      "body": "Accounts include Cash, Bank, Sales, Purchases, Capital, expenses and personal accounts. Post entries from journals/day books to ledger with dates/references. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Balancing accounts",
+      "body": "Total debit/credit sides, find difference and bring down balance. Asset/expense accounts usually debit balance; liability/income credit balance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Trial balance",
+      "body": "List of ledger balances at a date; total debits should equal credits. Equality does not prove no errors: omission, wrong account or compensating errors may remain. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ledger",
+      "definition": "Book containing accounts."
+     },
+     {
+      "term": "Trial balance",
+      "definition": "List of account balances checking debit/credit equality."
+     },
+     {
+      "term": "Balance",
+      "definition": "Difference between debit/credit totals."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cash account debits N100,000 credits N70,000. What balance?",
+      "steps": [
+       "100,000-70,000=30,000.",
+       "Debit balance N30,000."
+      ],
+      "answer": "Assets have debit balance."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Trial balance checks",
+     "options": [
+      {
+       "id": "a",
+       "text": "all errors"
+      },
+      {
+       "id": "b",
+       "text": "arithmetic accuracy"
+      },
+      {
+       "id": "c",
+       "text": "profit only"
+      },
+      {
+       "id": "d",
+       "text": "cash only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Debits equal credits."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sales account usually has",
+     "options": [
+      {
+       "id": "a",
+       "text": "debit balance"
+      },
+      {
+       "id": "b",
+       "text": "no balance"
+      },
+      {
+       "id": "c",
+       "text": "credit balance"
+      },
+      {
+       "id": "d",
+       "text": "cash balance"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Income is credit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Ledger contains",
+     "options": [
+      {
+       "id": "a",
+       "text": "only receipts"
+      },
+      {
+       "id": "b",
+       "text": "advertisements"
+      },
+      {
+       "id": "c",
+       "text": "staff list"
+      },
+      {
+       "id": "d",
+       "text": "accounts"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Transactions summarised."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Cash Book and Bank Transactions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Cash book records cash and bank receipts/payments and serves as both journal and ledger. It helps control money.",
+    "learning_objectives": [
+     "Explain types of cash book.",
+     "Describe bank column and contra entries.",
+     "Discuss balancing and control."
+    ],
+    "sections": [
+     {
+      "heading": "Types of cash book",
+      "body": "Single-column records cash only; double-column cash/bank; three-column adds discount. Receipts on debit side, payments on credit side. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Bank column and contra entries",
+      "body": "Depositing cash into bank: debit Bank, credit Cash; withdrawing for office use reverses. Contra entries affect both cash/bank columns and are marked C. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Balancing and control",
+      "body": "Balance cash/bank columns separately; bank balance may be overdraft if payments exceed receipts. Regular reconciliation with bank statement detects errors/fraud. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cash book",
+      "definition": "Book recording cash/bank receipts and payments."
+     },
+     {
+      "term": "Contra entry",
+      "definition": "Entry affecting both cash and bank columns."
+     },
+     {
+      "term": "Overdraft",
+      "definition": "Bank balance below zero due to excess withdrawals."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cash N20,000 deposited into bank. How recorded in double-column cash book?",
+      "steps": [
+       "Debit bank column.",
+       "Credit cash column.",
+       "Mark contra."
+      ],
+      "answer": "Money moves cash to bank."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Receipts are entered on",
+     "options": [
+      {
+       "id": "a",
+       "text": "credit side"
+      },
+      {
+       "id": "b",
+       "text": "trial balance"
+      },
+      {
+       "id": "c",
+       "text": "debit side"
+      },
+      {
+       "id": "d",
+       "text": "invoice"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Cash received is debit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Contra entry affects",
+     "options": [
+      {
+       "id": "a",
+       "text": "sales/purchases"
+      },
+      {
+       "id": "b",
+       "text": "capital/drawings"
+      },
+      {
+       "id": "c",
+       "text": "discount only"
+      },
+      {
+       "id": "d",
+       "text": "cash and bank"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Both columns involved."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bank reconciliation compares cash book with",
+     "options": [
+      {
+       "id": "a",
+       "text": "bank statement"
+      },
+      {
+       "id": "b",
+       "text": "sales ledger"
+      },
+      {
+       "id": "c",
+       "text": "stock list"
+      },
+      {
+       "id": "d",
+       "text": "payroll"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Differences are investigated."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Bank Services, Cheques and Electronic Payments",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Banks provide accounts, loans, transfers and payment instruments. Cheques and electronic payments reduce cash risks but require care.",
+    "learning_objectives": [
+     "Explain types of accounts.",
+     "Describe cheques.",
+     "Discuss electronic payments."
+    ],
+    "sections": [
+     {
+      "heading": "Types of accounts",
+      "body": "Savings accounts encourage saving/interest; current accounts allow frequent withdrawals/cheques; fixed deposit locks money for period at higher interest. Requirements vary by bank. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cheques",
+      "body": "A cheque orders bank to pay stated sum. Parts include date, payee, amount in words/figures, signature and account details. Crossed cheques must be paid into account, reducing fraud. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Electronic payments",
+      "body": "Transfers, POS, ATM, mobile/USSD and internet banking are fast/convenient. Verify account name/number, protect PIN/OTP and keep receipts/alerts. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cheque",
+      "definition": "Written order to bank to pay money."
+     },
+     {
+      "term": "Payee",
+      "definition": "Person/business to be paid."
+     },
+     {
+      "term": "OTP",
+      "definition": "One-time password for authorising transaction."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why cross a cheque?",
+      "steps": [
+       "Must be paid into bank account.",
+       "Reduces cash theft/fraud."
+      ],
+      "answer": "Crossing improves safety."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Current account commonly allows",
+     "options": [
+      {
+       "id": "a",
+       "text": "no withdrawals"
+      },
+      {
+       "id": "b",
+       "text": "only saving"
+      },
+      {
+       "id": "c",
+       "text": "no transfers"
+      },
+      {
+       "id": "d",
+       "text": "cheque withdrawals"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Frequent transactions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "OTP should never be",
+     "options": [
+      {
+       "id": "a",
+       "text": "shared"
+      },
+      {
+       "id": "b",
+       "text": "entered by owner"
+      },
+      {
+       "id": "c",
+       "text": "kept secret"
+      },
+      {
+       "id": "d",
+       "text": "used once"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Sharing enables fraud."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Payee is person who",
+     "options": [
+      {
+       "id": "a",
+       "text": "signs cheque"
+      },
+      {
+       "id": "b",
+       "text": "receives payment"
+      },
+      {
+       "id": "c",
+       "text": "owns bank"
+      },
+      {
+       "id": "d",
+       "text": "prints cheque"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Payment recipient."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Insurance and Risk Management",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Insurance protects against financial losses from fire, theft, accidents and death. Many people contribute premiums to a pool.",
+    "learning_objectives": [
+     "Explain principles of insurance.",
+     "Describe types of insurance.",
+     "Discuss benefits and claims."
+    ],
+    "sections": [
+     {
+      "heading": "Principles of insurance",
+      "body": "Utmost good faith requires honest disclosure; insurable interest means loss affects insured; indemnity restores loss without profit; proximate cause links loss to insured risk. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Types of insurance",
+      "body": "Fire, motor, marine, burglary, life, health and agricultural insurance cover different risks. Third-party motor insurance is compulsory in Nigeria. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Benefits and claims",
+      "body": "Insurance gives security, encourages business, supports loans and compensates victims. Policyholders must pay premiums, disclose facts and report claims promptly with evidence. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Premium",
+      "definition": "Money paid for insurance cover."
+     },
+     {
+      "term": "Indemnity",
+      "definition": "Compensation restoring insured to former position."
+     },
+     {
+      "term": "Insurable interest",
+      "definition": "Financial interest in insured item/life."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A shop insured against fire loses goods worth N500,000. What should indemnity do?",
+      "steps": [
+       "Compensate actual loss.",
+       "Not create profit beyond loss."
+      ],
+      "answer": "Indemnity restores position."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Premium is paid by",
+     "options": [
+      {
+       "id": "a",
+       "text": "policyholder"
+      },
+      {
+       "id": "b",
+       "text": "insurer only"
+      },
+      {
+       "id": "c",
+       "text": "government"
+      },
+      {
+       "id": "d",
+       "text": "victim"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Insured buys cover."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Utmost good faith requires",
+     "options": [
+      {
+       "id": "a",
+       "text": "hiding facts"
+      },
+      {
+       "id": "b",
+       "text": "honest disclosure"
+      },
+      {
+       "id": "c",
+       "text": "late claims"
+      },
+      {
+       "id": "d",
+       "text": "fraud"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Material facts disclosed."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Third-party motor insurance protects",
+     "options": [
+      {
+       "id": "a",
+       "text": "only driver"
+      },
+      {
+       "id": "b",
+       "text": "only car"
+      },
+      {
+       "id": "c",
+       "text": "other road users"
+      },
+      {
+       "id": "d",
+       "text": "only insurer"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Compulsory cover."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Advertising and Sales Promotion",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Advertising informs and persuades consumers; sales promotion encourages immediate purchase through discounts, samples and competitions.",
+    "learning_objectives": [
+     "Explain advertising media.",
+     "Describe functions and criticisms.",
+     "Discuss sales promotion."
+    ],
+    "sections": [
+     {
+      "heading": "Advertising media",
+      "body": "Radio, television, newspapers, billboards, social media and handbills reach different audiences. Choice depends cost, target market, literacy and message. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Functions and criticisms",
+      "body": "Advertising informs, creates demand, builds brand loyalty and supports media. Criticisms include false claims, encouraging waste and increasing prices. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sales promotion",
+      "body": "Discounts, buy-one-get-one, free samples, gifts and competitions stimulate sales. Promotions should be honest, time-bound and profitable. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Brand",
+      "definition": "Name/symbol identifying product/business."
+     },
+     {
+      "term": "Sales promotion",
+      "definition": "Short-term incentive encouraging purchase."
+     },
+     {
+      "term": "Media",
+      "definition": "Channels used to communicate messages."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A new drink gives free samples in market. What technique is this?",
+      "steps": [
+       "Incentive to try product.",
+       "Sales promotion."
+      ],
+      "answer": "Samples stimulate purchase."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Advertising mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "stores goods"
+      },
+      {
+       "id": "b",
+       "text": "informs/persuades"
+      },
+      {
+       "id": "c",
+       "text": "transports goods"
+      },
+      {
+       "id": "d",
+       "text": "insures goods"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Communication function."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "False advertising is",
+     "options": [
+      {
+       "id": "a",
+       "text": "good promotion"
+      },
+      {
+       "id": "b",
+       "text": "consumer protection"
+      },
+      {
+       "id": "c",
+       "text": "unethical/illegal"
+      },
+      {
+       "id": "d",
+       "text": "branding"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It deceives buyers."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Discount is a form of",
+     "options": [
+      {
+       "id": "a",
+       "text": "insurance"
+      },
+      {
+       "id": "b",
+       "text": "banking"
+      },
+      {
+       "id": "c",
+       "text": "warehousing"
+      },
+      {
+       "id": "d",
+       "text": "sales promotion"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Price incentive."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Transport and Communication in Business",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Transport moves goods/people; communication exchanges information. Both connect producers, traders and consumers across Nigeria and abroad.",
+    "learning_objectives": [
+     "Explain modes of transport.",
+     "Describe communication methods.",
+     "Discuss importance and challenges."
+    ],
+    "sections": [
+     {
+      "heading": "Modes of transport",
+      "body": "Road is flexible for short distances, rail carries bulk cheaply, water suits heavy goods/ports, air is fast/expensive and pipeline moves oil/gas. Choice depends cost, speed, distance, nature of goods. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Communication methods",
+      "body": "Letters, telephone, email, radio, television, internet and social media transmit information. Fast communication improves orders, payments and customer service. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Importance and challenges",
+      "body": "Efficient transport/communication widens markets and reduces spoilage. Poor roads, congestion, high fuel cost and network failure increase business cost. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pipeline",
+      "definition": "Tube system transporting oil/gas."
+     },
+     {
+      "term": "Communication",
+      "definition": "Exchange of information."
+     },
+     {
+      "term": "Bulk goods",
+      "definition": "Large quantities of goods."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Which transport suits urgent medical supplies to distant city?",
+      "steps": [
+       "Speed essential.",
+       "Air transport fastest."
+      ],
+      "answer": "Air suits urgent/light goods."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Rail is suitable for",
+     "options": [
+      {
+       "id": "a",
+       "text": "door-to-door small parcels"
+      },
+      {
+       "id": "b",
+       "text": "urgent letters"
+      },
+      {
+       "id": "c",
+       "text": "bulk goods long distance"
+      },
+      {
+       "id": "d",
+       "text": "perishable flowers only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Cheap bulk carriage."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Email improves business by",
+     "options": [
+      {
+       "id": "a",
+       "text": "moving goods"
+      },
+      {
+       "id": "b",
+       "text": "storing goods"
+      },
+      {
+       "id": "c",
+       "text": "insuring goods"
+      },
+      {
+       "id": "d",
+       "text": "fast communication"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Information moves quickly."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Poor roads increase",
+     "options": [
+      {
+       "id": "a",
+       "text": "transport cost/spoilage"
+      },
+      {
+       "id": "b",
+       "text": "profit always"
+      },
+      {
+       "id": "c",
+       "text": "speed"
+      },
+      {
+       "id": "d",
+       "text": "market access"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Delays damage goods."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Warehousing and Stock Control",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Warehouses store goods safely until needed. Stock control ensures enough inventory without tying up excessive capital.",
+    "learning_objectives": [
+     "Explain functions of warehousing.",
+     "Describe types of warehouses.",
+     "Discuss stock control."
+    ],
+    "sections": [
+     {
+      "heading": "Functions of warehousing",
+      "body": "Storage balances production/consumption, protects goods, allows grading/packaging and stabilises prices. Bonded warehouses store imported goods before duty payment. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Types of warehouses",
+      "body": "Private, public, bonded and cold-storage warehouses serve different needs. Location near markets/ports and security/fire protection matter. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Stock control",
+      "body": "Record receipts/issues, set reorder levels, count stock regularly and use FIFO for perishables. Too much stock ties capital/spoils; too little causes lost sales. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Inventory",
+      "definition": "Goods/materials held in stock."
+     },
+     {
+      "term": "Reorder level",
+      "definition": "Stock quantity at which new order is placed."
+     },
+     {
+      "term": "Bonded warehouse",
+      "definition": "Store for imported goods before customs duty paid."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Shop stock falls to 20 units, reorder level is 25. What should happen?",
+      "steps": [
+       "Stock below reorder level.",
+       "Place new order."
+      ],
+      "answer": "Reorder prevents stockout."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Cold storage preserves",
+     "options": [
+      {
+       "id": "a",
+       "text": "only clothes"
+      },
+      {
+       "id": "b",
+       "text": "only machines"
+      },
+      {
+       "id": "c",
+       "text": "only documents"
+      },
+      {
+       "id": "d",
+       "text": "perishable goods"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Low temperature slows spoilage."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Excess stock ties up",
+     "options": [
+      {
+       "id": "a",
+       "text": "capital"
+      },
+      {
+       "id": "b",
+       "text": "customers"
+      },
+      {
+       "id": "c",
+       "text": "advertising"
+      },
+      {
+       "id": "d",
+       "text": "transport"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Money locked in goods."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "FIFO helps sell",
+     "options": [
+      {
+       "id": "a",
+       "text": "newest first"
+      },
+      {
+       "id": "b",
+       "text": "older stock first"
+      },
+      {
+       "id": "c",
+       "text": "damaged first"
+      },
+      {
+       "id": "d",
+       "text": "expensive first"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Rotation reduces spoilage."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Consumer Protection and Rights",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Consumers need protection from fake, unsafe and overpriced goods. Laws, agencies and consumer responsibilities promote fair trade.",
+    "learning_objectives": [
+     "Explain consumer rights.",
+     "Describe protection agencies.",
+     "Discuss business responsibilities."
+    ],
+    "sections": [
+     {
+      "heading": "Consumer rights",
+      "body": "Rights include safety, information, choice, fair price, redress and healthy environment. Consumers should read labels, keep receipts and complain politely with evidence. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Protection agencies",
+      "body": "FCCPC promotes fair competition/consumer rights; SON sets standards; NAFDAC regulates food/drugs; weights/measures officials check scales. Courts/trade associations also help. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Business responsibilities",
+      "body": "Sellers must provide quality goods, honest measures, correct information and after-sales service. Fake drugs, expired food and false advertising endanger public. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Consumer protection",
+      "definition": "Measures safeguarding buyers from unfair practices."
+     },
+     {
+      "term": "Standard",
+      "definition": "Approved quality requirement."
+     },
+     {
+      "term": "Redress",
+      "definition": "Compensation/correction for loss."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A scale under-weighs rice. Which protection issue arises?",
+      "steps": [
+       "Dishonest measure.",
+       "Report to weights/measures/FCCPC."
+      ],
+      "answer": "Consumers deserve honest quantity."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "SON mainly sets",
+     "options": [
+      {
+       "id": "a",
+       "text": "product standards"
+      },
+      {
+       "id": "b",
+       "text": "election rules"
+      },
+      {
+       "id": "c",
+       "text": "bank rates"
+      },
+      {
+       "id": "d",
+       "text": "school fees"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Standards Organisation of Nigeria."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Keeping receipts helps consumer seek",
+     "options": [
+      {
+       "id": "a",
+       "text": "advertising"
+      },
+      {
+       "id": "b",
+       "text": "redress"
+      },
+      {
+       "id": "c",
+       "text": "credit"
+      },
+      {
+       "id": "d",
+       "text": "transport"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Proof of purchase."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Fake drugs endanger",
+     "options": [
+      {
+       "id": "a",
+       "text": "profit only"
+      },
+      {
+       "id": "b",
+       "text": "advertising"
+      },
+      {
+       "id": "c",
+       "text": "public health"
+      },
+      {
+       "id": "d",
+       "text": "transport"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Unsafe products harm."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Entrepreneurship Qualities and Small Business",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Entrepreneurs identify opportunities, organise resources and bear risk. Small businesses create many Nigerian jobs.",
+    "learning_objectives": [
+     "Explain qualities of entrepreneur.",
+     "Describe small business importance.",
+     "Discuss challenges and support."
+    ],
+    "sections": [
+     {
+      "heading": "Qualities of entrepreneur",
+      "body": "Creativity, confidence, persistence, discipline, honesty, leadership and willingness to learn help success. Entrepreneurs solve problems customers will pay for. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Small business importance",
+      "body": "Small firms provide jobs, local goods/services, innovation and income. Examples include tailoring, catering, repairs and online shops. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Challenges and support",
+      "body": "Challenges include capital, power, rent, skills and competition. Training, cooperatives, microfinance, digital tools and government programmes can support growth. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Entrepreneur",
+      "definition": "Person starting/running business and bearing risk."
+     },
+     {
+      "term": "Opportunity",
+      "definition": "Chance to meet need profitably."
+     },
+     {
+      "term": "Innovation",
+      "definition": "New/improved product or method."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student notices classmates need affordable snacks and starts healthy snack sales. What quality is shown?",
+      "steps": [
+       "Identified opportunity.",
+       "Organised resources/took risk."
+      ],
+      "answer": "Entrepreneurship in action."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Entrepreneurs bear",
+     "options": [
+      {
+       "id": "a",
+       "text": "no responsibility"
+      },
+      {
+       "id": "b",
+       "text": "risk"
+      },
+      {
+       "id": "c",
+       "text": "only wages"
+      },
+      {
+       "id": "d",
+       "text": "only rent"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Risk/reward linked."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Small businesses create",
+     "options": [
+      {
+       "id": "a",
+       "text": "only imports"
+      },
+      {
+       "id": "b",
+       "text": "only taxes"
+      },
+      {
+       "id": "c",
+       "text": "jobs"
+      },
+      {
+       "id": "d",
+       "text": "no innovation"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Employment generation."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Persistence helps entrepreneur",
+     "options": [
+      {
+       "id": "a",
+       "text": "avoid customers"
+      },
+      {
+       "id": "b",
+       "text": "ignore records"
+      },
+      {
+       "id": "c",
+       "text": "waste capital"
+      },
+      {
+       "id": "d",
+       "text": "overcome setbacks"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Resilience supports success."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Business Documents: Invoices, Receipts and Orders",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Business documents record transactions and prevent disputes. Invoices demand payment, receipts acknowledge payment and orders request goods.",
+    "learning_objectives": [
+     "Explain order and invoice.",
+     "Describe receipts and statements.",
+     "Discuss checking documents."
+    ],
+    "sections": [
+     {
+      "heading": "Order and invoice",
+      "body": "Buyer sends order stating goods/quantity; seller sends invoice showing items, prices, discounts, total and payment terms. Delivery note accompanies goods; debit/credit notes adjust errors/returns. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Receipts and statements",
+      "body": "Receipt acknowledges money received; statement summarises transactions/balance over period. Keep copies for bookkeeping/tax. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Checking documents",
+      "body": "Verify quantities, prices, calculations, dates and signatures before payment. Errors should be corrected politely with evidence. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Invoice",
+      "definition": "Document demanding payment for goods/services."
+     },
+     {
+      "term": "Receipt",
+      "definition": "Document acknowledging payment received."
+     },
+     {
+      "term": "Credit note",
+      "definition": "Document reducing amount owed, often for returns."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Customer returns damaged goods. Which document reduces amount owed?",
+      "steps": [
+       "Return lowers debt.",
+       "Credit note issued."
+      ],
+      "answer": "Credit note adjusts account."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Invoice mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "demands payment"
+      },
+      {
+       "id": "b",
+       "text": "acknowledges payment"
+      },
+      {
+       "id": "c",
+       "text": "orders goods"
+      },
+      {
+       "id": "d",
+       "text": "delivers goods"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Seller bills buyer."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Receipt proves",
+     "options": [
+      {
+       "id": "a",
+       "text": "goods ordered"
+      },
+      {
+       "id": "b",
+       "text": "payment made"
+      },
+      {
+       "id": "c",
+       "text": "price quoted"
+      },
+      {
+       "id": "d",
+       "text": "debt increased"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Acknowledgement."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Delivery note accompanies",
+     "options": [
+      {
+       "id": "a",
+       "text": "payment only"
+      },
+      {
+       "id": "b",
+       "text": "advertisement"
+      },
+      {
+       "id": "c",
+       "text": "goods delivered"
+      },
+      {
+       "id": "d",
+       "text": "loan"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It lists delivered items."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Profit, Loss and Financial Statements Basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Financial statements summarise business performance and position. Trading/profit-and-loss accounts show profit; balance sheet shows assets/liabilities/capital.",
+    "learning_objectives": [
+     "Explain gross and net profit.",
+     "Describe balance sheet basics.",
+     "Discuss uses of statements."
+    ],
+    "sections": [
+     {
+      "heading": "Gross and net profit",
+      "body": "Gross profit = sales - cost of goods sold. Net profit = gross profit + other income - expenses. If expenses exceed income, net loss occurs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Balance sheet basics",
+      "body": "Assets are resources owned, liabilities debts owed, capital owner's investment. Accounting equation: Assets = Capital + Liabilities. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Uses of statements",
+      "body": "Owners, banks, investors and tax authorities assess performance, creditworthiness and value. Accurate records are essential. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Gross profit",
+      "definition": "Sales minus cost of goods sold."
+     },
+     {
+      "term": "Asset",
+      "definition": "Resource owned by business."
+     },
+     {
+      "term": "Liability",
+      "definition": "Debt owed by business."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Sales N500,000, cost of goods N300,000, expenses N80,000. Calculate net profit.",
+      "steps": [
+       "Gross=200,000.",
+       "Net=200,000-80,000=120,000."
+      ],
+      "answer": "Net profit N120,000."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Assets equal",
+     "options": [
+      {
+       "id": "a",
+       "text": "sales - expenses"
+      },
+      {
+       "id": "b",
+       "text": "capital + liabilities"
+      },
+      {
+       "id": "c",
+       "text": "cash only"
+      },
+      {
+       "id": "d",
+       "text": "profit only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Accounting equation."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Net loss occurs when expenses exceed",
+     "options": [
+      {
+       "id": "a",
+       "text": "assets"
+      },
+      {
+       "id": "b",
+       "text": "capital"
+      },
+      {
+       "id": "c",
+       "text": "income/gross profit"
+      },
+      {
+       "id": "d",
+       "text": "stock"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Costs outweigh earnings."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Balance sheet shows",
+     "options": [
+      {
+       "id": "a",
+       "text": "daily sales only"
+      },
+      {
+       "id": "b",
+       "text": "advertising"
+      },
+      {
+       "id": "c",
+       "text": "staff duties"
+      },
+      {
+       "id": "d",
+       "text": "financial position"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Assets/liabilities/capital."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Business Budgeting and Cash Flow",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Budgets plan income/expenses; cash flow tracks money in/out. Profitable businesses can fail if cash runs out.",
+    "learning_objectives": [
+     "Explain preparing budget.",
+     "Describe cash flow management.",
+     "Discuss importance."
+    ],
+    "sections": [
+     {
+      "heading": "Preparing budget",
+      "body": "Estimate sales, costs, expenses and capital needs for period. Compare actual with budget and investigate differences. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cash flow management",
+      "body": "Record receipts/payments timing, collect debts promptly, negotiate supplier terms and keep reserve. Avoid tying cash in excess stock. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Importance",
+      "body": "Budgeting controls spending, sets targets, supports loan applications and reveals problems early. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Budget",
+      "definition": "Financial plan for future period."
+     },
+     {
+      "term": "Cash flow",
+      "definition": "Movement of money into/out of business."
+     },
+     {
+      "term": "Reserve",
+      "definition": "Money kept for emergencies/future needs."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Business makes profit on credit sales but cannot pay rent. What problem exists?",
+      "steps": [
+       "Profit tied in debtors.",
+       "Cash flow shortage."
+      ],
+      "answer": "Timing of cash matters."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Budget compares planned with",
+     "options": [
+      {
+       "id": "a",
+       "text": "advertising"
+      },
+      {
+       "id": "b",
+       "text": "competitors only"
+      },
+      {
+       "id": "c",
+       "text": "actual results"
+      },
+      {
+       "id": "d",
+       "text": "weather"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Variance analysis."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Collecting debts promptly improves",
+     "options": [
+      {
+       "id": "a",
+       "text": "stock"
+      },
+      {
+       "id": "b",
+       "text": "expenses"
+      },
+      {
+       "id": "c",
+       "text": "liabilities"
+      },
+      {
+       "id": "d",
+       "text": "cash flow"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Cash becomes available."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Excess stock ties up",
+     "options": [
+      {
+       "id": "a",
+       "text": "cash"
+      },
+      {
+       "id": "b",
+       "text": "customers"
+      },
+      {
+       "id": "c",
+       "text": "profit"
+      },
+      {
+       "id": "d",
+       "text": "sales"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Capital locked."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Marketing Mix and Market Research",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Marketing satisfies customer needs profitably. Product, price, place and promotion form marketing mix; research informs decisions.",
+    "learning_objectives": [
+     "Explain product and price.",
+     "Describe place and promotion.",
+     "Discuss market research."
+    ],
+    "sections": [
+     {
+      "heading": "Product and price",
+      "body": "Product includes quality, design, packaging and service. Price must cover cost, match value and consider competitors/demand. Discounts affect profit. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Place and promotion",
+      "body": "Place is distribution channel/location making product available. Promotion includes advertising, sales promotion, personal selling and public relations. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Market research",
+      "body": "Surveys, interviews, observation and sales records reveal customer needs/competitors. Research reduces risk of launching unwanted products. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Marketing mix",
+      "definition": "Product, price, place and promotion decisions."
+     },
+     {
+      "term": "Distribution channel",
+      "definition": "Path goods take from producer to consumer."
+     },
+     {
+      "term": "Market research",
+      "definition": "Gathering/analysing market information."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A good product fails because shops are far from customers. Which mix element is weak?",
+      "steps": [
+       "Availability/location problem.",
+       "Place/distribution weak."
+      ],
+      "answer": "Customers cannot access product."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Four Ps are product, price, place and",
+     "options": [
+      {
+       "id": "a",
+       "text": "people only"
+      },
+      {
+       "id": "b",
+       "text": "profit"
+      },
+      {
+       "id": "c",
+       "text": "packaging only"
+      },
+      {
+       "id": "d",
+       "text": "promotion"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Classic marketing mix."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Market research helps understand",
+     "options": [
+      {
+       "id": "a",
+       "text": "customer needs"
+      },
+      {
+       "id": "b",
+       "text": "only costs"
+      },
+      {
+       "id": "c",
+       "text": "only staff"
+      },
+      {
+       "id": "d",
+       "text": "only taxes"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Demand insight."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Price should cover cost and reflect",
+     "options": [
+      {
+       "id": "a",
+       "text": "guesswork"
+      },
+      {
+       "id": "b",
+       "text": "value/competition"
+      },
+      {
+       "id": "c",
+       "text": "advertising only"
+      },
+      {
+       "id": "d",
+       "text": "rent only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Profit/value balance."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "E-Commerce and Digital Business",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Digital business uses websites, social media, mobile money and logistics to sell beyond physical location. Trust and data security are essential.",
+    "learning_objectives": [
+     "Explain online selling channels.",
+     "Describe payments and logistics.",
+     "Discuss risks and ethics."
+    ],
+    "sections": [
+     {
+      "heading": "Online selling channels",
+      "body": "Businesses use websites, marketplaces, WhatsApp/Instagram shops and delivery services. Clear photos, prices, descriptions and response time attract customers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Payments and logistics",
+      "body": "Transfers, cards, POS and cash on delivery are options. Packaging, tracking and reliable dispatch reduce returns/complaints. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Risks and ethics",
+      "body": "Fraud, fake products, data theft and false advertising harm trust. Protect customer data, honour refunds and comply with consumer laws. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "E-commerce",
+      "definition": "Buying/selling online."
+     },
+     {
+      "term": "Logistics",
+      "definition": "Managing storage/transport/delivery."
+     },
+     {
+      "term": "Data security",
+      "definition": "Protecting information from unauthorised access."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Online seller receives payment but delays dispatch without communication. What is harmed?",
+      "steps": [
+       "Customer trust.",
+       "Repeat sales/reputation."
+      ],
+      "answer": "Communication/service matter."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Clear product descriptions reduce",
+     "options": [
+      {
+       "id": "a",
+       "text": "returns/disputes"
+      },
+      {
+       "id": "b",
+       "text": "sales always"
+      },
+      {
+       "id": "c",
+       "text": "trust"
+      },
+      {
+       "id": "d",
+       "text": "quality"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Expectations accurate."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Customer data should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "sold freely"
+      },
+      {
+       "id": "b",
+       "text": "protected"
+      },
+      {
+       "id": "c",
+       "text": "posted publicly"
+      },
+      {
+       "id": "d",
+       "text": "ignored"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Privacy/security."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Logistics includes",
+     "options": [
+      {
+       "id": "a",
+       "text": "only advertising"
+      },
+      {
+       "id": "b",
+       "text": "only pricing"
+      },
+      {
+       "id": "c",
+       "text": "delivery management"
+      },
+      {
+       "id": "d",
+       "text": "only production"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Goods movement."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Business Ethics and Law",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Ethical businesses act honestly, fairly and responsibly. Laws regulate contracts, employment, tax, consumer safety and competition.",
+    "learning_objectives": [
+     "Explain business ethics.",
+     "Describe contracts and employment.",
+     "Discuss legal compliance."
+    ],
+    "sections": [
+     {
+      "heading": "Business ethics",
+      "body": "Honesty in advertising/measures, fair treatment of workers/customers, environmental care and refusal of bribery build reputation. Short-term cheating destroys long-term trust. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Contracts and employment",
+      "body": "Contracts are legally binding agreements; parties should understand terms. Employers must provide safe work, fair wages and respect labour laws; employees owe diligence/loyalty. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Legal compliance",
+      "body": "Register business, pay taxes, obtain licences and follow product standards. Ignorance of law is not excuse; seek professional advice. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ethics",
+      "definition": "Moral principles guiding behaviour."
+     },
+     {
+      "term": "Contract",
+      "definition": "Legally binding agreement."
+     },
+     {
+      "term": "Compliance",
+      "definition": "Obeying laws/rules."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Seller reduces product size but keeps same price without informing buyers. Ethical issue?",
+      "steps": [
+       "Deceptive practice.",
+       "Honest information required."
+      ],
+      "answer": "Transparency builds trust."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Contracts are",
+     "options": [
+      {
+       "id": "a",
+       "text": "casual promises only"
+      },
+      {
+       "id": "b",
+       "text": "legally binding"
+      },
+      {
+       "id": "c",
+       "text": "advertisements"
+      },
+      {
+       "id": "d",
+       "text": "receipts"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Enforceable agreements."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Refusing bribery is",
+     "options": [
+      {
+       "id": "a",
+       "text": "unprofitable always"
+      },
+      {
+       "id": "b",
+       "text": "illegal"
+      },
+      {
+       "id": "c",
+       "text": "ethical"
+      },
+      {
+       "id": "d",
+       "text": "weak"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Integrity protects reputation."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Business registration helps establish",
+     "options": [
+      {
+       "id": "a",
+       "text": "guaranteed profit"
+      },
+      {
+       "id": "b",
+       "text": "no tax"
+      },
+      {
+       "id": "c",
+       "text": "no competition"
+      },
+      {
+       "id": "d",
+       "text": "legal identity"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Formal recognition."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Taxation and Public Finance",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Taxes fund government services such as roads, schools, health and security. Businesses and individuals must pay lawful taxes honestly.",
+    "learning_objectives": [
+     "Explain types of taxes.",
+     "Describe principles of taxation.",
+     "Discuss uses of tax revenue."
+    ],
+    "sections": [
+     {
+      "heading": "Types of taxes",
+      "body": "Personal income tax, company income tax, value added tax (VAT), customs duties and property rates are examples. Direct taxes fall on income/property; indirect on goods/services. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Principles of taxation",
+      "body": "Tax should be fair, certain, convenient and economical to collect. Ability to pay matters; evasion is illegal and shifts burden to honest taxpayers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Uses of tax revenue",
+      "body": "Revenue funds infrastructure, education, health, defence and administration. Citizens should demand accountability for public spending. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Tax",
+      "definition": "Compulsory payment to government."
+     },
+     {
+      "term": "VAT",
+      "definition": "Value Added Tax on goods/services."
+     },
+     {
+      "term": "Tax evasion",
+      "definition": "Illegal avoidance of tax payment."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why is tax evasion harmful to honest citizens?",
+      "steps": [
+       "Reduces revenue for services.",
+       "Honest taxpayers bear more burden."
+      ],
+      "answer": "Evasion undermines fairness."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "VAT is an",
+     "options": [
+      {
+       "id": "a",
+       "text": "direct income tax"
+      },
+      {
+       "id": "b",
+       "text": "customs duty only"
+      },
+      {
+       "id": "c",
+       "text": "indirect tax"
+      },
+      {
+       "id": "d",
+       "text": "property rate"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Charged on consumption."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Tax revenue funds",
+     "options": [
+      {
+       "id": "a",
+       "text": "private parties"
+      },
+      {
+       "id": "b",
+       "text": "only salaries"
+      },
+      {
+       "id": "c",
+       "text": "only imports"
+      },
+      {
+       "id": "d",
+       "text": "public services"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Infrastructure/services."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Fair taxation considers",
+     "options": [
+      {
+       "id": "a",
+       "text": "ability to pay"
+      },
+      {
+       "id": "b",
+       "text": "tribe"
+      },
+      {
+       "id": "c",
+       "text": "advertising"
+      },
+      {
+       "id": "d",
+       "text": "luck"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Equity principle."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Co-operative Societies",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Co-operatives are member-owned organisations formed for mutual benefit. They help farmers, traders and workers save, borrow and trade together.",
+    "learning_objectives": [
+     "Explain principles of co-operatives.",
+     "Describe types of co-operatives.",
+     "Discuss advantages and challenges."
+    ],
+    "sections": [
+     {
+      "heading": "Principles of co-operatives",
+      "body": "Voluntary membership, democratic control (one member one vote), limited interest on capital, sharing surplus and education are principles. Members elect leaders and audit accounts. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Types of co-operatives",
+      "body": "Consumer, producer, marketing, credit/thrift and multipurpose cooperatives serve different needs. Agricultural cooperatives bulk-buy inputs/sell produce. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Advantages and challenges",
+      "body": "Cooperatives increase bargaining power, access credit and spread risk. Poor management, loan default and lack of education can weaken them. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Co-operative",
+      "definition": "Member-owned organisation for mutual benefit."
+     },
+     {
+      "term": "Surplus",
+      "definition": "Excess income after costs in cooperative."
+     },
+     {
+      "term": "Democratic control",
+      "definition": "Members govern through voting."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why does one-member-one-vote matter in cooperative?",
+      "steps": [
+       "Prevents wealthy members dominating.",
+       "Ensures democratic control."
+      ],
+      "answer": "Equality in governance."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Co-operatives are owned by",
+     "options": [
+      {
+       "id": "a",
+       "text": "government only"
+      },
+      {
+       "id": "b",
+       "text": "one trader"
+      },
+      {
+       "id": "c",
+       "text": "foreigners"
+      },
+      {
+       "id": "d",
+       "text": "members"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Mutual ownership."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Credit cooperatives help members",
+     "options": [
+      {
+       "id": "a",
+       "text": "save/borrow"
+      },
+      {
+       "id": "b",
+       "text": "avoid records"
+      },
+      {
+       "id": "c",
+       "text": "evade tax"
+      },
+      {
+       "id": "d",
+       "text": "fix prices illegally"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Thrift/credit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bulk buying by cooperative lowers",
+     "options": [
+      {
+       "id": "a",
+       "text": "quality"
+      },
+      {
+       "id": "b",
+       "text": "input costs"
+      },
+      {
+       "id": "c",
+       "text": "bargaining power"
+      },
+      {
+       "id": "d",
+       "text": "savings"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Economies of scale."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Careers in Business and Office Practice",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Business careers span accounting, banking, marketing, administration, entrepreneurship and digital services. Skills and integrity determine advancement.",
+    "learning_objectives": [
+     "Explain career opportunities.",
+     "Describe required skills.",
+     "Discuss career planning."
+    ],
+    "sections": [
+     {
+      "heading": "Career opportunities",
+      "body": "Accountants, bankers, marketers, secretaries, administrators, auditors, insurance agents and entrepreneurs work in private/public sectors. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Required skills",
+      "body": "Numeracy, communication, computer literacy, organisation, customer service and ethics are essential. Professional qualifications and experience improve prospects. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Career planning",
+      "body": "Choose subjects, seek mentorship/internships, build portfolio and keep learning technology. Honest reputation is valuable capital. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Auditor",
+      "definition": "Professional examining financial records."
+     },
+     {
+      "term": "Administrator",
+      "definition": "Person managing organisation/office."
+     },
+     {
+      "term": "Professional qualification",
+      "definition": "Certified training for a profession."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student wants banking career. Which skills should she develop?",
+      "steps": [
+       "Numeracy/computer skills.",
+       "Communication/customer service.",
+       "Integrity/accuracy."
+      ],
+      "answer": "Banking needs trust/skills."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Auditors examine",
+     "options": [
+      {
+       "id": "a",
+       "text": "financial records"
+      },
+      {
+       "id": "b",
+       "text": "advertisements"
+      },
+      {
+       "id": "c",
+       "text": "buildings"
+      },
+      {
+       "id": "d",
+       "text": "products only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Verification role."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Computer literacy is important because offices use",
+     "options": [
+      {
+       "id": "a",
+       "text": "only paper"
+      },
+      {
+       "id": "b",
+       "text": "digital systems"
+      },
+      {
+       "id": "c",
+       "text": "only telephones"
+      },
+      {
+       "id": "d",
+       "text": "only filing cabinets"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Technology central."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Reputation in business is built by",
+     "options": [
+      {
+       "id": "a",
+       "text": "fraud"
+      },
+      {
+       "id": "b",
+       "text": "lateness"
+      },
+      {
+       "id": "c",
+       "text": "honesty/reliability"
+      },
+      {
+       "id": "d",
+       "text": "secrecy"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Trust sustains careers."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Business Plan and Starting a Small Business",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A business plan describes idea, market, operations, finance and risks. It guides start-up and helps obtain support.",
+    "learning_objectives": [
+     "Explain parts of business plan.",
+     "Describe start-up steps.",
+     "Discuss managing growth."
+    ],
+    "sections": [
+     {
+      "heading": "Parts of business plan",
+      "body": "Executive summary, product/service, market analysis, marketing strategy, operations, management, financial projections and risks. Plans should be realistic and based on research. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Start-up steps",
+      "body": "Identify opportunity, test idea, estimate capital, choose location/legal form, register, obtain licences, buy equipment/stock and launch with promotion. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Managing growth",
+      "body": "Keep records, monitor cash flow, maintain quality, train staff and reinvest profit. Adapt to customer feedback and competition. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Business plan",
+      "definition": "Document outlining business goals/operations/finance."
+     },
+     {
+      "term": "Financial projection",
+      "definition": "Estimate of future income/expenses."
+     },
+     {
+      "term": "Start-up capital",
+      "definition": "Money needed to begin business."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why test a business idea on small scale first?",
+      "steps": [
+       "Reduces risk/loss.",
+       "Learns customer response."
+      ],
+      "answer": "Testing validates demand."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Business plan helps obtain",
+     "options": [
+      {
+       "id": "a",
+       "text": "guaranteed customers"
+      },
+      {
+       "id": "b",
+       "text": "finance/support"
+      },
+      {
+       "id": "c",
+       "text": "no risk"
+      },
+      {
+       "id": "d",
+       "text": "free stock"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Lenders assess plan."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Financial projections estimate",
+     "options": [
+      {
+       "id": "a",
+       "text": "past only"
+      },
+      {
+       "id": "b",
+       "text": "weather"
+      },
+      {
+       "id": "c",
+       "text": "future income/expenses"
+      },
+      {
+       "id": "d",
+       "text": "staff names"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Forecasting."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cash flow monitoring prevents",
+     "options": [
+      {
+       "id": "a",
+       "text": "sales"
+      },
+      {
+       "id": "b",
+       "text": "quality"
+      },
+      {
+       "id": "c",
+       "text": "competition"
+      },
+      {
+       "id": "d",
+       "text": "running out of money"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Liquidity control."
+    }
+   ]
+  }
+ ]
+}

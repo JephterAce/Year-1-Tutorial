@@ -1,0 +1,133 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Refinery — Tech Skills | Think Tank</title>
+<meta name="description" content="Refinery: Graphic Design, Data Analysis, Video Editing, Virtual Assistance and AI Automation for Think Tank students. Basic, Advanced, Pro, with external certificates/badges where marked.">
+<link rel="stylesheet" href="/learnwise-ui.css">
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#f6f8fc;color:#172033}
+main{max-width:980px;margin:auto;padding:20px 16px 60px}
+.hero{background:#fff;border:1px solid #e7ebf2;border-radius:16px;padding:22px}
+.hero h1{margin:0 0 6px}.muted{color:#68758b}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.plan{background:#fff;border:2px solid #e7ebf2;border-radius:16px;padding:18px}
+.plan.best{border-color:#73c219;box-shadow:0 8px 24px #73c21933}
+.badge{background:#73c219;color:#fff;font-weight:800;border-radius:20px;padding:3px 10px;font-size:12px}
+.price{font-size:26px;font-weight:900}
+button{background:#172033;color:#fff;border:0;border-radius:10px;padding:11px 16px;font-weight:800;cursor:pointer}
+button.ghost{background:#fff;color:#172033;border:1px solid #cbd5e1}
+.skill{background:#fff;border:1px solid #e7ebf2;border-radius:16px;padding:18px;margin:14px 0}
+.level{border-top:1px solid #eef2f7;padding:12px 0}
+.lesson{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px dashed #eef2f7}
+.lock{color:#94611a;font-weight:700}.free{color:#217b58;font-weight:700}
+#reader{background:#fff;border:2px solid #73c219;border-radius:16px;padding:20px;margin:18px 0;display:none}
+select{padding:10px;border-radius:9px;border:1px solid #cbd5e1}
+a{color:#217b58;font-weight:700}
+</style></head><body><main>
+<p><a href="/">Think Tank home</a> · <a href="/fun">Fun Zone</a></p>
+<section class="hero">
+<h1>Refinery — learn a tech skill, step by step</h1>
+<p>For Think Tank students only. Five skills, three levels each: <b>Basic</b>, then <b>Advanced</b>, then <b>Pro</b>. Deep notes in every lesson, audio and video slots streaming here as recordings are ready, many apps in every skill (never one app alone), all bundle links for your level, automated reminders and summaries, and, on Advanced or Pro, external certificates/badges where marked, plus portfolio proof, a completion record and CV help.</p>
+<p class="muted">Step 1: taste the free Basic lessons. Step 2: pick a plan. Step 3: learn, practise, finish your level, upload your external certificate/badge proof and build your portfolio.</p>
+<p id="msg" class="muted" aria-live="polite">Loading your Refinery…</p>
+</section>
+
+<section class="plans" aria-label="Refinery plans">
+<div class="plan"><h2>Basic</h2><p class="price">₦9,999<span class="muted"> one-time, per skill</span></p>
+<p>Foundation across many apps. All Basic bundle links included free, each labelled Certificate, Badge or Learning only. No community. Reminders and summaries included.</p>
+<label>Skill <select id="skillBasic"></select></label>
+<p><button data-plan="basic" data-select="skillBasic">Start Basic</button></p></div>
+<div class="plan"><h2>Advanced</h2><p class="price">₦24,999<span class="muted"> one-time, per skill</span></p>
+<p>Basic plus Advanced, many apps and a specialisation. All free bundle links, external certificates/badges where marked, portfolio proof, completion record, CV help, community, reminders, summaries and certificate countdown. <b>Recommended.</b></p>
+<label>Skill <select id="skillAdvanced"></select></label>
+<p><button data-plan="advanced" data-select="skillAdvanced">Start Advanced</button></p></div>
+<div class="plan best"><span class="badge">BEST VALUE</span><h2>Pro</h2><p class="price">₦49,999<span class="muted"> one-time, per skill</span></p>
+<p>Everything: Basic, Advanced and Pro, many apps, specialisation, all free bundle links plus <b>one paid Udemy course inside the cap</b> paid from your locked reserve after receipt check, portfolio/CV help and community.</p>
+<label>Skill <select id="skillPro"></select></label>
+<p><button data-plan="pro" data-select="skillPro">Start Pro</button></p></div>
+</section>
+<section class="skill" id="community"><h2>Refinery community</h2>
+<p class="muted">For Advanced and Pro students.</p><ul id="rules" class="muted"></ul>
+<p id="session" aria-live="polite"><b>Ask Emmanuel live: Wednesdays, 7:00 to 8:00pm.</b></p>
+<div id="posts"></div>
+<p><textarea id="postBody" rows="3" style="width:100%" placeholder="Write your question or encouragement…"></textarea></p>
+<p><button id="postCommunity">Post to community</button> <button id="postAsk" class="ghost">Ask Emmanuel</button></p>
+<h3>Showcase your work</h3>
+<p class="muted">Finished a design, video, dashboard or project? Submit it. Emmanuel features the best work, and featured work earns helper points and badges.</p>
+<p><input id="showTitle" placeholder="Title of your work" style="width:100%;padding:10px"></p>
+<p><textarea id="showBody" rows="2" style="width:100%" placeholder="Describe what you made and what you learnt. No external links."></textarea></p>
+<p><label>Skill <select id="showSkill"></select></label> <button id="showBtn" class="ghost">Submit to Showcase</button></p>
+</section>
+
+<section id="reader" aria-live="polite"></section>
+<div id="skills"></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const csrf=()=>{const m=document.cookie.match(/learnwise_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):""};
+async function api(path,body){
+ const r=await fetch(path,{method:body?"POST":"GET",credentials:"same-origin",
+  headers:{"Content-Type":"application/json","X-CSRF-Token":csrf()},
+  body:body?JSON.stringify(body):undefined});
+ const d=await r.json().catch(()=>({}));
+ if(!r.ok) throw new Error(d.message||"Something went wrong. Try again.");
+ return d;}
+function esc(s){return String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+let currentLesson=null;
+async function openLesson(id){
+ try{const l=await api("/api/v1/refinery/lessons/"+encodeURIComponent(id));
+  currentLesson=l;const box=$("reader");box.style.display="block";
+  box.innerHTML="<h2>"+esc(l.title)+"</h2><p class='muted'>"+esc(l.skill_title)+" · "+esc(l.level)+" · "+esc(l.module)+" · about "+esc(l.minutes)+" minutes</p>"
+   +"<p>"+esc(l.notes)+"</p><h3>Your practice</h3><p>"+esc(l.practice)+"</p>"
+   +"<h3>Check yourself</h3><p>"+esc(l.check)+"</p>"
+   +"<p class='muted'>Audio: "+esc(l.audio.note)+"<br>Video: "+esc(l.video.note)+"</p>"
+   +"<button id='doneBtn'>I finished this lesson</button>";
+  $("doneBtn").onclick=async()=>{try{const r=await api("/api/v1/refinery/lessons/"+encodeURIComponent(id)+"/complete",{});
+    $("msg").textContent="Well done. Progress saved: "+r.progress+"% of this skill.";
+    load();}catch(e){$("msg").textContent=e.message}};
+  box.scrollIntoView({behavior:"smooth"});
+ }catch(e){$("msg").textContent=e.message}}
+async function load(){
+ try{const d=await api("/api/v1/refinery/catalog");
+  $("msg").textContent=d.media_note+" "+d.parents_note;
+  const opts=d.skills.map(s=>"<option value='"+s.slug+"'>"+esc(s.title)+"</option>").join("");
+  $("skillBasic").innerHTML=opts;$("skillAdvanced").innerHTML=opts;$("skillPro").innerHTML=opts;$("showSkill").innerHTML=opts;if(d.community){$("session").innerHTML=sessionText(d.community.session)+(d.community.access?"":"<br><span class='muted'>"+esc(d.community.locked_message)+"</span>");$("rules").innerHTML=(d.community.rules||[]).map(r=>"<li>"+esc(r)+"</li>").join("")}loadCommunity();
+  $("skills").innerHTML=d.skills.map(s=>{
+   let h="<section class='skill'><h2>"+esc(s.title)+"</h2><p>"+esc(s.tagline)+"</p><p class='muted'>"+esc(s.outcome)+"</p>"
+    +"<p><b>"+s.progress_percent+"%</b> done ("+s.lessons_done+" of "+s.lessons_total+" lessons)"+(s.has_access?" · plan active":" · free Basic taste open")+"</p>";
+   if(s.advanced_curated_links&&s.advanced_curated_links.length)h+="<p><b>Emmanuel's curated links for you:</b> "+s.advanced_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";
+   if(s.bonus_curated_links&&s.bonus_curated_links.length)h+="<p><b>Pro bonus, all curated links:</b> "+s.bonus_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";
+   if(s.curated_links_locked)h+="<p class='muted'>"+s.curated_links_locked+" more curated link(s) unlock with Advanced (a few) and Pro (everything).</p>";
+   h+="<p>Free courses: "+s.external_free.map(e=>"<a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+esc(e.label)+"</a>").join(" · ")+"</p>";
+   if(s.bundle){const tier=s.bundle.owned_plan||"basic";const b=s.bundle.plans[tier];
+    h+="<p><b>Apps you will learn:</b> "+b.apps.map(esc).join(", ")+"</p>"
+     +"<p><b>Your "+tier+" bundle links (all available):</b><br>"
+     +b.links.map(l=>"<a href='"+esc(l.url)+"' target='_blank' rel='noopener'>"+esc(l.label)+"</a> <span class='muted'>["+esc(l.award_label)+", free]</span>").join("<br>")
+     +(b.paid_course?"<br><a href='"+esc(b.paid_course.url)+"' target='_blank' rel='noopener'>"+esc(b.paid_course.label)+"</a> <span class='muted'>["+esc(b.paid_course.award_label)+"; buy only when we say the price is inside your cap, then upload receipt for reimbursement]</span>":"")
+     +"</p><p class='muted'>"+esc(b.honest_note)+" Automated helps: reminders Day 1/3/7 then weekly, module summaries, certificate countdown.</p>";}
+   for(const lv of s.levels){h+="<div class='level'><h3>"+esc(lv.title)+"</h3><p class='muted'>"+esc(lv.summary)+"</p>";
+    for(const m of lv.modules){h+="<h4>"+esc(m.title)+"</h4>";
+     for(const l of m.lessons){h+="<div class='lesson'><span>"+(l.completed?"Done: ":"")+esc(l.title)+" <span class='muted'>("+esc(l.minutes)+" min)</span> "
+      +(l.preview?"<span class='free'>FREE taste</span>":l.locked?"<span class='lock'>Plan needed</span>":"")+"</span>"
+      +"<button class='ghost' onclick=\"openLesson('"+l.id+"')\">"+(l.locked?"See plan":"Open")+"</button></div>"}}}
+   return h+"</section>"}).join("");
+ }catch(e){$("msg").innerHTML=esc(e.message)+" <a href='/account.html'>Sign in / Register</a>"}}
+function sessionText(s){if(!s)return "Ask Emmanuel live: Wednesdays, 7:00 to 8:00pm.";
+ if(s.is_live)return "<b>Emmanuel is live now</b> until 8:00pm. Ask your question.";
+ const h=Math.floor(s.countdown_seconds/3600),m=Math.floor(s.countdown_seconds%3600/60);
+ return "<b>Ask Emmanuel live: Wednesdays, 7:00 to 8:00pm.</b> Next session in about "+h+"h "+m+"m. The Refinery Moderator answers common questions at once; the rest wait for Emmanuel."}
+async function loadCommunity(){try{const d=await api("/api/v1/refinery/community");
+ $("session").innerHTML=sessionText(d.session);
+ $("posts").innerHTML=d.posts.map(p=>"<p>"+(p.is_pinned?"<span class='badge'>PINNED</span> ":"")+"<b>"+esc(p.author)+"</b> <span class='muted'>"+esc(p.is_bot_reply?"Moderator":p.kind==="ask_emmanuel"?"Ask Emmanuel":"Community")+"</span><br>"+esc(p.body)+"</p>").join("")||"<p class='muted'>No posts yet. Be the first to encourage somebody.</p>";
+ }catch(e){$("posts").innerHTML="<p class='muted'>"+esc(e.message)+"</p>"}}
+async function post(kind){try{const r=await api("/api/v1/refinery/community",{body:$("postBody").value,kind});
+ $("postBody").value="";if(r.note)$("msg").textContent=r.note;loadCommunity();}catch(e){$("msg").textContent=e.message}}
+$("showBtn").onclick=async()=>{try{const r=await api("/api/v1/refinery/showcase",{skill:$("showSkill").value,title:$("showTitle").value,body:$("showBody").value});
+ $("msg").textContent=r.note;$("showTitle").value="";$("showBody").value="";}catch(e){$("msg").textContent=e.message}};
+$("postCommunity").onclick=()=>post("community");
+$("postAsk").onclick=()=>post("ask_emmanuel");
+document.querySelectorAll("[data-plan]").forEach(b=>b.onclick=async()=>{
+ const skill=b.dataset.select?$(b.dataset.select).value:null;
+ try{const r=await api("/api/v1/refinery/checkout",{plan:b.dataset.plan,skill});
+  location.href=r.authorization_url;}catch(e){$("msg").textContent=e.message}});
+load();
+</script></body></html>

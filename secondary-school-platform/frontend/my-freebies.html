@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Freebies — Think Tank</title><style>body{font-family:system-ui;margin:0;background:#f4fbf0;color:#10281a}main{max-width:720px;margin:auto;padding:20px}.card{background:#fff;border:2px solid #73c219;border-radius:18px;padding:18px;margin:14px 0}.used{opacity:.65;border-color:#bbb}button{background:#73c219;border:0;border-radius:12px;padding:13px 18px;font-weight:800;width:100%;cursor:pointer}.big{font-size:32px;font-weight:900}.announce{background:#eaffd8;border:2px solid #73c219;border-radius:16px;padding:14px;margin:12px 0}</style></head>
+<body><main><h1>My Freebies</h1>
+<p><b>Everything free Think Tank gave you, in one wallet.</b> Your freebies <b>never expire</b>. Use them when you are ready.</p>
+<div id="announcements" aria-live="polite"></div>
+<div class="card"><h2>Step 1: See what is waiting</h2><p class="big" id="count">Loading...</p><p id="note"></p></div>
+<div id="items"></div>
+<div class="card"><h2>Step 2: Use one when ready</h2><p>Tap Use on a freebie. We stop reminding you about that one. The rest keep waiting for you, they never expire.</p><p id="msg" aria-live="polite"></p></div>
+<p><a href="/">Back to Think Tank home</a></p></main>
+<script>
+const csrf=()=>{const m=document.cookie.match(/learnwise_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):''};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function load(){const r=await fetch('/api/v1/my-freebies',{credentials:'same-origin'});const d=await r.json();
+ if(!r.ok){count.textContent='Sign in first';note.textContent=d.message||'Sign in and your My Freebies wallet opens.';return}
+ count.textContent=d.unused_count+' unused freebie'+(d.unused_count===1?'':'s');
+ note.textContent=d.plain+' '+d.used_count+' already used.';
+ announcements.innerHTML=(d.announcements||[]).map(a=>'<div class="announce"><b>'+esc(a.title)+'</b><p>'+esc(a.body)+'</p></div>').join('');
+ items.innerHTML=(d.items||[]).map(i=>'<div class="card'+(i.status==='used'?' used':'')+'"><h2>'+esc(i.title)+'</h2><p>'+esc(i.plain)+'</p><p>'+esc(i.how_to_use)+'</p><p><b>'+(i.status==='used'?'Used':'Unused — never expires')+'</b></p>'+(i.status==='unused'?'<button onclick="useFreebie(\''+i.id+'\')">Use this freebie</button>':'')+'</div>').join('')||'<div class="card"><p>No freebies yet. When a freebie is added for you, it lands here automatically and we announce it more than once so you do not miss it.</p></div>';
+ if((d.announcements||[]).length)fetch('/api/v1/my-freebies/ack',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:'{}'});}
+async function useFreebie(id){const r=await fetch('/api/v1/my-freebies/use',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({freebie_id:id})});const d=await r.json();msg.textContent=d.message||(r.ok?'Used. Enjoy it.':'Something went wrong.');load()}
+load();
+</script></body></html>

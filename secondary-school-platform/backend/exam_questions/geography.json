@@ -1,0 +1,487 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised. Original practice questions in WAEC style - not past questions",
+  "subject": "Geography",
+  "subject_slug": "geography",
+  "questions": [
+    {
+      "id": "geo-waec-001",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2015,
+      "topic": "Geography branches",
+      "prompt": "Physical geography studies",
+      "options": [
+        "population",
+        "industry",
+        "climate",
+        "trade"
+      ],
+      "answer_index": 2,
+      "explanation": "Climate is physical."
+    },
+    {
+      "id": "geo-waec-002",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2016,
+      "topic": "Earth",
+      "prompt": "Earth rotation causes",
+      "options": [
+        "eclipse only",
+        "day and night",
+        "seasons",
+        "leap year"
+      ],
+      "answer_index": 1,
+      "explanation": "Day and night."
+    },
+    {
+      "id": "geo-waec-003",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2017,
+      "topic": "Maps",
+      "prompt": "Bearing measured clockwise from",
+      "options": [
+        "north",
+        "east",
+        "south",
+        "west"
+      ],
+      "answer_index": 0,
+      "explanation": "From north."
+    },
+    {
+      "id": "geo-waec-004",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2018,
+      "topic": "Relief",
+      "prompt": "Close contours show",
+      "options": [
+        "gentle slope",
+        "flat plain",
+        "river",
+        "steep slope"
+      ],
+      "answer_index": 3,
+      "explanation": "Steep slope."
+    },
+    {
+      "id": "geo-waec-005",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2019,
+      "topic": "Weather",
+      "prompt": "Rainfall measured by",
+      "options": [
+        "barometer",
+        "anemometer",
+        "thermometer",
+        "rain gauge"
+      ],
+      "answer_index": 3,
+      "explanation": "Rain gauge."
+    },
+    {
+      "id": "geo-waec-006",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2020,
+      "topic": "Rocks",
+      "prompt": "Granite is",
+      "options": [
+        "metamorphic",
+        "fossil",
+        "igneous",
+        "sedimentary"
+      ],
+      "answer_index": 2,
+      "explanation": "Igneous."
+    },
+    {
+      "id": "geo-waec-007",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2021,
+      "topic": "Rivers",
+      "prompt": "Delta forms at river",
+      "options": [
+        "gorge",
+        "mouth",
+        "source",
+        "waterfall"
+      ],
+      "answer_index": 1,
+      "explanation": "River mouth."
+    },
+    {
+      "id": "geo-waec-008",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2022,
+      "topic": "Population",
+      "prompt": "Density means people per",
+      "options": [
+        "square kilometre",
+        "house",
+        "family",
+        "town"
+      ],
+      "answer_index": 0,
+      "explanation": "Per unit area."
+    },
+    {
+      "id": "geo-waec-009",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2023,
+      "topic": "Climate",
+      "prompt": "Harmattan is",
+      "options": [
+        "dry dusty wind",
+        "rain wind",
+        "sea breeze",
+        "monsoon"
+      ],
+      "answer_index": 0,
+      "explanation": "Dry Sahara wind."
+    },
+    {
+      "id": "geo-waec-010",
+      "exam": "WAEC",
+      "class_level": "SS1",
+      "year_style": 2024,
+      "topic": "Maps",
+      "prompt": "Grid reference gives",
+      "options": [
+        "height only",
+        "rainfall",
+        "population",
+        "location"
+      ],
+      "answer_index": 3,
+      "explanation": "Location."
+    },
+    {
+      "id": "geo-waec-011",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2025,
+      "topic": "Climate Nigeria",
+      "prompt": "Oil palm thrives in",
+      "options": [
+        "Sahel",
+        "mountains",
+        "humid south",
+        "desert north"
+      ],
+      "answer_index": 2,
+      "explanation": "Humid south."
+    },
+    {
+      "id": "geo-waec-012",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2026,
+      "topic": "Vegetation",
+      "prompt": "Mangrove grows in",
+      "options": [
+        "plateau",
+        "coastal swamp",
+        "desert",
+        "savanna"
+      ],
+      "answer_index": 1,
+      "explanation": "Coastal swamp."
+    },
+    {
+      "id": "geo-waec-013",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2015,
+      "topic": "Soil",
+      "prompt": "Contour ploughing reduces",
+      "options": [
+        "slope height",
+        "erosion",
+        "rainfall",
+        "fertility"
+      ],
+      "answer_index": 1,
+      "explanation": "Soil erosion."
+    },
+    {
+      "id": "geo-waec-014",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2016,
+      "topic": "Agriculture",
+      "prompt": "Subsistence farming is mainly for",
+      "options": [
+        "family consumption",
+        "export",
+        "industry",
+        "tourism"
+      ],
+      "answer_index": 0,
+      "explanation": "Family food."
+    },
+    {
+      "id": "geo-waec-015",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2017,
+      "topic": "Resources",
+      "prompt": "Tin mined on",
+      "options": [
+        "Niger Delta",
+        "Lagos",
+        "Sokoto",
+        "Jos Plateau"
+      ],
+      "answer_index": 3,
+      "explanation": "Jos Plateau."
+    },
+    {
+      "id": "geo-waec-016",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2018,
+      "topic": "Industry",
+      "prompt": "Cement factory locates near",
+      "options": [
+        "port only",
+        "labour only",
+        "limestone",
+        "market only"
+      ],
+      "answer_index": 2,
+      "explanation": "Raw material."
+    },
+    {
+      "id": "geo-waec-017",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2019,
+      "topic": "Transport",
+      "prompt": "Dominant transport in Nigeria is",
+      "options": [
+        "air",
+        "pipeline",
+        "road",
+        "rail"
+      ],
+      "answer_index": 2,
+      "explanation": "Road."
+    },
+    {
+      "id": "geo-waec-018",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2020,
+      "topic": "Urbanisation",
+      "prompt": "Linear settlement follows",
+      "options": [
+        "forest",
+        "road or river",
+        "circle",
+        "hilltop only"
+      ],
+      "answer_index": 1,
+      "explanation": "Route or river."
+    },
+    {
+      "id": "geo-waec-019",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2021,
+      "topic": "Vegetation",
+      "prompt": "Guinea savanna is in",
+      "options": [
+        "middle belt",
+        "delta",
+        "desert",
+        "coast"
+      ],
+      "answer_index": 0,
+      "explanation": "Middle belt."
+    },
+    {
+      "id": "geo-waec-020",
+      "exam": "WAEC",
+      "class_level": "SS2",
+      "year_style": 2022,
+      "topic": "Agriculture",
+      "prompt": "Cocoa grown mainly in",
+      "options": [
+        "north-east",
+        "Sahel",
+        "mangrove",
+        "south-west"
+      ],
+      "answer_index": 3,
+      "explanation": "Humid south-west."
+    },
+    {
+      "id": "geo-waec-021",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2023,
+      "topic": "Hazards",
+      "prompt": "Desertification affects mainly",
+      "options": [
+        "Niger Delta",
+        "Lagos coast",
+        "rainforest",
+        "northern Nigeria"
+      ],
+      "answer_index": 3,
+      "explanation": "Dry north."
+    },
+    {
+      "id": "geo-waec-022",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2024,
+      "topic": "Climate change",
+      "prompt": "Adaptation means",
+      "options": [
+        "ignoring risk",
+        "building on floodplain",
+        "adjusting to impacts",
+        "causing emissions"
+      ],
+      "answer_index": 2,
+      "explanation": "Adjusting to impacts."
+    },
+    {
+      "id": "geo-waec-023",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2025,
+      "topic": "Map interpretation",
+      "prompt": "Rivers flow from",
+      "options": [
+        "west only",
+        "high to low",
+        "low to high",
+        "sea to source"
+      ],
+      "answer_index": 1,
+      "explanation": "Downhill."
+    },
+    {
+      "id": "geo-waec-024",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2026,
+      "topic": "Statistics",
+      "prompt": "Wide base pyramid indicates",
+      "options": [
+        "many children",
+        "few children",
+        "many elderly",
+        "no births"
+      ],
+      "answer_index": 0,
+      "explanation": "Youthful population."
+    },
+    {
+      "id": "geo-waec-025",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2015,
+      "topic": "Regions",
+      "prompt": "Niger Delta is known for",
+      "options": [
+        "oil and creeks",
+        "desert",
+        "plateau mining only",
+        "snow"
+      ],
+      "answer_index": 0,
+      "explanation": "Oil and creeks."
+    },
+    {
+      "id": "geo-waec-026",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2016,
+      "topic": "World climates",
+      "prompt": "Mediterranean climate has",
+      "options": [
+        "polar winters",
+        "equatorial rain daily",
+        "desert only",
+        "hot dry summers"
+      ],
+      "answer_index": 3,
+      "explanation": "Hot dry summers."
+    },
+    {
+      "id": "geo-waec-027",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2017,
+      "topic": "Trade",
+      "prompt": "ECOWAS promotes",
+      "options": [
+        "closed borders",
+        "oil dependence",
+        "regional integration",
+        "colonisation"
+      ],
+      "answer_index": 2,
+      "explanation": "Integration."
+    },
+    {
+      "id": "geo-waec-028",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2018,
+      "topic": "GIS",
+      "prompt": "Remote sensing uses",
+      "options": [
+        "questionnaires",
+        "satellite images",
+        "interviews only",
+        "contours only"
+      ],
+      "answer_index": 1,
+      "explanation": "Satellite or aerial images."
+    },
+    {
+      "id": "geo-waec-029",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2019,
+      "topic": "Flooding",
+      "prompt": "Building on floodplain",
+      "options": [
+        "stops rain",
+        "increases risk",
+        "prevents floods",
+        "raises land"
+      ],
+      "answer_index": 1,
+      "explanation": "Increases exposure."
+    },
+    {
+      "id": "geo-waec-030",
+      "exam": "WAEC",
+      "class_level": "SS3",
+      "year_style": 2020,
+      "topic": "Environment",
+      "prompt": "Great Green Wall combats",
+      "options": [
+        "desertification",
+        "flooding in delta",
+        "coastal erosion only",
+        "urban traffic"
+      ],
+      "answer_index": 0,
+      "explanation": "Desertification."
+    }
+  ]
+}

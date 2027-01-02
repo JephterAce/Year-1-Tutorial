@@ -1,0 +1,4297 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Mathematics",
+ "subject_slug": "mathematics",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Whole Numbers and Place Value",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Place value tells us what each digit is worth, whether counting pupils in a school or naira in a market trader's account.",
+    "learning_objectives": [
+     "Read and write numbers up to millions",
+     "Identify value of digits",
+     "Round numbers to nearest ten, hundred and thousand"
+    ],
+    "sections": [
+     {
+      "heading": "Place value chart",
+      "body": "In 4,372, the 4 stands for 4 thousands, 3 for 3 hundreds, 7 for 7 tens and 2 for 2 units. Each place is ten times the place to its right. Zero holds a place: in 4,072 the zero shows there are no hundreds, keeping other digits in correct positions."
+     },
+     {
+      "heading": "Reading large numbers",
+      "body": "Group digits in threes from the right: 2,456,789 is two million, four hundred and fifty-six thousand, seven hundred and eighty-nine. Writing amounts in words is required on cheques and forms, so practise reading populations, distances and prices accurately. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Rounding",
+      "body": "To round, look at the digit after the required place. If it is 5 or more, round up; if less, keep the digit. 3,468 to the nearest hundred is 3,500 because the tens digit 6 rounds the hundreds up. Rounding gives sensible estimates for checking calculations."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Place value",
+      "definition": "Value of a digit from its position."
+     },
+     {
+      "term": "Digit",
+      "definition": "A single symbol 0 to 9."
+     },
+     {
+      "term": "Rounding",
+      "definition": "Adjusting a number to a given place."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Round 7,652 to nearest hundred.",
+     "steps": [
+      "Hundreds digit is 6",
+      "Next digit 5 rounds up",
+      "Replace following digits with zeros"
+     ],
+     "answer": "7,700."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Round 7,652 to nearest hundred.",
+      "steps": [
+       "Hundreds digit is 6",
+       "Next digit 5 rounds up",
+       "Replace following digits with zeros"
+      ],
+      "answer": "7,700."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Value of 5 in 3,582 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5"
+      },
+      {
+       "id": "b",
+       "text": "50"
+      },
+      {
+       "id": "c",
+       "text": "500"
+      },
+      {
+       "id": "d",
+       "text": "5,000"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "5 is in hundreds place."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "4,609 rounded to nearest ten is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "4,600"
+      },
+      {
+       "id": "b",
+       "text": "4,610"
+      },
+      {
+       "id": "c",
+       "text": "4,700"
+      },
+      {
+       "id": "d",
+       "text": "4,609"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Units digit 9 rounds tens up."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is largest?",
+     "options": [
+      {
+       "id": "a",
+       "text": "9,099"
+      },
+      {
+       "id": "b",
+       "text": "9,909"
+      },
+      {
+       "id": "c",
+       "text": "9,990"
+      },
+      {
+       "id": "d",
+       "text": "9,009"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Compare thousands then hundreds."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Factors, Multiples, HCF and LCM",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Factors and multiples help share items fairly, arrange chairs in rows and find when events, like market days, coincide.",
+    "learning_objectives": [
+     "List factors and multiples",
+     "Find HCF by listing or prime factors",
+     "Find LCM for real-life problems"
+    ],
+    "sections": [
+     {
+      "heading": "Factors and multiples",
+      "body": "A factor divides a number exactly: factors of 12 are 1,2,3,4,6,12. A multiple is in its times table: multiples of 12 are 12,24,36 and so on. Prime numbers have exactly two factors; 1 is neither prime nor composite. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "HCF",
+      "body": "The highest common factor is the largest factor shared by numbers. Factors of 18 and 24 share 1,2,3,6, so HCF is 6. HCF solves grouping problems, such as cutting ribbons of 18m and 24m into longest equal pieces of 6m. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "LCM",
+      "body": "The lowest common multiple is the smallest multiple shared. Multiples of 4 and 6 first meet at 12, so LCM is 12. LCM solves timing problems: buses leaving every 4 and 6 minutes leave together again after 12 minutes. Prime factorisation handles larger numbers efficiently."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Factor",
+      "definition": "A number dividing another exactly."
+     },
+     {
+      "term": "HCF",
+      "definition": "Highest common factor."
+     },
+     {
+      "term": "LCM",
+      "definition": "Lowest common multiple."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Find HCF and LCM of 12 and 18.",
+     "steps": [
+      "12=2x2x3, 18=2x3x3",
+      "HCF=2x3=6",
+      "LCM=2x2x3x3=36"
+     ],
+     "answer": "HCF 6, LCM 36."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find HCF and LCM of 12 and 18.",
+      "steps": [
+       "12=2x2x3, 18=2x3x3",
+       "HCF=2x3=6",
+       "LCM=2x2x3x3=36"
+      ],
+      "answer": "HCF 6, LCM 36."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Factors of 15 are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1,3,5,15"
+      },
+      {
+       "id": "b",
+       "text": "1,2,5,15"
+      },
+      {
+       "id": "c",
+       "text": "3,5,10,15"
+      },
+      {
+       "id": "d",
+       "text": "1,5,10,15"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "These divide 15 exactly."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "HCF of 20 and 30 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5"
+      },
+      {
+       "id": "b",
+       "text": "10"
+      },
+      {
+       "id": "c",
+       "text": "60"
+      },
+      {
+       "id": "d",
+       "text": "2"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Largest shared factor is 10."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "LCM of 5 and 7 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "12"
+      },
+      {
+       "id": "b",
+       "text": "35"
+      },
+      {
+       "id": "c",
+       "text": "70"
+      },
+      {
+       "id": "d",
+       "text": "5"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "5x7=35 as both prime."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Fractions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Fractions describe parts of a whole, from sharing a loaf among siblings to measuring ingredients for cooking.",
+    "learning_objectives": [
+     "Simplify and compare fractions",
+     "Add and subtract fractions",
+     "Multiply and divide fractions and find fractions of quantities"
+    ],
+    "sections": [
+     {
+      "heading": "Equivalent fractions",
+      "body": "Multiplying numerator and denominator by the same number gives an equivalent fraction: 2/3 = 4/6 = 6/9. Simplify by dividing by the HCF: 12/18 = 2/3. To compare fractions, convert to a common denominator or to decimals. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Adding and subtracting",
+      "body": "Fractions need a common denominator before adding numerators: 1/2 + 1/3 = 3/6 + 2/6 = 5/6. For mixed numbers, convert to improper fractions or add whole parts and fraction parts separately, carrying over when the fraction exceeds one. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Multiplying and dividing",
+      "body": "Multiply numerators and denominators straight across: 2/3 x 3/4 = 6/12 = 1/2. To divide, invert the second fraction and multiply: 3/4 divided by 1/2 = 3/4 x 2 = 3/2. Fraction of a quantity: 2/5 of 30 is 12. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Numerator",
+      "definition": "Top number of a fraction."
+     },
+     {
+      "term": "Denominator",
+      "definition": "Bottom number showing equal parts."
+     },
+     {
+      "term": "Equivalent fractions",
+      "definition": "Fractions with same value."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Calculate 2/3 + 1/4.",
+     "steps": [
+      "Common denominator 12",
+      "8/12 + 3/12",
+      "=11/12"
+     ],
+     "answer": "11/12."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Calculate 2/3 + 1/4.",
+      "steps": [
+       "Common denominator 12",
+       "8/12 + 3/12",
+       "=11/12"
+      ],
+      "answer": "11/12."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Simplify 15/20.",
+     "options": [
+      {
+       "id": "a",
+       "text": "3/4"
+      },
+      {
+       "id": "b",
+       "text": "5/4"
+      },
+      {
+       "id": "c",
+       "text": "15/20"
+      },
+      {
+       "id": "d",
+       "text": "1/4"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Divide top and bottom by 5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "1/2 + 1/4 equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "2/6"
+      },
+      {
+       "id": "b",
+       "text": "3/4"
+      },
+      {
+       "id": "c",
+       "text": "1/6"
+      },
+      {
+       "id": "d",
+       "text": "2/4"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "2/4+1/4=3/4."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "2/3 of 24 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "8"
+      },
+      {
+       "id": "b",
+       "text": "12"
+      },
+      {
+       "id": "c",
+       "text": "16"
+      },
+      {
+       "id": "d",
+       "text": "36"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "24/3x2=16."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Decimals and Percentages",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Decimals and percentages appear in prices, examination scores and discounts at Nigerian markets and shops.",
+    "learning_objectives": [
+     "Convert between fractions, decimals and percentages",
+     "Add, subtract, multiply and divide decimals",
+     "Calculate percentages of quantities and percentage change"
+    ],
+    "sections": [
+     {
+      "heading": "Conversions",
+      "body": "Percent means out of 100: 25% = 25/100 = 1/4 = 0.25. To change a decimal to percent multiply by 100; to change percent to decimal divide by 100. Knowing common equivalents like 50%=1/2, 20%=1/5 and 10%=1/10 speeds up mental work. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Decimal operations",
+      "body": "Align decimal points when adding and subtracting. When multiplying, ignore points then count total decimal places: 0.3 x 0.2 = 0.06. Dividing by a decimal: multiply both numbers by 10, 100 as needed to make the divisor whole, e.g. 4.8/0.4 = 48/4 = 12."
+     },
+     {
+      "heading": "Percentage calculations",
+      "body": "Percentage of a quantity: 15% of 200 = 15/100 x 200 = 30. Percentage change = change/original x 100. A price rising from N500 to N600 increased by 100/500 x 100 = 20%. Always divide by the original value, not the new one."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Percent",
+      "definition": "Out of one hundred."
+     },
+     {
+      "term": "Decimal",
+      "definition": "A number with a decimal point."
+     },
+     {
+      "term": "Percentage change",
+      "definition": "Change as percent of original."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "A shirt costs N4,000 with 25% discount. Find sale price.",
+     "steps": [
+      "25% of 4000=1000",
+      "Subtract discount",
+      "4000-1000"
+     ],
+     "answer": "N3,000."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A shirt costs N4,000 with 25% discount. Find sale price.",
+      "steps": [
+       "25% of 4000=1000",
+       "Subtract discount",
+       "4000-1000"
+      ],
+      "answer": "N3,000."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "0.35 as percentage is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "3.5%"
+      },
+      {
+       "id": "b",
+       "text": "35%"
+      },
+      {
+       "id": "c",
+       "text": "350%"
+      },
+      {
+       "id": "d",
+       "text": "0.35%"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Multiply by 100."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "20% of 150 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "20"
+      },
+      {
+       "id": "b",
+       "text": "30"
+      },
+      {
+       "id": "c",
+       "text": "45"
+      },
+      {
+       "id": "d",
+       "text": "75"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "20/100x150=30."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "2.4 + 0.75 equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "3.15"
+      },
+      {
+       "id": "b",
+       "text": "2.79"
+      },
+      {
+       "id": "c",
+       "text": "3.9"
+      },
+      {
+       "id": "d",
+       "text": "2.15"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Align decimal points."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Integers and Directed Numbers",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Directed numbers describe temperatures, debts, floors below ground and gains or losses in business.",
+    "learning_objectives": [
+     "Order integers on a number line",
+     "Add and subtract negative numbers",
+     "Multiply and divide integers"
+    ],
+    "sections": [
+     {
+      "heading": "Number line",
+      "body": "Integers are whole numbers positive, negative and zero. On a number line, numbers increase to the right: -5 is less than -2 because it lies further left. In northern Nigeria harmattan mornings may be 12 degrees while afternoons reach 35, a rise of 23 degrees."
+     },
+     {
+      "heading": "Adding and subtracting",
+      "body": "Adding a negative moves left: 5 + (-3) = 2. Subtracting a negative moves right: 5 - (-3) = 8. Think of debts: removing a debt of N300 improves your position by N300. Two same signs together become plus; different signs become minus."
+     },
+     {
+      "heading": "Multiplying and dividing",
+      "body": "Same signs give positive: (-4)x(-3)=12. Different signs give negative: (-4)x3=-12. The same rules apply to division. These rules matter in algebra, where negative coefficients appear frequently in equations and graphs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Integer",
+      "definition": "A positive, negative or zero whole number."
+     },
+     {
+      "term": "Directed number",
+      "definition": "A number with a positive or negative sign."
+     },
+     {
+      "term": "Number line",
+      "definition": "A line showing numbers in order."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Calculate -7 + 12 - (-3).",
+     "steps": [
+      "-7+12=5",
+      "Subtracting negative adds 3",
+      "5+3"
+     ],
+     "answer": "8."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Calculate -7 + 12 - (-3).",
+      "steps": [
+       "-7+12=5",
+       "Subtracting negative adds 3",
+       "5+3"
+      ],
+      "answer": "8."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is smallest?",
+     "options": [
+      {
+       "id": "a",
+       "text": "-2"
+      },
+      {
+       "id": "b",
+       "text": "-9"
+      },
+      {
+       "id": "c",
+       "text": "0"
+      },
+      {
+       "id": "d",
+       "text": "3"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "-9 is furthest left."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "-6 - (-4) equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "-10"
+      },
+      {
+       "id": "b",
+       "text": "-2"
+      },
+      {
+       "id": "c",
+       "text": "2"
+      },
+      {
+       "id": "d",
+       "text": "10"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "-6+4=-2."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "(-5) x (-4) equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "-20"
+      },
+      {
+       "id": "b",
+       "text": "20"
+      },
+      {
+       "id": "c",
+       "text": "-9"
+      },
+      {
+       "id": "d",
+       "text": "9"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Same signs give positive."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Ratio and Proportion",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Ratio compares quantities, helping share money, mix concrete and scale recipes for a school canteen.",
+    "learning_objectives": [
+     "Simplify ratios and share in a given ratio",
+     "Solve direct proportion problems",
+     "Recognise inverse proportion"
+    ],
+    "sections": [
+     {
+      "heading": "Simplifying and sharing",
+      "body": "Simplify ratios by dividing by HCF: 12:18 = 2:3. To share N5,000 in ratio 2:3, total parts are 5, one part is N1,000, so shares are N2,000 and N3,000. Keep units the same before forming a ratio, converting cm to m where needed."
+     },
+     {
+      "heading": "Direct proportion",
+      "body": "Quantities are in direct proportion when both increase at the same rate: if 3 books cost N1,500, then 7 books cost 7/3 x 1500 = N3,500 using the unitary method. Graphs of direct proportion are straight lines through the origin. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Inverse proportion",
+      "body": "In inverse proportion, one quantity increases as the other decreases: 4 workers take 6 days, so 8 workers take 3 days, because total work is 24 worker-days. More workers, fewer days. Identify the type before calculating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ratio",
+      "definition": "Comparison of quantities by division."
+     },
+     {
+      "term": "Direct proportion",
+      "definition": "Both quantities change at same rate."
+     },
+     {
+      "term": "Inverse proportion",
+      "definition": "One increases as other decreases."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Share N12,000 in ratio 3:5.",
+     "steps": [
+      "Total parts 8",
+      "One part 1500",
+      "Shares 4500 and 7500"
+     ],
+     "answer": "N4,500 and N7,500."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Share N12,000 in ratio 3:5.",
+      "steps": [
+       "Total parts 8",
+       "One part 1500",
+       "Shares 4500 and 7500"
+      ],
+      "answer": "N4,500 and N7,500."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Simplify 20:30.",
+     "options": [
+      {
+       "id": "a",
+       "text": "2:3"
+      },
+      {
+       "id": "b",
+       "text": "3:2"
+      },
+      {
+       "id": "c",
+       "text": "10:15"
+      },
+      {
+       "id": "d",
+       "text": "4:6"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Divide by 10."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "5 pens cost N250. Cost of 8 pens?",
+     "options": [
+      {
+       "id": "a",
+       "text": "N300"
+      },
+      {
+       "id": "b",
+       "text": "N400"
+      },
+      {
+       "id": "c",
+       "text": "N350"
+      },
+      {
+       "id": "d",
+       "text": "N500"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "One pen N50, eight N400."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "6 men build wall in 4 days. 3 men take ___ days.",
+     "options": [
+      {
+       "id": "a",
+       "text": "2"
+      },
+      {
+       "id": "b",
+       "text": "8"
+      },
+      {
+       "id": "c",
+       "text": "12"
+      },
+      {
+       "id": "d",
+       "text": "4"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "24 man-days /3=8."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Algebraic Expressions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Algebra uses letters for unknown quantities, letting us write general rules for patterns, costs and measurements.",
+    "learning_objectives": [
+     "Simplify expressions by collecting like terms",
+     "Substitute values into expressions",
+     "Expand brackets and factorise simple expressions"
+    ],
+    "sections": [
+     {
+      "heading": "Like terms",
+      "body": "Like terms have the same letter and power: 3x + 5x = 8x, but 3x + 5y cannot combine. Simplify 4a + 3b - a + 2b = 3a + 5b by grouping a terms and b terms. Coefficients multiply when terms multiply: 3x times 4y = 12xy."
+     },
+     {
+      "heading": "Substitution",
+      "body": "Replace letters with given values and follow order of operations. If x=3 and y=2, then 2x + y squared = 6 + 4 = 10. Use brackets mentally for negative values: if x=-2, x squared is 4, not -4. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Expanding and factorising",
+      "body": "Multiply everything in the bracket: 3(x+4)=3x+12 and -2(x-5)=-2x+10. Factorising reverses this by taking out the common factor: 6x+9=3(2x+3). Check by expanding your answer to confirm it matches the original. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Coefficient",
+      "definition": "Number multiplying a letter."
+     },
+     {
+      "term": "Like terms",
+      "definition": "Terms with same letter and power."
+     },
+     {
+      "term": "Substitute",
+      "definition": "Replace a letter with a value."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Simplify 5x + 2y - 3x + y.",
+     "steps": [
+      "Group x: 2x",
+      "Group y: 3y",
+      "Combine"
+     ],
+     "answer": "2x + 3y."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Simplify 5x + 2y - 3x + y.",
+      "steps": [
+       "Group x: 2x",
+       "Group y: 3y",
+       "Combine"
+      ],
+      "answer": "2x + 3y."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Simplify 7a - 3a + 2b.",
+     "options": [
+      {
+       "id": "a",
+       "text": "4a+2b"
+      },
+      {
+       "id": "b",
+       "text": "6ab"
+      },
+      {
+       "id": "c",
+       "text": "4a-2b"
+      },
+      {
+       "id": "d",
+       "text": "10a+2b"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "7a-3a=4a."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "If x=4, value of 3x-5 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "7"
+      },
+      {
+       "id": "b",
+       "text": "12"
+      },
+      {
+       "id": "c",
+       "text": "17"
+      },
+      {
+       "id": "d",
+       "text": "2"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "12-5=7."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Expand 4(x-3).",
+     "options": [
+      {
+       "id": "a",
+       "text": "4x-3"
+      },
+      {
+       "id": "b",
+       "text": "4x-12"
+      },
+      {
+       "id": "c",
+       "text": "x-12"
+      },
+      {
+       "id": "d",
+       "text": "4x+12"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Multiply both terms by 4."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Simple Equations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Equations are balanced statements; solving them finds unknown prices, ages and measurements in everyday problems.",
+    "learning_objectives": [
+     "Solve one-step and two-step equations",
+     "Solve equations with brackets and fractions",
+     "Form equations from word problems"
+    ],
+    "sections": [
+     {
+      "heading": "Balance method",
+      "body": "Whatever you do to one side, do to the other. For x+7=15, subtract 7 from both sides: x=8. For 3x=21, divide both sides by 3: x=7. Inverse operations undo addition with subtraction and multiplication with division. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Two-step and brackets",
+      "body": "For 2x+5=17, subtract 5 first: 2x=12, then divide by 2: x=6. Expand brackets first or divide through: 3(x-2)=12 gives x-2=4, so x=6. With fractions, multiply through by the denominator to clear it. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Word problems",
+      "body": "Define the unknown, form the equation, solve and check in context. 'A number increased by 9 gives 25' becomes x+9=25, x=16. Answers like negative lengths or fractional people signal an error in forming or solving. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Equation",
+      "definition": "A statement that two expressions are equal."
+     },
+     {
+      "term": "Inverse operation",
+      "definition": "Operation that undoes another."
+     },
+     {
+      "term": "Unknown",
+      "definition": "A value represented by a letter."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Solve 4x - 3 = 21.",
+     "steps": [
+      "Add 3: 4x=24",
+      "Divide by 4",
+      "x=6"
+     ],
+     "answer": "x=6."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve 4x - 3 = 21.",
+      "steps": [
+       "Add 3: 4x=24",
+       "Divide by 4",
+       "x=6"
+      ],
+      "answer": "x=6."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Solve x + 9 = 20.",
+     "options": [
+      {
+       "id": "a",
+       "text": "9"
+      },
+      {
+       "id": "b",
+       "text": "11"
+      },
+      {
+       "id": "c",
+       "text": "29"
+      },
+      {
+       "id": "d",
+       "text": "20"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Subtract 9."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Solve 5x = 45.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5"
+      },
+      {
+       "id": "b",
+       "text": "8"
+      },
+      {
+       "id": "c",
+       "text": "9"
+      },
+      {
+       "id": "d",
+       "text": "40"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Divide by 5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Solve 2x + 4 = 18.",
+     "options": [
+      {
+       "id": "a",
+       "text": "7"
+      },
+      {
+       "id": "b",
+       "text": "11"
+      },
+      {
+       "id": "c",
+       "text": "9"
+      },
+      {
+       "id": "d",
+       "text": "5"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "2x=14, x=7."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Angles and Lines",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Angles describe turns and corners in buildings, roads and drawings; knowing angle facts lets us calculate missing sizes without measuring.",
+    "learning_objectives": [
+     "Identify types of angles and lines",
+     "Use angles on a straight line, at a point and vertically opposite",
+     "Find angles with parallel lines"
+    ],
+    "sections": [
+     {
+      "heading": "Types of angles",
+      "body": "Acute angles are under 90 degrees, right angles exactly 90, obtuse between 90 and 180, straight 180 and reflex over 180. Complementary angles sum to 90; supplementary sum to 180. Estimate size first to check protractor readings are sensible. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Angle facts",
+      "body": "Angles on a straight line sum to 180 degrees; angles around a point sum to 360; vertically opposite angles formed by crossing lines are equal. These three facts solve most JSS1 problems: always state the reason beside your calculation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Parallel lines",
+      "body": "When a transversal cuts parallel lines, corresponding angles are equal (F shape), alternate angles are equal (Z shape) and co-interior angles sum to 180 (C shape). Mark equal angles on the diagram to see which fact applies. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Acute angle",
+      "definition": "Angle less than 90 degrees."
+     },
+     {
+      "term": "Supplementary",
+      "definition": "Angles summing to 180 degrees."
+     },
+     {
+      "term": "Transversal",
+      "definition": "A line crossing parallel lines."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Angles on straight line are x and 65 degrees. Find x.",
+     "steps": [
+      "Sum is 180",
+      "180-65",
+      "x=115 degrees"
+     ],
+     "answer": "115 degrees."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Angles on straight line are x and 65 degrees. Find x.",
+      "steps": [
+       "Sum is 180",
+       "180-65",
+       "x=115 degrees"
+      ],
+      "answer": "115 degrees."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "An obtuse angle is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Less than 90"
+      },
+      {
+       "id": "b",
+       "text": "Exactly 90"
+      },
+      {
+       "id": "c",
+       "text": "Between 90 and 180"
+      },
+      {
+       "id": "d",
+       "text": "Over 180"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Obtuse lies between right and straight."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Complement of 35 degrees is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "55"
+      },
+      {
+       "id": "b",
+       "text": "145"
+      },
+      {
+       "id": "c",
+       "text": "35"
+      },
+      {
+       "id": "d",
+       "text": "90"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "90-35=55."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Vertically opposite angles are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Supplementary"
+      },
+      {
+       "id": "b",
+       "text": "Equal"
+      },
+      {
+       "id": "c",
+       "text": "Complementary"
+      },
+      {
+       "id": "d",
+       "text": "Reflex"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Opposite angles at crossing are equal."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Perimeter and Area",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Perimeter and area guide fencing a school farm, tiling a classroom floor and painting walls, where materials cost money.",
+    "learning_objectives": [
+     "Calculate perimeter of polygons and circumference",
+     "Find area of rectangles, triangles and parallelograms",
+     "Solve composite shape problems"
+    ],
+    "sections": [
+     {
+      "heading": "Perimeter and circumference",
+      "body": "Perimeter is distance around a shape: add all sides. Rectangle perimeter is 2(length+width). Circle circumference is 2 pi r or pi d. Fencing problems may exclude a gate opening, so read questions carefully before adding lengths. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Areas",
+      "body": "Rectangle area is length x width; triangle area is half base x height, where height is perpendicular to base; parallelogram area is base x vertical height. Units are square units such as cm squared or m squared. A football pitch 100m by 60m has area 6,000 m squared."
+     },
+     {
+      "heading": "Composite shapes",
+      "body": "Split irregular shapes into rectangles and triangles, calculate each area and add, or complete a big rectangle and subtract missing parts. Label lengths deduced from the diagram. Estimate first so a misplaced decimal point is noticed. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Perimeter",
+      "definition": "Distance around a shape."
+     },
+     {
+      "term": "Area",
+      "definition": "Space inside a shape in square units."
+     },
+     {
+      "term": "Circumference",
+      "definition": "Perimeter of a circle."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Rectangle 12cm by 7cm: perimeter and area.",
+     "steps": [
+      "Perimeter 2(12+7)=38cm",
+      "Area 12x7=84",
+      "Square cm for area"
+     ],
+     "answer": "38cm and 84cm squared."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Rectangle 12cm by 7cm: perimeter and area.",
+      "steps": [
+       "Perimeter 2(12+7)=38cm",
+       "Area 12x7=84",
+       "Square cm for area"
+      ],
+      "answer": "38cm and 84cm squared."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Area of triangle base 10cm height 6cm is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "60"
+      },
+      {
+       "id": "b",
+       "text": "30"
+      },
+      {
+       "id": "c",
+       "text": "16"
+      },
+      {
+       "id": "d",
+       "text": "32"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Half of 10x6."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Circumference of circle radius 7cm (pi=22/7) is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "22cm"
+      },
+      {
+       "id": "b",
+       "text": "44cm"
+      },
+      {
+       "id": "c",
+       "text": "154cm"
+      },
+      {
+       "id": "d",
+       "text": "14cm"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "2x22/7x7=44."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Perimeter of square side 9m is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "18m"
+      },
+      {
+       "id": "b",
+       "text": "36m"
+      },
+      {
+       "id": "c",
+       "text": "81m"
+      },
+      {
+       "id": "d",
+       "text": "27m"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "4x9=36."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Indices and Standard Form",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Indices shorten repeated multiplication and standard form writes very large or small numbers, like Nigeria's population or a virus size.",
+    "learning_objectives": [
+     "Apply laws of indices",
+     "Evaluate powers and roots",
+     "Write numbers in standard form"
+    ],
+    "sections": [
+     {
+      "heading": "Laws of indices",
+      "body": "When multiplying powers of same base, add indices: a cubed x a squared = a to the 5. Dividing subtracts indices. Raising a power to a power multiplies indices: (a squared) cubed = a to the 6. Any number to power zero is 1, and negative indices mean reciprocals."
+     },
+     {
+      "heading": "Roots",
+      "body": "Square roots undo squaring: root 49 = 7. Cube root of 27 is 3. Estimate roots of non-perfect numbers between whole numbers: root 50 lies between 7 and 8, nearer 7. Fractional indices represent roots: a to the half is root a."
+     },
+     {
+      "heading": "Standard form",
+      "body": "Standard form is A x 10 to the n where A is between 1 and 10. 45,000 = 4.5 x 10 to the 4; 0.0032 = 3.2 x 10 to the -3. Scientists and engineers use it to compare huge distances and tiny measurements clearly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Index",
+      "definition": "Power to which a base is raised."
+     },
+     {
+      "term": "Standard form",
+      "definition": "A x 10^n with 1<=A<10."
+     },
+     {
+      "term": "Reciprocal",
+      "definition": "One divided by the number."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Simplify x^3 x x^4 / x^2.",
+     "steps": [
+      "Add for multiply: x^7",
+      "Subtract for divide",
+      "x^5"
+     ],
+     "answer": "x^5."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Simplify x^3 x x^4 / x^2.",
+      "steps": [
+       "Add for multiply: x^7",
+       "Subtract for divide",
+       "x^5"
+      ],
+      "answer": "x^5."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "2^3 x 2^2 equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "2^5"
+      },
+      {
+       "id": "b",
+       "text": "2^6"
+      },
+      {
+       "id": "c",
+       "text": "4^5"
+      },
+      {
+       "id": "d",
+       "text": "2^1"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Add indices."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "5^0 equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "0"
+      },
+      {
+       "id": "b",
+       "text": "1"
+      },
+      {
+       "id": "c",
+       "text": "5"
+      },
+      {
+       "id": "d",
+       "text": "25"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Any non-zero base to zero is 1."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "45,000 in standard form is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "45x10^3"
+      },
+      {
+       "id": "b",
+       "text": "4.5x10^4"
+      },
+      {
+       "id": "c",
+       "text": "4.5x10^3"
+      },
+      {
+       "id": "d",
+       "text": "0.45x10^5"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "A between 1 and 10."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Algebraic Expansion and Factorisation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Expanding and factorising brackets is the key to solving quadratic equations and simplifying formulae in science and technology.",
+    "learning_objectives": [
+     "Expand double brackets",
+     "Factorise quadratics by splitting middle term",
+     "Recognise difference of two squares"
+    ],
+    "sections": [
+     {
+      "heading": "Double brackets",
+      "body": "Multiply each term in first bracket by each in second: (x+3)(x+5)=x squared+5x+3x+15=x squared+8x+15. The FOIL method - first, outer, inner, last - ensures no term is missed. Watch signs carefully with negative terms. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Factorising quadratics",
+      "body": "For x squared+7x+12, find two numbers multiplying to 12 and adding to 7: 3 and 4, so factors are (x+3)(x+4). With negative signs, check both product and sum. Always expand to verify. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Difference of squares",
+      "body": "a squared minus b squared factorises as (a+b)(a-b): x squared-25=(x+5)(x-5). Recognising this pattern speeds calculation: 99 squared = (100-1)(100+1) is not this; but 102x98=(100+2)(100-2)=10000-4=9996. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Quadratic",
+      "definition": "Expression with x squared as highest power."
+     },
+     {
+      "term": "Factorise",
+      "definition": "Write as product of brackets."
+     },
+     {
+      "term": "FOIL",
+      "definition": "First, outer, inner, last multiplication."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Factorise x^2+9x+20.",
+     "steps": [
+      "Numbers multiply 20 add 9: 4 and 5",
+      "Brackets (x+4)(x+5)",
+      "Check expansion"
+     ],
+     "answer": "(x+4)(x+5)."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Factorise x^2+9x+20.",
+      "steps": [
+       "Numbers multiply 20 add 9: 4 and 5",
+       "Brackets (x+4)(x+5)",
+       "Check expansion"
+      ],
+      "answer": "(x+4)(x+5)."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Expand (x+2)(x+6).",
+     "options": [
+      {
+       "id": "a",
+       "text": "x^2+8x+12"
+      },
+      {
+       "id": "b",
+       "text": "x^2+12x+8"
+      },
+      {
+       "id": "c",
+       "text": "x^2+8x+8"
+      },
+      {
+       "id": "d",
+       "text": "x+8"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "2+6=8, 2x6=12."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Factorise x^2-16.",
+     "options": [
+      {
+       "id": "a",
+       "text": "(x-4)(x-4)"
+      },
+      {
+       "id": "b",
+       "text": "(x+4)(x-4)"
+      },
+      {
+       "id": "c",
+       "text": "(x+16)(x-1)"
+      },
+      {
+       "id": "d",
+       "text": "(x-8)(x+2)"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Difference of squares."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Factorise x^2+5x+6.",
+     "options": [
+      {
+       "id": "a",
+       "text": "(x+1)(x+6)"
+      },
+      {
+       "id": "b",
+       "text": "(x+2)(x+3)"
+      },
+      {
+       "id": "c",
+       "text": "(x-2)(x-3)"
+      },
+      {
+       "id": "d",
+       "text": "(x+5)(x+1)"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "2 and 3 multiply 6 add 5."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Linear Equations and Inequalities",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Inequalities describe limits, such as a bus carrying at most 30 pupils or a candidate needing at least 50 percent to pass.",
+    "learning_objectives": [
+     "Solve linear equations with unknowns both sides",
+     "Solve and represent inequalities on number lines",
+     "Form inequalities from word problems"
+    ],
+    "sections": [
+     {
+      "heading": "Unknowns both sides",
+      "body": "Collect x terms on one side and numbers on the other: 5x-3=2x+9 gives 3x=12, x=4. Move terms by inverse operations and check by substituting into the original equation to catch sign errors. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Inequalities",
+      "body": "Solve like equations but reverse the inequality sign when multiplying or dividing by a negative number: -2x<8 gives x>-4. Represent solutions on a number line with open circle for < or > and filled circle for <= or >=. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Word problems",
+      "body": "Translate phrases carefully: at least means >=, at most means <=, more than means >. 'A taxi charges N200 plus N50 per km; fare must not exceed N1,200' gives 200+50x<=1200, so x<=20 km. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Inequality",
+      "definition": "A statement using <, >, <= or >=."
+     },
+     {
+      "term": "At least",
+      "definition": "Greater than or equal to."
+     },
+     {
+      "term": "Number line",
+      "definition": "Line showing solution range."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Solve 3x+5>20.",
+     "steps": [
+      "Subtract 5: 3x>15",
+      "Divide by 3",
+      "x>5"
+     ],
+     "answer": "x>5."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve 3x+5>20.",
+      "steps": [
+       "Subtract 5: 3x>15",
+       "Divide by 3",
+       "x>5"
+      ],
+      "answer": "x>5."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Solve 4x-2=2x+8.",
+     "options": [
+      {
+       "id": "a",
+       "text": "x=3"
+      },
+      {
+       "id": "b",
+       "text": "x=5"
+      },
+      {
+       "id": "c",
+       "text": "x=2"
+      },
+      {
+       "id": "d",
+       "text": "x=10"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "2x=10."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Solve -3x<12.",
+     "options": [
+      {
+       "id": "a",
+       "text": "x<-4"
+      },
+      {
+       "id": "b",
+       "text": "x>-4"
+      },
+      {
+       "id": "c",
+       "text": "x<4"
+      },
+      {
+       "id": "d",
+       "text": "x>4"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Reverse sign dividing by negative."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'At most 30' means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "x>30"
+      },
+      {
+       "id": "b",
+       "text": "x<30"
+      },
+      {
+       "id": "c",
+       "text": "x<=30"
+      },
+      {
+       "id": "d",
+       "text": "x>=30"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "At most includes 30."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Simultaneous Equations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Simultaneous equations find two unknowns at once, such as prices of two items bought together at a shop.",
+    "learning_objectives": [
+     "Solve by elimination method",
+     "Solve by substitution method",
+     "Form simultaneous equations from word problems"
+    ],
+    "sections": [
+     {
+      "heading": "Elimination",
+      "body": "Make coefficients of one unknown equal, then add or subtract equations to eliminate it. For x+y=10 and x-y=4, adding gives 2x=14, x=7, then y=3. Multiply equations where needed, keeping every term multiplied. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Substitution",
+      "body": "Rearrange one equation to make y the subject and substitute into the other. If y=2x+1 and x+y=13, then x+2x+1=13, x=4, y=9. Substitution suits equations already nearly rearranged. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Word problems",
+      "body": "Define letters, write two equations from two facts, solve and check. 'Two oranges and one mango cost N500; one orange and two mangoes cost N550' gives equations whose solution prices each fruit. Negative prices signal an error. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Simultaneous equations",
+      "definition": "Equations solved together for unknowns."
+     },
+     {
+      "term": "Elimination",
+      "definition": "Removing one unknown by adding or subtracting."
+     },
+     {
+      "term": "Substitution",
+      "definition": "Replacing a letter with an expression."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Solve x+y=12, x-y=2.",
+     "steps": [
+      "Add: 2x=14",
+      "x=7",
+      "Substitute y=5"
+     ],
+     "answer": "x=7, y=5."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve x+y=12, x-y=2.",
+      "steps": [
+       "Add: 2x=14",
+       "x=7",
+       "Substitute y=5"
+      ],
+      "answer": "x=7, y=5."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Solve x+y=9, x-y=3.",
+     "options": [
+      {
+       "id": "a",
+       "text": "x=6,y=3"
+      },
+      {
+       "id": "b",
+       "text": "x=3,y=6"
+      },
+      {
+       "id": "c",
+       "text": "x=9,y=0"
+      },
+      {
+       "id": "d",
+       "text": "x=5,y=4"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Add: 2x=12."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "If y=x+2 and x+y=10, x equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "3"
+      },
+      {
+       "id": "b",
+       "text": "4"
+      },
+      {
+       "id": "c",
+       "text": "5"
+      },
+      {
+       "id": "d",
+       "text": "6"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "2x+2=10."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Elimination aims to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Guess"
+      },
+      {
+       "id": "b",
+       "text": "Remove one unknown"
+      },
+      {
+       "id": "c",
+       "text": "Add letters"
+      },
+      {
+       "id": "d",
+       "text": "Draw graph only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It eliminates a variable."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Pythagoras Theorem",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Pythagoras theorem connects sides of right-angled triangles, used by builders to check corners and measure diagonals.",
+    "learning_objectives": [
+     "State and apply Pythagoras theorem",
+     "Find hypotenuse and shorter sides",
+     "Apply to real-life distances"
+    ],
+    "sections": [
+     {
+      "heading": "The theorem",
+      "body": "In a right-angled triangle, hypotenuse squared equals sum of squares of other two sides: c squared = a squared + b squared. The hypotenuse is opposite the right angle and is always the longest side. Identify it before calculating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Finding sides",
+      "body": "Sides 3cm and 4cm give hypotenuse 5cm because 9+16=25. To find a shorter side, subtract: hypotenuse 13, one side 5, other side squared =169-25=144, side=12. Common triples include 3-4-5, 5-12-13 and 6-8-10. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Applications",
+      "body": "A ladder 5m leaning with foot 3m from a wall reaches 4m up the wall. Diagonal of a rectangular field, distance between points on a grid and checking a builder's corner square all use the theorem. Units must match. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hypotenuse",
+      "definition": "Longest side opposite right angle."
+     },
+     {
+      "term": "Right angle",
+      "definition": "Angle of 90 degrees."
+     },
+     {
+      "term": "Pythagorean triple",
+      "definition": "Three whole numbers satisfying theorem."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Right triangle sides 6cm, 8cm. Hypotenuse?",
+     "steps": [
+      "36+64=100",
+      "Square root 100",
+      "10cm"
+     ],
+     "answer": "10cm."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Right triangle sides 6cm, 8cm. Hypotenuse?",
+      "steps": [
+       "36+64=100",
+       "Square root 100",
+       "10cm"
+      ],
+      "answer": "10cm."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Hypotenuse for sides 5 and 12 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "13"
+      },
+      {
+       "id": "b",
+       "text": "17"
+      },
+      {
+       "id": "c",
+       "text": "7"
+      },
+      {
+       "id": "d",
+       "text": "60"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "25+144=169."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Hypotenuse 10, side 6, other side ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "4"
+      },
+      {
+       "id": "b",
+       "text": "8"
+      },
+      {
+       "id": "c",
+       "text": "16"
+      },
+      {
+       "id": "d",
+       "text": "64"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "100-36=64, root 8."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Hypotenuse is opposite ___ angle.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Acute"
+      },
+      {
+       "id": "b",
+       "text": "Obtuse"
+      },
+      {
+       "id": "c",
+       "text": "Right"
+      },
+      {
+       "id": "d",
+       "text": "Reflex"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It faces 90 degrees."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Circles: Parts and Theorems",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Circles appear in wheels, roundabouts and water tanks; their parts and angle properties are frequent BECE topics.",
+    "learning_objectives": [
+     "Name parts of a circle",
+     "Calculate circumference and area",
+     "Use angle in semicircle and centre theorems"
+    ],
+    "sections": [
+     {
+      "heading": "Parts of a circle",
+      "body": "Radius joins centre to circumference; diameter passes through centre and is twice radius. A chord joins two points on circumference; a tangent touches at one point; an arc is part of circumference; a sector is like a slice of cake; a segment is cut off by a chord."
+     },
+     {
+      "heading": "Circumference and area",
+      "body": "Circumference = 2 pi r; area = pi r squared. Use pi=22/7 when radius is multiple of 7. Area of semicircle is half pi r squared plus diameter for its perimeter. Keep units: cm for length, cm squared for area. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Angle theorems",
+      "body": "Angle in a semicircle is a right angle. Angle at centre is twice angle at circumference on same chord. Angles in same segment are equal. Radius to a tangent is perpendicular to tangent. State theorem reasons in answers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Radius",
+      "definition": "Line from centre to circumference."
+     },
+     {
+      "term": "Tangent",
+      "definition": "Line touching circle at one point."
+     },
+     {
+      "term": "Sector",
+      "definition": "Region bounded by two radii and arc."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Circle radius 7cm: circumference and area (pi=22/7).",
+     "steps": [
+      "C=2x22/7x7=44cm",
+      "A=22/7x49=154",
+      "Square cm"
+     ],
+     "answer": "44cm, 154cm squared."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Circle radius 7cm: circumference and area (pi=22/7).",
+      "steps": [
+       "C=2x22/7x7=44cm",
+       "A=22/7x49=154",
+       "Square cm"
+      ],
+      "answer": "44cm, 154cm squared."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Diameter is ___ radius.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Half"
+      },
+      {
+       "id": "b",
+       "text": "Equal to"
+      },
+      {
+       "id": "c",
+       "text": "Twice"
+      },
+      {
+       "id": "d",
+       "text": "Three times"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "d=2r."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Angle in a semicircle is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "45"
+      },
+      {
+       "id": "b",
+       "text": "90"
+      },
+      {
+       "id": "c",
+       "text": "180"
+      },
+      {
+       "id": "d",
+       "text": "60"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It is a right angle."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Area of circle radius 7 (pi=22/7) is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "44"
+      },
+      {
+       "id": "b",
+       "text": "154"
+      },
+      {
+       "id": "c",
+       "text": "49"
+      },
+      {
+       "id": "d",
+       "text": "22"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "22/7x49=154 square units."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Volume and Surface Area",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Volume measures capacity of tanks and containers, while surface area tells paint or material needed to cover solids.",
+    "learning_objectives": [
+     "Calculate volume of cuboids, prisms and cylinders",
+     "Find surface area of cuboids and cylinders",
+     "Convert volume units"
+    ],
+    "sections": [
+     {
+      "heading": "Volumes",
+      "body": "Cuboid volume = length x width x height. Prism volume = area of cross-section x length. Cylinder volume = pi r squared h. A water tank radius 70cm height 100cm holds about 1.54 cubic metres, roughly 1540 litres since 1 cubic metre equals 1000 litres."
+     },
+     {
+      "heading": "Surface area",
+      "body": "Cuboid surface area = 2(lw+lh+wh) for all six faces. Cylinder total surface area = 2 pi r squared + 2 pi r h. Open boxes and tanks need fewer faces; read whether lids are included before calculating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Units",
+      "body": "Convert carefully: 1m = 100cm, so 1 cubic metre = 1,000,000 cubic cm. 1 litre = 1000 cubic cm. Mixing cm and m in one calculation is a common error; convert all lengths to same unit first. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Volume",
+      "definition": "Space occupied by a solid."
+     },
+     {
+      "term": "Surface area",
+      "definition": "Total area of outer faces."
+     },
+     {
+      "term": "Prism",
+      "definition": "Solid with uniform cross-section."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Cuboid 5x4x3cm volume and surface area.",
+     "steps": [
+      "V=60 cubic cm",
+      "SA=2(20+15+12)",
+      "=94 square cm"
+     ],
+     "answer": "60cm cubed, 94cm squared."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cuboid 5x4x3cm volume and surface area.",
+      "steps": [
+       "V=60 cubic cm",
+       "SA=2(20+15+12)",
+       "=94 square cm"
+      ],
+      "answer": "60cm cubed, 94cm squared."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Volume of cuboid 10x5x2 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "17"
+      },
+      {
+       "id": "b",
+       "text": "50"
+      },
+      {
+       "id": "c",
+       "text": "100"
+      },
+      {
+       "id": "d",
+       "text": "70"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "10x5x2=100."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cylinder r=7,h=10 volume (pi=22/7) is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "440"
+      },
+      {
+       "id": "b",
+       "text": "1540"
+      },
+      {
+       "id": "c",
+       "text": "154"
+      },
+      {
+       "id": "d",
+       "text": "220"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "22/7x49x10=1540."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "1 litre equals ___ cubic cm.",
+     "options": [
+      {
+       "id": "a",
+       "text": "10"
+      },
+      {
+       "id": "b",
+       "text": "100"
+      },
+      {
+       "id": "c",
+       "text": "1000"
+      },
+      {
+       "id": "d",
+       "text": "10000"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Standard conversion."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Statistics: Mean, Median and Mode",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Averages summarise data such as class test scores, rainfall and goals scored, but each average tells a different story.",
+    "learning_objectives": [
+     "Calculate mean, median and mode",
+     "Find range and interpret averages",
+     "Choose suitable average for data"
+    ],
+    "sections": [
+     {
+      "heading": "Mean",
+      "body": "Mean = sum of values divided by number of values. Scores 4,6,7,8,10 sum 35, mean 7. Mean uses every value but is pulled by extreme outliers, such as one very high income in a village survey. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Median and mode",
+      "body": "Median is middle value when ordered; for even count, average the two middle values. Mode is most frequent value, useful for shoe sizes a shop should stock. Data can have no mode or more than one mode. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Range and choice",
+      "body": "Range = highest minus lowest, showing spread. Two classes may share a mean but differ in range, meaning one is more consistent. Choose median for skewed data like incomes, mode for categories, mean when totals matter. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mean",
+      "definition": "Sum divided by count."
+     },
+     {
+      "term": "Median",
+      "definition": "Middle value in ordered data."
+     },
+     {
+      "term": "Mode",
+      "definition": "Most frequent value."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Find mean median mode of 3,5,5,7,10.",
+     "steps": [
+      "Sum30 mean6",
+      "Middle is5",
+      "Most frequent5"
+     ],
+     "answer": "Mean6 median5 mode5."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find mean median mode of 3,5,5,7,10.",
+      "steps": [
+       "Sum30 mean6",
+       "Middle is5",
+       "Most frequent5"
+      ],
+      "answer": "Mean6 median5 mode5."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Mean of 4,8,9 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "7"
+      },
+      {
+       "id": "b",
+       "text": "8"
+      },
+      {
+       "id": "c",
+       "text": "9"
+      },
+      {
+       "id": "d",
+       "text": "21"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "21/3=7."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Median of 2,5,9,11 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5"
+      },
+      {
+       "id": "b",
+       "text": "7"
+      },
+      {
+       "id": "c",
+       "text": "9"
+      },
+      {
+       "id": "d",
+       "text": "6"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "(5+9)/2=7."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mode of 1,2,2,3,4 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1"
+      },
+      {
+       "id": "b",
+       "text": "2"
+      },
+      {
+       "id": "c",
+       "text": "3"
+      },
+      {
+       "id": "d",
+       "text": "4"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "2 occurs most."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Probability Basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Probability measures chance, from tossing a coin in a game to predicting rain during the wet season.",
+    "learning_objectives": [
+     "Use probability scale 0 to 1",
+     "Calculate probability of single events",
+     "Find probability of combined simple events"
+    ],
+    "sections": [
+     {
+      "heading": "Probability scale",
+      "body": "Probability ranges from 0 impossible to 1 certain. Probability = favourable outcomes divided by total equally likely outcomes. A fair coin landing heads is 1/2; rolling a six on a die is 1/6. Express as fraction, decimal or percentage. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Complementary events",
+      "body": "Probabilities of an event and its opposite sum to 1. If rain probability is 0.7, no rain is 0.3. In a bag of 3 red and 5 blue balls, P(red)=3/8 and P(not red)=5/8. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Combined events",
+      "body": "For independent events multiply: two heads = 1/2 x 1/2 = 1/4. For either-or mutually exclusive events add: rolling 2 or 5 = 1/6+1/6=1/3. Tree diagrams organise combined outcomes clearly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Probability",
+      "definition": "Measure of chance."
+     },
+     {
+      "term": "Outcome",
+      "definition": "A possible result."
+     },
+     {
+      "term": "Independent events",
+      "definition": "Events not affecting each other."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Bag has 4 white, 6 black balls. P(white)?",
+     "steps": [
+      "Total10",
+      "Favourable4",
+      "4/10=2/5"
+     ],
+     "answer": "2/5."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Bag has 4 white, 6 black balls. P(white)?",
+      "steps": [
+       "Total10",
+       "Favourable4",
+       "4/10=2/5"
+      ],
+      "answer": "2/5."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "P(rolling 6 on fair die) is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1/2"
+      },
+      {
+       "id": "b",
+       "text": "1/6"
+      },
+      {
+       "id": "c",
+       "text": "6"
+      },
+      {
+       "id": "d",
+       "text": "5/6"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "One favourable of six."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "If P(win)=0.35, P(not win) is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "0.35"
+      },
+      {
+       "id": "b",
+       "text": "0.65"
+      },
+      {
+       "id": "c",
+       "text": "1.35"
+      },
+      {
+       "id": "d",
+       "text": "0"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "1-0.35=0.65."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "P(two heads tossing coin twice) is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1/2"
+      },
+      {
+       "id": "b",
+       "text": "1/4"
+      },
+      {
+       "id": "c",
+       "text": "1"
+      },
+      {
+       "id": "d",
+       "text": "3/4"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "1/2x1/2=1/4."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Coordinates and Graphs",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Coordinates locate points on maps and graphs show relationships, such as distance travelled over time by a bus.",
+    "learning_objectives": [
+     "Plot and read coordinates in four quadrants",
+     "Draw straight-line graphs from equations",
+     "Find gradient and intercept"
+    ],
+    "sections": [
+     {
+      "heading": "Coordinates",
+      "body": "Points are written (x,y): move horizontally first, then vertically. Quadrants have sign patterns: (+,+), (-,+), (-,-), (+,-). Midpoint of (2,3) and (6,7) is (4,5), averaging coordinates. Map references work similarly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Straight-line graphs",
+      "body": "For y=2x+1, make a table of x values, calculate y, plot points and join with ruler. The graph crosses y-axis at 1. Checking a third point catches arithmetic errors before drawing the line. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Gradient and intercept",
+      "body": "In y=mx+c, m is gradient (steepness) and c is y-intercept. Gradient = change in y divided by change in x. Positive gradient rises left to right; negative falls. Parallel lines have equal gradients. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Coordinate",
+      "definition": "Pair locating a point."
+     },
+     {
+      "term": "Gradient",
+      "definition": "Steepness of a line."
+     },
+     {
+      "term": "Intercept",
+      "definition": "Where line crosses an axis."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Find gradient of line through (1,3) and (3,7).",
+     "steps": [
+      "Change y=4",
+      "Change x=2",
+      "4/2=2"
+     ],
+     "answer": "Gradient 2."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find gradient of line through (1,3) and (3,7).",
+      "steps": [
+       "Change y=4",
+       "Change x=2",
+       "4/2=2"
+      ],
+      "answer": "Gradient 2."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Point (-3,5) is in quadrant ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "First"
+      },
+      {
+       "id": "b",
+       "text": "Second"
+      },
+      {
+       "id": "c",
+       "text": "Third"
+      },
+      {
+       "id": "d",
+       "text": "Fourth"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "x negative y positive."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Midpoint of (0,0) and (8,6) is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "(4,3)"
+      },
+      {
+       "id": "b",
+       "text": "(8,6)"
+      },
+      {
+       "id": "c",
+       "text": "(3,4)"
+      },
+      {
+       "id": "d",
+       "text": "(2,2)"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Average coordinates."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Gradient of y=3x-2 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "-2"
+      },
+      {
+       "id": "b",
+       "text": "3"
+      },
+      {
+       "id": "c",
+       "text": "x"
+      },
+      {
+       "id": "d",
+       "text": "1"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Coefficient of x."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Number Bases",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Computers use binary, and BECE asks conversion between base ten and other bases such as binary, octal and base five.",
+    "learning_objectives": [
+     "Convert numbers from other bases to base ten",
+     "Convert base ten to other bases",
+     "Add and subtract in binary"
+    ],
+    "sections": [
+     {
+      "heading": "Place values in bases",
+      "body": "In base five, places are 125,25,5,1. So 342 base five = 3x25+4x5+2=75+20+2=97 base ten. Digits must be less than base: base two uses only 0 and 1, base eight uses 0 to 7. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Converting from base ten",
+      "body": "Divide repeatedly by the base and read remainders upward. 25 to binary: 25/2=12 r1, 12/2=6 r0, 6/2=3 r0, 3/2=1 r1, 1/2=0 r1, giving 11001 base two. Check by converting back. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Binary arithmetic",
+      "body": "Add columnwise remembering 1+1=10 in binary, carrying 1. 101+11: units 1+1=0 carry1, next 0+1+1=0 carry1, next 1+1=0 carry1, giving 1000. Convert to base ten to verify: 5+3=8=1000 binary. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Base",
+      "definition": "Number of digits in a number system."
+     },
+     {
+      "term": "Binary",
+      "definition": "Base two using 0 and 1."
+     },
+     {
+      "term": "Remainder",
+      "definition": "Amount left after division."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Convert 1011 base two to base ten.",
+     "steps": [
+      "8+0+2+1",
+      "Place values 8,4,2,1",
+      "=11"
+     ],
+     "answer": "11."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Convert 1011 base two to base ten.",
+      "steps": [
+       "8+0+2+1",
+       "Place values 8,4,2,1",
+       "=11"
+      ],
+      "answer": "11."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "213 base five in base ten is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "58"
+      },
+      {
+       "id": "b",
+       "text": "53"
+      },
+      {
+       "id": "c",
+       "text": "63"
+      },
+      {
+       "id": "d",
+       "text": "48"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "2x25+1x5+3=58."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "13 in binary is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1011"
+      },
+      {
+       "id": "b",
+       "text": "1101"
+      },
+      {
+       "id": "c",
+       "text": "1110"
+      },
+      {
+       "id": "d",
+       "text": "1001"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "8+4+0+1=13."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "101 base two + 10 base two equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "111"
+      },
+      {
+       "id": "b",
+       "text": "1000"
+      },
+      {
+       "id": "c",
+       "text": "1010"
+      },
+      {
+       "id": "d",
+       "text": "110"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "5+2=7=111 binary."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Sets",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Sets organise groups such as pupils offering French or Arabic, and Venn diagrams solve overlapping membership problems.",
+    "learning_objectives": [
+     "Use set notation and list elements",
+     "Find union, intersection and complement",
+     "Solve Venn diagram problems"
+    ],
+    "sections": [
+     {
+      "heading": "Set language",
+      "body": "A set is a well-defined collection. Elements are listed in curly brackets. Universal set contains all elements considered; empty set has none. n(A) means number of elements in A. Subset means every element of one set is in another. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Union and intersection",
+      "body": "Union A union B contains elements in A or B or both. Intersection contains elements in both. Complement A prime contains universal elements not in A. For A={1,2,3}, B={3,4}, union={1,2,3,4}, intersection={3}. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Venn problems",
+      "body": "Fill intersection first, then only-A and only-B, then outside. If 30 pupils, 18 like football, 12 like athletics, 5 like both, then only football=13, only athletics=7, neither=30-13-7-5=5. Check total matches universal set. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Set",
+      "definition": "A well-defined collection of elements."
+     },
+     {
+      "term": "Union",
+      "definition": "Elements in either set or both."
+     },
+     {
+      "term": "Intersection",
+      "definition": "Elements common to both sets."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "A={2,4,6,8}, B={4,8,12}. Find intersection.",
+     "steps": [
+      "Common elements",
+      "4 and 8",
+      "List them"
+     ],
+     "answer": "{4,8}."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A={2,4,6,8}, B={4,8,12}. Find intersection.",
+      "steps": [
+       "Common elements",
+       "4 and 8",
+       "List them"
+      ],
+      "answer": "{4,8}."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A={1,2,3}, B={3,4}. A union B is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "{3}"
+      },
+      {
+       "id": "b",
+       "text": "{1,2,3,4}"
+      },
+      {
+       "id": "c",
+       "text": "{1,2}"
+      },
+      {
+       "id": "d",
+       "text": "{4}"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "All elements combined."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "n({a,b,c,d}) equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "3"
+      },
+      {
+       "id": "b",
+       "text": "4"
+      },
+      {
+       "id": "c",
+       "text": "5"
+      },
+      {
+       "id": "d",
+       "text": "0"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Four elements."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Empty set symbol is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "U"
+      },
+      {
+       "id": "b",
+       "text": "∅"
+      },
+      {
+       "id": "c",
+       "text": "∈"
+      },
+      {
+       "id": "d",
+       "text": "⊂"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "∅ denotes no elements."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Variation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Variation describes how quantities change together: taxi fares with distance, or time taken as workers increase.",
+    "learning_objectives": [
+     "Solve direct variation problems",
+     "Solve inverse variation problems",
+     "Handle joint and partial variation basics"
+    ],
+    "sections": [
+     {
+      "heading": "Direct variation",
+      "body": "y varies directly as x means y=kx. If y=12 when x=3, k=4, so when x=7, y=28. Doubling x doubles y. Graphs are straight lines through origin. Cost of yam per kilogram is direct variation if price per kg fixed. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Inverse variation",
+      "body": "y varies inversely as x means y=k/x, so xy is constant. If y=6 when x=4, k=24; when x=8, y=3. Speed and time for fixed journey vary inversely: faster means less time. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Joint and partial",
+      "body": "Joint variation: z varies as x and y means z=kxy. Partial variation combines fixed and varying parts: fare = fixed charge + rate x distance, like taxi or electricity bills. Identify fixed part before finding k. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Direct variation",
+      "definition": "y=kx relationship."
+     },
+     {
+      "term": "Inverse variation",
+      "definition": "y=k/x relationship."
+     },
+     {
+      "term": "Constant of variation",
+      "definition": "The value k linking quantities."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "y varies directly as x; y=20 when x=5. Find y when x=9.",
+     "steps": [
+      "k=20/5=4",
+      "y=4x",
+      "y=36"
+     ],
+     "answer": "36."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "y varies directly as x; y=20 when x=5. Find y when x=9.",
+      "steps": [
+       "k=20/5=4",
+       "y=4x",
+       "y=36"
+      ],
+      "answer": "36."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "y=kx, y=15 x=3. k equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5"
+      },
+      {
+       "id": "b",
+       "text": "12"
+      },
+      {
+       "id": "c",
+       "text": "18"
+      },
+      {
+       "id": "d",
+       "text": "45"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "15/3=5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "y inversely as x, y=8 x=3. When x=6, y=___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "4"
+      },
+      {
+       "id": "b",
+       "text": "16"
+      },
+      {
+       "id": "c",
+       "text": "24"
+      },
+      {
+       "id": "d",
+       "text": "2"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "k=24, 24/6=4."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Direct variation graph passes through ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Origin"
+      },
+      {
+       "id": "b",
+       "text": "Only x-axis"
+      },
+      {
+       "id": "c",
+       "text": "No points"
+      },
+      {
+       "id": "d",
+       "text": "Maximum"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "y=kx passes origin."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Quadratic Equations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Quadratic equations model projectile motion, areas and profit; factorisation solves most BECE quadratics.",
+    "learning_objectives": [
+     "Solve quadratics by factorisation",
+     "Solve by completing square or formula basics",
+     "Form quadratics from word problems"
+    ],
+    "sections": [
+     {
+      "heading": "Factorisation method",
+      "body": "Rearrange to ax squared+bx+c=0, factorise, set each bracket to zero. x squared-5x+6=0 gives (x-2)(x-3)=0, so x=2 or x=3. Two solutions are normal for quadratics; check both by substitution. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Formula and square",
+      "body": "Quadratic formula x = [-b ± sqrt(b squared-4ac)]/(2a) works always. Completing square rewrites x squared+6x as (x+3) squared-9. Discriminant b squared-4ac tells nature of roots: positive two roots, zero repeated, negative none real. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Word problems",
+      "body": "A rectangle length exceeds width by 3cm, area 40. Let width x: x(x+3)=40, x squared+3x-40=0, (x+8)(x-5)=0, width 5cm rejecting negative. Context decides which root is acceptable. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Quadratic equation",
+      "definition": "Equation with x squared term."
+     },
+     {
+      "term": "Root",
+      "definition": "A solution of an equation."
+     },
+     {
+      "term": "Discriminant",
+      "definition": "b squared-4ac."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Solve x^2-7x+12=0.",
+     "steps": [
+      "Factorise (x-3)(x-4)",
+      "Set brackets zero",
+      "x=3 or 4"
+     ],
+     "answer": "x=3 or x=4."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve x^2-7x+12=0.",
+      "steps": [
+       "Factorise (x-3)(x-4)",
+       "Set brackets zero",
+       "x=3 or 4"
+      ],
+      "answer": "x=3 or x=4."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Solutions of x^2-9=0 are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "3 only"
+      },
+      {
+       "id": "b",
+       "text": "-3 only"
+      },
+      {
+       "id": "c",
+       "text": "3 or -3"
+      },
+      {
+       "id": "d",
+       "text": "9"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Difference of squares."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Factorise form of x^2+4x+3=0 gives roots ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "-1,-3"
+      },
+      {
+       "id": "b",
+       "text": "1,3"
+      },
+      {
+       "id": "c",
+       "text": "-4,3"
+      },
+      {
+       "id": "d",
+       "text": "0,3"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "(x+1)(x+3)=0."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Discriminant of x^2+2x+1 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "4"
+      },
+      {
+       "id": "b",
+       "text": "0"
+      },
+      {
+       "id": "c",
+       "text": "-4"
+      },
+      {
+       "id": "d",
+       "text": "1"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "4-4=0."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Trigonometric Ratios",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Trigonometry finds heights and distances too large to measure directly, from flagpoles to river widths.",
+    "learning_objectives": [
+     "Label opposite, adjacent and hypotenuse",
+     "Use sine, cosine and tangent ratios",
+     "Solve height and distance problems"
+    ],
+    "sections": [
+     {
+      "heading": "Labelling sides",
+      "body": "For a chosen acute angle in right triangle, hypotenuse is longest, opposite faces the angle, adjacent lies beside it. SOHCAHTOA recalls sine=opposite/hypotenuse, cosine=adjacent/hypotenuse, tangent=opposite/adjacent. Labelling changes if angle changes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Finding sides",
+      "body": "Choose ratio containing known and unknown sides. If hypotenuse 10 and angle 30 degrees, opposite =10 sin30=5. Rearrange carefully: unknown in denominator needs multiplication both sides. Use calculator in degree mode and round sensibly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Angles and applications",
+      "body": "To find angle, use inverse trig: tan inverse of opposite/adjacent. Angle of elevation looks up to top of building; depression looks down. Draw diagram, mark knowns, then choose ratio. Surveyors and navigators rely on these methods. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Sine",
+      "definition": "Opposite divided by hypotenuse."
+     },
+     {
+      "term": "Tangent",
+      "definition": "Opposite divided by adjacent."
+     },
+     {
+      "term": "Angle of elevation",
+      "definition": "Angle looking upward."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Right triangle hypotenuse10 angle30. Opposite side?",
+     "steps": [
+      "sin30=opp/10",
+      "opp=10x0.5",
+      "5 units"
+     ],
+     "answer": "5 units."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Right triangle hypotenuse10 angle30. Opposite side?",
+      "steps": [
+       "sin30=opp/10",
+       "opp=10x0.5",
+       "5 units"
+      ],
+      "answer": "5 units."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "SOHCAHTOA: tangent equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Opp/hyp"
+      },
+      {
+       "id": "b",
+       "text": "Adj/hyp"
+      },
+      {
+       "id": "c",
+       "text": "Opp/adj"
+      },
+      {
+       "id": "d",
+       "text": "Hyp/opp"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Tangent is opposite over adjacent."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "sin 30 degrees equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1"
+      },
+      {
+       "id": "b",
+       "text": "0.5"
+      },
+      {
+       "id": "c",
+       "text": "0.866"
+      },
+      {
+       "id": "d",
+       "text": "0"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Standard angle value."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "cos 60 degrees equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "0.5"
+      },
+      {
+       "id": "b",
+       "text": "1"
+      },
+      {
+       "id": "c",
+       "text": "0.866"
+      },
+      {
+       "id": "d",
+       "text": "0"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Cos60=0.5."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Bearings and Scale Drawing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Bearings guide pilots, sailors and surveyors, while scale drawings shrink buildings and land onto paper accurately.",
+    "learning_objectives": [
+     "Measure and write three-figure bearings",
+     "Solve bearing problems with diagrams",
+     "Use scales to find real distances"
+    ],
+    "sections": [
+     {
+      "heading": "Three-figure bearings",
+      "body": "Bearings measure clockwise from north and use three figures: east is 090, south 180, west 270. North-east is 045. Always draw north line at starting point and measure clockwise, never anticlockwise from south. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Back bearings",
+      "body": "Back bearing differs by 180 degrees: if A from B is 070, B from A is 250. Add 180 if bearing under 180, subtract if over. Draw diagram with parallel north lines and alternate angles to verify. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Scale drawing",
+      "body": "Scale 1:50,000 means 1cm on map represents 50,000cm=500m on ground. Map distance 4cm represents 2km. Convert units carefully. Architects use scales like 1:100 for house plans; larger denominator means smaller drawing. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Bearing",
+      "definition": "Clockwise angle from north."
+     },
+     {
+      "term": "Scale",
+      "definition": "Ratio of drawing to real size."
+     },
+     {
+      "term": "Back bearing",
+      "definition": "Reverse direction bearing."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Bearing of east and south-east?",
+     "steps": [
+      "East 090",
+      "South-east halfway 090-180",
+      "135"
+     ],
+     "answer": "090 and 135."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Bearing of east and south-east?",
+      "steps": [
+       "East 090",
+       "South-east halfway 090-180",
+       "135"
+      ],
+      "answer": "090 and 135."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Bearing of west is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "090"
+      },
+      {
+       "id": "b",
+       "text": "180"
+      },
+      {
+       "id": "c",
+       "text": "270"
+      },
+      {
+       "id": "d",
+       "text": "360"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Clockwise from north."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Back bearing of 060 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "120"
+      },
+      {
+       "id": "b",
+       "text": "240"
+      },
+      {
+       "id": "c",
+       "text": "180"
+      },
+      {
+       "id": "d",
+       "text": "300"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Add 180."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Scale 1:100, drawing 5cm represents ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5m"
+      },
+      {
+       "id": "b",
+       "text": "50cm"
+      },
+      {
+       "id": "c",
+       "text": "500m"
+      },
+      {
+       "id": "d",
+       "text": "5cm"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "5x100=500cm=5m."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Circle Theorems",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Circle theorems let us find unknown angles in wheels, arcs and designs using a few powerful facts.",
+    "learning_objectives": [
+     "Apply angle at centre and same segment theorems",
+     "Use cyclic quadrilateral properties",
+     "Use tangent and alternate segment theorems"
+    ],
+    "sections": [
+     {
+      "heading": "Centre and circumference",
+      "body": "Angle at centre is twice angle at circumference standing on same chord. Angles in same segment are equal. Angle in semicircle is right angle. Identify the chord and segment before applying any theorem. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cyclic quadrilaterals",
+      "body": "A cyclic quadrilateral has all vertices on circle; opposite angles sum to 180 degrees. Exterior angle equals interior opposite angle. If one angle is 85, opposite is 95. Look for four points on circumference to spot it. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Tangents",
+      "body": "Tangent is perpendicular to radius at point of contact. Two tangents from same external point are equal in length. Alternate segment theorem: angle between tangent and chord equals angle in alternate segment. State reasons clearly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cyclic quadrilateral",
+      "definition": "Quadrilateral with vertices on circle."
+     },
+     {
+      "term": "Segment",
+      "definition": "Region between chord and arc."
+     },
+     {
+      "term": "Alternate segment",
+      "definition": "Segment opposite tangent-chord angle."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Cyclic quadrilateral angles 70 and opposite x. Find x.",
+     "steps": [
+      "Opposite sum180",
+      "180-70",
+      "110 degrees"
+     ],
+     "answer": "110 degrees."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cyclic quadrilateral angles 70 and opposite x. Find x.",
+      "steps": [
+       "Opposite sum180",
+       "180-70",
+       "110 degrees"
+      ],
+      "answer": "110 degrees."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Angle at centre 120, angle at circumference on same chord is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "240"
+      },
+      {
+       "id": "b",
+       "text": "60"
+      },
+      {
+       "id": "c",
+       "text": "120"
+      },
+      {
+       "id": "d",
+       "text": "30"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Half of centre angle."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Opposite angles of cyclic quadrilateral sum to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "90"
+      },
+      {
+       "id": "b",
+       "text": "180"
+      },
+      {
+       "id": "c",
+       "text": "360"
+      },
+      {
+       "id": "d",
+       "text": "270"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Supplementary."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Two tangents from same point are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Perpendicular"
+      },
+      {
+       "id": "b",
+       "text": "Equal in length"
+      },
+      {
+       "id": "c",
+       "text": "Parallel"
+      },
+      {
+       "id": "d",
+       "text": "Unequal"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Tangent lengths equal."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Mensuration: Cylinders, Cones and Spheres",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Mensuration calculates capacities of tanks, buckets, cones and balls used in homes, farms and industries.",
+    "learning_objectives": [
+     "Calculate volume and surface area of cylinders",
+     "Find volume of cones and spheres",
+     "Solve composite solid problems"
+    ],
+    "sections": [
+     {
+      "heading": "Cylinders",
+      "body": "Cylinder volume = pi r squared h; curved surface =2 pi r h; total surface adds two circular ends. A cylindrical tank r=0.7m h=1m holds about 1.54 cubic metres. Decide if open top excludes one circle. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cones and spheres",
+      "body": "Cone volume = one-third pi r squared h; slant height l from Pythagoras gives curved surface pi r l. Sphere volume = four-thirds pi r cubed; surface =4 pi r squared. Hemisphere is half these volumes, with flat circular face added for total surface."
+     },
+     {
+      "heading": "Composite solids",
+      "body": "Split into known solids: a silo is cylinder plus cone; ice-cream is cone plus hemisphere. Calculate each volume and add or subtract. Convert litres: 1000 cubic cm =1 litre. Estimate to check reasonableness. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mensuration",
+      "definition": "Measurement of lengths, areas and volumes."
+     },
+     {
+      "term": "Slant height",
+      "definition": "Distance from cone apex to base edge."
+     },
+     {
+      "term": "Hemisphere",
+      "definition": "Half of a sphere."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Cone r=7 h=12 volume pi=22/7.",
+     "steps": [
+      "1/3x22/7x49x12",
+      "=616 cubic units",
+      "Calculate"
+     ],
+     "answer": "616 cubic units."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cone r=7 h=12 volume pi=22/7.",
+      "steps": [
+       "1/3x22/7x49x12",
+       "=616 cubic units",
+       "Calculate"
+      ],
+      "answer": "616 cubic units."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Cone volume formula is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "pi r^2 h"
+      },
+      {
+       "id": "b",
+       "text": "1/3 pi r^2 h"
+      },
+      {
+       "id": "c",
+       "text": "4/3 pi r^3"
+      },
+      {
+       "id": "d",
+       "text": "2 pi r h"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "One third of cylinder."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sphere surface area is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "pi r^2"
+      },
+      {
+       "id": "b",
+       "text": "2 pi r"
+      },
+      {
+       "id": "c",
+       "text": "4 pi r^2"
+      },
+      {
+       "id": "d",
+       "text": "4/3 pi r^3"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Standard formula."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cylinder r=7 h=5 curved surface pi=22/7 is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "220"
+      },
+      {
+       "id": "b",
+       "text": "110"
+      },
+      {
+       "id": "c",
+       "text": "154"
+      },
+      {
+       "id": "d",
+       "text": "770"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "2x22/7x7x5=220."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Statistics: Frequency Tables and Charts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Frequency tables and charts summarise survey data on transport, family size or rainfall for clear decision-making.",
+    "learning_objectives": [
+     "Construct frequency tables and bar charts",
+     "Draw pie charts with sector angles",
+     "Calculate mean from frequency table"
+    ],
+    "sections": [
+     {
+      "heading": "Frequency tables",
+      "body": "Tally marks in groups of five count occurrences. Frequency is number of times each value appears. Add frequencies to check total equals sample size. Grouped data uses class intervals like 10-19 when values spread widely. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Charts",
+      "body": "Bar charts compare categories with separated bars; histograms show grouped continuous data with touching bars. Pie chart sector angle = frequency/total x360 degrees. If 10 of 40 pupils walk, sector is 90 degrees. Label charts with title and scale. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Mean from table",
+      "body": "Multiply each value by frequency, sum products, divide by total frequency. For grouped data use class midpoints. Median class and modal class can be identified from cumulative frequency. Always interpret results in context. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Frequency",
+      "definition": "Number of times a value occurs."
+     },
+     {
+      "term": "Pie chart",
+      "definition": "Circle divided into proportional sectors."
+     },
+     {
+      "term": "Midpoint",
+      "definition": "Middle value of a class interval."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "15 of 60 pupils cycle. Pie sector angle?",
+     "steps": [
+      "15/60=1/4",
+      "1/4x360",
+      "90 degrees"
+     ],
+     "answer": "90 degrees."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "15 of 60 pupils cycle. Pie sector angle?",
+      "steps": [
+       "15/60=1/4",
+       "1/4x360",
+       "90 degrees"
+      ],
+      "answer": "90 degrees."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sector for 25% of pie chart is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "25"
+      },
+      {
+       "id": "b",
+       "text": "90"
+      },
+      {
+       "id": "c",
+       "text": "180"
+      },
+      {
+       "id": "d",
+       "text": "360"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Quarter of 360."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Histogram bars ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Touch"
+      },
+      {
+       "id": "b",
+       "text": "Are separated"
+      },
+      {
+       "id": "c",
+       "text": "Are circles"
+      },
+      {
+       "id": "d",
+       "text": "Are lines"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Continuous data bars touch."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mean from frequency table uses sum of ___ divided by total frequency.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Values only"
+      },
+      {
+       "id": "b",
+       "text": "Value x frequency"
+      },
+      {
+       "id": "c",
+       "text": "Frequencies squared"
+      },
+      {
+       "id": "d",
+       "text": "Midpoints only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Weighted sum."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Simple Interest and Financial Mathematics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Financial mathematics helps families plan savings, loans, hire purchase and profit in trading businesses.",
+    "learning_objectives": [
+     "Calculate simple interest and amount",
+     "Find profit, loss and discount percentages",
+     "Compare hire purchase and cash prices"
+    ],
+    "sections": [
+     {
+      "heading": "Simple interest",
+      "body": "Simple interest I = PRT/100 where P principal, R rate percent per year, T time in years. N50,000 at 10% for 3 years earns 50,000x10x3/100=N15,000; amount = principal+interest=N65,000. Convert months to fractions of year. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Profit, loss, discount",
+      "body": "Profit = selling price minus cost price; percentage profit uses cost price as base. Discount is reduction on marked price. VAT and commission are percentages of stated bases; identify base carefully before calculating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Hire purchase",
+      "body": "Hire purchase spreads payment: deposit plus instalments. Total HP price usually exceeds cash price; difference is cost of credit. Compare totals, not just monthly payments, before deciding. Saving regularly with interest builds funds for school fees. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Principal",
+      "definition": "Original sum invested or borrowed."
+     },
+     {
+      "term": "Simple interest",
+      "definition": "Interest on principal only."
+     },
+     {
+      "term": "Hire purchase",
+      "definition": "Paying deposit then instalments."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "N20,000 at 5% simple interest for 4 years. Interest?",
+     "steps": [
+      "I=20000x5x4/100",
+      "=4000",
+      "Amount24000"
+     ],
+     "answer": "N4,000 interest."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "N20,000 at 5% simple interest for 4 years. Interest?",
+      "steps": [
+       "I=20000x5x4/100",
+       "=4000",
+       "Amount24000"
+      ],
+      "answer": "N4,000 interest."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Simple interest formula is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "PRT/100"
+      },
+      {
+       "id": "b",
+       "text": "P+R+T"
+      },
+      {
+       "id": "c",
+       "text": "PR/T"
+      },
+      {
+       "id": "d",
+       "text": "100/PRT"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Principal rate time over 100."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Buy N800 sell N1000. Percentage profit?",
+     "options": [
+      {
+       "id": "a",
+       "text": "20%"
+      },
+      {
+       "id": "b",
+       "text": "25%"
+      },
+      {
+       "id": "c",
+       "text": "200%"
+      },
+      {
+       "id": "d",
+       "text": "80%"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "200/800x100=25%."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Deposit N5,000 plus 10 payments N2,000. HP total?",
+     "options": [
+      {
+       "id": "a",
+       "text": "N20,000"
+      },
+      {
+       "id": "b",
+       "text": "N25,000"
+      },
+      {
+       "id": "c",
+       "text": "N15,000"
+      },
+      {
+       "id": "d",
+       "text": "N7,000"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "5000+20000."
+    }
+   ]
+  }
+ ]
+}

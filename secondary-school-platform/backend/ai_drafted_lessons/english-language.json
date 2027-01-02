@@ -1,0 +1,3964 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "English Language",
+  "subject_slug": "english-language",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Comprehension (main ideas, context meanings)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Comprehension tests whether you understand a passage, not whether you can copy its words. WAEC and NECO passages may discuss farming, school life, health or technology in Nigeria.",
+        "learning_objectives": [
+          "Identify the main idea of a paragraph and of a whole passage.",
+          "Work out the meaning of a word from its context.",
+          "Answer in your own words where required."
+        ],
+        "sections": [
+          {
+            "heading": "Finding the main idea",
+            "body": "Read the whole passage first without stopping at every difficult word. Then examine each paragraph and ask, 'What is this paragraph mostly about?' The main idea is the general point supported by examples, reasons and details. A topic sentence, often near the beginning or end, may state it directly. For example, details about planting cassava, weeding and harvesting may support the main idea that farming requires patience and regular care."
+          },
+          {
+            "heading": "Meaning from context",
+            "body": "When a word is unfamiliar, do not guess randomly. Read the sentence before and after it, look for examples, contrasts, causes or explanations, and substitute your guess into the sentence. In 'The road was treacherous, so drivers moved slowly to avoid the deep holes,' treacherous must mean dangerous. The result and the holes provide clues. Your answer should fit both the grammar and the sense of the passage."
+          },
+          {
+            "heading": "Answering accurately",
+            "body": "Underline key words in each question, such as why, how, according to the passage, or in your own words. Locate the relevant lines, then answer briefly and completely. Avoid lifting a long sentence when paraphrase is required. If a question asks for two reasons, number them clearly. Check pronouns and negatives carefully: one missed 'not' can reverse your answer. Finally, ensure every answer is supported by the passage, not outside knowledge."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "main idea",
+            "definition": "The central point a paragraph or passage is mainly about."
+          },
+          {
+            "term": "context clue",
+            "definition": "Information around a word that helps reveal its meaning."
+          },
+          {
+            "term": "paraphrase",
+            "definition": "To express an idea in different words without changing its meaning."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Passage: 'Amina saves part of her transport money each week. After three months, she bought a dictionary.' What is the main idea?",
+            "steps": [
+              "Note the repeated action: saving weekly.",
+              "Note the result: buying a dictionary.",
+              "Combine action and result."
+            ],
+            "answer": "Regular saving helped Amina buy a dictionary."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In 'The hall was spacious, so two hundred students sat comfortably,' spacious means",
+          "options": [
+            {
+              "id": "a",
+              "text": "narrow"
+            },
+            {
+              "id": "b",
+              "text": "roomy"
+            },
+            {
+              "id": "c",
+              "text": "noisy"
+            },
+            {
+              "id": "d",
+              "text": "dark"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Comfortable seating for many students shows the hall was roomy."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The main idea is usually one small example in a paragraph.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Examples support the main idea; they are not usually the main idea itself."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "A good comprehension answer should be",
+          "options": [
+            {
+              "id": "a",
+              "text": "copied in full always"
+            },
+            {
+              "id": "b",
+              "text": "based on the passage"
+            },
+            {
+              "id": "c",
+              "text": "based only on personal opinion"
+            },
+            {
+              "id": "d",
+              "text": "as long as possible"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Answers must be supported by evidence in the passage."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Summary",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Summary writing reduces a passage to its essential points in clear, connected prose. It is a test of selection and paraphrase, not of copying attractive sentences.",
+        "learning_objectives": [
+          "Select the main points required by a summary question.",
+          "Paraphrase points concisely without adding opinions.",
+          "Organise points logically within a word limit."
+        ],
+        "sections": [
+          {
+            "heading": "Selecting points",
+            "body": "Read the question before the passage so you know what to look for; a question may ask only for causes, effects or benefits. Read the passage twice, marking one point in each relevant section. Ignore examples, repetitions, quotations and minor details unless they contain a required point. If the question asks for five points, find five distinct ideas, not five versions of the same idea written in different places."
+          },
+          {
+            "heading": "Paraphrasing and linking",
+            "body": "Rewrite each point in your own words, keeping the meaning exact. Change vocabulary and sentence structure, but do not distort facts or add your opinion. Join points with linkers such as firstly, also, however and therefore, according to their relationship. A summary should read as a short passage, not as a list, unless the instruction permits points. Use clear pronouns so the reader knows who or what each sentence discusses."
+          },
+          {
+            "heading": "Word limit and checking",
+            "body": "Count your words and respect the limit given; examiners may ignore work beyond it. Remove repeated ideas, unnecessary adjectives and long introductions such as 'The writer says that'. Check that every required point is present, no new idea has entered, and grammar is accurate. A good summary is shorter than the original, faithful to it, and understandable without reading the original passage at all."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "summary",
+            "definition": "A brief account of the main points of a text."
+          },
+          {
+            "term": "point",
+            "definition": "One distinct essential idea required by the question."
+          },
+          {
+            "term": "word limit",
+            "definition": "The maximum number of words allowed for an answer."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Summarise in one sentence: 'Lagos buses were delayed because rain flooded roads, vehicles broke down, and passengers crowded the stops.'",
+            "steps": [
+              "Identify three causes of delay.",
+              "Remove minor wording.",
+              "Join causes concisely."
+            ],
+            "answer": "Rain-flooded roads, vehicle breakdowns and crowded stops delayed Lagos buses."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In summary, you should mainly include",
+          "options": [
+            {
+              "id": "a",
+              "text": "examples"
+            },
+            {
+              "id": "b",
+              "text": "main points"
+            },
+            {
+              "id": "c",
+              "text": "your opinion"
+            },
+            {
+              "id": "d",
+              "text": "quotations"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Summary keeps essential points and omits supporting detail."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Copying whole sentences is the best summary method.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Points should be paraphrased in your own words."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A summary limit is 60 words. You have written 48. How many words remain?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "60 - 48 = 12 words remain."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Parts of speech",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Parts of speech are the jobs words do in sentences. The same word can change its job: 'water' is a noun in 'Drink water' but a verb in 'Water the plants.'",
+        "learning_objectives": [
+          "Identify the eight main parts of speech.",
+          "Explain the function of each part of speech.",
+          "Use words correctly according to their function."
+        ],
+        "sections": [
+          {
+            "heading": "Nouns, pronouns and verbs",
+            "body": "A noun names a person, place, thing or idea: teacher, Abuja, book, honesty. A pronoun replaces a noun to avoid repetition: he, she, it, they, mine. A verb shows action or state: run, write, is, seem. In 'She wrote quickly,' she is a pronoun and wrote is the verb. Ask what the word names, replaces or does before you label it."
+          },
+          {
+            "heading": "Adjectives and adverbs",
+            "body": "An adjective describes a noun or pronoun: a tall boy, three oranges, this bag. An adverb modifies a verb, adjective or another adverb, often telling how, when, where or to what extent: ran quickly, very tall, arrived yesterday. Do not rely only on the ending -ly; friendly is usually an adjective, while fast can be an adjective or an adverb depending on its use in the sentence."
+          },
+          {
+            "heading": "Prepositions, conjunctions and interjections",
+            "body": "A preposition shows relationship, often of place, time or direction: in the class, before noon, towards the gate. A conjunction joins words, phrases or clauses: and, but, because, although. An interjection expresses sudden feeling: Ah! Oh! Hurrah! Together, these small words control meaning. Changing 'and' to 'but', or 'before' to 'after', can completely change what a sentence communicates to the reader."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "noun",
+            "definition": "A word that names a person, place, thing or idea."
+          },
+          {
+            "term": "adverb",
+            "definition": "A word that modifies a verb, adjective or another adverb."
+          },
+          {
+            "term": "conjunction",
+            "definition": "A word that joins words, phrases or clauses."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify the parts of speech in 'The brave girl sang sweetly.'",
+            "steps": [
+              "The points to girl; brave describes girl.",
+              "Girl names a person; sang is the action.",
+              "Sweetly tells how she sang."
+            ],
+            "answer": "brave = adjective, girl = noun, sang = verb, sweetly = adverb."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In 'They arrived early,' early is an",
+          "options": [
+            {
+              "id": "a",
+              "text": "noun"
+            },
+            {
+              "id": "b",
+              "text": "adverb"
+            },
+            {
+              "id": "c",
+              "text": "pronoun"
+            },
+            {
+              "id": "d",
+              "text": "interjection"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Early tells when they arrived, so it modifies the verb."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Which word is a conjunction?",
+          "options": [
+            {
+              "id": "a",
+              "text": "under"
+            },
+            {
+              "id": "b",
+              "text": "because"
+            },
+            {
+              "id": "c",
+              "text": "quickly"
+            },
+            {
+              "id": "d",
+              "text": "honesty"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Because joins clauses and shows reason."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A word always belongs to only one part of speech.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Its function in the sentence decides its part of speech."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Noun number/gender",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Number shows whether a noun is singular or plural. Gender concerns masculine, feminine, common and neuter nouns, although modern English uses gender far less than many other languages.",
+        "learning_objectives": [
+          "Form regular and irregular plurals correctly.",
+          "Distinguish countable and uncountable nouns.",
+          "Identify masculine, feminine, common and neuter nouns."
+        ],
+        "sections": [
+          {
+            "heading": "Regular and irregular plurals",
+            "body": "Most nouns add -s: book, books; teacher, teachers. Nouns ending in s, x, z, ch or sh usually add -es: bus, buses; watch, watches. Consonant plus y becomes ies: city, cities, but vowel plus y adds s: boy, boys. Some plurals are irregular: man, men; child, children; tooth, teeth; sheep, sheep. Learn these by heart because adding -s produces common examination errors."
+          },
+          {
+            "heading": "Countable and uncountable nouns",
+            "body": "Countable nouns can be counted and have plural forms: one chair, two chairs. Uncountable nouns name substances, qualities or collections treated as a whole: water, rice, information, advice, furniture. We say much information, not many informations. To count them, use a unit: a piece of advice, a bag of rice, an item of furniture. Collective nouns such as team and class may take singular or plural verbs depending on meaning."
+          },
+          {
+            "heading": "Gender of nouns",
+            "body": "Masculine nouns refer to males: king, father, actor. Feminine nouns refer to females: queen, mother, actress. Common-gender nouns can refer to either sex: teacher, student, doctor, cousin. Neuter nouns refer to things without sex: table, river, book. Modern usage often prefers common forms such as actor for everyone and chairperson. Choose pronouns carefully: use he or she only when sex is known and relevant."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "plural",
+            "definition": "The form of a noun referring to more than one."
+          },
+          {
+            "term": "uncountable noun",
+            "definition": "A noun not normally counted directly or used in the plural."
+          },
+          {
+            "term": "common gender",
+            "definition": "A noun that can refer to either a male or a female."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Give the plurals of city, child and advice.",
+            "steps": [
+              "City ends in consonant + y, so cities.",
+              "Child has the irregular plural children.",
+              "Advice is uncountable and has no plural form."
+            ],
+            "answer": "cities, children, advice (no plural)."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The plural of 'leaf' is",
+          "options": [
+            {
+              "id": "a",
+              "text": "leafs"
+            },
+            {
+              "id": "b",
+              "text": "leaves"
+            },
+            {
+              "id": "c",
+              "text": "leafes"
+            },
+            {
+              "id": "d",
+              "text": "leaf"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Leaf changes f to v and adds es: leaves."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Which noun is uncountable?",
+          "options": [
+            {
+              "id": "a",
+              "text": "information"
+            },
+            {
+              "id": "b",
+              "text": "orange"
+            },
+            {
+              "id": "c",
+              "text": "pupil"
+            },
+            {
+              "id": "d",
+              "text": "bottle"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Information is not counted directly."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "'Teacher' is a common-gender noun.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "A teacher may be male or female."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Phrases/clauses",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Phrases and clauses are building blocks of sentences. Recognising them helps you punctuate correctly, avoid fragments, and write varied sentences in essays and examinations.",
+        "learning_objectives": [
+          "Distinguish a phrase from a clause.",
+          "Identify main and subordinate clauses.",
+          "Use phrases and clauses to build clear sentences."
+        ],
+        "sections": [
+          {
+            "heading": "What a phrase is",
+            "body": "A phrase is a group of related words without a subject-verb pair that can stand as a clause. Examples include 'in the morning', 'a very tall boy', 'running to school' and 'to win the prize'. A phrase adds detail but cannot stand alone as a complete sentence. 'In the morning' leaves the reader waiting: what happened in the morning? It must attach to a clause to complete the meaning."
+          },
+          {
+            "heading": "What a clause is",
+            "body": "A clause contains a subject and a finite verb. A main clause can stand alone: 'The students cheered.' A subordinate clause depends on a main clause and often begins with because, when, although, if or who: 'because they had won'. Alone, it is a fragment. In 'When the bell rang, we left,' the first part is subordinate and the second part is the main clause."
+          },
+          {
+            "heading": "Combining for effect",
+            "body": "Combine phrases and clauses to avoid short, choppy writing. Instead of 'Ada entered. She was smiling. She carried a trophy,' write 'Smiling proudly, Ada entered carrying a trophy.' Keep modifiers close to the words they describe. 'Running to school, my bag fell' wrongly suggests the bag was running. Clear attachment and correct punctuation make complex sentences a strength rather than a source of confusion."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "phrase",
+            "definition": "A group of related words without a subject and finite verb."
+          },
+          {
+            "term": "main clause",
+            "definition": "A clause that can stand alone as a complete sentence."
+          },
+          {
+            "term": "subordinate clause",
+            "definition": "A clause that depends on a main clause to complete its meaning."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify the clauses in 'Although it rained, the match continued.'",
+            "steps": [
+              "Although it rained has a subject and verb but depends on another clause.",
+              "The match continued can stand alone."
+            ],
+            "answer": "Although it rained = subordinate clause; the match continued = main clause."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a phrase?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She laughed"
+            },
+            {
+              "id": "b",
+              "text": "in the market"
+            },
+            {
+              "id": "c",
+              "text": "because he came"
+            },
+            {
+              "id": "d",
+              "text": "they are ready"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It has no subject-verb pair."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "A subordinate clause",
+          "options": [
+            {
+              "id": "a",
+              "text": "always stands alone"
+            },
+            {
+              "id": "b",
+              "text": "depends on a main clause"
+            },
+            {
+              "id": "c",
+              "text": "has no verb"
+            },
+            {
+              "id": "d",
+              "text": "is one word"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It needs a main clause to complete its meaning."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "'When the teacher arrived' is a complete sentence.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It is a subordinate clause and needs a main clause."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Phrasal verbs",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A phrasal verb combines a verb with a particle such as up, off, out or into. Its meaning is often different from the separate words, so learn it as a whole unit.",
+        "learning_objectives": [
+          "Explain the meaning of common phrasal verbs.",
+          "Use phrasal verbs correctly in sentences.",
+          "Distinguish separable and inseparable phrasal verbs."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning as a unit",
+            "body": "In 'The plane took off', took off means left the ground, not removed something. 'Put off the meeting' means postpone it, while 'put out the fire' means extinguish it. Context is essential because one phrasal verb may have several meanings: 'pick up a bag' is lift, but 'pick up a language' is learn informally. Record each phrasal verb with an example sentence, not with a translation alone."
+          },
+          {
+            "heading": "Particles and objects",
+            "body": "Some phrasal verbs are separable: 'switch off the light' or 'switch the light off'. With a pronoun, separation is required: 'switch it off', never 'switch off it'. Others are inseparable: 'look after the baby', not 'look the baby after'. Some need no object: 'The bus broke down.' Checking whether an object is needed, and where it goes, prevents awkward and incorrect sentences in writing."
+          },
+          {
+            "heading": "Register and alternatives",
+            "body": "Phrasal verbs are common in speech and informal writing, but formal writing may prefer a single verb: postpone instead of put off, investigate instead of look into, tolerate instead of put up with. Neither choice is automatically wrong; match the audience and purpose. In examinations, use phrasal verbs you know accurately rather than forcing many into an essay. One correct expression is better than three doubtful ones."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "phrasal verb",
+            "definition": "A verb combined with a particle to form a new meaning."
+          },
+          {
+            "term": "particle",
+            "definition": "A word such as up, off or out used with a verb."
+          },
+          {
+            "term": "separable",
+            "definition": "Describing a phrasal verb whose object can come between verb and particle."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Use 'put off' in a sentence meaning postpone.",
+            "steps": [
+              "Choose a subject and an event.",
+              "Add a reason for postponement."
+            ],
+            "answer": "The principal put off the assembly because of the rain."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "'Look after' means",
+          "options": [
+            {
+              "id": "a",
+              "text": "search"
+            },
+            {
+              "id": "b",
+              "text": "take care of"
+            },
+            {
+              "id": "c",
+              "text": "admire"
+            },
+            {
+              "id": "d",
+              "text": "follow quickly"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "To look after someone is to take care of them."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Switch off it."
+            },
+            {
+              "id": "b",
+              "text": "Switch it off."
+            },
+            {
+              "id": "c",
+              "text": "It switch off."
+            },
+            {
+              "id": "d",
+              "text": "Switch off quickly it."
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "A pronoun object goes between the verb and particle."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "'Break down' can mean stop working, as with a vehicle.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "A bus that breaks down stops working properly."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Idioms",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Idioms are fixed expressions whose meanings cannot be worked out word by word. Used sparingly and correctly, they make writing vivid; used wrongly, they confuse the reader.",
+        "learning_objectives": [
+          "Explain common idioms from context.",
+          "Use idioms appropriately in sentences.",
+          "Avoid literal interpretation of idiomatic expressions."
+        ],
+        "sections": [
+          {
+            "heading": "Figurative meaning",
+            "body": "If a teacher says an examination is 'a piece of cake', nobody expects food; it means the examination is easy. 'Break the ice' means ease initial social awkwardness, and 'once in a blue moon' means very rarely. The picture in the words is figurative. Learn the whole expression, its meaning and a natural example. Changing a word, such as 'a piece of bread', destroys the idiom."
+          },
+          {
+            "heading": "Choosing the right idiom",
+            "body": "Match the idiom to the situation and tone. 'Under the weather' suits mild illness, while 'at death's door' is far stronger. 'Cost an arm and a leg' means very expensive and is informal. In a formal letter to a principal, plain language is usually safer. In narrative writing or dialogue, a well-chosen idiom can reveal character, humour or emotion without a long explanation."
+          },
+          {
+            "heading": "Common errors",
+            "body": "Do not mix two idioms together or explain the literal picture. Write 'He let the cat out of the bag', meaning he revealed a secret, not 'He released the cat from the sack'. Also check grammar around the idiom: 'She is pulling my leg' means she is teasing me. Keep a personal list of idioms you have met in reading, with meanings and your own sentences for revision."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "idiom",
+            "definition": "A fixed expression whose meaning is not literal."
+          },
+          {
+            "term": "figurative",
+            "definition": "Using words imaginatively rather than literally."
+          },
+          {
+            "term": "register",
+            "definition": "The level of formality suitable for a situation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain: 'After months of silence, Tunde finally spilled the beans.'",
+            "steps": [
+              "Spilled the beans is an idiom.",
+              "It concerns revealing hidden information."
+            ],
+            "answer": "Tunde finally revealed the secret."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "'A blessing in disguise' means",
+          "options": [
+            {
+              "id": "a",
+              "text": "a hidden problem"
+            },
+            {
+              "id": "b",
+              "text": "a benefit that first seemed bad"
+            },
+            {
+              "id": "c",
+              "text": "a religious costume"
+            },
+            {
+              "id": "d",
+              "text": "a lucky guess"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It is something good arising from an apparently bad situation."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "'Hit the books' means",
+          "options": [
+            {
+              "id": "a",
+              "text": "damage books"
+            },
+            {
+              "id": "b",
+              "text": "start studying"
+            },
+            {
+              "id": "c",
+              "text": "buy books"
+            },
+            {
+              "id": "d",
+              "text": "arrange books"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It is an informal idiom for beginning to study."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Idioms should be interpreted word by word.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Their meanings are figurative and must be learned as wholes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Vocabulary themes (home, family, agriculture, library, entertainment, advertising)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Vocabulary grows fastest when words are learned in themes and used in sentences. These themes appear in comprehension passages, essays, letters and oral English questions.",
+        "learning_objectives": [
+          "Use vocabulary connected with six everyday themes.",
+          "Distinguish words that are easily confused.",
+          "Build sentences using new words accurately."
+        ],
+        "sections": [
+          {
+            "heading": "Home, family and agriculture",
+            "body": "At home, a tenant rents from a landlord, while a mortgage is a loan for buying property. Relatives include siblings, cousins, in-laws and ancestors; an orphan has lost both parents. In agriculture, farmers cultivate land, sow seeds, irrigate dry fields, apply fertiliser and harvest crops. Livestock are farm animals, while poultry refers to birds such as chickens. Precise words make descriptions of Nigerian family and farm life clearer."
+          },
+          {
+            "heading": "Library and entertainment",
+            "body": "In a library, a catalogue lists books, a librarian manages the collection, and readers borrow, renew or return books before the due date. Reference books are usually consulted in the library. Entertainment vocabulary includes audience, performance, rehearsal, applause, premiere and interval. A spectator watches an event, while a participant takes part. Learning who does what helps you choose the exact noun and verb in comprehension and composition."
+          },
+          {
+            "heading": "Advertising language",
+            "body": "Advertisements persuade through slogans, images and claims. A brand is a product name, a consumer buys or uses goods, and a discount reduces price. Words such as free, new, best and guaranteed attract attention but may exaggerate. A testimonial gives a user's opinion, while a jingle is a catchy song. Critical readers separate facts, such as price and size, from persuasive opinions about quality or popularity."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "tenant",
+            "definition": "A person who rents a house, room or land."
+          },
+          {
+            "term": "catalogue",
+            "definition": "An organised list of items, such as books in a library."
+          },
+          {
+            "term": "consumer",
+            "definition": "A person who buys or uses goods and services."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Use 'renew' correctly in a library sentence.",
+            "steps": [
+              "Renew means extend a borrowing period.",
+              "Name the book and new period."
+            ],
+            "answer": "I renewed the novel for another two weeks."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A person who rents a house is a",
+          "options": [
+            {
+              "id": "a",
+              "text": "landlord"
+            },
+            {
+              "id": "b",
+              "text": "tenant"
+            },
+            {
+              "id": "c",
+              "text": "librarian"
+            },
+            {
+              "id": "d",
+              "text": "consumer"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The tenant pays rent to the landlord."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "To irrigate land is to",
+          "options": [
+            {
+              "id": "a",
+              "text": "harvest it"
+            },
+            {
+              "id": "b",
+              "text": "supply it with water"
+            },
+            {
+              "id": "c",
+              "text": "sell it"
+            },
+            {
+              "id": "d",
+              "text": "clear it of stones"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Irrigation supplies water to crops."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A slogan is a short, memorable advertising phrase.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Slogans are designed to be remembered."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Oral English (monophthongs, diphthongs, consonants, stress)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Oral English tests how sounds are produced and recognised. Nigerian learners should aim for clear, intelligible pronunciation, paying attention to sounds that change meaning.",
+        "learning_objectives": [
+          "Distinguish monophthongs, diphthongs and consonants.",
+          "Recognise contrasting sounds in minimal pairs.",
+          "Mark primary stress in common words."
+        ],
+        "sections": [
+          {
+            "heading": "Vowel sounds",
+            "body": "A monophthong is a single pure vowel sound, as in sheep /iː/, ship /ɪ/, cat /æ/ and cup /ʌ/. Length and mouth position matter: sheep and ship differ in meaning. A diphthong glides from one vowel position to another within one syllable, as in day /eɪ/, boy /ɔɪ/ and house /aʊ/. Practise minimal pairs aloud slowly, then in sentences, so your ear learns the contrast before speed hides it."
+          },
+          {
+            "heading": "Consonant sounds",
+            "body": "Consonants are made by blocking or narrowing the airflow. Voiced consonants vibrate the vocal cords, as in /b/, /d/ and /g/; voiceless partners include /p/, /t/ and /k/. Sounds such as /θ/ in think and /ð/ in this need the tongue near the teeth. Do not replace them carelessly with /t/ or /d/. Final consonants also matter: cap, cab and cat must remain distinct."
+          },
+          {
+            "heading": "Word stress",
+            "body": "Stress is the extra force given to one syllable. In PHO-to-graph, the first syllable is stressed; in pho-TO-gra-phy, stress moves. Stress can distinguish words: a RE-cord is a noun, while to re-CORD is a verb. Unstressed vowels often weaken to /ə/, as in about. Mark stress with capital letters in your notebook and read phrases rhythmically, giving content words more prominence than small grammatical words."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "monophthong",
+            "definition": "A single pure vowel sound in one syllable."
+          },
+          {
+            "term": "diphthong",
+            "definition": "A vowel sound that glides between two positions in one syllable."
+          },
+          {
+            "term": "stress",
+            "definition": "Extra force or prominence given to a syllable."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Which pair contrasts /iː/ and /ɪ/?",
+            "steps": [
+              "sheep and ship",
+              "cat and cup",
+              "day and boy",
+              "cap and cab"
+            ],
+            "answer": "Sheep has /iː/; ship has /ɪ/."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The vowel in 'boy' is a",
+          "options": [
+            {
+              "id": "a",
+              "text": "monophthong"
+            },
+            {
+              "id": "b",
+              "text": "diphthong"
+            },
+            {
+              "id": "c",
+              "text": "consonant"
+            },
+            {
+              "id": "d",
+              "text": "silent letter"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Boy contains the diphthong /ɔɪ/."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "In the noun 'REcord', stress falls on the",
+          "options": [
+            {
+              "id": "a",
+              "text": "first syllable"
+            },
+            {
+              "id": "b",
+              "text": "second syllable"
+            },
+            {
+              "id": "c",
+              "text": "last letter"
+            },
+            {
+              "id": "d",
+              "text": "whole word equally"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "The noun record is stressed on the first syllable."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many syllables are in 'photography'?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "Pho-to-gra-phy has four syllables."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Narrative/descriptive/expository essays",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Essay type determines purpose and organisation. A narrative tells a story, a descriptive essay creates a picture, and an expository essay explains an idea or process.",
+        "learning_objectives": [
+          "Distinguish narrative, descriptive and expository purposes.",
+          "Plan paragraphs with clear topic sentences.",
+          "Use suitable tense, detail and linking words."
+        ],
+        "sections": [
+          {
+            "heading": "Narrative writing",
+            "body": "A narrative recounts events in sequence, usually in the past tense. Begin by setting the scene, introduce a problem or turning point, build towards a climax, and end with a resolution or reflection. Use time linkers such as later, meanwhile and eventually. Dialogue can reveal character, but punctuate it correctly. Avoid listing every minute of a journey; select incidents that create interest and move the story forward."
+          },
+          {
+            "heading": "Descriptive writing",
+            "body": "Description appeals to the senses: sight, sound, smell, taste and touch. Organise details in a logical order, such as from general impression to particular features, or from outside a market to inside it. Use precise nouns, strong verbs and comparisons instead of repeating beautiful and nice. 'Crates of tomatoes glowed red beside baskets of pepper' is more vivid than 'The market was very fine and colourful.'"
+          },
+          {
+            "heading": "Expository writing",
+            "body": "An expository essay explains, informs or analyses. Topics include the causes of flooding, the importance of reading, or how to prepare for examinations. Each paragraph should develop one main point with explanation and examples. Use present tense for general truths, define key terms, and link ideas with because, for example, consequently and in addition. End by restating the main points, not by introducing a completely new argument."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "narrative",
+            "definition": "Writing that tells a story or recounts events."
+          },
+          {
+            "term": "descriptive",
+            "definition": "Writing that creates a vivid picture using sensory detail."
+          },
+          {
+            "term": "expository",
+            "definition": "Writing that explains or informs about a topic."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Choose an essay type for 'How to make akara'.",
+            "steps": [
+              "The task explains a process.",
+              "It is not mainly a story or description."
+            ],
+            "answer": "Expository essay."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A narrative essay mainly",
+          "options": [
+            {
+              "id": "a",
+              "text": "explains a process"
+            },
+            {
+              "id": "b",
+              "text": "tells a story"
+            },
+            {
+              "id": "c",
+              "text": "lists prices"
+            },
+            {
+              "id": "d",
+              "text": "defines terms"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Narrative writing recounts events."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Sensory detail is most central to",
+          "options": [
+            {
+              "id": "a",
+              "text": "descriptive writing"
+            },
+            {
+              "id": "b",
+              "text": "a formal address"
+            },
+            {
+              "id": "c",
+              "text": "a summary"
+            },
+            {
+              "id": "d",
+              "text": "a bibliography"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Description appeals to the senses."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "An expository essay may explain causes and effects.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Explanation of causes and effects is a common expository purpose."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Formal/informal letters",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Letters differ in layout, tone and language according to the reader. A letter to a principal must not sound like a message to a close friend.",
+        "learning_objectives": [
+          "Lay out formal and informal letters correctly.",
+          "Choose tone and vocabulary for the reader.",
+          "Write clear openings, body paragraphs and closings."
+        ],
+        "sections": [
+          {
+            "heading": "Formal letters",
+            "body": "A formal letter includes the writer's address, date, recipient's address, salutation such as Dear Sir or Madam, a subject heading, body paragraphs and a closing such as Yours faithfully. State your purpose early, give necessary facts in order, and end with a polite request or expected action. Avoid slang, contractions and emotional exaggeration. Applications, complaints and requests to officials require this respectful, businesslike style."
+          },
+          {
+            "heading": "Informal letters",
+            "body": "An informal letter to a friend or relative usually has the writer's address and date, a warm salutation such as Dear Chiamaka, conversational paragraphs and a closing such as Yours affectionately. Contractions and personal news are acceptable. Even here, organise ideas into paragraphs and write legibly. Friendly does not mean careless: spelling, punctuation and clarity still matter, especially in an examination where marks reward accurate expression."
+          },
+          {
+            "heading": "Planning the body",
+            "body": "Before writing, list the points the question demands and arrange them logically. Each paragraph should handle one main point. In a complaint about a faulty phone, describe the purchase, explain the fault, state the inconvenience and request repair or replacement. In a letter to a friend about a school cultural day, describe preparations, highlights and your feelings. Answer the exact task; a memorised letter that ignores the question scores poorly."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "salutation",
+            "definition": "The greeting at the beginning of a letter."
+          },
+          {
+            "term": "subject heading",
+            "definition": "A brief line stating the purpose of a formal letter."
+          },
+          {
+            "term": "complimentary close",
+            "definition": "The polite closing phrase before the signature."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write a suitable salutation and close for a formal letter beginning 'Dear Madam'.",
+            "steps": [
+              "Dear Madam is formal and the name is not used.",
+              "The matching close is Yours faithfully."
+            ],
+            "answer": "Dear Madam ... Yours faithfully."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which closing suits 'Dear Sir'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Yours affectionately"
+            },
+            {
+              "id": "b",
+              "text": "Yours faithfully"
+            },
+            {
+              "id": "c",
+              "text": "Your friend"
+            },
+            {
+              "id": "d",
+              "text": "With love"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Yours faithfully matches Dear Sir or Dear Madam."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "An informal letter may suitably contain",
+          "options": [
+            {
+              "id": "a",
+              "text": "slang throughout"
+            },
+            {
+              "id": "b",
+              "text": "contractions"
+            },
+            {
+              "id": "c",
+              "text": "no paragraphs"
+            },
+            {
+              "id": "d",
+              "text": "an official subject heading"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Contractions suit a friendly, conversational tone."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A formal letter should state its purpose clearly.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The reader should know the purpose early."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Debate/speech",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Debate and speech writing require a clear position, organised points and language suited to listeners. Persuasion depends on evidence and respect, not shouting or insult.",
+        "learning_objectives": [
+          "State a clear position for or against a motion.",
+          "Develop points with evidence and examples.",
+          "Use rhetorical devices appropriately."
+        ],
+        "sections": [
+          {
+            "heading": "Understanding the motion",
+            "body": "A debate motion is a statement to support or oppose, such as 'Social media does more harm than good to students.' Decide your side, define key terms, and list three or four strong points. Anticipate the opposing side's arguments so you can rebut them politely. A speech may inform, welcome, persuade or commemorate; its purpose decides its content, tone and closing appeal to the audience."
+          },
+          {
+            "heading": "Building points",
+            "body": "Use the pattern point, evidence, explanation. Instead of only saying 'Reading improves vocabulary', give an example of words learned from a novel and explain how they help in examinations. Arrange points from strong to strongest, link them with firstly, furthermore and finally, and address the chairperson, judges and audience as required. Repetition of a key phrase can emphasise an idea, but excessive repetition weakens it."
+          },
+          {
+            "heading": "Delivery on paper",
+            "body": "Examination debate and speech answers are written, but they should sound speakable. Use direct address, rhetorical questions and varied sentence lengths. Open with a greeting and a hook, not a long apology. Avoid abusing opponents; attack arguments, not people. Conclude by restating your position and making a memorable appeal. Check that every paragraph supports your side and does not accidentally argue for the opposition."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "motion",
+            "definition": "The statement debated by opposing sides."
+          },
+          {
+            "term": "rebuttal",
+            "definition": "A reply that answers an opposing argument."
+          },
+          {
+            "term": "rhetorical question",
+            "definition": "A question asked for effect, not for an answer."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Give one point with evidence for 'School farms should be encouraged.'",
+            "steps": [
+              "Point: farms teach practical agriculture.",
+              "Evidence: students learn planting and record-keeping by doing."
+            ],
+            "answer": "School farms build practical skills because students plant, tend and harvest crops themselves."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A rebuttal is used to",
+          "options": [
+            {
+              "id": "a",
+              "text": "insult opponents"
+            },
+            {
+              "id": "b",
+              "text": "answer opposing arguments"
+            },
+            {
+              "id": "c",
+              "text": "greet judges"
+            },
+            {
+              "id": "d",
+              "text": "repeat the motion"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Rebuttal responds to the other side's points."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "A good debate point needs",
+          "options": [
+            {
+              "id": "a",
+              "text": "evidence and explanation"
+            },
+            {
+              "id": "b",
+              "text": "only emotion"
+            },
+            {
+              "id": "c",
+              "text": "personal abuse"
+            },
+            {
+              "id": "d",
+              "text": "many unrelated ideas"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Evidence and explanation make a point convincing."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A speech should suit its audience and occasion.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Tone and content depend on listeners and purpose."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Literature terms and set texts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Literature study examines how writers create meaning through character, plot, setting, theme and language. Set texts must be read closely, not memorised from summaries alone.",
+        "learning_objectives": [
+          "Define common literary terms accurately.",
+          "Connect terms to examples from a text.",
+          "Discuss character, theme and setting with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Story elements",
+            "body": "Plot is the sequence of events; setting is where and when they occur. Characters may be protagonists, who drive the action, or antagonists, who oppose them. Conflict may be internal, within a character, or external, against society, nature or another person. Theme is the central idea explored, such as courage or corruption. A theme is not merely a topic: 'greed destroys trust' says more than the single word greed."
+          },
+          {
+            "heading": "Language and devices",
+            "body": "A simile compares using like or as; a metaphor states one thing is another. Personification gives human qualities to non-human things, while hyperbole exaggerates for effect. Irony occurs when meaning or outcome differs from expectation. In poetry, imagery creates sensory pictures, rhyme repeats end sounds, and rhythm is the pattern of beats. Always explain the effect of a device, not only its name."
+          },
+          {
+            "heading": "Reading set texts",
+            "body": "Read the whole text, note chapter events, and keep a character chart with quotations. For drama, watch dialogue and stage directions; for prose, track narration and point of view; for poetry, examine speaker, tone and images. In answers, make a point, give textual evidence and explain it. Avoid retelling the whole story when the question asks about a theme, character or writer's technique."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "theme",
+            "definition": "A central idea or message explored in a literary work."
+          },
+          {
+            "term": "metaphor",
+            "definition": "A direct comparison stating one thing is another."
+          },
+          {
+            "term": "protagonist",
+            "definition": "The main character who drives the action."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify the device: 'The wind whispered through the trees.'",
+            "steps": [
+              "Wind cannot literally whisper.",
+              "A human action is given to nature."
+            ],
+            "answer": "Personification."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "'As brave as a lion' is a",
+          "options": [
+            {
+              "id": "a",
+              "text": "metaphor"
+            },
+            {
+              "id": "b",
+              "text": "simile"
+            },
+            {
+              "id": "c",
+              "text": "hyperbole"
+            },
+            {
+              "id": "d",
+              "text": "irony"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It compares using as."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Setting refers to",
+          "options": [
+            {
+              "id": "a",
+              "text": "main idea"
+            },
+            {
+              "id": "b",
+              "text": "time and place"
+            },
+            {
+              "id": "c",
+              "text": "rhyming words"
+            },
+            {
+              "id": "d",
+              "text": "the narrator's age"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Setting is where and when events happen."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Naming a device is enough without explaining its effect.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Answers should explain how the device creates meaning."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Nominalisation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nominalisation turns verbs and adjectives into nouns: decide becomes decision, and happy becomes happiness. It is common in formal, academic and official writing.",
+        "learning_objectives": [
+          "Form nouns from verbs and adjectives.",
+          "Recognise nominalisation in formal texts.",
+          "Rewrite sentences using nominalised forms appropriately."
+        ],
+        "sections": [
+          {
+            "heading": "Forming nominalisations",
+            "body": "Many verbs add suffixes: develop, development; inform, information; refuse, refusal; arrive, arrival. Adjectives may become nouns with -ness or -ity: kind, kindness; active, activity. Some forms change more deeply: choose, choice; succeed, success; proud, pride. Learn common pairs and spelling changes. A nominalised sentence often needs a new verb: 'They decided quickly' becomes 'They made a quick decision.' Regular practice with these pairs builds accuracy."
+          },
+          {
+            "heading": "Why writers use it",
+            "body": "Nominalisation packages an action as a thing that can be discussed, counted or evaluated. Official writing prefers 'The implementation of the policy began in January' to a longer clause. It can sound formal and objective because the actor may disappear. In science, 'Evaporation occurs when water is heated' focuses on the process. Used well, nominalisation makes writing concise and suitable for reports, essays and examinations."
+          },
+          {
+            "heading": "Avoiding heaviness",
+            "body": "Too many nominalisations make sentences stiff and unclear. 'The conduction of an investigation was done by the committee' is weaker than 'The committee investigated.' Ask who is acting and whether a direct verb would be clearer. In narrative writing, verbs usually create more life. Choose nominalisation when formality or focus on a process matters, not merely to sound impressive. Clarity remains the first duty of good English."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "nominalisation",
+            "definition": "Turning a verb or adjective into a noun."
+          },
+          {
+            "term": "suffix",
+            "definition": "Letters added to the end of a word to change its form or meaning."
+          },
+          {
+            "term": "abstract noun",
+            "definition": "A noun naming an idea, quality or process."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Nominalise: 'The students performed well.'",
+            "steps": [
+              "Performance is the noun from perform.",
+              "Add a suitable verb and adjective."
+            ],
+            "answer": "The students gave a good performance."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The nominalisation of 'decide' is",
+          "options": [
+            {
+              "id": "a",
+              "text": "decisive"
+            },
+            {
+              "id": "b",
+              "text": "decision"
+            },
+            {
+              "id": "c",
+              "text": "decidedly"
+            },
+            {
+              "id": "d",
+              "text": "decider only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Decision is the noun form."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "The nominalisation of 'happy' is",
+          "options": [
+            {
+              "id": "a",
+              "text": "happily"
+            },
+            {
+              "id": "b",
+              "text": "happiness"
+            },
+            {
+              "id": "c",
+              "text": "happier"
+            },
+            {
+              "id": "d",
+              "text": "happen"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Happiness names the quality."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Nominalisation can make writing sound more formal.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It is common in academic and official style."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Noun/pronoun/adverb phrases",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Phrases can do the work of nouns, pronouns and adverbs. Recognising their functions helps you build longer sentences without losing grammatical control.",
+        "learning_objectives": [
+          "Identify noun, pronoun-related and adverbial phrases.",
+          "Explain the function of each phrase in a sentence.",
+          "Use phrases to add detail accurately."
+        ],
+        "sections": [
+          {
+            "heading": "Noun phrases",
+            "body": "A noun phrase has a noun or pronoun as its head, with words that modify it: 'the tall girl in blue', 'a basket of mangoes', 'my younger brother'. It can act as subject, object or complement. In 'The old library near the gate needs repairs', the whole subject is a noun phrase headed by library. Finding the head noun helps you choose the correct verb, especially when modifiers intervene."
+          },
+          {
+            "heading": "Pronouns and related phrases",
+            "body": "Pronouns replace noun phrases: she, it, they, mine, himself. Expressions such as 'each of the students', 'one of my friends' and 'some of the water' require care with agreement. 'Each of the students has a book' uses has because each is singular. Reflexive pronouns refer back to the subject: 'Ada blamed herself.' Intensive pronouns emphasise: 'The principal herself spoke.' Function, not appearance alone, decides the label."
+          },
+          {
+            "heading": "Adverb phrases",
+            "body": "An adverb phrase modifies a verb, adjective or adverb, often showing time, place, manner, reason or degree. 'We met after the assembly' tells when; 'She spoke in a calm voice' tells how; 'The hall was full to capacity' shows extent. Prepositional phrases frequently act adverbially. Place them so meaning is clear: 'Only the teacher spoke to the visitors' differs from 'The teacher spoke only to the visitors.'"
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "head noun",
+            "definition": "The main noun around which a noun phrase is built."
+          },
+          {
+            "term": "reflexive pronoun",
+            "definition": "A pronoun such as myself or herself referring back to the subject."
+          },
+          {
+            "term": "adverb phrase",
+            "definition": "A phrase that modifies a verb, adjective or adverb."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify the noun phrase subject: 'A group of farmers visited the school.'",
+            "steps": [
+              "The head noun is group.",
+              "Of farmers modifies group."
+            ],
+            "answer": "A group of farmers."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In 'She arrived before dawn,' before dawn is",
+          "options": [
+            {
+              "id": "a",
+              "text": "a noun phrase"
+            },
+            {
+              "id": "b",
+              "text": "an adverb phrase"
+            },
+            {
+              "id": "c",
+              "text": "a pronoun"
+            },
+            {
+              "id": "d",
+              "text": "a main clause"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It tells when she arrived."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Choose the correct verb: Each of the boys ___ a pen.",
+          "options": [
+            {
+              "id": "a",
+              "text": "have"
+            },
+            {
+              "id": "b",
+              "text": "has"
+            },
+            {
+              "id": "c",
+              "text": "are"
+            },
+            {
+              "id": "d",
+              "text": "were"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Each is singular, so has is correct."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The head of 'the tall girl in blue' is girl.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Girl is the main noun in the phrase."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Concord",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Concord, or agreement, means subjects and verbs, and pronouns and their antecedents, match in number and person. It is heavily tested in objective English questions.",
+        "learning_objectives": [
+          "Apply subject-verb agreement rules.",
+          "Handle collective, indefinite and intervening phrases.",
+          "Maintain pronoun agreement."
+        ],
+        "sections": [
+          {
+            "heading": "Basic agreement",
+            "body": "A singular subject takes a singular verb: 'The teacher explains.' A plural subject takes a plural verb: 'The teachers explain.' Ignore words between subject and verb: 'The basket of oranges is heavy', because basket is singular. Compound subjects joined by and are usually plural: 'Ada and Bola are friends.' When joined by or or nor, the verb agrees with the nearer subject: 'Neither the teacher nor the students were late.'"
+          },
+          {
+            "heading": "Tricky subjects",
+            "body": "Indefinite pronouns such as each, everyone, somebody and neither are singular: 'Everyone has arrived.' Some, all and most depend on the noun after them: 'Some of the water is clean', but 'Some of the bottles are clean.' Collective nouns may be singular as a unit, 'The team is winning', or plural as individuals, 'The team are arguing among themselves.' Consistency matters more than forcing one form everywhere."
+          },
+          {
+            "heading": "Pronoun agreement",
+            "body": "A pronoun must agree with its antecedent: 'Each student should bring his or her book', or more naturally, 'Students should bring their books.' Avoid shifting person: 'When one studies, you improve' mixes one and you. Keep tense and number steady across a sentence. In examinations, underline the true subject, cross out intervening phrases mentally, then choose the verb that agrees with that subject."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "concord",
+            "definition": "Agreement between subject and verb or pronoun and antecedent."
+          },
+          {
+            "term": "antecedent",
+            "definition": "The noun or pronoun to which a later pronoun refers."
+          },
+          {
+            "term": "collective noun",
+            "definition": "A noun naming a group, such as team or committee."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Choose: 'The list of names ___ on the table.'",
+            "steps": [
+              "The subject is list, singular.",
+              "Of names is an intervening phrase."
+            ],
+            "answer": "is"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "id": "a",
+              "text": "Everyone are present."
+            },
+            {
+              "id": "b",
+              "text": "Everyone is present."
+            },
+            {
+              "id": "c",
+              "text": "Everyone were present."
+            },
+            {
+              "id": "d",
+              "text": "Everyone be present."
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Everyone is singular."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "'Neither the boys nor the girl ___ here.'",
+          "options": [
+            {
+              "id": "a",
+              "text": "are"
+            },
+            {
+              "id": "b",
+              "text": "is"
+            },
+            {
+              "id": "c",
+              "text": "were"
+            },
+            {
+              "id": "d",
+              "text": "be"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The verb agrees with the nearer subject, girl."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "'Some of the rice are cooked' is correct.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Rice is uncountable here, so is is correct."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Direct/indirect speech",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Direct speech reports exact words in quotation marks. Indirect or reported speech retells them, usually with changes to pronouns, tense and time expressions.",
+        "learning_objectives": [
+          "Punctuate direct speech correctly.",
+          "Convert statements, questions and commands to indirect speech.",
+          "Adjust pronouns, tense and time words appropriately."
+        ],
+        "sections": [
+          {
+            "heading": "Direct speech",
+            "body": "Direct speech uses quotation marks around the speaker's exact words: Ada said, 'I will come tomorrow.' A new speaker normally begins a new paragraph in dialogue. Capital letters and punctuation belong inside the quotation marks in the usual school convention. Reporting verbs such as said, asked, replied and whispered show how words were spoken. Exactness matters when the wording itself is important, as in literature or testimony."
+          },
+          {
+            "heading": "Reporting statements",
+            "body": "In indirect speech, remove quotation marks and often use that: Ada said that she would come the next day. Pronouns change according to the reporter, will becomes would, and tomorrow becomes the next day. Present tenses usually move back: 'I am busy' becomes she said she was busy. If the statement is a general truth, tense may remain: 'The teacher said that water boils at 100°C.'"
+          },
+          {
+            "heading": "Questions and commands",
+            "body": "Reported questions use statement word order, not question order: 'Where are you going?' becomes He asked where I was going. Yes-or-no questions use if or whether: She asked if I was ready. Commands use told, asked or ordered with to or not to: 'Sit down' becomes The teacher told us to sit down. Choosing the reporting verb accurately preserves politeness, urgency and meaning."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "direct speech",
+            "definition": "Reporting a speaker's exact words in quotation marks."
+          },
+          {
+            "term": "indirect speech",
+            "definition": "Reporting what was said without quoting exact words."
+          },
+          {
+            "term": "reporting verb",
+            "definition": "A verb such as said, asked or told that introduces reported speech."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Report: Bola said, 'I have finished my work.'",
+            "steps": [
+              "I becomes she; have finished becomes had finished.",
+              "My becomes her."
+            ],
+            "answer": "Bola said that she had finished her work."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Report: 'Are you ready?' She asked ___ I was ready.",
+          "options": [
+            {
+              "id": "a",
+              "text": "that"
+            },
+            {
+              "id": "b",
+              "text": "if"
+            },
+            {
+              "id": "c",
+              "text": "where"
+            },
+            {
+              "id": "d",
+              "text": "to"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Yes-or-no questions are reported with if or whether."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Report: 'Do not shout.' The teacher told us",
+          "options": [
+            {
+              "id": "a",
+              "text": "not shout"
+            },
+            {
+              "id": "b",
+              "text": "not to shout"
+            },
+            {
+              "id": "c",
+              "text": "to not shouting"
+            },
+            {
+              "id": "d",
+              "text": "that not shout"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Negative commands use not to plus the verb."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Reported questions keep question word order.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They use statement word order."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Active/passive",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "In the active voice, the subject performs the action. In the passive voice, the subject receives the action. Both are useful; the choice depends on focus and purpose.",
+        "learning_objectives": [
+          "Distinguish active and passive constructions.",
+          "Convert sentences between active and passive voice.",
+          "Choose voice appropriately for context."
+        ],
+        "sections": [
+          {
+            "heading": "Forming the passive",
+            "body": "The passive uses a form of be plus the past participle: 'The hall was cleaned.' The object of the active sentence becomes the subject: 'Students cleaned the hall' becomes 'The hall was cleaned by students.' Tense is carried by be: is cleaned, was cleaned, will be cleaned, has been cleaned. Only transitive verbs, which take objects, can normally form a passive construction."
+          },
+          {
+            "heading": "When to use each voice",
+            "body": "Active voice is direct and lively: 'The committee approved the budget.' Passive voice is useful when the receiver matters more, the actor is unknown, or formality is needed: 'The budget was approved', 'My phone was stolen.' Scientific and official reports often use passive forms. However, hiding the actor can evade responsibility, so good writers choose deliberately rather than automatically. Choose the form that serves your reader best."
+          },
+          {
+            "heading": "Conversion traps",
+            "body": "Keep tense, meaning and important details unchanged. 'She is writing a letter' becomes 'A letter is being written by her', not 'was written'. Modal verbs keep the modal: 'We must repair it' becomes 'It must be repaired.' Questions also change structure: 'Who broke the window?' becomes 'By whom was the window broken?' Check the past participle carefully: write, wrote, written; break, broke, broken."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "active voice",
+            "definition": "The subject performs the action of the verb."
+          },
+          {
+            "term": "passive voice",
+            "definition": "The subject receives the action of the verb."
+          },
+          {
+            "term": "past participle",
+            "definition": "The verb form used after be or have, such as written or broken."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Make passive: 'The farmer harvested the maize.'",
+            "steps": [
+              "Maize becomes subject; harvested is past tense.",
+              "Use was plus past participle."
+            ],
+            "answer": "The maize was harvested by the farmer."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which sentence is passive?",
+          "options": [
+            {
+              "id": "a",
+              "text": "She opened the gate."
+            },
+            {
+              "id": "b",
+              "text": "The gate was opened."
+            },
+            {
+              "id": "c",
+              "text": "Open the gate."
+            },
+            {
+              "id": "d",
+              "text": "She is opening the gate."
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The subject receives the action."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Passive of 'They will announce the result' is",
+          "options": [
+            {
+              "id": "a",
+              "text": "The result will announced."
+            },
+            {
+              "id": "b",
+              "text": "The result will be announced."
+            },
+            {
+              "id": "c",
+              "text": "The result is announce."
+            },
+            {
+              "id": "d",
+              "text": "The result announced them."
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Will be plus past participle forms the future passive."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Every verb can be made passive.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Intransitive verbs without objects normally cannot."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Summary and comprehension (inference, main points)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "At SS2, comprehension requires inference: drawing reasonable conclusions from clues. Summary requires selecting main points without copying or adding personal opinions.",
+        "learning_objectives": [
+          "Make inferences supported by textual evidence.",
+          "Distinguish main points from supporting details.",
+          "Summarise accurately within a word limit."
+        ],
+        "sections": [
+          {
+            "heading": "Inference",
+            "body": "An inference goes beyond what is stated but remains supported by evidence. If a passage says a trader lowered prices, displayed goods neatly and greeted customers warmly, we may infer she wanted to attract buyers. We may not infer she was rich or dishonest without evidence. Good inference combines clues with logic. In answers, state the conclusion and, where needed, the clue that supports it."
+          },
+          {
+            "heading": "Main points and details",
+            "body": "A main point is a broad idea; details explain, illustrate or prove it. In a paragraph about examination preparation, 'regular revision improves recall' is a main point, while 'read notes every evening' is a supporting detail. Signal words such as firstly, however, therefore and for example reveal structure. For summary, collect main points that answer the question and discard examples, repetitions and background information."
+          },
+          {
+            "heading": "Writing the summary",
+            "body": "Paraphrase each point and connect points smoothly. Keep the writer's meaning, not your reaction. If asked for benefits, do not include problems; if asked for causes, do not drift into effects. Count words, check grammar and ensure pronouns are clear. A strong summary could replace the passage for a busy reader who needs the essential ideas quickly and accurately. That discipline is the heart of summary writing."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "inference",
+            "definition": "A conclusion drawn from evidence and reasoning."
+          },
+          {
+            "term": "evidence",
+            "definition": "Details in a text that support an answer."
+          },
+          {
+            "term": "main point",
+            "definition": "An essential idea, as distinct from supporting detail."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Infer: 'Emeka checked the sky, carried an umbrella and wore rubber shoes.'",
+            "steps": [
+              "The actions prepare for wet weather."
+            ],
+            "answer": "Emeka expected rain."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A valid inference must be",
+          "options": [
+            {
+              "id": "a",
+              "text": "a wild guess"
+            },
+            {
+              "id": "b",
+              "text": "supported by clues"
+            },
+            {
+              "id": "c",
+              "text": "always stated directly"
+            },
+            {
+              "id": "d",
+              "text": "based on opinion"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Inference combines textual clues with logic."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a supporting detail?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Exercise improves health"
+            },
+            {
+              "id": "b",
+              "text": "She jogs for twenty minutes daily"
+            },
+            {
+              "id": "c",
+              "text": "Health matters"
+            },
+            {
+              "id": "d",
+              "text": "People should exercise"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It gives a specific example supporting a broader point."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A summary should include the writer's main points only.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Details and opinions are omitted unless required."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Argumentative/expository essays",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Argumentative writing persuades readers to accept a position. Expository writing explains a subject clearly. Both need planning, paragraph unity and precise language.",
+        "learning_objectives": [
+          "Plan argumentative and expository essays.",
+          "Develop points with evidence and counterarguments.",
+          "Use linking words to guide the reader."
+        ],
+        "sections": [
+          {
+            "heading": "Argumentative structure",
+            "body": "State your position in the introduction and preview your reasons. Each body paragraph presents one argument with evidence and explanation. Acknowledge a reasonable opposing view, then rebut it: 'Although phones aid research, uncontrolled use distracts learners.' This shows fairness and strengthens credibility. Conclude by restating your position forcefully. Avoid insults, exaggeration and sitting on the fence when the topic demands a clear stand."
+          },
+          {
+            "heading": "Expository structure",
+            "body": "Exposition explains causes, effects, processes, comparisons or classifications. Define the topic, arrange points logically and support them with facts and examples. For 'Causes of road accidents', paragraphs might cover speeding, poor roads and vehicle faults. Use objective language and present tense for general truths. Unlike argument, exposition does not mainly try to win; it tries to make the reader understand."
+          },
+          {
+            "heading": "Cohesion and style",
+            "body": "Link paragraphs with words that show real relationships: however for contrast, consequently for result, similarly for comparison, in addition for another point. Repeat key terms sensibly rather than using unclear pronouns. Vary sentence length, but keep meaning clear. Before submitting, check that the introduction matches the body, each paragraph has a topic sentence, and the conclusion does not introduce a new major point."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "argumentative",
+            "definition": "Writing intended to persuade readers to accept a position."
+          },
+          {
+            "term": "counterargument",
+            "definition": "An opposing view considered in an argument."
+          },
+          {
+            "term": "cohesion",
+            "definition": "The linking of ideas so a text flows logically."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write a rebuttal to 'Homework should be abolished because students are tired.'",
+            "steps": [
+              "Acknowledge tiredness.",
+              "Show a benefit and a balanced solution."
+            ],
+            "answer": "Although students need rest, moderate homework reinforces learning and builds independent study habits."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Argumentative writing mainly aims to",
+          "options": [
+            {
+              "id": "a",
+              "text": "entertain with a story"
+            },
+            {
+              "id": "b",
+              "text": "persuade"
+            },
+            {
+              "id": "c",
+              "text": "describe scenery"
+            },
+            {
+              "id": "d",
+              "text": "report dialogue"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Its purpose is to convince readers."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Which linker shows contrast?",
+          "options": [
+            {
+              "id": "a",
+              "text": "consequently"
+            },
+            {
+              "id": "b",
+              "text": "however"
+            },
+            {
+              "id": "c",
+              "text": "similarly"
+            },
+            {
+              "id": "d",
+              "text": "finally"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "However introduces a contrasting idea."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Acknowledging an opposing view can strengthen an argument.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Fairness plus rebuttal improves credibility."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Report writing",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A report presents facts about an event, investigation or activity in an organised, objective form. School reports may cover excursions, club activities, incidents or projects.",
+        "learning_objectives": [
+          "Use the layout of a formal report.",
+          "Present facts objectively and in sequence.",
+          "Write findings, conclusions and recommendations."
+        ],
+        "sections": [
+          {
+            "heading": "Purpose and layout",
+            "body": "Begin with a clear title, such as 'Report on the SS2 Excursion to the Water Treatment Plant'. Include the writer's name or role, date and recipient where required. Use headings such as Introduction, Activities or Findings, Challenges, Conclusion and Recommendations. Headings help busy readers find information quickly. A report is not a story of personal feelings; it records what happened, what was observed and what should happen next."
+          },
+          {
+            "heading": "Writing the body",
+            "body": "Give facts in logical or chronological order: purpose, participants, activities, observations and outcomes. Use past tense for completed events and precise figures where available: 'Forty-two students attended', not 'many people came'. Separate fact from opinion. 'The bus arrived at 9:40 a.m.' is fact; 'The journey was wonderful' is opinion. If opinion is needed, place it in evaluation and support it with evidence."
+          },
+          {
+            "heading": "Conclusion and recommendations",
+            "body": "The conclusion summarises the main outcome without repeating every detail. Recommendations should be practical, specific and linked to findings: 'The school should book two buses' is clearer than 'Transport should improve.' Sign off with name and position if the format requires it. Proofread dates, names and numbers carefully because errors in a report can cause wrong decisions by readers who rely on it."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "report",
+            "definition": "A factual, organised account of an event or investigation."
+          },
+          {
+            "term": "findings",
+            "definition": "The facts or results discovered during an activity or investigation."
+          },
+          {
+            "term": "recommendation",
+            "definition": "A suggested action based on findings."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Turn opinion into report fact: 'The trip was great and many came.'",
+            "steps": [
+              "Replace great with an outcome; replace many with a number."
+            ],
+            "answer": "Fifty students attended the excursion and completed all planned activities."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A report should mainly be",
+          "options": [
+            {
+              "id": "a",
+              "text": "emotional"
+            },
+            {
+              "id": "b",
+              "text": "factual and objective"
+            },
+            {
+              "id": "c",
+              "text": "fictional"
+            },
+            {
+              "id": "d",
+              "text": "full of dialogue"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Reports present verified information objectively."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Recommendations should be",
+          "options": [
+            {
+              "id": "a",
+              "text": "vague"
+            },
+            {
+              "id": "b",
+              "text": "practical and specific"
+            },
+            {
+              "id": "c",
+              "text": "unrelated to findings"
+            },
+            {
+              "id": "d",
+              "text": "hidden in the introduction"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "They should guide clear action."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Headings can help organise a report.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Headings make information easy to locate."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Vocabulary themes (body/health, building, colour/smell/taste)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Precise vocabulary for the body, health, buildings and the senses improves comprehension and descriptive writing. Learn words with their collocations and common confusions.",
+        "learning_objectives": [
+          "Use health and body vocabulary accurately.",
+          "Name parts and processes in building.",
+          "Describe colour, smell and taste precisely."
+        ],
+        "sections": [
+          {
+            "heading": "Body and health",
+            "body": "A symptom is a sign of illness, a diagnosis identifies the disease, and treatment is the care given. A patient may recover, relapse or be referred to a specialist. Vaccination prevents some diseases, while sanitation and clean water reduce infection. Words such as chronic, meaning long-lasting, and acute, meaning sudden or severe, are useful in passages. Use medical words carefully and avoid diagnosing real people from vocabulary exercises."
+          },
+          {
+            "heading": "Building vocabulary",
+            "body": "A foundation supports a structure; pillars and beams carry loads; a roof may be tiled, thatched or made of corrugated sheets. An architect designs buildings, a bricklayer lays blocks, and a plumber installs pipes. Renovation repairs or improves an old building, while demolition pulls it down. A storey is a level of a building. Distinguish site, the place of building, from sight, what is seen."
+          },
+          {
+            "heading": "Colour, smell and taste",
+            "body": "Colours can be vivid, pale, dull or glossy. Smells may be fragrant, musty, pungent or rotten; taste may be sweet, sour, bitter, salty or savoury. Aroma usually suggests a pleasant smell, while stench is strongly unpleasant. In description, choose the exact sense word and show its effect: 'The pungent smell of pepper made her eyes water' is stronger than 'The smell was bad.'"
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "symptom",
+            "definition": "A sign or feeling indicating illness."
+          },
+          {
+            "term": "foundation",
+            "definition": "The base on which a building is constructed."
+          },
+          {
+            "term": "pungent",
+            "definition": "Having a strong, sharp smell or taste."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Use 'relapse' in a sentence.",
+            "steps": [
+              "Relapse means become ill again after improvement."
+            ],
+            "answer": "After recovering briefly, the patient suffered a relapse."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A diagnosis is",
+          "options": [
+            {
+              "id": "a",
+              "text": "a medicine"
+            },
+            {
+              "id": "b",
+              "text": "identification of a disease"
+            },
+            {
+              "id": "c",
+              "text": "a hospital ward"
+            },
+            {
+              "id": "d",
+              "text": "a symptom only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Diagnosis identifies the illness."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Which smell word is pleasant?",
+          "options": [
+            {
+              "id": "a",
+              "text": "stench"
+            },
+            {
+              "id": "b",
+              "text": "fragrant"
+            },
+            {
+              "id": "c",
+              "text": "musty"
+            },
+            {
+              "id": "d",
+              "text": "rotten"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Fragrant describes a pleasant smell."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "An architect designs buildings.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Architects plan and design structures."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Consonant clusters",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "A consonant cluster is two or three consonant sounds together without a vowel between them, as in street, school and asked. Clusters affect pronunciation and spelling.",
+        "learning_objectives": [
+          "Identify initial and final consonant clusters.",
+          "Pronounce clusters without inserting extra vowels.",
+          "Recognise clusters in transcription and spelling."
+        ],
+        "sections": [
+          {
+            "heading": "Initial clusters",
+            "body": "English begins many words with clusters: play /pl/, tree /tr/, school /sk/, street /str/ and splash /spl/. Learners sometimes insert a vowel, saying 'ischool' or 'pelay'. Practise by holding the first sound briefly and moving directly to the next. Read pairs such as pay-play, tie-try and cool-school to hear the added consonant. Clear clusters improve intelligibility in oral examinations and presentations."
+          },
+          {
+            "heading": "Final clusters",
+            "body": "Final clusters occur in words such as asked /skt/, texts /ksts/, helped /lpt/ and months /nθs/. They are difficult because several consonants must be released in sequence. Slow the word down, pronounce each sound, then rebuild speed without dropping the final consonant. Dropping sounds can change tense or number: 'ask' and 'asked', 'text' and 'texts' do not mean the same thing."
+          },
+          {
+            "heading": "Clusters and spelling",
+            "body": "Spelling does not always show sounds directly. In 'school', sch represents /sk/, not three separate consonant sounds. In 'knight', kn is pronounced /n/. Count sounds, not letters, when identifying clusters. Transcription helps: street /striːt/ begins with three consonant sounds, while ship /ʃɪp/ begins with one consonant sound although it has two letters. This distinction is frequently tested in oral English objective questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "consonant cluster",
+            "definition": "Two or three consonant sounds occurring together without a vowel between."
+          },
+          {
+            "term": "initial cluster",
+            "definition": "A consonant cluster at the beginning of a word."
+          },
+          {
+            "term": "transcription",
+            "definition": "Writing speech sounds using phonetic symbols."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify the initial cluster in 'street'.",
+            "steps": [
+              "Transcribe the beginning: /str/.",
+              "Three consonant sounds occur together."
+            ],
+            "answer": "/str/"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which word begins with a consonant cluster?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ship"
+            },
+            {
+              "id": "b",
+              "text": "play"
+            },
+            {
+              "id": "c",
+              "text": "cat"
+            },
+            {
+              "id": "d",
+              "text": "apple"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Play begins with /pl/."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many consonant sounds begin 'splash'?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Splash begins with /spl/, three consonant sounds."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "'Ship' begins with two consonant sounds because it has two letters.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Sh represents one sound, /ʃ/."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Word/emphatic stress",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Stress gives prominence to syllables and words. Word stress is part of pronunciation; emphatic stress highlights a word to correct, contrast or emphasise meaning.",
+        "learning_objectives": [
+          "Mark primary stress in multisyllabic words.",
+          "Use stress to distinguish some noun-verb pairs.",
+          "Apply emphatic stress for contrast and correction."
+        ],
+        "sections": [
+          {
+            "heading": "Word stress patterns",
+            "body": "Many two-syllable nouns stress the first syllable: TAble, DOCtor, MARket. Many verbs stress the second: beGIN, arRIVE, deCIDE. Longer words shift stress with suffixes: PHOtograph, phoTOgraphy, photoGRAphic. Unstressed vowels often reduce to schwa /ə/. Learning stress with each new word prevents the flat pronunciation that makes speech hard to follow, even when individual sounds are correct. Dictionary stress marks are therefore worth checking whenever you learn a new long word for examinations or public speaking."
+          },
+          {
+            "heading": "Stress and meaning",
+            "body": "Some noun-verb pairs differ by stress: a PREsent is a gift, but to preSENT is to give or show. An INcrease is a rise; to inCREASE is to become greater. Context and grammar help, but stress confirms the intended meaning. In oral tests, you may choose which syllable is stressed. Say the word naturally in a sentence rather than reading letters, then identify the strongest syllable."
+          },
+          {
+            "heading": "Emphatic stress",
+            "body": "Emphatic stress falls on a word the speaker wants to highlight, often to correct a misunderstanding. 'I said BLUE pen, not black' stresses blue. 'She DID submit the work' stresses did to contradict doubt. In writing, italics or capital letters may show emphasis, but in speech pitch, loudness and length do the work. Overusing emphasis on every word removes its effect, so stress only the key contrast."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "primary stress",
+            "definition": "The strongest prominence given to a syllable in a word."
+          },
+          {
+            "term": "schwa",
+            "definition": "The weak vowel sound /ə/ in unstressed syllables."
+          },
+          {
+            "term": "emphatic stress",
+            "definition": "Extra prominence on a word for contrast or emphasis."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Mark stress in the verb 'record'.",
+            "steps": [
+              "The verb stresses the second syllable."
+            ],
+            "answer": "reCORD"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which word stresses the first syllable?",
+          "options": [
+            {
+              "id": "a",
+              "text": "begin"
+            },
+            {
+              "id": "b",
+              "text": "table"
+            },
+            {
+              "id": "c",
+              "text": "arrive"
+            },
+            {
+              "id": "d",
+              "text": "decide"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Table is TA-ble."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "In 'I wanted TEA, not coffee,' emphatic stress shows",
+          "options": [
+            {
+              "id": "a",
+              "text": "contrast"
+            },
+            {
+              "id": "b",
+              "text": "a question"
+            },
+            {
+              "id": "c",
+              "text": "past tense"
+            },
+            {
+              "id": "d",
+              "text": "plural number"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Tea is highlighted against coffee."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Unstressed vowels often become schwa.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Weak syllables commonly use /ə/."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Intonation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Intonation is the rise and fall of the voice across a sentence. It can show whether an utterance is a statement, question, command, surprise or unfinished thought.",
+        "learning_objectives": [
+          "Distinguish falling and rising intonation.",
+          "Use intonation in questions, lists and commands.",
+          "Recognise how intonation changes meaning."
+        ],
+        "sections": [
+          {
+            "heading": "Falling intonation",
+            "body": "The voice usually falls at the end of statements, commands and wh-questions: 'We are ready.' 'Open your books.' 'Where is the library?' A fall sounds complete and confident. Reading every sentence with a rise can make statements sound uncertain. In examinations, listen for the final pitch movement, not merely the words, when deciding whether a speaker is stating, asking or commanding."
+          },
+          {
+            "heading": "Rising intonation",
+            "body": "Yes-or-no questions often rise: 'Are you ready?' Lists may rise on each item except the last: 'pens, books and rulers.' A rise can also show politeness, surprise or that more is coming. Tag questions vary: 'You are coming, aren't you?' may fall if the speaker expects agreement, or rise if genuinely unsure. Context and intention decide the pattern. Listen carefully before you decide."
+          },
+          {
+            "heading": "Meaning and attitude",
+            "body": "The same words change meaning with intonation. 'Really' with a fall may show acceptance; with a sharp rise it shows surprise or doubt. Sarcasm often uses exaggerated pitch. Good speakers group words into sense units and pause at punctuation. Practise reading dialogue aloud, marking rises with ↗ and falls with ↘, until pitch movement supports rather than fights the meaning of your words."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "intonation",
+            "definition": "The rise and fall of pitch in speech."
+          },
+          {
+            "term": "pitch",
+            "definition": "How high or low the voice sounds."
+          },
+          {
+            "term": "tag question",
+            "definition": "A short question added to a statement, such as 'isn't it?'"
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Mark likely intonation: 'Have you finished?'",
+            "steps": [
+              "It is a yes-or-no question.",
+              "The voice commonly rises at the end."
+            ],
+            "answer": "Rising intonation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Statements usually end with",
+          "options": [
+            {
+              "id": "a",
+              "text": "rising intonation"
+            },
+            {
+              "id": "b",
+              "text": "falling intonation"
+            },
+            {
+              "id": "c",
+              "text": "no pitch"
+            },
+            {
+              "id": "d",
+              "text": "a whisper"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "A fall signals completion."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Which often uses rising intonation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "a command"
+            },
+            {
+              "id": "b",
+              "text": "a yes-or-no question"
+            },
+            {
+              "id": "c",
+              "text": "a firm statement"
+            },
+            {
+              "id": "d",
+              "text": "a wh-question"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Yes-or-no questions commonly rise."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Intonation can change the attitude conveyed by words.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Pitch can show surprise, doubt or certainty."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Literary analysis",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Literary analysis explains how a writer creates meaning and effect. It goes beyond retelling the plot to examine language, structure, character and theme with evidence.",
+        "learning_objectives": [
+          "Analyse character, theme and setting.",
+          "Explain the effect of literary devices.",
+          "Support interpretations with quotations."
+        ],
+        "sections": [
+          {
+            "heading": "From summary to analysis",
+            "body": "Summary says what happens; analysis explains why it matters and how the writer presents it. Instead of 'The hero left home', write 'His departure symbolises a break from tradition, shown by his refusal to take his father's blessing.' Use analytical verbs such as suggests, reveals, contrasts and emphasises. Every claim should be tied to a detail, quotation or event from the text."
+          },
+          {
+            "heading": "Character and theme",
+            "body": "Analyse characters through speech, actions, relationships and change over time. Ask what motivates them, what conflict they face and what their choices reveal. Themes emerge from repeated ideas and outcomes: if pride repeatedly leads to loss, the text may warn against pride. Avoid reducing theme to one word. State it as an idea and show how different scenes develop, complicate or challenge it."
+          },
+          {
+            "heading": "Language and structure",
+            "body": "Examine imagery, symbolism, irony, dialogue, point of view and organisation. A storm before a battle may create tension and foreshadow violence. Short sentences can quicken pace; repetition can stress obsession or grief. In poetry, consider speaker, tone, rhyme and line breaks. Always connect technique to effect on the reader. A list of devices without explanation earns little credit in literature examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "analysis",
+            "definition": "Close examination of how a text creates meaning and effect."
+          },
+          {
+            "term": "symbolism",
+            "definition": "Using an object or event to represent a deeper idea."
+          },
+          {
+            "term": "foreshadowing",
+            "definition": "Hints that suggest later events."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Analyse: 'The locked gate remained between the brothers.'",
+            "steps": [
+              "The gate is literal and symbolic.",
+              "It suggests separation and unresolved conflict."
+            ],
+            "answer": "The gate symbolises the emotional barrier dividing the brothers."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Literary analysis mainly",
+          "options": [
+            {
+              "id": "a",
+              "text": "retells the plot"
+            },
+            {
+              "id": "b",
+              "text": "explains meaning and effect"
+            },
+            {
+              "id": "c",
+              "text": "lists characters"
+            },
+            {
+              "id": "d",
+              "text": "copies quotations only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It interprets how the text works."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "A theme is best stated as",
+          "options": [
+            {
+              "id": "a",
+              "text": "one word only"
+            },
+            {
+              "id": "b",
+              "text": "a developed idea"
+            },
+            {
+              "id": "c",
+              "text": "a chapter title"
+            },
+            {
+              "id": "d",
+              "text": "a character name"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Themes express ideas, not just topics."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Quotations should be explained, not merely dropped in.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Evidence must be linked to the point."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Revision",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "SS3 revision should be active and planned, not rereading notes passively. The goal is to retrieve, apply and correct knowledge under examination conditions.",
+        "learning_objectives": [
+          "Plan revision across all English paper components.",
+          "Use active recall and timed practice.",
+          "Track and correct recurring errors."
+        ],
+        "sections": [
+          {
+            "heading": "Planning revision",
+            "body": "List the components you must cover: comprehension, summary, essay or letter, lexis and structure, and oral English. Allocate more time to weak areas without abandoning strengths. Work in focused sessions with a clear target, such as concord or summary points, and end by testing yourself. A timetable that is realistic and followed beats an ambitious plan abandoned after two days of exhaustion."
+          },
+          {
+            "heading": "Active recall",
+            "body": "Close your notes and write what you remember: rules for concord, phrasal verbs, stress patterns or essay formats. Then check and correct in another colour. Past questions reveal how topics are tested and where marks are lost. Practise under time limits, mark honestly with the scheme where available, and record every repeated error in a correction notebook for weekly review."
+          },
+          {
+            "heading": "Final preparation",
+            "body": "In the last weeks, alternate full practice papers with targeted drills. Review vocabulary, idioms, commonly misspelt words and oral sounds in short daily bursts. Sleep, food and calm routines support memory; all-night cramming usually harms performance. Before the examination, confirm materials, venue and timing, read instructions carefully, and plan how you will divide time among questions according to marks. That calm readiness matters greatly."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "active recall",
+            "definition": "Testing yourself from memory before checking notes."
+          },
+          {
+            "term": "past question",
+            "definition": "A question from a previous examination used for practice."
+          },
+          {
+            "term": "correction notebook",
+            "definition": "A record of errors and their correct forms for review."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Make a revision target from weak summary scores.",
+            "steps": [
+              "Name the skill and the weakness.",
+              "Set a timed, measurable task."
+            ],
+            "answer": "Practise two summaries in 40 minutes, then check points and word count."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Active recall means",
+          "options": [
+            {
+              "id": "a",
+              "text": "rereading only"
+            },
+            {
+              "id": "b",
+              "text": "testing yourself from memory"
+            },
+            {
+              "id": "c",
+              "text": "highlighting every line"
+            },
+            {
+              "id": "d",
+              "text": "copying notes neatly"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Retrieval strengthens memory."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "A correction notebook helps you",
+          "options": [
+            {
+              "id": "a",
+              "text": "hide errors"
+            },
+            {
+              "id": "b",
+              "text": "track recurring errors"
+            },
+            {
+              "id": "c",
+              "text": "avoid practice"
+            },
+            {
+              "id": "d",
+              "text": "memorise essays"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It turns mistakes into revision targets."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Timed practice is useful before examinations.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It builds speed and reveals weak areas."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Reading for inference",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Advanced reading requires inference about motive, attitude, tone and implication. The answer is not always stated directly, but it must be justified by clues in the text.",
+        "learning_objectives": [
+          "Infer motive, attitude and tone from clues.",
+          "Distinguish inference from speculation.",
+          "Support inferred answers with evidence."
+        ],
+        "sections": [
+          {
+            "heading": "Clues to attitude",
+            "body": "Writers reveal attitude through word choice, imagery and selection of detail. Calling a policy 'bold reform' suggests approval; calling it 'reckless experiment' suggests criticism. Dialogue, actions and reactions also reveal feelings. If a character answers in short sentences, avoids eye contact and leaves quickly, we may infer discomfort or anger. Name the attitude precisely: sceptical, admiring, resentful or hopeful, rather than merely positive or negative."
+          },
+          {
+            "heading": "Implication and motive",
+            "body": "Implication is what is suggested without being stated. 'Even the principal attended' implies the event was important. Motive explains why a character acts: ambition, fear, loyalty or revenge. Test your inference against the whole passage, not one line. A generous act may be genuine kindness or a search for praise; later details decide which reading is stronger and more consistent."
+          },
+          {
+            "heading": "Avoiding speculation",
+            "body": "Speculation invents facts the text does not support. Do not assume a character's background, future or hidden thoughts without clues. In examination answers, use cautious language where appropriate: 'This suggests...', 'It implies...'. Quote or paraphrase the clue briefly. The best inference feels inevitable once explained: the reader sees the evidence and understands why no other conclusion fits as well. Evidence must always lead the answer."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "attitude",
+            "definition": "The writer's or character's feeling towards a subject."
+          },
+          {
+            "term": "implication",
+            "definition": "Something suggested without being stated directly."
+          },
+          {
+            "term": "speculation",
+            "definition": "A guess without sufficient evidence."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Infer attitude: 'The so-called expert could not answer a simple question.'",
+            "steps": [
+              "So-called questions the person's expertise.",
+              "The failure reinforces doubt."
+            ],
+            "answer": "The writer is sceptical or mocking towards the expert."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "'Even the governor attended' implies the event was",
+          "options": [
+            {
+              "id": "a",
+              "text": "secret"
+            },
+            {
+              "id": "b",
+              "text": "important"
+            },
+            {
+              "id": "c",
+              "text": "cancelled"
+            },
+            {
+              "id": "d",
+              "text": "ordinary"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Even suggests an unusually significant occasion."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "A sound inference is",
+          "options": [
+            {
+              "id": "a",
+              "text": "unsupported"
+            },
+            {
+              "id": "b",
+              "text": "evidence-based"
+            },
+            {
+              "id": "c",
+              "text": "always literal"
+            },
+            {
+              "id": "d",
+              "text": "personal opinion"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It rests on textual clues."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Word choice can reveal a writer's attitude.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Loaded words show approval or criticism."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Clauses and complex sentences",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Complex sentences combine a main clause with one or more subordinate clauses. They allow precise relationships of time, reason, condition, contrast and identification.",
+        "learning_objectives": [
+          "Identify noun, adjective and adverbial clauses.",
+          "Build complex sentences with correct punctuation.",
+          "Avoid fragments and comma splices."
+        ],
+        "sections": [
+          {
+            "heading": "Types of subordinate clause",
+            "body": "A noun clause acts as subject or object: 'What she said surprised us.' An adjective or relative clause describes a noun: 'The book that I borrowed is useful.' An adverbial clause shows time, reason, condition or contrast: 'Because it rained, we stayed indoors.' Identify the clause's job in the sentence, not only the word that introduces it, because that can perform different functions."
+          },
+          {
+            "heading": "Relative pronouns",
+            "body": "Use who for people, which for things, whose for possession and that for people or things in defining clauses. 'The student whose bag was found smiled.' Omit the relative pronoun when it is the object: 'The book I read was interesting.' Do not add an unnecessary pronoun later: avoid 'The book that I read it'. Non-defining clauses add extra information and need commas: 'My brother, who lives in Kano, is visiting.'"
+          },
+          {
+            "heading": "Punctuation and clarity",
+            "body": "When a subordinate clause begins a sentence, separate it with a comma: 'Although she was tired, she finished.' A comma splice wrongly joins two main clauses with only a comma; use a full stop, semicolon or conjunction. Keep complex sentences controlled: one main idea, clear pronouns and modifiers near their nouns. Variety impresses examiners only when meaning remains unmistakable on first reading."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "complex sentence",
+            "definition": "A sentence with a main clause and at least one subordinate clause."
+          },
+          {
+            "term": "relative clause",
+            "definition": "A clause that describes a noun and often begins with who, which or that."
+          },
+          {
+            "term": "comma splice",
+            "definition": "Incorrectly joining two main clauses with only a comma."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify the clause: 'The teacher who marked our scripts is strict.'",
+            "steps": [
+              "Who marked our scripts describes teacher.",
+              "It is a relative clause."
+            ],
+            "answer": "Who marked our scripts = relative/adjective clause."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Choose the correct sentence.",
+          "options": [
+            {
+              "id": "a",
+              "text": "The girl which won smiled."
+            },
+            {
+              "id": "b",
+              "text": "The girl who won smiled."
+            },
+            {
+              "id": "c",
+              "text": "The girl whose won smiled."
+            },
+            {
+              "id": "d",
+              "text": "The girl whom won smiled."
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Who is used for a person as subject."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "'Because he was late' is",
+          "options": [
+            {
+              "id": "a",
+              "text": "a main clause"
+            },
+            {
+              "id": "b",
+              "text": "a subordinate clause"
+            },
+            {
+              "id": "c",
+              "text": "a phrase"
+            },
+            {
+              "id": "d",
+              "text": "a complete sentence"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It depends on a main clause."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A non-defining relative clause is set off by commas.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Commas show the information is additional."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Spelling (British/American)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigerian school English generally follows British spelling, but American forms appear in technology, media and some set texts. Consistency is the key examination skill.",
+        "learning_objectives": [
+          "Distinguish common British and American spellings.",
+          "Apply spelling patterns consistently.",
+          "Recognise accepted variants without mixing systems."
+        ],
+        "sections": [
+          {
+            "heading": "Common contrasts",
+            "body": "British English often uses -our where American uses -or: colour, color; favour, favor. British -re corresponds to American -er: centre, center; theatre, theater. British -ise may be American -ize: organise, organize, although -ize is also acceptable in some British usage. British travelled doubles the l, while American traveled uses one. Programme is British for an event schedule; program is used for computers in both systems."
+          },
+          {
+            "heading": "Other patterns",
+            "body": "British licence is a noun and license a verb; American license serves both. British defence and offence use c, while American defense and offense use s. Cheque is British for a bank payment order; check is American. Grey is usual in Britain, gray in America. Some words differ more: British aeroplane and American airplane, British mum and American mom. Learn pairs that occur in school reading."
+          },
+          {
+            "heading": "Consistency in examinations",
+            "body": "Choose British spelling for Nigerian examinations unless quoting a title or proper name. Do not write colour in one paragraph and color in the next. Spellcheckers may be set to American English, so check settings when typing. If unsure of a word, choose a simpler synonym you can spell accurately. Correct spelling supports clarity and earns marks in composition, letters and summary answers."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "variant",
+            "definition": "An alternative accepted spelling of a word."
+          },
+          {
+            "term": "consistency",
+            "definition": "Using one spelling system throughout a piece of writing."
+          },
+          {
+            "term": "proper name",
+            "definition": "The name of a specific person, place or organisation."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Give the British spelling of 'center' and 'color'.",
+            "steps": [
+              "British uses -re and -our."
+            ],
+            "answer": "centre, colour."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "The British spelling is",
+          "options": [
+            {
+              "id": "a",
+              "text": "organize only"
+            },
+            {
+              "id": "b",
+              "text": "favour"
+            },
+            {
+              "id": "c",
+              "text": "theater"
+            },
+            {
+              "id": "d",
+              "text": "traveled"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Favour uses British -our."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "For a computer, both systems use",
+          "options": [
+            {
+              "id": "a",
+              "text": "programme"
+            },
+            {
+              "id": "b",
+              "text": "program"
+            },
+            {
+              "id": "c",
+              "text": "programm"
+            },
+            {
+              "id": "d",
+              "text": "programe"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Program is the computing term."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Mixing British and American spellings in one essay is good style.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Consistency is required."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Commonly misspelt words",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Commonly misspelt words cost easy marks in essays and objective tests. Learn them by pattern, pronunciation, meaning and repeated writing, not by staring at lists.",
+        "learning_objectives": [
+          "Spell frequently confused words correctly.",
+          "Use patterns and mnemonics to remember spellings.",
+          "Proofread for homophones and silent letters."
+        ],
+        "sections": [
+          {
+            "heading": "Words with tricky patterns",
+            "body": "Separate has 'a rat' in the middle: sep-a-rate. Occasion and accommodate contain double letters that learners often miss: occasion has double c and single s; accommodate has double c and double m. Necessary has one c and double s, like a shirt with one collar and two sleeves. Environment keeps the n before ment. Government contains govern plus ment, so do not drop the n."
+          },
+          {
+            "heading": "Homophones and confusions",
+            "body": "Homophones sound alike but differ in spelling and meaning: there, their and they're; your and you're; its and it's; principal and principle; stationary and stationery. A principal is a head or main thing; a principle is a rule. Stationery is writing material; stationary means not moving. In proofreading, pause at these words and test the meaning in the sentence before moving on."
+          },
+          {
+            "heading": "Building spelling habits",
+            "body": "Keep a personal list of words you personally miss, write each in a sentence, and test yourself after a day and a week. Break long words into syllables: in-de-pen-dent, re-com-mend, em-bar-rass. Read widely so correct forms become familiar. In examinations, leave time to proofread slowly, line by line, because your brain often reads what you intended rather than what you actually wrote on the page."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "homophone",
+            "definition": "A word that sounds like another but differs in meaning or spelling."
+          },
+          {
+            "term": "mnemonic",
+            "definition": "A memory aid for remembering information."
+          },
+          {
+            "term": "proofread",
+            "definition": "To read carefully to find and correct errors."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Choose: 'The ___ of the school addressed us.' principal/principle",
+            "steps": [
+              "A school head is a principal.",
+              "Principle means a rule."
+            ],
+            "answer": "principal"
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Correct spelling:",
+          "options": [
+            {
+              "id": "a",
+              "text": "seperate"
+            },
+            {
+              "id": "b",
+              "text": "separate"
+            },
+            {
+              "id": "c",
+              "text": "separete"
+            },
+            {
+              "id": "d",
+              "text": "seprate"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Separate is the correct form."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "Writing materials are called",
+          "options": [
+            {
+              "id": "a",
+              "text": "stationary"
+            },
+            {
+              "id": "b",
+              "text": "stationery"
+            },
+            {
+              "id": "c",
+              "text": "stationary materials only"
+            },
+            {
+              "id": "d",
+              "text": "stations"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Stationery means paper, pens and similar items."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "'Accommodate' has double c and double m.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "That pattern is a common spelling trap."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Advanced comprehension/summary",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Advanced comprehension combines literal understanding, inference, vocabulary in context and evaluation. Summary at this level demands precise selection under time pressure.",
+        "learning_objectives": [
+          "Answer literal, inferential and evaluative questions.",
+          "Determine word meanings from context accurately.",
+          "Produce concise, faithful summaries."
+        ],
+        "sections": [
+          {
+            "heading": "Levels of questions",
+            "body": "Literal questions ask what the passage states. Inferential questions ask what clues suggest. Vocabulary questions test meaning in context, not dictionary definitions alone. Evaluative questions may ask about the writer's attitude, purpose or technique. Read each question carefully for scope: 'according to the passage', 'in your own words' and 'give two reasons' are instructions that decide how marks are awarded or lost."
+          },
+          {
+            "heading": "Vocabulary in context",
+            "body": "Substitute each option into the sentence and test grammar and meaning. Watch for words with multiple senses: 'address the problem' means deal with it, not write an address. Antonym questions require the opposite meaning in context. For figurative expressions, explain the idea, not the picture. If a phrase says a leader 'turned a blind eye', it means deliberately ignored wrongdoing, not suffered an eye problem."
+          },
+          {
+            "heading": "Summary under pressure",
+            "body": "Identify required points quickly, number them in the margin, then write connected prose. Paraphrase without changing facts, keep within the word limit and avoid introducing examples. If two points overlap, merge them carefully without losing a distinct idea. Leave a minute to count words and check that each point answers the question. Precision, not length, earns summary marks at advanced level."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "literal",
+            "definition": "Based on what is directly stated."
+          },
+          {
+            "term": "evaluative",
+            "definition": "Judging purpose, attitude, quality or technique."
+          },
+          {
+            "term": "scope",
+            "definition": "The limits of what a question asks for."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain in context: 'She addressed the problem calmly.'",
+            "steps": [
+              "Address here means deal with.",
+              "Calmly shows manner."
+            ],
+            "answer": "She dealt with the problem calmly."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "'Turn a blind eye' means",
+          "options": [
+            {
+              "id": "a",
+              "text": "become blind"
+            },
+            {
+              "id": "b",
+              "text": "deliberately ignore"
+            },
+            {
+              "id": "c",
+              "text": "look away once"
+            },
+            {
+              "id": "d",
+              "text": "wear glasses"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "It means ignore wrongdoing deliberately."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "In summary, overlapping points should be",
+          "options": [
+            {
+              "id": "a",
+              "text": "repeated"
+            },
+            {
+              "id": "b",
+              "text": "merged carefully"
+            },
+            {
+              "id": "c",
+              "text": "expanded with examples"
+            },
+            {
+              "id": "d",
+              "text": "given opinions"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Merging avoids repetition while keeping distinct ideas."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Vocabulary questions test meaning in context.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The passage decides which sense is correct."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Essay/letter/speech exam formats",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Examination formats reward candidates who answer the exact task in the expected form. Content, organisation, expression and mechanical accuracy all contribute to marks.",
+        "learning_objectives": [
+          "Interpret essay, letter and speech tasks accurately.",
+          "Apply correct layout and tone for each format.",
+          "Plan, write and proofread within time."
+        ],
+        "sections": [
+          {
+            "heading": "Reading the task",
+            "body": "Underline the format, audience, purpose and required points. A speech to junior students differs from a debate motion; a formal complaint differs from a friendly letter. Note whether the topic is narrative, descriptive, expository or argumentative. Candidates lose marks by writing a memorised essay that ignores the given situation. Your introduction should show immediately that you understand the task and your position or purpose."
+          },
+          {
+            "heading": "Layout and tone",
+            "body": "Formal letters need addresses, date, salutation, subject heading and suitable close. Informal letters need address, date, warm salutation and friendly close. Speeches need greeting of the audience, clear points and a memorable conclusion. Debates need acknowledgement of officials, a stated position, arguments and rebuttal. Tone must match audience: respectful to officials, warm to friends, persuasive but courteous in debate. Format is part of the message."
+          },
+          {
+            "heading": "Time and proofreading",
+            "body": "Spend a few minutes planning points and paragraph order; planning saves time later. Write legibly, paragraph clearly and keep to the expected length. Reserve final minutes to proofread for concord, tense, spelling, punctuation and missing words. Correct neatly without rewriting whole pages. A complete, organised answer with accurate English usually scores higher than a longer answer that is rushed, repetitive or off the point."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "format",
+            "definition": "The expected layout and conventions of a type of writing."
+          },
+          {
+            "term": "audience",
+            "definition": "The people for whom a piece of writing is intended."
+          },
+          {
+            "term": "mechanical accuracy",
+            "definition": "Correct spelling, punctuation and grammar."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Plan a formal complaint about a faulty school generator.",
+            "steps": [
+              "State purpose, facts, effect and request.",
+              "Use formal layout and respectful tone."
+            ],
+            "answer": "Introduction of complaint, details of fault, disruption caused, request for repair, polite close."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Before writing, you should first",
+          "options": [
+            {
+              "id": "a",
+              "text": "memorise an essay"
+            },
+            {
+              "id": "b",
+              "text": "analyse the task"
+            },
+            {
+              "id": "c",
+              "text": "write the conclusion"
+            },
+            {
+              "id": "d",
+              "text": "count words only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Task analysis ensures relevance."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "A speech should include",
+          "options": [
+            {
+              "id": "a",
+              "text": "a subject heading only"
+            },
+            {
+              "id": "b",
+              "text": "greeting and clear points"
+            },
+            {
+              "id": "c",
+              "text": "two addresses"
+            },
+            {
+              "id": "d",
+              "text": "a bibliography"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Speeches address an audience directly."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Proofreading time should be reserved in examinations.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It catches errors that cost marks."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Oral English revision",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Oral English revision should cover vowel and consonant contrasts, clusters, stress, intonation and rhyme. Short daily listening and speaking practice is more effective than one long session.",
+        "learning_objectives": [
+          "Revise sound contrasts and transcription.",
+          "Apply stress and intonation rules.",
+          "Identify rhyming and non-rhyming words."
+        ],
+        "sections": [
+          {
+            "heading": "Sounds and transcription",
+            "body": "Revise monophthongs, diphthongs and consonants through minimal pairs: ship-sheep, full-fool, think-this, cap-cab. Read transcriptions by sounds, not letters: /tʃ/ in church is one consonant sound. Watch silent letters in knee, write and honest. Clusters in street, asked and texts must be pronounced without dropping final consonants or inserting extra vowels. Record yourself if possible and compare with a reliable model."
+          },
+          {
+            "heading": "Stress and intonation",
+            "body": "Mark primary stress in long words and noun-verb pairs: PREsent and preSENT, REcord and reCORD. Practise emphatic stress for contrast: 'I said FIFTEEN, not fifty.' Revise falling intonation for statements and wh-questions, rising intonation for yes-or-no questions and unfinished lists. In objective questions, say options aloud in sentences; the natural rhythm often reveals the correct stress pattern. Regular aloud practice makes these patterns automatic and dependable."
+          },
+          {
+            "heading": "Rhyme and similar sounds",
+            "body": "Rhyming words share the stressed vowel and following sounds: light, night and kite rhyme, although spelling differs. Cough, though and through do not rhyme despite similar spelling. Homophones such as right and write sound alike but differ in meaning. For oral tests, listen to endings carefully and ignore misleading letters. Grouping words by sound in your notebook makes final revision faster and more reliable."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "minimal pair",
+            "definition": "Two words differing by one sound, such as ship and sheep."
+          },
+          {
+            "term": "rhyme",
+            "definition": "Agreement of stressed vowel and following sounds in words."
+          },
+          {
+            "term": "homophone",
+            "definition": "A word sounding like another but differing in meaning or spelling."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Which word rhymes with 'light'?",
+            "steps": [
+              "lit",
+              "kite",
+              "late",
+              "lift"
+            ],
+            "answer": "Kite shares the /aɪt/ ending."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which pair are homophones?",
+          "options": [
+            {
+              "id": "a",
+              "text": "right/write"
+            },
+            {
+              "id": "b",
+              "text": "light/lit"
+            },
+            {
+              "id": "c",
+              "text": "cough/through"
+            },
+            {
+              "id": "d",
+              "text": "ship/sheep"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Right and write sound alike."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "The verb 'present' is stressed on the",
+          "options": [
+            {
+              "id": "a",
+              "text": "first syllable"
+            },
+            {
+              "id": "b",
+              "text": "second syllable"
+            },
+            {
+              "id": "c",
+              "text": "both equally"
+            },
+            {
+              "id": "d",
+              "text": "last letter"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The verb is preSENT."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many consonant sounds begin 'street'?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Street begins with /str/."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Mock/WAEC-NECO preparation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Mock examinations prepare you for WAEC and NECO by simulating timing, format and pressure. Their value lies in analysis and correction afterwards, not only in the score.",
+        "learning_objectives": [
+          "Simulate examination conditions in practice.",
+          "Analyse mock results by component and error type.",
+          "Follow examination-day procedures calmly."
+        ],
+        "sections": [
+          {
+            "heading": "Using mocks well",
+            "body": "Treat mocks seriously: start on time, obey instructions, attempt all required questions and do not consult notes. Afterwards, mark or review scripts to find patterns. Are marks lost through comprehension inference, summary selection, concord, spelling or time management? Set one or two targets before the next practice. Improvement comes from correcting causes, not from repeatedly taking papers and hoping scores rise by chance."
+          },
+          {
+            "heading": "Paper strategy",
+            "body": "Read instructions and allocate time according to marks. In objective sections, answer easy questions first, mark doubtful ones and return if time allows; do not leave blanks where guessing carries no penalty under the stated rules. In essay sections, plan before writing and keep answers complete. For comprehension and summary, locate evidence, respect word limits and write legibly so examiners can reward what you know."
+          },
+          {
+            "heading": "Examination conduct",
+            "body": "Arrive early with required materials and identification as instructed by your school or centre. Listen to invigilators, fill details carefully and never bring prohibited items or attempt malpractice, which can cancel results and future opportunities. If anxiety rises, breathe slowly, reread the question and begin with a point you know. Steady method, honest preparation and careful checking give your knowledge its best chance."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "mock examination",
+            "definition": "A practice examination under conditions similar to the real one."
+          },
+          {
+            "term": "invigilator",
+            "definition": "An official who supervises an examination."
+          },
+          {
+            "term": "malpractice",
+            "definition": "Dishonest conduct in an examination."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Analyse a mock where summary marks were low.",
+            "steps": [
+              "Check points selected, paraphrase and word count.",
+              "Set a targeted drill before the next mock."
+            ],
+            "answer": "Practise point selection and word counting in two timed summaries."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "After a mock, the most useful step is to",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignore the script"
+            },
+            {
+              "id": "b",
+              "text": "analyse errors and set targets"
+            },
+            {
+              "id": "c",
+              "text": "only check the score"
+            },
+            {
+              "id": "d",
+              "text": "copy a friend's answers"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Analysis turns practice into improvement."
+        },
+        {
+          "question_type": "single_choice",
+          "prompt": "In an essay section, you should",
+          "options": [
+            {
+              "id": "a",
+              "text": "write without planning"
+            },
+            {
+              "id": "b",
+              "text": "plan before writing"
+            },
+            {
+              "id": "c",
+              "text": "answer every topic"
+            },
+            {
+              "id": "d",
+              "text": "ignore word guidance"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Planning improves organisation and relevance."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Examination malpractice can cancel results.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It carries serious penalties."
+        }
+      ]
+    }
+  ]
+}

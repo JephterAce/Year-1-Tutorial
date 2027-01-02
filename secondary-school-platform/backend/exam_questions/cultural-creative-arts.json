@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in BECE style - not past questions",
+ "subject": "Cultural and Creative Arts",
+ "subject_slug": "cultural-creative-arts",
+ "questions": [
+  {
+   "id": "cca-bece-001",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Elements",
+   "prompt": "Texture refers to",
+   "options": [
+    "loudness",
+    "surface quality",
+    "speed",
+    "plot"
+   ],
+   "answer_index": 1,
+   "explanation": "Texture is how surface feels/looks."
+  },
+  {
+   "id": "cca-bece-002",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Drawing",
+   "prompt": "Proportion means",
+   "options": [
+    "colour mixing",
+    "dance step",
+    "relative size",
+    "song form"
+   ],
+   "answer_index": 2,
+   "explanation": "Proportion compares sizes."
+  },
+  {
+   "id": "cca-bece-003",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Colour",
+   "prompt": "Red plus blue makes",
+   "options": [
+    "green",
+    "orange",
+    "white",
+    "violet"
+   ],
+   "answer_index": 3,
+   "explanation": "Red and blue make violet."
+  },
+  {
+   "id": "cca-bece-004",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Pattern",
+   "prompt": "A motif is",
+   "options": [
+    "repeated design unit",
+    "musical beat",
+    "stage cue",
+    "clay tool"
+   ],
+   "answer_index": 0,
+   "explanation": "Motif repeats in pattern."
+  },
+  {
+   "id": "cca-bece-005",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Music",
+   "prompt": "Melody is",
+   "options": [
+    "steady pulse",
+    "sequence of pitches",
+    "loudness",
+    "instrument body"
+   ],
+   "answer_index": 1,
+   "explanation": "Melody is tune."
+  },
+  {
+   "id": "cca-bece-006",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Dance",
+   "prompt": "Choreography is",
+   "options": [
+    "mixing dye",
+    "casting bronze",
+    "arranging dance",
+    "writing letters"
+   ],
+   "answer_index": 2,
+   "explanation": "Choreography organises movement."
+  },
+  {
+   "id": "cca-bece-007",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Drama",
+   "prompt": "Dialogue is",
+   "options": [
+    "set painting",
+    "ticket",
+    "costume",
+    "spoken words in play"
+   ],
+   "answer_index": 3,
+   "explanation": "Dialogue is speech."
+  },
+  {
+   "id": "cca-bece-008",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Craft",
+   "prompt": "Recycling helps by",
+   "options": [
+    "reusing materials",
+    "wasting resources",
+    "harming environment",
+    "avoiding skill"
+   ],
+   "answer_index": 0,
+   "explanation": "Recycling reduces waste."
+  },
+  {
+   "id": "cca-bece-009",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Traditional art",
+   "prompt": "Ife art is known for",
+   "options": [
+    "plastic art",
+    "naturalistic heads",
+    "photography",
+    "oil on canvas only"
+   ],
+   "answer_index": 1,
+   "explanation": "Ife heads are naturalistic."
+  },
+  {
+   "id": "cca-bece-010",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Sculpture",
+   "prompt": "Armature provides",
+   "options": [
+    "colour",
+    "sound",
+    "inner support",
+    "script"
+   ],
+   "answer_index": 2,
+   "explanation": "Armature supports clay."
+  },
+  {
+   "id": "cca-bece-011",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Textiles",
+   "prompt": "Adire is",
+   "options": [
+    "carved wood",
+    "drum",
+    "poster",
+    "resist-dyed cloth"
+   ],
+   "answer_index": 3,
+   "explanation": "Adire uses resist dyeing."
+  },
+  {
+   "id": "cca-bece-012",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Printmaking",
+   "prompt": "Relief print inks",
+   "options": [
+    "raised surface",
+    "cut areas",
+    "air",
+    "water"
+   ],
+   "answer_index": 0,
+   "explanation": "Raised areas print."
+  },
+  {
+   "id": "cca-bece-013",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Instruments",
+   "prompt": "Ogene is an",
+   "options": [
+    "aerophone",
+    "idiophone",
+    "chordophone",
+    "membranophone"
+   ],
+   "answer_index": 1,
+   "explanation": "Bell body vibrates."
+  },
+  {
+   "id": "cca-bece-014",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Folk dance",
+   "prompt": "Ekombi is associated with",
+   "options": [
+    "Igbo only",
+    "Hausa only",
+    "Efik people",
+    "Yoruba only"
+   ],
+   "answer_index": 2,
+   "explanation": "Ekombi is Efik dance."
+  },
+  {
+   "id": "cca-bece-015",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Stagecraft",
+   "prompt": "Climax means",
+   "options": [
+    "cast list",
+    "interval",
+    "applause",
+    "peak tension"
+   ],
+   "answer_index": 3,
+   "explanation": "Climax is turning point."
+  },
+  {
+   "id": "cca-bece-016",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Design",
+   "prompt": "Contrast helps posters by",
+   "options": [
+    "making text stand out",
+    "hiding message",
+    "adding clutter",
+    "reducing readability"
+   ],
+   "answer_index": 0,
+   "explanation": "Contrast aids readability."
+  },
+  {
+   "id": "cca-bece-017",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Art history",
+   "prompt": "Nok art used",
+   "options": [
+    "plastic",
+    "terracotta",
+    "photography",
+    "steel only"
+   ],
+   "answer_index": 1,
+   "explanation": "Nok fired clay."
+  },
+  {
+   "id": "cca-bece-018",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Contemporary art",
+   "prompt": "Installation art is",
+   "options": [
+    "only framed painting",
+    "ancient only",
+    "arranged in space",
+    "silent always"
+   ],
+   "answer_index": 2,
+   "explanation": "Viewers experience space."
+  },
+  {
+   "id": "cca-bece-019",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Photography",
+   "prompt": "Consent in photography means",
+   "options": [
+    "camera lens",
+    "lighting",
+    "printing",
+    "permission"
+   ],
+   "answer_index": 3,
+   "explanation": "Subjects should permit use."
+  },
+  {
+   "id": "cca-bece-020",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Theatre",
+   "prompt": "Director's role is to",
+   "options": [
+    "guide interpretation",
+    "sell tickets only",
+    "watch silently",
+    "write exams"
+   ],
+   "answer_index": 0,
+   "explanation": "Director unifies production."
+  },
+  {
+   "id": "cca-bece-021",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Composition",
+   "prompt": "Verse and chorus are",
+   "options": [
+    "dance levels",
+    "song structure",
+    "print methods",
+    "clay tools"
+   ],
+   "answer_index": 1,
+   "explanation": "Songs often alternate verse/chorus."
+  },
+  {
+   "id": "cca-bece-022",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Heritage",
+   "prompt": "Benin Bronzes restitution concerns",
+   "options": [
+    "new dance",
+    "school fees",
+    "return of looted artefacts",
+    "dye recipe"
+   ],
+   "answer_index": 2,
+   "explanation": "Restitution returns cultural property."
+  },
+  {
+   "id": "cca-bece-023",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Entrepreneurship",
+   "prompt": "Commission means",
+   "options": [
+    "free copy",
+    "copyright theft",
+    "exhibition label",
+    "paid order for artwork"
+   ],
+   "answer_index": 3,
+   "explanation": "Clients commission work."
+  },
+  {
+   "id": "cca-bece-024",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Portfolio",
+   "prompt": "Medium means",
+   "options": [
+    "material used",
+    "audience size",
+    "ticket price",
+    "song tempo"
+   ],
+   "answer_index": 0,
+   "explanation": "Medium is art material."
+  },
+  {
+   "id": "cca-bece-025",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Colour",
+   "prompt": "Warm colours include",
+   "options": [
+    "blue and green only",
+    "red and orange",
+    "black only",
+    "white only"
+   ],
+   "answer_index": 1,
+   "explanation": "Warm colours feel hot."
+  },
+  {
+   "id": "cca-bece-026",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Music",
+   "prompt": "Tempo means",
+   "options": [
+    "loudness",
+    "pitch only",
+    "speed",
+    "timbre"
+   ],
+   "answer_index": 2,
+   "explanation": "Tempo is speed."
+  },
+  {
+   "id": "cca-bece-027",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Dance",
+   "prompt": "Levels in dance are",
+   "options": [
+    "red, blue, green",
+    "verse, chorus",
+    "act, scene",
+    "high, medium, low"
+   ],
+   "answer_index": 3,
+   "explanation": "Levels describe height."
+  },
+  {
+   "id": "cca-bece-028",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Drama",
+   "prompt": "Improvisation is",
+   "options": [
+    "spontaneous acting",
+    "memorised script only",
+    "set building",
+    "lighting"
+   ],
+   "answer_index": 0,
+   "explanation": "Actors create in moment."
+  },
+  {
+   "id": "cca-bece-029",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Textiles",
+   "prompt": "Stencil is used to",
+   "options": [
+    "beat drum",
+    "apply pattern",
+    "carve stone",
+    "tune flute"
+   ],
+   "answer_index": 1,
+   "explanation": "Stencil templates pattern."
+  },
+  {
+   "id": "cca-bece-030",
+   "exam": "BECE",
+   "year_style": 2024,
+   "topic": "Instruments",
+   "prompt": "Flute is an",
+   "options": [
+    "idiophone",
+    "membranophone",
+    "aerophone",
+    "chordophone"
+   ],
+   "answer_index": 2,
+   "explanation": "Air vibrates in flute."
+  }
+ ]
+}

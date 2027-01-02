@@ -1,0 +1,4301 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "English Studies",
+ "subject_slug": "english-studies",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Nouns and Pronouns",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nouns name people, places and things in our daily lives, from Ada in Enugu to the market in Kano, while pronouns replace nouns to avoid repetition.",
+    "learning_objectives": [
+     "Identify common, proper, abstract and collective nouns",
+     "Use personal and possessive pronouns correctly",
+     "Replace repeated nouns with suitable pronouns"
+    ],
+    "sections": [
+     {
+      "heading": "Types of nouns",
+      "body": "A common noun names a general person or thing, such as teacher or river. A proper noun names a particular one, such as Mrs Bello or River Niger, and begins with a capital letter. Abstract nouns name qualities like honesty, while collective nouns name groups like a flock of birds or a team."
+     },
+     {
+      "heading": "Pronouns at work",
+      "body": "Personal pronouns include I, you, he, she, it, we and they. Possessive pronouns such as mine, yours and theirs show ownership without following a noun. In 'Ada lost her bag, but she found it,' her shows possession and she and it prevent clumsy repetition."
+     },
+     {
+      "heading": "Choosing correctly",
+      "body": "Use subject pronouns before verbs: 'He and I went to school,' not 'Him and me went.' Use object pronouns after verbs or prepositions: 'The teacher praised us.' Always check that a pronoun clearly refers to one noun, so the reader knows who did what."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Noun",
+      "definition": "A word that names a person, place, thing or idea."
+     },
+     {
+      "term": "Pronoun",
+      "definition": "A word used in place of a noun."
+     },
+     {
+      "term": "Collective noun",
+      "definition": "A noun naming a group as one unit."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Choose pronouns: Chidi gave Chidi's book to Ngozi because Ngozi needed the book.",
+     "steps": [
+      "Replace the second Chidi with his",
+      "Replace the second Ngozi with she",
+      "Replace the second book with it"
+     ],
+     "answer": "Chidi gave his book to Ngozi because she needed it."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Choose pronouns: Chidi gave Chidi's book to Ngozi because Ngozi needed the book.",
+      "steps": [
+       "Replace the second Chidi with his",
+       "Replace the second Ngozi with she",
+       "Replace the second book with it"
+      ],
+      "answer": "Chidi gave his book to Ngozi because she needed it."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which word is an abstract noun?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Table"
+      },
+      {
+       "id": "b",
+       "text": "Honesty"
+      },
+      {
+       "id": "c",
+       "text": "Lagos"
+      },
+      {
+       "id": "d",
+       "text": "Goat"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Honesty names a quality, not a physical object."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Choose the correct sentence.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Me and him are friends."
+      },
+      {
+       "id": "b",
+       "text": "Him and I are friends."
+      },
+      {
+       "id": "c",
+       "text": "He and I are friends."
+      },
+      {
+       "id": "d",
+       "text": "He and me are friends."
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Subject pronouns he and I are needed before the verb."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'The flock scattered.' Flock is a ___ noun.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Proper"
+      },
+      {
+       "id": "b",
+       "text": "Abstract"
+      },
+      {
+       "id": "c",
+       "text": "Collective"
+      },
+      {
+       "id": "d",
+       "text": "Possessive"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "A flock names a group of birds as a unit."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Verbs and the Present Tense",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Verbs show actions and states, helping us describe what Nigerian pupils, farmers and traders do every day and what is happening now.",
+    "learning_objectives": [
+     "Identify action and linking verbs",
+     "Form the simple present tense correctly",
+     "Use the present continuous for actions happening now"
+    ],
+    "sections": [
+     {
+      "heading": "Action and linking verbs",
+      "body": "Action verbs show doing, such as run, write and harvest. Linking verbs such as is, are, seem and become connect the subject to a description: 'The soup is hot.' Some verbs can do both jobs depending on meaning, so examine the whole sentence before labelling a verb."
+     },
+     {
+      "heading": "Simple present",
+      "body": "Use the simple present for habits and general truths: 'We go to school on weekdays' and 'Water boils at 100 degrees Celsius.' Add -s or -es when the subject is he, she or it: she watches, he goes, it rains. Time words like always, often and every day are useful clues."
+     },
+     {
+      "heading": "Present continuous",
+      "body": "Form the present continuous with am, is or are plus a verb ending in -ing: 'I am reading,' 'They are playing.' Use it for actions happening now or temporary arrangements. Do not use it for permanent truths; say 'The sun rises in the east,' not 'is rising' as a general fact."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Verb",
+      "definition": "A word showing action or state of being."
+     },
+     {
+      "term": "Simple present",
+      "definition": "Tense for habits and general truths."
+     },
+     {
+      "term": "Present continuous",
+      "definition": "Tense for actions happening now."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Complete: 'Bola ___ to school every day, but today she ___ by bus.'",
+     "steps": [
+      "Every day signals a habit: goes",
+      "Today signals now: is going",
+      "Check subject-verb agreement"
+     ],
+     "answer": "goes; is going."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: 'Bola ___ to school every day, but today she ___ by bus.'",
+      "steps": [
+       "Every day signals a habit: goes",
+       "Today signals now: is going",
+       "Check subject-verb agreement"
+      ],
+      "answer": "goes; is going."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which sentence is in the simple present?",
+     "options": [
+      {
+       "id": "a",
+       "text": "She is cooking now."
+      },
+      {
+       "id": "b",
+       "text": "She cooks every evening."
+      },
+      {
+       "id": "c",
+       "text": "She cooked yesterday."
+      },
+      {
+       "id": "d",
+       "text": "She will cook tomorrow."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Every evening shows a regular habit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Choose the correct form: 'He ___ his teeth twice daily.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "brush"
+      },
+      {
+       "id": "b",
+       "text": "brushes"
+      },
+      {
+       "id": "c",
+       "text": "brushing"
+      },
+      {
+       "id": "d",
+       "text": "are brush"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "A singular subject he takes brushes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'They are building a classroom.' The tense is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Simple past"
+      },
+      {
+       "id": "b",
+       "text": "Present continuous"
+      },
+      {
+       "id": "c",
+       "text": "Future"
+      },
+      {
+       "id": "d",
+       "text": "Simple present"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Are plus building shows action in progress."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Adjectives and Adverbs",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Adjectives and adverbs add colour and precision, turning 'a bag' into 'a heavy red bag' and 'she sang' into 'she sang beautifully' at assembly.",
+    "learning_objectives": [
+     "Identify adjectives and their order",
+     "Form comparative and superlative adjectives",
+     "Use adverbs of manner, time, place and frequency"
+    ],
+    "sections": [
+     {
+      "heading": "Adjectives describe nouns",
+      "body": "Adjectives answer questions such as which, what kind and how many: 'three ripe oranges.' When several adjectives come together, a common order is opinion, size, age, shape, colour, origin and material, as in 'a beautiful small old round brown Nigerian wooden box.'"
+     },
+     {
+      "heading": "Comparisons",
+      "body": "Short adjectives usually add -er and -est: tall, taller, tallest. Longer adjectives use more and most: more careful, most careful. Some forms are irregular: good, better, best and bad, worse, worst. Use than after a comparative: 'Abuja is farther than Jos from here.'"
+     },
+     {
+      "heading": "Adverbs modify verbs",
+      "body": "Adverbs tell how, when, where or how often: 'She answered politely yesterday here.' Many manner adverbs end in -ly, but fast, hard and well are important exceptions. Place frequency adverbs before the main verb: 'We often revise after prep.' Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Adjective",
+      "definition": "A word describing a noun or pronoun."
+     },
+     {
+      "term": "Comparative",
+      "definition": "Form comparing two things."
+     },
+     {
+      "term": "Adverb",
+      "definition": "A word modifying a verb, adjective or another adverb."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Compare three pupils' heights: Ada 140cm, Bello 145cm, Chika 138cm.",
+     "steps": [
+      "Bello is taller than Ada",
+      "Bello is the tallest of the three",
+      "Use superlative for three or more"
+     ],
+     "answer": "Bello is the tallest."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Compare three pupils' heights: Ada 140cm, Bello 145cm, Chika 138cm.",
+      "steps": [
+       "Bello is taller than Ada",
+       "Bello is the tallest of the three",
+       "Use superlative for three or more"
+      ],
+      "answer": "Bello is the tallest."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which word is an adverb in 'He ran quickly to class'?",
+     "options": [
+      {
+       "id": "a",
+       "text": "He"
+      },
+      {
+       "id": "b",
+       "text": "Ran"
+      },
+      {
+       "id": "c",
+       "text": "Quickly"
+      },
+      {
+       "id": "d",
+       "text": "Class"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Quickly tells how he ran."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The comparative of 'good' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gooder"
+      },
+      {
+       "id": "b",
+       "text": "More good"
+      },
+      {
+       "id": "c",
+       "text": "Better"
+      },
+      {
+       "id": "d",
+       "text": "Best"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Good has the irregular comparative better."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Choose the correct order.",
+     "options": [
+      {
+       "id": "a",
+       "text": "A red big bag"
+      },
+      {
+       "id": "b",
+       "text": "A big red bag"
+      },
+      {
+       "id": "c",
+       "text": "A bag big red"
+      },
+      {
+       "id": "d",
+       "text": "Red a big bag"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Size normally comes before colour."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Sentence Types and Punctuation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Clear sentences and punctuation help a reader in Lagos or Maiduguri understand exactly whether you are stating, asking, commanding or exclaiming.",
+    "learning_objectives": [
+     "Distinguish statements, questions, commands and exclamations",
+     "Use full stops, commas, question marks and apostrophes",
+     "Avoid sentence fragments and run-on sentences"
+    ],
+    "sections": [
+     {
+      "heading": "Four sentence types",
+      "body": "A statement gives information: 'Our school opens at eight.' A question asks and ends with a question mark. A command gives an instruction: 'Open your books.' An exclamation shows strong feeling: 'What a wonderful goal!' The punctuation must match the purpose of the sentence."
+     },
+     {
+      "heading": "Commas and apostrophes",
+      "body": "Use commas to separate items in a list and after introductory words: 'After assembly, we entered class.' An apostrophe shows possession, as in the girl's bag, or a contraction, as in do not becoming don't. Never use an apostrophe merely to make a plural: books, not book's."
+     },
+     {
+      "heading": "Complete sentences",
+      "body": "A complete sentence needs a subject and a finite verb and must express a complete thought. 'Because we were late' is a fragment. Join related ideas with conjunctions or separate them with full stops instead of writing long run-on sentences that confuse the reader."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Statement",
+      "definition": "A sentence giving information."
+     },
+     {
+      "term": "Fragment",
+      "definition": "An incomplete sentence lacking a complete thought."
+     },
+     {
+      "term": "Apostrophe",
+      "definition": "Mark showing possession or omitted letters."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Punctuate: what a beautiful day it is",
+     "steps": [
+      "It is an exclamation",
+      "Capitalise What",
+      "Add an exclamation mark"
+     ],
+     "answer": "What a beautiful day it is!"
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Punctuate: what a beautiful day it is",
+      "steps": [
+       "It is an exclamation",
+       "Capitalise What",
+       "Add an exclamation mark"
+      ],
+      "answer": "What a beautiful day it is!"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a command?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Are you ready?"
+      },
+      {
+       "id": "b",
+       "text": "Close the window."
+      },
+      {
+       "id": "c",
+       "text": "The window is open."
+      },
+      {
+       "id": "d",
+       "text": "What a window!"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Close the window gives an instruction."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Choose the correct plural.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Book's"
+      },
+      {
+       "id": "b",
+       "text": "Books"
+      },
+      {
+       "id": "c",
+       "text": "Bookes"
+      },
+      {
+       "id": "d",
+       "text": "Books'"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Apostrophes are not used for ordinary plurals."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a fragment?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Because it rained."
+      },
+      {
+       "id": "b",
+       "text": "It rained heavily."
+      },
+      {
+       "id": "c",
+       "text": "We stayed indoors."
+      },
+      {
+       "id": "d",
+       "text": "The rain stopped."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It has no complete main clause."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Reading Comprehension Skills",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Comprehension means understanding a passage deeply enough to find facts, follow events and explain ideas in your own words.",
+    "learning_objectives": [
+     "Skim for the main idea and scan for details",
+     "Answer literal questions from evidence in the passage",
+     "Use context clues to work out word meanings"
+    ],
+    "sections": [
+     {
+      "heading": "Skim and scan",
+      "body": "Skimming means reading quickly for the general idea, while scanning means searching for a particular name, date or detail. Before reading closely, look at the title and first sentences. During a test, read the questions first so you know what information to hunt for in the passage."
+     },
+     {
+      "heading": "Evidence-based answers",
+      "body": "Literal questions ask for information stated directly. Locate the relevant line, then answer briefly in your own words rather than copying a whole paragraph. If a question asks why, look for cause words such as because, so and therefore near the event."
+     },
+     {
+      "heading": "Context clues",
+      "body": "An unfamiliar word can often be understood from examples, synonyms, opposites or explanations around it. In 'The road was treacherous, slippery and dangerous after rain,' the nearby words show treacherous means dangerous. Substitute your guessed meaning to check that the sentence still makes sense."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Skimming",
+      "definition": "Reading quickly for the general idea."
+     },
+     {
+      "term": "Scanning",
+      "definition": "Searching for specific information."
+     },
+     {
+      "term": "Context clue",
+      "definition": "A hint in surrounding words to a meaning."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Passage says: 'Musa planted groundnuts because rain was near.' Why did Musa plant?",
+     "steps": [
+      "Find because",
+      "It introduces the reason",
+      "Answer briefly"
+     ],
+     "answer": "Because rain was near."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Passage says: 'Musa planted groundnuts because rain was near.' Why did Musa plant?",
+      "steps": [
+       "Find because",
+       "It introduces the reason",
+       "Answer briefly"
+      ],
+      "answer": "Because rain was near."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Reading quickly for the main idea is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Scanning"
+      },
+      {
+       "id": "b",
+       "text": "Skimming"
+      },
+      {
+       "id": "c",
+       "text": "Memorising"
+      },
+      {
+       "id": "d",
+       "text": "Copying"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Skimming gives the general idea."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "To find a date in a passage, you should ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Scan"
+      },
+      {
+       "id": "b",
+       "text": "Guess"
+      },
+      {
+       "id": "c",
+       "text": "Skip"
+      },
+      {
+       "id": "d",
+       "text": "Summarise"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Scanning searches for a specific detail."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'The parched land was dry and cracked.' Parched means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Wet"
+      },
+      {
+       "id": "b",
+       "text": "Dry"
+      },
+      {
+       "id": "c",
+       "text": "Fertile"
+      },
+      {
+       "id": "d",
+       "text": "Green"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Dry and cracked are context clues."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Summary Writing Basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Summary writing tests whether you can select the main points of a passage about, for example, flooding in a Nigerian town and restate them briefly.",
+    "learning_objectives": [
+     "Identify main points and leave out examples",
+     "Paraphrase in your own words",
+     "Write a connected summary within a word limit"
+    ],
+    "sections": [
+     {
+      "heading": "Selecting main points",
+      "body": "Read the whole passage and note the topic sentence of each paragraph. Main points answer the question set; examples, statistics used only as illustration, repetitions and minor details are usually left out. Underline key ideas before writing so you do not simply copy long sentences."
+     },
+     {
+      "heading": "Paraphrasing",
+      "body": "Change both vocabulary and sentence structure while keeping the meaning exact. 'Many farmers lost their crops' can become 'Numerous farmers suffered crop losses.' Do not add your opinion, new facts or explanations that were not in the passage, however sensible they seem."
+     },
+     {
+      "heading": "Organising the summary",
+      "body": "Arrange points in the order of the passage and link them with words such as also, however and therefore. Count your words if a limit is given and keep to it. A good summary is clear, brief and complete, with no introduction such as 'The passage says.'"
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Summary",
+      "definition": "A brief restatement of main points."
+     },
+     {
+      "term": "Paraphrase",
+      "definition": "Restating an idea in different words."
+     },
+     {
+      "term": "Main point",
+      "definition": "An important idea, not a minor example."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Summarise: 'Rain fell for hours. Streets flooded, shops closed and buses stopped.'",
+     "steps": [
+      "Main point is flooding disrupted life",
+      "Examples are shops and buses",
+      "Keep it brief"
+     ],
+     "answer": "Heavy rain flooded streets and disrupted transport and business."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Summarise: 'Rain fell for hours. Streets flooded, shops closed and buses stopped.'",
+      "steps": [
+       "Main point is flooding disrupted life",
+       "Examples are shops and buses",
+       "Keep it brief"
+      ],
+      "answer": "Heavy rain flooded streets and disrupted transport and business."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A summary should contain ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Every example"
+      },
+      {
+       "id": "b",
+       "text": "Main points only"
+      },
+      {
+       "id": "c",
+       "text": "Your opinion"
+      },
+      {
+       "id": "d",
+       "text": "Copied sentences"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Summaries select main points."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Paraphrasing means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Copying exactly"
+      },
+      {
+       "id": "b",
+       "text": "Using your own words"
+      },
+      {
+       "id": "c",
+       "text": "Adding facts"
+      },
+      {
+       "id": "d",
+       "text": "Writing longer"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Meaning stays, wording changes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which should be omitted?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Central idea"
+      },
+      {
+       "id": "b",
+       "text": "Repeated detail"
+      },
+      {
+       "id": "c",
+       "text": "Answer to the question"
+      },
+      {
+       "id": "d",
+       "text": "Cause of an event"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Repetition is not a main point."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Narrative Writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A narrative tells a story with a beginning, a problem, rising action and an ending, whether set in a village, a city school or a busy motor park.",
+    "learning_objectives": [
+     "Plan a story with setting, characters and conflict",
+     "Use past tense and dialogue correctly",
+     "Write a satisfying ending linked to the beginning"
+    ],
+    "sections": [
+     {
+      "heading": "Planning the plot",
+      "body": "Decide who the main character is, where and when events happen, and what problem must be solved. A simple plan has an opening, complications that build tension, a climax and a resolution. Events must follow logically; a surprise ending should still grow out of earlier clues."
+     },
+     {
+      "heading": "Telling the story",
+      "body": "Use mainly past tense for completed events: 'We walked to the river.' Show feelings through actions rather than only naming them: trembling hands suggest fear. Dialogue needs a new paragraph for each speaker and punctuation inside the quotation marks: 'Hurry,' said Ada."
+     },
+     {
+      "heading": "Strong endings",
+      "body": "End by resolving the main problem and showing what the character learned or how life changed. Avoid 'Then I woke up' unless the dream was prepared for, and do not introduce a brand-new character at the end to solve everything suddenly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Narrative",
+      "definition": "A story of connected events."
+     },
+     {
+      "term": "Climax",
+      "definition": "The most tense turning point of a story."
+     },
+     {
+      "term": "Dialogue",
+      "definition": "Conversation between characters."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Plan a story about a lost school bag.",
+     "steps": [
+      "Opening: bag left in bus",
+      "Problem: books needed for test",
+      "Ending: driver returns it"
+     ],
+     "answer": "Opening-problem-resolution plan is complete."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan a story about a lost school bag.",
+      "steps": [
+       "Opening: bag left in bus",
+       "Problem: books needed for test",
+       "Ending: driver returns it"
+      ],
+      "answer": "Opening-problem-resolution plan is complete."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The climax is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "The opening"
+      },
+      {
+       "id": "b",
+       "text": "The most tense point"
+      },
+      {
+       "id": "c",
+       "text": "The title"
+      },
+      {
+       "id": "d",
+       "text": "The moral only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It is the turning point."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Dialogue punctuation: choose correct.",
+     "options": [
+      {
+       "id": "a",
+       "text": "'Come here' she said."
+      },
+      {
+       "id": "b",
+       "text": "'Come here,' she said."
+      },
+      {
+       "id": "c",
+       "text": "Come here, she said."
+      },
+      {
+       "id": "d",
+       "text": "'Come here she said.'"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Comma goes inside closing quote."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Most narrative events are told in ___ tense.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Future"
+      },
+      {
+       "id": "b",
+       "text": "Past"
+      },
+      {
+       "id": "c",
+       "text": "Present continuous"
+      },
+      {
+       "id": "d",
+       "text": "Imperative"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Completed events use past tense."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Descriptive Writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Descriptive writing paints a picture with words, so a reader can almost smell roasted corn by the roadside or hear rain on a zinc roof.",
+    "learning_objectives": [
+     "Use the five senses in description",
+     "Use similes, metaphors and precise adjectives",
+     "Organise description in a clear order"
+    ],
+    "sections": [
+     {
+      "heading": "Using the senses",
+      "body": "Good description appeals to sight, sound, smell, taste and touch. Instead of 'The market was noisy,' write about traders calling prices, grinding machines humming and the smell of pepper and smoked fish. Specific details convince the reader far better than vague words like nice and good."
+     },
+     {
+      "heading": "Figurative language",
+      "body": "A simile compares using like or as: 'Her smile was as bright as morning sun.' A metaphor says one thing is another: 'The classroom was a beehive.' Personification gives human qualities to things: 'The wind whispered through the neem trees.' Use these sparingly so they stay fresh."
+     },
+     {
+      "heading": "Organisation",
+      "body": "Describe in a logical order, such as from general view to particular details, or from left to right. Group related details in paragraphs. End with an overall impression or feeling, so the description is more than a list of separate observations. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Simile",
+      "definition": "Comparison using like or as."
+     },
+     {
+      "term": "Metaphor",
+      "definition": "Comparison saying one thing is another."
+     },
+     {
+      "term": "Personification",
+      "definition": "Giving human qualities to non-human things."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Improve: 'The orange was nice.'",
+     "steps": [
+      "Add taste and touch",
+      "Use precise adjectives",
+      "Appeal to senses"
+     ],
+     "answer": "The ripe orange was sweet, juicy and cool in my hand."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Improve: 'The orange was nice.'",
+      "steps": [
+       "Add taste and touch",
+       "Use precise adjectives",
+       "Appeal to senses"
+      ],
+      "answer": "The ripe orange was sweet, juicy and cool in my hand."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "'As busy as a bee' is a ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Metaphor"
+      },
+      {
+       "id": "b",
+       "text": "Simile"
+      },
+      {
+       "id": "c",
+       "text": "Proverb"
+      },
+      {
+       "id": "d",
+       "text": "Command"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It uses as to compare."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which appeals to smell?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Red cloth"
+      },
+      {
+       "id": "b",
+       "text": "Smoked fish filled the air"
+      },
+      {
+       "id": "c",
+       "text": "Loud bell"
+      },
+      {
+       "id": "d",
+       "text": "Soft pillow"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Smoked fish is smelled."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'The sun smiled on us' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Personification"
+      },
+      {
+       "id": "b",
+       "text": "Simile"
+      },
+      {
+       "id": "c",
+       "text": "Alliteration only"
+      },
+      {
+       "id": "d",
+       "text": "Hyperbole only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "The sun is given a human action."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Informal Letter Writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "An informal letter lets you write warmly to a friend or relative, sharing news from school or home in a friendly tone.",
+    "learning_objectives": [
+     "Use the correct layout for an informal letter",
+     "Write in a friendly, conversational tone",
+     "Organise news into clear paragraphs"
+    ],
+    "sections": [
+     {
+      "heading": "Layout",
+      "body": "Write your address and the date at the top right. Begin with a greeting such as 'Dear Funmi,' then write your message in paragraphs. Close with 'Yours sincerely' or 'Your friend' followed by your name. Do not put a formal heading or title as in an official letter."
+     },
+     {
+      "heading": "Tone and content",
+      "body": "Use contractions and personal language because you know the reader: 'I have missed you.' Ask about the reader, share your news and respond to anything they wrote before. Keep the tone respectful, especially to an older relative, even though the letter is informal."
+     },
+     {
+      "heading": "Paragraphing",
+      "body": "Give each main topic its own paragraph: school news, family news, an invitation, then closing remarks. End by looking forward to a reply or meeting. Check spelling, punctuation and that the address and date are complete before submitting. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Informal letter",
+      "definition": "A friendly letter to someone known personally."
+     },
+     {
+      "term": "Layout",
+      "definition": "The arrangement of parts on the page."
+     },
+     {
+      "term": "Contraction",
+      "definition": "A shortened form such as I have to I've."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Write opening to a cousin after holidays.",
+     "steps": [
+      "Greet by name",
+      "Mention last meeting",
+      "State purpose"
+     ],
+     "answer": "Dear Tunde, I hope you are well after the holidays."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write opening to a cousin after holidays.",
+      "steps": [
+       "Greet by name",
+       "Mention last meeting",
+       "State purpose"
+      ],
+      "answer": "Dear Tunde, I hope you are well after the holidays."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "An informal letter is written to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "A bank manager"
+      },
+      {
+       "id": "b",
+       "text": "A friend"
+      },
+      {
+       "id": "c",
+       "text": "An employer"
+      },
+      {
+       "id": "d",
+       "text": "A ministry"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It is for personal contacts."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The writer's address goes at the ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bottom left"
+      },
+      {
+       "id": "b",
+       "text": "Top right"
+      },
+      {
+       "id": "c",
+       "text": "Centre"
+      },
+      {
+       "id": "d",
+       "text": "End only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It is placed top right with date."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A suitable closing is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Yours faithfully, sir"
+      },
+      {
+       "id": "b",
+       "text": "Your friend,"
+      },
+      {
+       "id": "c",
+       "text": "Dear Sir"
+      },
+      {
+       "id": "d",
+       "text": "To whom it may concern"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Your friend suits informal letters."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Synonyms, Antonyms and Homophones",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Vocabulary grows when you learn words with similar and opposite meanings, and words that sound alike but differ in spelling and meaning.",
+    "learning_objectives": [
+     "Identify synonyms and antonyms",
+     "Distinguish common homophones in context",
+     "Use new vocabulary accurately in sentences"
+    ],
+    "sections": [
+     {
+      "heading": "Synonyms and antonyms",
+      "body": "Synonyms have similar meanings: big, large, huge. Antonyms are opposites: hot and cold, brave and cowardly. Meaning depends on context; 'light' can mean not heavy or not dark, so its antonym may be heavy or dark. Choose the word that fits the sentence exactly."
+     },
+     {
+      "heading": "Homophones",
+      "body": "Homophones sound alike but have different spellings and meanings: their, there and they're; your and you're; to, too and two. 'Their books are over there; they're reading.' Reading the sentence aloud will not reveal the spelling, so check the meaning of each word."
+     },
+     {
+      "heading": "Building vocabulary",
+      "body": "Keep a notebook of new words with meanings and your own example sentences drawn from Nigerian life. Learn word families too: teach, teacher, teaching. Regular reading of stories and newspapers is the surest way to meet words repeatedly and remember them. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Synonym",
+      "definition": "A word with a similar meaning."
+     },
+     {
+      "term": "Antonym",
+      "definition": "A word with the opposite meaning."
+     },
+     {
+      "term": "Homophone",
+      "definition": "Words sounding alike with different meanings."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Complete: '___ going to ___ house over ___.'",
+     "steps": [
+      "They are = they're",
+      "Possession = their",
+      "Place = there"
+     ],
+     "answer": "They're going to their house over there."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: '___ going to ___ house over ___.'",
+      "steps": [
+       "They are = they're",
+       "Possession = their",
+       "Place = there"
+      ],
+      "answer": "They're going to their house over there."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The synonym of 'rapid' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Slow"
+      },
+      {
+       "id": "b",
+       "text": "Fast"
+      },
+      {
+       "id": "c",
+       "text": "Weak"
+      },
+      {
+       "id": "d",
+       "text": "Late"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Rapid means fast."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The antonym of 'ancient' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Old"
+      },
+      {
+       "id": "b",
+       "text": "Modern"
+      },
+      {
+       "id": "c",
+       "text": "Weak"
+      },
+      {
+       "id": "d",
+       "text": "Early"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Modern opposes ancient."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Choose: 'I have ___ pencils.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "to"
+      },
+      {
+       "id": "b",
+       "text": "too"
+      },
+      {
+       "id": "c",
+       "text": "two"
+      },
+      {
+       "id": "d",
+       "text": "tow"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Two is the number."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Subject-Verb Concord",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Concord means the subject and verb agree in number, so 'the pupils are' and 'each pupil is' are both correct for different reasons.",
+    "learning_objectives": [
+     "Apply concord with singular and plural subjects",
+     "Handle indefinite pronouns and collective nouns",
+     "Avoid errors from intervening phrases"
+    ],
+    "sections": [
+     {
+      "heading": "Basic agreement",
+      "body": "A singular subject takes a singular verb: 'The teacher explains.' A plural subject takes a plural verb: 'The teachers explain.' Words between subject and verb do not change agreement: 'The box of oranges is heavy,' because the subject is box, not oranges."
+     },
+     {
+      "heading": "Indefinite pronouns",
+      "body": "Each, every, everyone, somebody and neither are singular: 'Everyone is present.' Both, few and many are plural. Some, all and most depend on the noun that follows: 'Some of the water is gone' but 'Some of the boys are gone.' Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Collective and joined subjects",
+      "body": "A collective noun is usually singular when the group acts as one: 'The team is winning.' Subjects joined by and are plural: 'Ada and Bello are friends.' With or or nor, the verb agrees with the nearer subject: 'Neither the boys nor the girl is ready.'"
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Concord",
+      "definition": "Agreement between subject and verb."
+     },
+     {
+      "term": "Subject",
+      "definition": "The person or thing the sentence is about."
+     },
+     {
+      "term": "Collective noun",
+      "definition": "A group named as one unit."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Complete: 'The list of names ___ on the table.'",
+     "steps": [
+      "Subject is list",
+      "List is singular",
+      "Ignore of names"
+     ],
+     "answer": "is."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: 'The list of names ___ on the table.'",
+      "steps": [
+       "Subject is list",
+       "List is singular",
+       "Ignore of names"
+      ],
+      "answer": "is."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "'Each of the girls ___ a book.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "have"
+      },
+      {
+       "id": "b",
+       "text": "has"
+      },
+      {
+       "id": "c",
+       "text": "are having"
+      },
+      {
+       "id": "d",
+       "text": "were"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Each is singular."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'The team ___ celebrating.' (as one unit)",
+     "options": [
+      {
+       "id": "a",
+       "text": "is"
+      },
+      {
+       "id": "b",
+       "text": "are"
+      },
+      {
+       "id": "c",
+       "text": "were"
+      },
+      {
+       "id": "d",
+       "text": "be"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Team acts as one unit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'Neither Musa nor his friends ___ here.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "is"
+      },
+      {
+       "id": "b",
+       "text": "are"
+      },
+      {
+       "id": "c",
+       "text": "was"
+      },
+      {
+       "id": "d",
+       "text": "has"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Verb agrees with nearer plural friends."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Past and Future Tenses",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Past and future tenses let us report what happened during last term and make plans for the coming holidays accurately.",
+    "learning_objectives": [
+     "Form simple past and past continuous tenses",
+     "Use will and going to for future plans",
+     "Use present perfect for recent actions with present results"
+    ],
+    "sections": [
+     {
+      "heading": "Simple past and continuous",
+      "body": "The simple past shows completed actions: 'We visited the museum yesterday.' Regular verbs add -ed; irregular verbs change form: go-went, teach-taught. The past continuous, was or were plus -ing, shows an action in progress when another happened: 'I was reading when the bell rang.'"
+     },
+     {
+      "heading": "Future forms",
+      "body": "Use will for decisions and promises: 'I will help you.' Use going to for plans already made: 'We are going to plant trees on Saturday.' Timetables can use simple present: 'The train leaves at six.' Choose the form that matches how certain and planned the event is."
+     },
+     {
+      "heading": "Present perfect",
+      "body": "Form the present perfect with has or have plus the past participle: 'She has finished her homework.' Use it for actions with present results or unspecified time, with words like already, just, ever and since. Do not use it with a finished time such as yesterday."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Past continuous",
+      "definition": "Action in progress at a past time."
+     },
+     {
+      "term": "Present perfect",
+      "definition": "Has or have plus past participle."
+     },
+     {
+      "term": "Irregular verb",
+      "definition": "A verb not forming past with -ed."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Complete: 'I ___ my key, so I cannot enter.'",
+     "steps": [
+      "Recent action with result",
+      "Use have lost",
+      "Present perfect"
+     ],
+     "answer": "have lost."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: 'I ___ my key, so I cannot enter.'",
+      "steps": [
+       "Recent action with result",
+       "Use have lost",
+       "Present perfect"
+      ],
+      "answer": "have lost."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Past tense of 'teach' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Teached"
+      },
+      {
+       "id": "b",
+       "text": "Taught"
+      },
+      {
+       "id": "c",
+       "text": "Teaching"
+      },
+      {
+       "id": "d",
+       "text": "Teaches"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Teach is irregular."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'She was cooking when I arrived.' Tense of was cooking?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Simple past"
+      },
+      {
+       "id": "b",
+       "text": "Past continuous"
+      },
+      {
+       "id": "c",
+       "text": "Future"
+      },
+      {
+       "id": "d",
+       "text": "Present perfect"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Was plus -ing is past continuous."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "For a plan already made: 'We ___ visit Grandma on Sunday.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "are going to"
+      },
+      {
+       "id": "b",
+       "text": "goes"
+      },
+      {
+       "id": "c",
+       "text": "went"
+      },
+      {
+       "id": "d",
+       "text": "gone"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Going to shows a prior plan."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Prepositions and Conjunctions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Prepositions show relationships of place, time and direction, while conjunctions join words and clauses into clear, flowing sentences.",
+    "learning_objectives": [
+     "Use prepositions of time, place and movement",
+     "Join clauses with coordinating conjunctions",
+     "Use subordinating conjunctions for reason, time and contrast"
+    ],
+    "sections": [
+     {
+      "heading": "Prepositions",
+      "body": "At, in and on show time and place: at noon, in June, on Monday; at school, in Lagos, on the table. Movement prepositions include to, into, across and through: 'She walked across the bridge.' Some verbs pair with fixed prepositions: depend on, interested in, good at."
+     },
+     {
+      "heading": "Coordinating conjunctions",
+      "body": "And adds, but contrasts, or gives choice, so shows result and yet shows contrast. Join equal clauses: 'It rained, so the match stopped.' Avoid starting too many sentences with and; combine short sentences to make writing flow smoothly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Subordinating conjunctions",
+      "body": "Because, although, when, if, since and while introduce dependent clauses. 'Although he was tired, he finished the work.' The dependent clause cannot stand alone. Place a comma after it when it comes first, but usually not when it follows the main clause."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Preposition",
+      "definition": "A word showing relationship between words."
+     },
+     {
+      "term": "Conjunction",
+      "definition": "A word joining words or clauses."
+     },
+     {
+      "term": "Dependent clause",
+      "definition": "A clause that cannot stand alone."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Complete: 'She is good ___ Mathematics but weak ___ English.'",
+     "steps": [
+      "Good at",
+      "Weak in",
+      "Fixed pairs"
+     ],
+     "answer": "at; in."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: 'She is good ___ Mathematics but weak ___ English.'",
+      "steps": [
+       "Good at",
+       "Weak in",
+       "Fixed pairs"
+      ],
+      "answer": "at; in."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "'The meeting is ___ Monday.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "in"
+      },
+      {
+       "id": "b",
+       "text": "at"
+      },
+      {
+       "id": "c",
+       "text": "on"
+      },
+      {
+       "id": "d",
+       "text": "by"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Days take on."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which conjunction shows contrast?",
+     "options": [
+      {
+       "id": "a",
+       "text": "And"
+      },
+      {
+       "id": "b",
+       "text": "But"
+      },
+      {
+       "id": "c",
+       "text": "So"
+      },
+      {
+       "id": "d",
+       "text": "Or"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "But introduces contrast."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'___ it was late, we continued.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "Although"
+      },
+      {
+       "id": "b",
+       "text": "Because of"
+      },
+      {
+       "id": "c",
+       "text": "And"
+      },
+      {
+       "id": "d",
+       "text": "So"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Although shows contrast."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Active and Passive Voice",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "In active voice the doer acts, while in passive voice the receiver of the action comes first, as in official reports and science writing.",
+    "learning_objectives": [
+     "Identify active and passive sentences",
+     "Change active sentences to passive correctly",
+     "Choose voice to suit purpose and emphasis"
+    ],
+    "sections": [
+     {
+      "heading": "Recognising voice",
+      "body": "In 'The prefect rang the bell,' the subject does the action: active voice. In 'The bell was rung by the prefect,' the subject receives the action: passive voice. Passive sentences contain a form of be plus a past participle, and the doer may be omitted."
+     },
+     {
+      "heading": "Changing voice",
+      "body": "Move the object to the front, use the correct form of be for the tense, add the past participle, then add by plus the original subject if needed. 'Farmers harvest yams' becomes 'Yams are harvested by farmers.' Keep the tense unchanged during conversion."
+     },
+     {
+      "heading": "Choosing voice",
+      "body": "Use active voice for clear, lively writing. Use passive when the doer is unknown or unimportant: 'The window was broken,' or in science: 'The mixture was heated.' Too many passive sentences make writing dull and hide responsibility. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Active voice",
+      "definition": "Subject performs the action."
+     },
+     {
+      "term": "Passive voice",
+      "definition": "Subject receives the action."
+     },
+     {
+      "term": "Past participle",
+      "definition": "Verb form used after has, have or be."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Change to passive: 'The teacher marked the scripts.'",
+     "steps": [
+      "Object scripts first",
+      "Past tense: were marked",
+      "By the teacher"
+     ],
+     "answer": "The scripts were marked by the teacher."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Change to passive: 'The teacher marked the scripts.'",
+      "steps": [
+       "Object scripts first",
+       "Past tense: were marked",
+       "By the teacher"
+      ],
+      "answer": "The scripts were marked by the teacher."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is passive?",
+     "options": [
+      {
+       "id": "a",
+       "text": "She wrote a letter."
+      },
+      {
+       "id": "b",
+       "text": "A letter was written by her."
+      },
+      {
+       "id": "c",
+       "text": "She is writing."
+      },
+      {
+       "id": "d",
+       "text": "Write a letter."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Letter receives the action."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Passive of 'They build houses' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Houses are built by them."
+      },
+      {
+       "id": "b",
+       "text": "Houses built them."
+      },
+      {
+       "id": "c",
+       "text": "Houses are build."
+      },
+      {
+       "id": "d",
+       "text": "They are built houses."
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Are plus built, present tense kept."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Passive is useful when ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Doer is unknown"
+      },
+      {
+       "id": "b",
+       "text": "Writing a story"
+      },
+      {
+       "id": "c",
+       "text": "Giving commands"
+      },
+      {
+       "id": "d",
+       "text": "Asking questions"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "The doer need not be named."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Direct and Indirect Speech",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Reporting speech accurately matters when you retell what a teacher, parent or friend said without using their exact words.",
+    "learning_objectives": [
+     "Punctuate direct speech correctly",
+     "Change pronouns and time words in indirect speech",
+     "Report questions and commands accurately"
+    ],
+    "sections": [
+     {
+      "heading": "Direct speech",
+      "body": "Direct speech gives exact words in quotation marks: 'I am ready,' said Bola. Capitalise the first quoted word and place commas and full stops inside the closing quote in the style taught. Start a new paragraph when the speaker changes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Indirect statements",
+      "body": "Remove quotation marks, add that if helpful, and usually move the tense one step back: 'I am ready' becomes 'Bola said that she was ready.' Pronouns change to suit the reporter, and time words shift: today becomes that day, tomorrow becomes the next day."
+     },
+     {
+      "heading": "Questions and commands",
+      "body": "Report yes-no questions with if or whether: 'She asked if I was ready.' Wh-questions keep the question word but use statement order: 'He asked where I lived.' Commands use told plus to: 'The teacher told us to sit down.' Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Direct speech",
+      "definition": "Exact words in quotation marks."
+     },
+     {
+      "term": "Indirect speech",
+      "definition": "Reported words without quotation marks."
+     },
+     {
+      "term": "Reporting verb",
+      "definition": "A verb such as said, asked or told."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Report: Ada said, 'I will come tomorrow.'",
+     "steps": [
+      "I becomes she",
+      "Will becomes would",
+      "Tomorrow becomes the next day"
+     ],
+     "answer": "Ada said that she would come the next day."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Report: Ada said, 'I will come tomorrow.'",
+      "steps": [
+       "I becomes she",
+       "Will becomes would",
+       "Tomorrow becomes the next day"
+      ],
+      "answer": "Ada said that she would come the next day."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Indirect: He said, 'I am busy.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "He said he is busy."
+      },
+      {
+       "id": "b",
+       "text": "He said that he was busy."
+      },
+      {
+       "id": "c",
+       "text": "He said I was busy."
+      },
+      {
+       "id": "d",
+       "text": "He told busy."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Tense moves back, pronoun changes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Report: 'Are you ready?' she asked.",
+     "options": [
+      {
+       "id": "a",
+       "text": "She asked if I was ready."
+      },
+      {
+       "id": "b",
+       "text": "She asked was I ready."
+      },
+      {
+       "id": "c",
+       "text": "She asked that ready."
+      },
+      {
+       "id": "d",
+       "text": "She said ready?"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Yes-no questions use if."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Report command: 'Sit down,' the teacher said to us.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Teacher told us sit."
+      },
+      {
+       "id": "b",
+       "text": "Teacher told us to sit down."
+      },
+      {
+       "id": "c",
+       "text": "Teacher said sit down us."
+      },
+      {
+       "id": "d",
+       "text": "Teacher asked sit."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Told plus to-infinitive."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Comprehension: Inference",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Inference means reading between the lines, using clues in a passage and your own knowledge to understand what is not stated directly.",
+    "learning_objectives": [
+     "Distinguish literal from inferential questions",
+     "Support inferences with textual evidence",
+     "Identify mood, attitude and implied meaning"
+    ],
+    "sections": [
+     {
+      "heading": "What inference is",
+      "body": "A literal answer is copied from the text; an inference is a sensible conclusion from clues. If a character's hands shake and she avoids eye contact, we infer she is nervous or hiding something, even if the writer never uses those words."
+     },
+     {
+      "heading": "Using evidence",
+      "body": "Every inference should point back to evidence: quote or paraphrase the clue and explain what it suggests. Avoid wild guesses that ignore the passage. In examinations, phrases like 'What can we conclude?' and 'How do we know?' signal inference questions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Mood and attitude",
+      "body": "Word choice reveals mood: dark clouds and silence create tension; bright colours and laughter create joy. A writer's attitude may be admiring, critical or humorous. Look at adjectives, comparisons and the details selected or left out. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Inference",
+      "definition": "A conclusion drawn from clues."
+     },
+     {
+      "term": "Evidence",
+      "definition": "Details from the text supporting an answer."
+     },
+     {
+      "term": "Mood",
+      "definition": "The feeling created in the reader."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "'Tunde kept glancing at the clock and tapping his foot.' Infer his feeling.",
+     "steps": [
+      "Clues: glancing, tapping",
+      "Suggests impatience",
+      "Support with evidence"
+     ],
+     "answer": "He is impatient or anxious."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "'Tunde kept glancing at the clock and tapping his foot.' Infer his feeling.",
+      "steps": [
+       "Clues: glancing, tapping",
+       "Suggests impatience",
+       "Support with evidence"
+      ],
+      "answer": "He is impatient or anxious."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "An inference is based on ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Guessing only"
+      },
+      {
+       "id": "b",
+       "text": "Clues in the text"
+      },
+      {
+       "id": "c",
+       "text": "The title only"
+      },
+      {
+       "id": "d",
+       "text": "Your opinion only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Clues support conclusions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'She slammed the door and muttered.' She is probably ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Joyful"
+      },
+      {
+       "id": "b",
+       "text": "Angry"
+      },
+      {
+       "id": "c",
+       "text": "Sleepy"
+      },
+      {
+       "id": "d",
+       "text": "Hungry"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Slamming suggests anger."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which question needs inference?",
+     "options": [
+      {
+       "id": "a",
+       "text": "What is her name?"
+      },
+      {
+       "id": "b",
+       "text": "How do we know she is kind?"
+      },
+      {
+       "id": "c",
+       "text": "Where does she live?"
+      },
+      {
+       "id": "d",
+       "text": "How old is she?"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It requires clues and conclusion."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Formal Letter Writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Formal letters to principals, officials and companies must be polite, clear and correctly laid out to be taken seriously.",
+    "learning_objectives": [
+     "Use formal letter layout with addresses and heading",
+     "Write polite, precise official language",
+     "State purpose, details and requested action clearly"
+    ],
+    "sections": [
+     {
+      "heading": "Layout",
+      "body": "Write your address and date at top right, the receiver's address at left below, then 'Dear Sir/Madam,' a heading in capital letters, the body, and close with 'Yours faithfully' if you began Dear Sir/Madam, or 'Yours sincerely' if you used a name. Sign above your full name."
+     },
+     {
+      "heading": "Language and tone",
+      "body": "Use full forms, not contractions, and polite expressions: 'I wish to apply for...' and 'I shall be grateful if...' Avoid slang, jokes and overly familiar language. Be brief but complete; officials are busy and value letters that come to the point quickly."
+     },
+     {
+      "heading": "Structure",
+      "body": "The first paragraph states your purpose. Middle paragraphs give necessary details in logical order. The final paragraph states what action you request and thanks the reader. Check names, dates and spelling carefully, as errors damage your credibility. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Formal letter",
+      "definition": "An official letter to an authority or organisation."
+     },
+     {
+      "term": "Heading",
+      "definition": "A short line stating the letter's subject."
+     },
+     {
+      "term": "Yours faithfully",
+      "definition": "Closing used with Dear Sir or Madam."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Write heading for requesting permission to use hall.",
+     "steps": [
+      "State action",
+      "Name facility",
+      "Keep brief"
+     ],
+     "answer": "REQUEST FOR PERMISSION TO USE THE SCHOOL HALL."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write heading for requesting permission to use hall.",
+      "steps": [
+       "State action",
+       "Name facility",
+       "Keep brief"
+      ],
+      "answer": "REQUEST FOR PERMISSION TO USE THE SCHOOL HALL."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Close a letter beginning 'Dear Sir,' with ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Your friend"
+      },
+      {
+       "id": "b",
+       "text": "Yours faithfully"
+      },
+      {
+       "id": "c",
+       "text": "Yours sincerely, Ada"
+      },
+      {
+       "id": "d",
+       "text": "Best wishes"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Dear Sir pairs with Yours faithfully."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The receiver's address is written ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Top right"
+      },
+      {
+       "id": "b",
+       "text": "Below writer's address on left"
+      },
+      {
+       "id": "c",
+       "text": "At the end"
+      },
+      {
+       "id": "d",
+       "text": "In the heading"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It goes on the left."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is formal?",
+     "options": [
+      {
+       "id": "a",
+       "text": "I wanna ask"
+      },
+      {
+       "id": "b",
+       "text": "I wish to request"
+      },
+      {
+       "id": "c",
+       "text": "Hey sir"
+      },
+      {
+       "id": "d",
+       "text": "Thanks a lot!!!"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Full polite form is formal."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Argumentative Writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Argumentative writing presents a position on issues such as whether phones should be allowed in school, supported by reasons and evidence.",
+    "learning_objectives": [
+     "State a clear position in the introduction",
+     "Support points with reasons and examples",
+     "Answer opposing views and conclude firmly"
+    ],
+    "sections": [
+     {
+      "heading": "Taking a position",
+      "body": "Choose one side and state it clearly in the introduction: 'Mobile phones should not be allowed during lessons.' Do not sit on the fence. Briefly preview your main reasons so the reader knows the direction of your argument. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Building points",
+      "body": "Give each main point its own paragraph: point, explanation and example. 'Phones distract pupils. A ringing phone breaks concentration, and pupils may check messages instead of listening.' Use linking words such as firstly, furthermore and consequently to guide the reader. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Counter-argument and conclusion",
+      "body": "Acknowledge the other side fairly, then answer it: 'Although phones help in emergencies, the school office can pass urgent messages.' Conclude by restating your position strongly without introducing new points. Respectful language persuades better than insults. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Argument",
+      "definition": "Reasons given to support a position."
+     },
+     {
+      "term": "Counter-argument",
+      "definition": "An opposing view considered and answered."
+     },
+     {
+      "term": "Evidence",
+      "definition": "Facts or examples supporting a point."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Plan argument: school uniforms are good.",
+     "steps": [
+      "Position stated",
+      "Points: equality, identity, cost",
+      "Answer opposition"
+     ],
+     "answer": "Clear position with three supported points."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan argument: school uniforms are good.",
+      "steps": [
+       "Position stated",
+       "Points: equality, identity, cost",
+       "Answer opposition"
+      ],
+      "answer": "Clear position with three supported points."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "An argumentative essay must ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tell a story"
+      },
+      {
+       "id": "b",
+       "text": "Take a clear position"
+      },
+      {
+       "id": "c",
+       "text": "Describe a place"
+      },
+      {
+       "id": "d",
+       "text": "List events"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It argues one side."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A counter-argument is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Your conclusion"
+      },
+      {
+       "id": "b",
+       "text": "The opposing view"
+      },
+      {
+       "id": "c",
+       "text": "An example"
+      },
+      {
+       "id": "d",
+       "text": "The title"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It presents the other side."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which linking word adds a point?",
+     "options": [
+      {
+       "id": "a",
+       "text": "However"
+      },
+      {
+       "id": "b",
+       "text": "Furthermore"
+      },
+      {
+       "id": "c",
+       "text": "Finally only"
+      },
+      {
+       "id": "d",
+       "text": "Although"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Furthermore adds support."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Figures of Speech",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Figures of speech make language vivid in poems, songs and everyday Nigerian speech, from proverbs to praise names.",
+    "learning_objectives": [
+     "Identify simile, metaphor and personification",
+     "Recognise hyperbole, irony and alliteration",
+     "Explain the effect of figurative language"
+    ],
+    "sections": [
+     {
+      "heading": "Comparison figures",
+      "body": "A simile uses like or as; a metaphor states identity; personification gives human qualities to things. 'Time is a thief' is a metaphor suggesting time steals our moments. Always explain what quality is being compared, not merely name the figure. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Exaggeration and irony",
+      "body": "Hyperbole exaggerates for effect: 'I have told you a million times.' Irony says the opposite of what is meant, as when rain ruins a picnic and someone says, 'What lovely weather!' Context and tone reveal the true meaning. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sound devices",
+      "body": "Alliteration repeats initial consonant sounds: 'Peter picked peppers.' Onomatopoeia imitates sounds: buzz, hiss, splash. These devices make lines musical and memorable, which is why they are common in poetry, advertisements and tongue twisters. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hyperbole",
+      "definition": "Deliberate exaggeration for effect."
+     },
+     {
+      "term": "Irony",
+      "definition": "Saying the opposite of what is meant."
+     },
+     {
+      "term": "Alliteration",
+      "definition": "Repetition of initial consonant sounds."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Identify: 'The classroom was a zoo.'",
+     "steps": [
+      "No like or as",
+      "Classroom called a zoo",
+      "Metaphor"
+     ],
+     "answer": "Metaphor: it suggests noise and disorder."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Identify: 'The classroom was a zoo.'",
+      "steps": [
+       "No like or as",
+       "Classroom called a zoo",
+       "Metaphor"
+      ],
+      "answer": "Metaphor: it suggests noise and disorder."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "'I am so hungry I could eat a cow' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Simile"
+      },
+      {
+       "id": "b",
+       "text": "Hyperbole"
+      },
+      {
+       "id": "c",
+       "text": "Irony"
+      },
+      {
+       "id": "d",
+       "text": "Alliteration"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It exaggerates hunger."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'Buzz' is an example of ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Onomatopoeia"
+      },
+      {
+       "id": "b",
+       "text": "Metaphor"
+      },
+      {
+       "id": "c",
+       "text": "Irony"
+      },
+      {
+       "id": "d",
+       "text": "Simile"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It imitates the sound."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'Silly snakes slither' shows ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Personification"
+      },
+      {
+       "id": "b",
+       "text": "Alliteration"
+      },
+      {
+       "id": "c",
+       "text": "Hyperbole"
+      },
+      {
+       "id": "d",
+       "text": "Irony"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Initial s sounds repeat."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Oral English: Sounds of English",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Clear pronunciation helps listeners across Nigeria understand you, and oral English tests check vowels, consonants and stress.",
+    "learning_objectives": [
+     "Distinguish short and long vowel sounds",
+     "Identify consonant sounds and silent letters",
+     "Place word stress correctly"
+    ],
+    "sections": [
+     {
+      "heading": "Vowel sounds",
+      "body": "English has short vowels as in ship, bed and cup, and long vowels as in sheep, bird and cart. Ship and sheep differ only in vowel length and quality, yet meaning changes completely. Listen carefully and practise minimal pairs such as full and fool."
+     },
+     {
+      "heading": "Consonants and silent letters",
+      "body": "Consonants include sounds written with letters that may be silent: knight has silent k, write has silent w, and listen has silent t. The letters th make two sounds: voiced in this and voiceless in think. Pronunciation must be learned word by word, not guessed from spelling alone."
+     },
+     {
+      "heading": "Stress",
+      "body": "Stress is the extra force on one syllable: PHOtograph but phoTOgraphy. Wrong stress can make a word hard to recognise. In sentences, content words such as nouns and main verbs are stressed more than small grammar words. Mark stress in your notebook when learning new vocabulary."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Vowel",
+      "definition": "A speech sound made with open vocal tract."
+     },
+     {
+      "term": "Consonant",
+      "definition": "A speech sound made with some obstruction."
+     },
+     {
+      "term": "Stress",
+      "definition": "Extra force on a syllable."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Distinguish ship and sheep.",
+     "steps": [
+      "Ship has short vowel",
+      "Sheep has long vowel",
+      "Meaning differs"
+     ],
+     "answer": "Ship /short/, sheep /long/."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Distinguish ship and sheep.",
+      "steps": [
+       "Ship has short vowel",
+       "Sheep has long vowel",
+       "Meaning differs"
+      ],
+      "answer": "Ship /short/, sheep /long/."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which pair differs in vowel length?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ship/sheep"
+      },
+      {
+       "id": "b",
+       "text": "Cat/dog"
+      },
+      {
+       "id": "c",
+       "text": "Run/walk"
+      },
+      {
+       "id": "d",
+       "text": "Big/small"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Ship and sheep are minimal pairs."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The silent letter in 'knight' is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "N"
+      },
+      {
+       "id": "b",
+       "text": "K"
+      },
+      {
+       "id": "c",
+       "text": "G"
+      },
+      {
+       "id": "d",
+       "text": "T"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "K is not pronounced."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Stress in 'photograph' falls on ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "First syllable"
+      },
+      {
+       "id": "b",
+       "text": "Second"
+      },
+      {
+       "id": "c",
+       "text": "Third"
+      },
+      {
+       "id": "d",
+       "text": "None"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "PHOtograph."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Clauses and Complex Sentences",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Complex sentences join a main clause to dependent clauses, allowing JSS3 writers to express cause, time, condition and contrast precisely.",
+    "learning_objectives": [
+     "Identify main and subordinate clauses",
+     "Form complex sentences with subordinators",
+     "Use relative clauses to add information"
+    ],
+    "sections": [
+     {
+      "heading": "Main and subordinate clauses",
+      "body": "A main clause can stand alone: 'We stayed indoors.' A subordinate clause depends on it: 'because it was raining.' Joined together they form a complex sentence. The subordinating conjunction signals the relationship: because for reason, when for time, although for contrast. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Relative clauses",
+      "body": "Relative clauses begin with who, whom, whose, which or that and describe a noun: 'The girl who won the prize is my sister.' Use who for people, which for things and whose for possession. Defining clauses identify which person or thing; extra-information clauses are separated by commas."
+     },
+     {
+      "heading": "Variety and accuracy",
+      "body": "Mix simple, compound and complex sentences to keep writing interesting. Avoid fragments beginning with because or although standing alone. Check that every complex sentence contains at least one main clause that could stand by itself. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Clause",
+      "definition": "A group of words with subject and verb."
+     },
+     {
+      "term": "Subordinate clause",
+      "definition": "A dependent clause."
+     },
+     {
+      "term": "Relative clause",
+      "definition": "A clause describing a noun."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Join: 'He was ill. He came to school.' (contrast)",
+     "steps": [
+      "Use although",
+      "Although he was ill",
+      "Main clause: he came"
+     ],
+     "answer": "Although he was ill, he came to school."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Join: 'He was ill. He came to school.' (contrast)",
+      "steps": [
+       "Use although",
+       "Although he was ill",
+       "Main clause: he came"
+      ],
+      "answer": "Although he was ill, he came to school."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a subordinate clause?",
+     "options": [
+      {
+       "id": "a",
+       "text": "We left early."
+      },
+      {
+       "id": "b",
+       "text": "Because we left early"
+      },
+      {
+       "id": "c",
+       "text": "The bell rang."
+      },
+      {
+       "id": "d",
+       "text": "She smiled."
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It cannot stand alone."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'The book ___ I bought is new.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "who"
+      },
+      {
+       "id": "b",
+       "text": "which"
+      },
+      {
+       "id": "c",
+       "text": "whose"
+      },
+      {
+       "id": "d",
+       "text": "whom"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Which refers to a thing."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A complex sentence contains ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "One clause only"
+      },
+      {
+       "id": "b",
+       "text": "Main plus subordinate clause"
+      },
+      {
+       "id": "c",
+       "text": "No verb"
+      },
+      {
+       "id": "d",
+       "text": "Two questions"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It joins main and subordinate clauses."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Conditional Sentences",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Conditionals express real possibilities and imagined situations, from 'If it rains, we stay' to 'If I were rich, I would help.'",
+    "learning_objectives": [
+     "Form zero and first conditionals for real situations",
+     "Form second conditional for imagined situations",
+     "Use unless and provided that correctly"
+    ],
+    "sections": [
+     {
+      "heading": "Zero and first conditional",
+      "body": "The zero conditional states general truths: 'If you heat ice, it melts.' The first conditional predicts a real future result: 'If we revise, we will pass.' Use present tense in the if-clause, not will: say 'If he comes,' not 'If he will come.'"
+     },
+     {
+      "heading": "Second conditional",
+      "body": "The second conditional imagines unlikely or unreal situations: 'If I were the principal, I would build a library.' Use past tense in the if-clause and would plus verb in the result. Were is used for all persons in formal style: if I were, if she were."
+     },
+     {
+      "heading": "Other conditional words",
+      "body": "Unless means if not: 'Unless you hurry, you will be late.' Provided that and as long as set conditions: 'You may go provided that you return by five.' Keep the meaning clear and match tenses to how real the condition is. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Conditional",
+      "definition": "A sentence expressing a condition and result."
+     },
+     {
+      "term": "Zero conditional",
+      "definition": "General truth with if plus present."
+     },
+     {
+      "term": "Second conditional",
+      "definition": "Imagined situation with would."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Complete: 'If she ___ hard, she will succeed.'",
+     "steps": [
+      "Real future",
+      "Present in if-clause",
+      "studies"
+     ],
+     "answer": "studies."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Complete: 'If she ___ hard, she will succeed.'",
+      "steps": [
+       "Real future",
+       "Present in if-clause",
+       "studies"
+      ],
+      "answer": "studies."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "'If you heat water, it ___.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "boils"
+      },
+      {
+       "id": "b",
+       "text": "would boil"
+      },
+      {
+       "id": "c",
+       "text": "boiled"
+      },
+      {
+       "id": "d",
+       "text": "will boiled"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Zero conditional uses present."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'If I ___ you, I would apologise.'",
+     "options": [
+      {
+       "id": "a",
+       "text": "am"
+      },
+      {
+       "id": "b",
+       "text": "were"
+      },
+      {
+       "id": "c",
+       "text": "will be"
+      },
+      {
+       "id": "d",
+       "text": "be"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Second conditional uses were."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Unless means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "If"
+      },
+      {
+       "id": "b",
+       "text": "If not"
+      },
+      {
+       "id": "c",
+       "text": "Because"
+      },
+      {
+       "id": "d",
+       "text": "Although"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Unless equals if not."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Question Tags and Indirect Questions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Question tags check agreement in conversation, and indirect questions ask politely, both common in BECE lexis and structure.",
+    "learning_objectives": [
+     "Form question tags matching tense and polarity",
+     "Use special tags with let's, I am and imperatives",
+     "Form polite indirect questions"
+    ],
+    "sections": [
+     {
+      "heading": "Forming tags",
+      "body": "A positive statement takes a negative tag and vice versa: 'You are ready, aren't you?' 'She doesn't smoke, does she?' The tag uses the same auxiliary verb and tense as the statement, with a pronoun replacing the subject. Intonation shows whether you truly ask or merely expect agreement."
+     },
+     {
+      "heading": "Special cases",
+      "body": "With I am, the tag is aren't I: 'I am late, aren't I?' Let's takes shall we: 'Let's go, shall we?' Imperatives take will you or won't you: 'Close the door, will you?' Nobody, nothing and scarcely make a statement negative, so the tag is positive."
+     },
+     {
+      "heading": "Indirect questions",
+      "body": "Polite indirect questions use statement word order: 'Could you tell me where the library is?' not 'where is the library.' Begin with phrases like Do you know, Can you tell me or I wonder, then keep subject before verb in the embedded question."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Question tag",
+      "definition": "A short question added to a statement."
+     },
+     {
+      "term": "Polarity",
+      "definition": "Positive or negative form."
+     },
+     {
+      "term": "Indirect question",
+      "definition": "A polite embedded question."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Add tag: 'They have finished, ___?'",
+     "steps": [
+      "Positive statement",
+      "Negative tag",
+      "Auxiliary have"
+     ],
+     "answer": "haven't they?"
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Add tag: 'They have finished, ___?'",
+      "steps": [
+       "Positive statement",
+       "Negative tag",
+       "Auxiliary have"
+      ],
+      "answer": "haven't they?"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "'She is a teacher, ___?'",
+     "options": [
+      {
+       "id": "a",
+       "text": "isn't she"
+      },
+      {
+       "id": "b",
+       "text": "is she"
+      },
+      {
+       "id": "c",
+       "text": "doesn't she"
+      },
+      {
+       "id": "d",
+       "text": "aren't she"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Positive takes negative tag."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'Let's go, ___?'",
+     "options": [
+      {
+       "id": "a",
+       "text": "will we"
+      },
+      {
+       "id": "b",
+       "text": "shall we"
+      },
+      {
+       "id": "c",
+       "text": "don't we"
+      },
+      {
+       "id": "d",
+       "text": "aren't we"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Let's pairs with shall we."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'I am right, ___?'",
+     "options": [
+      {
+       "id": "a",
+       "text": "amn't I"
+      },
+      {
+       "id": "b",
+       "text": "aren't I"
+      },
+      {
+       "id": "c",
+       "text": "isn't I"
+      },
+      {
+       "id": "d",
+       "text": "don't I"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Aren't I is the special form."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Phrasal Verbs and Idioms",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Phrasal verbs and idioms are everywhere in spoken English; understanding them helps you follow conversations, stories and examination passages.",
+    "learning_objectives": [
+     "Interpret common phrasal verbs from context",
+     "Use phrasal verbs accurately in sentences",
+     "Explain idioms and use them appropriately"
+    ],
+    "sections": [
+     {
+      "heading": "Phrasal verbs",
+      "body": "A phrasal verb combines a verb with a particle, creating new meaning: give up means stop trying, look after means care for, put off means postpone. The particle changes meaning completely, so learn each phrasal verb as a whole unit with an example sentence."
+     },
+     {
+      "heading": "Separable and inseparable",
+      "body": "Some phrasal verbs separate around an object: 'Turn off the light' or 'Turn the light off,' but with pronouns separation is required: 'Turn it off.' Others never separate: 'look after the baby,' never 'look the baby after.' Dictionaries mark these patterns. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Idioms",
+      "body": "Idioms mean more than their individual words: 'break the ice' means ease initial shyness, 'a piece of cake' means very easy, 'once in a blue moon' means rarely. Use idioms sparingly in formal writing, but recognise them in comprehension passages and dialogue."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Phrasal verb",
+      "definition": "Verb plus particle with new meaning."
+     },
+     {
+      "term": "Idiom",
+      "definition": "Expression whose meaning is not literal."
+     },
+     {
+      "term": "Particle",
+      "definition": "A small word like up, off or after in phrasal verbs."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Use 'put off' about a match.",
+     "steps": [
+      "Put off means postpone",
+      "Rain caused delay",
+      "Sentence"
+     ],
+     "answer": "The match was put off because of rain."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Use 'put off' about a match.",
+      "steps": [
+       "Put off means postpone",
+       "Rain caused delay",
+       "Sentence"
+      ],
+      "answer": "The match was put off because of rain."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "'Give up' means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Continue"
+      },
+      {
+       "id": "b",
+       "text": "Stop trying"
+      },
+      {
+       "id": "c",
+       "text": "Give a gift"
+      },
+      {
+       "id": "d",
+       "text": "Stand up"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Give up means quit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'Look after' means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Search"
+      },
+      {
+       "id": "b",
+       "text": "Care for"
+      },
+      {
+       "id": "c",
+       "text": "Look behind"
+      },
+      {
+       "id": "d",
+       "text": "Follow"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It means take care of."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'A piece of cake' means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Food"
+      },
+      {
+       "id": "b",
+       "text": "Very easy"
+      },
+      {
+       "id": "c",
+       "text": "Expensive"
+      },
+      {
+       "id": "d",
+       "text": "Sweet"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Idiom for easy task."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Reading for Main Idea and Tone",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "BECE passages reward readers who grasp the writer's main idea, purpose and tone, not only scattered facts.",
+    "learning_objectives": [
+     "Identify main idea and supporting details",
+     "Determine writer's purpose",
+     "Recognise tone from word choice"
+    ],
+    "sections": [
+     {
+      "heading": "Main idea",
+      "body": "The main idea is what the passage is mostly about, often stated in a topic sentence but sometimes implied by repeated details. Test your choice by asking whether it covers the whole passage, not just one paragraph or example. Titles and opening and closing lines are strong clues."
+     },
+     {
+      "heading": "Purpose",
+      "body": "Writers inform, persuade, entertain or instruct. A newspaper report mainly informs; an advertisement persuades; a story entertains. Identifying purpose helps you judge why certain facts were selected and whether opinions are presented as facts. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Tone",
+      "body": "Tone is the writer's attitude: cheerful, angry, sarcastic, respectful or worried. Adjectives, verbs and punctuation reveal it. 'The foolish policy ruined farmers' is critical; 'the bold policy helped farmers' is approving. Support tone answers with quoted words. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Main idea",
+      "definition": "The central point of a passage."
+     },
+     {
+      "term": "Purpose",
+      "definition": "The writer's reason for writing."
+     },
+     {
+      "term": "Tone",
+      "definition": "The writer's attitude shown by word choice."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Passage praises tree planting with benefits. Main idea?",
+     "steps": [
+      "Trees exist",
+      "Planting trees benefits communities",
+      "Rain falls",
+      "Schools have trees"
+     ],
+     "answer": "Main idea: planting trees benefits communities."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Passage praises tree planting with benefits. Main idea?",
+      "steps": [
+       "Trees exist",
+       "Planting trees benefits communities",
+       "Rain falls",
+       "Schools have trees"
+      ],
+      "answer": "Main idea: planting trees benefits communities."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Main idea covers ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "One example"
+      },
+      {
+       "id": "b",
+       "text": "The whole passage"
+      },
+      {
+       "id": "c",
+       "text": "The title only"
+      },
+      {
+       "id": "d",
+       "text": "Last word"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It covers everything."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "An advertisement's main purpose is to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Inform only"
+      },
+      {
+       "id": "b",
+       "text": "Persuade"
+      },
+      {
+       "id": "c",
+       "text": "Instruct"
+      },
+      {
+       "id": "d",
+       "text": "Report news"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ads persuade buyers."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "'The disgraceful act shocked everyone.' Tone is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Approving"
+      },
+      {
+       "id": "b",
+       "text": "Critical"
+      },
+      {
+       "id": "c",
+       "text": "Humorous"
+      },
+      {
+       "id": "d",
+       "text": "Neutral"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Disgraceful shows criticism."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Summary Writing for BECE",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "In BECE summary questions, marks are earned by finding every required point and expressing it briefly in your own words.",
+    "learning_objectives": [
+     "Answer the exact summary question set",
+     "List points before writing the summary",
+     "Keep within word limits and avoid lifting"
+    ],
+    "sections": [
+     {
+      "heading": "Reading the question",
+      "body": "Note exactly what is asked: causes, effects, advantages or steps. Only points answering that question earn marks. Read the passage twice, underlining relevant points and numbering them in the margin before you begin writing your final summary. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Selecting and phrasing",
+      "body": "Each point should be one clear idea. Combine closely related points and drop examples. Rephrase using synonyms and changed structure, but keep technical terms where needed. Avoid lifting whole sentences, which examiners penalise and which wastes words. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Final check",
+      "body": "Count words if required and stay within the limit; extra words beyond it may not be marked. Present as a paragraph unless instructed otherwise, link points smoothly, and check that no required point is missing and no opinion added. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Lifting",
+      "definition": "Copying passage wording directly."
+     },
+     {
+      "term": "Word limit",
+      "definition": "Maximum number of words allowed."
+     },
+     {
+      "term": "Point",
+      "definition": "A single required idea."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Question asks causes of flooding. Which point counts?",
+     "steps": [
+      "Blocked drains",
+      "Floods damage shops",
+      "Rainy season beauty",
+      "People swim"
+     ],
+     "answer": "Blocked drains is a cause."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Question asks causes of flooding. Which point counts?",
+      "steps": [
+       "Blocked drains",
+       "Floods damage shops",
+       "Rainy season beauty",
+       "People swim"
+      ],
+      "answer": "Blocked drains is a cause."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Summary marks come from ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Long copying"
+      },
+      {
+       "id": "b",
+       "text": "Required points in own words"
+      },
+      {
+       "id": "c",
+       "text": "Opinions"
+      },
+      {
+       "id": "d",
+       "text": "Handwriting only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Points plus paraphrase earn marks."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "If asked for effects, include ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Causes"
+      },
+      {
+       "id": "b",
+       "text": "Results of the event"
+      },
+      {
+       "id": "c",
+       "text": "Examples only"
+      },
+      {
+       "id": "d",
+       "text": "Your advice"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Effects are results."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Lifting means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Paraphrasing"
+      },
+      {
+       "id": "b",
+       "text": "Copying directly"
+      },
+      {
+       "id": "c",
+       "text": "Summarising"
+      },
+      {
+       "id": "d",
+       "text": "Counting words"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It is direct copying."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Expository Writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Expository writing explains how or why something happens, such as how to purify water or why deforestation harms Nigerian communities.",
+    "learning_objectives": [
+     "Plan explanation with introduction, body and conclusion",
+     "Use factual, objective language",
+     "Use examples, definitions and process order"
+    ],
+    "sections": [
+     {
+      "heading": "Purpose and plan",
+      "body": "Exposition explains a topic clearly to a reader who may know little about it. Plan an introduction defining the topic, body paragraphs each covering one aspect, and a conclusion summarising key points. A process explanation follows steps in exact order. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Language features",
+      "body": "Use present tense, precise vocabulary and linking words: first, next, as a result, for example. Define technical terms when first used. Keep tone objective; personal opinions and emotional language weaken factual explanation unless the task asks for your view. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Examples and evidence",
+      "body": "Concrete Nigerian examples make explanations clear: explaining erosion with gullies in the South-East or desert encroachment in the North. Examples must support the point, not wander into storytelling. End by restating why the topic matters. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Expository writing",
+      "definition": "Writing that explains a topic."
+     },
+     {
+      "term": "Objective",
+      "definition": "Based on facts, not personal feelings."
+     },
+     {
+      "term": "Process",
+      "definition": "Series of steps in order."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Order steps to purify water by boiling.",
+     "steps": [
+      "Collect water",
+      "Filter through cloth",
+      "Boil and cool"
+     ],
+     "answer": "Collect, filter, boil, cool."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Order steps to purify water by boiling.",
+      "steps": [
+       "Collect water",
+       "Filter through cloth",
+       "Boil and cool"
+      ],
+      "answer": "Collect, filter, boil, cool."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Expository writing mainly ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Explains"
+      },
+      {
+       "id": "b",
+       "text": "Argues one side"
+      },
+      {
+       "id": "c",
+       "text": "Tells stories"
+      },
+      {
+       "id": "d",
+       "text": "Describes feelings"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It explains topics."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which linking word shows result?",
+     "options": [
+      {
+       "id": "a",
+       "text": "For example"
+      },
+      {
+       "id": "b",
+       "text": "As a result"
+      },
+      {
+       "id": "c",
+       "text": "Firstly"
+      },
+      {
+       "id": "d",
+       "text": "Meanwhile"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It signals consequence."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Tone should be ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Emotional"
+      },
+      {
+       "id": "b",
+       "text": "Objective"
+      },
+      {
+       "id": "c",
+       "text": "Angry"
+      },
+      {
+       "id": "d",
+       "text": "Humorous"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Facts need objectivity."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Debate and Speech Writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Debating and speech writing teach you to persuade an audience respectfully, whether at assembly, inter-house debates or community meetings.",
+    "learning_objectives": [
+     "Structure a speech with greeting, points and closing",
+     "Use rhetorical questions and repetition for effect",
+     "Address opponents respectfully in debate"
+    ],
+    "sections": [
+     {
+      "heading": "Speech structure",
+      "body": "Begin by greeting dignitaries and audience in order of importance, introduce your topic, develop points in paragraphs, and end with a memorable conclusion or call to action. A vote of thanks acknowledges organisers and guests before closing politely. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Persuasive devices",
+      "body": "Rhetorical questions make listeners think: 'Who will build our future if not us?' Repetition emphasises: 'We need books, we need teachers, we need time.' Rule of three, anecdotes and statistics strengthen speeches when used honestly and sparingly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Debate manners",
+      "body": "Address the chairperson, state your side, present points and rebut opponents' arguments with evidence, not insults. Listen carefully so your rebuttal answers what was actually said. Conclude by summarising why your side's case is stronger. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Rhetorical question",
+      "definition": "A question asked for effect, not answer."
+     },
+     {
+      "term": "Rebuttal",
+      "definition": "Answering an opponent's argument."
+     },
+     {
+      "term": "Vote of thanks",
+      "definition": "Speech expressing gratitude."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Write rhetorical opening on cleanliness.",
+     "steps": [
+      "Ask thought-provoking question",
+      "Link to audience",
+      "Persuade"
+     ],
+     "answer": "Who enjoys living in a dirty environment?"
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write rhetorical opening on cleanliness.",
+      "steps": [
+       "Ask thought-provoking question",
+       "Link to audience",
+       "Persuade"
+      ],
+      "answer": "Who enjoys living in a dirty environment?"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A speech begins with ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Conclusion"
+      },
+      {
+       "id": "b",
+       "text": "Greetings and introduction"
+      },
+      {
+       "id": "c",
+       "text": "Rebuttal"
+      },
+      {
+       "id": "d",
+       "text": "Insults"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Greetings come first."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rhetorical questions ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Need written answers"
+      },
+      {
+       "id": "b",
+       "text": "Make listeners think"
+      },
+      {
+       "id": "c",
+       "text": "End speeches"
+      },
+      {
+       "id": "d",
+       "text": "Show anger"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They provoke thought."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "In debate, rebuttal means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ignoring opponents"
+      },
+      {
+       "id": "b",
+       "text": "Answering their points"
+      },
+      {
+       "id": "c",
+       "text": "Shouting"
+      },
+      {
+       "id": "d",
+       "text": "Repeating title"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It responds to arguments."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Literature: Prose, Poetry and Drama",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Literature helps us understand people and society through stories, poems and plays, including works by Nigerian and other African writers.",
+    "learning_objectives": [
+     "Distinguish prose, poetry and drama",
+     "Identify plot, character, setting and theme",
+     "Recognise poetic devices and dramatic terms"
+    ],
+    "sections": [
+     {
+      "heading": "Three genres",
+      "body": "Prose is ordinary written language in sentences and paragraphs, as in novels and short stories. Poetry uses lines, rhythm and concentrated imagery. Drama is written for performance, with dialogue and stage directions showing actors' movements and expressions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Story elements",
+      "body": "Plot is the sequence of events, character the people portrayed, setting the time and place, and theme the central message about life, such as courage or greed. Conflict drives plot: person against person, society, nature or self. Distinguish theme from a one-word topic."
+     },
+     {
+      "heading": "Poetry and drama terms",
+      "body": "Stanzas are poem paragraphs; rhyme repeats end sounds; rhythm is the beat. In drama, a soliloquy is a character speaking thoughts aloud alone, an aside is heard by audience but not other characters, and acts divide into scenes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Theme",
+      "definition": "Central message of a literary work."
+     },
+     {
+      "term": "Setting",
+      "definition": "Time and place of events."
+     },
+     {
+      "term": "Soliloquy",
+      "definition": "A character speaking thoughts aloud alone."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Identify theme: story of a boy who shares food in famine.",
+     "steps": [
+      "Topic is food",
+      "Message is generosity in hardship",
+      "Theme stated as sentence"
+     ],
+     "answer": "Theme: generosity sustains community in hardship."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Identify theme: story of a boy who shares food in famine.",
+      "steps": [
+       "Topic is food",
+       "Message is generosity in hardship",
+       "Theme stated as sentence"
+      ],
+      "answer": "Theme: generosity sustains community in hardship."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Drama is written mainly for ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Singing"
+      },
+      {
+       "id": "b",
+       "text": "Performance"
+      },
+      {
+       "id": "c",
+       "text": "Memorising dates"
+      },
+      {
+       "id": "d",
+       "text": "Reporting"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Plays are performed."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A stanza is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "A poem paragraph"
+      },
+      {
+       "id": "b",
+       "text": "A character"
+      },
+      {
+       "id": "c",
+       "text": "A stage"
+      },
+      {
+       "id": "d",
+       "text": "A rhyme only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Stanzas group poem lines."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Setting means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Message"
+      },
+      {
+       "id": "b",
+       "text": "Time and place"
+      },
+      {
+       "id": "c",
+       "text": "Conflict"
+      },
+      {
+       "id": "d",
+       "text": "Dialogue"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It locates events."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Examination Skills: Comprehension and Lexis",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Success in BECE English comes from managing time, reading questions carefully and applying grammar and vocabulary knowledge under pressure.",
+    "learning_objectives": [
+     "Allocate time across paper sections",
+     "Use elimination in objective questions",
+     "Check answers and avoid common traps"
+    ],
+    "sections": [
+     {
+      "heading": "Time management",
+      "body": "Read instructions first and note marks for each section. Spend time roughly in proportion to marks, leaving minutes at the end to check. If a question is difficult, move on and return later rather than losing marks on easier questions you never reach."
+     },
+     {
+      "heading": "Objective technique",
+      "body": "Read the whole question and all options before choosing. Eliminate clearly wrong options, watch for negatives like NOT and EXCEPT, and beware options that are true statements but do not answer the question. In lexis, substitute each option into the sentence to test meaning and grammar."
+     },
+     {
+      "heading": "Final checking",
+      "body": "Ensure every question is attempted; there is usually no penalty for a wrong objective answer, so never leave blanks. Check that answer sheet shading matches question numbers, names and examination numbers are correct, and handwriting in essays is legible. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Elimination",
+      "definition": "Removing wrong options to find the answer."
+     },
+     {
+      "term": "Lexis",
+      "definition": "Vocabulary and word choice."
+     },
+     {
+      "term": "Instruction",
+      "definition": "A direction telling candidates what to do."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "50 questions in 50 minutes: plan?",
+     "steps": [
+      "About one minute each",
+      "Mark hard ones",
+      "Return later"
+     ],
+     "answer": "One minute each, skip and return to hard ones."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "50 questions in 50 minutes: plan?",
+      "steps": [
+       "About one minute each",
+       "Mark hard ones",
+       "Return later"
+      ],
+      "answer": "One minute each, skip and return to hard ones."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "First step in an exam is to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Start writing"
+      },
+      {
+       "id": "b",
+       "text": "Read instructions"
+      },
+      {
+       "id": "c",
+       "text": "Shade answers"
+      },
+      {
+       "id": "d",
+       "text": "Ask neighbour"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Instructions guide everything."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "NOT in a question means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ignore it"
+      },
+      {
+       "id": "b",
+       "text": "Choose the false option"
+      },
+      {
+       "id": "c",
+       "text": "Choose first"
+      },
+      {
+       "id": "d",
+       "text": "Skip"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It reverses the task."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Blank objective answers should be ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Left blank"
+      },
+      {
+       "id": "b",
+       "text": "Guessed after elimination"
+      },
+      {
+       "id": "c",
+       "text": "Copied"
+      },
+      {
+       "id": "d",
+       "text": "Crossed out"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Attempt every question."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,907 @@
+{
+  "label": "Original practice questions in JAMB/WAEC style - not past questions",
+  "subject": "Further Mathematics",
+  "subject_slug": "further-mathematics",
+  "questions": [
+    {
+      "id": "fm-jamb-001",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Sets",
+      "prompt": "If n(A) = 12, n(B) = 9 and n(A intersect B) = 4, what is n(A union B)?",
+      "options": [
+        "13",
+        "17",
+        "21",
+        "25"
+      ],
+      "answer_index": 1,
+      "explanation": "n(A union B) = n(A) + n(B) - n(A intersect B) = 12 + 9 - 4 = 17."
+    },
+    {
+      "id": "fm-jamb-002",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Surds",
+      "prompt": "Simplify sqrt(50).",
+      "options": [
+        "25 sqrt(2)",
+        "10 sqrt(5)",
+        "5 sqrt(2)",
+        "2 sqrt(5)"
+      ],
+      "answer_index": 2,
+      "explanation": "sqrt(50) = sqrt(25 x 2) = 5 sqrt(2)."
+    },
+    {
+      "id": "fm-jamb-003",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Logarithms",
+      "prompt": "What is log base 2 of 32?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "16"
+      ],
+      "answer_index": 0,
+      "explanation": "2^5 = 32, so log base 2 of 32 is 5."
+    },
+    {
+      "id": "fm-jamb-004",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Indices",
+      "prompt": "If 3^x = 81, what is x?",
+      "options": [
+        "3",
+        "9",
+        "27",
+        "4"
+      ],
+      "answer_index": 3,
+      "explanation": "81 = 3^4, so x = 4."
+    },
+    {
+      "id": "fm-jamb-005",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Quadratic equations",
+      "prompt": "What is the sum of the roots of x^2 - 7x + 10 = 0?",
+      "options": [
+        "-7",
+        "10",
+        "7",
+        "-10"
+      ],
+      "answer_index": 2,
+      "explanation": "For ax^2 + bx + c = 0 the sum of roots is -b/a = 7. (The roots are 2 and 5.)"
+    },
+    {
+      "id": "fm-jamb-006",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Quadratic equations",
+      "prompt": "What is the discriminant of x^2 + 4x + 4 = 0?",
+      "options": [
+        "4",
+        "0",
+        "16",
+        "-16"
+      ],
+      "answer_index": 1,
+      "explanation": "Discriminant = b^2 - 4ac = 16 - 16 = 0, so the roots are equal."
+    },
+    {
+      "id": "fm-jamb-007",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Arithmetic progression",
+      "prompt": "The first term of an arithmetic progression is 3 and the common difference is 4. What is the 10th term?",
+      "options": [
+        "36",
+        "40",
+        "43",
+        "39"
+      ],
+      "answer_index": 3,
+      "explanation": "T10 = a + 9d = 3 + 9 x 4 = 39."
+    },
+    {
+      "id": "fm-jamb-008",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Geometric progression",
+      "prompt": "What is the sum of the first 4 terms of the geometric progression 2, 6, 18, ...?",
+      "options": [
+        "80",
+        "54",
+        "72",
+        "108"
+      ],
+      "answer_index": 0,
+      "explanation": "The terms are 2, 6, 18 and 54, whose sum is 80."
+    },
+    {
+      "id": "fm-jamb-009",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Binomial expansion",
+      "prompt": "What is the coefficient of x^2 in the expansion of (1 + x)^5?",
+      "options": [
+        "5",
+        "10",
+        "20",
+        "25"
+      ],
+      "answer_index": 1,
+      "explanation": "The coefficient is 5C2 = 10."
+    },
+    {
+      "id": "fm-jamb-010",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Permutations",
+      "prompt": "In how many ways can 2 distinct prizes be awarded to 5 students if no student gets both?",
+      "options": [
+        "10",
+        "25",
+        "20",
+        "120"
+      ],
+      "answer_index": 2,
+      "explanation": "5P2 = 5 x 4 = 20."
+    },
+    {
+      "id": "fm-jamb-011",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Combinations",
+      "prompt": "How many different committees of 2 can be chosen from 6 people?",
+      "options": [
+        "15",
+        "12",
+        "20",
+        "30"
+      ],
+      "answer_index": 0,
+      "explanation": "6C2 = 6!/(2!4!) = 15."
+    },
+    {
+      "id": "fm-jamb-012",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Probability",
+      "prompt": "A fair coin is tossed twice. What is the probability of getting two heads?",
+      "options": [
+        "1/2",
+        "3/4",
+        "1/8",
+        "1/4"
+      ],
+      "answer_index": 3,
+      "explanation": "P(HH) = (1/2) x (1/2) = 1/4."
+    },
+    {
+      "id": "fm-jamb-013",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Matrices",
+      "prompt": "What is the determinant of the matrix [[3, 2], [1, 4]]?",
+      "options": [
+        "14",
+        "7",
+        "10",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Determinant = (3 x 4) - (2 x 1) = 12 - 2 = 10."
+    },
+    {
+      "id": "fm-jamb-014",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Matrices",
+      "prompt": "If A = [[1, 2], [3, 4]] and B = [[2, 0], [1, 3]], what is the entry in the first row and first column of AB?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "answer_index": 1,
+      "explanation": "First row of A times first column of B: (1 x 2) + (2 x 1) = 4."
+    },
+    {
+      "id": "fm-jamb-015",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Matrices",
+      "prompt": "What is the transpose of the matrix [[1, 2], [3, 4]]?",
+      "options": [
+        "[[1, 2], [3, 4]]",
+        "[[4, 3], [2, 1]]",
+        "[[2, 1], [4, 3]]",
+        "[[1, 3], [2, 4]]"
+      ],
+      "answer_index": 3,
+      "explanation": "Transposing swaps rows and columns, giving [[1, 3], [2, 4]]."
+    },
+    {
+      "id": "fm-jamb-016",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Vectors",
+      "prompt": "What is the magnitude of the vector (5, 12)?",
+      "options": [
+        "13",
+        "7",
+        "17",
+        "60"
+      ],
+      "answer_index": 0,
+      "explanation": "Magnitude = sqrt(5^2 + 12^2) = sqrt(169) = 13."
+    },
+    {
+      "id": "fm-jamb-017",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Vectors",
+      "prompt": "What is the scalar (dot) product of (2, 3) and (4, -1)?",
+      "options": [
+        "7",
+        "5",
+        "11",
+        "-5"
+      ],
+      "answer_index": 1,
+      "explanation": "(2 x 4) + (3 x -1) = 8 - 3 = 5."
+    },
+    {
+      "id": "fm-jamb-018",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Complex numbers",
+      "prompt": "What is the modulus of the complex number 6 + 8i?",
+      "options": [
+        "14",
+        "48",
+        "10",
+        "2"
+      ],
+      "answer_index": 2,
+      "explanation": "Modulus = sqrt(6^2 + 8^2) = sqrt(100) = 10."
+    },
+    {
+      "id": "fm-jamb-019",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Complex numbers",
+      "prompt": "What is the conjugate of 4 - 3i?",
+      "options": [
+        "4 + 3i",
+        "-4 + 3i",
+        "4 - 3i",
+        "-4 - 3i"
+      ],
+      "answer_index": 0,
+      "explanation": "The conjugate changes the sign of the imaginary part: 4 + 3i."
+    },
+    {
+      "id": "fm-jamb-020",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Functions",
+      "prompt": "If f(x) = x + 2 and g(x) = 2x, what is f(g(3))?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "8"
+      ],
+      "answer_index": 3,
+      "explanation": "g(3) = 6, then f(6) = 6 + 2 = 8."
+    },
+    {
+      "id": "fm-jamb-021",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Functions",
+      "prompt": "If f(x) = 2x - 1, what is the inverse function f^-1(x)?",
+      "options": [
+        "2x + 1",
+        "(x - 1)/2",
+        "(x + 1)/2",
+        "1/(2x - 1)"
+      ],
+      "answer_index": 2,
+      "explanation": "Set y = 2x - 1, then x = (y + 1)/2, so f^-1(x) = (x + 1)/2."
+    },
+    {
+      "id": "fm-jamb-022",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Differentiation",
+      "prompt": "What is the derivative of 3x^2 + 2x with respect to x?",
+      "options": [
+        "3x + 2",
+        "6x + 2",
+        "6x",
+        "6x + 2x"
+      ],
+      "answer_index": 1,
+      "explanation": "d/dx(3x^2) = 6x and d/dx(2x) = 2, giving 6x + 2."
+    },
+    {
+      "id": "fm-jamb-023",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Differentiation",
+      "prompt": "What is the derivative of sin x with respect to x?",
+      "options": [
+        "-cos x",
+        "sin x",
+        "-sin x",
+        "cos x"
+      ],
+      "answer_index": 3,
+      "explanation": "The derivative of sin x is cos x."
+    },
+    {
+      "id": "fm-jamb-024",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Integration",
+      "prompt": "What is the integral of x^2 with respect to x?",
+      "options": [
+        "x^3/3 + C",
+        "x^3 + C",
+        "2x + C",
+        "x^4/4 + C"
+      ],
+      "answer_index": 0,
+      "explanation": "Integrating increases the power by 1 and divides by the new power: x^3/3 + C."
+    },
+    {
+      "id": "fm-jamb-025",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Integration",
+      "prompt": "Evaluate the definite integral of x from x = 0 to x = 2.",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "8"
+      ],
+      "answer_index": 1,
+      "explanation": "The integral is [x^2/2] from 0 to 2 = 4/2 - 0 = 2."
+    },
+    {
+      "id": "fm-jamb-026",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Trigonometry",
+      "prompt": "What is the value of sin 30 degrees?",
+      "options": [
+        "sqrt(3)/2",
+        "1",
+        "1/2",
+        "sqrt(2)/2"
+      ],
+      "answer_index": 2,
+      "explanation": "sin 30 degrees = 1/2."
+    },
+    {
+      "id": "fm-jamb-027",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Trigonometry",
+      "prompt": "If sin theta = 3/5 and theta is acute, what is cos theta?",
+      "options": [
+        "4/5",
+        "3/4",
+        "5/4",
+        "2/5"
+      ],
+      "answer_index": 0,
+      "explanation": "cos^2 theta = 1 - 9/25 = 16/25, and theta is acute, so cos theta = 4/5."
+    },
+    {
+      "id": "fm-jamb-028",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Trigonometry",
+      "prompt": "What is the smallest positive value of x, in degrees, satisfying tan x = 1?",
+      "options": [
+        "30 degrees",
+        "60 degrees",
+        "90 degrees",
+        "45 degrees"
+      ],
+      "answer_index": 3,
+      "explanation": "tan 45 degrees = 1, and this is the smallest positive solution."
+    },
+    {
+      "id": "fm-jamb-029",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Coordinate geometry",
+      "prompt": "What is the gradient of the line through (1, 2) and (3, 8)?",
+      "options": [
+        "1/3",
+        "2",
+        "3",
+        "5"
+      ],
+      "answer_index": 2,
+      "explanation": "Gradient = (8 - 2)/(3 - 1) = 6/2 = 3."
+    },
+    {
+      "id": "fm-jamb-030",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Coordinate geometry",
+      "prompt": "What is the radius of the circle x^2 + y^2 = 25?",
+      "options": [
+        "10",
+        "5",
+        "25",
+        "sqrt(5)"
+      ],
+      "answer_index": 1,
+      "explanation": "For x^2 + y^2 = r^2, r^2 = 25, so r = 5."
+    },
+    {
+      "id": "fm-waec-001",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Polynomials",
+      "prompt": "What is the remainder when x^2 + 3x + 2 is divided by (x - 1)?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6"
+      ],
+      "answer_index": 3,
+      "explanation": "By the remainder theorem the remainder is f(1) = 1 + 3 + 2 = 6."
+    },
+    {
+      "id": "fm-waec-002",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Polynomials",
+      "prompt": "Which of the following is a factor of x^2 - 5x + 6?",
+      "options": [
+        "x - 2",
+        "x + 2",
+        "x - 1",
+        "x + 3"
+      ],
+      "answer_index": 0,
+      "explanation": "x^2 - 5x + 6 = (x - 2)(x - 3), so x - 2 is a factor."
+    },
+    {
+      "id": "fm-waec-003",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Inequalities",
+      "prompt": "Solve the inequality 2x - 3 > 7.",
+      "options": [
+        "x > 2",
+        "x > 5",
+        "x < 5",
+        "x > 10"
+      ],
+      "answer_index": 1,
+      "explanation": "2x > 10, so x > 5."
+    },
+    {
+      "id": "fm-waec-004",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Partial fractions",
+      "prompt": "Express 1/[x(x + 1)] in partial fractions.",
+      "options": [
+        "1/x + 1/(x + 1)",
+        "1/(x + 1) - 1/x",
+        "1/x - 1/(x + 1)",
+        "1/x - 1/(x - 1)"
+      ],
+      "answer_index": 2,
+      "explanation": "1/x - 1/(x + 1) = [(x + 1) - x]/[x(x + 1)] = 1/[x(x + 1)]."
+    },
+    {
+      "id": "fm-waec-005",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Logarithms",
+      "prompt": "If log base 10 of x plus log base 10 of 2 equals 1, what is x?",
+      "options": [
+        "5",
+        "2",
+        "8",
+        "20"
+      ],
+      "answer_index": 0,
+      "explanation": "log(2x) = 1 gives 2x = 10, so x = 5."
+    },
+    {
+      "id": "fm-waec-006",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Surds",
+      "prompt": "Rationalise the denominator of 2/sqrt(3).",
+      "options": [
+        "sqrt(3)/2",
+        "2 sqrt(3)",
+        "sqrt(3)/3",
+        "2 sqrt(3)/3"
+      ],
+      "answer_index": 3,
+      "explanation": "Multiply numerator and denominator by sqrt(3): 2 sqrt(3)/3."
+    },
+    {
+      "id": "fm-waec-007",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Arithmetic progression",
+      "prompt": "What is the sum of the first 10 terms of an arithmetic progression with first term 2 and common difference 3?",
+      "options": [
+        "110",
+        "145",
+        "155",
+        "200"
+      ],
+      "answer_index": 2,
+      "explanation": "S10 = (10/2)[2(2) + 9(3)] = 5 x 31 = 155."
+    },
+    {
+      "id": "fm-waec-008",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Geometric progression",
+      "prompt": "What is the sum to infinity of the geometric progression with first term 6 and common ratio 1/3?",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "18"
+      ],
+      "answer_index": 1,
+      "explanation": "S = a/(1 - r) = 6/(1 - 1/3) = 6/(2/3) = 9."
+    },
+    {
+      "id": "fm-waec-009",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Binomial expansion",
+      "prompt": "What is the coefficient of x^2 in the expansion of (2 + x)^4?",
+      "options": [
+        "6",
+        "12",
+        "32",
+        "24"
+      ],
+      "answer_index": 3,
+      "explanation": "The coefficient is 4C2 x 2^2 = 6 x 4 = 24."
+    },
+    {
+      "id": "fm-waec-010",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Simultaneous equations",
+      "prompt": "If x + y = 5 and x - y = 1, what is x?",
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer_index": 0,
+      "explanation": "Adding the equations gives 2x = 6, so x = 3."
+    },
+    {
+      "id": "fm-waec-011",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Vectors",
+      "prompt": "What is the unit vector in the direction of (3, 4)?",
+      "options": [
+        "(3, 4)",
+        "(3/5, 4/5)",
+        "(4/5, 3/5)",
+        "(1/3, 1/4)"
+      ],
+      "answer_index": 1,
+      "explanation": "The magnitude of (3, 4) is 5, so the unit vector is (3/5, 4/5)."
+    },
+    {
+      "id": "fm-waec-012",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Complex numbers",
+      "prompt": "Simplify (2 + i)(1 - i).",
+      "options": [
+        "3 + i",
+        "1 - i",
+        "3 - i",
+        "1 + i"
+      ],
+      "answer_index": 2,
+      "explanation": "(2 + i)(1 - i) = 2 - 2i + i - i^2 = 2 - i + 1 = 3 - i."
+    },
+    {
+      "id": "fm-waec-013",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Complex numbers",
+      "prompt": "What is the argument of the complex number 1 + i, in degrees?",
+      "options": [
+        "45 degrees",
+        "30 degrees",
+        "60 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 0,
+      "explanation": "tan(argument) = 1/1 = 1 and the point is in the first quadrant, so the argument is 45 degrees."
+    },
+    {
+      "id": "fm-waec-014",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Differentiation",
+      "prompt": "What is the derivative of x e^x with respect to x?",
+      "options": [
+        "e^x",
+        "x e^x",
+        "e^x (x - 1)",
+        "e^x (x + 1)"
+      ],
+      "answer_index": 3,
+      "explanation": "By the product rule: e^x + x e^x = e^x (x + 1)."
+    },
+    {
+      "id": "fm-waec-015",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Differentiation",
+      "prompt": "What is the derivative of (x^2 + 1)^3 with respect to x?",
+      "options": [
+        "3 (x^2 + 1)^2",
+        "6x (x^2 + 1)",
+        "6x (x^2 + 1)^2",
+        "2x (x^2 + 1)^2"
+      ],
+      "answer_index": 2,
+      "explanation": "By the chain rule: 3(x^2 + 1)^2 x 2x = 6x (x^2 + 1)^2."
+    },
+    {
+      "id": "fm-waec-016",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Differentiation",
+      "prompt": "At what value of x does y = x^2 - 4x + 7 have a stationary point?",
+      "options": [
+        "-2",
+        "2",
+        "0",
+        "4"
+      ],
+      "answer_index": 1,
+      "explanation": "dy/dx = 2x - 4 = 0 gives x = 2."
+    },
+    {
+      "id": "fm-waec-017",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Integration",
+      "prompt": "What is the integral of cos x with respect to x?",
+      "options": [
+        "-sin x + C",
+        "cos x + C",
+        "-cos x + C",
+        "sin x + C"
+      ],
+      "answer_index": 3,
+      "explanation": "The integral of cos x is sin x + C."
+    },
+    {
+      "id": "fm-waec-018",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Integration",
+      "prompt": "What is the area under the line y = x from x = 0 to x = 3?",
+      "options": [
+        "9/2 square units",
+        "3 square units",
+        "9 square units",
+        "6 square units"
+      ],
+      "answer_index": 0,
+      "explanation": "Area = integral of x from 0 to 3 = [x^2/2] = 9/2 square units."
+    },
+    {
+      "id": "fm-waec-019",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Kinematics",
+      "prompt": "A particle moves so that its displacement is s = t^3 - 2t metres after t seconds. What is its velocity when t = 2?",
+      "options": [
+        "4 m/s",
+        "10 m/s",
+        "8 m/s",
+        "12 m/s"
+      ],
+      "answer_index": 1,
+      "explanation": "v = ds/dt = 3t^2 - 2; at t = 2, v = 12 - 2 = 10 m/s."
+    },
+    {
+      "id": "fm-waec-020",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Trigonometry",
+      "prompt": "What is the smallest positive value of x, in degrees, satisfying cos x = 1/2?",
+      "options": [
+        "30 degrees",
+        "45 degrees",
+        "60 degrees",
+        "90 degrees"
+      ],
+      "answer_index": 2,
+      "explanation": "cos 60 degrees = 1/2, and this is the smallest positive solution."
+    },
+    {
+      "id": "fm-waec-021",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Trigonometry",
+      "prompt": "In triangle ABC, angle A = 30 degrees, angle B = 90 degrees and side b = 10 cm. Using the sine rule, what is side a?",
+      "options": [
+        "5 cm",
+        "5 sqrt(3) cm",
+        "10 cm",
+        "20 cm"
+      ],
+      "answer_index": 0,
+      "explanation": "a/sin 30 = b/sin 90 gives a = 10 x 0.5 = 5 cm."
+    },
+    {
+      "id": "fm-waec-022",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Coordinate geometry",
+      "prompt": "What is the midpoint of the line segment joining (2, 3) and (6, 7)?",
+      "options": [
+        "(3, 5)",
+        "(4, 4)",
+        "(8, 10)",
+        "(4, 5)"
+      ],
+      "answer_index": 3,
+      "explanation": "Midpoint = ((2 + 6)/2, (3 + 7)/2) = (4, 5)."
+    },
+    {
+      "id": "fm-waec-023",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Coordinate geometry",
+      "prompt": "What is the equation of the line with gradient 2 passing through (1, 3)?",
+      "options": [
+        "y = 2x + 3",
+        "y = 2x - 1",
+        "y = 2x + 1",
+        "y = x + 2"
+      ],
+      "answer_index": 2,
+      "explanation": "y - 3 = 2(x - 1), so y = 2x + 1."
+    },
+    {
+      "id": "fm-waec-024",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Conic sections",
+      "prompt": "What is the vertex of the parabola y = (x - 2)^2 + 3?",
+      "options": [
+        "(-2, 3)",
+        "(2, 3)",
+        "(2, -3)",
+        "(0, 3)"
+      ],
+      "answer_index": 1,
+      "explanation": "For y = (x - h)^2 + k the vertex is (h, k) = (2, 3)."
+    },
+    {
+      "id": "fm-waec-025",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Probability",
+      "prompt": "Events A and B are mutually exclusive, with P(A) = 0.3 and P(B) = 0.4. What is P(A or B)?",
+      "options": [
+        "0.12",
+        "0.58",
+        "1.0",
+        "0.7"
+      ],
+      "answer_index": 3,
+      "explanation": "For mutually exclusive events, P(A or B) = P(A) + P(B) = 0.3 + 0.4 = 0.7."
+    },
+    {
+      "id": "fm-waec-026",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Statistics",
+      "prompt": "What is the mean of the numbers 2, 4, 6 and 8?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "20"
+      ],
+      "answer_index": 0,
+      "explanation": "Mean = (2 + 4 + 6 + 8)/4 = 20/4 = 5."
+    },
+    {
+      "id": "fm-waec-027",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Statistics",
+      "prompt": "What is the median of the numbers 2, 9, 4, 7 and 10?",
+      "options": [
+        "4",
+        "7",
+        "9",
+        "6.4"
+      ],
+      "answer_index": 1,
+      "explanation": "In order the numbers are 2, 4, 7, 9, 10, so the middle value is 7."
+    },
+    {
+      "id": "fm-waec-028",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Binary operations",
+      "prompt": "A binary operation * is defined by a * b = a + b + ab. What is 2 * 3?",
+      "options": [
+        "5",
+        "6",
+        "11",
+        "12"
+      ],
+      "answer_index": 2,
+      "explanation": "2 * 3 = 2 + 3 + (2 x 3) = 11."
+    },
+    {
+      "id": "fm-waec-029",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Sets",
+      "prompt": "The universal set has 10 elements and set A has 4 elements. How many elements are in the complement of A?",
+      "options": [
+        "6",
+        "4",
+        "10",
+        "14"
+      ],
+      "answer_index": 0,
+      "explanation": "n(A') = 10 - 4 = 6."
+    },
+    {
+      "id": "fm-waec-030",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Mechanics",
+      "prompt": "A particle moving at 5 m/s accelerates uniformly at 2 m/s^2 for 3 s. What is its final velocity?",
+      "options": [
+        "8 m/s",
+        "10 m/s",
+        "15 m/s",
+        "11 m/s"
+      ],
+      "answer_index": 3,
+      "explanation": "v = u + at = 5 + (2 x 3) = 11 m/s."
+    }
+  ]
+}

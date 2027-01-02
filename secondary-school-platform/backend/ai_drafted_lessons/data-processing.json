@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Data Processing",
+  "subject_slug": "data-processing",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction to data processing",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Data processing converts raw facts into useful information for decisions in schools, businesses and government. Nigerian organisations process examination, payroll, sales and census data daily.",
+        "learning_objectives": [
+          "Define data, information and data processing.",
+          "Explain data processing cycle.",
+          "State applications and careers in data processing."
+        ],
+        "sections": [
+          {
+            "heading": "Data and information",
+            "body": "Data are raw facts, figures, symbols or observations without meaning by themselves, such as scores 45, 78 and 90. Information is processed data organised meaningfully, such as class average and grade distribution. Data processing transforms input data through operations into output information. Teachers can deepen understanding of data and information through discussion, local case examples and short exercises that require students to apply introduction to data processing rather than merely memorise definitions."
+          },
+          {
+            "heading": "Processing cycle",
+            "body": "Data processing cycle includes data collection, input, processing, storage, output and distribution. Processing operations include sorting, calculating, classifying, summarising and updating. Feedback from output may trigger new data collection, as when sales report leads to restocking decisions. A useful revision approach for processing cycle is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of introduction to data processing."
+          },
+          {
+            "heading": "Applications and careers",
+            "body": "Applications include school results, bank transactions, payroll, inventory, census, health records and election results. Careers include data entry operator, data analyst, database administrator, statistician and information officer. Accuracy, confidentiality and computer skills are essential. Linking applications and careers to current Nigerian experience makes introduction to data processing easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Data",
+            "definition": "Raw facts and figures without processed meaning."
+          },
+          {
+            "term": "Information",
+            "definition": "Processed data meaningful for decision-making."
+          },
+          {
+            "term": "Data processing",
+            "definition": "Converting raw data into useful information."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Scores are entered, average calculated and report cards printed. Identify cycle stages.",
+            "steps": [
+              "Scores collected and input.",
+              "Average calculation is processing.",
+              "Report cards are output information."
+            ],
+            "answer": "Input, processing and output stages illustrated."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Processed data meaningful to user is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "information"
+            },
+            {
+              "id": "b",
+              "text": "raw data"
+            },
+            {
+              "id": "c",
+              "text": "noise"
+            },
+            {
+              "id": "d",
+              "text": "hardware"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Information supports decisions."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Data and information mean exactly same thing.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Information is processed meaningful data."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Processing 1,200 records at 300 per hour takes how many hours?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "1,200 ÷ 300 = 4 hours."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Data sources, types and quality",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Reliable decisions require accurate, complete, timely and relevant data from trustworthy sources. Poor data quality leads to wrong conclusions despite sophisticated processing.",
+        "learning_objectives": [
+          "Distinguish primary and secondary data sources.",
+          "Identify qualitative and quantitative data.",
+          "Explain characteristics of quality data."
+        ],
+        "sections": [
+          {
+            "heading": "Sources of data",
+            "body": "Primary data collected firsthand through surveys, interviews, observation and experiments for specific purpose. Secondary data obtained from existing records, publications, government statistics and internet. Primary data is current and specific but costly; secondary data is cheaper but may be outdated. Careful note-making on sources of data, with headings, examples and key terms, gives learners a reliable revision base for data sources, types and quality and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Types of data",
+            "body": "Quantitative data are numerical and measurable, such as height, income and scores. Qualitative data are descriptive, such as opinions, colours and satisfaction levels. Discrete data take whole values like number of students; continuous data take any value within range like weight. Linking types of data to current Nigerian experience makes data sources, types and quality easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Data quality",
+            "body": "Quality data are accurate, complete, consistent, timely, relevant and valid. Errors arise from wrong entry, outdated records, biased sampling and duplicate records. Validation checks, clear definitions and regular updating maintain quality for Nigerian school and business records. Students should note common misconceptions about data quality, compare similar concepts carefully and practise explaining data sources, types and quality with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Primary data",
+            "definition": "Data collected firsthand for specific purpose."
+          },
+          {
+            "term": "Quantitative data",
+            "definition": "Numerical measurable data."
+          },
+          {
+            "term": "Data quality",
+            "definition": "Degree to which data are accurate, complete and fit for use."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A school surveys parents about feeding programme satisfaction. Classify data source and type.",
+            "steps": [
+              "Survey collects primary data.",
+              "Satisfaction opinions are qualitative data.",
+              "Results guide programme improvement."
+            ],
+            "answer": "Primary qualitative data."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Number of students in class is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "continuous qualitative data"
+            },
+            {
+              "id": "b",
+              "text": "discrete quantitative data"
+            },
+            {
+              "id": "c",
+              "text": "secondary data only"
+            },
+            {
+              "id": "d",
+              "text": "information only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Countable whole numbers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Outdated data may lead to wrong decisions.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Timeliness affects relevance."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Dataset has 800 records; 56 contain errors. How many are error-free?",
+          "answer_key": {
+            "value": 744
+          },
+          "explanation": "800 − 56 = 744 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Data collection methods",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Questionnaires, interviews, observation and records each suit different data needs. Careful instrument design and sampling determine whether collected data represent reality.",
+        "learning_objectives": [
+          "Compare data collection methods.",
+          "Explain sampling and questionnaire design principles.",
+          "Identify errors and bias in data collection."
+        ],
+        "sections": [
+          {
+            "heading": "Collection methods",
+            "body": "Questionnaires collect data from many respondents cheaply but may have low response and misunderstanding. Interviews probe deeply but cost time. Observation records actual behaviour without relying on memory. Existing records and sensors provide continuous data. Online forms speed collection and entry. A useful revision approach for collection methods is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of data collection methods."
+          },
+          {
+            "heading": "Sampling and design",
+            "body": "Population is whole group studied; sample is representative subset selected randomly or stratified to reduce cost. Questionnaire questions should be clear, unbiased, logically ordered and offer suitable response options. Pilot testing reveals ambiguity before full survey. Teachers can deepen understanding of sampling and design through discussion, local case examples and short exercises that require students to apply data collection methods rather than merely memorise definitions."
+          },
+          {
+            "heading": "Errors and bias",
+            "body": "Errors include sampling error, non-response bias, leading questions, respondent dishonesty and interviewer influence. Training enumerators, assuring confidentiality, random sampling and validating responses reduce bias. Nigerian census and surveys require careful field supervision. A useful revision approach for errors and bias is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of data collection methods."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Questionnaire",
+            "definition": "Set of questions used to collect data from respondents."
+          },
+          {
+            "term": "Sample",
+            "definition": "Representative subset of population studied."
+          },
+          {
+            "term": "Bias",
+            "definition": "Systematic distortion affecting data accuracy."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why pilot test questionnaire before surveying 1,000 parents?",
+            "steps": [
+              "Detect ambiguous or leading questions.",
+              "Test response options and timing.",
+              "Improve validity before full collection."
+            ],
+            "answer": "Pilot testing improves questionnaire quality."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Random sampling helps ensure.",
+          "options": [
+            {
+              "id": "a",
+              "text": "biased results"
+            },
+            {
+              "id": "b",
+              "text": "higher cost always"
+            },
+            {
+              "id": "c",
+              "text": "representative sample"
+            },
+            {
+              "id": "d",
+              "text": "complete population study"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Randomness reduces selection bias."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Leading questions introduce bias.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They influence respondents toward particular answer."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Sample of 500 from population 5,000 is what percentage?",
+          "answer_key": {
+            "value": 10
+          },
+          "explanation": "500 ÷ 5,000 × 100 = 10 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Data entry, validation and verification",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Accurate entry is foundation of reliable processing. Validation checks detect invalid data, while verification ensures entered data match source documents.",
+        "learning_objectives": [
+          "Explain data entry methods and devices.",
+          "Distinguish validation from verification.",
+          "Apply range, type, presence and check digit validation."
+        ],
+        "sections": [
+          {
+            "heading": "Entry methods",
+            "body": "Data entry methods include manual keyboarding, scanning optical character recognition, barcode readers, magnetic ink character recognition on cheques, voice input and automatic sensors. Automated entry reduces human error and speed limitations for large volumes. Teachers can deepen understanding of entry methods through discussion, local case examples and short exercises that require students to apply data entry, validation and verification rather than merely memorise definitions."
+          },
+          {
+            "heading": "Validation versus verification",
+            "body": "Validation checks data are reasonable and conform to rules: range check for age, type check for numeric fields, presence check for required fields, format check for dates and check digit for account numbers. Verification ensures entered data match source, through double entry or visual checking. Linking validation versus verification to current Nigerian experience makes data entry, validation and verification easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Error handling",
+            "body": "Invalid data should be flagged for correction, not silently accepted or deleted. Error reports, audit trails and supervisor review maintain accountability. Nigerian banks and examination bodies use validation to prevent wrong account credits and result errors. When answering WAEC-style questions on error handling, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in data entry, validation and verification."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Validation",
+            "definition": "Checking data conform to rules and are reasonable."
+          },
+          {
+            "term": "Verification",
+            "definition": "Checking entered data match source document."
+          },
+          {
+            "term": "Check digit",
+            "definition": "Extra digit detecting errors in numeric codes."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Age entered as 250 years for student. Which validation check detects error?",
+            "steps": [
+              "Range check limits plausible age.",
+              "Value exceeds acceptable range.",
+              "Entry flagged for correction."
+            ],
+            "answer": "Range check detects implausible age."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Presence check ensures.",
+          "options": [
+            {
+              "id": "a",
+              "text": "number within range"
+            },
+            {
+              "id": "b",
+              "text": "date format correct"
+            },
+            {
+              "id": "c",
+              "text": "duplicate absent"
+            },
+            {
+              "id": "d",
+              "text": "required field is not blank"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Mandatory data must exist."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Verification and validation are identical processes.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Verification compares source; validation checks rules."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Entry operator types 60 records hourly; 7 contain errors. How many are correct?",
+          "answer_key": {
+            "value": 53
+          },
+          "explanation": "60 − 7 = 53 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "File organisation and storage",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Organised files allow fast retrieval, updating and security of records. Choice of organisation depends on access patterns, volume and update frequency.",
+        "learning_objectives": [
+          "Distinguish sequential, indexed and random file organisation.",
+          "Explain fields, records, files and database hierarchy.",
+          "State file security, backup and naming practices."
+        ],
+        "sections": [
+          {
+            "heading": "Data hierarchy",
+            "body": "Character is smallest unit, field is group of characters representing attribute, record is collection of related fields about entity, file is collection of related records and database is collection of related files. Student file contains records with fields for name, class and scores. For everyday life in Nigeria, data hierarchy matters because sound decisions about file organisation and storage affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Organisation methods",
+            "body": "Sequential organisation stores records in order, suitable for batch processing like payroll. Indexed sequential uses index for faster direct access while maintaining order. Random or direct organisation uses hashing or key address for immediate retrieval, suitable for bank account inquiry. Linking organisation methods to current Nigerian experience makes file organisation and storage easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Security and backup",
+            "body": "File security uses passwords, access permissions, encryption and audit logs. Backup copies stored separately protect against failure, theft and ransomware. Clear naming, version control and retention policies prevent confusion and legal problems. A useful revision approach for security and backup is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of file organisation and storage."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Record",
+            "definition": "Collection of related fields about one entity."
+          },
+          {
+            "term": "Sequential file",
+            "definition": "File where records stored and accessed in order."
+          },
+          {
+            "term": "Backup",
+            "definition": "Copy of data kept for recovery after loss."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Bank needs instant access to any customer account. Which file organisation suits?",
+            "steps": [
+              "Direct or random access by account number.",
+              "Immediate retrieval without scanning all records.",
+              "Indexed organisation also supports fast lookup."
+            ],
+            "answer": "Direct/indexed organisation suits instant access."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Smallest unit in data hierarchy is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "character"
+            },
+            {
+              "id": "b",
+              "text": "field"
+            },
+            {
+              "id": "c",
+              "text": "record"
+            },
+            {
+              "id": "d",
+              "text": "file"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Characters form fields."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Backup protects against data loss.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Copies enable recovery."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "File has 2,400 records; 300 archived. How many remain active?",
+          "answer_key": {
+            "value": 2100
+          },
+          "explanation": "2,400 − 300 = 2,100 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Word processing for data presentation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Word processors transform data and text into professional reports, letters and certificates. Mail merge personalises documents for many recipients efficiently.",
+        "learning_objectives": [
+          "Format reports with headings, tables and lists.",
+          "Use mail merge for personalised documents.",
+          "Apply proofreading, referencing and document security."
+        ],
+        "sections": [
+          {
+            "heading": "Report formatting",
+            "body": "Professional reports use title page, table of contents, headings, paragraphs, tables, charts, footnotes and references with consistent styles. Headers, footers and page numbers aid navigation. Nigerian school and office reports require clear structure and accurate data presentation. For everyday life in Nigeria, report formatting matters because sound decisions about word processing for data presentation affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Mail merge",
+            "body": "Mail merge combines main document with data source containing names and addresses to produce personalised letters, certificates, labels and report cards. Fields inserted in document are replaced by recipient data. It saves time and reduces errors compared with typing each document. For everyday life in Nigeria, mail merge matters because sound decisions about word processing for data presentation affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Quality and security",
+            "body": "Proofreading, spellcheck and fact-checking ensure accuracy. Track changes and comments support collaboration. Password protection, PDF conversion and backup secure documents. Plagiarism avoidance through citation maintains academic integrity. Linking quality and security to current Nigerian experience makes word processing for data presentation easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Mail merge",
+            "definition": "Combining document template with data source for personalised copies."
+          },
+          {
+            "term": "Template",
+            "definition": "Pre-designed document format."
+          },
+          {
+            "term": "Data source",
+            "definition": "File containing recipient records for mail merge."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "School needs personalised report cards for 600 students. How does mail merge help?",
+            "steps": [
+              "Template contains common layout and fields.",
+              "Student data source supplies names and scores.",
+              "Merge generates individual report cards automatically."
+            ],
+            "answer": "Mail merge automates personalised report generation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Mail merge requires main document and.",
+          "options": [
+            {
+              "id": "a",
+              "text": "printer only"
+            },
+            {
+              "id": "b",
+              "text": "data source"
+            },
+            {
+              "id": "c",
+              "text": "database server only"
+            },
+            {
+              "id": "d",
+              "text": "scanner"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Recipient data source essential."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: PDF conversion helps preserve document layout.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Formatting remains consistent."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Mail merge produces 450 letters; 38 fail printing. How many print successfully?",
+          "answer_key": {
+            "value": 412
+          },
+          "explanation": "450 − 38 = 412 letters."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Spreadsheet basics and formulas",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Spreadsheets calculate, analyse and present numerical data for budgets, results and sales. Formulas and functions automate repetitive calculations accurately.",
+        "learning_objectives": [
+          "Enter and format spreadsheet data.",
+          "Use arithmetic formulas and basic functions.",
+          "Apply relative and absolute references and error checking."
+        ],
+        "sections": [
+          {
+            "heading": "Data entry and formatting",
+            "body": "Spreadsheet cells contain text, numbers, dates and formulas arranged in rows and columns. Formatting applies currency, percentages, decimal places, borders and alignment for readability. Data validation restricts entries to acceptable values, reducing errors. For everyday life in Nigeria, data entry and formatting matters because sound decisions about spreadsheet basics and formulas affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Formulas and functions",
+            "body": "Formulas perform calculations using cell references and operators. Functions include SUM, AVERAGE, MAX, MIN, COUNT and IF for conditional logic. Correct formula design updates results automatically when input data changes, unlike manual calculator totals. Students should note common misconceptions about formulas and functions, compare similar concepts carefully and practise explaining spreadsheet basics and formulas with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "References and errors",
+            "body": "Relative references adjust when formula copied to new location; absolute references with dollar signs remain fixed for constants like tax rate. Error messages indicate division by zero, invalid reference or text in calculation. Checking formulas and totals prevents misleading reports. When answering WAEC-style questions on references and errors, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in spreadsheet basics and formulas."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Spreadsheet",
+            "definition": "Application organising data in rows and columns for calculation."
+          },
+          {
+            "term": "Function",
+            "definition": "Predefined formula performing specific calculation."
+          },
+          {
+            "term": "Absolute reference",
+            "definition": "Cell reference fixed when formula copied."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Tax rate in cell B1 applies to sales in column C. Why use absolute reference for B1?",
+            "steps": [
+              "Formula copied down rows.",
+              "Tax rate cell must remain fixed.",
+              "Absolute reference prevents shifting to B2, B3."
+            ],
+            "answer": "Absolute reference keeps tax rate constant."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "SUM function calculates.",
+          "options": [
+            {
+              "id": "a",
+              "text": "average only"
+            },
+            {
+              "id": "b",
+              "text": "maximum only"
+            },
+            {
+              "id": "c",
+              "text": "total of values"
+            },
+            {
+              "id": "d",
+              "text": "count only"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "SUM adds values."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Spreadsheet formulas update when data changes.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Automatic recalculation occurs."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Sales values 15,000, 22,500 and 12,500 total how many naira?",
+          "answer_key": {
+            "value": 50000
+          },
+          "explanation": "15,000 + 22,500 + 12,500 = ₦50,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Charts and data presentation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Charts reveal patterns and comparisons faster than tables of numbers. Choosing appropriate chart and honest scaling prevents misleading interpretation.",
+        "learning_objectives": [
+          "Select suitable charts for different data.",
+          "Create and label charts accurately.",
+          "Interpret trends, comparisons and proportions from charts."
+        ],
+        "sections": [
+          {
+            "heading": "Chart selection",
+            "body": "Column and bar charts compare categories; line charts show trends over time; pie charts show proportions of whole; scatter charts show relationship between variables; histograms show frequency distribution. Choice depends on message data should communicate. In Nigerian schools and workplaces, applying chart selection carefully helps learners connect charts and data presentation to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Chart construction",
+            "body": "Effective charts have clear title, labelled axes with units, legend where needed, appropriate scale starting at zero for bar charts and uncluttered design. Data labels and source notes aid interpretation. Colour should distinguish categories without overwhelming. A useful revision approach for chart construction is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of charts and data presentation."
+          },
+          {
+            "heading": "Interpretation and ethics",
+            "body": "Interpretation identifies highest and lowest values, trends, patterns and anomalies, relating findings to context. Truncated axes, selective data and exaggerated pictograms mislead audience. Ethical presentation shows complete relevant data honestly. Teachers can deepen understanding of interpretation and ethics through discussion, local case examples and short exercises that require students to apply charts and data presentation rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Bar chart",
+            "definition": "Chart comparing values across categories using bars."
+          },
+          {
+            "term": "Pie chart",
+            "definition": "Circular chart showing proportions of whole."
+          },
+          {
+            "term": "Histogram",
+            "definition": "Chart showing frequency distribution of continuous data."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Monthly sales over two years need trend display. Which chart suits and why?",
+            "steps": [
+              "Line chart shows change over time.",
+              "Trend and seasonal pattern visible.",
+              "Comparison across months clear."
+            ],
+            "answer": "Line chart suits time trend."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Pie chart best shows.",
+          "options": [
+            {
+              "id": "a",
+              "text": "trend over time"
+            },
+            {
+              "id": "b",
+              "text": "relationship between variables"
+            },
+            {
+              "id": "c",
+              "text": "frequency distribution only"
+            },
+            {
+              "id": "d",
+              "text": "proportions of whole"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Parts of total displayed."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Bar chart axis should normally start at zero to avoid distortion.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Truncated axis exaggerates differences."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Pie slice represents 25 percent of 800 students. How many students?",
+          "answer_key": {
+            "value": 200
+          },
+          "explanation": "25 percent of 800 is 200."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Database management: tables and queries",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Database management systems organise records into tables and retrieve information through queries. Schools and businesses use them for student, customer and inventory records.",
+        "learning_objectives": [
+          "Create tables with fields, data types and primary keys.",
+          "Sort, filter and query records by criteria.",
+          "Generate reports and forms for data entry and output."
+        ],
+        "sections": [
+          {
+            "heading": "Tables and keys",
+            "body": "Table stores records about entity with fields of defined data types. Primary key uniquely identifies record; validation rules enforce accuracy. Relationships link tables through foreign keys, such as student table linked to results table by admission number. A useful revision approach for tables and keys is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of database management: tables and queries."
+          },
+          {
+            "heading": "Sorting, filtering and queries",
+            "body": "Sorting arranges records alphabetically or numerically; filtering displays subset; queries retrieve records meeting criteria across tables, calculate totals and update data. Query for debtors owing above ₦50,000 supports credit control decisions. For everyday life in Nigeria, sorting, filtering and queries matters because sound decisions about database management: tables and queries affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Forms and reports",
+            "body": "Forms provide user-friendly data entry screens with validation and dropdown lists reducing errors. Reports present formatted summaries for printing and management decisions, grouping and totalling data. Access permissions protect sensitive records. A useful revision approach for forms and reports is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of database management: tables and queries."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Database management system",
+            "definition": "Software creating, managing and querying databases."
+          },
+          {
+            "term": "Primary key",
+            "definition": "Field uniquely identifying each record."
+          },
+          {
+            "term": "Report",
+            "definition": "Formatted presentation of database information."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Design student table fields and primary key.",
+            "steps": [
+              "Fields include admission number, name, class, date of birth.",
+              "Admission number unique primary key.",
+              "Data types and validation applied."
+            ],
+            "answer": "Admission number primary key with student attribute fields."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Query is used to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "retrieve records meeting criteria"
+            },
+            {
+              "id": "b",
+              "text": "print hardware"
+            },
+            {
+              "id": "c",
+              "text": "connect network"
+            },
+            {
+              "id": "d",
+              "text": "format disk"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Queries extract information."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Forms improve data entry accuracy.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Guided entry reduces errors."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Database has 950 records; filter shows 214. How many are hidden?",
+          "answer_key": {
+            "value": 736
+          },
+          "explanation": "950 − 214 = 736 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Sorting, filtering and pivot analysis",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Sorting and filtering focus attention on relevant data, while pivot tables summarise large datasets by categories. These tools turn raw sales and result data into insights.",
+        "learning_objectives": [
+          "Sort data by single and multiple criteria.",
+          "Apply filters and conditional formatting.",
+          "Create pivot tables to summarise data."
+        ],
+        "sections": [
+          {
+            "heading": "Sorting",
+            "body": "Sorting arranges records ascending or descending by one or more fields, such as class then surname, or sales value highest first. Correct sorting requires selecting entire data range so rows remain intact. Sorted data reveals ranking and patterns. Linking sorting to current Nigerian experience makes sorting, filtering and pivot analysis easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Filtering and formatting",
+            "body": "Filters display records meeting criteria, such as region equals North and sales above threshold. Conditional formatting highlights values meeting rules, such as scores below pass mark in red. These focus attention without deleting underlying data. Careful note-making on filtering and formatting, with headings, examples and key terms, gives learners a reliable revision base for sorting, filtering and pivot analysis and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Pivot tables",
+            "body": "Pivot table summarises data by rows, columns, values and filters, calculating sums, counts and averages by category without formulas. Sales by region and product summarised instantly. Refreshing pivot updates summary when source data changes. Linking pivot tables to current Nigerian experience makes sorting, filtering and pivot analysis easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Sorting",
+            "definition": "Arranging records in specified order."
+          },
+          {
+            "term": "Filtering",
+            "definition": "Displaying subset of records meeting criteria."
+          },
+          {
+            "term": "Pivot table",
+            "definition": "Tool summarising data by categories with calculations."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Manager wants total sales by region and product. Which tool suits?",
+            "steps": [
+              "Pivot table groups sales by region and product.",
+              "Sums calculated automatically.",
+              "Summary updates with new data."
+            ],
+            "answer": "Pivot table summarises sales by categories."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Conditional formatting highlights cells based on.",
+          "options": [
+            {
+              "id": "a",
+              "text": "random choice"
+            },
+            {
+              "id": "b",
+              "text": "rules or criteria"
+            },
+            {
+              "id": "c",
+              "text": "file name"
+            },
+            {
+              "id": "d",
+              "text": "printer settings"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Rules trigger formatting."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Filtering deletes records permanently.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It temporarily hides non-matching records."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Dataset 1,600 rows; filter displays 480. What percentage displayed?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "480 ÷ 1,600 × 100 = 30 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Statistical functions and data analysis",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Statistics summarise data through averages, spread and relationships, supporting evidence-based decisions. Mean, median, mode and standard deviation describe centre and variability.",
+        "learning_objectives": [
+          "Calculate mean, median, mode and range.",
+          "Explain standard deviation and correlation basics.",
+          "Interpret statistical results in context."
+        ],
+        "sections": [
+          {
+            "heading": "Measures of centre",
+            "body": "Mean is sum divided by count, sensitive to extreme values. Median is middle value when ordered, robust to outliers. Mode is most frequent value. Choice depends on data distribution: median income often represents typical household better than mean skewed by wealthy few. In Nigerian schools and workplaces, applying measures of centre carefully helps learners connect statistical functions and data analysis to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Spread and relationship",
+            "body": "Range is difference between highest and lowest values. Standard deviation measures average spread around mean; larger value indicates more variability. Correlation measures strength and direction of relationship between variables, from negative one to positive one, without proving causation. Teachers can deepen understanding of spread and relationship through discussion, local case examples and short exercises that require students to apply statistical functions and data analysis rather than merely memorise definitions."
+          },
+          {
+            "heading": "Interpretation",
+            "body": "Statistical results must be interpreted with sample size, data quality and context. Correlation between ice cream sales and drowning does not prove causation; both rise in hot weather. Visualising distribution prevents misleading reliance on single average. Careful note-making on interpretation, with headings, examples and key terms, gives learners a reliable revision base for statistical functions and data analysis and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Mean",
+            "definition": "Sum of values divided by number of values."
+          },
+          {
+            "term": "Median",
+            "definition": "Middle value in ordered dataset."
+          },
+          {
+            "term": "Standard deviation",
+            "definition": "Measure of spread of values around mean."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Scores: 40, 50, 50, 60, 100. Find mean, median and mode.",
+            "steps": [
+              "Sum is 300, mean is 60.",
+              "Ordered middle value is 50 median.",
+              "Most frequent value is 50 mode."
+            ],
+            "answer": "Mean 60, median 50, mode 50."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Median is resistant to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ordering"
+            },
+            {
+              "id": "b",
+              "text": "counting"
+            },
+            {
+              "id": "c",
+              "text": "extreme outliers"
+            },
+            {
+              "id": "d",
+              "text": "frequency"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Middle value unaffected by extremes."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Correlation proves causation.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Relationship may have other explanations."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Values range from 18 to 73. What is range?",
+          "answer_key": {
+            "value": 55
+          },
+          "explanation": "73 − 18 = 55."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Data security, backup and recovery",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Data loss through theft, failure, virus or disaster can destroy business and school records. Security, backup and recovery planning protect valuable information assets.",
+        "learning_objectives": [
+          "Identify threats to data security.",
+          "Explain access control, encryption and antivirus measures.",
+          "Design backup and recovery strategy."
+        ],
+        "sections": [
+          {
+            "heading": "Threats",
+            "body": "Threats include hardware failure, power surge, theft, fire, flood, malware, ransomware, accidental deletion and unauthorised access. Nigerian organisations face power instability and cyber fraud risks. Human error remains major cause of data loss. Linking threats to current Nigerian experience makes data security, backup and recovery easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Protection measures",
+            "body": "Access control through passwords and permissions limits data to authorised users. Encryption protects data in transit and storage. Antivirus, firewall, software updates and user training reduce malware and phishing success. Physical security protects devices and servers. When answering WAEC-style questions on protection measures, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in data security, backup and recovery."
+          },
+          {
+            "heading": "Backup and recovery",
+            "body": "Backup strategy follows multiple copies, different media and offsite or cloud location, with regular testing of restoration. Recovery plan defines responsibilities, priorities and communication during incident. Untested backup may fail when needed most. In Nigerian schools and workplaces, applying backup and recovery carefully helps learners connect data security, backup and recovery to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Encryption",
+            "definition": "Converting data to coded form readable only with key."
+          },
+          {
+            "term": "Access control",
+            "definition": "Restricting data access to authorised users."
+          },
+          {
+            "term": "Disaster recovery",
+            "definition": "Plan restoring data and systems after major incident."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "School result data stored only on one laptop stolen before report printing. What failures occurred?",
+            "steps": [
+              "Single copy without backup.",
+              "No offsite or cloud copy.",
+              "Weak physical and access security."
+            ],
+            "answer": "Lack of backup and security caused crisis."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Ransomware threat mainly involves.",
+          "options": [
+            {
+              "id": "a",
+              "text": "speeding computer"
+            },
+            {
+              "id": "b",
+              "text": "backing up data"
+            },
+            {
+              "id": "c",
+              "text": "cleaning disk"
+            },
+            {
+              "id": "d",
+              "text": "encrypting files for payment"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Extortion through encryption."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Testing backup restoration is important.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Untested backups may be unusable."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Backup copies: 3 locations, each 200 GB. Total backup storage in GB?",
+          "answer_key": {
+            "value": 600
+          },
+          "explanation": "3 × 200 = 600 GB."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Internet data, cloud storage and collaboration",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cloud storage and collaboration tools allow teams to share, edit and access files anywhere. Understanding synchronisation, sharing permissions and version history prevents data chaos.",
+        "learning_objectives": [
+          "Explain cloud storage and synchronisation.",
+          "Apply sharing permissions and collaborative editing.",
+          "Evaluate benefits and risks of cloud services."
+        ],
+        "sections": [
+          {
+            "heading": "Cloud storage",
+            "body": "Cloud storage saves files on remote servers accessed via internet, synchronising across devices. Services include Google Drive, OneDrive and Dropbox. Files remain available if device lost, and storage scales without buying hardware. Students should note common misconceptions about cloud storage, compare similar concepts carefully and practise explaining internet data, cloud storage and collaboration with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Collaboration",
+            "body": "Collaborative editing allows multiple users to view, comment and edit documents simultaneously with version history tracking changes. Sharing permissions control viewing, commenting and editing rights. Clear folder structure and naming prevent duplication and accidental overwriting. In Nigerian schools and workplaces, applying collaboration carefully helps learners connect internet data, cloud storage and collaboration to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Benefits and risks",
+            "body": "Benefits include accessibility, collaboration, automatic backup and cost saving. Risks include internet dependence, privacy concerns, unauthorised sharing and vendor lock-in. Strong passwords, two-factor authentication and careful permission management mitigate risks. Linking benefits and risks to current Nigerian experience makes internet data, cloud storage and collaboration easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cloud storage",
+            "definition": "Storing files on remote servers accessed via internet."
+          },
+          {
+            "term": "Synchronisation",
+            "definition": "Keeping file versions consistent across devices."
+          },
+          {
+            "term": "Version history",
+            "definition": "Record of document changes over time."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Teacher shares result spreadsheet with view-only permission to parents. Why restrict editing?",
+            "steps": [
+              "Parents need information not modification rights.",
+              "Prevents accidental or deliberate alteration.",
+              "Protects data integrity and privacy."
+            ],
+            "answer": "View-only permission protects data integrity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Version history allows users to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "restore earlier document versions"
+            },
+            {
+              "id": "b",
+              "text": "delete internet"
+            },
+            {
+              "id": "c",
+              "text": "increase storage infinitely"
+            },
+            {
+              "id": "d",
+              "text": "avoid passwords"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Previous versions recoverable."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Cloud files can be accessed from different devices.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Internet access enables mobility."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Cloud storage 100 GB, used 67 GB. How much remains in GB?",
+          "answer_key": {
+            "value": 33
+          },
+          "explanation": "100 − 67 = 33 GB."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Mail merge, reports and business documents",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Business documents communicate data professionally through letters, invoices, reports and certificates. Automation through mail merge and templates improves speed and consistency.",
+        "learning_objectives": [
+          "Create business letters, invoices and reports.",
+          "Use mail merge with spreadsheet or database source.",
+          "Apply document design and proofreading standards."
+        ],
+        "sections": [
+          {
+            "heading": "Business documents",
+            "body": "Business letters follow format with addresses, date, subject, salutation, body and signature. Invoices list goods, quantities, prices and total payable. Reports present findings with headings, tables, charts, conclusions and recommendations for decision-makers. Careful note-making on business documents, with headings, examples and key terms, gives learners a reliable revision base for mail merge, reports and business documents and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Mail merge automation",
+            "body": "Mail merge combines template document with data source to generate personalised letters, certificates, labels and statements. Fields for name, address, amount and date populate automatically. Preview and test merge prevent embarrassing errors before printing or emailing. For everyday life in Nigeria, mail merge automation matters because sound decisions about mail merge, reports and business documents affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Design and quality",
+            "body": "Consistent fonts, spacing, headings, numbering and branding create professional image. Proofreading checks spelling, figures and names; data accuracy verification prevents wrong amounts. PDF distribution preserves layout and prevents unauthorised alteration. For everyday life in Nigeria, design and quality matters because sound decisions about mail merge, reports and business documents affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Invoice",
+            "definition": "Document listing goods supplied and amount payable."
+          },
+          {
+            "term": "Mail merge",
+            "definition": "Automated personalisation of documents from data source."
+          },
+          {
+            "term": "Template",
+            "definition": "Pre-designed format ensuring document consistency."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Company sends personalised payment reminders to 800 customers. Outline mail merge process.",
+            "steps": [
+              "Prepare reminder template with merge fields.",
+              "Connect customer data source with names and balances.",
+              "Preview, merge and send documents."
+            ],
+            "answer": "Template plus data source generates reminders."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Invoice total should include.",
+          "options": [
+            {
+              "id": "a",
+              "text": "advertising slogan only"
+            },
+            {
+              "id": "b",
+              "text": "goods, quantities, prices and amount payable"
+            },
+            {
+              "id": "c",
+              "text": "employee names only"
+            },
+            {
+              "id": "d",
+              "text": "bank password"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Billing details required."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Proofreading business documents prevents embarrassing errors.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Quality check ensures professionalism."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Invoices issued 320; payments received for 267. How many remain unpaid?",
+          "answer_key": {
+            "value": 53
+          },
+          "explanation": "320 − 267 = 53 invoices."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Data quality, errors and cleansing",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Dirty data with duplicates, inconsistencies and missing values undermine analysis. Data cleansing detects and corrects errors to restore trust in datasets.",
+        "learning_objectives": [
+          "Identify types of data errors and inconsistencies.",
+          "Apply cleansing techniques deduplication and standardisation.",
+          "Explain data governance and quality monitoring."
+        ],
+        "sections": [
+          {
+            "heading": "Error types",
+            "body": "Errors include duplicate records, missing values, inconsistent formats, spelling variations, outdated information, invalid codes and outliers from entry mistakes. Customer database with same person under three spellings causes wrong marketing and credit decisions. Teachers can deepen understanding of error types through discussion, local case examples and short exercises that require students to apply data quality, errors and cleansing rather than merely memorise definitions."
+          },
+          {
+            "heading": "Cleansing techniques",
+            "body": "Cleansing involves removing duplicates, standardising formats for dates and phone numbers, filling or flagging missing values, correcting spelling, validating ranges and merging matching records. Automated tools assist but human judgement resolves ambiguous cases. For everyday life in Nigeria, cleansing techniques matters because sound decisions about data quality, errors and cleansing affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Governance",
+            "body": "Data governance assigns ownership, standards, quality metrics and accountability for data throughout organisation. Regular audits, validation at entry and staff training prevent errors recurring. Quality data supports reliable Nigerian business and government decisions. In Nigerian schools and workplaces, applying governance carefully helps learners connect data quality, errors and cleansing to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Data cleansing",
+            "definition": "Detecting and correcting errors and inconsistencies in data."
+          },
+          {
+            "term": "Duplicate record",
+            "definition": "Same entity recorded more than once."
+          },
+          {
+            "term": "Data governance",
+            "definition": "Management framework ensuring data quality, security and accountability."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Customer appears as A. Bello, Ahmed Bello and BELLO Ahmed with same phone. What cleansing action needed?",
+            "steps": [
+              "Identify duplicate records for same person.",
+              "Standardise name format.",
+              "Merge records retaining complete accurate information."
+            ],
+            "answer": "Deduplicate and standardise customer record."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Missing values should be.",
+          "options": [
+            {
+              "id": "a",
+              "text": "ignored always"
+            },
+            {
+              "id": "b",
+              "text": "replaced with random numbers"
+            },
+            {
+              "id": "c",
+              "text": "flagged and handled appropriately"
+            },
+            {
+              "id": "d",
+              "text": "hidden from reports"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Transparent handling preserves integrity."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Data governance assigns accountability for data quality.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Ownership ensures standards maintained."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Dataset 5,000 records; 350 duplicates removed. How many remain?",
+          "answer_key": {
+            "value": 4650
+          },
+          "explanation": "5,000 − 350 = 4,650 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "ICT tools for business records",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Point-of-sale systems, accounting software and inventory tools automate business records. Integrated systems link sales, stock and finance for real-time decisions.",
+        "learning_objectives": [
+          "Explain point-of-sale and inventory systems.",
+          "Identify accounting and customer relationship software functions.",
+          "Evaluate benefits and implementation challenges for small businesses."
+        ],
+        "sections": [
+          {
+            "heading": "POS and inventory",
+            "body": "Point-of-sale system records sales, payments, receipts and stock reduction automatically at checkout. Inventory system tracks stock levels, reorder points, suppliers and expiry dates. Barcode scanning speeds entry and accuracy in Nigerian supermarkets and pharmacies. For everyday life in Nigeria, pOS and inventory matters because sound decisions about iCT tools for business records affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Accounting and CRM",
+            "body": "Accounting software records transactions, generates invoices, payroll, financial statements and tax reports. Customer relationship management software tracks customer interactions, preferences and follow-ups. Integration prevents duplicate entry across departments. Teachers can deepen understanding of accounting and CRM through discussion, local case examples and short exercises that require students to apply iCT tools for business records rather than merely memorise definitions."
+          },
+          {
+            "heading": "Benefits and challenges",
+            "body": "Benefits include speed, accuracy, real-time reports, reduced theft and better customer service. Challenges include cost, training, power and internet reliability, data security and resistance to change. Small businesses should start with affordable tools matching needs and train staff. Students should note common misconceptions about benefits and challenges, compare similar concepts carefully and practise explaining iCT tools for business records with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Point-of-sale system",
+            "definition": "System recording sales transactions at checkout."
+          },
+          {
+            "term": "Inventory system",
+            "definition": "Software tracking stock levels and movements."
+          },
+          {
+            "term": "Accounting software",
+            "definition": "Application recording financial transactions and generating reports."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Supermarket stock of milk falls below reorder level automatically alerting manager. Which system function is this?",
+            "steps": [
+              "Inventory system monitors stock levels.",
+              "Reorder alert triggers purchasing.",
+              "Prevents stock-outs."
+            ],
+            "answer": "Inventory reorder alert function."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "POS system automatically updates.",
+          "options": [
+            {
+              "id": "a",
+              "text": "weather forecast"
+            },
+            {
+              "id": "b",
+              "text": "employee age"
+            },
+            {
+              "id": "c",
+              "text": "building rent"
+            },
+            {
+              "id": "d",
+              "text": "stock after sale"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Sales reduce inventory."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Integrated systems reduce duplicate data entry.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Data flows between modules."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Opening stock 500 units, sales 375, purchases 200. What is closing stock?",
+          "answer_key": {
+            "value": 325
+          },
+          "explanation": "500 − 375 + 200 = 325 units."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Advanced spreadsheet modelling",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Spreadsheet models forecast outcomes under different assumptions using formulas, scenarios and sensitivity analysis. Businesses and schools use models for budgets, pricing and enrolment planning.",
+        "learning_objectives": [
+          "Build spreadsheet models with inputs, calculations and outputs.",
+          "Use IF, VLOOKUP and conditional functions.",
+          "Apply scenario, goal seek and data table analysis."
+        ],
+        "sections": [
+          {
+            "heading": "Model structure",
+            "body": "Good model separates input assumptions, calculation area and output results clearly labelled. Inputs such as price, cost and enrolment drive formulas; outputs show profit, cash flow or required resources. Documentation and checks ensure users understand and trust model. Students should note common misconceptions about model structure, compare similar concepts carefully and practise explaining advanced spreadsheet modelling with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Advanced functions",
+            "body": "IF function returns values based on condition, such as pass or fail grades. VLOOKUP or XLOOKUP retrieves data from table by key, such as product price by code. SUMIF and COUNTIF summarise by criteria. Nested functions combine logic for complex decisions. In Nigerian schools and workplaces, applying advanced functions carefully helps learners connect advanced spreadsheet modelling to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Scenario analysis",
+            "body": "Scenario analysis tests best, worst and expected cases by changing inputs. Goal seek finds input needed for target output, such as sales required for desired profit. Sensitivity analysis identifies variables most affecting result, guiding risk management. In Nigerian schools and workplaces, applying scenario analysis carefully helps learners connect advanced spreadsheet modelling to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Spreadsheet model",
+            "definition": "Structured spreadsheet forecasting outcomes from assumptions."
+          },
+          {
+            "term": "Goal seek",
+            "definition": "Tool finding input value needed for target output."
+          },
+          {
+            "term": "Sensitivity analysis",
+            "definition": "Testing how output changes when inputs vary."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Model shows profit falls when fuel cost rises 20 percent. What analysis is this?",
+            "steps": [
+              "Sensitivity analysis varying fuel cost input.",
+              "Output profit response measured.",
+              "Identifies risk variable."
+            ],
+            "answer": "Sensitivity analysis of fuel cost."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "VLOOKUP retrieves data based on.",
+          "options": [
+            {
+              "id": "a",
+              "text": "lookup value in table"
+            },
+            {
+              "id": "b",
+              "text": "random choice"
+            },
+            {
+              "id": "c",
+              "text": "cell colour"
+            },
+            {
+              "id": "d",
+              "text": "file name"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Key-based retrieval."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Separating inputs from calculations improves model clarity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Assumptions visible and changeable."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Model inputs: price ₦2,000, cost ₦1,400, quantity 500. What is profit in naira?",
+          "answer_key": {
+            "value": 300000
+          },
+          "explanation": "(2,000 − 1,400) × 500 = ₦300,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Database design, relationships and integrity",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Well-designed databases model real-world entities and relationships while enforcing integrity. Normalisation and keys prevent redundancy, inconsistency and orphan records.",
+        "learning_objectives": [
+          "Model entities, attributes and relationships.",
+          "Apply normalisation to eliminate redundancy.",
+          "Enforce referential integrity and validation rules."
+        ],
+        "sections": [
+          {
+            "heading": "Entity modelling",
+            "body": "Entity is person, object or event about which data stored, such as student, course and enrolment. Attributes describe entity; relationships connect entities as one-to-one, one-to-many or many-to-many resolved through junction table. Entity-relationship diagram visualises design before implementation. Students should note common misconceptions about entity modelling, compare similar concepts carefully and practise explaining database design, relationships and integrity with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Normalisation",
+            "body": "Normalisation organises tables to reduce redundancy: first normal form eliminates repeating groups, second removes partial dependency, third removes transitive dependency. Student name stored once in student table, not repeated in every result record, preventing update inconsistency. A useful revision approach for normalisation is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of database design, relationships and integrity."
+          },
+          {
+            "heading": "Integrity enforcement",
+            "body": "Primary keys ensure unique records; foreign keys enforce referential integrity so result cannot reference nonexistent student; validation rules restrict values; required fields prevent missing critical data. Transactions ensure related updates complete fully or roll back. Students should note common misconceptions about integrity enforcement, compare similar concepts carefully and practise explaining database design, relationships and integrity with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Entity",
+            "definition": "Person, object or event about which data are stored."
+          },
+          {
+            "term": "Normalisation",
+            "definition": "Organising database to reduce redundancy and anomalies."
+          },
+          {
+            "term": "Referential integrity",
+            "definition": "Ensuring foreign keys match related primary keys."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Students enrol in many courses and courses have many students. How is relationship modelled?",
+            "steps": [
+              "Many-to-many relationship identified.",
+              "Junction enrolment table created.",
+              "Student and course keys link through enrolment records."
+            ],
+            "answer": "Junction table resolves many-to-many relationship."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Third normal form removes.",
+          "options": [
+            {
+              "id": "a",
+              "text": "primary keys"
+            },
+            {
+              "id": "b",
+              "text": "transitive dependency"
+            },
+            {
+              "id": "c",
+              "text": "all tables"
+            },
+            {
+              "id": "d",
+              "text": "foreign keys"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Non-key dependency on non-key eliminated."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Referential integrity prevents orphan records.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Related records must exist."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Database has 3 tables with 400, 1,200 and 250 records. Total records?",
+          "answer_key": {
+            "value": 1850
+          },
+          "explanation": "400 + 1,200 + 250 = 1,850 records."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Data visualisation and dashboards",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Dashboards combine charts, indicators and tables into single view for monitoring performance. Effective visualisation communicates insight quickly without distorting data.",
+        "learning_objectives": [
+          "Explain dashboard purpose and components.",
+          "Select visualisations for comparisons, trends and composition.",
+          "Apply design principles clarity, hierarchy and accessibility."
+        ],
+        "sections": [
+          {
+            "heading": "Dashboard purpose",
+            "body": "Dashboard displays key performance indicators, charts and alerts in single screen for monitoring and decision-making. School dashboard may show attendance, average scores and fee collection; business dashboard shows sales, inventory and cash flow updated regularly. When answering WAEC-style questions on dashboard purpose, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in data visualisation and dashboards."
+          },
+          {
+            "heading": "Visualisation choice",
+            "body": "Bar charts compare categories, line charts show trends, pie or doughnut charts show composition, maps show geographical patterns, gauges show progress to target. Tables provide precise values. Too many chart types confuse audience; consistency aids comparison. In Nigerian schools and workplaces, applying visualisation choice carefully helps learners connect data visualisation and dashboards to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Design principles",
+            "body": "Design prioritises important indicators, uses clear titles, labels, units, appropriate scales, limited colours and white space. Accessibility requires colour contrast and not relying on colour alone. Interactive filters allow exploring detail while overview remains visible. Teachers can deepen understanding of design principles through discussion, local case examples and short exercises that require students to apply data visualisation and dashboards rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Dashboard",
+            "definition": "Visual display of key indicators and charts for monitoring."
+          },
+          {
+            "term": "Key performance indicator",
+            "definition": "Measurable value showing progress toward objective."
+          },
+          {
+            "term": "Data visualisation",
+            "definition": "Graphical representation of data for understanding."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Principal wants daily attendance, fee collection and average score overview. Suggest dashboard components.",
+            "steps": [
+              "KPI cards for attendance and fee percentages.",
+              "Line chart for score trends.",
+              "Alerts for classes below target."
+            ],
+            "answer": "KPI cards, trend chart and alerts form dashboard."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Dashboard should prioritise.",
+          "options": [
+            {
+              "id": "a",
+              "text": "every available data point"
+            },
+            {
+              "id": "b",
+              "text": "decorative images only"
+            },
+            {
+              "id": "c",
+              "text": "key indicators for decisions"
+            },
+            {
+              "id": "d",
+              "text": "long paragraphs"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Focus aids monitoring."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Colour alone should not convey critical information.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Accessibility requires additional cues."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Dashboard shows sales ₦4.8 million against target ₦6 million. What percentage of target achieved?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "4.8 ÷ 6 × 100 = 80 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Big data and data analytics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Big data refers to datasets too large, fast or varied for traditional processing. Analytics extracts patterns for prediction, personalisation and operational improvement.",
+        "learning_objectives": [
+          "Explain big data characteristics volume, velocity and variety.",
+          "Distinguish descriptive, diagnostic, predictive and prescriptive analytics.",
+          "Identify applications and challenges in Nigerian context."
+        ],
+        "sections": [
+          {
+            "heading": "Big data characteristics",
+            "body": "Volume is huge amount of data from transactions, sensors and social media. Velocity is speed of generation and processing, such as live payment streams. Variety includes structured tables, text, images, audio and video. Veracity concerns data quality and trustworthiness. Careful note-making on big data characteristics, with headings, examples and key terms, gives learners a reliable revision base for big data and data analytics and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Analytics types",
+            "body": "Descriptive analytics summarises what happened; diagnostic explains why; predictive forecasts what may happen using models; prescriptive recommends actions. Retailer describing last month sales, diagnosing decline, predicting demand and recommending stock levels illustrates progression. Linking analytics types to current Nigerian experience makes big data and data analytics easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Applications and challenges",
+            "body": "Applications include fraud detection in banking, disease surveillance, traffic management, targeted marketing and agricultural forecasting. Challenges include infrastructure cost, skilled personnel, privacy, data quality and bias. Nigeria needs data governance and local analytical capacity. Linking applications and challenges to current Nigerian experience makes big data and data analytics easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Big data",
+            "definition": "Datasets characterised by large volume, high velocity and variety."
+          },
+          {
+            "term": "Predictive analytics",
+            "definition": "Using models to forecast future outcomes."
+          },
+          {
+            "term": "Data analytics",
+            "definition": "Examining data to draw conclusions and support decisions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Bank analyses millions of transactions in real time to flag fraud. Which big data features apply?",
+            "steps": [
+              "Large volume of transactions.",
+              "High velocity real-time processing.",
+              "Variety of transaction and device data."
+            ],
+            "answer": "Volume, velocity and variety present."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Descriptive analytics answers.",
+          "options": [
+            {
+              "id": "a",
+              "text": "what will happen"
+            },
+            {
+              "id": "b",
+              "text": "what should be done"
+            },
+            {
+              "id": "c",
+              "text": "why exactly always"
+            },
+            {
+              "id": "d",
+              "text": "what happened"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Summarises past events."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Predictive analytics forecasts future outcomes.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Models estimate likelihoods."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Dataset grows from 2 terabytes to 5 terabytes. Increase in terabytes?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "5 − 2 = 3 terabytes."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Data protection, privacy and ethics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Personal data must be collected lawfully, used fairly and protected from misuse. Nigeria Data Protection Act gives citizens rights and organisations obligations.",
+        "learning_objectives": [
+          "Explain personal data and data protection principles.",
+          "State rights of data subjects and duties of controllers.",
+          "Identify ethical issues in data collection and use."
+        ],
+        "sections": [
+          {
+            "heading": "Protection principles",
+            "body": "Personal data identify individuals, such as name, phone, biometric and health records. Principles include lawfulness, fairness, transparency, purpose limitation, data minimisation, accuracy, storage limitation, integrity and confidentiality. Collect only needed data for stated purpose. Teachers can deepen understanding of protection principles through discussion, local case examples and short exercises that require students to apply data protection, privacy and ethics rather than merely memorise definitions."
+          },
+          {
+            "heading": "Rights and duties",
+            "body": "Data subjects have rights to access, correct, delete and object to processing of personal data and to data portability. Data controllers must obtain lawful basis, secure data, report breaches and appoint protection officers where required. Nigeria Data Protection Commission enforces law. A useful revision approach for rights and duties is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of data protection, privacy and ethics."
+          },
+          {
+            "heading": "Ethical issues",
+            "body": "Ethical issues include surveillance without consent, selling customer data, algorithmic bias, manipulative targeting and re-identifying anonymised data. Organisations should conduct privacy impact assessments, obtain informed consent and prioritise human dignity over profit. A useful revision approach for ethical issues is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of data protection, privacy and ethics."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Personal data",
+            "definition": "Information relating to identified or identifiable individual."
+          },
+          {
+            "term": "Data controller",
+            "definition": "Organisation determining purposes and means of processing personal data."
+          },
+          {
+            "term": "Consent",
+            "definition": "Freely given informed permission for data processing."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "School collects students' biometric data without informing parents of purpose. Identify protection concerns.",
+            "steps": [
+              "Lack of transparency and lawful basis.",
+              "Sensitive biometric data requires strong safeguards.",
+              "Parents have rights to information and objection."
+            ],
+            "answer": "Transparency, consent and security concerns arise."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Data minimisation means collecting.",
+          "options": [
+            {
+              "id": "a",
+              "text": "only data needed for purpose"
+            },
+            {
+              "id": "b",
+              "text": "all possible data"
+            },
+            {
+              "id": "c",
+              "text": "data forever"
+            },
+            {
+              "id": "d",
+              "text": "data secretly"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Limit collection to necessity."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Data subjects have right to access their personal data.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Access right under data protection law."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Organisation holds 10,000 records; 250 subject to breach. What percentage affected?",
+          "answer_key": {
+            "value": 2.5
+          },
+          "explanation": "250 ÷ 10,000 × 100 = 2.5 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Business information systems",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Information systems combine hardware, software, data, people and procedures to support operations and decisions. Transaction, management and decision support systems serve different organisational levels.",
+        "learning_objectives": [
+          "Distinguish transaction processing, management information and decision support systems.",
+          "Explain components of information systems.",
+          "Evaluate benefits and implementation challenges."
+        ],
+        "sections": [
+          {
+            "heading": "System types",
+            "body": "Transaction processing systems record daily operations like sales and payroll. Management information systems summarise data into reports for middle managers. Decision support systems analyse data and models for semi-structured decisions. Executive systems provide strategic dashboards for senior leaders. Students should note common misconceptions about system types, compare similar concepts carefully and practise explaining business information systems with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Components",
+            "body": "Information system components include hardware, software, database, network, procedures and people. Technology alone fails without trained users, clear procedures and quality data. System design must match organisational processes and culture. Students should note common misconceptions about components, compare similar concepts carefully and practise explaining business information systems with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Benefits and challenges",
+            "body": "Benefits include efficiency, accuracy, faster decisions, customer service and competitive advantage. Challenges include cost, resistance to change, training needs, security risks and system failure dependence. Phased implementation and user involvement improve success in Nigerian organisations. Linking benefits and challenges to current Nigerian experience makes business information systems easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Transaction processing system",
+            "definition": "System recording routine daily business transactions."
+          },
+          {
+            "term": "Management information system",
+            "definition": "System providing summarised reports for managers."
+          },
+          {
+            "term": "Decision support system",
+            "definition": "Interactive system helping analyse data for decisions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Supermarket checkout recording sales is which system type, and monthly sales report for manager is which?",
+            "steps": [
+              "Checkout is transaction processing system.",
+              "Monthly summary is management information system.",
+              "Different levels use different systems."
+            ],
+            "answer": "TPS for checkout; MIS for manager report."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Decision support system helps with.",
+          "options": [
+            {
+              "id": "a",
+              "text": "routine payroll only"
+            },
+            {
+              "id": "b",
+              "text": "semi-structured decisions"
+            },
+            {
+              "id": "c",
+              "text": "hardware repair"
+            },
+            {
+              "id": "d",
+              "text": "printing only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Analysis supports judgement."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: People and procedures are components of information systems.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Technology alone insufficient."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "System processes 5,000 transactions daily; error rate 1 percent. How many errors expected?",
+          "answer_key": {
+            "value": 50
+          },
+          "explanation": "1 percent of 5,000 is 50."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "E-commerce data and point-of-sale analytics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Online and POS transactions generate rich data on customers, products and payment patterns. Analysing this data improves stocking, marketing and fraud prevention.",
+        "learning_objectives": [
+          "Explain data generated by e-commerce and POS systems.",
+          "Analyse sales, basket and customer behaviour data.",
+          "Apply insights to inventory, pricing and marketing decisions."
+        ],
+        "sections": [
+          {
+            "heading": "Transaction data",
+            "body": "E-commerce and POS systems capture product, quantity, price, time, location, payment method and customer identifiers. Clickstream data record pages viewed, search terms and cart abandonment. Combined data reveal buying patterns beyond total sales figures. Careful note-making on transaction data, with headings, examples and key terms, gives learners a reliable revision base for e-commerce data and point-of-sale analytics and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Basket and behaviour analysis",
+            "body": "Basket analysis finds products bought together, such as bread and butter, informing placement and promotions. Customer segmentation by frequency, recency and spending guides targeted offers. Abandoned cart analysis identifies checkout friction from delivery cost or payment failure. Careful note-making on basket and behaviour analysis, with headings, examples and key terms, gives learners a reliable revision base for e-commerce data and point-of-sale analytics and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Decision applications",
+            "body": "Insights guide inventory replenishment, dynamic pricing, personalised recommendations, store layout and fraud detection. Nigerian retailers use POS data to reduce stock-outs and identify fast-moving lines. Privacy and consent govern customer data use. In Nigerian schools and workplaces, applying decision applications carefully helps learners connect e-commerce data and point-of-sale analytics to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Basket analysis",
+            "definition": "Identifying products frequently bought together."
+          },
+          {
+            "term": "Clickstream data",
+            "definition": "Record of user actions and pages viewed online."
+          },
+          {
+            "term": "Cart abandonment",
+            "definition": "Leaving online shopping cart without completing purchase."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Online store finds many carts abandoned at delivery fee page. What insight and action follow?",
+            "steps": [
+              "Delivery cost causes checkout friction.",
+              "Test free delivery threshold or clearer fees.",
+              "Monitor conversion improvement."
+            ],
+            "answer": "Reduce delivery friction to improve conversion."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Basket analysis identifies.",
+          "options": [
+            {
+              "id": "a",
+              "text": "employee performance"
+            },
+            {
+              "id": "b",
+              "text": "weather patterns"
+            },
+            {
+              "id": "c",
+              "text": "products bought together"
+            },
+            {
+              "id": "d",
+              "text": "supplier addresses"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Co-purchase patterns."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: POS data can guide inventory replenishment.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Sales patterns inform stocking."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Website visits 20,000; purchases 600. What is conversion rate in percent?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "600 ÷ 20,000 × 100 = 3 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Project: processing school or business data",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Data processing project integrates collection, entry, validation, analysis and presentation to solve real problem. Documentation and evaluation demonstrate competence and ethical practice.",
+        "learning_objectives": [
+          "Plan data processing project with objectives and scope.",
+          "Collect, clean, analyse and present data using suitable tools.",
+          "Evaluate project outcomes, limitations and ethical considerations."
+        ],
+        "sections": [
+          {
+            "heading": "Project planning",
+            "body": "Project planning defines problem, objectives, data needed, sources, tools, timeline and deliverables. School attendance project may analyse absenteeism patterns; business project may analyse sales by product. Scope must be manageable within time and resources. For everyday life in Nigeria, project planning matters because sound decisions about project: processing school or business data affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Execution",
+            "body": "Execution involves collecting data, entering and validating, cleaning errors, analysing with spreadsheet or database, visualising findings and presenting report with conclusions and recommendations. Backup and version control protect project data throughout. Teachers can deepen understanding of execution through discussion, local case examples and short exercises that require students to apply project: processing school or business data rather than merely memorise definitions."
+          },
+          {
+            "heading": "Evaluation and ethics",
+            "body": "Evaluation assesses whether objectives met, accuracy of findings, limitations such as small sample or missing data and improvements for future. Ethical practice requires consent, confidentiality, honest reporting and secure storage of personal data. Linking evaluation and ethics to current Nigerian experience makes project: processing school or business data easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Project scope",
+            "definition": "Boundaries and deliverables of project work."
+          },
+          {
+            "term": "Data cleaning",
+            "definition": "Correcting errors and inconsistencies before analysis."
+          },
+          {
+            "term": "Deliverable",
+            "definition": "Tangible output produced by project."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Student project analyses canteen sales to reduce waste. Outline data steps.",
+            "steps": [
+              "Collect daily sales and waste data for defined period.",
+              "Clean and analyse patterns by menu item.",
+              "Present recommendations with charts."
+            ],
+            "answer": "Collect, clean, analyse and recommend."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Project evaluation should discuss.",
+          "options": [
+            {
+              "id": "a",
+              "text": "only successes"
+            },
+            {
+              "id": "b",
+              "text": "fabricated results"
+            },
+            {
+              "id": "c",
+              "text": "plagiarised conclusions"
+            },
+            {
+              "id": "d",
+              "text": "limitations and improvements"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Honest reflection required."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Confidentiality must be maintained in data projects.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Personal data requires protection."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Project collects 840 records; 60 incomplete excluded. How many analysed?",
+          "answer_key": {
+            "value": 780
+          },
+          "explanation": "840 − 60 = 780 records."
+        }
+      ]
+    }
+  ]
+}

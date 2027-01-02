@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Avatar — Think Tank</title><style>body{font-family:system-ui;margin:0;background:#f4fbf0;color:#10281a}main{max-width:720px;margin:auto;padding:20px}.card{background:#fff;border:2px solid #73c219;border-radius:18px;padding:18px;margin:14px 0}button{background:#73c219;border:0;border-radius:12px;padding:12px 16px;font-weight:800;margin:4px;cursor:pointer}label{display:block;margin:10px 0}</style></head><body><main>
+<h1>My Avatar</h1>
+<p><b>Preset avatars for everyone.</b> Pick any preset avatar you like. Fun Zone members can use their own picture instead. Parents pick a preset avatar too.</p>
+<div class="card"><h2>Pick a preset avatar</h2><div id="presets"></div><p id="msg" aria-live="polite"></p></div>
+<div class="card"><h2>Fun Zone: your own picture</h2>
+<p>Only Fun Zone members can use their own picture instead of a preset. Only your own decent photo. Private by default. Delete anytime.</p>
+<label>Choose photo <input type="file" id="photo" accept="image/png,image/jpeg,image/webp"></label>
+<label><input type="checkbox" id="consent"> This is my photo, for my avatar.</label>
+<label><input type="checkbox" id="decent"> My photo is decent and befitting for students.</label>
+<label><input type="checkbox" id="parentConsent"> Under 18: my parent or guardian agrees.</label>
+<button id="upload">Use my own picture (Fun Zone)</button>
+<button id="del">Delete my photo</button><p id="upMsg" aria-live="polite"></p></div>
+<div class="card"><h2>Parents and safety</h2><p>Parents see your avatar and progress only with a code you share. Revoke anytime.</p>
+<button id="parentCode">Create parent code</button><button id="revokeCode">Revoke parent code</button><p id="parentMsg" aria-live="polite"></p></div>
+<p><a href="fun.html">Open Fun Zone</a> · <a href="/">Back to Think Tank home</a></p>
+</main><script src="/assets/avatars.js"></script><script>
+const csrf=()=>decodeURIComponent(document.cookie.match(/learnwise_csrf=([^;]+)/)?.[1]||'');
+const $=id=>document.getElementById(id);
+try{const list=(window.ThinkTankAvatars&&ThinkTankAvatars.list)||[];$('presets').innerHTML=list.map(a=>'<button data-preset="'+a.id+'">'+a.label+'</button>').join('')||'Preset avatars are in Fun Zone: tap Choose My Avatar.';}catch(e){$('presets').textContent='Preset avatars are in Fun Zone: tap Choose My Avatar.'}
+document.querySelectorAll('[data-preset]').forEach(b=>b.onclick=()=>{$('msg').textContent='Preset picked: '+b.textContent+'. Save it in Fun Zone, Choose My Avatar.'});
+$('upload').onclick=async()=>{const f=$('photo').files[0];if(!f){$('upMsg').textContent='Choose your photo first.';return}
+const fd=new FormData();fd.append('photo',f);fd.append('style','exact_professional');fd.append('voice','warm_teacher');
+fd.append('consent',$('consent').checked);fd.append('own_photo',$('consent').checked);fd.append('decent',$('decent').checked);
+fd.append('no_impersonation',$('consent').checked);fd.append('parent_consent',$('parentConsent').checked);
+const r=await fetch('/api/v1/live-avatar/photo',{method:'POST',headers:{'X-CSRF-Token':csrf()},body:fd});const d=await r.json().catch(()=>({}));
+$('upMsg').textContent=d.message||d.error||'Done.'};
+$('del').onclick=async()=>{await fetch('/api/v1/live-avatar',{method:'DELETE',headers:{'X-CSRF-Token':csrf()}});$('upMsg').textContent='Deleted.'};
+$('parentCode').onclick=async()=>{const r=await fetch('/api/v1/live-avatar/parent-code',{method:'POST',headers:{'X-CSRF-Token':csrf()}});const d=await r.json().catch(()=>({}));$('parentMsg').textContent=(d.message||'')+' '+(d.parent_code||'')};
+$('revokeCode').onclick=async()=>{await fetch('/api/v1/live-avatar/parent-code',{method:'DELETE',headers:{'X-CSRF-Token':csrf()}});$('parentMsg').textContent='Parent code revoked.'};
+</script></body></html>

@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Basic Technology",
+  "subject_slug": "basic-technology",
+  "questions": [
+    {
+      "id": "bt-bece-001",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS1",
+      "topic": "Safety in the Workshop",
+      "prompt": "Damaged tool should be ___.",
+      "options": [
+        "Used carefully",
+        "Reported and withdrawn",
+        "Hidden",
+        "Shared"
+      ],
+      "answer_index": 1,
+      "explanation": "Prevent injury."
+    },
+    {
+      "id": "bt-bece-002",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS1",
+      "topic": "Drawing Instruments and Lines",
+      "prompt": "Title block placed ___.",
+      "options": [
+        "Top left",
+        "Bottom right",
+        "Centre",
+        "Outside paper"
+      ],
+      "answer_index": 1,
+      "explanation": "Standard position."
+    },
+    {
+      "id": "bt-bece-003",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS1",
+      "topic": "Geometric Construction",
+      "prompt": "Construction arcs drawn with ___.",
+      "options": [
+        "Protractor",
+        "Compass",
+        "T-square",
+        "Eraser"
+      ],
+      "answer_index": 1,
+      "explanation": "Compass makes arcs."
+    },
+    {
+      "id": "bt-bece-004",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS1",
+      "topic": "Woodwork Hand Tools",
+      "prompt": "Measure twice cut once means ___.",
+      "options": [
+        "Waste wood",
+        "Check before cutting",
+        "Cut twice",
+        "Guess"
+      ],
+      "answer_index": 1,
+      "explanation": "Accuracy prevents waste."
+    },
+    {
+      "id": "bt-bece-005",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS1",
+      "topic": "Metalwork Hand Tools",
+      "prompt": "Deburring means ___.",
+      "options": [
+        "Sharpening",
+        "Removing sharp edges",
+        "Polishing only",
+        "Heating"
+      ],
+      "answer_index": 1,
+      "explanation": "Makes edges safe."
+    },
+    {
+      "id": "bt-bece-006",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS1",
+      "topic": "Building Materials",
+      "prompt": "Roofing sheet commonly ___.",
+      "options": [
+        "Aluminium",
+        "Paper",
+        "Clay",
+        "Glass"
+      ],
+      "answer_index": 0,
+      "explanation": "Aluminium sheets common."
+    },
+    {
+      "id": "bt-bece-007",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS1",
+      "topic": "Simple Electrical Circuits",
+      "prompt": "Switch function is ___.",
+      "options": [
+        "Store energy",
+        "Open close circuit",
+        "Increase voltage",
+        "Measure current"
+      ],
+      "answer_index": 1,
+      "explanation": "Controls flow."
+    },
+    {
+      "id": "bt-bece-008",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS1",
+      "topic": "ICT Basics: Computer Parts",
+      "prompt": "Storage device is ___.",
+      "options": [
+        "Mouse",
+        "Flash drive",
+        "Monitor",
+        "Keyboard"
+      ],
+      "answer_index": 1,
+      "explanation": "Stores files."
+    },
+    {
+      "id": "bt-bece-009",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS1",
+      "topic": "Lettering and Dimensioning",
+      "prompt": "Technical drawing units commonly ___.",
+      "options": [
+        "Metres only",
+        "Millimetres",
+        "Inches always",
+        "Kilometres"
+      ],
+      "answer_index": 1,
+      "explanation": "Millimetres standard."
+    },
+    {
+      "id": "bt-bece-010",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS1",
+      "topic": "Maintenance of Tools and Equipment",
+      "prompt": "Excess grease attracts ___.",
+      "options": [
+        "Dust",
+        "Light",
+        "Sound",
+        "Water only"
+      ],
+      "answer_index": 0,
+      "explanation": "Dust sticks."
+    },
+    {
+      "id": "bt-bece-011",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS2",
+      "topic": "Orthographic Projection",
+      "prompt": "Front view also called ___.",
+      "options": [
+        "Plan",
+        "Elevation",
+        "Section",
+        "Isometric"
+      ],
+      "answer_index": 1,
+      "explanation": "Elevation."
+    },
+    {
+      "id": "bt-bece-012",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS2",
+      "topic": "Isometric Drawing",
+      "prompt": "Isometric shows ___ sides mainly.",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Six"
+      ],
+      "answer_index": 2,
+      "explanation": "Three faces."
+    },
+    {
+      "id": "bt-bece-013",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS2",
+      "topic": "Wood Joints",
+      "prompt": "Housing joint used for ___.",
+      "options": [
+        "Shelf support",
+        "Roof",
+        "Hinge",
+        "Handle"
+      ],
+      "answer_index": 0,
+      "explanation": "Shelf fits housing."
+    },
+    {
+      "id": "bt-bece-014",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS2",
+      "topic": "Metal Joining and Soldering",
+      "prompt": "Riveting is ___ joining.",
+      "options": [
+        "Mechanical",
+        "Chemical",
+        "Fusion",
+        "Adhesive"
+      ],
+      "answer_index": 0,
+      "explanation": "Rivet fastens sheets."
+    },
+    {
+      "id": "bt-bece-015",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS2",
+      "topic": "Bricklaying and Blockwork",
+      "prompt": "Curing wall means ___.",
+      "options": [
+        "Painting",
+        "Keeping moist strengthen",
+        "Demolishing",
+        "Plaster only"
+      ],
+      "answer_index": 1,
+      "explanation": "Moisture curing."
+    },
+    {
+      "id": "bt-bece-016",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS2",
+      "topic": "Plumbing Tools and Fittings",
+      "prompt": "Before repair turn off ___.",
+      "options": [
+        "Lights",
+        "Stopcock",
+        "Fan",
+        "Fridge"
+      ],
+      "answer_index": 1,
+      "explanation": "Water supply off."
+    },
+    {
+      "id": "bt-bece-017",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS2",
+      "topic": "Electrical Wiring and Accessories",
+      "prompt": "Plug fuse protects ___.",
+      "options": [
+        "Appliance cable excess current",
+        "Voltage increase",
+        "Earthing",
+        "Switch"
+      ],
+      "answer_index": 0,
+      "explanation": "Fuse breaks overload."
+    },
+    {
+      "id": "bt-bece-018",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS2",
+      "topic": "Electronics Components",
+      "prompt": "Ohm law formula is ___.",
+      "options": [
+        "V=IR",
+        "P=VI only",
+        "V=I/R",
+        "R=VI"
+      ],
+      "answer_index": 0,
+      "explanation": "Voltage current resistance."
+    },
+    {
+      "id": "bt-bece-019",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS2",
+      "topic": "Automobile Basics",
+      "prompt": "Battery supplies power for ___.",
+      "options": [
+        "Starter motor",
+        "Tyres",
+        "Brakes only",
+        "Steering wheel"
+      ],
+      "answer_index": 0,
+      "explanation": "Cranking engine."
+    },
+    {
+      "id": "bt-bece-020",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS2",
+      "topic": "Entrepreneurship and Craft Production",
+      "prompt": "Overhead example is ___.",
+      "options": [
+        "Rent workshop",
+        "Direct timber",
+        "Labour piece",
+        "Packaging product"
+      ],
+      "answer_index": 0,
+      "explanation": "Indirect cost."
+    },
+    {
+      "id": "bt-bece-021",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS3",
+      "topic": "Scale Drawing and Building Plans",
+      "prompt": "Dimension figures show ___.",
+      "options": [
+        "Drawing length",
+        "Real size",
+        "Paper size",
+        "Scale only"
+      ],
+      "answer_index": 1,
+      "explanation": "Actual dimensions."
+    },
+    {
+      "id": "bt-bece-022",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS3",
+      "topic": "Sectional Views",
+      "prompt": "Section A-A label identifies ___.",
+      "options": [
+        "Cutting plane",
+        "Room",
+        "Material",
+        "Scale"
+      ],
+      "answer_index": 0,
+      "explanation": "Section reference."
+    },
+    {
+      "id": "bt-bece-023",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS3",
+      "topic": "Building Construction Stages",
+      "prompt": "Raft foundation used on ___.",
+      "options": [
+        "Rock only",
+        "Weak soil",
+        "Roof",
+        "Water"
+      ],
+      "answer_index": 1,
+      "explanation": "Spreads load."
+    },
+    {
+      "id": "bt-bece-024",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS3",
+      "topic": "Concrete and Mortar Technology",
+      "prompt": "Excess water causes ___.",
+      "options": [
+        "Higher strength",
+        "Weak concrete",
+        "Faster curing quality",
+        "No shrinkage"
+      ],
+      "answer_index": 1,
+      "explanation": "Weak porous."
+    },
+    {
+      "id": "bt-bece-025",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS3",
+      "topic": "Electrical Installation Safety",
+      "prompt": "Fuse rating should protect ___.",
+      "options": [
+        "Cable",
+        "Switch colour",
+        "Wall",
+        "Meter only"
+      ],
+      "answer_index": 0,
+      "explanation": "Cable capacity."
+    },
+    {
+      "id": "bt-bece-026",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS3",
+      "topic": "Simple Machines and Mechanisms",
+      "prompt": "Gears can change ___.",
+      "options": [
+        "Speed torque",
+        "Mass",
+        "Colour",
+        "Temperature only"
+      ],
+      "answer_index": 0,
+      "explanation": "Transmission."
+    },
+    {
+      "id": "bt-bece-027",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS3",
+      "topic": "Energy Conversion Devices",
+      "prompt": "Standby power ___.",
+      "options": [
+        "Saves always",
+        "Wastes some electricity",
+        "Creates energy",
+        "No cost"
+      ],
+      "answer_index": 1,
+      "explanation": "Consumes idle."
+    },
+    {
+      "id": "bt-bece-028",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS3",
+      "topic": "Computer-Aided Drawing Basics",
+      "prompt": "Mirror command creates ___.",
+      "options": [
+        "Reflection copy",
+        "Section",
+        "Dimension",
+        "Layer"
+      ],
+      "answer_index": 0,
+      "explanation": "Symmetrical copy."
+    },
+    {
+      "id": "bt-bece-029",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS3",
+      "topic": "Woodwork Project and Finishing",
+      "prompt": "Varnish finish is ___.",
+      "options": [
+        "Opaque",
+        "Clear grain visible",
+        "Metallic",
+        "Rough"
+      ],
+      "answer_index": 1,
+      "explanation": "Transparent coating."
+    },
+    {
+      "id": "bt-bece-030",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS3",
+      "topic": "Technical Careers and Practical Skills",
+      "prompt": "Polytechnic qualification includes ___.",
+      "options": [
+        "ND HND",
+        "MBBS",
+        "LLB only",
+        "PhD only"
+      ],
+      "answer_index": 0,
+      "explanation": "National Diploma."
+    }
+  ]
+}

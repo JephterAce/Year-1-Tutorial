@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>REFINERY — Think Tank Admin</title>
+<style>
+:root{--green:#73c219;--ink:#172033;--muted:#69768b;--line:#e5eaf2;--bg:#f7faf3}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{position:sticky;top:0;background:#fff;border-bottom:3px solid var(--green);
+padding:14px 16px;display:flex;justify-content:space-between;align-items:center;z-index:2}
+header b{font-size:22px;letter-spacing:2px}header a{color:var(--ink);font-size:14px}
+main{max-width:760px;margin:auto;padding:16px 14px 110px}
+.msg{background:#fff;border:1px solid var(--line);border-radius:16px;
+padding:13px 15px;margin:10px 0;white-space:pre-wrap;word-break:break-word}
+.msg.me{background:#eef7df;margin-left:12%}
+.btns{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0}
+button{min-height:52px;border:1px solid var(--line);background:#fff;color:var(--ink);
+border-radius:14px;padding:12px 16px;font:inherit;font-weight:700;cursor:pointer;flex:1 1 44%}
+button.primary{background:var(--green);border-color:var(--green);color:#fff}
+button.danger{background:#b3261e;border-color:#b3261e;color:#fff}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);
+padding:10px;display:flex;gap:9px;max-width:760px;margin:auto}
+.bar input{flex:1;min-height:52px;border:1px solid var(--line);border-radius:14px;
+padding:12px;font:inherit}.bar button{flex:0 0 92px}
+small{color:var(--muted)}
+.control{background:#10281a;color:#fff;border-radius:20px;padding:18px;margin:4px 0 14px;border:3px solid var(--green)}
+.control h1{margin:0 0 6px;font-size:27px;line-height:1.15}.control p{margin:6px 0;color:#e8f5d8}
+.counts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.count{background:#fff;color:var(--ink);text-align:left;border-radius:16px;padding:14px;min-height:96px}
+.count b{display:block;font-size:38px;line-height:1}.count span{font-weight:800}
+.count.urgent{background:#ffe9e7;border:3px solid #b3261e}.count.urgent b{color:#b3261e}
+.count small{display:block;margin-top:5px}
+.jump{display:flex;flex-wrap:wrap;gap:9px}.jump a{flex:1 1 44%;text-align:center;background:var(--green);color:#fff;
+text-decoration:none;font-weight:800;border-radius:14px;padding:14px 10px;min-height:52px}
+section[id],div[id^='mod']{scroll-margin-top:86px}h3{font-size:20px;margin:22px 0 8px}
+:focus-visible{outline:3px solid #4564e8;outline-offset:3px}
+</style></head><body>
+<header><b>REFINERY Control Room</b><a href="/admin">Admin home</a></header>
+<main style="padding-bottom:0">
+<section class="control" id="summaryTop" aria-label="REFINERY control room summary">
+<h1>Your overview, Emmanuel</h1>
+<p id="summaryHeadline" aria-live="polite">Loading your summary of everything...</p>
+<h2 style="font-size:19px;margin:16px 0 6px">What is expected of you today</h2>
+<ol id="summaryActions" style="margin:6px 0;padding-left:22px;line-height:1.65"><li>Loading...</li></ol>
+<div class="counts">
+<button class="count urgent" type="button" onclick="goSection('modQueue')"><b id="countUrgent">-</b><span>Urgent</span><small>Needs you now. Tap to open.</small></button>
+<button class="count" type="button" onclick="goSection('modQueue')"><b id="countUnanswered">-</b><span>Unanswered Ask Emmanuel</span><small>Questions waiting for you.</small></button>
+<button class="count" type="button" onclick="goSection('modFlagged')"><b id="countFlagged">-</b><span>Flagged posts</span><small>Hidden or reported posts.</small></button>
+<button class="count" type="button" onclick="goSection('modMuted')"><b id="countMuted">-</b><span>Muted / banned</span><small>Students restricted now.</small></button>
+</div>
+<div id="summaryGrid" style="display:grid;gap:10px"></div>
+<p><small>Actions are below this summary: approve draft, answer, restore, pin, feature, unmute or unban. One tap each, no codes.</small></p>
+</section></main>
+<script>function goSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}</script>
+<section class="control" id="sideHustleAdmin" aria-label="Side Hustle payouts">
+<h2>Side Hustle payouts</h2>
+<p>Earn even if not currently subscribed. Check fraud flags, duplicate bank and name mismatch before manual payout. Manual refunds outside Paystack do not auto-reverse.</p>
+<div id="shList">Loading payouts...</div><div id="shFlagged"></div><div id="shWallets"></div>
+</section>
+<script>
+const shCsrf=()=>{const m=document.cookie.match(/learnwise_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):""};
+async function shAct(action,payout_id,student_id){await fetch('/api/v1/admin/side-hustle/action',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':shCsrf()},body:JSON.stringify({action,payout_id,student_id})});shLoad()}
+async function shLoad(){const r=await fetch('/api/v1/admin/side-hustle',{credentials:'same-origin'});const d=await r.json();
+ const money=k=>'₦'+(k/100).toLocaleString();
+ shList.innerHTML='<h3>Payout requests</h3>'+((d.payouts||[]).map(p=>'<p><b>'+money(p.amount_kobo)+'</b> '+p.status+' — '+(p.display_name||'')+' '+(p.email||'')+'<br>'+(p.bank_name||'')+' '+(p.account_number||'')+' '+(p.account_name||'')+'<br><button onclick="shAct(\'approve\',\''+p.id+'\')">Approve</button> <button onclick="shAct(\'mark_paid\',\''+p.id+'\')">Mark paid</button> <button onclick="shAct(\'reject\',\''+p.id+'\')">Reject</button></p>').join('')||'<p>No payouts yet.</p>');
+ shFlagged.innerHTML='<h3>Flagged earnings</h3>'+((d.flagged_earnings||[]).map(e=>'<p>'+money(e.amount_kobo)+' '+(e.fraud_flags||[]).join(', ')+' — '+(e.email||'')+'</p>').join('')||'<p>None.</p>');
+ shWallets.innerHTML='<h3>Wallets</h3>'+((d.wallets||[]).map(w=>'<p>'+(w.display_name||'')+' '+(w.email||'')+(w.frozen_at?' FROZEN':'')+' <button onclick="shAct(\''+(w.frozen_at?'unfreeze':'freeze')+'\',null,\''+w.student_id+'\')">'+(w.frozen_at?'Unfreeze':'Freeze')+'</button></p>').join('')||'<p>None yet.</p>');}
+shLoad();
+</script>
+<section class="control" id="combosAdmin"><h2>Combo offers</h2><p>5 approved packs, branch-only until restore + migration 052. Sales and parent grants: /api/v1/admin/combos. Freebies auto-grant, My Freebies wallet, reminders while unused, never expire.</p></section>
+<section class="control" id="freebiesAdmin" aria-label="My Freebies engine">
+<h2>My Freebies engine</h2>
+<p>Freebies are granted automatically after verified payment, announced more than once, reminded while unused, and never expire. No combo pack or price is live: rules stay off until Emmanuel approves the exact pack and price.</p>
+<div id="fbCounts">Loading freebies...</div><div id="fbRules"></div><div id="fbGrants"></div>
+<p><button onclick="fbRemind()">Queue reminders for unused freebies now</button></p>
+<p id="fbMsg" aria-live="polite"></p>
+</section>
+<script>
+const fbCsrf=()=>{const m=document.cookie.match(/learnwise_csrf=([^;]+)/);return m?decodeURIComponent(m[1]):""};
+const fbEsc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function fbAct(body){const r=await fetch('/api/v1/admin/freebies/action',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':fbCsrf()},body:JSON.stringify(body)});const d=await r.json();fbMsg.textContent=d.message||(r.ok?'Done.':'Something went wrong.');fbLoad()}
+function fbRemind(){fbAct({action:'queue_reminders'})}
+async function fbLoad(){const r=await fetch('/api/v1/admin/freebies',{credentials:'same-origin'});const d=await r.json();
+ if(!r.ok){fbCounts.textContent='Freebies unavailable until migration 051 is applied.';return}
+ const c=d.counts||{};fbCounts.innerHTML='<p><b>'+(c.unused||0)+' unused</b> · '+(c.used||0)+' used · '+(c.granted||0)+' granted to '+(c.students||0)+' student(s) · '+(d.announcements_queued||0)+' announcements/reminders queued. Never expire.</p><p>'+fbEsc(d.warning||'')+'</p>';
+ fbRules.innerHTML='<h3>Grant rules (off until pack approved)</h3>'+((d.rules||[]).map(x=>'<p>'+fbEsc(x.trigger_key)+' → '+x.quantity+' x '+fbEsc(x.title)+' — <b>'+(x.active?'ON':'OFF')+'</b> <button onclick="fbAct({action:\'toggle_rule\',rule_id:\''+x.id+'\'})">'+(x.active?'Switch off':'Switch on')+'</button></p>').join('')||'<p>No rules yet. Create one only after Emmanuel approves the exact pack and price.</p>');
+ fbGrants.innerHTML='<h3>Recent grants</h3>'+((d.grants||[]).slice(0,20).map(g=>'<p>'+fbEsc(g.title)+' — '+g.status+' — '+fbEsc(g.display_name||'')+' '+fbEsc(g.email||'')+' ('+fbEsc(g.source)+')</p>').join('')||'<p>None yet.</p>');}
+fbLoad();
+</script>
+<main id="chat" aria-live="polite" style="padding-top:0"></main>
+<form class="bar" id="form"><input id="text" autocomplete="off"
+ placeholder="Type plain English, e.g. give free access to a@b.com for 30 days">
+<button class="primary" type="submit">Send</button></form>
+<script>
+const chat=document.getElementById('chat'),form=document.getElementById('form'),
+input=document.getElementById('text');
+let S={step:'menu',action:null,student:null,package:null,days:null,class_level:null,
+title:'',body:'',audience:'in_app'};
+const PACKAGES=[['all_access','All Access (Study Partners + Exam Plan)'],
+['study_partners','Study Partners'],['exam_plan','Exam Plan'],
+['jamb_test','TEST DRILLER - JAMB'],['waec_test','TEST DRILLER - WAEC'],
+['bece_test','TEST DRILLER - BECE'],['neco_test','TEST DRILLER - NECO'],
+['class_normal','All topics in a class - Normal audio'],
+['class_podcast','All topics in a class - Podcast audio']];
+function say(t,me){const d=document.createElement('div');d.className='msg'+(me?' me':'');
+d.textContent=t;chat.append(d);window.scrollTo(0,document.body.scrollHeight);return d}
+function buttons(list){const w=document.createElement('div');w.className='btns';
+list.forEach(([label,fn,cls])=>{const b=document.createElement('button');b.type='button';
+b.textContent=label;if(cls)b.className=cls;b.onclick=()=>{w.remove();fn()};w.append(b)});
+chat.append(w);window.scrollTo(0,document.body.scrollHeight)}
+function cookie(n){return document.cookie.split('; ').find(c=>c.startsWith(n+'='))?.split('=')[1]||''}
+async function api(path,body){const h={};let opt={credentials:'same-origin',headers:h};
+if(body!==undefined){opt.method='POST';h['Content-Type']='application/json';
+h['X-CSRF-Token']=decodeURIComponent(cookie('learnwise_admin_csrf'));opt.body=JSON.stringify(body)}
+const r=await fetch(path,opt);const d=await r.json().catch(()=>({}));
+if(r.status===401){location.href='/admin/login';throw new Error('Sign in first')}
+if(!r.ok&&!d.message)throw new Error(d.error||'Something went wrong. Try again.');
+return d}
+function menu(){S={step:'menu',action:null,student:null,package:null,days:null,class_level:null,title:'',body:'',audience:'in_app'};
+say('Welcome to REFINERY, Emmanuel. Tap what you want to do, or type it in plain English below.');
+buttons([['Give free access',()=>start('grant')],['Remove access',()=>start('revoke')],
+['Find a person',()=>start('find')],['Stats and money',stats],['Students',members],
+['Expiring soon',expiring],['Message students',broadcastStart],
+['Suggestions',suggestions],['Export database',exportDb]])}
+function start(action){S.action=action;S.step='who';
+say(action==='grant'?'Who should get free access? Type their name or email.'
+:action==='revoke'?'Whose access should I remove? Type their name or email.'
+:'Who should I find? Type a name, email or student ID.');input.focus()}
+async function search(q){say('Searching for '+q+'...');const d=await api('/api/v1/admin/refinery/search?q='+encodeURIComponent(q));
+if(!d.items.length){say(d.message);buttons([['Try another name',()=>{S.step='who';input.focus()}],['Back to REFINERY menu',menu]]);return}
+say('Tap the right person:');
+buttons(d.items.map(i=>[i.display_name+' · '+i.class_level+'\n'+i.email,()=>pickStudent(i)]))}
+async function pickStudent(i){S.student=i;
+if(S.action==='find'){const d=await api('/api/v1/admin/refinery/student/'+i.id);
+say(i.display_name+' · '+i.class_level+'\n'+i.email+'\nStatus: '+i.account_status+
+'\nTopic access: '+d.topic_entitlements+' topic(s)\nActive services: '+
+(d.active_services.length?d.active_services.map(s=>s.label+' until '+s.expires_at).join('; '):'none'));
+buttons([['Give free access',()=>{S.action='grant';choosePackage()}],
+['Remove access',()=>{S.action='revoke';choosePackage()}],['Back to REFINERY menu',menu]]);return}
+if(S.package){afterPackage()}else choosePackage()}
+function choosePackage(){S.step='package';
+say((S.action==='grant'?'What should ':'What should I remove from ')+S.student.display_name+'?');
+let list=PACKAGES.map(([code,label])=>[label,()=>{S.package=code;afterPackage()}]);
+if(S.action==='revoke')list.unshift(['All weekly services',()=>{S.package='all_services';confirmAction()}]);
+buttons(list)}
+function afterPackage(){const topic=S.package.startsWith('class_');
+if(topic&&S.action==='grant'){if(S.class_level){confirmAction();return}S.step='class';say('Which class topics?');
+buttons(['JSS1','JSS2','JSS3','SS1','SS2','SS3'].map(c=>[c,()=>{S.class_level=c;confirmAction()}]));return}
+if(S.action==='grant'){if(S.days){confirmAction();return}S.step='days';say('For how many days?');
+buttons([[ '7 days',()=>{S.days=7;confirmAction()}],['30 days',()=>{S.days=30;confirmAction()}],
+['120 days (semester)',()=>{S.days=120;confirmAction()}],['365 days',()=>{S.days=365;confirmAction()}],
+['Type custom days',()=>{S.step='customdays';say('Type the number of days, e.g. 14');input.focus()}]]);return}
+confirmAction()}
+function pkgLabel(){return S.package==='all_services'?'All weekly services':
+(PACKAGES.find(p=>p[0]===S.package)||[])[1]}
+function confirmAction(){S.step='confirm';
+const topic=S.package&&S.package.startsWith('class_');
+say('Please confirm:\n'+(S.action==='grant'?'Give ':'Remove ')+pkgLabel()+
+(S.class_level?' ('+S.class_level+')':'')+(S.action==='grant'&&!topic?' for '+S.days+' days':'')+
+(S.action==='grant'?' to ':' from ')+S.student.display_name+' ('+S.student.email+').'+
+(topic&&S.action==='grant'?'\nTopic access does not expire; you can remove it here anytime.':''));
+buttons([['Yes, do it',doAction,'primary'],['Cancel',menu]])}
+async function doAction(){try{const d=await api('/api/v1/admin/refinery/'+S.action,
+{student_id:S.student.id,package:S.package,days:S.days,class_level:S.class_level});
+say(d.message||'Done.')}catch(e){say(e.message)}
+buttons([['Back to REFINERY menu',menu]])}
+async function stats(){const d=await api('/api/v1/admin/refinery/stats');const f=d.finance||{};
+say('Students: '+d.counts.students+' of '+d.pilot_cap+' pilot places\n'+
+'Students with active services: '+d.counts.active_services+'\n'+
+'Expiring in 7 days: '+d.counts.expiring_7d+'\n'+
+'Money (last 30 days): ₦'+Number(f.total_naira||0).toLocaleString()+
+' from '+(f.paid_count||0)+' paid payment(s)');
+buttons([['Full finance page',()=>location.href='/admin/finance'],['Back to REFINERY menu',menu]])}
+async function members(){const d=await api('/api/v1/admin/students?limit=50');
+say(d.items.length?d.items.map(i=>i.display_name+' · '+i.class_level+' · '+i.email).join('\n')
+:'No students registered yet.');
+buttons([['Find a person',()=>start('find')],['Back to REFINERY menu',menu]])}
+async function expiring(){const d=await api('/api/v1/admin/refinery/expiring?days=7');
+say(d.items.length?d.items.map(i=>i.display_name+' · '+i.service+' · ends '+i.expires_at).join('\n')
+:'Nobody expires in the next 7 days.');
+buttons([['Back to REFINERY menu',menu]])}
+function broadcastStart(){S.action='broadcast';S.step='btitle';
+say('Message students. First type a short title.');input.focus()}
+async function broadcastPreview(){const d=await api('/api/v1/admin/refinery/broadcast-preview');
+say('Title: '+S.title+'\nMessage: '+S.body+'\n\nIn-app notification will reach '+
+d.in_app_recipients+' of '+d.active_students+' active student(s).\n'+d.email_note);
+buttons([['Send in-app now',()=>sendBroadcast('in_app'),'primary'],
+['Prepare email only (not sent)',()=>sendBroadcast('email')],['Cancel',menu]])}
+async function sendBroadcast(audience){const d=await api('/api/v1/admin/refinery/broadcast',
+{title:S.title,body:S.body,audience});say(d.message);
+buttons([['Back to REFINERY menu',menu]])}
+async function suggestions(){const d=await api('/api/v1/admin/suggestions/summary?days=30');
+say(d.digest||d.brief||'No suggestions yet.');
+buttons([['Full suggestions page',()=>location.href='/admin/suggestions'],['Back to REFINERY menu',menu]])}
+function exportDb(){say('Download the full student database to your phone:');
+buttons([['Excel (.xlsx)',()=>location.href='/api/v1/admin/student-database-export?format=xlsx'],
+['CSV',()=>location.href='/api/v1/admin/student-database-export?format=csv'],
+['Back to REFINERY menu',menu]])}
+form.onsubmit=async e=>{e.preventDefault();const t=input.value.trim();if(!t)return;
+input.value='';say(t,true);
+try{
+if(S.step==='who'){await search(t);return}
+if(S.step==='customdays'){const n=parseInt(t,10);
+if(!(n>=1&&n<=730)){say('Type a number between 1 and 730.');return}S.days=n;confirmAction();return}
+if(S.step==='btitle'){S.title=t;S.step='bbody';say('Now type the message.');return}
+if(S.step==='bbody'){S.body=t;await broadcastPreview();return}
+const d=await api('/api/v1/admin/refinery/command',{text:t});const p=d.parsed;
+if(p.action==='menu'){say(d.reply);menu();return}
+if(p.action==='stats')return stats();if(p.action==='members')return members();
+if(p.action==='expiring')return expiring();if(p.action==='suggestions')return suggestions();
+if(p.action==='export')return exportDb();if(p.action==='broadcast')return broadcastStart();
+S.action=p.action;S.package=p.package;S.days=p.days;S.class_level=p.class_level;
+say(d.reply);
+if(p.query){S.step='who';await search(p.query)}else{S.step='who';input.focus()}
+}catch(err){say(err.message);buttons([['Back to REFINERY menu',menu]])}};
+menu();
+</script>
+<section style="max-width:760px;margin:0 auto;padding:0 14px 120px">
+<div class="msg"><b>Refinery skills: your curated course links</b>
+<p><small>Add the course links you curated. Tier split: choose <b>Advanced</b> for the few links Advanced and Pro students see; choose <b>Pro bonus</b> for everything, Pro students only. Basic/free students see neither. Paste the full https link.</small></p>
+<p><select id="rlSkill"><option value="graphic-design">Graphic Design</option><option value="data-analysis">Data Analysis</option><option value="video-editing">Video Editing</option><option value="virtual-assistance">Virtual Assistance</option><option value="ai-automation">AI Automation</option></select>
+<select id="rlLevel"><option value="advanced">Advanced: a few links (Advanced + Pro see)</option><option value="pro">Pro bonus: everything (Pro only)</option></select></p>
+<p><input id="rlTitle" placeholder="Course title" style="width:100%;padding:12px"></p>
+<p><input id="rlProvider" placeholder="Provider, e.g. Alison, Coursera, Udemy" style="width:100%;padding:12px"></p>
+<p><input id="rlUrl" placeholder="https:// full course link" style="width:100%;padding:12px"></p>
+<p><button class="primary" id="rlAdd" type="button">Add this link for students</button></p>
+<p id="rlMsg" aria-live="polite"></p><div id="rlList"></div></div></section>
+<script>
+(function(){
+async function load(){try{const r=await fetch('/api/v1/admin/refinery-links',{credentials:'same-origin'});
+const d=await r.json();document.getElementById('rlList').textContent=
+(d.links&&d.links.length)?d.links.map(l=>l.skill+' / '+l.level+': '+l.title+' ('+l.provider+')').join('\n'):'No curated links yet.'}catch(e){}}
+document.getElementById('rlAdd').onclick=async()=>{
+ const body={skill:rlSkill.value,level:rlLevel.value,title:rlTitle.value,provider:rlProvider.value,url:rlUrl.value};
+ const r=await fetch('/api/v1/admin/refinery-links',{method:'POST',credentials:'same-origin',
+  headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(cookie('learnwise_admin_csrf'))},
+  body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));
+ rlMsg.textContent=r.ok?'Added. Students can now see it in Refinery.':(d.message||'Could not add. Check the link and try again.');
+ if(r.ok)load()};load()})();
+</script>
+
+<section style="max-width:760px;margin:0 auto;padding:0 14px 120px">
+<div class="msg"><b>Refinery Moderator</b>
+<p><small>The moderator bot watches the Advanced + Pro community for you: warn, mute, report, auto-answers, triage queue with draft answers. Urgent/safeguarding questions are marked URGENT. Everything else waits for your Wednesday 7:00 to 8:00pm Ask Emmanuel hour and this weekly digest.</small></p>
+<p id="modDigest" aria-live="polite">Loading moderator digest...</p>
+<h3 id="modQueueHeading">Ask Emmanuel queue (priority order, draft ready)</h3><div id="modQueue"></div>
+<h3>Flagged / hidden posts</h3><div id="modFlagged"></div>
+<h3>Muted or banned students</h3><div id="modMuted"></div>
+<h3>Showcase submissions</h3><div id="modShowcase"></div>
+<h3>Top helpers and badges</h3><div id="modLeaders"></div>
+<h3>Audit log (latest moderator actions)</h3><div id="modAudit"></div>
+</div></section>
+<script>
+(function(){
+function esc(s){return String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+async function act(path,body){const r=await fetch(path,{method:'POST',credentials:'same-origin',
+ headers:{'Content-Type':'application/json','X-CSRF-Token':decodeURIComponent(cookie('learnwise_admin_csrf'))},
+ body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));
+ modDigest.textContent=r.ok?'Done.':'Could not do that. '+(d.message||'Try again.');if(r.ok)loadMod()}
+window.modAct=function(id,action,student){act('/api/v1/admin/refinery-community/'+id+'/moderate',{action:action,student_id:student||null})};
+window.modApprove=function(id){act('/api/v1/admin/refinery-ask/'+id+'/approve-draft',{pin:false})};
+window.modAnswer=function(id){const t=prompt('Your answer for this student:');if(t)act('/api/v1/admin/refinery-ask/'+id+'/answer',{body:t,pin:false})};
+window.modShow=function(id,action){act('/api/v1/admin/refinery-showcase/'+id+'/moderate',{action:action})};
+async function loadMod(){try{const r=await fetch('/api/v1/admin/refinery-moderation',{credentials:'same-origin'});
+ const d=await r.json();const g=d.digest||{};
+ countUrgent.textContent=(d.urgent_alerts||[]).length;
+ countUnanswered.textContent=(d.unanswered||[]).length;
+ countFlagged.textContent=(d.flagged||[]).length;
+ countMuted.textContent=(d.muted_or_banned||[]).length;
+ (document.getElementById('controlStatus')||{}).textContent=(d.urgent_alerts&&d.urgent_alerts.length)?'Urgent first: tap the red Urgent box.':'No urgent items. Check unanswered questions next.';
+ modDigest.textContent=(g.summary||'')+(d.urgent_alerts&&d.urgent_alerts.length?' URGENT: '+d.urgent_alerts.length+' safeguarding question(s) need you now.':' No urgent alerts.');
+ modQueue.innerHTML=(d.unanswered||[]).map(q=>"<p><b>"+esc((q.priority_label||'normal').toUpperCase())+"</b> "+esc(q.author)+": "+esc(q.body)
+  +(q.duplicate_of?"<br><small>Duplicate of an earlier question; answer together.</small>":"")
+  +(q.draft_answer?"<br><small>Draft: "+esc(q.draft_answer)+"</small>":"")
+  +"<br><button onclick=\"modApprove('"+q.id+"')\">Approve draft</button> <button onclick=\"modAnswer('"+q.id+"')\">Write my answer</button></p>").join('')||'<p><small>Queue clear. Well done.</small></p>';
+ modFlagged.innerHTML=(d.flagged||[]).map(f=>"<p>"+esc(f.author)+": "+esc(f.body)+"<br><button onclick=\"modAct('"+f.id+"','restore')\">Restore</button> <button onclick=\"modAct('"+f.id+"','pin')\">Pin</button> <button onclick=\"modAct('"+f.id+"','ban','"+(f.student_id||'')+"')\">Ban student</button></p>").join('')||'<p><small>Nothing flagged.</small></p>';
+ modMuted.innerHTML=(d.muted_or_banned||[]).map(m=>"<p>"+esc(m.author)+" warnings "+esc(m.warnings)+(m.banned_at?' BANNED':m.muted_until?' muted until '+esc(m.muted_until):'')
+  +"<br><button onclick=\"modAct('"+m.student_id+"','unmute','"+m.student_id+"')\">Unmute</button> <button onclick=\"modAct('"+m.student_id+"','unban','"+m.student_id+"')\">Unban</button></p>").join('')||'<p><small>Nobody muted or banned.</small></p>';
+ modShowcase.innerHTML=(d.showcase||[]).map(sh=>"<p><b>"+esc(sh.title)+"</b> by "+esc(sh.author)+" ("+esc(sh.status)+")<br>"+esc(sh.body)
+  +"<br><button onclick=\"modShow('"+sh.id+"','feature')\">Feature</button> <button onclick=\"modShow('"+sh.id+"','needs_work')\">Needs work</button> <button onclick=\"modShow('"+sh.id+"','hide')\">Hide</button></p>").join('')||'<p><small>No showcase submissions yet.</small></p>';
+ modLeaders.innerHTML=(d.leaderboard||[]).map(l=>"<p>"+esc(l.author)+": "+esc(l.points)+" points "+esc(l.badge)+"</p>").join('')||'<p><small>No pinned helper answers yet. Pin good student answers to award points.</small></p>';
+ modAudit.innerHTML=(d.audit_log||[]).map(a=>"<p><small>"+esc(a.created_at)+" "+esc(a.action)+" "+esc((a.reasons||[]).join(', '))+" "+esc(a.detail||'')+"</small></p>").join('')||'<p><small>No moderator actions yet.</small></p>';
+}catch(e){(document.getElementById('controlStatus')||{}).textContent='Counts will load when the site is restored on 1 January.';modDigest.textContent='Moderator digest will load when migration 045 is applied at restore.'}}
+loadMod()})();
+</script>
+<script>
+(function(){
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function naira(v){return '₦'+Number(v||0).toLocaleString()}
+function card(id,title,lines){return '<div id="'+id+'" style="background:#fff;color:var(--ink);border-radius:16px;padding:14px"><b>'+esc(title)+'</b><div style="line-height:1.65;margin-top:6px">'+lines.map(esc).join('<br>')+'</div></div>'}
+fetch('/api/v1/admin/control-room-summary',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{
+ summaryHeadline.textContent=d.headline||'Summary ready.';
+ summaryActions.innerHTML=(d.expected_of_you_today||[]).map(a=>'<li><b>'+esc(a.label)+(a.count?' ('+a.count+')':'')+'</b> — '+esc(a.detail)+'</li>').join('');
+ const st=d.students,m=d.money,rf=d.refinery,ce=d.certificates,co=d.community,ft=d.fun_tasting,su=d.suggestions,pa=d.parents,sy=d.system,tr=d.trends;
+ const grid=(rf.by_skill_level||[]).filter(x=>x.students>0).map(x=>x.skill+' / '+x.level+': '+x.students).join('; ')||'No Refinery enrolments yet.';
+ summaryGrid.innerHTML=
+  card('summaryStudents','Students and pilot',[st.registered+' of '+st.pilot_cap+' pilot places filled ('+st.pilot_percent+'%), '+st.pilot_places_left+' left','New: '+st.new_7d+' this week, '+st.new_30d+' this month','Active paid services: '+st.active_services+' students; expiring in 7 days: '+st.expiring_7d,'By class: '+((st.by_class||[]).map(x=>x.class_level+' '+x.count).join(', ')||'none yet')])+
+  card('summaryMoney','Money',[naira(m.revenue_30d_naira)+' from '+m.paid_30d+' paid payment(s), last 30 days',naira(m.revenue_7d_naira)+' from '+m.paid_7d+' paid payment(s), last 7 days','By product: '+((m.by_product||[]).map(x=>x.product+' '+naira(x.naira)).join('; ')||'no paid products yet')])+
+  card('summaryRefinery','Refinery tech skills',[rf.students+' student(s) enrolled; '+rf.learning_students+' actively learning',rf.lessons_done+' lesson(s) completed ('+rf.lessons_7d+' this week)','By skill and level: '+grid,'Your curated links live: '+rf.curated_links])+
+  card('summaryCertificates','Certificates',[ce.issued+' issued ('+ce.advanced+' Advanced, '+ce.pro+' Pro)',ce.pending_email+' waiting to email, '+ce.emailed+' emailed, '+ce.email_failed+' failed'])+
+  card('summaryCommunity','Community',[co.posts+' post(s), '+co.questions+' question(s), '+co.posts_7d+' this week','Moderator bot replies: '+co.bot_replies+'; your replies: '+co.your_replies,'Showcase: '+Object.entries(co.showcase||{}).map(([k,v])=>k+' '+v).join(', ')])+
+  card('summaryTasting','Fun Zone free tasting',[ft.tasters+' taster(s) ('+ft.tasters_7d+' this week); '+ft.quiz_questions+' quiz question(s), '+ft.battles+' battle(s)',ft.converted_to_paid+' converted to paid ('+ft.conversion_percent+'%)'])+
+  card('summarySuggestions','Suggestions and parents',[su.new+' new suggestion(s) of '+su.total+' total ('+su.new_7d+' this week)',pa.parent_emails+' parent email(s) on record; '+pa.consent_granted+' consent granted','Parents oversee progress through student-invited progress reports.'])+
+  card('summaryTrends','This week at a glance',['New students '+tr.new_students_7d+' · Revenue '+naira(tr.revenue_7d_naira)+' · Lessons done '+tr.lessons_done_7d,'Community posts '+tr.community_posts_7d+' · Tasters '+tr.tasters_7d+' · Suggestions '+tr.suggestions_7d])+
+  card('summaryAliveMe','My Avatar avatars',[(d.alive_me||{}).avatars+' avatar(s): '+(d.alive_me||{}).live_students+' own-picture in Fun Zone, '+(d.alive_me||{}).static_students+' preset (free)',(d.alive_me||{}).flagged+' flagged for safety check; '+(d.alive_me||{}).shared_public+' shared publicly by consent','Parent codes: '+(d.alive_me||{}).parent_codes+'; parent views this week: '+(d.alive_me||{}).parent_views_7d,'Exact style '+(d.alive_me||{}).exact_style+', playful '+(d.alive_me||{}).playful_style])+card('summaryParents','Parents',[(d.parents||{}).parents_linked+' parent(s) linked, '+(d.parents||{}).parents_invited+' invited','Parent Pay: '+(d.parents||{}).parent_payments+' payment(s), NGN '+(((d.parents||{}).parent_pay_kobo||0)/100).toLocaleString()+'; gifts '+(d.parents||{}).gifts,'Write Admin new: '+(d.parents||{}).messages_new+'; encouragements '+(d.parents||{}).encouragements+'; free weekly reports '+(d.parents||{}).weekly_reports,'Refinery parents: '+(d.parents||{}).refinery_parents+' paid, '+(d.parents||{}).refinery_interest+' interested. '+(d.parents||{}).reminder]) +card('summaryPerkTeaching','Perk board teaching',[(d.perk_teaching||{}).tours_completed+' tour(s) completed ('+(d.perk_teaching||{}).parent_tours_completed+' parents, '+(d.perk_teaching||{}).student_tours_completed+' students); '+(d.perk_teaching||{}).tour_replays+' Teach me replay(s)',(d.perk_teaching||{}).perk_taps+' perk tap(s); top: '+(((d.perk_teaching||{}).top_perks||[]).map(x=>x.perk_id+' '+x.taps).join(', ')||'none yet'),(d.perk_teaching||{}).reminders_queued+' daily reminder(s) queued for notification and email; '+(d.perk_teaching||{}).reminders_sent+' sent'])+card('summarySystem','System',['Database: '+sy.database,sy.note||'']);
+}).catch(()=>{summaryHeadline.textContent='Summary will load when the site is restored on 1 January.'});
+})();
+</script>
+<section id="parentInbox" class="msg"><h3>Parent inbox — Write Admin</h3>
+<p>Parents write you here. Your email is never shown to them. Reply here; it goes to their email. Tell them to check their email.</p>
+<div id="parentMsgs">Loading…</div></section>
+<script>
+(function(){const csrf=()=>decodeURIComponent(document.cookie.match(/learnwise_csrf=([^;]+)/)?.[1]||'');
+fetch('/api/v1/admin/parent-inbox',{credentials:'same-origin'}).then(r=>r.json()).then(d=>{
+ const box=document.getElementById('parentMsgs');
+ if(!d.messages||!d.messages.length){box.textContent='No parent messages yet. '+(d.reminder||'');return}
+ box.innerHTML=d.messages.map(m=>'<div class="msg"><b>'+m.subject+'</b> — '+m.display_name+' parent ('+m.status+')<br>'+m.body+(m.reply_body?'<br><b>Your reply:</b> '+m.reply_body:'')+'<br><input id="rep-'+m.id+'" placeholder="Write reply" style="width:70%;padding:10px"> <button data-rep="'+m.id+'">Reply</button></div>').join('');
+ box.querySelectorAll('[data-rep]').forEach(b=>b.onclick=()=>fetch('/api/v1/admin/parent-inbox/'+b.dataset.rep+'/reply',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify({reply:document.getElementById('rep-'+b.dataset.rep).value})}).then(()=>location.reload()));
+}).catch(()=>{document.getElementById('parentMsgs').textContent='Parent inbox will load after migration 048.'})})();
+</script>
+</body></html>

@@ -1,0 +1,457 @@
+{
+  "label": "Original practice questions in WAEC style - not past questions",
+  "subject": "Financial Accounting",
+  "subject_slug": "financial-accounting",
+  "questions": [
+    {
+      "id": "financial-accounting-waec-001",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Concepts",
+      "prompt": "Business entity concept means.",
+      "options": [
+        "owner and business same",
+        "business separate from owner",
+        "only cash recorded",
+        "profit equals cash"
+      ],
+      "answer_index": 1,
+      "explanation": "Entity separates owner and business."
+    },
+    {
+      "id": "financial-accounting-waec-002",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Source documents",
+      "prompt": "Invoice is evidence of.",
+      "options": [
+        "credit sale or purchase",
+        "cash payment only",
+        "bank loan",
+        "depreciation"
+      ],
+      "answer_index": 0,
+      "explanation": "Invoices support credit transactions."
+    },
+    {
+      "id": "financial-accounting-waec-003",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Double entry",
+      "prompt": "Buying equipment by cheque: debit equipment, credit.",
+      "options": [
+        "capital",
+        "sales",
+        "purchases",
+        "bank"
+      ],
+      "answer_index": 3,
+      "explanation": "Bank asset decreases."
+    },
+    {
+      "id": "financial-accounting-waec-004",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Trial balance",
+      "prompt": "Error not revealed by trial balance is.",
+      "options": [
+        "one-sided entry",
+        "wrong addition",
+        "complete omission",
+        "transposition"
+      ],
+      "answer_index": 2,
+      "explanation": "Both sides omitted keeps balance."
+    },
+    {
+      "id": "financial-accounting-waec-005",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Cash book",
+      "prompt": "Discount allowed is.",
+      "options": [
+        "income to seller",
+        "expense to seller",
+        "asset",
+        "liability"
+      ],
+      "answer_index": 1,
+      "explanation": "Seller sacrifices amount for prompt payment."
+    },
+    {
+      "id": "financial-accounting-waec-006",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Petty cash",
+      "prompt": "Imprest reimbursement equals.",
+      "options": [
+        "amount spent",
+        "float doubled",
+        "nothing",
+        "closing balance"
+      ],
+      "answer_index": 0,
+      "explanation": "Reimbursement restores float."
+    },
+    {
+      "id": "financial-accounting-waec-007",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Trading account",
+      "prompt": "Gross profit equals sales minus.",
+      "options": [
+        "expenses",
+        "capital",
+        "drawings",
+        "cost of goods sold"
+      ],
+      "answer_index": 3,
+      "explanation": "Trading account result."
+    },
+    {
+      "id": "financial-accounting-waec-008",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Balance sheet",
+      "prompt": "Working capital is current assets minus.",
+      "options": [
+        "non-current assets",
+        "capital",
+        "current liabilities",
+        "sales"
+      ],
+      "answer_index": 2,
+      "explanation": "Liquidity measure."
+    },
+    {
+      "id": "financial-accounting-waec-009",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Bank reconciliation",
+      "prompt": "Unpresented cheque is cheque.",
+      "options": [
+        "paid in not credited",
+        "issued not yet paid by bank",
+        "dishonoured",
+        "lost"
+      ],
+      "answer_index": 1,
+      "explanation": "Timing difference."
+    },
+    {
+      "id": "financial-accounting-waec-010",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Errors",
+      "prompt": "Error of principle is treating.",
+      "options": [
+        "capital as revenue",
+        "wrong person",
+        "omission",
+        "reversal"
+      ],
+      "answer_index": 0,
+      "explanation": "Classification error."
+    },
+    {
+      "id": "financial-accounting-waec-011",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Depreciation",
+      "prompt": "Straight line depreciation charges.",
+      "options": [
+        "increasing amount",
+        "decreasing amount",
+        "no amount",
+        "equal amount yearly"
+      ],
+      "answer_index": 3,
+      "explanation": "Cost spread evenly."
+    },
+    {
+      "id": "financial-accounting-waec-012",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Bad debts",
+      "prompt": "Provision for doubtful debts is based on.",
+      "options": [
+        "going concern only",
+        "materiality only",
+        "prudence",
+        "consistency only"
+      ],
+      "answer_index": 2,
+      "explanation": "Anticipate losses."
+    },
+    {
+      "id": "financial-accounting-waec-013",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Accruals",
+      "prompt": "Prepaid rent is.",
+      "options": [
+        "current liability",
+        "current asset",
+        "expense fully",
+        "capital"
+      ],
+      "answer_index": 1,
+      "explanation": "Future benefit."
+    },
+    {
+      "id": "financial-accounting-waec-014",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Control accounts",
+      "prompt": "Sales ledger control account summarises.",
+      "options": [
+        "debtors",
+        "creditors",
+        "cash sales",
+        "stock"
+      ],
+      "answer_index": 0,
+      "explanation": "Total debtors check."
+    },
+    {
+      "id": "financial-accounting-waec-015",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Incomplete records",
+      "prompt": "Statement of affairs estimates.",
+      "options": [
+        "sales",
+        "depreciation",
+        "tax",
+        "capital"
+      ],
+      "answer_index": 3,
+      "explanation": "Assets minus liabilities."
+    },
+    {
+      "id": "financial-accounting-waec-016",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Partnership",
+      "prompt": "In partnership appropriation, interest on drawings is credited to.",
+      "options": [
+        "capital account",
+        "bank",
+        "appropriation account",
+        "drawings"
+      ],
+      "answer_index": 2,
+      "explanation": "Increases distributable profit."
+    },
+    {
+      "id": "financial-accounting-waec-017",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Goodwill",
+      "prompt": "Goodwill represents.",
+      "options": [
+        "cash",
+        "reputation value",
+        "stock",
+        "land"
+      ],
+      "answer_index": 1,
+      "explanation": "Intangible advantage."
+    },
+    {
+      "id": "financial-accounting-waec-018",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Company accounts",
+      "prompt": "Debenture interest is.",
+      "options": [
+        "finance cost",
+        "dividend",
+        "reserve",
+        "capital"
+      ],
+      "answer_index": 0,
+      "explanation": "Charged before profit."
+    },
+    {
+      "id": "financial-accounting-waec-019",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Manufacturing",
+      "prompt": "Prime cost includes.",
+      "options": [
+        "office rent",
+        "selling expenses",
+        "dividends",
+        "direct materials and labour"
+      ],
+      "answer_index": 3,
+      "explanation": "Direct costs only."
+    },
+    {
+      "id": "financial-accounting-waec-020",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Departmental",
+      "prompt": "Rent apportioned by.",
+      "options": [
+        "sales only",
+        "employees only",
+        "floor area",
+        "capital"
+      ],
+      "answer_index": 2,
+      "explanation": "Area reflects benefit."
+    },
+    {
+      "id": "financial-accounting-waec-021",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Non-profit",
+      "prompt": "Surplus is excess of.",
+      "options": [
+        "assets over liabilities",
+        "income over expenditure",
+        "receipts over payments only",
+        "sales over purchases"
+      ],
+      "answer_index": 1,
+      "explanation": "Non-profit result."
+    },
+    {
+      "id": "financial-accounting-waec-022",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Ratios",
+      "prompt": "Current ratio is current assets divided by.",
+      "options": [
+        "current liabilities",
+        "sales",
+        "capital",
+        "stock"
+      ],
+      "answer_index": 0,
+      "explanation": "Liquidity ratio."
+    },
+    {
+      "id": "financial-accounting-waec-023",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Cash flow",
+      "prompt": "Buying machinery is.",
+      "options": [
+        "operating activity",
+        "financing activity",
+        "appropriation",
+        "investing activity"
+      ],
+      "answer_index": 3,
+      "explanation": "Long-term asset purchase."
+    },
+    {
+      "id": "financial-accounting-waec-024",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Consignment",
+      "prompt": "Consignee is.",
+      "options": [
+        "owner of goods",
+        "buyer",
+        "agent selling for consignor",
+        "transporter only"
+      ],
+      "answer_index": 2,
+      "explanation": "Agent role."
+    },
+    {
+      "id": "financial-accounting-waec-025",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Ledger",
+      "prompt": "Nominal accounts record.",
+      "options": [
+        "assets only",
+        "expenses and incomes",
+        "persons only",
+        "capital only"
+      ],
+      "answer_index": 1,
+      "explanation": "Nominal classification."
+    },
+    {
+      "id": "financial-accounting-waec-026",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Cash book",
+      "prompt": "Contra entry example is.",
+      "options": [
+        "cash paid into bank",
+        "credit sale",
+        "bad debt",
+        "depreciation"
+      ],
+      "answer_index": 0,
+      "explanation": "Both cash and bank columns."
+    },
+    {
+      "id": "financial-accounting-waec-027",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Final accounts",
+      "prompt": "Carriage outwards belongs in.",
+      "options": [
+        "trading account cost",
+        "balance sheet",
+        "capital account",
+        "profit and loss account"
+      ],
+      "answer_index": 3,
+      "explanation": "Selling expense."
+    },
+    {
+      "id": "financial-accounting-waec-028",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Depreciation",
+      "prompt": "Book value equals cost minus.",
+      "options": [
+        "scrap value only",
+        "sales",
+        "accumulated depreciation",
+        "repairs"
+      ],
+      "answer_index": 2,
+      "explanation": "Net asset value."
+    },
+    {
+      "id": "financial-accounting-waec-029",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Partnership",
+      "prompt": "In absence of agreement, profits shared.",
+      "options": [
+        "by capital",
+        "equally",
+        "by drawings",
+        "by age"
+      ],
+      "answer_index": 1,
+      "explanation": "Default rule."
+    },
+    {
+      "id": "financial-accounting-waec-030",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Company accounts",
+      "prompt": "Share premium is excess over.",
+      "options": [
+        "nominal value",
+        "market value",
+        "dividend",
+        "debenture value"
+      ],
+      "answer_index": 0,
+      "explanation": "Issue price above par."
+    }
+  ]
+}

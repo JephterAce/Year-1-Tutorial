@@ -1,0 +1,3778 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Chemistry",
+  "subject_slug": "chemistry",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction/branches",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Chemistry explains what substances are made of and how they change, from cooking and soap-making to medicines, fertilisers and fuels.",
+        "learning_objectives": [
+          "Define chemistry and distinguish physical from chemical changes",
+          "Name the main branches of chemistry and give an example of each",
+          "Explain why chemistry matters in everyday life and industry"
+        ],
+        "sections": [
+          {
+            "heading": "What chemistry studies",
+            "body": "Chemistry is the study of matter, its composition, properties and the changes it undergoes. A physical change, such as melting ice, alters appearance or state without making a new substance, and is usually easily reversed. A chemical change forms new substances with different properties, as when iron rusts or wood burns. Colour change, gas production, a precipitate or a large temperature change may signal a chemical reaction, although each sign alone is not proof."
+          },
+          {
+            "heading": "Branches of chemistry",
+            "body": "Organic chemistry studies carbon compounds, including fuels, plastics and many medicines. Inorganic chemistry deals mainly with elements and compounds that are not organic, such as salts, acids and metal compounds. Physical chemistry uses ideas from physics to explain energy, rates and equilibrium. Analytical chemistry identifies substances and measures how much is present. Biochemistry studies chemical processes in living things, while industrial chemistry applies reactions to manufacture useful products safely and economically on a large scale."
+          },
+          {
+            "heading": "Chemistry around us",
+            "body": "Chemistry helps farmers choose fertilisers, doctors understand medicines, and engineers select materials that resist corrosion. Water treatment, food preservation, paints, detergents and batteries all depend on controlled chemical changes. The same knowledge must be used responsibly: chemicals can pollute air and water or harm health if stored and disposed of carelessly. Good chemists therefore ask not only whether a reaction works, but also whether it is safe, affordable and kind to the environment."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Matter",
+            "definition": "Anything that has mass and occupies space."
+          },
+          {
+            "term": "Chemical change",
+            "definition": "A change in which one or more new substances are formed."
+          },
+          {
+            "term": "Organic chemistry",
+            "definition": "The branch dealing mainly with compounds of carbon."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A candle melts near the flame and also burns. Identify the physical and chemical changes.",
+            "steps": [
+              "Melting wax changes state only, so it is physical.",
+              "Burning wax reacts with oxygen and forms carbon dioxide and water.",
+              "Forming new substances makes burning a chemical change."
+            ],
+            "answer": "Melting is physical; burning is chemical."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a chemical change?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Dissolving sugar in water"
+            },
+            {
+              "id": "b",
+              "text": "Iron rusting in moist air"
+            },
+            {
+              "id": "c",
+              "text": "Cutting paper into pieces"
+            },
+            {
+              "id": "d",
+              "text": "Melting candle wax"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Rusting forms iron oxide, a new substance."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Analytical chemistry is concerned with identifying substances and measuring their amounts.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "That is the central task of analytical chemistry."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A sample gains mass from 4.0 g to 5.0 g as it reacts with oxygen. By how many grams did its mass increase?",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "5.0 - 4.0 = 1.0 g."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Chemical industries",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Chemical industries turn raw materials such as crude oil, limestone, air and agricultural produce into products people use every day.",
+        "learning_objectives": [
+          "Give examples of chemical industries and their products",
+          "Describe factors considered when siting a chemical plant",
+          "Explain benefits and environmental risks of chemical industries"
+        ],
+        "sections": [
+          {
+            "heading": "From raw materials to products",
+            "body": "A chemical industry processes raw materials through a sequence of physical and chemical steps. Crude oil refining gives petrol, kerosene, diesel and feedstocks for plastics. Limestone is heated to make cement, while ammonia from nitrogen and hydrogen is used for fertilisers. Soap, paint, pharmaceuticals, textiles, glass and processed foods also rely on chemical manufacture. Each process needs quality control so that batches meet the required purity, strength and safety standards before they reach consumers."
+          },
+          {
+            "heading": "Choosing a site",
+            "body": "Plant location balances several factors. Raw materials and water should be available, energy must be reliable, and roads or ports are needed for transport. A nearby market reduces distribution costs, and skilled labour must be recruited or trained. Land price matters, but so do safety distances from homes, flood risk and access for emergency services. Governments also consider jobs and tax revenue, while communities reasonably ask how noise, traffic, waste and accident risks will be controlled."
+          },
+          {
+            "heading": "Benefits and responsibilities",
+            "body": "Chemical industries create employment, support farming and construction, and reduce dependence on imported goods. They also produce wastes that can pollute rivers, soil and air if released untreated. Responsible plants treat effluent, recycle solvents and water where possible, monitor emissions, and store hazardous materials in bunded areas with clear labels. Workers need training, protective equipment and emergency drills. Economic benefit does not excuse pollution: prevention is safer and usually cheaper than cleaning up damage afterwards."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Raw material",
+            "definition": "A starting substance processed to make a useful product."
+          },
+          {
+            "term": "Effluent",
+            "definition": "Liquid waste discharged from a factory or process."
+          },
+          {
+            "term": "Feedstock",
+            "definition": "A raw material supplied to an industrial process."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A fertiliser plant needs ammonia. Suggest two siting factors and justify them.",
+            "steps": [
+              "Choose a site with reliable natural gas or another hydrogen source for ammonia manufacture.",
+              "Ensure good transport links so fertiliser can reach farms cheaply.",
+              "Keep safe distance from dense housing because ammonia leaks are hazardous."
+            ],
+            "answer": "Energy supply, transport and safety distance are key factors."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which product is made mainly from limestone?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cement"
+            },
+            {
+              "id": "b",
+              "text": "Soap"
+            },
+            {
+              "id": "c",
+              "text": "Petrol"
+            },
+            {
+              "id": "d",
+              "text": "Glass wool only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Limestone is a principal raw material for cement."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Treating factory effluent before discharge helps protect rivers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Treatment removes or reduces harmful substances before release."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A plant makes 240 tonnes of product in 6 days at a steady rate. How many tonnes does it make per day?",
+          "answer_key": {
+            "value": 40
+          },
+          "explanation": "240 / 6 = 40 tonnes per day."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Laboratory apparatus/safety",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Good laboratory work depends on using the right apparatus correctly and treating every chemical and flame with respect.",
+        "learning_objectives": [
+          "Identify common laboratory apparatus and their uses",
+          "State essential laboratory safety rules",
+          "Choose apparatus for measuring volume, heating and filtration"
+        ],
+        "sections": [
+          {
+            "heading": "Common apparatus",
+            "body": "A beaker holds and mixes liquids but its graduations are only approximate. A conical flask is useful for swirling solutions with less splashing, while a test tube holds small quantities for reactions. A measuring cylinder measures volume more accurately than a beaker, and a burette or pipette is used when high accuracy is needed. A funnel with filter paper separates an insoluble solid from a liquid. A Bunsen burner heats substances, and a tripod with wire gauze supports a vessel over the flame."
+          },
+          {
+            "heading": "Safety rules",
+            "body": "Wear eye protection whenever chemicals or heating are involved, and tie back long hair and loose clothing. Never taste chemicals, eat in the laboratory, or point a heated test tube at anyone. Add acid to water slowly, not water to concentrated acid, because dilution releases much heat. Read labels twice, keep flammable liquids away from flames, and report breakages, spills and injuries immediately. Wash hands after practical work, even if gloves were worn throughout the experiment."
+          },
+          {
+            "heading": "Working carefully",
+            "body": "Before starting, read the whole method, check that glassware is clean and uncracked, and note the hazard symbols on reagents. Heat gently and keep the mouth of the vessel away from faces. Use a spatula, not fingers, for solids, and never return unused reagent to the stock bottle because it may contaminate the supply. At the end, dispose of waste as instructed, switch off burners and taps, and leave the bench clean for the next group."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Burette",
+            "definition": "A graduated tube with a tap used to deliver measured, variable volumes accurately."
+          },
+          {
+            "term": "Filtration",
+            "definition": "Separating an insoluble solid from a liquid using a porous material."
+          },
+          {
+            "term": "Hazard symbol",
+            "definition": "A pictogram warning of dangers such as flammability or corrosiveness."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Which apparatus should measure 25.0 cm3 of acid accurately for a titration?",
+            "steps": [
+              "A beaker is too approximate for this volume.",
+              "A pipette delivers a fixed volume accurately.",
+              "Use a pipette filler, never mouth suction, for safety."
+            ],
+            "answer": "A 25.0 cm3 pipette with a filler."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "When diluting concentrated acid, you should add:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Water rapidly to the acid"
+            },
+            {
+              "id": "b",
+              "text": "Acid slowly to water with stirring"
+            },
+            {
+              "id": "c",
+              "text": "Acid to a sealed bottle"
+            },
+            {
+              "id": "d",
+              "text": "Water only after heating"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Adding acid slowly to water spreads the heat released more safely."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Unused reagent should be returned to the stock bottle to avoid waste.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Returning it may contaminate the whole stock."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A burette reading changes from 2.50 cm3 to 27.50 cm3. What volume was delivered, in cm3?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "27.50 - 2.50 = 25.00 cm3."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Nature/particulate matter",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Matter is made of tiny particles. Their arrangement and movement explain why solids keep their shape, liquids flow and gases expand.",
+        "learning_objectives": [
+          "Describe the particle arrangement in solids, liquids and gases",
+          "Explain diffusion and Brownian motion as evidence for particles",
+          "Relate temperature to particle movement and changes of state"
+        ],
+        "sections": [
+          {
+            "heading": "Particles in three states",
+            "body": "In a solid, particles are packed closely in a regular pattern and vibrate about fixed positions, so the solid has a definite shape and volume. In a liquid, particles remain close but can slide past one another, giving a definite volume but no fixed shape. In a gas, particles are far apart and move rapidly in all directions, filling any container. Heating increases particle kinetic energy; cooling removes energy and slows the particles down."
+          },
+          {
+            "heading": "Evidence for particles",
+            "body": "Diffusion is the spreading of particles from a region of higher concentration to one of lower concentration, as when perfume spreads across a room. It happens fastest in gases, slower in liquids and extremely slowly in solids. Brownian motion, the random jitter of smoke or pollen grains seen under a microscope, occurs because invisible moving molecules collide unevenly with the larger visible particles. Both observations strongly support the idea that matter consists of moving particles."
+          },
+          {
+            "heading": "Changes of state",
+            "body": "When ice is heated, its particles vibrate more strongly until the regular arrangement breaks down and liquid water forms at melting. Further heating makes water boil, giving particles enough energy to escape as steam. Cooling reverses these changes through condensation and freezing. During a change of state at constant pressure, temperature stays constant while energy breaks or forms attractions between particles. The particles themselves do not change; only their spacing, arrangement and movement change."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Diffusion",
+            "definition": "Movement of particles from higher to lower concentration."
+          },
+          {
+            "term": "Kinetic energy",
+            "definition": "Energy possessed by a particle because it is moving."
+          },
+          {
+            "term": "Brownian motion",
+            "definition": "Random movement of visible particles caused by collisions with invisible molecules."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why does a drop of ink spread faster in warm water than in cold water?",
+            "steps": [
+              "Warm water particles move faster.",
+              "Ink particles collide more often and spread more quickly.",
+              "Diffusion rate therefore increases with temperature."
+            ],
+            "answer": "Higher temperature gives particles more kinetic energy, so diffusion is faster."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In which state are particles farthest apart?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Solid"
+            },
+            {
+              "id": "b",
+              "text": "Liquid"
+            },
+            {
+              "id": "c",
+              "text": "Gas"
+            },
+            {
+              "id": "d",
+              "text": "Ice"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Gas particles are widely separated and move freely."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "During melting, the particles of a pure substance themselves change into a different substance.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Only arrangement and movement change; the substance stays the same."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Water is heated from 25 degrees Celsius to 100 degrees Celsius. What is the temperature rise in degrees Celsius?",
+          "answer_key": {
+            "value": 75
+          },
+          "explanation": "100 - 25 = 75 degrees Celsius."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Separation techniques",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Mixtures can be separated by exploiting differences in particle size, solubility, boiling point or attraction to a surface.",
+        "learning_objectives": [
+          "Choose a technique for separating common mixtures",
+          "Explain filtration, evaporation, crystallisation and distillation",
+          "Describe chromatography and simple tests for purity"
+        ],
+        "sections": [
+          {
+            "heading": "Solids and liquids",
+            "body": "Filtration separates an insoluble solid from a liquid: the liquid passes through filter paper as the filtrate, while the solid remains as residue. Decantation pours liquid away from a settled solid but is less complete. A magnet removes iron filings from sand. Sieving separates particles of different sizes, and winnowing uses moving air to blow away lighter chaff from grain. Centrifugation spins a mixture so denser particles settle quickly, as in separating blood components."
+          },
+          {
+            "heading": "Dissolved solids and liquids",
+            "body": "Evaporation recovers a dissolved solid by boiling off the solvent, suitable when the solid does not decompose on heating, as with sodium chloride solution. Crystallisation is gentler: evaporate until crystals begin to form, then cool so larger, purer crystals grow, which suits substances such as copper(II) sulfate. Simple distillation separates a liquid from dissolved solids, while fractional distillation separates miscible liquids with different boiling points, such as ethanol and water, using a fractionating column."
+          },
+          {
+            "heading": "Chromatography and purity",
+            "body": "Paper chromatography separates dissolved coloured substances because they differ in solubility in the moving solvent and attraction to the paper. The solvent front must stay below the starting line, and spots are compared by their Rf value: distance moved by substance divided by distance moved by solvent. A pure substance has a sharp, fixed melting or boiling point; impurities usually lower and broaden the melting range and raise the boiling point. Locating agents reveal colourless spots."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Filtrate",
+            "definition": "The liquid that passes through a filter."
+          },
+          {
+            "term": "Crystallisation",
+            "definition": "Forming crystals from a saturated solution by cooling or evaporation."
+          },
+          {
+            "term": "Rf value",
+            "definition": "Distance moved by a substance divided by distance moved by the solvent front."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "How would you obtain pure water from salt solution?",
+            "steps": [
+              "Heat the solution in a distillation flask with anti-bumping granules.",
+              "Water vaporises, leaving salt behind, then condenses in the condenser.",
+              "Collect the distillate; it is nearly pure water."
+            ],
+            "answer": "Use simple distillation and collect the condensed water."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which method best separates sand from salt solution?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Filtration"
+            },
+            {
+              "id": "b",
+              "text": "Chromatography"
+            },
+            {
+              "id": "c",
+              "text": "Magnetism"
+            },
+            {
+              "id": "d",
+              "text": "Sublimation"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Sand is insoluble and is retained by filter paper."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "A pure substance melts sharply at a fixed temperature.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Impurities broaden and usually lower the melting range."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A dye moves 6 cm while the solvent moves 10 cm. What is its Rf value?",
+          "answer_key": {
+            "value": 0.6
+          },
+          "explanation": "Rf = 6/10 = 0.6."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Elements/symbols/valency",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Chemical symbols are a universal shorthand. Valency tells us how atoms combine, so we can write correct formulae.",
+        "learning_objectives": [
+          "Write symbols for common elements correctly",
+          "State valencies of common elements and radicals",
+          "Deduce formulae of simple compounds from valencies"
+        ],
+        "sections": [
+          {
+            "heading": "Elements and symbols",
+            "body": "An element is a substance that cannot be split into simpler substances by chemical means; it contains only one type of atom. Each element has a symbol of one or two letters, with the first letter capital and the second, if any, small: H, O, Na, Ca, Fe and Cl. Some symbols come from Latin names, such as Fe for iron and Pb for lead. Learning common symbols is essential because formulae and equations are written with them."
+          },
+          {
+            "heading": "Valency",
+            "body": "Valency is the combining power of an atom, often equal to the number of electrons it loses, gains or shares. Hydrogen and sodium have valency 1, oxygen and calcium 2, aluminium 3, and carbon commonly 4. Some elements show variable valency, notably iron, which forms Fe2+ and Fe3+ compounds. Radicals are groups of atoms that act as a unit, such as hydroxide OH- with valency 1 and sulfate SO4(2-) with valency 2."
+          },
+          {
+            "heading": "Writing formulae",
+            "body": "To write a formula, place the positive part first, then balance valencies so total positive and negative charges cancel. Aluminium (3) with oxygen (2) gives Al2O3 because 2 x 3 = 3 x 2. Calcium with hydroxide gives Ca(OH)2; brackets show two whole OH groups. Sodium sulfate is Na2SO4. Subscripts show numbers of atoms and must never be changed when balancing equations; only coefficients in front of formulae may be altered."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Element",
+            "definition": "A substance containing only one type of atom."
+          },
+          {
+            "term": "Valency",
+            "definition": "The combining power of an atom or radical."
+          },
+          {
+            "term": "Radical",
+            "definition": "A group of atoms that behaves as a single unit in reactions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write the formula of magnesium chloride, given Mg valency 2 and Cl valency 1.",
+            "steps": [
+              "Two chloride ions are needed to balance one Mg2+ ion.",
+              "Write Mg first, then Cl with subscript 2."
+            ],
+            "answer": "MgCl2."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "What is the symbol for sodium?",
+          "options": [
+            {
+              "id": "a",
+              "text": "So"
+            },
+            {
+              "id": "b",
+              "text": "Na"
+            },
+            {
+              "id": "c",
+              "text": "Sd"
+            },
+            {
+              "id": "d",
+              "text": "N"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Na comes from the Latin name natrium."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "In Ca(OH)2 there are two oxygen atoms and two hydrogen atoms.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The subscript 2 multiplies everything inside the brackets."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many atoms in total are in one formula unit of Al2O3?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "2 aluminium + 3 oxygen = 5 atoms."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Compounds/mixtures",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Compounds have fixed composition and new properties; mixtures keep the properties of their components and can be separated physically.",
+        "learning_objectives": [
+          "Distinguish elements, compounds and mixtures",
+          "Compare properties of compounds and mixtures",
+          "Use separation and composition to classify substances"
+        ],
+        "sections": [
+          {
+            "heading": "Compounds",
+            "body": "A compound forms when two or more elements combine chemically in a fixed ratio by mass. Water is always H2O, with hydrogen and oxygen in the mass ratio 1:8, and its properties differ completely from both gases. Compounds can only be separated into their elements by chemical methods such as electrolysis or strong heating. Energy is usually given out or taken in when a compound forms, and the change is not easily reversed by physical means."
+          },
+          {
+            "heading": "Mixtures",
+            "body": "In a mixture, substances are mixed but not chemically joined, so each keeps its own properties and the proportions can vary. Air, seawater, soil and alloys are mixtures. Because no new substance forms, components can be separated by physical methods such as filtration, evaporation, magnetism or distillation, chosen according to their differing properties. Mixing usually involves little energy change, and a mixture may be homogeneous, like salt solution, or heterogeneous, like sand in water."
+          },
+          {
+            "heading": "Telling them apart",
+            "body": "Ask three questions. Is the composition fixed or variable? Can the components be separated physically? Do the properties match those of the starting substances? Iron filings and sulfur form a mixture: a magnet removes the iron. Heating them strongly produces iron(II) sulfide, FeS, a compound that is not magnetic and reacts differently with dilute acid. This contrast shows that chemical combination creates a genuinely new substance with its own identity and properties."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Compound",
+            "definition": "A substance formed by chemical combination of elements in fixed proportions."
+          },
+          {
+            "term": "Mixture",
+            "definition": "Two or more substances mixed without chemical combination."
+          },
+          {
+            "term": "Homogeneous",
+            "definition": "Uniform throughout, like a solution."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Is brass a compound or a mixture? Brass is copper and zinc in variable proportions.",
+            "steps": [
+              "Composition can vary, which points to a mixture.",
+              "Its components keep many metallic properties.",
+              "It can in principle be separated physically."
+            ],
+            "answer": "Brass is a mixture (an alloy)."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a compound?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Air"
+            },
+            {
+              "id": "b",
+              "text": "Seawater"
+            },
+            {
+              "id": "c",
+              "text": "Carbon dioxide"
+            },
+            {
+              "id": "d",
+              "text": "Soil"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Carbon dioxide, CO2, has fixed composition."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The components of a mixture can usually be separated by physical methods.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "No chemical bonds join the components."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Water contains hydrogen and oxygen in mass ratio 1:8. How many grams of oxygen are in 36 g of water?",
+          "answer_key": {
+            "value": 32
+          },
+          "explanation": "Oxygen fraction is 8/9, so 36 x 8/9 = 32 g."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Atomic structure",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Atoms are mostly empty space: a tiny dense nucleus of protons and neutrons surrounded by electrons in shells.",
+        "learning_objectives": [
+          "Describe protons, neutrons and electrons and their charges and masses",
+          "Use atomic number and mass number to find particle numbers",
+          "Write electron configurations for the first twenty elements"
+        ],
+        "sections": [
+          {
+            "heading": "Inside the atom",
+            "body": "An atom has a small, dense, positively charged nucleus containing protons and neutrons, with electrons moving in shells around it. Protons have relative charge +1 and mass 1; neutrons have no charge and mass 1; electrons have charge -1 and negligible mass, about 1/1840 of a proton. In a neutral atom the numbers of protons and electrons are equal, so charges cancel. Almost all the mass is concentrated in the nucleus."
+          },
+          {
+            "heading": "Atomic and mass numbers",
+            "body": "The atomic number, Z, is the number of protons and defines the element: every carbon atom has six protons. The mass number, A, is protons plus neutrons, so neutrons = A - Z. Isotopes are atoms of the same element with the same proton number but different neutron numbers, such as carbon-12 and carbon-14. They have almost identical chemical properties because chemistry depends mainly on electrons, but different physical properties such as density and radioactivity."
+          },
+          {
+            "heading": "Electron shells",
+            "body": "Electrons occupy shells that hold up to 2, 8 and 8 electrons for the first three shells in simple school models. Sodium, atomic number 11, has configuration 2,8,1; chlorine, 17, is 2,8,7. The outer shell electrons determine chemical behaviour and group position. Atoms tend to react to achieve a full outer shell, like the noble gases, by losing, gaining or sharing electrons. Ions form when electrons are lost or gained, changing the charge."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Atomic number",
+            "definition": "Number of protons in the nucleus of an atom."
+          },
+          {
+            "term": "Isotope",
+            "definition": "Atoms of an element with the same proton number but different neutron numbers."
+          },
+          {
+            "term": "Ion",
+            "definition": "A charged particle formed when an atom loses or gains electrons."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An atom has atomic number 12 and mass number 24. Find its protons, neutrons and electrons.",
+            "steps": [
+              "Protons = atomic number = 12.",
+              "Neutrons = 24 - 12 = 12.",
+              "Neutral atom: electrons = protons = 12."
+            ],
+            "answer": "12 protons, 12 neutrons, 12 electrons (magnesium)."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which particle has negligible mass and negative charge?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Proton"
+            },
+            {
+              "id": "b",
+              "text": "Neutron"
+            },
+            {
+              "id": "c",
+              "text": "Electron"
+            },
+            {
+              "id": "d",
+              "text": "Nucleus"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Electrons carry charge -1 and almost no mass."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Isotopes of an element have the same number of protons.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They differ only in neutron number."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Potassium has atomic number 19. How many electrons are in its outer shell (configuration 2,8,8,1)?",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "The configuration ends in 1, so one outer electron."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Periodic table intro",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The periodic table arranges elements by atomic number so that elements with similar properties fall into the same group.",
+        "learning_objectives": [
+          "Explain how the periodic table is arranged",
+          "Relate group and period to electron configuration",
+          "Predict properties of an element from its position"
+        ],
+        "sections": [
+          {
+            "heading": "Arrangement",
+            "body": "Elements are placed in order of increasing atomic number, the number of protons. Horizontal rows are periods and vertical columns are groups. Elements in the same group have the same number of electrons in their outer shell, which is why their chemical properties are similar. The period number equals the number of occupied electron shells. Metals occupy the left and centre of the table, non-metals the right, with a staircase boundary between them."
+          },
+          {
+            "heading": "Groups and shells",
+            "body": "Group 1 metals such as lithium, sodium and potassium each have one outer electron and react vigorously with water. Group 7 halogens have seven outer electrons and form salts with metals. Group 0 noble gases have full outer shells and are very unreactive. Sodium, configuration 2,8,1, sits in period 3 because it has three shells and group 1 because it has one outer electron. Position and configuration therefore explain each other."
+          },
+          {
+            "heading": "Using the table",
+            "body": "The table lets chemists predict properties of unfamiliar elements from their neighbours. Reactivity of group 1 metals increases down the group, while halogen reactivity decreases down group 7. Atomic size increases down a group as shells are added and decreases across a period as nuclear charge pulls electrons closer. Mendeleev famously left gaps for undiscovered elements and predicted their properties accurately, showing that the pattern reflects real atomic structure, not coincidence."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Period",
+            "definition": "A horizontal row in the periodic table."
+          },
+          {
+            "term": "Group",
+            "definition": "A vertical column of elements with similar properties."
+          },
+          {
+            "term": "Noble gases",
+            "definition": "Group 0 elements with full outer shells, very unreactive."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Element X has configuration 2,8,2. Give its group and period.",
+            "steps": [
+              "Outer electrons = 2, so group 2.",
+              "Occupied shells = 3, so period 3."
+            ],
+            "answer": "Group 2, period 3 (magnesium)."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Elements in the same group have the same number of:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Neutrons"
+            },
+            {
+              "id": "b",
+              "text": "Outer-shell electrons"
+            },
+            {
+              "id": "c",
+              "text": "Shells"
+            },
+            {
+              "id": "d",
+              "text": "Isotopes"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Outer electrons determine group chemistry."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The period number equals the number of occupied electron shells.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "For example sodium 2,8,1 is in period 3."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Chlorine has configuration 2,8,7. In which group is it?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "Seven outer electrons means group 7."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Chemical combination/bonding",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Atoms bond to achieve stable full outer shells, by transferring electrons in ionic bonding or sharing them in covalent bonding.",
+        "learning_objectives": [
+          "Explain ionic bonding and properties of ionic compounds",
+          "Explain covalent bonding in simple molecules",
+          "Compare ionic, covalent and metallic bonding"
+        ],
+        "sections": [
+          {
+            "heading": "Ionic bonding",
+            "body": "When a metal reacts with a non-metal, electrons transfer from metal atoms to non-metal atoms, forming oppositely charged ions that attract strongly in all directions. Sodium loses one electron to become Na+, chlorine gains one to become Cl-, and the giant lattice of sodium chloride results. Ionic compounds have high melting points, are often soluble in water, and conduct electricity when molten or dissolved because ions become mobile. They do not conduct as solids."
+          },
+          {
+            "heading": "Covalent bonding",
+            "body": "Non-metal atoms bond by sharing pairs of electrons so each achieves a full outer shell. Two hydrogen atoms share one pair in H2; oxygen atoms share two pairs in O2, a double bond; nitrogen shares three pairs in N2. Simple covalent molecules have weak forces between molecules, so they usually have low melting and boiling points and do not conduct electricity. Giant covalent structures such as diamond and graphite are exceptions with very high melting points."
+          },
+          {
+            "heading": "Metallic bonding and shapes",
+            "body": "In metals, positive ions sit in a sea of delocalised electrons that move freely, explaining electrical and thermal conductivity and malleability: layers of ions slide without breaking the bonding. Bonding also affects shape: methane, CH4, is tetrahedral, ammonia is pyramidal and water is bent because lone pairs repel. Hydrogen bonding between water molecules explains its unusually high boiling point and why ice floats. Always link a property to the particles and forces involved."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Ionic bond",
+            "definition": "Strong electrostatic attraction between oppositely charged ions."
+          },
+          {
+            "term": "Covalent bond",
+            "definition": "A shared pair of electrons between atoms."
+          },
+          {
+            "term": "Delocalised electrons",
+            "definition": "Electrons free to move through a metal structure."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Explain why solid sodium chloride does not conduct electricity but molten sodium chloride does.",
+            "steps": [
+              "In the solid, ions are locked in a lattice and cannot move.",
+              "When molten, the lattice breaks down and ions move freely.",
+              "Moving charged ions carry the current."
+            ],
+            "answer": "Ions must be mobile to conduct; they are only mobile when molten or dissolved."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which compound is covalently bonded?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Sodium chloride"
+            },
+            {
+              "id": "b",
+              "text": "Magnesium oxide"
+            },
+            {
+              "id": "c",
+              "text": "Methane"
+            },
+            {
+              "id": "d",
+              "text": "Calcium chloride"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Methane, CH4, consists of shared electron pairs."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Metals conduct electricity because of delocalised electrons.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The mobile electrons carry charge through the metal."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many electrons are shared in total in a molecule of O2 with a double bond?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "A double bond is two shared pairs, i.e. four electrons."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Acids/bases/salts",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Acids, bases and salts are linked by neutralisation. Indicators and the pH scale show how acidic or alkaline a solution is.",
+        "learning_objectives": [
+          "Define acids, bases and alkalis and use the pH scale",
+          "Describe reactions of acids with metals, bases and carbonates",
+          "Prepare soluble and insoluble salts by suitable methods"
+        ],
+        "sections": [
+          {
+            "heading": "Acids, bases and pH",
+            "body": "An acid produces hydrogen ions, H+, in aqueous solution; common acids are hydrochloric, sulfuric and nitric acid. A base neutralises an acid, and a soluble base is an alkali, producing hydroxide ions, OH-, in solution. The pH scale runs from 0 to 14: below 7 is acidic, 7 neutral and above 7 alkaline. Universal indicator changes colour across the scale, while litmus is red in acid and blue in alkali. Strong acids ionise completely; weak acids only partly."
+          },
+          {
+            "heading": "Reactions of acids",
+            "body": "Acids react with reactive metals to give a salt and hydrogen: Zn + 2HCl -> ZnCl2 + H2. With bases and alkalis they form a salt and water only, for example HCl + NaOH -> NaCl + H2O; this is neutralisation, H+ + OH- -> H2O. With carbonates they give a salt, water and carbon dioxide: CaCO3 + 2HCl -> CaCl2 + H2O + CO2. The gas turns limewater milky. Safety: acids are corrosive; wear eye protection and handle with care."
+          },
+          {
+            "heading": "Making salts",
+            "body": "A soluble salt can be made by reacting an acid with an insoluble base or carbonate, filtering off excess solid, then crystallising the filtrate. Sodium, potassium and ammonium salts, being very soluble, are made by titration of acid with alkali using an indicator. Insoluble salts are made by precipitation: mix two soluble solutions, filter, wash and dry the precipitate, for example BaCl2 + Na2SO4 -> BaSO4 + 2NaCl. All nitrates are soluble; most carbonates are insoluble except group 1 and ammonium."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Alkali",
+            "definition": "A soluble base that produces hydroxide ions in solution."
+          },
+          {
+            "term": "Neutralisation",
+            "definition": "Reaction of an acid with a base to form a salt and water."
+          },
+          {
+            "term": "Precipitation",
+            "definition": "Formation of an insoluble solid when solutions are mixed."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write the equation for magnesium reacting with dilute sulfuric acid.",
+            "steps": [
+              "Magnesium is above hydrogen and displaces it.",
+              "Products are magnesium sulfate and hydrogen."
+            ],
+            "answer": "Mg + H2SO4 -> MgSO4 + H2."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which pH shows a strongly alkaline solution?",
+          "options": [
+            {
+              "id": "a",
+              "text": "1"
+            },
+            {
+              "id": "b",
+              "text": "4"
+            },
+            {
+              "id": "c",
+              "text": "7"
+            },
+            {
+              "id": "d",
+              "text": "13"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "pH above 7 is alkaline; 13 is strongly alkaline."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Acid plus carbonate produces carbon dioxide gas.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "The gas turns limewater milky."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A solution has pH 3. How many pH units below neutral (7) is it?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "7 - 3 = 4 units below neutral."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Quantitative/qualitative analysis intro",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Qualitative analysis asks what is present; quantitative analysis asks how much. Both need careful observation and measurement.",
+        "learning_objectives": [
+          "Distinguish qualitative from quantitative analysis",
+          "Carry out simple tests for common gases and ions",
+          "Explain the idea behind titration measurements"
+        ],
+        "sections": [
+          {
+            "heading": "What is present?",
+            "body": "Qualitative tests identify substances by characteristic reactions. Hydrogen gives a squeaky pop with a lighted splint, oxygen relights a glowing splint, and carbon dioxide turns limewater milky. A flame test colours the Bunsen flame: sodium yellow, potassium lilac, calcium brick-red and copper blue-green. Adding dilute hydrochloric acid then barium chloride gives a white precipitate if sulfate ions are present. Observations must be recorded exactly as seen, before any conclusion is drawn from them."
+          },
+          {
+            "heading": "How much is present?",
+            "body": "Quantitative analysis measures amounts, often by titration or by weighing. In a titration, a solution of known concentration is added from a burette to a measured volume of another solution until an indicator changes colour at the end point. Repeating until titres agree closely improves reliability. Weighing methods include finding the mass of a precipitate or the loss in mass when a gas escapes. Accurate apparatus, careful reading of menisci and repeating measurements all reduce error."
+          },
+          {
+            "heading": "Recording and safety",
+            "body": "Good analysis separates observation, inference and conclusion: what you saw, what it suggests, and what you finally decide. Use small quantities, label every tube, and never mix unknown chemicals just to see what happens. Some test reagents, such as silver nitrate and barium chloride, are harmful, so wear eye protection and wash hands afterwards. A single test can mislead; confirming tests and controls, using known substances for comparison, make conclusions much more trustworthy."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Qualitative analysis",
+            "definition": "Identifying what substances or ions are present."
+          },
+          {
+            "term": "Titration",
+            "definition": "Measuring the volume of one solution needed to react completely with another."
+          },
+          {
+            "term": "End point",
+            "definition": "The point in a titration where the indicator changes colour."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A gas relights a glowing splint. Identify it and state the inference.",
+            "steps": [
+              "Observation: glowing splint relights.",
+              "Only oxygen supports combustion this strongly in school tests."
+            ],
+            "answer": "The gas is oxygen."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which test identifies carbon dioxide?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Squeaky pop"
+            },
+            {
+              "id": "b",
+              "text": "Limewater turns milky"
+            },
+            {
+              "id": "c",
+              "text": "Glowing splint relights"
+            },
+            {
+              "id": "d",
+              "text": "Blue litmus turns red only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Carbon dioxide forms a white precipitate with limewater."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "In a titration, repeating until titres agree improves reliability.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Concordant titres show the result is reproducible."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Titres are 24.90, 25.10 and 25.00 cm3. What is the mean of the two closest values, in cm3?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "(25.10 + 24.90)/2 = 25.00 cm3; all three are concordant."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Mole concept/stoichiometry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "The mole links the invisible world of atoms to masses and volumes we can measure in the laboratory.",
+        "learning_objectives": [
+          "Define the mole and use molar mass",
+          "Calculate moles from mass, concentration and gas volume",
+          "Use balanced equations to find reacting masses"
+        ],
+        "sections": [
+          {
+            "heading": "The mole and molar mass",
+            "body": "One mole of any substance contains 6.02 x 10^23 particles, the Avogadro constant. The molar mass in grams per mole equals the relative atomic or molecular mass: water, H2O, has Mr = 2(1) + 16 = 18, so one mole weighs 18 g. Moles = mass / molar mass. This lets chemists count particles by weighing, because equal moles of different substances contain equal numbers of particles even though their masses differ."
+          },
+          {
+            "heading": "Solutions and gases",
+            "body": "Concentration in mol/dm3 is moles of solute divided by volume of solution in dm3, so moles = concentration x volume in dm3. Remember to convert cm3 to dm3 by dividing by 1000. At room temperature and pressure, one mole of any gas occupies about 24 dm3, the molar gas volume. These three routes, mass, solution volume and gas volume, all convert a measurement into moles, the common currency for reaction calculations."
+          },
+          {
+            "heading": "Using equations",
+            "body": "A balanced equation gives the mole ratio of reactants and products. For 2H2 + O2 -> 2H2O, two moles of hydrogen react with one mole of oxygen to give two moles of water. To find a reacting mass: convert the given mass to moles, use the ratio to get moles of the required substance, then convert back to mass. The limiting reactant is the one used up first; it controls how much product can form."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Mole",
+            "definition": "Amount containing 6.02 x 10^23 particles."
+          },
+          {
+            "term": "Molar mass",
+            "definition": "Mass of one mole of a substance, in g/mol."
+          },
+          {
+            "term": "Limiting reactant",
+            "definition": "The reactant used up first, limiting product formed."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "What mass of water forms when 4 g of hydrogen burns completely? (H = 1, O = 16)",
+            "steps": [
+              "Moles H2 = 4/2 = 2 mol.",
+              "Equation 2H2 + O2 -> 2H2O gives 2 mol H2O.",
+              "Mass = 2 x 18 = 36 g."
+            ],
+            "answer": "36 g of water."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "How many moles are in 44 g of carbon dioxide (Mr = 44)?",
+          "options": [
+            {
+              "id": "a",
+              "text": "0.5 mol"
+            },
+            {
+              "id": "b",
+              "text": "1 mol"
+            },
+            {
+              "id": "c",
+              "text": "2 mol"
+            },
+            {
+              "id": "d",
+              "text": "44 mol"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Moles = 44/44 = 1 mol."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "One mole of any gas occupies about 24 dm3 at room temperature and pressure.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "This is the molar gas volume at r.t.p."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many moles of solute are in 250 cm3 of 0.40 mol/dm3 solution?",
+          "answer_key": {
+            "value": 0.1
+          },
+          "explanation": "Moles = 0.40 x 0.250 = 0.10 mol."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Carbon/organic intro",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Carbon forms millions of compounds because its atoms bond strongly to each other in chains, branches and rings.",
+        "learning_objectives": [
+          "Explain why carbon forms so many compounds",
+          "Distinguish saturated and unsaturated hydrocarbons",
+          "Describe allotropes of carbon and their uses"
+        ],
+        "sections": [
+          {
+            "heading": "Why carbon is special",
+            "body": "A carbon atom has four outer electrons and forms four covalent bonds. Carbon atoms bond to each other in long chains, branched chains and rings, and also bond to hydrogen, oxygen, nitrogen and halogens. This catenation produces millions of organic compounds, from methane in natural gas to proteins in living cells. Organic chemistry is therefore the chemistry of carbon compounds, with a few simple exceptions such as carbon dioxide and carbonates, treated as inorganic."
+          },
+          {
+            "heading": "Hydrocarbons",
+            "body": "Hydrocarbons contain carbon and hydrogen only. Saturated hydrocarbons have only single bonds and hold the maximum hydrogen; alkanes such as methane, CH4, are saturated. Unsaturated hydrocarbons contain double or triple bonds, as in ethene, C2H4, and can undergo addition reactions. A homologous series is a family with the same general formula and similar chemical properties, each member differing by CH2. Functional groups, such as -OH in alcohols, largely determine a compound's reactions."
+          },
+          {
+            "heading": "Allotropes of carbon",
+            "body": "Diamond, graphite and buckminsterfullerene are allotropes: different structural forms of the same element. In diamond each carbon bonds to four others in a rigid network, making it very hard with a high melting point. In graphite each carbon bonds to three others in layers that slide, so graphite is soft, slippery and conducts electricity through delocalised electrons. Fullerenes are cage molecules such as C60. Charcoal and soot are impure, amorphous forms used as fuel and in filters."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Catenation",
+            "definition": "Ability of atoms of an element to bond to each other in chains."
+          },
+          {
+            "term": "Homologous series",
+            "definition": "Family of compounds with same general formula and similar properties."
+          },
+          {
+            "term": "Allotropes",
+            "definition": "Different structural forms of the same element in the same state."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Is C3H6 saturated or unsaturated? Explain.",
+            "steps": [
+              "For an alkane CnH2n+2, three carbons would need eight hydrogens.",
+              "C3H6 has two fewer, indicating one double bond or ring."
+            ],
+            "answer": "Unsaturated; it is propene (or cyclopropane)."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which substance is a hydrocarbon?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ethanol, C2H5OH"
+            },
+            {
+              "id": "b",
+              "text": "Methane, CH4"
+            },
+            {
+              "id": "c",
+              "text": "Carbon dioxide, CO2"
+            },
+            {
+              "id": "d",
+              "text": "Glucose, C6H12O6"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Methane contains carbon and hydrogen only."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Graphite conducts electricity because of delocalised electrons.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "One electron per carbon atom is free to move between layers."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many hydrogen atoms are in the alkane with 5 carbon atoms, CnH2n+2?",
+          "answer_key": {
+            "value": 12
+          },
+          "explanation": "2 x 5 + 2 = 12, giving C5H12."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Alkanes/alkenes/alkynes",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Alkanes, alkenes and alkynes are three hydrocarbon families distinguished by single, double and triple carbon-carbon bonds.",
+        "learning_objectives": [
+          "State general formulae and name the first members",
+          "Compare combustion and substitution/addition reactions",
+          "Test for unsaturation with bromine water"
+        ],
+        "sections": [
+          {
+            "heading": "Three families",
+            "body": "Alkanes have general formula CnH2n+2: methane CH4, ethane C2H6, propane C3H8 and butane C4H10. Alkenes, CnH2n, begin with ethene C2H4 and propene C3H6 and contain a carbon-carbon double bond. Alkynes, CnH2n-2, begin with ethyne C2H2 and contain a triple bond. Boiling points rise with chain length as intermolecular forces strengthen. Naming uses prefixes meth-, eth-, prop- and but- for one to four carbons, with endings -ane, -ene and -yne."
+          },
+          {
+            "heading": "Reactions",
+            "body": "All three families burn in oxygen; complete combustion gives carbon dioxide and water, for example CH4 + 2O2 -> CO2 + 2H2O, while limited oxygen gives poisonous carbon monoxide or soot. Alkanes are fairly unreactive but undergo substitution with chlorine in ultraviolet light, replacing hydrogen atoms one by one. Alkenes and alkynes undergo addition across their multiple bonds: ethene adds hydrogen over a nickel catalyst to give ethane, and adds bromine or steam to give dibromoethane or ethanol."
+          },
+          {
+            "heading": "Testing and uses",
+            "body": "Bromine water is orange and is decolourised by alkenes and alkynes as bromine adds across the multiple bond, but stays orange with alkanes in the dark. This is the standard test for unsaturation. Alkanes are fuels: methane for heating, propane and butane in bottled gas, petrol and diesel in engines. Ethene is a vital feedstock for poly(ethene) and ethanol, while ethyne burns with oxygen in oxy-acetylene flames hot enough for welding metals."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Saturated",
+            "definition": "Containing only single bonds, with maximum hydrogen."
+          },
+          {
+            "term": "Addition reaction",
+            "definition": "Reaction in which atoms add across a double or triple bond."
+          },
+          {
+            "term": "Substitution reaction",
+            "definition": "Reaction in which one atom or group replaces another."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write the equation for ethene reacting with bromine and state the observation.",
+            "steps": [
+              "Ethene C2H4 adds Br2 across the double bond.",
+              "Product is 1,2-dibromoethane, C2H4Br2."
+            ],
+            "answer": "C2H4 + Br2 -> C2H4Br2; orange bromine water becomes colourless."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which compound decolourises bromine water?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Methane"
+            },
+            {
+              "id": "b",
+              "text": "Ethane"
+            },
+            {
+              "id": "c",
+              "text": "Ethene"
+            },
+            {
+              "id": "d",
+              "text": "Butane"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Ethene is unsaturated and adds bromine."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Alkanes react with chlorine in ultraviolet light by substitution.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Hydrogen atoms are replaced by chlorine atoms."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many hydrogen atoms are in the alkyne with 4 carbon atoms, CnH2n-2?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "2 x 4 - 2 = 6, giving C4H6."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Air/water",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Air and water are mixtures essential for life. Their composition, purification and pollution are central environmental chemistry.",
+        "learning_objectives": [
+          "State the composition of clean dry air",
+          "Describe tests and purification of water",
+          "Explain causes and effects of air and water pollution"
+        ],
+        "sections": [
+          {
+            "heading": "Composition of air",
+            "body": "Clean dry air is about 78% nitrogen, 21% oxygen, 0.9% argon and 0.04% carbon dioxide, with traces of other gases and variable water vapour. Nitrogen is unreactive because of its strong triple bond, yet plants need nitrogen compounds, supplied by fertilisers and nitrogen-fixing bacteria. Oxygen supports combustion and respiration. Carbon dioxide is used in photosynthesis and, in excess, contributes to global warming. Air is a mixture, so its components can be separated by fractional distillation of liquid air."
+          },
+          {
+            "heading": "Water and its treatment",
+            "body": "Pure water boils at 100 degrees Celsius and freezes at 0 degrees Celsius at standard pressure; dissolved salts raise the boiling point. Cobalt chloride paper turns from blue to pink, and anhydrous copper(II) sulfate from white to blue, in the presence of water. Drinking water is screened, treated with a coagulant such as alum, settled, filtered through sand, chlorinated to kill microbes, and sometimes fluoridated. Hard water contains calcium and magnesium ions that waste soap and form scale in kettles."
+          },
+          {
+            "heading": "Pollution",
+            "body": "Burning fossil fuels releases carbon dioxide, sulfur dioxide, nitrogen oxides, carbon monoxide and particulates. Sulfur and nitrogen oxides dissolve in rain to form acid rain, damaging buildings, soils and lakes. Carbon monoxide is a poisonous gas that binds to haemoglobin. Water pollution comes from untreated sewage, fertiliser runoff causing eutrophication, oil spills and industrial effluent. Solutions include cleaner fuels, catalytic converters, scrubbers on chimneys, sewage treatment and strict control of industrial discharge."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Eutrophication",
+            "definition": "Excess nutrients causing algal growth and oxygen depletion in water."
+          },
+          {
+            "term": "Hard water",
+            "definition": "Water containing dissolved calcium or magnesium ions."
+          },
+          {
+            "term": "Acid rain",
+            "definition": "Rain made acidic by dissolved sulfur and nitrogen oxides."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why does hard water waste soap?",
+            "steps": [
+              "Calcium and magnesium ions react with soap to form insoluble scum.",
+              "Only after these ions are removed can a lather form.",
+              "Extra soap is therefore needed."
+            ],
+            "answer": "Soap is used up precipitating Ca2+ and Mg2+ as scum before lathering."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which gas makes up about 78% of air?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Oxygen"
+            },
+            {
+              "id": "b",
+              "text": "Nitrogen"
+            },
+            {
+              "id": "c",
+              "text": "Argon"
+            },
+            {
+              "id": "d",
+              "text": "Carbon dioxide"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Nitrogen is the major component of air."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Chlorine is added to drinking water to kill microbes.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Chlorination disinfects the water supply."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Air is about 21% oxygen. How many cm3 of oxygen are in 500 cm3 of air?",
+          "answer_key": {
+            "value": 105
+          },
+          "explanation": "0.21 x 500 = 105 cm3."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Periodic table/families",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Group trends in the alkali metals, halogens and noble gases show how electron structure controls reactivity.",
+        "learning_objectives": [
+          "Describe trends in group 1 and group 7 reactivity",
+          "Explain properties and uses of noble gases",
+          "Relate atomic radius and ionisation trends to structure"
+        ],
+        "sections": [
+          {
+            "heading": "Group 1: alkali metals",
+            "body": "Lithium, sodium and potassium are soft metals that float on water and react increasingly vigorously down the group, forming an alkaline hydroxide and hydrogen: 2Na + 2H2O -> 2NaOH + H2. They are stored under oil because they react with air and moisture; never handle them with wet hands. Reactivity increases downwards because the outer electron is farther from the nucleus and more shielded, so it is lost more easily. Melting points decrease down the group."
+          },
+          {
+            "heading": "Group 7: halogens",
+            "body": "Fluorine, chlorine, bromine and iodine are non-metals that exist as diatomic molecules. Reactivity decreases down the group because the outer shell is farther from the nucleus, so an incoming electron is attracted less strongly. A more reactive halogen displaces a less reactive one from its salt solution: Cl2 + 2KBr -> 2KCl + Br2. Chlorine is a greenish gas used to disinfect water, bromine a red-brown liquid, and iodine a grey solid that sublimes to purple vapour."
+          },
+          {
+            "heading": "Noble gases and trends",
+            "body": "Helium, neon and argon have full outer shells, are monatomic and almost completely unreactive. Helium fills balloons, neon glows orange-red in discharge tubes, and argon provides an inert atmosphere for welding and in light bulbs. Across a period, atomic radius generally decreases as nuclear charge rises, while down a group it increases as shells are added. First ionisation energy, the energy to remove one mole of electrons from gaseous atoms, generally increases across a period."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Displacement reaction",
+            "definition": "A more reactive element takes the place of a less reactive one in a compound."
+          },
+          {
+            "term": "Shielding",
+            "definition": "Inner electrons reducing the attraction between nucleus and outer electrons."
+          },
+          {
+            "term": "Ionisation energy",
+            "definition": "Energy needed to remove one mole of electrons from one mole of gaseous atoms."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Predict what happens when chlorine is bubbled through potassium iodide solution.",
+            "steps": [
+              "Chlorine is above iodine in group 7 and more reactive.",
+              "It displaces iodine: Cl2 + 2KI -> 2KCl + I2.",
+              "Solution turns brown from liberated iodine."
+            ],
+            "answer": "Iodine is displaced; the solution turns brown."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which alkali metal reacts most vigorously with water among these?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Lithium"
+            },
+            {
+              "id": "b",
+              "text": "Sodium"
+            },
+            {
+              "id": "c",
+              "text": "Potassium"
+            },
+            {
+              "id": "d",
+              "text": "All equally"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Reactivity increases down group 1."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Bromine can displace chlorine from sodium chloride solution.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Bromine is less reactive than chlorine, so no displacement."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many outer electrons does a group 7 element need to gain to fill its shell?",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "Seven outer electrons plus one gives a full octet."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Oxidation-reduction",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Redox reactions involve electron transfer. Oxidation numbers help us track what is oxidised and what is reduced.",
+        "learning_objectives": [
+          "Define oxidation and reduction in terms of electrons and oxygen",
+          "Assign oxidation numbers in compounds and ions",
+          "Identify oxidising and reducing agents"
+        ],
+        "sections": [
+          {
+            "heading": "Oxidation and reduction",
+            "body": "Oxidation is loss of electrons, or gain of oxygen; reduction is gain of electrons, or loss of oxygen. The mnemonic OIL RIG helps: Oxidation Is Loss, Reduction Is Gain. In Zn + CuSO4 -> ZnSO4 + Cu, zinc loses electrons and is oxidised, while copper(II) ions gain electrons and are reduced. Oxidation and reduction always occur together, because electrons lost by one species must be gained by another; hence the name redox."
+          },
+          {
+            "heading": "Oxidation numbers",
+            "body": "Oxidation number is a bookkeeping charge assigned by rules: elements are 0, oxygen is usually -2, hydrogen +1, group 1 metals +1, and the sum equals the overall charge. In H2SO4, 2(+1) + S + 4(-2) = 0, so sulfur is +6. An increase in oxidation number means oxidation; a decrease means reduction. In Fe2O3 iron is +3, and when the oxide is reduced to iron metal in the blast furnace, its oxidation number falls to 0."
+          },
+          {
+            "heading": "Agents and applications",
+            "body": "An oxidising agent accepts electrons and is itself reduced; common examples are oxygen, chlorine, potassium manganate(VII) and concentrated sulfuric acid. A reducing agent donates electrons and is itself oxidised; examples include hydrogen, carbon monoxide, zinc and sulfur dioxide. Redox underlies rusting, respiration, photosynthesis, batteries, bleaching and metal extraction. Rusting of iron needs both oxygen and water and is speeded up by salt; it is prevented by painting, galvanising with zinc, or sacrificial protection."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Oxidation",
+            "definition": "Loss of electrons or increase in oxidation number."
+          },
+          {
+            "term": "Oxidising agent",
+            "definition": "A substance that accepts electrons and is reduced."
+          },
+          {
+            "term": "Oxidation number",
+            "definition": "Assigned charge used to track electron transfer in reactions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Find the oxidation number of chromium in K2Cr2O7.",
+            "steps": [
+              "Potassium is +1 each: total +2.",
+              "Oxygen is -2 each: total -14.",
+              "2 + 2Cr - 14 = 0, so 2Cr = +12 and Cr = +6."
+            ],
+            "answer": "Chromium is +6."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In CuO + H2 -> Cu + H2O, hydrogen is:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Oxidised"
+            },
+            {
+              "id": "b",
+              "text": "Reduced"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            },
+            {
+              "id": "d",
+              "text": "A catalyst"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Hydrogen gains oxygen, so it is oxidised; it is the reducing agent."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "An oxidising agent is itself reduced.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It gains the electrons it takes from another species."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "What is the oxidation number of sulfur in SO2?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "S + 2(-2) = 0, so S = +4."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Electrolysis/Faraday laws",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Electrolysis uses electricity to drive chemical change, extracting metals and producing chlorine, hydrogen and sodium hydroxide.",
+        "learning_objectives": [
+          "Predict products of electrolysis of molten and aqueous electrolytes",
+          "Explain selective discharge of ions",
+          "Apply Faraday's laws to calculate mass deposited"
+        ],
+        "sections": [
+          {
+            "heading": "How electrolysis works",
+            "body": "An electrolyte conducts electricity when molten or in aqueous solution because its ions are free to move. Positive cations migrate to the negative cathode, where they gain electrons and are reduced. Negative anions migrate to the positive anode, where they lose electrons and are oxidised. Electrodes are often inert graphite or platinum, though reactive electrodes can take part. Electrolysis of molten lead(II) bromide gives lead at the cathode and bromine at the anode; this must be done in a fume cupboard."
+          },
+          {
+            "heading": "Selective discharge",
+            "body": "In aqueous solutions, water provides H+ and OH- ions that compete with the salt ions. At the cathode, hydrogen is discharged unless the metal is below hydrogen in reactivity, such as copper or silver. At the anode, halide ions are discharged in preference to hydroxide if concentrated, giving chlorine from concentrated sodium chloride. Dilute sulfuric acid gives hydrogen and oxygen in a 2:1 volume ratio. These rules predict products in industrial cells making chlorine, hydrogen and sodium hydroxide."
+          },
+          {
+            "heading": "Faraday's laws",
+            "body": "The mass of substance produced at an electrode is proportional to the quantity of electricity passed, charge = current x time, and to the chemical equivalent of the substance. One mole of electrons carries 96500 coulombs, one faraday. Depositing one mole of copper from Cu2+ needs two moles of electrons, that is 193000 C. Electroplating, aluminium extraction from molten aluminium oxide in cryolite, and purification of copper all depend on controlling current, time and electrode reactions carefully."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Electrolyte",
+            "definition": "A liquid or solution that conducts electricity by movement of ions."
+          },
+          {
+            "term": "Cathode",
+            "definition": "Negative electrode where reduction occurs in electrolysis."
+          },
+          {
+            "term": "Faraday",
+            "definition": "Charge carried by one mole of electrons, 96500 C."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "How long must a 2.0 A current flow to deposit 0.010 mol of copper from Cu2+ solution?",
+            "steps": [
+              "Electrons needed = 2 x 0.010 = 0.020 mol.",
+              "Charge = 0.020 x 96500 = 1930 C.",
+              "Time = charge/current = 1930/2.0 = 965 s."
+            ],
+            "answer": "About 965 seconds, roughly 16 minutes."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "During electrolysis, cations move to the:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Anode and are oxidised"
+            },
+            {
+              "id": "b",
+              "text": "Cathode and are reduced"
+            },
+            {
+              "id": "c",
+              "text": "Anode and are reduced"
+            },
+            {
+              "id": "d",
+              "text": "Cathode and are oxidised"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Positive ions go to the negative cathode and gain electrons."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Electrolysis of dilute sulfuric acid gives hydrogen and oxygen in a 2:1 volume ratio.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Water is effectively decomposed: 2H2O -> 2H2 + O2."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "What charge, in coulombs, flows when 3.0 A passes for 100 s?",
+          "answer_key": {
+            "value": 300
+          },
+          "explanation": "Charge = current x time = 3.0 x 100 = 300 C."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Environmental chemistry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Human activities alter air, water and soil. Understanding pollutants helps us prevent damage rather than repair it.",
+        "learning_objectives": [
+          "Identify major air and water pollutants and their sources",
+          "Explain greenhouse effect, ozone depletion and acid rain",
+          "Suggest ways to reduce pollution"
+        ],
+        "sections": [
+          {
+            "heading": "Air pollution",
+            "body": "Burning fossil fuels emits carbon dioxide, carbon monoxide, sulfur dioxide, nitrogen oxides, unburnt hydrocarbons and particulates. Carbon monoxide, from incomplete combustion, binds strongly to haemoglobin and can kill in enclosed spaces; never run engines or generators indoors. Sulfur dioxide and nitrogen oxides form acid rain that corrodes limestone buildings, acidifies lakes and damages forests. Particulates irritate lungs. Catalytic converters convert carbon monoxide and nitrogen oxides to carbon dioxide and nitrogen, while scrubbers remove sulfur dioxide from flue gases."
+          },
+          {
+            "heading": "Greenhouse effect and ozone",
+            "body": "Carbon dioxide, methane and water vapour trap infrared radiation, keeping Earth warm enough for life; excess emissions from fossil fuels and deforestation intensify this greenhouse effect and drive climate change. Separately, chlorofluorocarbons once used in refrigerators and aerosols released chlorine radicals that destroyed ozone in the stratosphere, thinning the layer that absorbs harmful ultraviolet radiation. International agreements phased out most CFCs, showing that coordinated action can repair environmental damage over time."
+          },
+          {
+            "heading": "Water and soil pollution",
+            "body": "Sewage, fertiliser runoff, pesticides, oil and industrial effluent pollute water. Excess nitrate and phosphate cause eutrophication: algae bloom, die, and decay by bacteria that consume dissolved oxygen, suffocating fish. Heavy metals such as lead and mercury accumulate in food chains. Prevention includes treating sewage, using fertiliser sparingly and at the right time, containing oil spills with booms, recycling, and enforcing discharge standards. Polluted soil from mining and waste dumps needs remediation before farming is safe."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Greenhouse gas",
+            "definition": "Gas that absorbs infrared radiation and warms the atmosphere."
+          },
+          {
+            "term": "Catalytic converter",
+            "definition": "Device that converts harmful exhaust gases to less harmful ones."
+          },
+          {
+            "term": "Bioaccumulation",
+            "definition": "Build-up of a substance in organisms and food chains."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A lake receives fertiliser runoff and fish die. Explain the chain of events.",
+            "steps": [
+              "Nitrates and phosphates feed rapid algal growth.",
+              "Algae die and bacteria decompose them, using dissolved oxygen.",
+              "Oxygen falls too low and fish suffocate."
+            ],
+            "answer": "Eutrophication depletes dissolved oxygen, killing aquatic life."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which gas is poisonous because it binds to haemoglobin?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Carbon dioxide"
+            },
+            {
+              "id": "b",
+              "text": "Carbon monoxide"
+            },
+            {
+              "id": "c",
+              "text": "Nitrogen"
+            },
+            {
+              "id": "d",
+              "text": "Oxygen"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Carbon monoxide prevents blood carrying oxygen."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "The greenhouse effect is entirely harmful and should be eliminated.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "A natural greenhouse effect keeps Earth habitable; excess emissions are the problem."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A factory cuts sulfur dioxide emissions from 80 units to 20 units. By what percentage is this a reduction?",
+          "answer_key": {
+            "value": 75
+          },
+          "explanation": "Reduction = 60/80 x 100 = 75%."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Gas laws",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Gas pressure, volume and temperature are linked by simple laws that follow from the kinetic theory of particles.",
+        "learning_objectives": [
+          "State Boyle's, Charles's and pressure laws",
+          "Use the combined gas equation with kelvin temperatures",
+          "Explain gas behaviour with kinetic theory and Avogadro's law"
+        ],
+        "sections": [
+          {
+            "heading": "Boyle's and Charles's laws",
+            "body": "Boyle's law states that at constant temperature, the volume of a fixed mass of gas is inversely proportional to its pressure: P1V1 = P2V2. Squeezing a gas into half the volume doubles the pressure because particles hit the walls more often. Charles's law states that at constant pressure, volume is proportional to absolute temperature: V1/T1 = V2/T2, with temperature in kelvin, K = degrees Celsius + 273. Heating makes particles move faster and spread out."
+          },
+          {
+            "heading": "Pressure law and combined equation",
+            "body": "At constant volume, pressure is proportional to absolute temperature: P1/T1 = P2/T2. This is why a sealed aerosol can may explode when heated; never heat pressurised containers. Combining the laws gives P1V1/T1 = P2V2/T2 for a fixed mass of gas. Always convert temperatures to kelvin and keep pressure and volume units consistent on both sides. Standard temperature and pressure, s.t.p., is 273 K and 1 atmosphere, where one mole of gas occupies 22.4 dm3."
+          },
+          {
+            "heading": "Kinetic theory and Avogadro",
+            "body": "Kinetic theory assumes gas particles are tiny, far apart, move randomly, and collide elastically, exerting pressure by striking container walls. Avogadro's law says equal volumes of gases at the same temperature and pressure contain equal numbers of molecules, which explains reacting gas volumes: 2 volumes of hydrogen react with 1 volume of oxygen to give 2 volumes of steam. Diffusion rates also depend on molecular mass; lighter gases diffuse faster, as shown by ammonia and hydrogen chloride meeting in a tube."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Absolute temperature",
+            "definition": "Temperature measured in kelvin, K = degrees Celsius + 273."
+          },
+          {
+            "term": "s.t.p.",
+            "definition": "Standard temperature and pressure: 273 K and 1 atmosphere."
+          },
+          {
+            "term": "Avogadro's law",
+            "definition": "Equal gas volumes at same temperature and pressure contain equal numbers of molecules."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A gas occupies 300 cm3 at 27 degrees Celsius. Find its volume at 127 degrees Celsius at constant pressure.",
+            "steps": [
+              "Convert to kelvin: 300 K and 400 K.",
+              "Charles's law: V2 = V1 x T2/T1 = 300 x 400/300."
+            ],
+            "answer": "400 cm3."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "At constant temperature, halving the volume of a gas will:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Halve the pressure"
+            },
+            {
+              "id": "b",
+              "text": "Double the pressure"
+            },
+            {
+              "id": "c",
+              "text": "Leave pressure unchanged"
+            },
+            {
+              "id": "d",
+              "text": "Quarter the pressure"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Boyle's law: pressure and volume are inversely proportional."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Gas law calculations must use temperature in kelvin.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Proportionality holds only on the absolute scale."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Convert 47 degrees Celsius to kelvin.",
+          "answer_key": {
+            "value": 320
+          },
+          "explanation": "47 + 273 = 320 K."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Energetics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Reactions exchange energy with their surroundings. Bond breaking takes energy in; bond making releases it.",
+        "learning_objectives": [
+          "Distinguish exothermic and endothermic reactions",
+          "Calculate enthalpy change from bond energies",
+          "Use Hess's law and draw energy profile diagrams"
+        ],
+        "sections": [
+          {
+            "heading": "Exothermic and endothermic",
+            "body": "In an exothermic reaction, energy is released to the surroundings and temperature rises; combustion and neutralisation are examples, with enthalpy change, delta H, negative. In an endothermic reaction, energy is absorbed and temperature falls; thermal decomposition and dissolving ammonium nitrate are examples, with delta H positive. The enthalpy change depends on the balance between energy needed to break bonds in reactants and energy released when new bonds form in products."
+          },
+          {
+            "heading": "Bond energies",
+            "body": "Average bond energies let us estimate delta H: energy in to break bonds minus energy out when bonds form. For H2 + Cl2 -> 2HCl, breaking H-H (436 kJ/mol) and Cl-Cl (242) costs 678 kJ, while forming two H-Cl bonds (2 x 431) releases 862 kJ. Delta H = 678 - 862 = -184 kJ/mol, so the reaction is exothermic. Values are averages, so calculated results are approximate but useful for comparing reactions."
+          },
+          {
+            "heading": "Hess's law and profiles",
+            "body": "Hess's law states that enthalpy change is independent of the route taken, so we can add steps in a cycle to find an enthalpy change that cannot be measured directly, such as forming carbon monoxide. Energy profile diagrams plot energy against reaction progress: reactants to products drop for exothermic reactions, rise for endothermic ones, with a hump representing activation energy, the minimum energy particles need to react. Catalysts lower activation energy by providing an alternative route."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Enthalpy change",
+            "definition": "Heat energy change at constant pressure, delta H."
+          },
+          {
+            "term": "Activation energy",
+            "definition": "Minimum energy needed for particles to react on collision."
+          },
+          {
+            "term": "Hess's law",
+            "definition": "Enthalpy change is independent of the route taken."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Methane combustion releases 890 kJ/mol. How much energy is released by burning 0.50 mol?",
+            "steps": [
+              "Energy = moles x enthalpy magnitude.",
+              "0.50 x 890 = 445 kJ."
+            ],
+            "answer": "445 kJ released (delta H = -445 kJ for that amount)."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which reaction is endothermic?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Combustion of methane"
+            },
+            {
+              "id": "b",
+              "text": "Neutralisation of HCl with NaOH"
+            },
+            {
+              "id": "c",
+              "text": "Thermal decomposition of calcium carbonate"
+            },
+            {
+              "id": "d",
+              "text": "Rusting of iron"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Decomposition of CaCO3 requires continuous heating."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Breaking chemical bonds releases energy.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Bond breaking absorbs energy; bond forming releases it."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A reaction has delta H = -200 kJ/mol. How many kJ are released when 0.25 mol reacts?",
+          "answer_key": {
+            "value": 50
+          },
+          "explanation": "0.25 x 200 = 50 kJ released."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Rates/equilibrium",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Collision theory explains reaction rates, while reversible reactions settle into a dynamic equilibrium that conditions can shift.",
+        "learning_objectives": [
+          "Explain effects of concentration, temperature, surface area and catalysts on rate",
+          "Describe dynamic equilibrium and Le Chatelier's principle",
+          "Apply equilibrium ideas to industrial processes"
+        ],
+        "sections": [
+          {
+            "heading": "Collision theory and rates",
+            "body": "Reactions occur when particles collide with at least the activation energy and correct orientation. Increasing concentration or gas pressure gives more frequent collisions. Raising temperature makes particles move faster and, more importantly, a larger fraction exceed activation energy, often roughly doubling rate per 10 degrees Celsius. Smaller solid pieces expose more surface area. A catalyst speeds up a reaction without being used up, by lowering activation energy; enzymes are biological catalysts sensitive to temperature and pH."
+          },
+          {
+            "heading": "Reversible reactions and equilibrium",
+            "body": "Some reactions go both ways, shown by a double arrow, such as N2 + 3H2 <=> 2NH3. In a closed system a dynamic equilibrium is reached when forward and reverse rates are equal; concentrations then stay constant, though particles keep reacting. Equilibrium does not mean equal amounts of reactants and products. The position of equilibrium describes how far the reaction has gone: far right means mostly products, far left mostly reactants."
+          },
+          {
+            "heading": "Le Chatelier and industry",
+            "body": "Le Chatelier's principle says a system at equilibrium opposes imposed changes. Increasing pressure favours the side with fewer gas molecules; increasing temperature favours the endothermic direction; adding reactant shifts equilibrium towards products. The Haber process uses about 450 degrees Celsius and 200 atmospheres with an iron catalyst: high pressure favours ammonia, while the temperature is a compromise between yield and rate. The Contact process for sulfuric acid uses similar compromise conditions with a vanadium(V) oxide catalyst."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Catalyst",
+            "definition": "Substance that speeds up a reaction without being consumed."
+          },
+          {
+            "term": "Dynamic equilibrium",
+            "definition": "State where forward and reverse rates are equal in a closed system."
+          },
+          {
+            "term": "Le Chatelier's principle",
+            "definition": "An equilibrium system opposes changes imposed on it."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "For N2 + 3H2 <=> 2NH3 (exothermic forward), how do high pressure and low temperature affect yield?",
+            "steps": [
+              "Four gas molecules become two, so high pressure favours ammonia.",
+              "Forward reaction is exothermic, so low temperature favours ammonia.",
+              "But low temperature makes the rate too slow, so a compromise is used."
+            ],
+            "answer": "Both favour higher yield, but industry compromises on temperature for rate."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which change increases the rate of reaction between marble chips and acid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Using larger chips"
+            },
+            {
+              "id": "b",
+              "text": "Diluting the acid"
+            },
+            {
+              "id": "c",
+              "text": "Powdering the marble"
+            },
+            {
+              "id": "d",
+              "text": "Cooling the mixture"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Powder has greater surface area for collisions."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "At equilibrium, forward and reverse reactions stop.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They continue at equal rates; equilibrium is dynamic."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A rate doubles for each 10 degree Celsius rise. By what factor does it increase from 20 to 50 degrees Celsius?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "Three doublings: 2 x 2 x 2 = 8 times."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Non-metals (sulphur compounds etc.)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Sulfur and its compounds illustrate non-metal chemistry, from the Contact process to the choking gas sulfur dioxide.",
+        "learning_objectives": [
+          "Describe allotropes and properties of sulfur",
+          "Explain manufacture and uses of sulfuric acid",
+          "Describe properties and tests for sulfur dioxide and hydrogen sulfide"
+        ],
+        "sections": [
+          {
+            "heading": "Sulfur and its allotropes",
+            "body": "Sulfur is a yellow non-metal that forms rhombic and monoclinic crystals, both made of S8 ring molecules, and plastic sulfur when molten sulfur is poured into cold water. It burns in air with a blue flame to give sulfur dioxide: S + O2 -> SO2. Sulfur is used to vulcanise rubber, make sulfuric acid, fungicides and matches. Frasch mining once extracted underground sulfur with superheated water; today most sulfur is recovered from oil and gas desulfurisation."
+          },
+          {
+            "heading": "Sulfuric acid and the Contact process",
+            "body": "In the Contact process, sulfur dioxide is oxidised to sulfur trioxide over vanadium(V) oxide catalyst at about 450 degrees Celsius: 2SO2 + O2 <=> 2SO3. The trioxide is absorbed in concentrated sulfuric acid to form oleum, then diluted carefully, because adding water directly to SO3 makes a dangerous acid mist. Concentrated sulfuric acid is a strong dehydrating and oxidising agent; it chars sugar and must be handled with great care, always adding acid to water when diluting."
+          },
+          {
+            "heading": "Sulfur dioxide and hydrogen sulfide",
+            "body": "Sulfur dioxide is a colourless, choking, acidic gas that bleaches by reduction and turns acidified potassium dichromate from orange to green, a useful test. It is used as a preservative and bleach but also causes acid rain. Hydrogen sulfide, H2S, smells of rotten eggs, is very poisonous even at low concentrations, and blackens lead acetate paper through forming lead sulfide. Never deliberately smell gases; waft cautiously only if instructed, and use a fume cupboard for toxic gases."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Allotrope",
+            "definition": "Different structural form of the same element."
+          },
+          {
+            "term": "Oleum",
+            "definition": "Sulfur trioxide dissolved in concentrated sulfuric acid."
+          },
+          {
+            "term": "Dehydrating agent",
+            "definition": "Substance that removes water from another substance."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why is SO3 absorbed in concentrated acid rather than water in the Contact process?",
+            "steps": [
+              "SO3 reacts violently with water forming a fine acid mist.",
+              "The mist is hard to condense and escapes.",
+              "Absorbing in concentrated acid gives oleum, diluted safely afterwards."
+            ],
+            "answer": "To avoid a dangerous, hard-to-collect acid mist."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which gas turns acidified dichromate from orange to green?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Carbon dioxide"
+            },
+            {
+              "id": "b",
+              "text": "Sulfur dioxide"
+            },
+            {
+              "id": "c",
+              "text": "Oxygen"
+            },
+            {
+              "id": "d",
+              "text": "Nitrogen"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Sulfur dioxide reduces dichromate(VI) to chromium(III)."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Concentrated sulfuric acid can act as a dehydrating agent.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It removes water, for example charring sugar to carbon."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many sulfur atoms are in one S8 ring molecule?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "The formula S8 shows eight sulfur atoms."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Solubility",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Solubility measures how much solute dissolves in a given amount of solvent, and it changes with temperature.",
+        "learning_objectives": [
+          "Define solubility and saturated solutions",
+          "Interpret solubility curves",
+          "Explain factors affecting dissolving and crystallisation"
+        ],
+        "sections": [
+          {
+            "heading": "Solubility and saturation",
+            "body": "Solubility is the maximum mass of solute that dissolves in 100 g of solvent at a stated temperature, forming a saturated solution in equilibrium with undissolved solid. A solution holding less is unsaturated. Stirring, smaller particle size and usually heating speed up dissolving, but only temperature (and pressure for gases) changes the actual solubility. Gases are more soluble at high pressure and low temperature, which is why fizzy drinks go flat when warm and opened."
+          },
+          {
+            "heading": "Solubility curves",
+            "body": "A solubility curve plots solubility against temperature. Most solids, such as potassium nitrate, become much more soluble when hot, so cooling a hot saturated solution deposits many crystals; this is used in purification by recrystallisation. Sodium chloride solubility changes little with temperature, so evaporation is better for recovering it. A few substances, like calcium hydroxide, become less soluble on heating. Points on the curve are saturated, below it unsaturated, and above it supersaturated or containing undissolved solid."
+          },
+          {
+            "heading": "Applications",
+            "body": "Recrystallisation purifies solids: dissolve in minimum hot solvent, filter hot to remove insoluble impurities, cool to crystallise, then filter, wash with a little cold solvent and dry. Solubility rules predict precipitation reactions and explain hard water scale and kidney stones. In industry and pharmacy, solubility controls drug absorption and fertiliser formulation. When measuring solubility, keep temperature constant, stir with excess solid until equilibrium, then sample and evaporate a known mass of clear saturated solution."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Saturated solution",
+            "definition": "Solution holding the maximum dissolved solute at that temperature."
+          },
+          {
+            "term": "Solubility curve",
+            "definition": "Graph of solubility against temperature."
+          },
+          {
+            "term": "Recrystallisation",
+            "definition": "Purifying a solid by dissolving hot and crystallising on cooling."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Solubility of a salt is 80 g/100 g water at 60 degrees Celsius and 30 g/100 g at 20 degrees. How much crystallises when 100 g water saturated at 60 degrees cools to 20 degrees?",
+            "steps": [
+              "At 60 degrees, 80 g is dissolved.",
+              "At 20 degrees only 30 g can stay dissolved.",
+              "Crystals formed = 80 - 30 = 50 g."
+            ],
+            "answer": "50 g crystallises."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which change increases gas solubility in water?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Heating"
+            },
+            {
+              "id": "b",
+              "text": "Lowering pressure"
+            },
+            {
+              "id": "c",
+              "text": "Increasing pressure"
+            },
+            {
+              "id": "d",
+              "text": "Stirring in air"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Higher pressure forces more gas into solution."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Stirring changes the solubility of a solid, not just the rate of dissolving.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Stirring speeds dissolving; solubility itself depends mainly on temperature."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A saturated solution contains 40 g solute per 100 g water. How much solute dissolves in 250 g water?",
+          "answer_key": {
+            "value": 100
+          },
+          "explanation": "40 x 2.5 = 100 g."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Saponification/detergents",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Soap is made by boiling fats with alkali. Detergents are synthetic cleaners designed to work even in hard water.",
+        "learning_objectives": [
+          "Explain saponification and the structure of soap",
+          "Describe how soap removes grease",
+          "Compare soap with synthetic detergents"
+        ],
+        "sections": [
+          {
+            "heading": "Making soap",
+            "body": "Saponification is the hydrolysis of fats or oils with hot sodium or potassium hydroxide solution, producing soap and glycerol. Sodium hydroxide gives hard soap; potassium hydroxide gives softer soap. Common salt is added to precipitate the soap, which is filtered, washed and moulded; glycerol is recovered from the remaining liquid. In school preparations, hot alkali is corrosive, so eye protection and careful heating are essential, and the product must be washed free of excess alkali before use."
+          },
+          {
+            "heading": "How soap cleans",
+            "body": "A soap particle has a hydrophilic ionic head that dissolves in water and a hydrophobic hydrocarbon tail that dissolves in grease. Tails bury into a grease droplet while heads face the water, forming a micelle that lifts dirt from fabric and keeps it suspended so rinsing removes it. Soap also lowers surface tension, helping water wet surfaces. In hard water, calcium and magnesium ions precipitate soap as scum, wasting soap and leaving deposits on clothes and baths."
+          },
+          {
+            "heading": "Detergents compared",
+            "body": "Synthetic detergents are often sulfonate or sulfate salts made from petroleum fractions, with similar head-and-tail structure but calcium and magnesium salts that stay soluble, so they work in hard water and in acidic conditions. Builders, enzymes and bleaches in washing powders tackle stains and soften water. Early detergents caused foaming in rivers; modern biodegradable detergents break down more readily, though excess phosphate builders contributed to eutrophication and have largely been replaced in many formulations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Saponification",
+            "definition": "Hydrolysis of fats with alkali to give soap and glycerol."
+          },
+          {
+            "term": "Micelle",
+            "definition": "Cluster of soap particles around grease with heads facing water."
+          },
+          {
+            "term": "Hydrophobic",
+            "definition": "Water-repelling; the hydrocarbon tail of soap."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why does soap fail to lather immediately in hard water?",
+            "steps": [
+              "Ca2+ and Mg2+ ions precipitate soap as insoluble scum.",
+              "Soap is consumed removing these ions first.",
+              "Lather forms only after hardness ions are removed."
+            ],
+            "answer": "Hardness ions waste soap as scum before lathering."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Saponification of fat with sodium hydroxide gives soap and:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ethanol"
+            },
+            {
+              "id": "b",
+              "text": "Glycerol"
+            },
+            {
+              "id": "c",
+              "text": "Glucose"
+            },
+            {
+              "id": "d",
+              "text": "Sodium chloride"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Glycerol (propane-1,2,3-triol) is the by-product."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Detergents generally work better than soap in hard water.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Their calcium and magnesium salts remain soluble."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A soap molecule tail has 17 carbon atoms and the head carbon makes 18 in total. How many carbons are in the head group?",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "18 - 17 = 1 carbon, the carboxylate carbon."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Organic families",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Functional groups organise organic chemistry: alkanols, alkanoic acids, esters and amines each have characteristic reactions.",
+        "learning_objectives": [
+          "Identify functional groups of major organic families",
+          "Describe properties and reactions of alkanols",
+          "Explain oxidation, esterification and polymerisation links"
+        ],
+        "sections": [
+          {
+            "heading": "Functional groups",
+            "body": "A functional group is the atom or group responsible for a family's characteristic reactions. Alkanes have only C-C and C-H bonds; alkenes have C=C; alkanols have -OH; alkanoic acids have -COOH; esters have -COO-; amines have -NH2. Members of a homologous series share the functional group, differ by CH2, and show gradually changing physical properties. Naming combines a prefix for chain length with a suffix for the family: ethanol, ethanoic acid, ethyl ethanoate."
+          },
+          {
+            "heading": "Alkanols",
+            "body": "Ethanol is made by fermentation of sugars with yeast under anaerobic conditions, C6H12O6 -> 2C2H5OH + 2CO2, or by hydration of ethene with steam over phosphoric acid catalyst. Alkanols burn in air, react with sodium to give hydrogen and an alkoxide, and are oxidised by acidified dichromate: primary alkanols give alkanals then alkanoic acids. Ethanol is a solvent, fuel additive and antiseptic, but drinking alcohol harms health, and methanol is highly poisonous, causing blindness or death."
+          },
+          {
+            "heading": "Reactions between families",
+            "body": "Alkanols react with alkanoic acids in esterification, with concentrated sulfuric acid catalyst, to give esters and water; many esters smell fruity and flavour foods and perfumes. Alkenes polymerise to plastics, and alkanols dehydrate with hot aluminium oxide to alkenes, linking families together. Amines are basic and react with acids to form salts. Recognising the functional group lets you predict reactions of a new compound even if you have never seen that exact molecule before."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Functional group",
+            "definition": "Atom or group determining a family's characteristic reactions."
+          },
+          {
+            "term": "Esterification",
+            "definition": "Reaction of an alkanol with an alkanoic acid to form an ester and water."
+          },
+          {
+            "term": "Fermentation",
+            "definition": "Anaerobic breakdown of sugars by yeast to ethanol and carbon dioxide."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Name the product of oxidising ethanol fully with acidified dichromate and state the colour change.",
+            "steps": [
+              "Ethanol is a primary alkanol.",
+              "It oxidises first to ethanal, then to ethanoic acid.",
+              "Dichromate changes from orange to green."
+            ],
+            "answer": "Ethanoic acid; orange dichromate turns green."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which functional group is in ethanoic acid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "-OH only"
+            },
+            {
+              "id": "b",
+              "text": "-COOH"
+            },
+            {
+              "id": "c",
+              "text": "-NH2"
+            },
+            {
+              "id": "d",
+              "text": "C=C"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The carboxylic acid group -COOH defines alkanoic acids."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Methanol is safe to drink in small amounts.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Methanol is highly toxic and can cause blindness or death."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Fermentation of 1 mol glucose gives how many moles of ethanol?",
+          "answer_key": {
+            "value": 2
+          },
+          "explanation": "C6H12O6 -> 2C2H5OH + 2CO2, so 2 mol."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Alkanoic acids",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Alkanoic acids, from methanoic acid in ant stings to ethanoic acid in vinegar, are weak organic acids with the -COOH group.",
+        "learning_objectives": [
+          "Name and draw the first alkanoic acids",
+          "Describe their acidic reactions and preparation",
+          "Explain why they are weak acids"
+        ],
+        "sections": [
+          {
+            "heading": "Family and properties",
+            "body": "Alkanoic acids have general formula CnH2n+1COOH, or CnH2nO2, and the carboxyl group -COOH. Methanoic acid, HCOOH, occurs in ant and nettle stings; ethanoic acid, CH3COOH, is the acid in vinegar; propanoic and butanoic acids follow. Lower members are colourless liquids with pungent smells, miscible with water because they hydrogen-bond. Boiling points are relatively high for their size because molecules pair up through hydrogen bonding between carboxyl groups."
+          },
+          {
+            "heading": "Acidic reactions",
+            "body": "Alkanoic acids show typical acid reactions but more slowly than strong mineral acids of the same concentration. With magnesium they give a salt and hydrogen; with sodium hydroxide, a salt and water; with sodium carbonate, a salt, water and carbon dioxide: 2CH3COOH + Na2CO3 -> 2CH3COONa + H2O + CO2. Salts are named methanoates, ethanoates and so on. Ethanoic acid is prepared by oxidation of ethanol, industrially using air and a catalyst, or in the laboratory with acidified dichromate."
+          },
+          {
+            "heading": "Weak acids",
+            "body": "In water only a small fraction of ethanoic acid molecules ionise: CH3COOH <=> CH3COO- + H+. It is therefore a weak acid, with higher pH and slower reactions than hydrochloric acid of equal concentration, though both neutralise the same amount of alkali per mole because the equilibrium shifts as H+ is removed. Concentrated ethanoic acid is corrosive and its vapour irritates eyes and lungs, so handle it in a fume cupboard with eye protection."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Carboxyl group",
+            "definition": "The -COOH functional group of alkanoic acids."
+          },
+          {
+            "term": "Weak acid",
+            "definition": "An acid that only partly ionises in aqueous solution."
+          },
+          {
+            "term": "Ethanoate",
+            "definition": "Salt or ester derived from ethanoic acid."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Write the equation for ethanoic acid with sodium hydroxide and name the salt.",
+            "steps": [
+              "Acid + alkali -> salt + water.",
+              "CH3COOH + NaOH -> CH3COONa + H2O."
+            ],
+            "answer": "Sodium ethanoate and water."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which acid is found in vinegar?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Methanoic acid"
+            },
+            {
+              "id": "b",
+              "text": "Ethanoic acid"
+            },
+            {
+              "id": "c",
+              "text": "Propanoic acid"
+            },
+            {
+              "id": "d",
+              "text": "Butanoic acid"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Vinegar is dilute ethanoic acid."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Ethanoic acid ionises completely in water.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It is a weak acid and ionises only partly."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "How many carbon atoms are in butanoic acid?",
+          "answer_key": {
+            "value": 4
+          },
+          "explanation": "The prefix but- indicates four carbons."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Alkanoates/esters",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Esters give many fruits and flowers their smells and are made by reacting alkanoic acids with alkanols.",
+        "learning_objectives": [
+          "Name esters from their parent acid and alkanol",
+          "Describe esterification and hydrolysis",
+          "State uses and properties of esters"
+        ],
+        "sections": [
+          {
+            "heading": "Naming and structure",
+            "body": "Esters contain the -COO- linkage and are named as alkyl alkanoates: the alkyl part comes from the alkanol, the alkanoate part from the acid. Ethyl ethanoate comes from ethanol and ethanoic acid; methyl butanoate smells of apples, and pentyl ethanoate of bananas. Esters are generally volatile, pleasant-smelling liquids, only slightly soluble in water, with lower boiling points than their parent acids because they cannot hydrogen-bond between their own molecules."
+          },
+          {
+            "heading": "Making esters",
+            "body": "Esterification reacts an alkanoic acid with an alkanol, warming with a few drops of concentrated sulfuric acid as catalyst: CH3COOH + C2H5OH <=> CH3COOC2H5 + H2O. The reaction is reversible and reaches equilibrium, so excess of one reactant or removing water improves yield. In school preparation, heat gently in a water bath, never over a naked flame because alkanols are flammable, then pour into sodium carbonate solution to remove unreacted acid and smell the ester cautiously."
+          },
+          {
+            "heading": "Hydrolysis and uses",
+            "body": "Esters hydrolyse back to acid and alkanol with water, faster when heated with acid catalyst, or irreversibly with alkali to give a salt and alkanol; alkaline hydrolysis of fats is saponification. Esters are used as flavourings and perfumes, solvents for paints, varnishes and nail polish, and plasticisers that soften polymers. Polyesters such as Terylene are condensation polymers of diols and dicarboxylic acids, used in clothing and bottles. Aspirin and many medicines also contain ester groups."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Ester linkage",
+            "definition": "The -COO- group joining acid and alkanol parts."
+          },
+          {
+            "term": "Hydrolysis",
+            "definition": "Breaking a compound down by reaction with water."
+          },
+          {
+            "term": "Plasticiser",
+            "definition": "Substance added to soften a polymer."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Name the ester from propanoic acid and methanol.",
+            "steps": [
+              "Alkanol part: methyl.",
+              "Acid part: propanoate.",
+              "Combine: methyl propanoate."
+            ],
+            "answer": "Methyl propanoate."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Ethyl ethanoate is made from ethanoic acid and:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Methanol"
+            },
+            {
+              "id": "b",
+              "text": "Ethanol"
+            },
+            {
+              "id": "c",
+              "text": "Propanol"
+            },
+            {
+              "id": "d",
+              "text": "Butanol"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "The ethyl part comes from ethanol."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Esterification is a reversible reaction.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Esters hydrolyse back to acid and alkanol."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An ester is formed from a 2-carbon acid and a 3-carbon alkanol. How many carbons does it contain?",
+          "answer_key": {
+            "value": 5
+          },
+          "explanation": "2 + 3 = 5 carbon atoms."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Food chemistry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Foods are chemical mixtures of carbohydrates, proteins, fats, vitamins, minerals and water, each with roles and tests.",
+        "learning_objectives": [
+          "Describe classes of food substances and their functions",
+          "Carry out tests for starch, sugars, protein and fats",
+          "Explain balanced diet, preservation and additives"
+        ],
+        "sections": [
+          {
+            "heading": "Classes of food",
+            "body": "Carbohydrates such as starch and glucose supply energy; proteins build and repair tissues and make enzymes; fats and oils store energy and insulate; vitamins and minerals are needed in small amounts for health; water is the medium for reactions; and fibre aids digestion. A balanced diet contains these in suitable proportions for age and activity. Deficiency causes diseases such as kwashiorkor from lack of protein, scurvy from lack of vitamin C and anaemia from lack of iron."
+          },
+          {
+            "heading": "Food tests",
+            "body": "Iodine solution turns blue-black with starch. Benedict's solution, heated with a reducing sugar such as glucose, changes from blue through green and yellow to brick-red precipitate; sucrose must first be hydrolysed with dilute acid, then neutralised, before testing. Biuret reagent turns purple with protein. Fats leave a permanent translucent grease spot on filter paper, and ethanol emulsion test gives a milky white suspension. Always heat test mixtures gently in a water bath and record colour changes carefully."
+          },
+          {
+            "heading": "Preservation and additives",
+            "body": "Food spoils through microbes and oxidation. Preservation methods include refrigeration, freezing, drying, salting, smoking, canning, pasteurisation and adding preservatives such as sodium benzoate. Antioxidants slow rancidity of fats, while colourings, flavourings and emulsifiers improve appearance and texture. Additives must be tested for safety and used within legal limits; labels let consumers avoid allergens. Good storage, clean handling and cooking thoroughly prevent food poisoning, which chemistry alone cannot fix once toxins have formed."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Reducing sugar",
+            "definition": "Sugar that reduces Benedict's solution on heating."
+          },
+          {
+            "term": "Pasteurisation",
+            "definition": "Heating food to kill most microbes without spoiling flavour."
+          },
+          {
+            "term": "Emulsifier",
+            "definition": "Substance that stabilises a mixture of oil and water."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A food gives a purple colour with Biuret reagent and blue-black with iodine. What does it contain?",
+            "steps": [
+              "Purple Biuret indicates protein.",
+              "Blue-black iodine indicates starch."
+            ],
+            "answer": "Protein and starch are present."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which reagent tests for starch?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Benedict's solution"
+            },
+            {
+              "id": "b",
+              "text": "Iodine solution"
+            },
+            {
+              "id": "c",
+              "text": "Biuret reagent"
+            },
+            {
+              "id": "d",
+              "text": "Ethanol"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Iodine turns blue-black with starch."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Sucrose gives a positive Benedict's test without prior hydrolysis.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Sucrose is non-reducing until hydrolysed."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A diet provides 2000 kJ from carbohydrate out of 8000 kJ total. What percentage is from carbohydrate?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "2000/8000 x 100 = 25%."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Fats/oils/soaps",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Fats and oils are esters of glycerol with long-chain fatty acids; their saturation affects health, melting point and soap-making.",
+        "learning_objectives": [
+          "Describe structure of fats and oils",
+          "Distinguish saturated and unsaturated fats and test unsaturation",
+          "Explain soap manufacture and action"
+        ],
+        "sections": [
+          {
+            "heading": "Structure of fats and oils",
+            "body": "Fats and oils are triglycerides: glycerol, propane-1,2,3-triol, esterified with three fatty acid molecules. Saturated fatty acids have no carbon-carbon double bonds, pack closely, and tend to be solid fats such as butter and palm oil. Unsaturated fatty acids contain double bonds that kink the chains, preventing close packing, so they tend to be liquid oils such as groundnut and sunflower oil. Hydrogenation adds hydrogen over a nickel catalyst to harden oils into margarine."
+          },
+          {
+            "heading": "Tests and health",
+            "body": "Unsaturation is shown by decolourising bromine water or acidified manganate(VII); more double bonds take up more bromine, measured by iodine value. Fats supply concentrated energy and fat-soluble vitamins, but excess saturated fat is linked to heart disease, and trans fats from partial hydrogenation are particularly harmful. Oils go rancid when oxidised by air, light and heat, producing unpleasant smells; antioxidants, sealed dark containers and refrigeration slow this. Heating oils repeatedly for frying degrades them and should be avoided."
+          },
+          {
+            "heading": "Soaps from fats",
+            "body": "Boiling fat with sodium hydroxide hydrolyses the ester links, giving glycerol and sodium salts of fatty acids, which are soap. Salting out with sodium chloride precipitates the soap for washing and moulding. Soap cleans through micelles: hydrophobic tails dissolve in grease, hydrophilic heads face water, and the droplet is rinsed away. Hard water wastes soap as scum, so detergents are preferred there. Traditional African black soap is made with plant-ash alkali, a potassium-rich lye, giving a softer product."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Triglyceride",
+            "definition": "Glycerol esterified with three fatty acids."
+          },
+          {
+            "term": "Hydrogenation",
+            "definition": "Adding hydrogen across double bonds, hardening oils."
+          },
+          {
+            "term": "Rancidity",
+            "definition": "Spoiling of fats by oxidation, giving bad smells."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why is butter solid but sunflower oil liquid at room temperature?",
+            "steps": [
+              "Butter has more saturated chains that pack closely.",
+              "Sunflower oil has kinked unsaturated chains that pack poorly.",
+              "Weaker forces in oil mean a lower melting point."
+            ],
+            "answer": "Saturation controls packing and melting point."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Fats are esters of fatty acids with:",
+          "options": [
+            {
+              "id": "a",
+              "text": "Ethanol"
+            },
+            {
+              "id": "b",
+              "text": "Glycerol"
+            },
+            {
+              "id": "c",
+              "text": "Glucose"
+            },
+            {
+              "id": "d",
+              "text": "Methanol"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Triglycerides are glycerol esters."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Hydrogenation converts liquid oils into solid fats.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Adding hydrogen removes double bonds and raises melting point."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A triglyceride is hydrolysed completely. How many fatty acid molecules are produced?",
+          "answer_key": {
+            "value": 3
+          },
+          "explanation": "Three ester links give three fatty acids plus glycerol."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Drugs",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Medicines are chemicals that treat disease when used correctly, but misuse of drugs harms health and society.",
+        "learning_objectives": [
+          "Distinguish medicinal drugs from drugs of abuse",
+          "Give examples of drug types and their actions",
+          "Explain safe use, dosage and dangers of misuse"
+        ],
+        "sections": [
+          {
+            "heading": "Medicinal drugs",
+            "body": "Analgesics relieve pain: paracetamol reduces pain and fever, while aspirin also reduces inflammation but can irritate the stomach. Antibiotics such as penicillin kill or stop bacteria, but do not work against viruses, and overuse breeds resistant bacteria. Antimalarials treat malaria, antiseptics kill microbes on skin, and antacids neutralise excess stomach acid. Every medicine has a dose, expiry date and side effects; following a qualified health worker's instructions is essential for safety and effectiveness."
+          },
+          {
+            "heading": "Drugs of abuse",
+            "body": "Stimulants such as caffeine, nicotine and cocaine increase alertness; depressants such as alcohol and sedatives slow the nervous system; hallucinogens distort perception; and narcotics such as morphine and heroin relieve pain but are highly addictive. Cannabis, tramadol misuse and inhaling solvents also cause serious harm, especially to the developing brain. Tolerance means needing more for the same effect, dependence means the body craves the drug, and withdrawal can be dangerous without medical help."
+          },
+          {
+            "heading": "Safe use and society",
+            "body": "Never share prescription medicines, exceed the stated dose, or buy drugs from unlicensed sellers where counterfeits are common. Store medicines away from children, check expiry dates, and dispose of unwanted drugs safely rather than flushing large quantities. Drug abuse damages families, school performance and health, and drives crime; prevention through education, sports and support, plus treatment for addiction as a health condition, works better than punishment alone. Seek help early from trusted adults or health services."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Analgesic",
+            "definition": "Drug that relieves pain."
+          },
+          {
+            "term": "Antibiotic",
+            "definition": "Drug that kills or inhibits bacteria."
+          },
+          {
+            "term": "Dependence",
+            "definition": "State where the body craves a drug and suffers withdrawal without it."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why should antibiotics not be taken for a common cold?",
+            "steps": [
+              "Colds are caused by viruses.",
+              "Antibiotics act on bacteria, not viruses.",
+              "Unnecessary use promotes antibiotic resistance."
+            ],
+            "answer": "Antibiotics do not treat viral infections and misuse breeds resistance."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which drug neutralises excess stomach acid?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Analgesic"
+            },
+            {
+              "id": "b",
+              "text": "Antacid"
+            },
+            {
+              "id": "c",
+              "text": "Antibiotic"
+            },
+            {
+              "id": "d",
+              "text": "Stimulant"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Antacids are mild bases that neutralise acid."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Paracetamol is safe at any dose because it is sold without prescription.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Overdose of paracetamol can cause fatal liver damage."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A dose is 500 mg taken 3 times daily. How many mg are taken per day?",
+          "answer_key": {
+            "value": 1500
+          },
+          "explanation": "500 x 3 = 1500 mg."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Industrial chemistry (petroleum, cement, soap, paint)",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Petroleum refining, cement, soap and paint manufacture show chemistry creating wealth, and the need to control pollution.",
+        "learning_objectives": [
+          "Describe fractional distillation and cracking of petroleum",
+          "Outline manufacture of cement, soap and paint",
+          "Evaluate environmental impacts of these industries"
+        ],
+        "sections": [
+          {
+            "heading": "Petroleum industry",
+            "body": "Crude oil is a mixture of hydrocarbons separated by fractional distillation: refinery gas, petrol, naphtha, kerosene, diesel, lubricating oil and bitumen condense at increasing temperatures. Cracking breaks long-chain molecules into shorter, more useful ones, including alkenes for plastics: C10H22 -> C8H18 + C2H4. Reforming improves petrol quality. Petrochemicals provide feedstocks for plastics, detergents, fertilisers and medicines. Oil spills, gas flaring and carbon emissions are serious environmental costs needing strict control."
+          },
+          {
+            "heading": "Cement and soap",
+            "body": "Cement is made by heating limestone with clay in a rotary kiln to about 1450 degrees Celsius, forming clinker that is ground with gypsum. Mixed with sand, aggregate and water it sets as concrete through hydration reactions. Soap manufacture boils fats with sodium hydroxide, salts out the soap, and recovers glycerol. Both industries need large energy inputs and water, produce dust or alkaline effluent, and must protect workers from burns, noise and respiratory hazards through protective equipment and monitoring."
+          },
+          {
+            "heading": "Paint manufacture",
+            "body": "Paint contains pigment for colour and opacity, a binder or resin that forms the film, a solvent that thins it for application, and additives for drying and durability. Titanium dioxide is a common white pigment. Oil-based paints dry by oxidation and solvent evaporation; water-based emulsion paints are less flammable and release fewer volatile organic compounds. Old paints may contain lead compounds and must never be burned or sanded without protection. Responsible manufacture recycles solvents and treats washings before discharge."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Fractional distillation",
+            "definition": "Separating liquids by boiling point in a fractionating column."
+          },
+          {
+            "term": "Cracking",
+            "definition": "Breaking long-chain hydrocarbons into shorter molecules."
+          },
+          {
+            "term": "Pigment",
+            "definition": "Insoluble coloured substance that gives paint colour and opacity."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why is cracking economically important?",
+            "steps": [
+              "Crude oil contains more long-chain fractions than demand requires.",
+              "Cracking converts them into petrol-range molecules and alkenes.",
+              "Alkenes feed plastics manufacture, raising value."
+            ],
+            "answer": "Cracking matches supply to demand for fuels and chemical feedstocks."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which fraction is used mainly as aircraft fuel?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Bitumen"
+            },
+            {
+              "id": "b",
+              "text": "Kerosene"
+            },
+            {
+              "id": "c",
+              "text": "Refinery gas"
+            },
+            {
+              "id": "d",
+              "text": "Lubricating oil"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Kerosene is the aviation fuel fraction."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Cement clinker is ground with gypsum to control setting time.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Gypsum prevents flash setting of cement."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Cracking C12H26 gives C10H22 plus one alkene. How many carbons are in the alkene?",
+          "answer_key": {
+            "value": 2
+          },
+          "explanation": "12 - 10 = 2 carbons, ethene, C2H4."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Metals/alloys",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Metals are extracted according to their reactivity, and alloying tailors their properties for particular jobs.",
+        "learning_objectives": [
+          "Relate extraction method to reactivity series",
+          "Describe extraction of iron and aluminium",
+          "Give examples of alloys and their uses"
+        ],
+        "sections": [
+          {
+            "heading": "Reactivity and extraction",
+            "body": "Very reactive metals such as potassium, sodium, calcium and aluminium are extracted by electrolysis of molten compounds because carbon cannot reduce their oxides. Zinc, iron and lead are extracted by reduction with carbon or carbon monoxide in furnaces. Copper, silver and gold occur native or are obtained easily. The reactivity series also predicts displacement reactions, reaction with water and acids, and how readily a metal corrodes. Recycling metals saves energy, ore and landfill space compared with extraction."
+          },
+          {
+            "heading": "Iron and aluminium",
+            "body": "In the blast furnace, coke burns to give heat and carbon monoxide, which reduces iron(III) oxide: Fe2O3 + 3CO -> 2Fe + 3CO2. Limestone removes sandy impurities as slag. The iron produced contains carbon and is converted to steel by blowing oxygen to remove impurities. Aluminium is extracted by electrolysis of aluminium oxide dissolved in molten cryolite; aluminium forms at the cathode and oxygen at the anode, which burns away and needs replacing. The process uses huge amounts of electricity."
+          },
+          {
+            "heading": "Alloys",
+            "body": "Alloys are mixtures of metals, or metals with carbon, designed for better properties than pure metals. Steel, iron with carbon, is stronger than iron; stainless steel adds chromium and nickel to resist rusting. Brass is copper and zinc, bronze is copper and tin, and duralumin is aluminium with copper and magnesium for aircraft. Solder, lead and tin, melts easily for joining wires. Alloying disrupts the regular layers of atoms, making sliding harder, so alloys are usually harder and stronger."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Alloy",
+            "definition": "Mixture of a metal with other elements to improve properties."
+          },
+          {
+            "term": "Slag",
+            "definition": "Molten waste formed from impurities in a furnace."
+          },
+          {
+            "term": "Cryolite",
+            "definition": "Mineral used to dissolve aluminium oxide and lower melting point."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why is aluminium extracted by electrolysis but iron by carbon reduction?",
+            "steps": [
+              "Aluminium is more reactive than carbon, so carbon cannot reduce its oxide.",
+              "Iron is less reactive than carbon, so carbon monoxide reduces Fe2O3."
+            ],
+            "answer": "Extraction method follows position in the reactivity series."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which alloy is used for aircraft bodies?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Brass"
+            },
+            {
+              "id": "b",
+              "text": "Bronze"
+            },
+            {
+              "id": "c",
+              "text": "Duralumin"
+            },
+            {
+              "id": "d",
+              "text": "Solder"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Duralumin is light and strong."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Pure iron is harder than steel.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Alloying with carbon makes steel harder and stronger."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Steel contains 0.5% carbon. How many kg of carbon are in 200 kg of this steel?",
+          "answer_key": {
+            "value": 1
+          },
+          "explanation": "0.5% of 200 = 1 kg."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Polymers",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Polymers are giant molecules built from repeating units, found in plastics, fibres, rubber and living things.",
+        "learning_objectives": [
+          "Distinguish addition and condensation polymerisation",
+          "Give examples of natural and synthetic polymers and uses",
+          "Discuss disposal and environmental problems of plastics"
+        ],
+        "sections": [
+          {
+            "heading": "Addition polymerisation",
+            "body": "In addition polymerisation, many alkene monomers join through their double bonds with no other product. Ethene forms poly(ethene) for bags and bottles; propene forms poly(propene) for ropes and crates; chloroethene forms poly(chloroethene), PVC, for pipes; and styrene forms polystyrene for insulation and packaging. The repeat unit shows the monomer structure with bonds extending at both ends. Properties depend on chain length, branching and additives, and most addition polymers are non-biodegradable and burn producing harmful gases."
+          },
+          {
+            "heading": "Condensation polymerisation",
+            "body": "Condensation polymers form when monomers with two functional groups join, eliminating a small molecule such as water. Nylon forms from a diamine and a dicarboxylic acid through amide links, similar to protein formation from amino acids. Terylene polyester forms from a diol and a dicarboxylic acid through ester links. Natural polymers include starch and cellulose from glucose, proteins from amino acids, DNA from nucleotides and natural rubber from isoprene units. These are often biodegradable."
+          },
+          {
+            "heading": "Uses and disposal",
+            "body": "Polymers are light, strong, corrosion-resistant and cheap, revolutionising packaging, medicine, transport and clothing. However, discarded plastics persist for centuries, break into microplastics, harm wildlife and block drains, worsening flooding. Solutions include reducing single-use items, reusing, recycling by polymer type, designing biodegradable alternatives, and proper waste collection. Burning plastics in the open releases toxic fumes, including hydrogen chloride from PVC, and should be avoided; controlled incineration with gas cleaning is a last resort."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Monomer",
+            "definition": "Small molecule that joins to form a polymer."
+          },
+          {
+            "term": "Addition polymerisation",
+            "definition": "Joining alkene monomers with no by-product."
+          },
+          {
+            "term": "Condensation polymerisation",
+            "definition": "Joining monomers with elimination of a small molecule such as water."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Draw in words the repeat unit of poly(propene) and name the monomer.",
+            "steps": [
+              "Monomer is propene, CH2=CH-CH3.",
+              "Double bond opens and units join in a chain.",
+              "Repeat unit is -[CH2-CH(CH3)]-."
+            ],
+            "answer": "Monomer propene; repeat unit -[CH2-CH(CH3)]-."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which polymer forms by condensation?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Poly(ethene)"
+            },
+            {
+              "id": "b",
+              "text": "PVC"
+            },
+            {
+              "id": "c",
+              "text": "Nylon"
+            },
+            {
+              "id": "d",
+              "text": "Polystyrene"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Nylon forms with loss of water molecules."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Most addition polymers are readily biodegradable.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They persist in the environment for very long periods."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A polymer chain contains 500 ethene units, C2H4 each. How many carbon atoms are in the chain?",
+          "answer_key": {
+            "value": 1000
+          },
+          "explanation": "500 x 2 = 1000 carbon atoms."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Nuclear chemistry",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Unstable nuclei decay by emitting radiation. Harnessed carefully, radioisotopes heal and generate power; uncontrolled, they are dangerous.",
+        "learning_objectives": [
+          "Describe alpha, beta and gamma radiation and their properties",
+          "Use half-life in simple calculations",
+          "State uses and hazards of radioisotopes"
+        ],
+        "sections": [
+          {
+            "heading": "Types of radiation",
+            "body": "Alpha particles are helium nuclei, charge +2, strongly ionising but stopped by paper or skin. Beta particles are fast electrons, charge -1, stopped by a few millimetres of aluminium. Gamma rays are electromagnetic radiation with no charge or mass, weakly ionising but very penetrating, reduced by thick lead or concrete. In alpha decay mass number falls by 4 and atomic number by 2; in beta decay a neutron becomes a proton, so atomic number rises by 1."
+          },
+          {
+            "heading": "Half-life",
+            "body": "Half-life is the time for half the unstable nuclei in a sample to decay, or for activity to halve. It is constant for an isotope and unaffected by temperature or chemical state. After one half-life 1/2 remains, after two 1/4, after three 1/8. Carbon-14, half-life about 5730 years, dates once-living materials. Short half-life isotopes suit medical tracers because activity falls quickly, while long-lived waste from nuclear power must be stored safely for thousands of years."
+          },
+          {
+            "heading": "Uses and safety",
+            "body": "Radioisotopes trace leaks and study plant uptake, sterilise medical equipment, treat cancer by radiotherapy, and preserve food by irradiation. Nuclear fission of uranium-235 releases huge energy for electricity, controlled by moderator and control rods; fusion powers the Sun but is hard to sustain on Earth. Radiation damages cells and DNA, so use shielding, distance, short exposure, tongs, lead containers and monitoring badges. Never handle sources directly; school sources are weak, sealed and used only under supervision."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Half-life",
+            "definition": "Time for half the unstable nuclei to decay."
+          },
+          {
+            "term": "Fission",
+            "definition": "Splitting a heavy nucleus into lighter nuclei with energy release."
+          },
+          {
+            "term": "Ionising radiation",
+            "definition": "Radiation that removes electrons from atoms, damaging cells."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A sample activity falls from 800 counts per minute to 100 in 12 hours. Find its half-life.",
+            "steps": [
+              "800 -> 400 -> 200 -> 100 is three half-lives.",
+              "Three half-lives take 12 hours.",
+              "Half-life = 12/3 = 4 hours."
+            ],
+            "answer": "4 hours."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which radiation is stopped by a sheet of paper?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Alpha"
+            },
+            {
+              "id": "b",
+              "text": "Beta"
+            },
+            {
+              "id": "c",
+              "text": "Gamma"
+            },
+            {
+              "id": "d",
+              "text": "Neutron beam"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Alpha particles have very short range."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Gamma rays have charge +2.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Gamma radiation is uncharged electromagnetic radiation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "What fraction of a sample remains after 3 half-lives? Give as a decimal.",
+          "answer_key": {
+            "value": 0.125
+          },
+          "explanation": "(1/2)^3 = 1/8 = 0.125."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Qualitative/volumetric analysis",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Systematic tests identify ions in unknown salts, while volumetric analysis measures concentrations accurately by titration.",
+        "learning_objectives": [
+          "Test for common cations and anions",
+          "Describe titration technique and calculations",
+          "Calculate concentration from titration results"
+        ],
+        "sections": [
+          {
+            "heading": "Cation tests",
+            "body": "Add sodium hydroxide solution to a salt solution: copper(II) gives a blue precipitate, iron(II) green, iron(III) brown, and zinc white that dissolves in excess alkali. Aluminium also gives a white precipitate soluble in excess. Ammonium salts warmed with sodium hydroxide release ammonia, turning damp red litmus blue. Flame tests support identification: sodium yellow, potassium lilac, calcium brick-red, copper blue-green. Always record the colour and solubility in excess reagent, as these details distinguish similar precipitates."
+          },
+          {
+            "heading": "Anion tests",
+            "body": "Carbonates fizz with dilute acid, giving carbon dioxide that turns limewater milky. Sulfates give a white precipitate with barium chloride after acidifying with dilute hydrochloric acid. Chlorides give a white precipitate with silver nitrate after acidifying with dilute nitric acid, soluble in dilute ammonia; bromides give cream and iodides yellow precipitates. Nitrates warmed with sodium hydroxide and aluminium foil release ammonia. Acidifying first removes carbonate interference that could also give precipitates and false conclusions."
+          },
+          {
+            "heading": "Volumetric analysis",
+            "body": "In titration, pipette a fixed volume of one solution into a conical flask with indicator, then add the other solution from a burette, swirling, until the colour just changes. Rinse the pipette with the solution it will measure, rinse the burette similarly, remove the funnel before starting, and read the bottom of the meniscus at eye level. Repeat for concordant titres, average them, then use moles = concentration x volume and the equation ratio to find the unknown concentration."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Concordant titres",
+            "definition": "Titration volumes agreeing within about 0.10 cm3."
+          },
+          {
+            "term": "Meniscus",
+            "definition": "Curved surface of liquid in a burette or pipette."
+          },
+          {
+            "term": "Volumetric analysis",
+            "definition": "Quantitative analysis by measuring volumes in titration."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "25.0 cm3 of 0.10 mol/dm3 NaOH neutralises 20.0 cm3 of HCl. Find HCl concentration.",
+            "steps": [
+              "Moles NaOH = 0.10 x 0.0250 = 0.00250 mol.",
+              "Ratio 1:1, so moles HCl = 0.00250.",
+              "Concentration = 0.00250/0.0200 = 0.125 mol/dm3."
+            ],
+            "answer": "0.125 mol/dm3."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which ion gives a brown precipitate with sodium hydroxide?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Cu2+"
+            },
+            {
+              "id": "b",
+              "text": "Fe2+"
+            },
+            {
+              "id": "c",
+              "text": "Fe3+"
+            },
+            {
+              "id": "d",
+              "text": "Zn2+"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Iron(III) hydroxide is brown."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Barium chloride test for sulfate is done after acidifying with dilute hydrochloric acid.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Acid removes carbonate that would also precipitate."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Burette readings are 0.50 and 25.50 cm3. What is the titre in cm3?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "25.50 - 0.50 = 25.00 cm3."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Practical techniques",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Accurate practical work combines correct apparatus, safe technique, honest recording and sensible treatment of results.",
+        "learning_objectives": [
+          "Plan a practical investigation with variables and controls",
+          "Measure mass, volume, temperature and time accurately",
+          "Present results in tables and graphs and evaluate errors"
+        ],
+        "sections": [
+          {
+            "heading": "Planning an investigation",
+            "body": "State the question, then identify the independent variable you change, the dependent variable you measure, and control variables you keep constant for a fair test. Choose apparatus with suitable precision, plan repeats to spot anomalies, and assess risks before starting: eye protection, heating, corrosive or flammable reagents and disposal. A pilot run often reveals problems with quantities or timing. Writing the method in order, with exact volumes and concentrations, makes the work repeatable by someone else."
+          },
+          {
+            "heading": "Measuring accurately",
+            "body": "Read balances after they settle, using a weighing boat for solids and never placing chemicals directly on the pan. Read liquid volumes at eye level at the bottom of the meniscus, except for dark solutions. Use a thermometer bulb immersed in the liquid, not touching the vessel, and stir for even temperature. Start timing at the defined event, such as mixing, and stop consistently, for example when a cross disappears. Record raw data immediately with units, never relying on memory."
+          },
+          {
+            "heading": "Tables, graphs and evaluation",
+            "body": "Tables need clear headings with units, consistent decimal places and all repeats shown. Graphs need labelled axes with units, a sensible scale, plotted points and a best-fit line or curve; anomalies are circled and investigated, not hidden. Conclusions must follow from evidence and link to theory. Evaluation identifies sources of error, such as heat loss, parallax or indicator judgement, and suggests improvements like insulation, repeats or more precise apparatus. Honest evaluation earns more credit than perfect-looking invented results."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Independent variable",
+            "definition": "Variable deliberately changed in an investigation."
+          },
+          {
+            "term": "Anomaly",
+            "definition": "Result that does not fit the pattern of others."
+          },
+          {
+            "term": "Parallax error",
+            "definition": "Reading error from viewing a scale at an angle."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "In testing how acid concentration affects rate with marble, name the variables.",
+            "steps": [
+              "Independent: acid concentration.",
+              "Dependent: rate, measured by time or gas volume.",
+              "Controls: marble mass and chip size, acid volume, temperature."
+            ],
+            "answer": "Change concentration only; measure rate; control mass, volume and temperature."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a control variable when testing temperature effect on rate?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Temperature"
+            },
+            {
+              "id": "b",
+              "text": "Time for cross to disappear"
+            },
+            {
+              "id": "c",
+              "text": "Volume of solution"
+            },
+            {
+              "id": "d",
+              "text": "All of these"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Volume must stay constant for a fair test."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "Anomalous results should be deleted without comment.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They should be identified, investigated and discussed."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Readings are 24.8, 25.0 and 25.2 cm3. What is the mean in cm3?",
+          "answer_key": {
+            "value": 25
+          },
+          "explanation": "(24.8 + 25.0 + 25.2)/3 = 25.0 cm3."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Revision/mock",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Effective revision connects topics, practises calculations under time, and learns from mistakes rather than rereading passively.",
+        "learning_objectives": [
+          "Plan revision across SS1 to SS3 chemistry topics",
+          "Apply mole, gas law and titration calculations confidently",
+          "Use mock examinations to diagnose and fix weak areas"
+        ],
+        "sections": [
+          {
+            "heading": "Planning revision",
+            "body": "List every topic and rate your confidence honestly, then give most time to weak but high-value areas such as mole calculations, acids and salts, organic families and practical analysis. Revise actively: close the book and write equations, definitions and reaction schemes from memory, then check. Mix topics in short sessions rather than one long reread, and space repetition over days. Keep a mistake log recording the error, the correct method and a similar question to retry later."
+          },
+          {
+            "heading": "Calculations checklist",
+            "body": "Most calculation marks follow a routine: write the balanced equation, convert given data to moles using mass, concentration or gas volume, apply the mole ratio, then convert to the required unit. Check temperature is in kelvin for gas laws, volumes are in dm3 for concentration, and charges balance in ionic equations. State units in every line and sense-check the size of the answer. In titration questions, average only concordant titres and show each step so method marks are earned."
+          },
+          {
+            "heading": "Mock examination technique",
+            "body": "In a mock, read all questions first, allocate time by marks, and start with confident questions to build momentum. Underline command words: state, explain, calculate and suggest demand different depths. For explanation questions, link observation to particles, bonding or equilibrium explicitly. Leave space and return to hard parts rather than stalling. Afterwards, mark strictly with the scheme, classify each lost mark as knowledge, method or carelessness, and revise that exact weakness before the next timed practice."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Active recall",
+            "definition": "Testing memory by retrieving information without looking."
+          },
+          {
+            "term": "Mistake log",
+            "definition": "Record of errors and corrections used to guide revision."
+          },
+          {
+            "term": "Command word",
+            "definition": "Instruction such as explain or calculate that sets answer depth."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "How many grams of NaOH (Mr = 40) are in 500 cm3 of 0.20 mol/dm3 solution?",
+            "steps": [
+              "Moles = 0.20 x 0.500 = 0.10 mol.",
+              "Mass = 0.10 x 40 = 4.0 g."
+            ],
+            "answer": "4.0 g."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which revision method is most effective?",
+          "options": [
+            {
+              "id": "a",
+              "text": "Rereading notes repeatedly"
+            },
+            {
+              "id": "b",
+              "text": "Highlighting every line"
+            },
+            {
+              "id": "c",
+              "text": "Answering questions from memory and checking"
+            },
+            {
+              "id": "d",
+              "text": "Copying the textbook"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Active recall with feedback builds durable memory."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "In gas law calculations, Celsius temperatures can be used directly in ratios.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Temperatures must be converted to kelvin."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "An exam has 60 marks in 90 minutes. How many minutes should you allow per mark?",
+          "answer_key": {
+            "value": 1.5
+          },
+          "explanation": "90/60 = 1.5 minutes per mark."
+        }
+      ]
+    }
+  ]
+}

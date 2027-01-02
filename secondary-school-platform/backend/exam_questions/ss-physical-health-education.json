@@ -1,0 +1,457 @@
+{
+ "label": "Original practice questions in WAEC style - not past questions",
+ "subject": "Physical and Health Education",
+ "subject_slug": "ss-physical-health-education",
+ "questions": [
+  {
+   "id": "phe-waec-001",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Fitness",
+   "prompt": "Cardiovascular endurance is improved by",
+   "options": [
+    "running",
+    "stretching only",
+    "chess",
+    "sleep only"
+   ],
+   "answer_index": 0,
+   "explanation": "Aerobic exercise."
+  },
+  {
+   "id": "phe-waec-002",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Warm-up",
+   "prompt": "Warm-up mainly",
+   "options": [
+    "tires athlete",
+    "replaces training",
+    "cools body",
+    "prepares body/injury prevention"
+   ],
+   "answer_index": 3,
+   "explanation": "Preparation."
+  },
+  {
+   "id": "phe-waec-003",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Athletics",
+   "prompt": "Relay baton exchange occurs in",
+   "options": [
+    "stands",
+    "warm-up area",
+    "exchange zone",
+    "finish only"
+   ],
+   "answer_index": 2,
+   "explanation": "Designated zone."
+  },
+  {
+   "id": "phe-waec-004",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Field events",
+   "prompt": "Triple jump sequence",
+   "options": [
+    "run-jump",
+    "hop-step-jump",
+    "step-hop-jump",
+    "jump-step-hop"
+   ],
+   "answer_index": 1,
+   "explanation": "Hop step jump."
+  },
+  {
+   "id": "phe-waec-005",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Football",
+   "prompt": "Penalty kick awarded for foul in",
+   "options": [
+    "penalty box",
+    "centre circle",
+    "stands",
+    "technical area"
+   ],
+   "answer_index": 0,
+   "explanation": "Inside box."
+  },
+  {
+   "id": "phe-waec-006",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Volleyball",
+   "prompt": "Team on court has",
+   "options": [
+    "5",
+    "7",
+    "11",
+    "6 players"
+   ],
+   "answer_index": 3,
+   "explanation": "Six players."
+  },
+  {
+   "id": "phe-waec-007",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Hygiene",
+   "prompt": "Regular handwashing mainly prevents",
+   "options": [
+    "myopia",
+    "sprain",
+    "diarrhoeal disease",
+    "fracture"
+   ],
+   "answer_index": 2,
+   "explanation": "Germ removal."
+  },
+  {
+   "id": "phe-waec-008",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Basketball",
+   "prompt": "Double dribble is",
+   "options": [
+    "assist",
+    "violation",
+    "foul shot",
+    "rebound"
+   ],
+   "answer_index": 1,
+   "explanation": "Illegal dribble."
+  },
+  {
+   "id": "phe-waec-009",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Handball",
+   "prompt": "Goal area radius is",
+   "options": [
+    "6m",
+    "9m",
+    "3m",
+    "7m"
+   ],
+   "answer_index": 0,
+   "explanation": "6 metre area."
+  },
+  {
+   "id": "phe-waec-010",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Racket sports",
+   "prompt": "Table tennis game to",
+   "options": [
+    "21",
+    "25",
+    "15",
+    "11 points"
+   ],
+   "answer_index": 3,
+   "explanation": "11 points."
+  },
+  {
+   "id": "phe-waec-011",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Swimming",
+   "prompt": "Untrained rescuer should",
+   "options": [
+    "ignore",
+    "swim far",
+    "reach/throw aid",
+    "dive in alone"
+   ],
+   "answer_index": 2,
+   "explanation": "Safe rescue."
+  },
+  {
+   "id": "phe-waec-012",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "Gymnastics",
+   "prompt": "Spotter assists by",
+   "options": [
+    "coaching rivals",
+    "protecting gymnast",
+    "judging only",
+    "selling tickets"
+   ],
+   "answer_index": 1,
+   "explanation": "Safety support."
+  },
+  {
+   "id": "phe-waec-013",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "First aid",
+   "prompt": "Severe bleeding first aid",
+   "options": [
+    "direct pressure",
+    "apply oil",
+    "remove cloth repeatedly",
+    "ignore"
+   ],
+   "answer_index": 0,
+   "explanation": "Pressure controls bleeding."
+  },
+  {
+   "id": "phe-waec-014",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Diseases",
+   "prompt": "Malaria vector is",
+   "options": [
+    "fly only",
+    "tick only",
+    "rat",
+    "mosquito"
+   ],
+   "answer_index": 3,
+   "explanation": "Anopheles mosquito."
+  },
+  {
+   "id": "phe-waec-015",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Drugs",
+   "prompt": "Nicotine is",
+   "options": [
+    "harmless",
+    "protein",
+    "addictive",
+    "vitamin"
+   ],
+   "answer_index": 2,
+   "explanation": "Addiction."
+  },
+  {
+   "id": "phe-waec-016",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Training",
+   "prompt": "Tapering reduces",
+   "options": [
+    "skill",
+    "training volume",
+    "sleep",
+    "nutrition"
+   ],
+   "answer_index": 1,
+   "explanation": "Pre-competition reduction."
+  },
+  {
+   "id": "phe-waec-017",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Injuries",
+   "prompt": "Concussed player must",
+   "options": [
+    "leave play/assessment",
+    "continue",
+    "head ball",
+    "sprint"
+   ],
+   "answer_index": 0,
+   "explanation": "Remove immediately."
+  },
+  {
+   "id": "phe-waec-018",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "Officiating",
+   "prompt": "In a knockout competition, the loser is",
+   "options": [
+    "champion",
+    "promoted",
+    "replayed",
+    "eliminated"
+   ],
+   "answer_index": 3,
+   "explanation": "Elimination."
+  },
+  {
+   "id": "phe-waec-019",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "Recreation",
+   "prompt": "Leave no trace means",
+   "options": [
+    "cut trees",
+    "pollute river",
+    "minimise environmental impact",
+    "leave litter"
+   ],
+   "answer_index": 2,
+   "explanation": "Outdoor ethic."
+  },
+  {
+   "id": "phe-waec-020",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Environment",
+   "prompt": "Chlorination treats",
+   "options": [
+    "noise",
+    "water",
+    "air",
+    "soil"
+   ],
+   "answer_index": 1,
+   "explanation": "Disinfection."
+  },
+  {
+   "id": "phe-waec-021",
+   "exam": "WAEC",
+   "year_style": 2015,
+   "topic": "Reproductive health",
+   "prompt": "Valid consent must be",
+   "options": [
+    "freely given",
+    "forced",
+    "assumed",
+    "silent"
+   ],
+   "answer_index": 0,
+   "explanation": "Free agreement."
+  },
+  {
+   "id": "phe-waec-022",
+   "exam": "WAEC",
+   "year_style": 2016,
+   "topic": "HIV",
+   "prompt": "HIV spread by",
+   "options": [
+    "hugging",
+    "sharing food",
+    "mosquitoes",
+    "sexual/blood routes"
+   ],
+   "answer_index": 3,
+   "explanation": "Specific routes."
+  },
+  {
+   "id": "phe-waec-023",
+   "exam": "WAEC",
+   "year_style": 2017,
+   "topic": "Marketing",
+   "prompt": "Sponsorship exchanges funding for",
+   "options": [
+    "treatment",
+    "coaching",
+    "publicity",
+    "refereeing"
+   ],
+   "answer_index": 2,
+   "explanation": "Brand exposure."
+  },
+  {
+   "id": "phe-waec-024",
+   "exam": "WAEC",
+   "year_style": 2018,
+   "topic": "Fitness",
+   "prompt": "The sit-and-reach test measures",
+   "options": [
+    "agility",
+    "flexibility",
+    "power",
+    "speed"
+   ],
+   "answer_index": 1,
+   "explanation": "Flexibility test."
+  },
+  {
+   "id": "phe-waec-025",
+   "exam": "WAEC",
+   "year_style": 2019,
+   "topic": "Athletics",
+   "prompt": "Long jump foul occurs stepping",
+   "options": [
+    "beyond board",
+    "behind board",
+    "in pit",
+    "on runway"
+   ],
+   "answer_index": 0,
+   "explanation": "Overstep foul."
+  },
+  {
+   "id": "phe-waec-026",
+   "exam": "WAEC",
+   "year_style": 2020,
+   "topic": "Football",
+   "prompt": "Offside judged when ball",
+   "options": [
+    "in goal",
+    "out of play",
+    "at kickoff only",
+    "played by teammate"
+   ],
+   "answer_index": 3,
+   "explanation": "Moment ball played."
+  },
+  {
+   "id": "phe-waec-027",
+   "exam": "WAEC",
+   "year_style": 2021,
+   "topic": "Basketball",
+   "prompt": "Travelling is",
+   "options": [
+    "shooting",
+    "rebounding",
+    "illegal steps without dribble",
+    "passing"
+   ],
+   "answer_index": 2,
+   "explanation": "Steps violation."
+  },
+  {
+   "id": "phe-waec-028",
+   "exam": "WAEC",
+   "year_style": 2022,
+   "topic": "First aid",
+   "prompt": "Recovery position keeps",
+   "options": [
+    "burn",
+    "airway clear",
+    "bleeding",
+    "fracture"
+   ],
+   "answer_index": 1,
+   "explanation": "Airway protection."
+  },
+  {
+   "id": "phe-waec-029",
+   "exam": "WAEC",
+   "year_style": 2023,
+   "topic": "NCD",
+   "prompt": "Hypertension prevention includes",
+   "options": [
+    "low salt/activity",
+    "smoking",
+    "excess alcohol",
+    "inactivity"
+   ],
+   "answer_index": 0,
+   "explanation": "Healthy lifestyle."
+  },
+  {
+   "id": "phe-waec-030",
+   "exam": "WAEC",
+   "year_style": 2024,
+   "topic": "Careers",
+   "prompt": "Physiotherapist mainly",
+   "options": [
+    "sells tickets",
+    "referees",
+    "markets",
+    "rehabilitates injuries"
+   ],
+   "answer_index": 3,
+   "explanation": "Rehabilitation."
+  }
+ ]
+}

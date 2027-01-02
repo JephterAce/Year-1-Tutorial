@@ -1,0 +1,907 @@
+{
+  "label": "Original practice questions in JAMB/WAEC style - not past questions",
+  "subject": "English Language",
+  "subject_slug": "english-language",
+  "questions": [
+    {
+      "id": "english-language-001",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Synonyms",
+      "prompt": "Choose the word nearest in meaning to 'candid' in: The principal gave a candid reply.",
+      "options": [
+        "frank",
+        "rude",
+        "evasive",
+        "brief"
+      ],
+      "answer_index": 0,
+      "explanation": "Candid means frank and honest."
+    },
+    {
+      "id": "english-language-002",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Antonyms",
+      "prompt": "Choose the word opposite in meaning to 'scarce'.",
+      "options": [
+        "abundant",
+        "rare",
+        "costly",
+        "limited"
+      ],
+      "answer_index": 0,
+      "explanation": "Abundant is the opposite of scarce."
+    },
+    {
+      "id": "english-language-003",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Concord",
+      "prompt": "Neither the principal nor the teachers ___ present at the assembly.",
+      "options": [
+        "is",
+        "were",
+        "was",
+        "has been"
+      ],
+      "answer_index": 1,
+      "explanation": "With 'neither...nor', the verb agrees with the nearer subject, 'teachers', so 'were' is correct."
+    },
+    {
+      "id": "english-language-004",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Tenses",
+      "prompt": "By the time we arrived at the hall, the film ___.",
+      "options": [
+        "had started",
+        "starts",
+        "is starting",
+        "will start"
+      ],
+      "answer_index": 0,
+      "explanation": "The past perfect shows the film started before we arrived."
+    },
+    {
+      "id": "english-language-005",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Prepositions",
+      "prompt": "Amina is very good ___ Mathematics.",
+      "options": [
+        "at",
+        "on",
+        "in",
+        "for"
+      ],
+      "answer_index": 0,
+      "explanation": "The correct collocation is 'good at'."
+    },
+    {
+      "id": "english-language-006",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Articles",
+      "prompt": "___ honest man is respected by all.",
+      "options": [
+        "The",
+        "No article",
+        "An",
+        "A"
+      ],
+      "answer_index": 2,
+      "explanation": "'Honest' begins with a vowel sound, so 'an' is used."
+    },
+    {
+      "id": "english-language-007",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Pronouns",
+      "prompt": "This matter is strictly between you and ___.",
+      "options": [
+        "mine",
+        "I",
+        "myself",
+        "me"
+      ],
+      "answer_index": 3,
+      "explanation": "After the preposition 'between', the object pronoun 'me' is required."
+    },
+    {
+      "id": "english-language-008",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Reported speech",
+      "prompt": "She said, 'I am tired.' Choose the correct reported form.",
+      "options": [
+        "She said that she was tired.",
+        "She said that she tired.",
+        "She said that I was tired.",
+        "She said that she is tired."
+      ],
+      "answer_index": 0,
+      "explanation": "In reported speech, 'am' changes to 'was' and 'I' becomes 'she'."
+    },
+    {
+      "id": "english-language-009",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Passive voice",
+      "prompt": "Choose the passive form of: They built the bridge in 2020.",
+      "options": [
+        "The bridge built in 2020.",
+        "The bridge was built in 2020.",
+        "The bridge is built in 2020.",
+        "The bridge has build in 2020."
+      ],
+      "answer_index": 1,
+      "explanation": "The past passive is 'was' plus the past participle 'built'."
+    },
+    {
+      "id": "english-language-010",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Conditionals",
+      "prompt": "If I ___ rich, I would travel round Nigeria.",
+      "options": [
+        "was",
+        "am",
+        "will be",
+        "were"
+      ],
+      "answer_index": 3,
+      "explanation": "The unreal conditional uses 'were' with 'would'."
+    },
+    {
+      "id": "english-language-011",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Idioms",
+      "prompt": "The new teacher told a joke to break the ice. This means she wanted to ___.",
+      "options": [
+        "ease initial awkwardness",
+        "end the lesson",
+        "start an argument",
+        "cool the classroom"
+      ],
+      "answer_index": 0,
+      "explanation": "To break the ice is to ease initial social awkwardness."
+    },
+    {
+      "id": "english-language-012",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Spelling",
+      "prompt": "Choose the correctly spelt word.",
+      "options": [
+        "occurrence",
+        "occurence",
+        "ocurrence",
+        "occurrance"
+      ],
+      "answer_index": 0,
+      "explanation": "The correct spelling is 'occurrence'."
+    },
+    {
+      "id": "english-language-013",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Punctuation",
+      "prompt": "Choose the correctly punctuated sentence.",
+      "options": [
+        "My sister who lives in Abuja, is a nurse.",
+        "My sister who, lives in Abuja is a nurse.",
+        "My sister, who lives in Abuja, is a nurse.",
+        "My sister, who lives in Abuja is a nurse."
+      ],
+      "answer_index": 2,
+      "explanation": "The non-defining clause is set off by a pair of commas."
+    },
+    {
+      "id": "english-language-014",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Comprehension",
+      "prompt": "Read: 'Despite the heavy rain, Musa arrived early and set out chairs for the meeting.' Musa can best be described as ___.",
+      "options": [
+        "proud",
+        "dependable",
+        "timid",
+        "careless"
+      ],
+      "answer_index": 1,
+      "explanation": "Arriving early and preparing despite rain shows dependability."
+    },
+    {
+      "id": "english-language-015",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Synonyms",
+      "prompt": "Choose the word nearest in meaning to 'meticulous'.",
+      "options": [
+        "hasty",
+        "careful",
+        "proud",
+        "generous"
+      ],
+      "answer_index": 1,
+      "explanation": "Meticulous means very careful and precise."
+    },
+    {
+      "id": "english-language-016",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Antonyms",
+      "prompt": "Choose the word opposite in meaning to 'transparent'.",
+      "options": [
+        "opaque",
+        "fragile",
+        "clear",
+        "bright"
+      ],
+      "answer_index": 0,
+      "explanation": "Opaque means not allowing light through, the opposite of transparent."
+    },
+    {
+      "id": "english-language-017",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Phrasal verbs",
+      "prompt": "The meeting was put off until Friday. 'Put off' means ___.",
+      "options": [
+        "postponed",
+        "started",
+        "announced",
+        "cancelled forever"
+      ],
+      "answer_index": 0,
+      "explanation": "To put off an event is to postpone it."
+    },
+    {
+      "id": "english-language-018",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Question tags",
+      "prompt": "You are coming to the tutorial, ___?",
+      "options": [
+        "don't you",
+        "isn't it",
+        "are you",
+        "aren't you"
+      ],
+      "answer_index": 3,
+      "explanation": "A positive statement with 'are' takes the negative tag 'aren't you'."
+    },
+    {
+      "id": "english-language-019",
+      "exam": "JAMB",
+      "year_style": 2021,
+      "topic": "Relative pronouns",
+      "prompt": "The book ___ cover is torn belongs to Fatima.",
+      "options": [
+        "whom",
+        "which",
+        "who",
+        "whose"
+      ],
+      "answer_index": 3,
+      "explanation": "'Whose' shows possession for the book's cover."
+    },
+    {
+      "id": "english-language-020",
+      "exam": "JAMB",
+      "year_style": 2022,
+      "topic": "Comparison",
+      "prompt": "This question is ___ than the previous one.",
+      "options": [
+        "more difficult",
+        "most difficult",
+        "difficult",
+        "difficulter"
+      ],
+      "answer_index": 0,
+      "explanation": "Long adjectives form the comparative with 'more' plus 'than'."
+    },
+    {
+      "id": "english-language-021",
+      "exam": "JAMB",
+      "year_style": 2023,
+      "topic": "Parts of speech",
+      "prompt": "In 'She speaks English fluently', the word 'fluently' is ___.",
+      "options": [
+        "a noun",
+        "a pronoun",
+        "an adverb",
+        "an adjective"
+      ],
+      "answer_index": 2,
+      "explanation": "'Fluently' modifies the verb 'speaks', so it is an adverb."
+    },
+    {
+      "id": "english-language-022",
+      "exam": "JAMB",
+      "year_style": 2024,
+      "topic": "Nouns",
+      "prompt": "The word 'honesty' is an example of ___.",
+      "options": [
+        "a proper noun",
+        "an abstract noun",
+        "a collective noun",
+        "a concrete noun"
+      ],
+      "answer_index": 1,
+      "explanation": "Honesty is a quality that cannot be touched, so it is abstract."
+    },
+    {
+      "id": "english-language-023",
+      "exam": "JAMB",
+      "year_style": 2025,
+      "topic": "Verb forms",
+      "prompt": "The coach suggested that she ___ early for training.",
+      "options": [
+        "left yesterday",
+        "leaves",
+        "leave",
+        "leaving"
+      ],
+      "answer_index": 2,
+      "explanation": "After 'suggested that', the base form 'leave' is used in the subjunctive."
+    },
+    {
+      "id": "english-language-024",
+      "exam": "JAMB",
+      "year_style": 2026,
+      "topic": "Prepositions",
+      "prompt": "Your answer is different ___ mine.",
+      "options": [
+        "with",
+        "to",
+        "from",
+        "than"
+      ],
+      "answer_index": 2,
+      "explanation": "Standard usage is 'different from'."
+    },
+    {
+      "id": "english-language-025",
+      "exam": "JAMB",
+      "year_style": 2015,
+      "topic": "Concord",
+      "prompt": "Each of the students ___ a copy of the timetable.",
+      "options": [
+        "has",
+        "are having",
+        "have",
+        "were having"
+      ],
+      "answer_index": 0,
+      "explanation": "'Each' is singular and takes 'has'."
+    },
+    {
+      "id": "english-language-026",
+      "exam": "JAMB",
+      "year_style": 2016,
+      "topic": "Tenses",
+      "prompt": "He ___ in Lagos since 2020.",
+      "options": [
+        "live",
+        "is live",
+        "has lived",
+        "lives"
+      ],
+      "answer_index": 2,
+      "explanation": "The present perfect with 'since' shows an action continuing to the present."
+    },
+    {
+      "id": "english-language-027",
+      "exam": "JAMB",
+      "year_style": 2017,
+      "topic": "Synonyms",
+      "prompt": "Choose the word nearest in meaning to 'reluctant'.",
+      "options": [
+        "ready",
+        "eager",
+        "certain",
+        "unwilling"
+      ],
+      "answer_index": 3,
+      "explanation": "Reluctant means unwilling or hesitant."
+    },
+    {
+      "id": "english-language-028",
+      "exam": "JAMB",
+      "year_style": 2018,
+      "topic": "Literary devices",
+      "prompt": "'Time is a thief' is an example of ___.",
+      "options": [
+        "irony",
+        "hyperbole",
+        "metaphor",
+        "simile"
+      ],
+      "answer_index": 2,
+      "explanation": "Time is directly called a thief, which is a metaphor."
+    },
+    {
+      "id": "english-language-029",
+      "exam": "JAMB",
+      "year_style": 2019,
+      "topic": "Register",
+      "prompt": "A formal letter beginning 'Dear Sir' usually ends with ___.",
+      "options": [
+        "Yours sincerely",
+        "Yours faithfully",
+        "Cheers",
+        "With love"
+      ],
+      "answer_index": 1,
+      "explanation": "'Yours faithfully' is used when the recipient is not named."
+    },
+    {
+      "id": "english-language-030",
+      "exam": "JAMB",
+      "year_style": 2020,
+      "topic": "Word stress",
+      "prompt": "Choose the word with stress on the first syllable.",
+      "options": [
+        "photographic",
+        "photograph",
+        "photography",
+        "photographer"
+      ],
+      "answer_index": 1,
+      "explanation": "'PHOtograph' is stressed on the first syllable."
+    },
+    {
+      "id": "english-language-031",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Vocabulary in context",
+      "prompt": "In 'The principal reason for the delay was rain', 'principal' means ___.",
+      "options": [
+        "head teacher",
+        "first in time",
+        "principle",
+        "main"
+      ],
+      "answer_index": 3,
+      "explanation": "Here 'principal' is an adjective meaning main."
+    },
+    {
+      "id": "english-language-032",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Antonyms",
+      "prompt": "Choose the word opposite in meaning to 'expand'.",
+      "options": [
+        "increase",
+        "contract",
+        "stretch",
+        "widen"
+      ],
+      "answer_index": 1,
+      "explanation": "Contract means become smaller, the opposite of expand."
+    },
+    {
+      "id": "english-language-033",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Concord",
+      "prompt": "The number of students in the hall ___ increasing.",
+      "options": [
+        "are",
+        "have",
+        "is",
+        "were"
+      ],
+      "answer_index": 2,
+      "explanation": "'The number' is singular and takes 'is'."
+    },
+    {
+      "id": "english-language-034",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Modal verbs",
+      "prompt": "You ___ smoke in the laboratory; it is forbidden.",
+      "options": [
+        "shan't to",
+        "needn't",
+        "mustn't",
+        "mightn't"
+      ],
+      "answer_index": 2,
+      "explanation": "'Mustn't' expresses prohibition."
+    },
+    {
+      "id": "english-language-035",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Prepositions",
+      "prompt": "The examination begins ___ Monday morning.",
+      "options": [
+        "at",
+        "in",
+        "by",
+        "on"
+      ],
+      "answer_index": 3,
+      "explanation": "Days of the week take the preposition 'on'."
+    },
+    {
+      "id": "english-language-036",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Articles",
+      "prompt": "___ sun rises in the east.",
+      "options": [
+        "A",
+        "The",
+        "An",
+        "No article"
+      ],
+      "answer_index": 1,
+      "explanation": "There is one sun, so the definite article 'the' is used."
+    },
+    {
+      "id": "english-language-037",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Pronouns",
+      "prompt": "She prepared the meal ___.",
+      "options": [
+        "she",
+        "her",
+        "herself",
+        "hers"
+      ],
+      "answer_index": 2,
+      "explanation": "The reflexive pronoun 'herself' refers back to 'she'."
+    },
+    {
+      "id": "english-language-038",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Reported speech",
+      "prompt": "'Where do you live?' he asked. Choose the correct reported form.",
+      "options": [
+        "He asked where do I live.",
+        "He asked where did I live.",
+        "He asked where I live yesterday.",
+        "He asked where I lived."
+      ],
+      "answer_index": 3,
+      "explanation": "Reported questions use statement word order and backshift the tense."
+    },
+    {
+      "id": "english-language-039",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Passive voice",
+      "prompt": "Choose the passive form of: They clean the room every day.",
+      "options": [
+        "The room cleaning every day.",
+        "The room is cleaned every day.",
+        "The room was clean every day.",
+        "The room cleans every day."
+      ],
+      "answer_index": 1,
+      "explanation": "The present passive is 'is' plus the past participle 'cleaned'."
+    },
+    {
+      "id": "english-language-040",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Conditionals",
+      "prompt": "If it rains tomorrow, we ___ at home.",
+      "options": [
+        "stayed",
+        "stay yesterday",
+        "will stay",
+        "would stayed"
+      ],
+      "answer_index": 2,
+      "explanation": "The first conditional uses 'if' plus present simple and 'will' in the main clause."
+    },
+    {
+      "id": "english-language-041",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Idioms",
+      "prompt": "The Mathematics test was a piece of cake. It was ___.",
+      "options": [
+        "very easy",
+        "unfair",
+        "very long",
+        "very sweet"
+      ],
+      "answer_index": 0,
+      "explanation": "'A piece of cake' means something very easy."
+    },
+    {
+      "id": "english-language-042",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Spelling",
+      "prompt": "Choose the correctly spelt word.",
+      "options": [
+        "neccessary",
+        "necessery",
+        "necesary",
+        "necessary"
+      ],
+      "answer_index": 3,
+      "explanation": "The correct spelling is 'necessary'."
+    },
+    {
+      "id": "english-language-043",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Comprehension",
+      "prompt": "Read: 'The library extended its hours because many students requested more study time.' Why were the hours extended?",
+      "options": [
+        "The school closed early.",
+        "New books arrived.",
+        "The librarian was absent.",
+        "Students wanted more study time."
+      ],
+      "answer_index": 3,
+      "explanation": "The passage states the extension was due to students' requests."
+    },
+    {
+      "id": "english-language-044",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Synonyms",
+      "prompt": "Choose the word nearest in meaning to 'rapid'.",
+      "options": [
+        "swift",
+        "slow",
+        "careful",
+        "weak"
+      ],
+      "answer_index": 0,
+      "explanation": "Rapid means swift or fast."
+    },
+    {
+      "id": "english-language-045",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Antonyms",
+      "prompt": "Choose the word opposite in meaning to 'victory'.",
+      "options": [
+        "success",
+        "courage",
+        "reward",
+        "defeat"
+      ],
+      "answer_index": 3,
+      "explanation": "Defeat is the opposite of victory."
+    },
+    {
+      "id": "english-language-046",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Phrasal verbs",
+      "prompt": "Please look after your younger brother. 'Look after' means ___.",
+      "options": [
+        "take care of",
+        "search for",
+        "look behind",
+        "ignore"
+      ],
+      "answer_index": 0,
+      "explanation": "To look after someone is to take care of them."
+    },
+    {
+      "id": "english-language-047",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Question tags",
+      "prompt": "She can swim very well, ___?",
+      "options": [
+        "can she",
+        "can't she",
+        "isn't she",
+        "doesn't she"
+      ],
+      "answer_index": 1,
+      "explanation": "A positive statement with 'can' takes the tag 'can't she'."
+    },
+    {
+      "id": "english-language-048",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Relative pronouns",
+      "prompt": "The girl ___ won the prize is my cousin.",
+      "options": [
+        "whose",
+        "who",
+        "whom object",
+        "which"
+      ],
+      "answer_index": 1,
+      "explanation": "'Who' is used for a person as the subject of the clause."
+    },
+    {
+      "id": "english-language-049",
+      "exam": "WAEC",
+      "year_style": 2015,
+      "topic": "Comparison",
+      "prompt": "Of the three runners, Bello is the ___.",
+      "options": [
+        "fastest",
+        "more fast",
+        "fast",
+        "faster"
+      ],
+      "answer_index": 0,
+      "explanation": "The superlative 'fastest' is used when comparing three or more."
+    },
+    {
+      "id": "english-language-050",
+      "exam": "WAEC",
+      "year_style": 2016,
+      "topic": "Parts of speech",
+      "prompt": "In 'He ran quickly', the word 'quickly' is ___.",
+      "options": [
+        "an adjective",
+        "an adverb",
+        "a conjunction",
+        "a verb"
+      ],
+      "answer_index": 1,
+      "explanation": "'Quickly' modifies the verb 'ran', so it is an adverb."
+    },
+    {
+      "id": "english-language-051",
+      "exam": "WAEC",
+      "year_style": 2017,
+      "topic": "Nouns",
+      "prompt": "A ___ of sheep grazed on the field.",
+      "options": [
+        "flock",
+        "herd of lions",
+        "swarm of birds",
+        "pack"
+      ],
+      "answer_index": 0,
+      "explanation": "The collective noun for sheep is 'flock'."
+    },
+    {
+      "id": "english-language-052",
+      "exam": "WAEC",
+      "year_style": 2018,
+      "topic": "Verb forms",
+      "prompt": "The children ___ in the garden now.",
+      "options": [
+        "play yesterday",
+        "plays",
+        "is playing",
+        "are playing"
+      ],
+      "answer_index": 3,
+      "explanation": "The plural subject 'children' takes 'are playing' for an action happening now."
+    },
+    {
+      "id": "english-language-053",
+      "exam": "WAEC",
+      "year_style": 2019,
+      "topic": "Prepositions",
+      "prompt": "She is married ___ a doctor.",
+      "options": [
+        "to",
+        "for",
+        "by",
+        "with"
+      ],
+      "answer_index": 0,
+      "explanation": "The correct collocation is 'married to'."
+    },
+    {
+      "id": "english-language-054",
+      "exam": "WAEC",
+      "year_style": 2020,
+      "topic": "Concord",
+      "prompt": "Economics ___ my favourite subject.",
+      "options": [
+        "have been",
+        "is",
+        "were",
+        "are"
+      ],
+      "answer_index": 1,
+      "explanation": "Economics is treated as a singular subject name and takes 'is'."
+    },
+    {
+      "id": "english-language-055",
+      "exam": "WAEC",
+      "year_style": 2021,
+      "topic": "Tenses",
+      "prompt": "Yesterday, he ___ on the bed all afternoon.",
+      "options": [
+        "lies",
+        "lay",
+        "lain",
+        "lying"
+      ],
+      "answer_index": 1,
+      "explanation": "The past tense of 'lie' (recline) is 'lay'."
+    },
+    {
+      "id": "english-language-056",
+      "exam": "WAEC",
+      "year_style": 2022,
+      "topic": "Synonyms",
+      "prompt": "Choose the word nearest in meaning to 'ancient'.",
+      "options": [
+        "very old",
+        "valuable",
+        "strange",
+        "modern"
+      ],
+      "answer_index": 0,
+      "explanation": "Ancient means very old."
+    },
+    {
+      "id": "english-language-057",
+      "exam": "WAEC",
+      "year_style": 2023,
+      "topic": "Literary devices",
+      "prompt": "'As busy as a bee' is an example of ___.",
+      "options": [
+        "metaphor",
+        "alliteration only",
+        "simile",
+        "personification"
+      ],
+      "answer_index": 2,
+      "explanation": "The comparison uses 'as...as', which is a simile."
+    },
+    {
+      "id": "english-language-058",
+      "exam": "WAEC",
+      "year_style": 2024,
+      "topic": "Register",
+      "prompt": "Which word is most formal in a letter of application?",
+      "options": [
+        "buy",
+        "get",
+        "purchase",
+        "grab"
+      ],
+      "answer_index": 2,
+      "explanation": "'Purchase' is the most formal of the options."
+    },
+    {
+      "id": "english-language-059",
+      "exam": "WAEC",
+      "year_style": 2025,
+      "topic": "Sentence types",
+      "prompt": "'Close the door.' This sentence is ___.",
+      "options": [
+        "exclamatory",
+        "imperative",
+        "interrogative",
+        "declarative"
+      ],
+      "answer_index": 1,
+      "explanation": "It gives a command, so it is imperative."
+    },
+    {
+      "id": "english-language-060",
+      "exam": "WAEC",
+      "year_style": 2026,
+      "topic": "Word stress",
+      "prompt": "Choose the word with stress on the second syllable.",
+      "options": [
+        "begin",
+        "teacher",
+        "happy",
+        "table"
+      ],
+      "answer_index": 0,
+      "explanation": "'beGIN' is stressed on the second syllable."
+    }
+  ]
+}

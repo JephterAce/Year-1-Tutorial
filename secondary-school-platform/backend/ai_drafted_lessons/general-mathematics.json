@@ -1,0 +1,3559 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "General Mathematics",
+ "subject_slug": "general-mathematics",
+ "lessons": [
+  {
+   "class_level": "SS1",
+   "title": "Number bases",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Counting in tens is familiar, but computers and some puzzles use other bases. Understanding place value in any base helps you convert numbers accurately.",
+    "learning_objectives": [
+     "Explain place value in a given base",
+     "Convert between base ten and other bases",
+     "Add and subtract numbers in a given base"
+    ],
+    "sections": [
+     {
+      "heading": "Place value in any base",
+      "body": "In base ten, the digits of 347 mean 3 x 100 + 4 x 10 + 7 x 1, because each place is a power of ten. In base b, the places are powers of b instead. For example, 342 in base five means 3 x 5^2 + 4 x 5^1 + 2 x 5^0. Digits allowed in base b run from 0 to b - 1, so base two uses only 0 and 1, while base eight uses 0 to 7."
+     },
+     {
+      "heading": "Converting to and from base ten",
+      "body": "To convert a number from another base to base ten, expand it using place values and add. To convert from base ten to base b, divide repeatedly by b and read the remainders from last to first. For instance, dividing 25 by 2 gives remainders 1, 0, 0, 1, 1, so 25 in base ten is 11001 in base two. Always check by expanding your answer back to base ten."
+     },
+     {
+      "heading": "Arithmetic in other bases",
+      "body": "Addition and subtraction in base b follow the same column method as base ten, except that you carry or borrow in groups of b, not ten. In base five, 4 + 3 = 12 in base five, because seven is one group of five and two units. A trader counting crates in dozens is really grouping by twelve. Writing the base as a subscript, such as 1011_2, prevents confusion about which system you mean."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Base",
+      "definition": "The number of distinct digits used in a counting system, and the value of each place step."
+     },
+     {
+      "term": "Denary",
+      "definition": "The ordinary base-ten number system."
+     },
+     {
+      "term": "Binary",
+      "definition": "The base-two system, using only the digits 0 and 1."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Convert 1011 in base two to base ten.",
+      "steps": [
+       "Expand using powers of two: 1 x 2^3 + 0 x 2^2 + 1 x 2^1 + 1 x 2^0.",
+       "This equals 8 + 0 + 2 + 1 = 11."
+      ],
+      "answer": "11 in base ten"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "What is 25 in base ten written in base two?",
+     "options": [
+      {
+       "id": "a",
+       "text": "10101"
+      },
+      {
+       "id": "b",
+       "text": "11001"
+      },
+      {
+       "id": "c",
+       "text": "11100"
+      },
+      {
+       "id": "d",
+       "text": "10011"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "25 = 16 + 8 + 1, so the binary digits for 16, 8, 4, 2, 1 are 1, 1, 0, 0, 1."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Convert 342 in base five to base ten.",
+     "answer_key": {
+      "value": 97
+     },
+     "explanation": "3 x 25 + 4 x 5 + 2 = 75 + 20 + 2 = 97."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The digits allowed in base eight are 0 to 7.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "In base b the digits run from 0 to b - 1, so base eight uses 0 to 7."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Modular arithmetic",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A clock resets after twelve hours, and market days repeat in a cycle. Modular arithmetic is the mathematics of remainders and repeating cycles.",
+    "learning_objectives": [
+     "Find the remainder of a number modulo n",
+     "Use congruence notation correctly",
+     "Add and multiply within a modulus"
+    ],
+    "sections": [
+     {
+      "heading": "Remainders and cycles",
+      "body": "When a whole number is divided by n, the remainder is always one of 0, 1, 2, up to n - 1. We write a mod n for this remainder. On a twelve-hour clock, 15 o'clock is 3 o'clock because 15 mod 12 = 3. If a Nigerian market holds every four days and today is a market day, then in 10 days it will be 10 mod 4 = 2 days after a market day, so not a market day."
+     },
+     {
+      "heading": "Congruence",
+      "body": "Two numbers are congruent modulo n if they leave the same remainder when divided by n. We write a = b (mod n), read as a is congruent to b modulo n. For example, 23 = 5 (mod 6) because both leave remainder 5, and their difference, 18, is a multiple of 6. In general, a = b (mod n) exactly when n divides a - b. This gives a quick test without long division."
+     },
+     {
+      "heading": "Operating modulo n",
+      "body": "You may reduce numbers modulo n before adding or multiplying, which keeps calculations small. For example, (47 + 38) mod 9 can be found from 47 mod 9 = 2 and 38 mod 9 = 2, giving 4 mod 9 = 4. Similarly, (7 x 8) mod 5 = 2 x 3 = 6, which is 1 mod 5. This is useful for checking days of the week: 100 days from a Monday is 100 mod 7 = 2 days later, a Wednesday."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Modulus",
+      "definition": "The number n by which we divide when finding remainders in modular arithmetic."
+     },
+     {
+      "term": "Remainder",
+      "definition": "What is left over after division, always less than the modulus."
+     },
+     {
+      "term": "Congruent",
+      "definition": "Two numbers with the same remainder modulo n, written a = b (mod n)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find 47 mod 9.",
+      "steps": [
+       "Divide 47 by 9: 9 x 5 = 45.",
+       "47 - 45 = 2, so the remainder is 2."
+      ],
+      "answer": "2"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find 83 mod 7.",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "7 x 11 = 77 and 83 - 77 = 6."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "What is (5 + 8) mod 6?",
+     "options": [
+      {
+       "id": "a",
+       "text": "1"
+      },
+      {
+       "id": "b",
+       "text": "2"
+      },
+      {
+       "id": "c",
+       "text": "7"
+      },
+      {
+       "id": "d",
+       "text": "13"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "5 + 8 = 13, and 13 mod 6 = 1."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "18 is congruent to 4 modulo 7.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "18 - 4 = 14, which is a multiple of 7."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Indices",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Indices are a shorthand for repeated multiplication. The laws of indices let you simplify powers quickly, which matters in science, computing and finance.",
+    "learning_objectives": [
+     "State and apply the laws of indices",
+     "Evaluate zero, negative and fractional indices",
+     "Simplify expressions involving powers"
+    ],
+    "sections": [
+     {
+      "heading": "Meaning of an index",
+      "body": "In a^n, a is the base and n is the index or power. For a positive whole number n, a^n means a multiplied by itself n times, so 2^4 = 2 x 2 x 2 x 2 = 16. A population or a savings balance growing by the same percentage each year follows this pattern: ₦10,000 growing at 10 percent yearly becomes 10000 x 1.1^n naira after n years. Recognising repeated multiplication is the key to every index law."
+     },
+     {
+      "heading": "The main laws",
+      "body": "Multiplying powers of the same base adds the indices: a^m x a^n = a^(m+n). Dividing subtracts them: a^m / a^n = a^(m-n). Raising a power to a power multiplies them: (a^m)^n = a^(mn). Also, (ab)^n = a^n x b^n. These laws only apply when the bases match for addition and subtraction of indices. For example, 3^2 x 3^3 = 3^5 = 243, which you can check by writing out the factors."
+     },
+     {
+      "heading": "Zero, negative and fractional indices",
+      "body": "Any non-zero number to the power zero equals 1: a^0 = 1. A negative index means a reciprocal: a^(-n) = 1 / a^n, so 2^(-3) = 1/8. A fractional index means a root: a^(1/2) = square root of a, and a^(m/n) is the n-th root of a^m. Thus 27^(2/3) = 9, because the cube root of 27 is 3 and 3^2 = 9. These definitions keep the main laws working for all indices."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Index (power)",
+      "definition": "The small raised number showing how many times the base is multiplied by itself."
+     },
+     {
+      "term": "Base",
+      "definition": "The number being raised to a power."
+     },
+     {
+      "term": "Reciprocal",
+      "definition": "The value 1 divided by a number; a^(-1) = 1/a."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Simplify 2^3 x 2^4 / 2^5.",
+      "steps": [
+       "Add indices on top: 2^(3+4) = 2^7.",
+       "Divide by subtracting: 2^(7-5) = 2^2 = 4."
+      ],
+      "answer": "4"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "What is the value of 5^0?",
+     "options": [
+      {
+       "id": "a",
+       "text": "0"
+      },
+      {
+       "id": "b",
+       "text": "1"
+      },
+      {
+       "id": "c",
+       "text": "5"
+      },
+      {
+       "id": "d",
+       "text": "25"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Any non-zero number raised to the power zero equals 1."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Evaluate (2^3)^2.",
+     "answer_key": {
+      "value": 64
+     },
+     "explanation": "(2^3)^2 = 2^6 = 64."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "a^m x a^n = a^(m+n) for the same base a.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Multiplying powers of the same base adds the indices."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Logarithms",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A logarithm answers the question: to what power must I raise this base to get that number? Logarithms turn multiplication into addition and help solve exponential equations.",
+    "learning_objectives": [
+     "Convert between index and logarithm form",
+     "Apply the laws of logarithms",
+     "Solve simple logarithmic equations"
+    ],
+    "sections": [
+     {
+      "heading": "Definition of a logarithm",
+      "body": "If a^x = y, then x = log_a(y), read as log base a of y. For example, 2^5 = 32, so log_2(32) = 5, and 10^3 = 1000, so log_10(1000) = 3. When no base is written, log usually means base ten, while ln means base e. The argument y must be positive, and the base a must be positive and not equal to 1. Converting to index form is often the fastest way to solve a logarithm question."
+     },
+     {
+      "heading": "Laws of logarithms",
+      "body": "Because logarithms are indices, their laws mirror the index laws. log_a(mn) = log_a(m) + log_a(n), log_a(m/n) = log_a(m) - log_a(n), and log_a(m^k) = k log_a(m). Also log_a(a) = 1 and log_a(1) = 0. For example, log_2(8 x 4) = log_2(8) + log_2(4) = 3 + 2 = 5, matching log_2(32) = 5. Notice there is no simple law for log_a(m + n), a common trap."
+     },
+     {
+      "heading": "Solving equations",
+      "body": "To solve log_3(x) = 4, rewrite in index form: x = 3^4 = 81. To solve 2^x = 64, take logs or recognise powers: x = log_2(64) = 6. Logarithms also measure growth: if ₦50,000 doubles every year in a hypothetical scheme, the number of years to reach ₦400,000 is log_2(8) = 3 years. Always check that your answer makes the argument of every logarithm positive, otherwise it must be rejected."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Logarithm",
+      "definition": "The power to which a base must be raised to give a number."
+     },
+     {
+      "term": "Argument",
+      "definition": "The number inside a logarithm, which must be positive."
+     },
+     {
+      "term": "Index form",
+      "definition": "Writing a relationship as a^x = y instead of x = log_a(y)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve log_3(x) = 4.",
+      "steps": [
+       "Rewrite in index form: x = 3^4.",
+       "3^4 = 81."
+      ],
+      "answer": "x = 81"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Evaluate log_10(1000).",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "10^3 = 1000, so the logarithm is 3."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "log_a(m) + log_a(n) equals which expression?",
+     "options": [
+      {
+       "id": "a",
+       "text": "log_a(m + n)"
+      },
+      {
+       "id": "b",
+       "text": "log_a(mn)"
+      },
+      {
+       "id": "c",
+       "text": "log_a(m/n)"
+      },
+      {
+       "id": "d",
+       "text": "m log_a(n)"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Adding logarithms of the same base multiplies the arguments."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "log_5(25) = 5.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "5^2 = 25, so log_5(25) = 2, not 5."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Sets",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Sets group objects with a shared property, such as students who play football or speak a particular language. Venn diagrams make counting with overlaps clear.",
+    "learning_objectives": [
+     "Use set notation and list elements",
+     "Find unions, intersections and complements",
+     "Solve counting problems with Venn diagrams"
+    ],
+    "sections": [
+     {
+      "heading": "Set notation",
+      "body": "A set is a well-defined collection of distinct objects called elements or members. We write A = {2, 4, 6, 8} for the even numbers below 10, and 4 is in A while 5 is not. The empty set, written as {} or the symbol for an empty set, has no elements. n(A) means the number of elements in A. Sets can also be described in words or by a rule, such as {x: x is a multiple of 3}."
+     },
+     {
+      "heading": "Union, intersection and complement",
+      "body": "The union A union B contains elements in A or B or both. The intersection A intersect B contains only elements in both A and B. The complement of A, written A', contains elements of the universal set that are not in A. For a class where A is students studying Biology and B is students studying Chemistry, the intersection is students studying both subjects. The counting rule is n(A union B) = n(A) + n(B) - n(A intersect B)."
+     },
+     {
+      "heading": "Venn diagrams and counting",
+      "body": "A Venn diagram draws overlapping circles inside a rectangle for the universal set. Always fill in the intersection first, then work outwards, so nobody is counted twice. If 25 students play football, 18 play music and 10 do both, then only football is 15 and only music is 8. In a class of 40, those doing neither number 40 - (15 + 8 + 10) = 7. This method solves many survey problems in Nigerian schools and communities."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Universal set",
+      "definition": "The set of all elements being considered in a question."
+     },
+     {
+      "term": "Intersection",
+      "definition": "Elements common to both sets, A intersect B."
+     },
+     {
+      "term": "Complement",
+      "definition": "Elements in the universal set that are not in the given set."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "In a class of 40, 25 play football, 18 play music and 10 do both. How many do neither?",
+      "steps": [
+       "Only football: 25 - 10 = 15. Only music: 18 - 10 = 8.",
+       "Doing at least one: 15 + 8 + 10 = 33. Neither: 40 - 33 = 7."
+      ],
+      "answer": "7 students"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "If n(A) = 12, n(B) = 9 and n(A intersect B) = 4, find n(A union B).",
+     "answer_key": {
+      "value": 17
+     },
+     "explanation": "12 + 9 - 4 = 17."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The complement of A contains elements that are:",
+     "options": [
+      {
+       "id": "a",
+       "text": "In both A and B"
+      },
+      {
+       "id": "b",
+       "text": "In A only"
+      },
+      {
+       "id": "c",
+       "text": "In the universal set but not in A"
+      },
+      {
+       "id": "d",
+       "text": "In no set at all"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "The complement A' is everything in the universal set outside A."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The empty set is a subset of every set.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "By definition, the empty set is a subset of any set."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Simple equations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "An equation is a balance: whatever you do to one side, you must do to the other. Solving simple equations lets you find unknown prices, lengths and ages.",
+    "learning_objectives": [
+     "Solve linear equations with brackets and fractions",
+     "Change the subject of a formula",
+     "Form and solve equations from word problems"
+    ],
+    "sections": [
+     {
+      "heading": "Solving linear equations",
+      "body": "To solve an equation, undo operations in reverse order, keeping both sides balanced. For 5x - 7 = 18, add 7 to both sides to get 5x = 25, then divide by 5 to get x = 5. With brackets, expand first: 3(x - 2) = 2x + 7 becomes 3x - 6 = 2x + 7. Collect x terms on one side and numbers on the other. Always substitute your answer back to check it satisfies the original equation."
+     },
+     {
+      "heading": "Equations with fractions",
+      "body": "Fractions disappear when you multiply every term by the lowest common multiple of the denominators. For x/3 + x/4 = 7, multiply by 12 to get 4x + 3x = 84, so 7x = 84 and x = 12. Take care to multiply every term, including whole numbers on the other side. This technique also helps with sharing money problems, such as splitting ₦84,000 between two siblings in a given ratio using fractions of the total."
+     },
+     {
+      "heading": "Changing the subject and word problems",
+      "body": "Making a letter the subject of a formula uses the same balancing steps. From v = u + at, subtract u to get v - u = at, then divide by a: t = (v - u)/a. For word problems, first define the unknown, for example let x be the price of one notebook in naira, then translate the story into an equation. If three notebooks and a ₦200 pen cost ₦1,100, then 3x + 200 = 1100, giving x = 300."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Equation",
+      "definition": "A statement that two expressions are equal, containing an unknown to find."
+     },
+     {
+      "term": "Subject of a formula",
+      "definition": "The single letter standing alone on one side of a formula."
+     },
+     {
+      "term": "Inverse operation",
+      "definition": "An operation that undoes another, such as division undoing multiplication."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve 3(x - 2) = 2x + 7.",
+      "steps": [
+       "Expand: 3x - 6 = 2x + 7.",
+       "Subtract 2x and add 6: x = 13."
+      ],
+      "answer": "x = 13"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Solve 5x - 7 = 18. Give the value of x.",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "5x = 25, so x = 5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Making t the subject of v = u + at gives:",
+     "options": [
+      {
+       "id": "a",
+       "text": "t = (v + u)/a"
+      },
+      {
+       "id": "b",
+       "text": "t = a(v - u)"
+      },
+      {
+       "id": "c",
+       "text": "t = (v - u)/a"
+      },
+      {
+       "id": "d",
+       "text": "t = v - u - a"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Subtract u, then divide by a: t = (v - u)/a."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "x = 4 is a solution of 2x + 3 = 11.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "2 x 4 + 3 = 11, so x = 4 satisfies the equation."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Variation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Variation describes how one quantity changes with another: more workers, faster building; more fuel, longer distance. The constant of variation links the two quantities.",
+    "learning_objectives": [
+     "Solve direct variation problems",
+     "Solve inverse variation problems",
+     "Recognise joint and partial variation"
+    ],
+    "sections": [
+     {
+      "heading": "Direct variation",
+      "body": "y varies directly as x, written y proportional to x, if y = kx for a constant k. Doubling x doubles y, and the graph is a straight line through the origin. If 5 litres of fuel cost ₦4,500, then k = 900 naira per litre, so 8 litres cost ₦7,200. To solve, first find k from the given pair of values, then use the equation to find the unknown. Direct variation also includes powers, such as y = kx^2."
+     },
+     {
+      "heading": "Inverse variation",
+      "body": "y varies inversely as x if y = k/x, so xy = k stays constant. Doubling x halves y. If 6 workers build a fence in 10 days, the work is 60 worker-days, so 12 workers need 60/12 = 5 days, assuming equal rates. The graph of inverse variation is a curve that approaches both axes without touching them. Speed and time for a fixed journey, such as Lagos to Ibadan, vary inversely in this way."
+     },
+     {
+      "heading": "Joint and partial variation",
+      "body": "In joint variation, one quantity varies as the product of others, for example the area of a rectangle varies jointly as its length and breadth: A = klb, with k = 1. In partial variation, a quantity is part constant and part varying, such as a taxi fare of ₦500 plus ₦150 per kilometre: fare = 500 + 150d. Identifying which type a word problem describes, and finding k first, is the main skill in this topic."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Constant of variation",
+      "definition": "The fixed number k linking the quantities in a variation equation."
+     },
+     {
+      "term": "Direct variation",
+      "definition": "y = kx; y grows in proportion to x."
+     },
+     {
+      "term": "Inverse variation",
+      "definition": "y = k/x; the product xy is constant."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "y varies directly as x. y = 15 when x = 5. Find y when x = 8.",
+      "steps": [
+       "y = kx, so 15 = 5k and k = 3.",
+       "When x = 8, y = 3 x 8 = 24."
+      ],
+      "answer": "y = 24"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "y varies inversely as x. y = 12 when x = 3. Find y when x = 4.",
+     "answer_key": {
+      "value": 9
+     },
+     "explanation": "k = xy = 36, so y = 36/4 = 9."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The equation y = kx^2 means:",
+     "options": [
+      {
+       "id": "a",
+       "text": "y varies inversely as x"
+      },
+      {
+       "id": "b",
+       "text": "y varies directly as the square of x"
+      },
+      {
+       "id": "c",
+       "text": "y is constant"
+      },
+      {
+       "id": "d",
+       "text": "x varies as y squared only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "y is proportional to x^2, with constant k."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The graph of direct variation y = kx is a straight line through the origin.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "When x = 0, y = 0, and the relationship is linear."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Quadratic equations/graphs",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Quadratic equations involve x^2 and appear in areas, projectile motion and profit problems. Their graphs are parabolas, and factorising is often the quickest solution method.",
+    "learning_objectives": [
+     "Solve quadratics by factorising",
+     "Use the quadratic formula and discriminant",
+     "Sketch parabolas and read off roots and vertex"
+    ],
+    "sections": [
+     {
+      "heading": "Solving by factorising",
+      "body": "A quadratic equation has the form ax^2 + bx + c = 0 with a not zero. To factorise x^2 - 5x + 6, find two numbers that multiply to 6 and add to -5, namely -2 and -3, giving (x - 2)(x - 3) = 0. Since a product is zero only if a factor is zero, x = 2 or x = 3. If a garden plot has length (x + 3) metres and width x metres with area 40 square metres, factorising x^2 + 3x - 40 = 0 gives x = 5."
+     },
+     {
+      "heading": "The quadratic formula",
+      "body": "When factorising is hard, use x = (-b plus or minus sqrt(b^2 - 4ac)) / (2a). The expression b^2 - 4ac is the discriminant. If it is positive, there are two distinct real roots; if zero, one repeated root; if negative, no real roots. For x^2 - 4x + 1 = 0, the discriminant is 16 - 4 = 12, so x = (4 plus or minus sqrt(12))/2 = 2 plus or minus sqrt(3), approximately 3.73 or 0.27."
+     },
+     {
+      "heading": "Graphs of quadratics",
+      "body": "The graph of y = ax^2 + bx + c is a parabola. It opens upwards if a is positive and downwards if a is negative. The roots are where the curve crosses the x-axis, and the vertex is the turning point, at x = -b/(2a). For y = x^2 - 4x + 3, the roots are 1 and 3, the vertex is at x = 2, and the minimum value is 4 - 8 + 3 = -1. Sketching with roots, vertex and y-intercept gives a reliable picture."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Root",
+      "definition": "A value of x that makes the quadratic expression equal to zero."
+     },
+     {
+      "term": "Discriminant",
+      "definition": "b^2 - 4ac, which tells how many real roots a quadratic has."
+     },
+     {
+      "term": "Vertex",
+      "definition": "The turning point (maximum or minimum) of a parabola."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve x^2 - 5x + 6 = 0.",
+      "steps": [
+       "Factorise: (x - 2)(x - 3) = 0.",
+       "So x - 2 = 0 or x - 3 = 0."
+      ],
+      "answer": "x = 2 or x = 3"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "What is the larger root of x^2 - 7x + 10 = 0?",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "Factorising gives (x - 2)(x - 5) = 0, so the roots are 2 and 5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The vertex of y = x^2 - 4x + 3 is at x equal to:",
+     "options": [
+      {
+       "id": "a",
+       "text": "-2"
+      },
+      {
+       "id": "b",
+       "text": "0"
+      },
+      {
+       "id": "c",
+       "text": "2"
+      },
+      {
+       "id": "d",
+       "text": "4"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "x = -b/(2a) = 4/2 = 2."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The parabola y = 2x^2 + 3x - 1 opens upwards.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "The coefficient of x^2 is positive, so the parabola opens upwards."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Logical reasoning",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Logic is careful reasoning with statements. It helps you test arguments in mathematics, law and everyday debate, and to spot claims that do not follow.",
+    "learning_objectives": [
+     "Identify statements, negations and quantifiers",
+     "Form converse, inverse and contrapositive",
+     "Use truth tables for simple connectives"
+    ],
+    "sections": [
+     {
+      "heading": "Statements and negation",
+      "body": "A statement is a sentence that is definitely true or definitely false, such as Abuja is the capital of Nigeria. Questions and commands are not statements. The negation of a statement reverses its truth value: the negation of all students passed is some students did not pass. Watch quantifiers carefully: the negation of every uses some ... not, and the negation of some uses none. Getting the negation right is essential before judging any argument."
+     },
+     {
+      "heading": "Implication and related forms",
+      "body": "An implication has the form if p then q, written p implies q. Its converse is if q then p, its inverse is if not p then not q, and its contrapositive is if not q then not p. Only the contrapositive is always equivalent to the original. If it rains, then the ground is wet does not prove that wet ground means it rained; someone may have poured water. Confusing an implication with its converse is a very common error."
+     },
+     {
+      "heading": "Truth tables and connectives",
+      "body": "Statements combine with and, or and not. p and q is true only when both are true. p or q is true when at least one is true. A truth table lists every combination: two statements give 2^2 = 4 rows, three statements give 8 rows. For example, the implication p implies q is false in exactly one case, when p is true but q is false. Truth tables let you check whether two compound statements always agree."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Statement",
+      "definition": "A sentence that is either true or false, but not both."
+     },
+     {
+      "term": "Negation",
+      "definition": "The opposite of a statement, with reversed truth value."
+     },
+     {
+      "term": "Contrapositive",
+      "definition": "If not q then not p, always equivalent to if p then q."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write the contrapositive of: If a number is a multiple of 4, then it is even.",
+      "steps": [
+       "Identify p: the number is a multiple of 4; q: it is even.",
+       "Contrapositive swaps and negates: if not q, then not p."
+      ],
+      "answer": "If a number is not even, then it is not a multiple of 4."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The negation of All students passed is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "No students passed"
+      },
+      {
+       "id": "b",
+       "text": "Some students did not pass"
+      },
+      {
+       "id": "c",
+       "text": "All students failed"
+      },
+      {
+       "id": "d",
+       "text": "Some students passed"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "The negation of all is some ... not."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The converse of If it rains, then the ground is wet is If the ground is wet, then it rained.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "The converse swaps the hypothesis and conclusion."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "How many rows does a truth table for 3 statements have?",
+     "answer_key": {
+      "value": 8
+     },
+     "explanation": "Each statement has 2 truth values, so 2^3 = 8 rows."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Constructions/locus",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Constructions use only a ruler and compasses to draw accurate figures. A locus is the path traced by a point moving under a fixed rule.",
+    "learning_objectives": [
+     "Construct perpendicular and angle bisectors",
+     "Construct triangles from given data",
+     "Describe loci such as circles and parallel lines"
+    ],
+    "sections": [
+     {
+      "heading": "Basic constructions",
+      "body": "A perpendicular bisector of a line segment AB is drawn by opening compasses wider than half of AB, drawing arcs from A and from B, and joining the two intersection points. Every point on this line is equidistant from A and B. An angle bisector is drawn with arcs from the vertex and then from where the first arc crosses the arms. Accuracy matters: keep the compass opening fixed and draw light construction lines that you leave visible."
+     },
+     {
+      "heading": "Constructing triangles and angles",
+      "body": "Given three sides, draw the base, then swing arcs of the other two lengths from its ends; where the arcs meet is the third vertex. Angles of 60 degrees come from an equilateral triangle construction, and 90 degrees from a perpendicular. Bisecting gives 30 and 45 degrees. These standard angles appear in building plans and road layouts across Nigeria, where a surveyor must set out accurate right angles on site."
+     },
+     {
+      "heading": "Locus problems",
+      "body": "A locus is the set of all points satisfying a condition. Points at a fixed distance r from a point O form a circle of radius r. Points equidistant from two points A and B form the perpendicular bisector of AB. Points equidistant from two intersecting lines form the angle bisectors. Points at a fixed distance from a line form two parallel lines. Exam questions often combine two loci, and the required point is where the loci intersect."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Locus",
+      "definition": "The path or set of points satisfying a given condition."
+     },
+     {
+      "term": "Bisector",
+      "definition": "A line that divides a segment or angle into two equal parts."
+     },
+     {
+      "term": "Equidistant",
+      "definition": "At equal distance from two points or lines."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Describe the locus of points equidistant from points A and B, where AB = 8 cm.",
+      "steps": [
+       "Points equidistant from A and B lie on the perpendicular bisector of AB.",
+       "It crosses AB at its midpoint, 4 cm from each end, at right angles."
+      ],
+      "answer": "The perpendicular bisector of AB"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The locus of points at a fixed distance from a fixed point is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "A straight line"
+      },
+      {
+       "id": "b",
+       "text": "A circle"
+      },
+      {
+       "id": "c",
+       "text": "A parabola"
+      },
+      {
+       "id": "d",
+       "text": "Two parallel lines"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "All points at distance r from a centre form a circle of radius r."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Every point on the perpendicular bisector of AB is equidistant from A and B.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "That equidistance is the defining property of the perpendicular bisector."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "An angle of 70 degrees is bisected. How many degrees is each part?",
+     "answer_key": {
+      "value": 35
+     },
+     "explanation": "70 / 2 = 35 degrees."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Proofs/riders",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A proof is a chain of reasons, each step justified by a known fact. Riders are geometry problems where you apply circle and triangle theorems to find unknown angles.",
+    "learning_objectives": [
+     "Give reasons for angle facts",
+     "Prove results about triangles and parallel lines",
+     "Solve rider problems step by step"
+    ],
+    "sections": [
+     {
+      "heading": "Giving reasons",
+      "body": "In a proof, every statement needs a reason: angles on a straight line sum to 180 degrees, angles around a point sum to 360 degrees, and vertically opposite angles are equal. When lines are parallel, corresponding and alternate angles are equal, and co-interior angles sum to 180 degrees. Writing the reason beside each line of working shows your logic and earns method marks even if a final number slips. Never assume from the diagram what you are asked to prove."
+     },
+     {
+      "heading": "Triangle angle facts",
+      "body": "The interior angles of a triangle sum to 180 degrees, and an exterior angle equals the sum of the two opposite interior angles. In an isosceles triangle, base angles are equal. These facts prove many riders: if two angles of a triangle are 50 and 65 degrees, the third is 180 - 115 = 65 degrees, so the triangle is isosceles. Congruent triangles, proved by SSS, SAS, ASA or RHS, let you conclude that matching sides and angles are equal."
+     },
+     {
+      "heading": "Structuring a proof",
+      "body": "Start from what is given, state what you must prove, and build a bridge of justified steps. For example, to prove vertically opposite angles are equal, note that each is supplementary to the same adjacent angle on a straight line, so they must be equal. Mark equal lengths and parallel lines on your diagram as you use them. A clear proof reads like a story: given, therefore, therefore, hence proved. Practise with simple riders before attempting longer circle-theorem questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Rider",
+      "definition": "A geometry problem applying known theorems to find unknown angles or lengths."
+     },
+     {
+      "term": "Congruent",
+      "definition": "Exactly the same shape and size; matching parts are equal."
+     },
+     {
+      "term": "Exterior angle",
+      "definition": "The angle formed outside a triangle by extending one side."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "In triangle ABC, angle A = 50 degrees and angle B = 65 degrees. Find angle C and state the type of triangle.",
+      "steps": [
+       "Angles in a triangle sum to 180 degrees: C = 180 - 50 - 65 = 65 degrees.",
+       "Angles B and C are equal, so the triangle is isosceles."
+      ],
+      "answer": "Angle C = 65 degrees; isosceles triangle"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The interior angles of a triangle sum to:",
+     "options": [
+      {
+       "id": "a",
+       "text": "90 degrees"
+      },
+      {
+       "id": "b",
+       "text": "180 degrees"
+      },
+      {
+       "id": "c",
+       "text": "270 degrees"
+      },
+      {
+       "id": "d",
+       "text": "360 degrees"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Triangle angles always sum to 180 degrees."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "An exterior angle of a triangle has opposite interior angles 50 and 65 degrees. Find the exterior angle in degrees.",
+     "answer_key": {
+      "value": 115
+     },
+     "explanation": "Exterior angle = 50 + 65 = 115 degrees."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Corresponding angles formed by parallel lines are equal.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Corresponding angles in parallel lines are equal."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Trigonometric ratios/graphs",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Trigonometry links angles and sides in right-angled triangles, from ladders against walls to the height of a mast. Its graphs describe waves and repeating motion.",
+    "learning_objectives": [
+     "Use sine, cosine and tangent in right-angled triangles",
+     "Recall exact values for 30, 45 and 60 degrees",
+     "Sketch and interpret sine and cosine graphs"
+    ],
+    "sections": [
+     {
+      "heading": "Sine, cosine and tangent",
+      "body": "In a right-angled triangle, for an acute angle theta, sin(theta) = opposite/hypotenuse, cos(theta) = adjacent/hypotenuse and tan(theta) = opposite/adjacent. The memory aid SOH CAH TOA keeps these straight. Label the sides relative to the chosen angle first, then pick the ratio containing the known side and the wanted side. For example, if the hypotenuse is 10 m and the angle is 30 degrees, the opposite side is 10 x sin(30) = 5 m."
+     },
+     {
+      "heading": "Finding sides and angles",
+      "body": "To find a side, rearrange the ratio: opposite = hypotenuse x sin(theta). To find an angle, use the inverse function: theta = sin^(-1)(opposite/hypotenuse). A ladder of length 10 m leaning at 60 degrees to the ground reaches a height of 10 x sin(60), about 8.66 m up a wall in a Lagos compound. Exact values help: sin(30) = 1/2, cos(60) = 1/2, tan(45) = 1 and sin(60) = sqrt(3)/2."
+     },
+     {
+      "heading": "Graphs of sine and cosine",
+      "body": "The graph of y = sin(x) waves between -1 and 1, crossing zero at 0, 180 and 360 degrees, with period 360 degrees. The graph of y = cos(x) starts at 1, falls to -1 at 180 degrees and returns to 1 at 360 degrees. The tangent graph repeats every 180 degrees and has breaks where cos(x) = 0. Amplitude is the maximum height of the wave; y = 3 sin(x) has amplitude 3. These graphs model tides, alternating current and sound."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hypotenuse",
+      "definition": "The longest side of a right-angled triangle, opposite the right angle."
+     },
+     {
+      "term": "Period",
+      "definition": "The angle after which a trigonometric graph repeats."
+     },
+     {
+      "term": "Amplitude",
+      "definition": "The maximum value of a wave graph such as y = A sin(x)."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A ladder 10 m long leans against a wall at 60 degrees to the ground. How high up the wall does it reach?",
+      "steps": [
+       "Height is opposite the 60 degree angle: height = 10 x sin(60).",
+       "sin(60) is about 0.866, so height is about 8.66 m."
+      ],
+      "answer": "About 8.66 m"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "What is the value of cos(60 degrees)?",
+     "answer_key": {
+      "value": 0.5
+     },
+     "explanation": "cos(60) = 1/2 = 0.5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "tan(theta) in a right-angled triangle equals:",
+     "options": [
+      {
+       "id": "a",
+       "text": "Adjacent/hypotenuse"
+      },
+      {
+       "id": "b",
+       "text": "Opposite/adjacent"
+      },
+      {
+       "id": "c",
+       "text": "Hypotenuse/opposite"
+      },
+      {
+       "id": "d",
+       "text": "Opposite/hypotenuse"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "TOA: tangent = opposite divided by adjacent."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "sin(90 degrees) = 1.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "The sine graph reaches its maximum value 1 at 90 degrees."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Mensuration (arcs/sectors)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Mensuration measures lengths, areas and volumes. Arcs and sectors are the curved parts of a circle, seen in pizza slices, fans and roundabout designs.",
+    "learning_objectives": [
+     "Calculate arc length",
+     "Calculate sector area and perimeter",
+     "Solve problems combining arcs and sectors"
+    ],
+    "sections": [
+     {
+      "heading": "Arc length",
+      "body": "An arc is part of a circle's circumference. An arc subtending angle theta at the centre has length (theta/360) x 2 pi r, the same fraction of the full circumference 2 pi r. For a circle of radius 7 cm, using pi = 22/7, the circumference is 44 cm, so a 90 degree arc is a quarter of that, 11 cm. Always check whether theta is given in degrees; this formula expects degrees, not radians, at this level."
+     },
+     {
+      "heading": "Sector area",
+      "body": "A sector is the slice bounded by two radii and an arc, like a slice of cake. Its area is (theta/360) x pi r^2, the same fraction of the circle's area. For radius 7 cm and angle 90 degrees, the area is (90/360) x (22/7) x 49 = 38.5 square centimetres. The perimeter of a sector is the arc length plus the two radii: 11 + 7 + 7 = 25 cm in this example. Forgetting the radii is a common error."
+     },
+     {
+      "heading": "Using arcs and sectors",
+      "body": "Real problems combine these formulas. A semicircular fan of radius 14 cm has curved edge pi r = 44 cm using pi = 22/7, plus the diameter 28 cm if edging the whole fan. A goat tethered at the corner of a field grazes a sector; the grazing area uses the sector formula with the rope as radius. State the value of pi you use, keep units consistent, and give areas in square units and lengths in plain units."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Arc",
+      "definition": "Part of the circumference of a circle."
+     },
+     {
+      "term": "Sector",
+      "definition": "The region bounded by two radii and an arc."
+     },
+     {
+      "term": "Subtend",
+      "definition": "An arc or chord subtends an angle at the centre if the angle's arms pass through its ends."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find the arc length and sector area for radius 7 cm and angle 90 degrees. Use pi = 22/7.",
+      "steps": [
+       "Arc length = (90/360) x 2 x (22/7) x 7 = 11 cm.",
+       "Sector area = (90/360) x (22/7) x 49 = 38.5 square cm."
+      ],
+      "answer": "Arc 11 cm; area 38.5 cm^2"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the area in cm^2 of a sector of radius 7 cm and angle 90 degrees. Use pi = 22/7.",
+     "answer_key": {
+      "value": 38.5
+     },
+     "explanation": "(90/360) x (22/7) x 49 = 38.5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The length of an arc of radius r and angle theta degrees is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "(theta/360) x pi r^2"
+      },
+      {
+       "id": "b",
+       "text": "(theta/180) x pi r"
+      },
+      {
+       "id": "c",
+       "text": "2 pi r theta"
+      },
+      {
+       "id": "d",
+       "text": "pi r^2 theta"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "(theta/360) x 2 pi r simplifies to (theta/180) x pi r."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The perimeter of a sector includes the lengths of two radii.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Perimeter = arc length + radius + radius."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Statistics intro",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Statistics turns raw data, such as test scores or market prices, into summaries people can act on. Mean, median and mode each describe the centre differently.",
+    "learning_objectives": [
+     "Classify data and build frequency tables",
+     "Calculate mean, median and mode",
+     "Choose and draw suitable charts"
+    ],
+    "sections": [
+     {
+      "heading": "Types of data and frequency tables",
+      "body": "Data may be discrete, taking separate values like number of siblings, or continuous, taking any value in a range like height. A frequency table counts how often each value occurs, using tally marks in groups of five. For grouped data, values fall into class intervals such as 0-9 and 10-19 marks. A clear table with value, tally and frequency columns is the first step before any calculation or chart."
+     },
+     {
+      "heading": "Mean, median and mode",
+      "body": "The mean is the total of the values divided by how many there are. The median is the middle value when data are ordered; with an even count, average the two middle values. The mode is the most frequent value. For scores 4, 6, 6, 8, 11, the mean is 35/5 = 7, the median is 6 and the mode is 6. The mean uses every value but is pulled by extremes, while the median resists them."
+     },
+     {
+      "heading": "Charts and interpretation",
+      "body": "Bar charts suit discrete categories, such as favourite subjects in an SS1 class. Pie charts show shares of a whole, with sector angles proportional to frequency: angle = (frequency/total) x 360 degrees. Histograms display grouped continuous data with bars touching. Always title charts, label axes and choose scales that do not exaggerate differences. A good summary states what the data show in context, for example which subject most students chose and by how much."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mean",
+      "definition": "The total of the values divided by the number of values."
+     },
+     {
+      "term": "Median",
+      "definition": "The middle value of ordered data."
+     },
+     {
+      "term": "Mode",
+      "definition": "The most frequently occurring value."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find the mean, median and mode of 4, 6, 6, 8, 11.",
+      "steps": [
+       "Mean = (4 + 6 + 6 + 8 + 11)/5 = 35/5 = 7.",
+       "Median is the middle value, 6; mode is the most frequent, 6."
+      ],
+      "answer": "Mean 7, median 6, mode 6"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the mean of 2, 4 and 9.",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "(2 + 4 + 9)/3 = 15/3 = 5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The mode of a data set is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "The middle value"
+      },
+      {
+       "id": "b",
+       "text": "The average"
+      },
+      {
+       "id": "c",
+       "text": "The most frequent value"
+      },
+      {
+       "id": "d",
+       "text": "The largest value"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "The mode is the value that occurs most often."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "To find the median, the data must first be arranged in order.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "The median is the middle value of the ordered data."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Logarithms (numbers <1)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Numbers smaller than one have negative logarithms, which once needed special bar notation in logarithm tables. Understanding characteristic and mantissa prevents sign errors.",
+    "learning_objectives": [
+     "Write logarithms of numbers below one using bar notation",
+     "Identify characteristic and mantissa",
+     "Find antilogarithms and check with powers of ten"
+    ],
+    "sections": [
+     {
+      "heading": "Why the logarithm is negative",
+      "body": "Since 10^0 = 1 and 10^(-1) = 0.1, any number between 0.1 and 1 has a logarithm between -1 and 0. A number between 0.01 and 0.1 has a logarithm between -2 and -1. For example, log(0.001) = -3 exactly, because 10^(-3) = 0.001. Small quantities in science, such as the mass of a grain of sand in kilograms, naturally produce negative logarithms, so the sign carries real information about size."
+     },
+     {
+      "heading": "Characteristic and mantissa",
+      "body": "A logarithm is split into an integer part, the characteristic, and a positive fractional part, the mantissa. For 0.0032, write 0.0032 = 3.2 x 10^(-3), so log(0.0032) = log(3.2) - 3, about 0.505 - 3. In bar notation this is written with a bar over the 3, meaning -3 + 0.505, not -(3.505). The mantissa depends only on the digits 32, while the characteristic records the position of the decimal point."
+     },
+     {
+      "heading": "Antilogarithms and checking",
+      "body": "The antilogarithm reverses the process: if log(x) = -2.495 in ordinary form, then x = 10^(-2.495), about 0.0032. When using bar notation, keep the mantissa positive before looking it up, then place the decimal point using the characteristic. A quick check helps: a characteristic of -3 means the number begins 0.00 followed by a significant digit. Calculators give the ordinary negative value directly, but you should still estimate the size first to catch keying errors."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Characteristic",
+      "definition": "The integer part of a logarithm, showing the power of ten."
+     },
+     {
+      "term": "Mantissa",
+      "definition": "The positive fractional part of a logarithm, depending on the digits."
+     },
+     {
+      "term": "Antilogarithm",
+      "definition": "The number whose logarithm is given; the inverse of taking logs."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find log(0.0032), given log(3.2) is about 0.505.",
+      "steps": [
+       "Write 0.0032 = 3.2 x 10^(-3).",
+       "log(0.0032) = 0.505 - 3 = -2.495, written in bar notation as bar-3 point 505."
+      ],
+      "answer": "About -2.495"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "What is the characteristic of log(0.045)?",
+     "answer_key": {
+      "value": -2
+     },
+     "explanation": "0.045 = 4.5 x 10^(-2), so the characteristic is -2."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "log(0.001) equals:",
+     "options": [
+      {
+       "id": "a",
+       "text": "3"
+      },
+      {
+       "id": "b",
+       "text": "-3"
+      },
+      {
+       "id": "c",
+       "text": "0.001"
+      },
+      {
+       "id": "d",
+       "text": "-0.001"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "10^(-3) = 0.001, so the logarithm is -3."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The mantissa of a logarithm is always positive.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "By convention the fractional part, the mantissa, is kept positive."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Approximation/accuracy",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Measurements are never exact. Approximation and accuracy tell you how to round sensibly and how much error a quoted value may contain.",
+    "learning_objectives": [
+     "Round to decimal places and significant figures",
+     "Find upper and lower bounds of rounded values",
+     "Estimate calculations by rounding first"
+    ],
+    "sections": [
+     {
+      "heading": "Rounding",
+      "body": "To round to a given number of decimal places, look at the next digit: 5 or more rounds up, less than 5 rounds down. So 4.678 to two decimal places is 4.68, and to two significant figures is 4.7. Significant figures count from the first non-zero digit, so 0.00450 has three significant figures: 4, 5 and the final 0. Prices in naira are usually rounded to the nearest naira or kobo, depending on the context."
+     },
+     {
+      "heading": "Bounds and error intervals",
+      "body": "A value quoted as 12.4 cm to one decimal place could have been anything from 12.35 cm up to but not including 12.45 cm. These are the lower and upper bounds, and we write 12.35 <= x < 12.45. The maximum error is half the rounding unit, here 0.05 cm. Bounds matter when combining measurements: the greatest possible area of a rectangle uses both upper bounds, while the least uses both lower bounds."
+     },
+     {
+      "heading": "Estimation",
+      "body": "Estimating means rounding each number to one significant figure before calculating, giving a quick check on magnitude. For example, 48.7 x 5.12 is about 50 x 5 = 250, so an answer of 249.244 is plausible while 24.9 is not. Estimation catches misplaced decimal points in calculator work, such as when costing 487 exercise books at ₦512 each: about 500 x 500 = ₦250,000, so roughly a quarter of a million naira."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Significant figures",
+      "definition": "Digits that carry meaning in a number, counted from the first non-zero digit."
+     },
+     {
+      "term": "Upper bound",
+      "definition": "The largest value a rounded measurement could have been, just below the halfway point."
+     },
+     {
+      "term": "Error interval",
+      "definition": "The range of possible true values for a rounded measurement."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A length is measured as 12.4 cm to one decimal place. Write its error interval.",
+      "steps": [
+       "The rounding unit is 0.1, so half of it is 0.05.",
+       "Lower bound 12.4 - 0.05 = 12.35; upper bound 12.4 + 0.05 = 12.45."
+      ],
+      "answer": "12.35 cm <= length < 12.45 cm"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Round 7.345 to two decimal places.",
+     "answer_key": {
+      "value": 7.35
+     },
+     "explanation": "The third decimal digit is 5, so 7.34 rounds up to 7.35."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A mass is 5.6 kg to one decimal place. Its upper bound is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "5.65 kg"
+      },
+      {
+       "id": "b",
+       "text": "5.7 kg"
+      },
+      {
+       "id": "c",
+       "text": "5.61 kg"
+      },
+      {
+       "id": "d",
+       "text": "6.0 kg"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "5.6 + 0.05 = 5.65 kg."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "0.00450 has three significant figures.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "The significant figures are 4, 5 and the final 0."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Sequences/series",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Sequences are ordered lists following a rule, and a series is their sum. Arithmetic and geometric progressions model savings, seating plans and growth.",
+    "learning_objectives": [
+     "Find nth terms of arithmetic progressions",
+     "Sum arithmetic and geometric series",
+     "Recognise geometric progressions and common ratios"
+    ],
+    "sections": [
+     {
+      "heading": "Arithmetic progressions",
+      "body": "In an arithmetic progression (AP), consecutive terms differ by a constant common difference d. The nth term is a + (n - 1)d, where a is the first term. For 3, 7, 11, 15, the difference is 4, so the 20th term is 3 + 19 x 4 = 79. Rows of seats in a school hall often increase by a fixed number each row, forming an AP. Always check the difference is truly constant before using the formula."
+     },
+     {
+      "heading": "Sum of an AP",
+      "body": "The sum of the first n terms of an AP is S_n = (n/2)(2a + (n - 1)d), equivalently (n/2)(first term + last term). For the AP above, the sum of 20 terms is (20/2)(3 + 79) = 10 x 82 = 820. The idea is pairing first with last, second with second-last, and so on; each pair has the same total. If Ada saves ₦500 in week one and increases by ₦100 weekly, this formula totals her savings."
+     },
+     {
+      "heading": "Geometric progressions",
+      "body": "In a geometric progression (GP), each term is multiplied by a constant common ratio r. The nth term is a r^(n-1), and the sum of n terms is a(r^n - 1)/(r - 1) when r is not 1. For 2, 6, 18, 54, the ratio is 3. Money in an account earning compound interest grows geometrically. If the ratio is between -1 and 1, the terms shrink towards zero and an infinite sum a/(1 - r) exists."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Common difference",
+      "definition": "The constant added between terms of an arithmetic progression."
+     },
+     {
+      "term": "Common ratio",
+      "definition": "The constant multiplier between terms of a geometric progression."
+     },
+     {
+      "term": "Series",
+      "definition": "The sum of the terms of a sequence."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "An AP begins 3, 7, 11, ... Find the 20th term and the sum of the first 20 terms.",
+      "steps": [
+       "a = 3 and d = 4, so the 20th term is 3 + 19 x 4 = 79.",
+       "Sum = (20/2)(3 + 79) = 820."
+      ],
+      "answer": "20th term 79; sum 820"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the next term of the GP 2, 6, 18, ...",
+     "answer_key": {
+      "value": 54
+     },
+     "explanation": "The common ratio is 3, so the next term is 18 x 3 = 54."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The nth term of an AP with first term a and difference d is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "a + nd"
+      },
+      {
+       "id": "b",
+       "text": "a + (n - 1)d"
+      },
+      {
+       "id": "c",
+       "text": "a r^(n-1)"
+      },
+      {
+       "id": "d",
+       "text": "(n/2)(a + d)"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "The nth term is a + (n - 1)d."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "In a GP, consecutive terms have a constant ratio.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Each term is the previous term multiplied by the common ratio."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Quadratic/simultaneous equations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Simultaneous equations describe two conditions at once, such as two purchases with unknown prices. When one equation is quadratic, substitution is the main method.",
+    "learning_objectives": [
+     "Solve simultaneous linear equations by elimination",
+     "Solve linear-quadratic pairs by substitution",
+     "Interpret solutions in context"
+    ],
+    "sections": [
+     {
+      "heading": "Simultaneous linear equations",
+      "body": "Two linear equations can be solved by elimination: multiply to make one coefficient equal, then add or subtract to remove that unknown. If 2 notebooks and a pen cost ₦900, while a notebook and a pen cost ₦550, subtracting gives one notebook at ₦350, and then the pen costs ₦200. Substitution also works: rearrange one equation to make a letter the subject and substitute into the other. Check both answers in both original equations."
+     },
+     {
+      "heading": "Linear and quadratic together",
+      "body": "When one equation is linear and the other quadratic, rearrange the linear equation, for example y = 7 - x, and substitute into the quadratic. This produces a single quadratic equation to solve by factorising or formula. Each x value then gives a matching y value from the linear equation, so solutions come in pairs. Geometrically, you are finding where a straight line crosses a parabola, which can happen at two points, one point, or not at all."
+     },
+     {
+      "heading": "Interpreting solutions",
+      "body": "Context decides which solutions to keep. Lengths, prices and counts of people cannot be negative, so such roots are rejected with a stated reason. If x and y are the sides of a rectangle with perimeter 14 cm and area 12 square centimetres, then x + y = 7 and xy = 12, giving sides 3 cm and 4 cm. Both pairings describe the same rectangle. Always present answers with units and a sentence linking back to the problem."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Elimination",
+      "definition": "Removing one unknown by adding or subtracting multiples of the equations."
+     },
+     {
+      "term": "Substitution",
+      "definition": "Replacing a letter in one equation using an expression from another."
+     },
+     {
+      "term": "Simultaneous",
+      "definition": "Equations that must all be true at the same time for the same unknowns."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve x + y = 7 and xy = 12.",
+      "steps": [
+       "From the first equation, y = 7 - x. Substitute: x(7 - x) = 12, so x^2 - 7x + 12 = 0.",
+       "Factorise: (x - 3)(x - 4) = 0, so x = 3 or 4, giving y = 4 or 3."
+      ],
+      "answer": "(x, y) = (3, 4) or (4, 3)"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Solve simultaneously: x + y = 10 and x - y = 4. Give the value of x.",
+     "answer_key": {
+      "value": 7
+     },
+     "explanation": "Adding gives 2x = 14, so x = 7."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "For a linear equation with a quadratic equation, the standard method is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "Elimination of x^2"
+      },
+      {
+       "id": "b",
+       "text": "Substitution from the linear equation"
+      },
+      {
+       "id": "c",
+       "text": "Drawing only"
+      },
+      {
+       "id": "d",
+       "text": "Guessing"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Rearrange the linear equation and substitute into the quadratic."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "A line and a parabola can intersect at most twice.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Substitution gives a quadratic, which has at most two solutions."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Graphical solutions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Graphs turn equations into pictures. Where curves cross the axes or each other, you can read off solutions, even when algebra is awkward.",
+    "learning_objectives": [
+     "Solve equations from graph intersections",
+     "Read roots of quadratics from graphs",
+     "Use graphs to solve inequalities"
+    ],
+    "sections": [
+     {
+      "heading": "Intersections as solutions",
+      "body": "The solution of simultaneous equations is the point where their graphs intersect, because that point satisfies both equations. The lines x + y = 5 and x - y = 1 cross at (3, 2), matching the algebraic solution x = 3, y = 2. To draw each line, find where it crosses the axes or use a table of values. Parallel lines never meet, meaning no solution; the same line twice means infinitely many solutions."
+     },
+     {
+      "heading": "Roots from a quadratic graph",
+      "body": "The roots of ax^2 + bx + c = 0 are the x-values where the graph of y = ax^2 + bx + c crosses the x-axis. The graph of y = x^2 - 4 crosses at x = -2 and x = 2, so those are the roots. If the parabola does not reach the x-axis, there are no real roots. Reading from a graph gives approximate roots when they are not whole numbers, so draw with a careful scale and smooth curve."
+     },
+     {
+      "heading": "Inequalities from graphs",
+      "body": "Graphs also solve inequalities: y > x^2 - 4 is the region above the parabola, while a linear inequality such as x + y <= 5 is a half-plane bounded by the line x + y = 5. Use a solid boundary for <= or >= and a dashed boundary for < or >. Test a point, often the origin, to decide which side to shade. Such regions model constraints, for example limits on spending or production in a small business."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Intersection",
+      "definition": "The point where two graphs cross, satisfying both equations."
+     },
+     {
+      "term": "Root",
+      "definition": "An x-value where a graph crosses the x-axis, making y = 0."
+     },
+     {
+      "term": "Half-plane",
+      "definition": "The region on one side of a straight-line boundary."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Use graphs to solve x + y = 5 and x - y = 1.",
+      "steps": [
+       "Draw x + y = 5 through (0, 5) and (5, 0); draw x - y = 1 through (0, -1) and (1, 0).",
+       "The lines intersect at (3, 2)."
+      ],
+      "answer": "x = 3, y = 2"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "The graph of y = x^2 - 9 crosses the positive x-axis at x equal to what?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "x^2 - 9 = 0 gives x = 3 or x = -3; the positive root is 3."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The solution of two simultaneous equations from their graphs is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "Where each crosses the y-axis"
+      },
+      {
+       "id": "b",
+       "text": "Their intersection point"
+      },
+      {
+       "id": "c",
+       "text": "The highest point"
+      },
+      {
+       "id": "d",
+       "text": "Where they cross the x-axis"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "The intersection point satisfies both equations."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Parallel distinct lines represent simultaneous equations with no solution.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Parallel lines never meet, so no point satisfies both equations."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Straight-line/coordinate geometry",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Coordinate geometry describes lines with algebra: gradient measures steepness, and the equation y = mx + c captures every straight line that is not vertical.",
+    "learning_objectives": [
+     "Calculate gradient, midpoint and distance",
+     "Find the equation of a line",
+     "Use parallel and perpendicular gradient rules"
+    ],
+    "sections": [
+     {
+      "heading": "Gradient, midpoint and distance",
+      "body": "The gradient between (x1, y1) and (x2, y2) is (y2 - y1)/(x2 - x1), the rise divided by the run. The midpoint is ((x1 + x2)/2, (y1 + y2)/2). The distance is sqrt((x2 - x1)^2 + (y2 - y1)^2), which is Pythagoras in coordinate form. Between (2, 3) and (6, 11), the gradient is 8/4 = 2, the midpoint is (4, 7), and the distance is sqrt(16 + 64) = sqrt(80), about 8.94 units."
+     },
+     {
+      "heading": "Equation of a line",
+      "body": "A line has equation y = mx + c, where m is the gradient and c is the y-intercept. Given a point and gradient, use y - y1 = m(x - x1). The line through (2, 3) with gradient 2 is y - 3 = 2(x - 2), so y = 2x - 1. A taxi fare graph has gradient equal to the charge per kilometre and intercept equal to the starting fare in naira, which makes the equation easy to interpret."
+     },
+     {
+      "heading": "Parallel and perpendicular lines",
+      "body": "Parallel lines have equal gradients. Perpendicular lines have gradients whose product is -1, so a line of gradient 2 is perpendicular to a line of gradient -1/2. Vertical lines have undefined gradient and equation x = a; horizontal lines have gradient 0 and equation y = b. These rules help with map problems, such as checking whether two roads on a street plan of Enugu are parallel or meet at right angles."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Gradient",
+      "definition": "The steepness of a line, change in y divided by change in x."
+     },
+     {
+      "term": "Midpoint",
+      "definition": "The point halfway between two points."
+     },
+     {
+      "term": "Y-intercept",
+      "definition": "Where a line crosses the y-axis; c in y = mx + c."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find the gradient and midpoint of the segment joining (2, 3) and (6, 11).",
+      "steps": [
+       "Gradient = (11 - 3)/(6 - 2) = 8/4 = 2.",
+       "Midpoint = ((2 + 6)/2, (3 + 11)/2) = (4, 7)."
+      ],
+      "answer": "Gradient 2; midpoint (4, 7)"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the gradient of the line joining (1, 2) and (4, 11).",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "(11 - 2)/(4 - 1) = 9/3 = 3."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A line perpendicular to one with gradient 2 has gradient:",
+     "options": [
+      {
+       "id": "a",
+       "text": "2"
+      },
+      {
+       "id": "b",
+       "text": "-2"
+      },
+      {
+       "id": "c",
+       "text": "1/2"
+      },
+      {
+       "id": "d",
+       "text": "-1/2"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Perpendicular gradients multiply to -1, so the gradient is -1/2."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Parallel lines have equal gradients.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Equal gradients mean the lines have the same steepness and never meet."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Circle theorems",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Circle theorems connect angles at the centre, on the circumference and between tangents and chords. Each result must be quoted as a reason in your working.",
+    "learning_objectives": [
+     "Apply angle-at-centre and same-segment theorems",
+     "Use cyclic quadrilateral and semicircle results",
+     "Use tangent properties"
+    ],
+    "sections": [
+     {
+      "heading": "Angles at centre and circumference",
+      "body": "The angle at the centre of a circle is twice the angle at the circumference standing on the same chord. If the centre angle is 110 degrees, the circumference angle on the same arc is 55 degrees. Angles in the same segment are equal, because they stand on the same chord. A special case: the angle in a semicircle is a right angle, since the centre angle is 180 degrees on a diameter. Mark the centre clearly on every diagram."
+     },
+     {
+      "heading": "Cyclic quadrilaterals",
+      "body": "A cyclic quadrilateral has all four vertices on a circle. Its opposite angles sum to 180 degrees, so if one angle is 95 degrees, the opposite angle is 85 degrees. Also, an exterior angle of a cyclic quadrilateral equals the interior opposite angle. These results follow from the centre-angle theorem applied to both arcs. When a question shows a quadrilateral inside a circle, opposite-angle sums are usually the first thing to try."
+     },
+     {
+      "heading": "Tangents",
+      "body": "A tangent touches a circle at exactly one point, and the radius to that point is perpendicular to the tangent, forming a right angle. Tangents from the same external point to a circle are equal in length. The alternate segment theorem says the angle between a tangent and a chord equals the angle in the opposite segment. These facts model practical settings, such as a rope wrapped around a round water tank or a belt around a pulley."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Chord",
+      "definition": "A straight line joining two points on a circle."
+     },
+     {
+      "term": "Tangent",
+      "definition": "A line touching a circle at exactly one point."
+     },
+     {
+      "term": "Cyclic quadrilateral",
+      "definition": "A quadrilateral whose vertices all lie on a circle."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "The angle at the centre of a circle is 110 degrees. Find the angle at the circumference on the same chord.",
+      "steps": [
+       "The centre angle is twice the circumference angle.",
+       "So the circumference angle is 110/2 = 55 degrees."
+      ],
+      "answer": "55 degrees"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "In a cyclic quadrilateral, one angle is 95 degrees. Find the opposite angle in degrees.",
+     "answer_key": {
+      "value": 85
+     },
+     "explanation": "Opposite angles sum to 180, so 180 - 95 = 85."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The angle in a semicircle is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "45 degrees"
+      },
+      {
+       "id": "b",
+       "text": "90 degrees"
+      },
+      {
+       "id": "c",
+       "text": "180 degrees"
+      },
+      {
+       "id": "d",
+       "text": "It varies"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "The angle in a semicircle is always a right angle."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The radius to a point of contact is perpendicular to the tangent.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Radius and tangent meet at right angles at the point of contact."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Mensuration (cones/spheres)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Cones and spheres appear in funnels, party hats, footballs and water tanks. Their volume and surface area formulas build on the circle formulas you already know.",
+    "learning_objectives": [
+     "Calculate volume and surface area of a cone",
+     "Calculate volume and surface area of a sphere",
+     "Solve combined-solid problems"
+    ],
+    "sections": [
+     {
+      "heading": "The cone",
+      "body": "A cone has base radius r, vertical height h and slant height l, where l = sqrt(r^2 + h^2) by Pythagoras. Its volume is (1/3) pi r^2 h, exactly one third of the matching cylinder. Its curved surface area is pi r l, and total surface area adds the base circle pi r^2. A conical hat or funnel in a market stall is an open cone, so usually only the curved area of material is needed."
+     },
+     {
+      "heading": "The sphere",
+      "body": "A sphere of radius r has volume (4/3) pi r^3 and surface area 4 pi r^2. A football of radius 11 cm has surface area 4 x (22/7) x 121, about 1521 square centimetres of material. A hemisphere is half a sphere: its volume is (2/3) pi r^3, and its total surface area includes the flat circular face, giving 3 pi r^2. Decide from the question whether flat faces count before calculating."
+     },
+     {
+      "heading": "Combined solids and capacity",
+      "body": "Many problems join solids, such as a cylindrical tank with a hemispherical top, or a cone removed from a cylinder. Calculate each part separately, then add or subtract. Capacity questions may convert cubic centimetres to litres: 1000 cm^3 = 1 litre. If a conical container holds 1232 cm^3, that is about 1.232 litres. State the value of pi used, keep units consistent, and round only at the final step to avoid compounding errors."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Slant height",
+      "definition": "The distance from the apex of a cone down its sloping side to the base edge."
+     },
+     {
+      "term": "Hemisphere",
+      "definition": "Half of a sphere, cut through its centre."
+     },
+     {
+      "term": "Capacity",
+      "definition": "The volume a container can hold, often measured in litres."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A cone has radius 7 cm and height 24 cm. Find its volume. Use pi = 22/7.",
+      "steps": [
+       "Volume = (1/3) pi r^2 h = (1/3) x (22/7) x 49 x 24.",
+       "(22/7) x 49 = 154, and 154 x 24/3 = 154 x 8 = 1232."
+      ],
+      "answer": "1232 cm^3"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the volume in cm^3 of a cone of radius 3 cm and height 7 cm. Use pi = 22/7.",
+     "answer_key": {
+      "value": 66
+     },
+     "explanation": "(1/3) x (22/7) x 9 x 7 = (1/3) x 198 = 66."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The slant height l of a cone with radius r and height h is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "r + h"
+      },
+      {
+       "id": "b",
+       "text": "sqrt(r^2 + h^2)"
+      },
+      {
+       "id": "c",
+       "text": "sqrt(r^2 - h^2)"
+      },
+      {
+       "id": "d",
+       "text": "2 pi r"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Slant height is the hypotenuse of the right triangle with sides r and h."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The volume of a cone is one third the volume of the cylinder with the same base and height.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Cone volume (1/3) pi r^2 h is a third of cylinder volume pi r^2 h."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Trigonometry (sine/cosine rules)",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "The sine and cosine rules solve triangles that are not right-angled, such as distances across a river or between landmarks in surveying.",
+    "learning_objectives": [
+     "Apply the sine rule",
+     "Apply the cosine rule",
+     "Find the area of a triangle using sine"
+    ],
+    "sections": [
+     {
+      "heading": "The sine rule",
+      "body": "In any triangle with sides a, b, c opposite angles A, B, C, the sine rule states a/sin(A) = b/sin(B) = c/sin(C). Use it when you know a side and its opposite angle, plus one more side or angle. For example, if a = 10, A = 30 degrees and B = 45 degrees, then b = 10 x sin(45)/sin(30), about 14.14. Beware the ambiguous case: sin(theta) = sin(180 - theta), so two triangles may fit the data."
+     },
+     {
+      "heading": "The cosine rule",
+      "body": "The cosine rule, a^2 = b^2 + c^2 - 2bc cos(A), finds a side when you know two sides and the included angle, or an angle when you know all three sides. With sides 5 and 7 and included angle 60 degrees, the third side squared is 25 + 49 - 2 x 5 x 7 x 0.5 = 39, so the side is about 6.24. When A = 90 degrees, cos(A) = 0 and the rule becomes Pythagoras' theorem."
+     },
+     {
+      "heading": "Area using sine and applications",
+      "body": "The area of a triangle is (1/2) ab sin(C), where C is the angle between sides a and b. With a = 6, b = 8 and C = 30 degrees, the area is 0.5 x 48 x 0.5 = 12 square units. Surveyors use these rules to measure land without crossing it: measure a baseline along a road, take angles to a distant point, then calculate distances. Bearings problems combine the rules with a clear north-line diagram."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Included angle",
+      "definition": "The angle between two known sides of a triangle."
+     },
+     {
+      "term": "Ambiguous case",
+      "definition": "Sine-rule data that can produce two different triangles."
+     },
+     {
+      "term": "Bearing",
+      "definition": "A direction measured clockwise from north, in three figures."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A triangle has sides 5 cm and 7 cm with included angle 60 degrees. Find the third side.",
+      "steps": [
+       "By the cosine rule, c^2 = 25 + 49 - 2 x 5 x 7 x cos(60) = 74 - 35 = 39.",
+       "c = sqrt(39), about 6.24 cm."
+      ],
+      "answer": "About 6.24 cm"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the area in cm^2 of a triangle with sides 6 cm and 8 cm and included angle 30 degrees.",
+     "answer_key": {
+      "value": 12
+     },
+     "explanation": "Area = (1/2) x 6 x 8 x sin(30) = 24 x 0.5 = 12."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The sine rule states:",
+     "options": [
+      {
+       "id": "a",
+       "text": "a/sin(A) = b/sin(B) = c/sin(C)"
+      },
+      {
+       "id": "b",
+       "text": "a^2 = b^2 + c^2"
+      },
+      {
+       "id": "c",
+       "text": "sin(A) = a/b always"
+      },
+      {
+       "id": "d",
+       "text": "a + b = c"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Each side divided by the sine of its opposite angle is constant."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The cosine rule reduces to Pythagoras' theorem when the angle is 90 degrees.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "cos(90) = 0, leaving a^2 = b^2 + c^2."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Statistics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "With larger data sets, statistics uses grouped tables, cumulative frequency and quartiles to describe spread as well as centre, for example in exam score analysis.",
+    "learning_objectives": [
+     "Estimate the mean from grouped data",
+     "Draw and use cumulative frequency curves",
+     "Find quartiles, interquartile range and range"
+    ],
+    "sections": [
+     {
+      "heading": "Grouped data and estimated mean",
+      "body": "When data are grouped into classes, the exact values are lost, so we estimate the mean using class midpoints. Multiply each midpoint by its frequency, add the products, and divide by the total frequency. For classes of marks in a class test, the midpoint of 10-19 is 14.5. The answer is an estimate, and you should say so. Histograms display grouped continuous data, with bar area proportional to frequency and no gaps between bars."
+     },
+     {
+      "heading": "Cumulative frequency",
+      "body": "A cumulative frequency table adds frequencies as values increase, answering questions like how many students scored below 50. Plotting cumulative frequency against the upper class boundary gives an ogive, an S-shaped curve. From it you can read the median, where cumulative frequency is half the total, and the quartiles at one quarter and three quarters. Always plot at upper boundaries, not midpoints, and join points with a smooth curve."
+     },
+     {
+      "heading": "Spread: range and interquartile range",
+      "body": "The range, largest minus smallest, is simple but sensitive to extreme values. The interquartile range, IQR = Q3 - Q1, measures the spread of the middle half of the data and resists outliers. Comparing two classes, the one with smaller IQR has more consistent scores, even if medians match. For values from 3 to 17, the range is 14. A full summary reports centre and spread together, in the context of the data."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Class midpoint",
+      "definition": "The middle value of a class interval, used to estimate grouped means."
+     },
+     {
+      "term": "Ogive",
+      "definition": "A cumulative frequency curve plotted at upper class boundaries."
+     },
+     {
+      "term": "Interquartile range",
+      "definition": "Q3 - Q1, the spread of the middle half of the data."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Estimate the mean of values 2 (frequency 3), 4 (frequency 5) and 6 (frequency 2).",
+      "steps": [
+       "Total = 2 x 3 + 4 x 5 + 6 x 2 = 6 + 20 + 12 = 38.",
+       "Mean = 38 / 10 = 3.8."
+      ],
+      "answer": "3.8"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the range of data with smallest value 3 and largest value 17.",
+     "answer_key": {
+      "value": 14
+     },
+     "explanation": "Range = 17 - 3 = 14."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The interquartile range is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "Q1 - Q3"
+      },
+      {
+       "id": "b",
+       "text": "Q3 - Q1"
+      },
+      {
+       "id": "c",
+       "text": "Median - mode"
+      },
+      {
+       "id": "d",
+       "text": "Largest - smallest"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "IQR = upper quartile minus lower quartile."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "In a histogram for continuous grouped data, the bars touch each other.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Continuous classes meet, so histogram bars have no gaps."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Probability intro",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Probability measures chance on a scale from 0 to 1. It guides decisions in games, insurance, weather forecasts and quality checks in factories.",
+    "learning_objectives": [
+     "Calculate probabilities of equally likely outcomes",
+     "Use the complement rule",
+     "Combine probabilities with tree diagrams"
+    ],
+    "sections": [
+     {
+      "heading": "Equally likely outcomes",
+      "body": "When outcomes are equally likely, probability = number of favourable outcomes divided by total outcomes. A fair die gives P(even) = 3/6 = 1/2, and P(6) = 1/6. Probabilities lie between 0, impossible, and 1, certain, and may be written as fractions, decimals or percentages. Experimental probability from trials, such as tossing a coin 100 times, usually approaches the theoretical value as trials increase, but short runs can differ noticeably."
+     },
+     {
+      "heading": "Complement and combined events",
+      "body": "The complement rule says P(not A) = 1 - P(A). If the probability of rain in Jos tomorrow is 0.3, the probability of no rain is 0.7. For mutually exclusive events, which cannot happen together, P(A or B) = P(A) + P(B). For independent events, where one does not affect the other, P(A and B) = P(A) x P(B). Two coin tosses give P(two heads) = 1/2 x 1/2 = 1/4."
+     },
+     {
+      "heading": "Tree diagrams and without replacement",
+      "body": "Tree diagrams list outcomes stage by stage, multiplying along branches and adding across complete paths. A bag holds 3 red and 5 blue counters. P(red) = 3/8. If a red counter is kept out, the second draw has 2 reds among 7 counters, so P(two reds) = 3/8 x 2/7 = 3/28. Without replacement changes the probabilities at each stage, unlike with replacement, where they stay the same. Label every branch carefully."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Outcome",
+      "definition": "A possible result of an experiment."
+     },
+     {
+      "term": "Mutually exclusive",
+      "definition": "Events that cannot happen at the same time."
+     },
+     {
+      "term": "Independent events",
+      "definition": "Events where one result does not affect the probability of the other."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A bag contains 3 red and 5 blue counters. Two counters are drawn without replacement. Find P(both red).",
+      "steps": [
+       "P(first red) = 3/8. Then 2 reds remain among 7 counters, so P(second red) = 2/7.",
+       "Multiply: 3/8 x 2/7 = 6/56 = 3/28."
+      ],
+      "answer": "3/28"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "A fair die is rolled. What is the probability of an even number, as a decimal?",
+     "answer_key": {
+      "value": 0.5
+     },
+     "explanation": "Three of six faces are even, so 3/6 = 0.5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "If P(A) = 0.35, then P(not A) is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "0.35"
+      },
+      {
+       "id": "b",
+       "text": "0.65"
+      },
+      {
+       "id": "c",
+       "text": "1.35"
+      },
+      {
+       "id": "d",
+       "text": "-0.35"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "P(not A) = 1 - 0.35 = 0.65."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "A probability can be greater than 1.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Probabilities lie between 0 and 1 inclusive."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Logic",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "At SS3 level, logic becomes a tool for testing whole arguments: is the conclusion forced by the premises, or could it still be false?",
+    "learning_objectives": [
+     "Test equivalence with truth tables",
+     "Apply De Morgan's laws and quantifier negation",
+     "Judge validity of simple arguments"
+    ],
+    "sections": [
+     {
+      "heading": "Equivalence and truth tables",
+      "body": "Two compound statements are logically equivalent if their truth tables agree in every row. De Morgan's laws state that not (p and q) is equivalent to (not p) or (not q), and not (p or q) is equivalent to (not p) and (not q). For example, it is not true that Musa passed and Ada passed means at least one of them did not pass. Checking all four rows for two statements proves the equivalence beyond doubt."
+     },
+     {
+      "heading": "Quantifiers",
+      "body": "Universal statements use all or every; existential statements use some or there exists. Negating swaps the quantifier and negates the claim: the negation of every student submitted the form is some student did not submit the form. A single counterexample destroys a universal claim: all prime numbers are odd is false because 2 is prime and even. To prove an existential claim, one clear example is enough. Precision with quantifiers prevents many faulty arguments."
+     },
+     {
+      "heading": "Validity of arguments",
+      "body": "An argument is valid if the conclusion must be true whenever the premises are true, whether or not the premises are actually true. Modus ponens is valid: if p then q; p; therefore q. Affirming the consequent is invalid: if p then q; q; therefore p. If it rains, the pitch is wet, and the pitch is wet, it may have been watered instead. Separating validity from truth is the heart of logical reasoning in examinations and debate."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Equivalent statements",
+      "definition": "Statements with identical truth tables in every row."
+     },
+     {
+      "term": "Counterexample",
+      "definition": "One case that disproves a universal claim."
+     },
+     {
+      "term": "Valid argument",
+      "definition": "An argument whose conclusion follows necessarily from its premises."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Show that not (p and q) is equivalent to (not p) or (not q) for p true and q false, and state the general law.",
+      "steps": [
+       "p and q is false because q is false, so not (p and q) is true.",
+       "not p is false and not q is true, so (not p) or (not q) is true. They agree; this is De Morgan's law."
+      ],
+      "answer": "Both are true; De Morgan's law"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "How many rows does a truth table for 4 statements have?",
+     "answer_key": {
+      "value": 16
+     },
+     "explanation": "2^4 = 16 rows."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which statement is always equivalent to If p then q?",
+     "options": [
+      {
+       "id": "a",
+       "text": "If q then p"
+      },
+      {
+       "id": "b",
+       "text": "If not p then not q"
+      },
+      {
+       "id": "c",
+       "text": "If not q then not p"
+      },
+      {
+       "id": "d",
+       "text": "p and q"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "The contrapositive, if not q then not p, is equivalent to the implication."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The converse of an implication is always equivalent to the implication.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "The converse may have a different truth value; only the contrapositive is always equivalent."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Surds",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Surds are exact irrational roots such as sqrt(2). Keeping answers in surd form avoids rounding errors and is often required in examinations.",
+    "learning_objectives": [
+     "Simplify surds by extracting square factors",
+     "Add, subtract and multiply surds",
+     "Rationalise denominators"
+    ],
+    "sections": [
+     {
+      "heading": "Simplifying surds",
+      "body": "A surd is an irrational root left in root form. To simplify, extract the largest square factor: sqrt(50) = sqrt(25 x 2) = 5 sqrt(2). The rule sqrt(ab) = sqrt(a) x sqrt(b) for positive a and b makes this work. Like surds can be added: 3 sqrt(2) + 5 sqrt(2) = 8 sqrt(2), but sqrt(2) + sqrt(3) cannot be combined into sqrt(5). Checking with decimals exposes that error: about 1.414 + 1.732 = 3.146, not 2.236."
+     },
+     {
+      "heading": "Multiplying surds and conjugates",
+      "body": "Multiply surds by multiplying inside and outside the roots: sqrt(3) x sqrt(12) = sqrt(36) = 6. Brackets expand as usual: (3 + sqrt(2))(3 - sqrt(2)) = 9 - 2 = 7, because the middle terms cancel. Pairs like 3 + sqrt(2) and 3 - sqrt(2) are called conjugates, and their product is always rational. This is the key trick for rationalising denominators that contain a surd added to a whole number."
+     },
+     {
+      "heading": "Rationalising the denominator",
+      "body": "Rationalising removes surds from the denominator. For a single surd, multiply top and bottom by that surd: 6/sqrt(3) = 6 sqrt(3)/3 = 2 sqrt(3). For a denominator like 2 + sqrt(3), multiply by its conjugate 2 - sqrt(3), giving denominator 4 - 3 = 1. Exact surd answers appear in trigonometry and coordinate geometry, for example a diagonal of a square of side 5 cm is exactly 5 sqrt(2) cm, about 7.07 cm."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Surd",
+      "definition": "An irrational root expressed exactly, such as sqrt(5)."
+     },
+     {
+      "term": "Conjugate",
+      "definition": "The pair a + sqrt(b) and a - sqrt(b), whose product is rational."
+     },
+     {
+      "term": "Rationalise",
+      "definition": "Rewrite a fraction so the denominator contains no surd."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Simplify sqrt(50) + sqrt(18).",
+      "steps": [
+       "sqrt(50) = 5 sqrt(2) and sqrt(18) = 3 sqrt(2).",
+       "Add like surds: 5 sqrt(2) + 3 sqrt(2) = 8 sqrt(2)."
+      ],
+      "answer": "8 sqrt(2)"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "sqrt(50) simplified is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "25 sqrt(2)"
+      },
+      {
+       "id": "b",
+       "text": "5 sqrt(2)"
+      },
+      {
+       "id": "c",
+       "text": "2 sqrt(5)"
+      },
+      {
+       "id": "d",
+       "text": "10 sqrt(5)"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "sqrt(50) = sqrt(25 x 2) = 5 sqrt(2)."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Evaluate (3 + sqrt(2))(3 - sqrt(2)).",
+     "answer_key": {
+      "value": 7
+     },
+     "explanation": "9 - 3 sqrt(2) + 3 sqrt(2) - 2 = 7."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "sqrt(2) + sqrt(3) = sqrt(5).",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Approximately 1.414 + 1.732 = 3.146, while sqrt(5) is about 2.236."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Matrices/determinants",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Matrices organise numbers in rows and columns, letting you solve simultaneous equations and describe transformations compactly.",
+    "learning_objectives": [
+     "Add, subtract and multiply matrices",
+     "Find determinants and inverses of 2 by 2 matrices",
+     "Solve simultaneous equations with matrices"
+    ],
+    "sections": [
+     {
+      "heading": "Matrix arithmetic",
+      "body": "A matrix has an order, rows by columns: a 2 by 3 matrix has two rows and three columns. Matrices of the same order add and subtract entry by entry. Multiplication is different: to multiply A by B, the columns of A must match the rows of B, and each entry is a row of A dotted with a column of B. Matrix multiplication is not generally commutative, so AB and BA usually differ, and one of them may not even exist."
+     },
+     {
+      "heading": "Determinant and inverse",
+      "body": "For a 2 by 2 matrix with entries a, b in the first row and c, d in the second, the determinant is ad - bc. If the determinant is not zero, the inverse is 1/(ad - bc) times the matrix with entries d, -b, -c, a: swap the leading diagonal and change the signs of the other diagonal. For the matrix with rows (2, 1) and (3, 4), the determinant is 8 - 3 = 5. A zero determinant means no inverse exists."
+     },
+     {
+      "heading": "Solving equations",
+      "body": "Simultaneous equations can be written as AX = B, where A holds the coefficients, X the unknowns and B the constants. Then X = A^(-1) B, provided the inverse exists. This is exactly how computers solve large systems arising in engineering and economics. A zero determinant signals that the lines are parallel or identical, so there is no unique solution. Always substitute your solution back into the original equations to verify it."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Order of a matrix",
+      "definition": "Its size, stated as rows by columns."
+     },
+     {
+      "term": "Determinant",
+      "definition": "For a 2 by 2 matrix, ad - bc; zero means no inverse."
+     },
+     {
+      "term": "Inverse matrix",
+      "definition": "The matrix A^(-1) such that A A^(-1) is the identity matrix."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find the determinant and inverse of the matrix with rows (2, 1) and (3, 4).",
+      "steps": [
+       "Determinant = 2 x 4 - 1 x 3 = 5.",
+       "Inverse = (1/5) times the matrix with rows (4, -1) and (-3, 2)."
+      ],
+      "answer": "Determinant 5; inverse (1/5)[[4, -1], [-3, 2]]"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the determinant of the matrix with rows (5, 2) and (3, 1).",
+     "answer_key": {
+      "value": -1
+     },
+     "explanation": "5 x 1 - 2 x 3 = 5 - 6 = -1."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A matrix with 3 rows and 2 columns has order:",
+     "options": [
+      {
+       "id": "a",
+       "text": "2 by 3"
+      },
+      {
+       "id": "b",
+       "text": "3 by 2"
+      },
+      {
+       "id": "c",
+       "text": "6"
+      },
+      {
+       "id": "d",
+       "text": "3 + 2"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Order is stated as rows by columns."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Matrix multiplication is always commutative, so AB = BA.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "In general AB and BA differ, and one may not exist."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Linear/quadratic equations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "This topic draws together equation solving: linear equations, quadratics by factorising, completing the square and formula, and choosing the best method under time pressure.",
+    "learning_objectives": [
+     "Solve linear equations including fractions",
+     "Complete the square to solve quadratics and find turning points",
+     "Use the discriminant and sum/product of roots"
+    ],
+    "sections": [
+     {
+      "heading": "Linear equations revisited",
+      "body": "Linear equations yield one solution: expand brackets, clear fractions by multiplying through by the lowest common multiple, collect terms and divide. For (x + 2)/3 = (2x - 1)/5, multiply by 15 to get 5(x + 2) = 3(2x - 1), so 5x + 10 = 6x - 3 and x = 13. Checking by substitution takes seconds and catches sign slips. Word problems still begin by defining the unknown and translating carefully, especially with ages and money in naira."
+     },
+     {
+      "heading": "Completing the square",
+      "body": "Completing the square rewrites x^2 + 6x + 5 as (x + 3)^2 - 4, because (x + 3)^2 = x^2 + 6x + 9. Setting this to zero gives (x + 3)^2 = 4, so x + 3 = 2 or -2, and x = -1 or -5. The same form reveals the turning point of y = x^2 + 6x + 5 at (-3, -4), a minimum. Halve the coefficient of x, square it, and adjust the constant: that is the whole method."
+     },
+     {
+      "heading": "Discriminant and roots",
+      "body": "For ax^2 + bx + c = 0, the discriminant b^2 - 4ac decides the nature of the roots: positive gives two distinct real roots, zero gives a repeated root, negative gives no real roots. The sum of the roots is -b/a and the product is c/a. For x^2 - 7x + 12 = 0, the roots sum to 7 and multiply to 12, namely 3 and 4. These shortcuts check factorisations quickly and build equations from given roots."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Completing the square",
+      "definition": "Rewriting a quadratic as (x + p)^2 + q."
+     },
+     {
+      "term": "Repeated root",
+      "definition": "A single root occurring twice, when the discriminant is zero."
+     },
+     {
+      "term": "Nature of roots",
+      "definition": "Whether roots are distinct real, repeated, or not real, from the discriminant."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve x^2 + 6x + 5 = 0 by completing the square.",
+      "steps": [
+       "x^2 + 6x + 5 = (x + 3)^2 - 4, so (x + 3)^2 = 4.",
+       "x + 3 = 2 or -2, giving x = -1 or x = -5."
+      ],
+      "answer": "x = -1 or x = -5"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the discriminant of x^2 - 6x + 9 = 0.",
+     "answer_key": {
+      "value": 0
+     },
+     "explanation": "(-6)^2 - 4 x 1 x 9 = 36 - 36 = 0."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "For x^2 - 7x + 12 = 0, the sum of the roots is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "-7"
+      },
+      {
+       "id": "b",
+       "text": "7"
+      },
+      {
+       "id": "c",
+       "text": "12"
+      },
+      {
+       "id": "d",
+       "text": "-12"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Sum of roots = -b/a = 7."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "If the discriminant is negative, the quadratic has no real roots.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "A negative discriminant means the parabola does not cross the x-axis."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Surface area/volume of sphere",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "The sphere is the most efficient shape for holding volume, which is why tanks, balls and bubbles take this form. Two formulas handle all sphere problems.",
+    "learning_objectives": [
+     "Calculate surface area of a sphere",
+     "Calculate volume of a sphere and hemisphere",
+     "Solve problems involving scaling and capacity"
+    ],
+    "sections": [
+     {
+      "heading": "Surface area",
+      "body": "The surface area of a sphere of radius r is 4 pi r^2, exactly four times the area of its great circle. For r = 7 cm with pi = 22/7, the area is 4 x (22/7) x 49 = 616 square centimetres. A hemispherical bowl has curved area 2 pi r^2; add the circular rim pi r^2 only if the flat face is part of the surface being measured, such as painting a solid hemisphere all over."
+     },
+     {
+      "heading": "Volume",
+      "body": "The volume of a sphere is (4/3) pi r^3. For r = 7 cm, this is (4/3) x (22/7) x 343 = (4/3) x 1078, about 1437 cubic centimetres, roughly 1.44 litres. A hemisphere has half this volume, (2/3) pi r^3. Given the volume, work backwards: divide by (4/3) pi and take the cube root to recover the radius. Keep pi symbolic until the end when the question expects an exact or tidy answer."
+     },
+     {
+      "heading": "Scaling and applications",
+      "body": "If the radius doubles, surface area multiplies by 2^2 = 4 and volume by 2^3 = 8. This scaling explains why a large spherical water tank in a Nigerian compound holds so much more than a small one, relative to the material used. Melting problems conserve volume: a sphere melted and recast as smaller spheres keeps total volume, so equate volumes before and after. Always state units cubed for volume and squared for area."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Great circle",
+      "definition": "A circle on a sphere with the same centre and radius as the sphere."
+     },
+     {
+      "term": "Hemisphere",
+      "definition": "Half a sphere; volume (2/3) pi r^3."
+     },
+     {
+      "term": "Scale factor",
+      "definition": "The ratio by which lengths are multiplied; areas scale by its square, volumes by its cube."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find the surface area and volume of a sphere of radius 7 cm. Use pi = 22/7.",
+      "steps": [
+       "Surface area = 4 pi r^2 = 4 x (22/7) x 49 = 616 cm^2.",
+       "Volume = (4/3) pi r^3 = (4/3) x (22/7) x 343, about 1437 cm^3."
+      ],
+      "answer": "Area 616 cm^2; volume about 1437 cm^3"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the surface area in cm^2 of a sphere of radius 3.5 cm. Use pi = 22/7.",
+     "answer_key": {
+      "value": 154
+     },
+     "explanation": "4 x (22/7) x 12.25 = 154."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The volume of a sphere of radius r is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "4 pi r^2"
+      },
+      {
+       "id": "b",
+       "text": "(4/3) pi r^3"
+      },
+      {
+       "id": "c",
+       "text": "(2/3) pi r^3"
+      },
+      {
+       "id": "d",
+       "text": "pi r^3"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Sphere volume is (4/3) pi r^3."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Doubling the radius of a sphere multiplies its volume by 8.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Volume scales with the cube of the radius: 2^3 = 8."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Longitude/latitude",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Latitude and longitude locate places on Earth and let you calculate distances along the surface and time differences between places.",
+    "learning_objectives": [
+     "Explain latitude and longitude",
+     "Calculate distances along the equator and meridians",
+     "Find time differences from longitude"
+    ],
+    "sections": [
+     {
+      "heading": "Latitude and longitude",
+      "body": "Latitude measures angle north or south of the equator, from 0 to 90 degrees; lines of latitude are parallel circles. Longitude measures angle east or west of the Greenwich meridian, from 0 to 180 degrees; lines of longitude, or meridians, meet at the poles. Nigeria lies roughly between latitudes 4 and 14 degrees north and longitudes 3 and 15 degrees east. A position is given as latitude first, then longitude, for example about 9 degrees north, 8 degrees east near Nigeria's centre."
+     },
+     {
+      "heading": "Distances on Earth",
+      "body": "Taking Earth's radius as about 6400 km, the equator's circumference is 2 pi R, about 40212 km using pi = 22/7, so one degree along the equator or along a meridian is about 111.7 km. Two places on the equator differing by 30 degrees of longitude are about 30 x 111.7 = 3351 km apart along the surface. Along a parallel of latitude phi, the circle's radius is R cos(phi), so east-west distances shrink towards the poles."
+     },
+     {
+      "heading": "Longitude and time",
+      "body": "Earth rotates 360 degrees in 24 hours, so 15 degrees of longitude correspond to one hour of time difference, and 1 degree to four minutes. Places east of Greenwich are ahead in time; places west are behind. A town at 45 degrees east is 45/15 = 3 hours ahead of Greenwich. Nigeria keeps one time zone despite spanning about 12 degrees of longitude, so solar time varies slightly between its eastern and western edges."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Meridian",
+      "definition": "A line of longitude joining the north and south poles."
+     },
+     {
+      "term": "Parallel of latitude",
+      "definition": "A circle of constant latitude, parallel to the equator."
+     },
+     {
+      "term": "Great circle distance",
+      "definition": "The shortest surface distance between two points, along a great circle."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Two places on the equator differ in longitude by 30 degrees. Estimate the distance between them along the equator. Take 1 degree as about 111.7 km.",
+      "steps": [
+       "Distance = 30 x 111.7 km.",
+       "30 x 111.7 = 3351."
+      ],
+      "answer": "About 3351 km"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "How many hours of time difference correspond to 45 degrees of longitude?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "45 / 15 = 3 hours."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Lines of longitude:",
+     "options": [
+      {
+       "id": "a",
+       "text": "Are parallel to the equator"
+      },
+      {
+       "id": "b",
+       "text": "Meet at the poles"
+      },
+      {
+       "id": "c",
+       "text": "Measure distance north of the equator"
+      },
+      {
+       "id": "d",
+       "text": "Never cross the equator"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Meridians converge and meet at both poles."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Places east of Greenwich are ahead in local solar time.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Earth rotates eastwards, so eastern places see the sun earlier."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Binary operations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A binary operation combines two elements to produce another, like addition or a rule invented for the question. Identity and inverse elements generalise the roles of 0 and 1.",
+    "learning_objectives": [
+     "Evaluate defined binary operations",
+     "Test closure, commutativity and associativity",
+     "Find identity and inverse elements"
+    ],
+    "sections": [
+     {
+      "heading": "Defined operations",
+      "body": "A binary operation on a set combines two elements of the set to give an element of the set. Questions define new operations with a symbol, for example a * b = 2a + b. Then 3 * 4 = 2 x 3 + 4 = 10, while 4 * 3 = 2 x 4 + 3 = 11. Because these differ, this operation is not commutative. Read the definition literally and substitute in the correct order; most errors come from swapping a and b."
+     },
+     {
+      "heading": "Properties to test",
+      "body": "Closure means the result stays in the set: whole numbers are closed under addition but not under subtraction. Commutativity means a * b = b * a for all a and b. Associativity means (a * b) * c = a * (b * c). Addition and multiplication of numbers have all three properties; subtraction is neither commutative nor associative. To disprove a property, one counterexample suffices, but to prove it you need general algebra with letters, not just examples."
+     },
+     {
+      "heading": "Identity and inverse",
+      "body": "An identity element e satisfies a * e = e * a = a for every a. For a * b = a + b + 2, we need a + e + 2 = a, so e = -2. The inverse of a is the element a' with a * a' = e. Here a + a' + 2 = -2, so a' = -a - 4; the inverse of 5 is -9. Identity must be found before inverses, and both must belong to the set in question."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Binary operation",
+      "definition": "A rule combining two elements of a set to give an element of the set."
+     },
+     {
+      "term": "Identity element",
+      "definition": "The element e with a * e = e * a = a for all a."
+     },
+     {
+      "term": "Inverse element",
+      "definition": "The element that combines with a to give the identity."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "The operation * is defined by a * b = a + b + 2. Find the identity element and the inverse of 5.",
+      "steps": [
+       "Identity e satisfies a + e + 2 = a, so e = -2.",
+       "Inverse x of 5 satisfies 5 + x + 2 = -2, so x = -9."
+      ],
+      "answer": "Identity -2; inverse of 5 is -9"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "If a * b = ab - 1, find 3 * 4.",
+     "answer_key": {
+      "value": 11
+     },
+     "explanation": "3 x 4 - 1 = 11."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "An operation is commutative if:",
+     "options": [
+      {
+       "id": "a",
+       "text": "a * b = b * a for all a, b"
+      },
+      {
+       "id": "b",
+       "text": "The result is always positive"
+      },
+      {
+       "id": "c",
+       "text": "a * a = a"
+      },
+      {
+       "id": "d",
+       "text": "It has an identity"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Commutativity means the order of the elements does not matter."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Subtraction of whole numbers is commutative.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "For example 5 - 3 = 2 but 3 - 5 = -2."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Financial mathematics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Financial mathematics covers interest, depreciation, hire purchase and profit. Small percentage differences compound into large naira amounts over time.",
+    "learning_objectives": [
+     "Calculate simple and compound interest",
+     "Calculate depreciation",
+     "Compare hire purchase and cash prices"
+    ],
+    "sections": [
+     {
+      "heading": "Simple and compound interest",
+      "body": "Simple interest is I = PRT/100, where P is principal, R the yearly percentage rate and T the time in years. Compound interest adds interest to the principal each period, so the amount after n years is A = P(1 + R/100)^n. ₦200,000 at 5 percent compound interest for two years becomes 200000 x 1.05^2 = ₦220,500. Compound growth is geometric, which is why starting to save early matters so much."
+     },
+     {
+      "heading": "Depreciation",
+      "body": "Depreciation is the fall in value of an asset, such as a generator or motorcycle, over time. With reducing-balance depreciation at R percent yearly, the value after n years is P(1 - R/100)^n. A machine bought for ₦500,000 depreciating at 10 percent yearly is worth 500000 x 0.9^2 = ₦405,000 after two years. Straight-line depreciation instead subtracts the same amount each year. Read the question to see which model is intended."
+     },
+     {
+      "heading": "Hire purchase, profit and loss",
+      "body": "Hire purchase spreads payment: a deposit plus monthly instalments, usually totalling more than the cash price. The extra cost is the hire purchase total minus the cash price. Profit percentage is (profit/cost price) x 100, and loss percentage is (loss/cost price) x 100; percentages are based on cost price unless stated otherwise. A trader buying cloth at ₦8,000 and selling at ₦10,000 makes ₦2,000 profit, which is 25 percent on cost."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Principal",
+      "definition": "The original amount invested or borrowed."
+     },
+     {
+      "term": "Compound interest",
+      "definition": "Interest calculated on the principal plus interest already earned."
+     },
+     {
+      "term": "Depreciation",
+      "definition": "The decrease in value of an asset over time."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find the amount when ₦200,000 is invested at 5 percent per year compound interest for 2 years.",
+      "steps": [
+       "A = P(1 + R/100)^n = 200000 x 1.05^2.",
+       "1.05^2 = 1.1025, so A = ₦220,500."
+      ],
+      "answer": "₦220,500"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the simple interest in naira on ₦50,000 at 10 percent per year for 3 years.",
+     "answer_key": {
+      "value": 15000
+     },
+     "explanation": "I = 50000 x 10 x 3 / 100 = 15000."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Reducing-balance depreciation gives value after n years as:",
+     "options": [
+      {
+       "id": "a",
+       "text": "P(1 + R/100)^n"
+      },
+      {
+       "id": "b",
+       "text": "P(1 - R/100)^n"
+      },
+      {
+       "id": "c",
+       "text": "PRT/100"
+      },
+      {
+       "id": "d",
+       "text": "P - Rn"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Each year the value is multiplied by (1 - R/100)."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "For the same rate over more than one year, compound interest exceeds simple interest.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Compound interest earns interest on previous interest as well."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Coordinate geometry",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Coordinate geometry unites algebra and geometry: lines, distances and circles all become equations you can manipulate and interpret.",
+    "learning_objectives": [
+     "Find distance, midpoint and gradient between points",
+     "Find equations of lines",
+     "Find centre and radius of a circle from its equation"
+    ],
+    "sections": [
+     {
+      "heading": "Points, distance and midpoint",
+      "body": "The distance between (x1, y1) and (x2, y2) is sqrt((x2 - x1)^2 + (y2 - y1)^2), the midpoint is the average of the coordinates, and the gradient is (y2 - y1)/(x2 - x1). Between (1, 2) and (4, 6), the distance is sqrt(9 + 16) = 5, a 3-4-5 triangle. These tools verify geometric claims algebraically, for example showing a triangle is right-angled by checking that side lengths satisfy Pythagoras' theorem."
+     },
+     {
+      "heading": "Equations of lines",
+      "body": "A line through (x1, y1) with gradient m has equation y - y1 = m(x - x1), which rearranges to y = mx + c. Parallel lines share the gradient; perpendicular lines have gradients multiplying to -1. The perpendicular bisector of a segment passes through its midpoint with gradient the negative reciprocal of the segment's gradient. Finding it combines midpoint, gradient and line equation in one routine, common in locus and circle questions where chords' bisectors pass through the centre."
+     },
+     {
+      "heading": "Equation of a circle",
+      "body": "A circle with centre (h, k) and radius r has equation (x - h)^2 + (y - k)^2 = r^2. Expanding gives the general form x^2 + y^2 + 2gx + 2fy + c = 0, with centre (-g, -f) and radius sqrt(g^2 + f^2 - c). Completing the square converts between forms. The circle x^2 + y^2 = 25 has centre the origin and radius 5, and passes through (3, 4) since 9 + 16 = 25."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Perpendicular bisector",
+      "definition": "The line through a segment's midpoint at right angles to it."
+     },
+     {
+      "term": "Centre of a circle",
+      "definition": "The fixed point from which all points on the circle are equidistant."
+     },
+     {
+      "term": "General form",
+      "definition": "x^2 + y^2 + 2gx + 2fy + c = 0 for a circle."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Find the centre and radius of the circle x^2 + y^2 - 6x + 4y - 12 = 0.",
+      "steps": [
+       "Complete the square: (x - 3)^2 + (y + 2)^2 = 12 + 9 + 4 = 25.",
+       "So the centre is (3, -2) and the radius is 5."
+      ],
+      "answer": "Centre (3, -2), radius 5"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Find the radius of the circle x^2 + y^2 = 49.",
+     "answer_key": {
+      "value": 7
+     },
+     "explanation": "r^2 = 49, so r = 7."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The midpoint of (2, 5) and (6, 9) is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "(4, 7)"
+      },
+      {
+       "id": "b",
+       "text": "(8, 14)"
+      },
+      {
+       "id": "c",
+       "text": "(2, 2)"
+      },
+      {
+       "id": "d",
+       "text": "(3, 4)"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "((2 + 6)/2, (5 + 9)/2) = (4, 7)."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The point (3, 4) lies on the circle x^2 + y^2 = 25.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "3^2 + 4^2 = 9 + 16 = 25."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Differentiation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Differentiation finds rates of change and gradients of curves. It describes how fast a quantity is changing at an exact instant.",
+    "learning_objectives": [
+     "Differentiate powers of x",
+     "Find gradients and equations of tangents",
+     "Find stationary points and rates of change"
+    ],
+    "sections": [
+     {
+      "heading": "The power rule",
+      "body": "The derivative of x^n is n x^(n-1): bring the power down and reduce it by one. So the derivative of x^3 is 3x^2, and the derivative of 5x^2 is 10x. Constants differentiate to zero, and sums differentiate term by term. The notation dy/dx means the derivative of y with respect to x. This rule follows from the limit definition of gradient, but at this level you apply it directly and accurately."
+     },
+     {
+      "heading": "Gradients and tangents",
+      "body": "The derivative at a point gives the gradient of the tangent to the curve there. For y = x^3 - 3x, dy/dx = 3x^2 - 3, so at x = 2 the gradient is 12 - 3 = 9. The tangent line then has equation using the point and this gradient. The normal is perpendicular to the tangent, so its gradient is the negative reciprocal. A steep positive gradient means the quantity is increasing rapidly at that point."
+     },
+     {
+      "heading": "Stationary points and rates",
+      "body": "Stationary points occur where dy/dx = 0; for y = x^3 - 3x, 3x^2 - 3 = 0 gives x = 1 or x = -1. The sign of dy/dx either side, or the second derivative, decides maximum or minimum. In applications, if s is displacement over time t, velocity is ds/dt and acceleration is dv/dt. A tank draining in a compound, or a trader's profit changing with price, can be modelled and optimised with derivatives."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Derivative",
+      "definition": "The rate of change of a function, dy/dx."
+     },
+     {
+      "term": "Tangent",
+      "definition": "The straight line touching a curve at a point with the curve's gradient there."
+     },
+     {
+      "term": "Stationary point",
+      "definition": "A point where dy/dx = 0, a maximum, minimum or point of inflection."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "For y = x^3 - 3x, find dy/dx and the gradient at x = 2.",
+      "steps": [
+       "Differentiate term by term: dy/dx = 3x^2 - 3.",
+       "At x = 2, dy/dx = 3 x 4 - 3 = 9."
+      ],
+      "answer": "dy/dx = 3x^2 - 3; gradient 9 at x = 2"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "If y = 5x^2, find dy/dx at x = 3.",
+     "answer_key": {
+      "value": 30
+     },
+     "explanation": "dy/dx = 10x, so at x = 3 it is 30."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The derivative of x^4 is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "x^3"
+      },
+      {
+       "id": "b",
+       "text": "4x^3"
+      },
+      {
+       "id": "c",
+       "text": "4x^5"
+      },
+      {
+       "id": "d",
+       "text": "x^5/5"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Bring the power down: 4x^(4-1) = 4x^3."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "The derivative of a constant is zero.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "A constant does not change, so its rate of change is zero."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Integration/kinematics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Integration reverses differentiation and measures accumulated quantities such as area under a curve and distance travelled from velocity.",
+    "learning_objectives": [
+     "Integrate powers of x",
+     "Evaluate definite integrals as areas",
+     "Use integration and differentiation in kinematics"
+    ],
+    "sections": [
+     {
+      "heading": "Integrating powers",
+      "body": "Integration reverses the power rule: the integral of x^n is x^(n+1)/(n+1) + C, for n not equal to -1. So the integral of 3x^2 + 2 is x^3 + 2x + C. The constant C appears because differentiation destroys constants; a given point on the curve determines C. Check every integral by differentiating your answer: you should recover the original expression. This checking habit prevents most sign and power errors."
+     },
+     {
+      "heading": "Definite integrals and area",
+      "body": "A definite integral from a to b is found by evaluating the antiderivative at b and subtracting its value at a. The integral of 3x^2 + 2 from 0 to 2 is (8 + 4) - 0 = 12. When the curve lies above the x-axis, this equals the area under the curve between the limits. Areas below the axis give negative values, so split the integral at roots when total area is required, taking absolute values of each part."
+     },
+     {
+      "heading": "Kinematics",
+      "body": "For motion in a straight line, displacement s, velocity v and acceleration a satisfy v = ds/dt and a = dv/dt. Integrating reverses this: s is the integral of v with respect to t, and v is the integral of a. If v = 3t^2 + 2 metres per second, then s = t^3 + 2t + C, and starting from the origin gives C = 0. Distance travelled is the area under the velocity-time graph, matching the definite integral."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Antiderivative",
+      "definition": "A function whose derivative is the given function."
+     },
+     {
+      "term": "Definite integral",
+      "definition": "An integral with limits, giving a numerical value such as an area."
+     },
+     {
+      "term": "Displacement",
+      "definition": "Position relative to a fixed origin, with direction; its derivative is velocity."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Evaluate the integral of 3x^2 + 2 from x = 0 to x = 2.",
+      "steps": [
+       "An antiderivative is x^3 + 2x.",
+       "At x = 2: 8 + 4 = 12. At x = 0: 0. Difference is 12."
+      ],
+      "answer": "12"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Evaluate the integral of 2x from x = 0 to x = 1.",
+     "answer_key": {
+      "value": 1
+     },
+     "explanation": "The antiderivative is x^2, giving 1 - 0 = 1."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The integral of x^2 with respect to x is:",
+     "options": [
+      {
+       "id": "a",
+       "text": "2x + C"
+      },
+      {
+       "id": "b",
+       "text": "x^3/3 + C"
+      },
+      {
+       "id": "c",
+       "text": "x^3 + C"
+      },
+      {
+       "id": "d",
+       "text": "x/3 + C"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Increase the power by one and divide by the new power."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Acceleration is the derivative of velocity with respect to time.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "a = dv/dt by definition in kinematics."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Revision/mock",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Revision turns separate topics into examination performance: recall formulas quickly, choose methods under time pressure, and check answers before moving on.",
+    "learning_objectives": [
+     "Plan revision across all topics",
+     "Practise mixed questions under timed conditions",
+     "Check answers with estimation and substitution"
+    ],
+    "sections": [
+     {
+      "heading": "Planning revision",
+      "body": "List every topic from SS1 to SS3 and mark each as confident, shaky or weak using past practice scores. Revise weak topics first with short daily sessions, mixing in confident topics so they stay fresh. Keep a formula sheet you write from memory: index and logarithm laws, quadratic formula, sine and cosine rules, mensuration formulas, AP and GP sums, and calculus rules. Testing yourself, rather than rereading notes, is what makes recall reliable in the examination hall."
+     },
+     {
+      "heading": "Mock examination technique",
+      "body": "In a mock, read all questions first and start with ones you can do, banking marks and confidence. Allocate time roughly by marks, and move on if stuck, returning later with fresh eyes. Show working clearly: method marks reward correct approaches even when arithmetic slips. Attempt every question, since a sensible start may earn marks. After the mock, mark it honestly, classify each lost mark by cause, and target those causes in the next revision session."
+     },
+     {
+      "heading": "Checking and common traps",
+      "body": "Reserve final minutes for checking: substitute solutions back into equations, estimate whether sizes are plausible, and confirm units and required forms, such as surds or three-figure bearings. Common traps include log of a sum, forgetting sector radii in perimeters, using degrees where radians are needed, and rejecting or keeping roots without regard to context. A trader's profit answer in naira that exceeds the selling price, for instance, should trigger an immediate recheck of the percentage base."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Mock examination",
+      "definition": "A practice examination taken under timed, realistic conditions."
+     },
+     {
+      "term": "Method mark",
+      "definition": "A mark awarded for a correct approach, even if the final answer is wrong."
+     },
+     {
+      "term": "Formula sheet",
+      "definition": "A self-written summary of key formulas used for recall practice."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Solve x^2 - 3x - 10 = 0, showing examination-style working.",
+      "steps": [
+       "Factorise: (x - 5)(x + 2) = 0.",
+       "So x = 5 or x = -2. Check: 25 - 15 - 10 = 0 and 4 + 6 - 10 = 0."
+      ],
+      "answer": "x = 5 or x = -2"
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "numeric",
+     "prompt": "Solve 3x + 7 = 22. Give the value of x.",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "3x = 15, so x = 5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "sin(30 degrees) equals:",
+     "options": [
+      {
+       "id": "a",
+       "text": "1"
+      },
+      {
+       "id": "b",
+       "text": "1/2"
+      },
+      {
+       "id": "c",
+       "text": "sqrt(3)/2"
+      },
+      {
+       "id": "d",
+       "text": "0"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "The exact value of sin(30 degrees) is 1/2."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "Checking answers by substitution can reveal arithmetic errors.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Substituting back tests whether the answer satisfies the original equation."
+    }
+   ]
+  }
+ ]
+}

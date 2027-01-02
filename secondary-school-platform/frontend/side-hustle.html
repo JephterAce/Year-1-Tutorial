@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Side Hustle — Think Tank</title><style>body{font-family:system-ui;margin:0;background:#f4fbf0;color:#10281a}main{max-width:720px;margin:auto;padding:20px}.card{background:#fff;border:2px solid #73c219;border-radius:18px;padding:18px;margin:14px 0}button{background:#73c219;border:0;border-radius:12px;padding:13px 18px;font-weight:800;width:100%}input{width:100%;padding:12px;margin:6px 0 12px;border:1px solid #bbb;border-radius:10px;box-sizing:border-box}.big{font-size:32px;font-weight:900}</style></head>
+<body><main><h1>Side Hustle</h1>
+<p><b>Earn 10% of a friend's first verified payment.</b> You earn even if you are not currently subscribed.</p>
+<div class="card"><h2>Step 1: Share your link</h2><p id="link">Loading...</p><button id="copy">Copy my Side Hustle link</button><p id="friends"></p></div>
+<div class="card"><h2>Step 2: Watch your wallet</h2><p class="big" id="avail">₦0</p><p id="held"></p><p>Money is held 7 days after your friend pays (21 days if flagged for checks), then it becomes available.</p></div>
+<div class="card"><h2>Step 3: Save bank details</h2><label>Bank name<input id="bank"></label><label>Account number<input id="acct" inputmode="numeric"></label><label>Account name<input id="name"></label><button id="save">Save bank details</button></div>
+<div class="card"><h2>Step 4: Request payout</h2><p>Minimum ₦2,000. Maximum ₦50,000 per request.</p><button id="pay">Request payout</button><p id="msg" aria-live="polite"></p><div id="payouts"></div></div>
+<p><a href="/">Back to Think Tank home</a></p></main>
+<script>
+const csrf=()=>document.cookie.match(/learnwise_csrf=([^;]+)/)?.[1]||'';
+const money=k=>'₦'+(k/100).toLocaleString();
+async function load(){const r=await fetch('/api/v1/side-hustle/wallet',{credentials:'same-origin'});const d=await r.json();
+ if(!r.ok){document.getElementById('link').textContent=d.message||'Sign in first.';return}
+ const url=location.origin+d.share_path;document.getElementById('link').textContent=url;
+ document.getElementById('copy').onclick=()=>navigator.clipboard.writeText(url);
+ document.getElementById('friends').textContent=d.friends_joined+' friend(s) joined with your link.';
+ document.getElementById('avail').textContent=money(d.available_kobo)+' available';
+ document.getElementById('held').textContent=money(d.held_kobo)+' still on hold. '+money(d.paid_kobo)+' paid to you so far.'+(d.frozen?' Wallet frozen: '+(d.freeze_reason||''):'');
+ bank.value=d.bank.bank_name||'';acct.value=d.bank.account_number||'';name.value=d.bank.account_name||'';
+ payouts.innerHTML=(d.payouts||[]).map(p=>'<p>'+money(p.amount_kobo)+' — '+p.status+'</p>').join('');}
+async function post(u,b){const r=await fetch(u,{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json','X-CSRF-Token':csrf()},body:JSON.stringify(b)});const d=await r.json();msg.textContent=d.message||(r.ok?'Done.':'Something went wrong.');load()}
+save.onclick=()=>post('/api/v1/side-hustle/bank',{bank_name:bank.value,account_number:acct.value,account_name:name.value});
+pay.onclick=()=>post('/api/v1/side-hustle/payout',{});
+load();
+</script></body></html>

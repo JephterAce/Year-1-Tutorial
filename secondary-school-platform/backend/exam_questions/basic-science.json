@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Basic Science",
+  "subject_slug": "basic-science",
+  "questions": [
+    {
+      "id": "bs-bece-001",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS1",
+      "topic": "Living and Non-living Things",
+      "prompt": "Plants are important because they produce ___.",
+      "options": [
+        "Oxygen",
+        "Plastic",
+        "Iron",
+        "Petrol"
+      ],
+      "answer_index": 0,
+      "explanation": "Photosynthesis releases oxygen."
+    },
+    {
+      "id": "bs-bece-002",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS1",
+      "topic": "Cells and Microscopes",
+      "prompt": "Energy release occurs mainly in ___.",
+      "options": [
+        "Mitochondria",
+        "Chloroplast",
+        "Wall",
+        "Vacuole"
+      ],
+      "answer_index": 0,
+      "explanation": "Mitochondria respire."
+    },
+    {
+      "id": "bs-bece-003",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS1",
+      "topic": "Classification of Living Things",
+      "prompt": "Which is a mammal?",
+      "options": [
+        "Shark",
+        "Bat",
+        "Ostrich",
+        "Frog"
+      ],
+      "answer_index": 1,
+      "explanation": "Bats suckle young."
+    },
+    {
+      "id": "bs-bece-004",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS1",
+      "topic": "Human Body Systems Overview",
+      "prompt": "Coordination is by ___ system.",
+      "options": [
+        "Digestive",
+        "Nervous",
+        "Skeletal",
+        "Excretory"
+      ],
+      "answer_index": 1,
+      "explanation": "Nerves coordinate."
+    },
+    {
+      "id": "bs-bece-005",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS1",
+      "topic": "Food and Nutrition",
+      "prompt": "Which is balanced?",
+      "options": [
+        "Rice only",
+        "Rice, beans, vegetables, fish",
+        "Garri and sugar",
+        "Bread and butter only"
+      ],
+      "answer_index": 1,
+      "explanation": "It has all classes."
+    },
+    {
+      "id": "bs-bece-006",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS1",
+      "topic": "States of Matter",
+      "prompt": "Perfume spreading shows ___.",
+      "options": [
+        "Diffusion",
+        "Freezing",
+        "Melting",
+        "Compression"
+      ],
+      "answer_index": 0,
+      "explanation": "Particles diffuse."
+    },
+    {
+      "id": "bs-bece-007",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS1",
+      "topic": "Energy Forms and Transformations",
+      "prompt": "Energy is ___.",
+      "options": [
+        "Created",
+        "Destroyed",
+        "Conserved",
+        "Lost completely"
+      ],
+      "answer_index": 2,
+      "explanation": "It changes form."
+    },
+    {
+      "id": "bs-bece-008",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS1",
+      "topic": "Water and Air",
+      "prompt": "Most abundant gas in air is ___.",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "answer_index": 1,
+      "explanation": "Nitrogen 78 percent."
+    },
+    {
+      "id": "bs-bece-009",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS1",
+      "topic": "Soil and Farming",
+      "prompt": "Legumes improve soil by fixing ___.",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon",
+        "Iron"
+      ],
+      "answer_index": 0,
+      "explanation": "Root bacteria fix nitrogen."
+    },
+    {
+      "id": "bs-bece-010",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS1",
+      "topic": "Personal Hygiene and Disease Prevention",
+      "prompt": "Cholera spreads mainly through ___.",
+      "options": [
+        "Air",
+        "Contaminated water",
+        "Mosquito",
+        "Touch only"
+      ],
+      "answer_index": 1,
+      "explanation": "Unsafe water spreads cholera."
+    },
+    {
+      "id": "bs-bece-011",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS2",
+      "topic": "Photosynthesis and Plant Nutrition",
+      "prompt": "Magnesium is needed for ___.",
+      "options": [
+        "Chlorophyll",
+        "Roots only",
+        "Flowers",
+        "Seeds"
+      ],
+      "answer_index": 0,
+      "explanation": "Magnesium in chlorophyll."
+    },
+    {
+      "id": "bs-bece-012",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS2",
+      "topic": "Respiration and Breathing",
+      "prompt": "Inhaling diaphragm ___.",
+      "options": [
+        "Relaxes upward",
+        "Contracts and flattens",
+        "Stops",
+        "Disappears"
+      ],
+      "answer_index": 1,
+      "explanation": "It flattens increasing volume."
+    },
+    {
+      "id": "bs-bece-013",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS2",
+      "topic": "Digestion and Enzymes",
+      "prompt": "Absorption mainly occurs in ___.",
+      "options": [
+        "Stomach",
+        "Small intestine",
+        "Oesophagus",
+        "Mouth"
+      ],
+      "answer_index": 1,
+      "explanation": "Villi absorb nutrients."
+    },
+    {
+      "id": "bs-bece-014",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS2",
+      "topic": "Reproduction in Plants",
+      "prompt": "Asexual offspring are ___.",
+      "options": [
+        "Varied",
+        "Identical clones",
+        "Always taller",
+        "Sterile"
+      ],
+      "answer_index": 1,
+      "explanation": "Clones of parent."
+    },
+    {
+      "id": "bs-bece-015",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS2",
+      "topic": "Acids, Bases and Indicators",
+      "prompt": "Which is acidic?",
+      "options": [
+        "Soap",
+        "Lemon juice",
+        "Ash solution",
+        "Pure water"
+      ],
+      "answer_index": 1,
+      "explanation": "Lemon contains citric acid."
+    },
+    {
+      "id": "bs-bece-016",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS2",
+      "topic": "Heat and Temperature",
+      "prompt": "Expansion gaps are left in ___.",
+      "options": [
+        "Paper",
+        "Railway lines",
+        "Water",
+        "Glass only"
+      ],
+      "answer_index": 1,
+      "explanation": "Rails expand in heat."
+    },
+    {
+      "id": "bs-bece-017",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS2",
+      "topic": "Light and Reflection",
+      "prompt": "Lateral inversion means ___.",
+      "options": [
+        "Upside down",
+        "Left-right reversal",
+        "Smaller",
+        "Blurred"
+      ],
+      "answer_index": 1,
+      "explanation": "Mirror reverses left right."
+    },
+    {
+      "id": "bs-bece-018",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS2",
+      "topic": "Sound",
+      "prompt": "Echo is due to ___.",
+      "options": [
+        "Refraction",
+        "Reflection",
+        "Absorption",
+        "Diffraction only"
+      ],
+      "answer_index": 1,
+      "explanation": "Sound reflects."
+    },
+    {
+      "id": "bs-bece-019",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS2",
+      "topic": "Electricity Basics",
+      "prompt": "Good insulator is ___.",
+      "options": [
+        "Copper",
+        "Iron",
+        "Plastic",
+        "Aluminium"
+      ],
+      "answer_index": 2,
+      "explanation": "Plastic insulates."
+    },
+    {
+      "id": "bs-bece-020",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS2",
+      "topic": "Ecosystems and Food Chains",
+      "prompt": "Removing predators may cause prey to ___.",
+      "options": [
+        "Decrease",
+        "Increase excessively",
+        "Vanish instantly",
+        "Become producers"
+      ],
+      "answer_index": 1,
+      "explanation": "Prey multiply unchecked."
+    },
+    {
+      "id": "bs-bece-021",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS3",
+      "topic": "Human Reproduction and Adolescent Health",
+      "prompt": "HIV can spread through ___.",
+      "options": [
+        "Hugging",
+        "Infected blood",
+        "Sharing food",
+        "Mosquitoes"
+      ],
+      "answer_index": 1,
+      "explanation": "Blood and sexual fluids."
+    },
+    {
+      "id": "bs-bece-022",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS3",
+      "topic": "Genetics and Heredity Basics",
+      "prompt": "Sex of child determined mainly by ___.",
+      "options": [
+        "Mother",
+        "Father sperm",
+        "Food",
+        "Temperature"
+      ],
+      "answer_index": 1,
+      "explanation": "X or Y sperm."
+    },
+    {
+      "id": "bs-bece-023",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS3",
+      "topic": "Microorganisms and Disease",
+      "prompt": "Vaccination prevents disease by building ___.",
+      "options": [
+        "Immunity",
+        "Muscle",
+        "Appetite",
+        "Blood"
+      ],
+      "answer_index": 0,
+      "explanation": "Immune memory."
+    },
+    {
+      "id": "bs-bece-024",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS3",
+      "topic": "Chemical Reactions and Equations",
+      "prompt": "Atoms in reaction are ___.",
+      "options": [
+        "Created",
+        "Destroyed",
+        "Conserved",
+        "Doubled"
+      ],
+      "answer_index": 2,
+      "explanation": "Mass conserved."
+    },
+    {
+      "id": "bs-bece-025",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS3",
+      "topic": "Atoms, Elements and Compounds",
+      "prompt": "Atomic number equals number of ___.",
+      "options": [
+        "Neutrons",
+        "Protons",
+        "Electrons only",
+        "Atoms"
+      ],
+      "answer_index": 1,
+      "explanation": "Protons define element."
+    },
+    {
+      "id": "bs-bece-026",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS3",
+      "topic": "Forces, Motion and Friction",
+      "prompt": "Lubricant effect on friction is ___.",
+      "options": [
+        "Increase",
+        "Reduce",
+        "No change",
+        "Reverse gravity"
+      ],
+      "answer_index": 1,
+      "explanation": "Oil reduces friction."
+    },
+    {
+      "id": "bs-bece-027",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS3",
+      "topic": "Magnetism and Electromagnetism",
+      "prompt": "Compass needle points ___.",
+      "options": [
+        "East",
+        "North-south",
+        "Up",
+        "Random"
+      ],
+      "answer_index": 1,
+      "explanation": "Earth field aligns it."
+    },
+    {
+      "id": "bs-bece-028",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS3",
+      "topic": "Refraction, Lenses and the Eye",
+      "prompt": "Refraction caused by change in ___.",
+      "options": [
+        "Colour",
+        "Speed of light",
+        "Mass",
+        "Temperature only"
+      ],
+      "answer_index": 1,
+      "explanation": "Speed changes bending."
+    },
+    {
+      "id": "bs-bece-029",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS3",
+      "topic": "Environmental Pollution and Conservation",
+      "prompt": "Recycling helps by ___.",
+      "options": [
+        "Wasting resources",
+        "Conserving materials",
+        "Increasing pollution",
+        "Burning plastic"
+      ],
+      "answer_index": 1,
+      "explanation": "Saves raw materials."
+    },
+    {
+      "id": "bs-bece-030",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS3",
+      "topic": "Renewable Energy and Climate",
+      "prompt": "Climate adaptation example is ___.",
+      "options": [
+        "Deforestation",
+        "Drought-resistant crops",
+        "Burning waste",
+        "Blocking drains"
+      ],
+      "answer_index": 1,
+      "explanation": "Crops withstand drought."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Think Tank Analytics</title><style>body{font-family:system-ui;margin:0;background:#f6f7fb;color:#14213d}main{max-width:980px;margin:auto;padding:20px}.card{background:#fff;border-radius:16px;padding:18px;margin:14px 0;box-shadow:0 2px 12px #0001}table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #eee;text-align:left}.pill{display:inline-block;background:#eef;padding:4px 9px;border-radius:99px;margin:3px}button{background:#14213d;color:#fff;border:0;padding:10px 14px;border-radius:10px}</style></head>
+<body><main><h1>Think Tank analytics</h1><p>Compressed, ranked and brief: who our students are, what they struggle with, how they learn, who may expire soon.</p>
+<p><button onclick="load(7)">7 days</button> <button onclick="load(30)">30 days</button> <a href="/admin/suggestions">Suggestions</a></p>
+<section class="card"><h2>Brief</h2><p id="brief">Loading...</p><div id="behaviour"></div></section>
+<section class="card"><h2>Ranked</h2><div id="ranked"></div></section></main>
+<script>const e=s=>String(s??"").replace(/[&<>\"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const list=(title,rows)=>"<h3>"+e(title)+"</h3>"+((rows||[]).map(r=>`<span class="pill">#${r.rank} ${e(r.label)}: ${r.count}</span>`).join("")||"<p>None yet.</p>");
+async function load(days){const r=await fetch("/api/v1/admin/analytics/summary?days="+days,{credentials:"same-origin"});const d=await r.json();
+brief.textContent=d.brief||d.error;const b=d.behaviour||{};
+behaviour.innerHTML=`<p>Topics opened <b>${b.topics_opened||0}</b> · Audio played <b>${b.audio_played||0}</b> · Tests <b>${b.tests_completed||0}</b> · Avg quiz <b>${b.average_quiz_percent??"—"}%</b> · Active student-days <b>${b.active_student_days||0}</b> · Expiring in 7 days <b>${d.expiring_within_7_days||0}</b></p>`;
+ranked.innerHTML=list("Top weak subjects",d.top_weak_subjects)+list("States",d.by_state)+list("Schools",d.by_school)+list("Target exams",d.by_target_exam)+list("Referral sources",d.by_referral_source)
++"<h3>Classes</h3>"+Object.entries(d.by_class||{}).map(([a,n])=>`<span class="pill">${e(a)}: ${n}</span>`).join("");}
+load(30);</script></body></html>

@@ -1,0 +1,4301 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Social Studies",
+ "subject_slug": "social-studies",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Meaning and Scope of Social Studies",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Social Studies helps us understand people, society and environment, and how to live responsibly as Nigerian citizens.",
+    "learning_objectives": [
+     "Define Social Studies and its scope",
+     "Explain importance to individuals society",
+     "Identify sources methods studying society"
+    ],
+    "sections": [
+     {
+      "heading": "Meaning scope",
+      "body": "Social Studies integrates history geography civics economics sociology studying human relationships environment. Topics family culture government resources rights responsibilities. It prepares learners solve social problems participate community. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Importance",
+      "body": "Develops national unity tolerance critical thinking map skills awareness rights duties. Helps understand diversity prevent conflict, choose careers, protect environment, participate elections community development. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sources methods",
+      "body": "Observation interviews questionnaires maps documents artefacts oral tradition statistics field trips. Evidence checked multiple sources bias recognised. Projects survey local problems propose solutions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Social Studies",
+      "definition": "Study people society environment relationships."
+     },
+     {
+      "term": "Citizen",
+      "definition": "Legal member country rights duties."
+     },
+     {
+      "term": "Fieldwork",
+      "definition": "Collecting information outside classroom."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Survey school waste problem method?",
+     "steps": [
+      "Observe locations",
+      "Questionnaire pupils",
+      "Analyse propose bins"
+     ],
+     "answer": "Fieldwork evidence solution."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Survey school waste problem method?",
+      "steps": [
+       "Observe locations",
+       "Questionnaire pupils",
+       "Analyse propose bins"
+      ],
+      "answer": "Fieldwork evidence solution."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Social Studies mainly studies ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rocks only"
+      },
+      {
+       "id": "b",
+       "text": "People society environment"
+      },
+      {
+       "id": "c",
+       "text": "Plants only"
+      },
+      {
+       "id": "d",
+       "text": "Numbers"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Human society focus."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Primary source example is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Eyewitness account"
+      },
+      {
+       "id": "b",
+       "text": "Textbook summary"
+      },
+      {
+       "id": "c",
+       "text": "Novel"
+      },
+      {
+       "id": "d",
+       "text": "Film"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Direct evidence."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Social Studies promotes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tribal hatred"
+      },
+      {
+       "id": "b",
+       "text": "National unity tolerance"
+      },
+      {
+       "id": "c",
+       "text": "Isolation"
+      },
+      {
+       "id": "d",
+       "text": "Ignorance"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Unity understanding."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Family and Kinship",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Family is first social group where children learn language values care, with kinship ties extending across Nigerian communities.",
+    "learning_objectives": [
+     "Define family types functions",
+     "Explain kinship marriage systems basics",
+     "Describe responsibilities family members"
+    ],
+    "sections": [
+     {
+      "heading": "Family types",
+      "body": "Nuclear parents children, extended relatives grandparents uncles cousins common Nigeria support childcare ceremonies. Single-parent blended families exist. Family provides affection shelter food socialisation identity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Kinship marriage",
+      "body": "Kinship blood marriage adoption relationships clan lineage. Marriage customs vary ethnic religious civil, bride wealth dowry ceremonies consent important. Extended kin obligations assistance funerals weddings naming. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Responsibilities",
+      "body": "Parents provide care education protection guidance; children obey respect help chores study. Elderly cared respected. Communication budgeting conflict resolution strengthen family. Child abuse neglect harmful report. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Nuclear family",
+      "definition": "Parents and children."
+     },
+     {
+      "term": "Extended family",
+      "definition": "Relatives beyond nuclear family."
+     },
+     {
+      "term": "Kinship",
+      "definition": "Relationship blood marriage adoption."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Extended family helps orphaned child how?",
+     "steps": [
+      "Relatives shelter",
+      "School fees support",
+      "Emotional care"
+     ],
+     "answer": "Kin support welfare."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Extended family helps orphaned child how?",
+      "steps": [
+       "Relatives shelter",
+       "School fees support",
+       "Emotional care"
+      ],
+      "answer": "Kin support welfare."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Nuclear family consists ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Parents children"
+      },
+      {
+       "id": "b",
+       "text": "Whole village"
+      },
+      {
+       "id": "c",
+       "text": "Cousins only"
+      },
+      {
+       "id": "d",
+       "text": "Friends"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Immediate family."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Family first agent of ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Socialisation"
+      },
+      {
+       "id": "b",
+       "text": "Government"
+      },
+      {
+       "id": "c",
+       "text": "Trade"
+      },
+      {
+       "id": "d",
+       "text": "War"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Learns values."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Kinship by marriage is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Affinity"
+      },
+      {
+       "id": "b",
+       "text": "Blood only"
+      },
+      {
+       "id": "c",
+       "text": "Adoption only"
+      },
+      {
+       "id": "d",
+       "text": "Friendship"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Marriage relationship."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Culture and Cultural Diversity in Nigeria",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nigeria rich cultures languages foods dress festivals music reflect hundreds ethnic groups united one nation.",
+    "learning_objectives": [
+     "Define culture components",
+     "Identify Nigerian cultural groups practices",
+     "Explain cultural tolerance preservation"
+    ],
+    "sections": [
+     {
+      "heading": "Culture components",
+      "body": "Material culture houses tools dress food; non-material language beliefs values norms arts. Culture learned shared transmitted generations changes contact technology urbanisation. Ethnic groups Hausa Yoruba Igbo Ijaw Tiv Kanuri many others. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Diversity practices",
+      "body": "Languages greetings marriage festivals Durbar Osun-Osogbo Argungu fishing Eyo masquerade new yam. Foods tuwo amala akpu pepper soup. Dress agbada isiagu babban riga wrappers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Tolerance preservation",
+      "body": "Respect differences avoid stereotypes ethnic religious discrimination. Museums festivals language teaching documentation preserve heritage. National unity through NYSC intermarriage trade shared institutions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Culture",
+      "definition": "Way of life people."
+     },
+     {
+      "term": "Ethnic group",
+      "definition": "People shared language ancestry culture."
+     },
+     {
+      "term": "Cultural diversity",
+      "definition": "Variety cultures society."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Promote tolerance multicultural school action?",
+     "steps": [
+      "Cultural day",
+      "Learn greetings",
+      "Respect festivals"
+     ],
+     "answer": "Celebrate diversity respectfully."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Promote tolerance multicultural school action?",
+      "steps": [
+       "Cultural day",
+       "Learn greetings",
+       "Respect festivals"
+      ],
+      "answer": "Celebrate diversity respectfully."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Material culture example is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Belief"
+      },
+      {
+       "id": "b",
+       "text": "Dress"
+      },
+      {
+       "id": "c",
+       "text": "Value"
+      },
+      {
+       "id": "d",
+       "text": "Language"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Physical object."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Argungu festival associated ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fishing"
+      },
+      {
+       "id": "b",
+       "text": "Yam"
+      },
+      {
+       "id": "c",
+       "text": "Masquerade"
+      },
+      {
+       "id": "d",
+       "text": "Durbar"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Fishing festival Kebbi."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Culture is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Inherited biologically"
+      },
+      {
+       "id": "b",
+       "text": "Learned shared"
+      },
+      {
+       "id": "c",
+       "text": "Fixed never changes"
+      },
+      {
+       "id": "d",
+       "text": "Individual only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Social learning."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Socialisation and Its Agents",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Socialisation teaches norms values roles enabling children fit society, through family school peers religion media.",
+    "learning_objectives": [
+     "Define socialisation norms values",
+     "Identify agents socialisation roles",
+     "Explain positive negative peer media influence"
+    ],
+    "sections": [
+     {
+      "heading": "Socialisation meaning",
+      "body": " lifelong process learning behaviour expectations society. Norms rules behaviour, values beliefs good desirable, roles expected positions student prefect parent. Sanctions rewards punishments enforce conformity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Agents",
+      "body": "Family first language manners religion. School knowledge discipline citizenship. Peer group friendship trends. Religious institutions morality. Media information entertainment models. Government laws. Each influences identity choices. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Influences",
+      "body": "Positive peers encourage study sports honesty; negative pressure drugs cultism truancy. Media educates connects but misinformation addiction harmful content risks. Critical thinking parental guidance balance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Socialisation",
+      "definition": "Learning norms values society."
+     },
+     {
+      "term": "Norm",
+      "definition": "Accepted rule behaviour."
+     },
+     {
+      "term": "Peer group",
+      "definition": "People similar age status."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Resist negative peer pressure strategy?",
+     "steps": [
+      "Choose good friends",
+      "Say no confidently",
+      "Seek adult support"
+     ],
+     "answer": "Firm values support."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Resist negative peer pressure strategy?",
+      "steps": [
+       "Choose good friends",
+       "Say no confidently",
+       "Seek adult support"
+      ],
+      "answer": "Firm values support."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "First socialisation agent is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "School"
+      },
+      {
+       "id": "b",
+       "text": "Family"
+      },
+      {
+       "id": "c",
+       "text": "Media"
+      },
+      {
+       "id": "d",
+       "text": "Government"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Family earliest."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Norm means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Law court"
+      },
+      {
+       "id": "b",
+       "text": "Accepted behaviour rule"
+      },
+      {
+       "id": "c",
+       "text": "Festival"
+      },
+      {
+       "id": "d",
+       "text": "Value only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Social rule."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Peer pressure can be ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Positive negative"
+      },
+      {
+       "id": "b",
+       "text": "Always bad"
+      },
+      {
+       "id": "c",
+       "text": "Always good"
+      },
+      {
+       "id": "d",
+       "text": "Irrelevant"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Both effects."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Citizenship: Rights and Responsibilities",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Citizenship gives rights protection participation, balanced responsibilities obeying laws contributing national development.",
+    "learning_objectives": [
+     "Define citizen ways acquiring citizenship",
+     "List fundamental rights responsibilities",
+     "Explain respecting rights others"
+    ],
+    "sections": [
+     {
+      "heading": "Citizenship",
+      "body": "Citizen legal member state. Nigerian citizenship birth descent registration naturalisation conditions constitution. Dual citizenship rules specific. Citizens vote passport protection abroad. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Rights",
+      "body": "Life dignity liberty fair hearing privacy expression association movement religion property education healthcare aspirations. Rights limited prevent harming others public order. Courts enforce fundamental rights. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Responsibilities",
+      "body": "Obey laws pay tax vote protect public property environment respect others assist security, participate community, honest work. Rights responsibilities balance democratic society. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Citizenship",
+      "definition": "Legal membership state."
+     },
+     {
+      "term": "Fundamental rights",
+      "definition": "Basic freedoms protected constitution."
+     },
+     {
+      "term": "Responsibility",
+      "definition": "Duty expected citizen."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Right expression limit example?",
+     "steps": [
+      "Inciting violence",
+      "Peaceful opinion",
+      "Newspaper report",
+      "Debate",
+      "0"
+     ],
+     "answer": "Harm others limits."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Right expression limit example?",
+      "steps": [
+       "Inciting violence",
+       "Peaceful opinion",
+       "Newspaper report",
+       "Debate",
+       "0"
+      ],
+      "answer": "Harm others limits."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Citizenship by birth based ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Place parents"
+      },
+      {
+       "id": "b",
+       "text": "Wealth"
+      },
+      {
+       "id": "c",
+       "text": "Religion"
+      },
+      {
+       "id": "d",
+       "text": "Language"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Constitution provisions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Responsibility citizen includes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tax evasion"
+      },
+      {
+       "id": "b",
+       "text": "Obey laws"
+      },
+      {
+       "id": "c",
+       "text": "Destroy property"
+      },
+      {
+       "id": "d",
+       "text": "Bribery"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Law obedience."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Right to fair hearing means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Punish without trial"
+      },
+      {
+       "id": "b",
+       "text": "Court listen both sides"
+      },
+      {
+       "id": "c",
+       "text": "No lawyer"
+      },
+      {
+       "id": "d",
+       "text": "Secret prison"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Due process."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Nigerian Peoples and Early History",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Early Nigerian societies kingdoms empires developed trade agriculture art governance before colonial rule.",
+    "learning_objectives": [
+     "Identify early kingdoms empires locations",
+     "Explain achievements Nok Ife Benin Hausa Kanem-Borno Oyo",
+     "Use historical sources evidence"
+    ],
+    "sections": [
+     {
+      "heading": "Early societies",
+      "body": "Nok terracotta iron working central Nigeria. Ife art kingship Yoruba. Benin bronze palace Oba. Hausa city-states trade Islam. Kanem-Borno empire Lake Chad. Oyo empire cavalry Alaafin. Igbo village republics Nri. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Achievements",
+      "body": "Art bronze terracotta, trade trans-Saharan coastal, agriculture, governance checks balances, religion scholarship Timbuktu links, military organisation. Societies interacted migration commerce diplomacy conflict. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sources",
+      "body": "Oral tradition archaeology artefacts written Arabic European records linguistics. Historians corroborate bias dating. Heritage preservation museums sites education identity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Kingdom",
+      "definition": "State ruled king queen."
+     },
+     {
+      "term": "Artefact",
+      "definition": "Object made humans past."
+     },
+     {
+      "term": "Oral tradition",
+      "definition": "History passed spoken accounts."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Benin bronzes evidence achievement?",
+     "steps": [
+      "Metal casting skill",
+      "Palace art",
+      "Trade wealth"
+     ],
+     "answer": "Advanced artistry organisation."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Benin bronzes evidence achievement?",
+      "steps": [
+       "Metal casting skill",
+       "Palace art",
+       "Trade wealth"
+      ],
+      "answer": "Advanced artistry organisation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Nok culture known ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Terracotta iron"
+      },
+      {
+       "id": "b",
+       "text": "Pyramids"
+      },
+      {
+       "id": "c",
+       "text": "Ships"
+      },
+      {
+       "id": "d",
+       "text": "Glass towers"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Terracotta figures."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Kanem-Borno located around ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Lake Chad"
+      },
+      {
+       "id": "b",
+       "text": "Niger Delta"
+      },
+      {
+       "id": "c",
+       "text": "Jos Plateau"
+      },
+      {
+       "id": "d",
+       "text": "Cross River"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "North-east empire."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Oyo ruler title ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Oba"
+      },
+      {
+       "id": "b",
+       "text": "Alaafin"
+      },
+      {
+       "id": "c",
+       "text": "Emir"
+      },
+      {
+       "id": "d",
+       "text": "Sultan"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Alaafin Oyo."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Environment and Human Activities",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Environment provides resources livelihoods, while human activities can improve degrade land water air.",
+    "learning_objectives": [
+     "Define environment types components",
+     "Explain human activities effects",
+     "Describe environmental protection practices"
+    ],
+    "sections": [
+     {
+      "heading": "Environment",
+      "body": "Physical environment land water air climate; social built environment homes roads institutions. Resources renewable non-renewable support farming fishing mining industry settlement transport. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Human effects",
+      "body": "Farming irrigation improve food but deforestation overgrazing erosion desertification. Urbanisation jobs services congestion pollution waste flooding. Mining revenue land degradation water contamination. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Protection",
+      "body": "Tree planting waste management recycling clean energy controlled grazing reclamation laws environmental education. Sustainable development balances needs conservation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Environment",
+      "definition": "Surroundings living non-living."
+     },
+     {
+      "term": "Sustainable development",
+      "definition": "Meeting needs preserving future."
+     },
+     {
+      "term": "Desertification",
+      "definition": "Land becoming desert-like."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Blocked drains flooding school solution?",
+     "steps": [
+      "Clear drains",
+      "Proper waste bins",
+      "Sensitise community"
+     ],
+     "answer": "Waste management drainage."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Blocked drains flooding school solution?",
+      "steps": [
+       "Clear drains",
+       "Proper waste bins",
+       "Sensitise community"
+      ],
+      "answer": "Waste management drainage."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Renewable resource is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Solar energy"
+      },
+      {
+       "id": "b",
+       "text": "Coal"
+      },
+      {
+       "id": "c",
+       "text": "Oil"
+      },
+      {
+       "id": "d",
+       "text": "Natural gas"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Replenished naturally."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Deforestation leads ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Erosion"
+      },
+      {
+       "id": "b",
+       "text": "More soil"
+      },
+      {
+       "id": "c",
+       "text": "Cleaner air"
+      },
+      {
+       "id": "d",
+       "text": "Rain always"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Soil exposure."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Built environment example ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "River"
+      },
+      {
+       "id": "b",
+       "text": "Road"
+      },
+      {
+       "id": "c",
+       "text": "Forest"
+      },
+      {
+       "id": "d",
+       "text": "Mountain"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Human made."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Maps, Globes and Direction",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Maps globes represent Earth locations; scale symbols direction help navigate Nigeria and world.",
+    "learning_objectives": [
+     "Distinguish map globe types",
+     "Use compass direction scale symbols",
+     "Locate places latitude longitude basics"
+    ],
+    "sections": [
+     {
+      "heading": "Maps globes",
+      "body": "Globe spherical model accurate shape tilted axis. Map flat representation distortion scale symbols legend title north arrow. Political physical road thematic maps purposes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Direction scale",
+      "body": "Cardinal north south east west, intermediate NE SE SW NW compass. Scale verbal ratio linear convert map ground distance. Symbols blue water green vegetation brown highland settlement dots. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Coordinates",
+      "body": "Latitude horizontal equator 0, longitude vertical Greenwich meridian. Nigeria roughly latitude 4-14N longitude3-15E. Grid references locate features. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Map",
+      "definition": "Flat representation Earth surface."
+     },
+     {
+      "term": "Scale",
+      "definition": "Ratio map ground distance."
+     },
+     {
+      "term": "Legend",
+      "definition": "Key explaining map symbols."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Map scale1cm=10km distance4cm ground?",
+     "steps": [
+      "4x10",
+      "40km",
+      "Convert"
+     ],
+     "answer": "40 kilometres."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Map scale1cm=10km distance4cm ground?",
+      "steps": [
+       "4x10",
+       "40km",
+       "Convert"
+      ],
+      "answer": "40 kilometres."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Globe advantage is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Portable flat"
+      },
+      {
+       "id": "b",
+       "text": "True shape Earth"
+      },
+      {
+       "id": "c",
+       "text": "Detailed street"
+      },
+      {
+       "id": "d",
+       "text": "Cheap paper"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Spherical model."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Opposite north-east is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "South-west"
+      },
+      {
+       "id": "b",
+       "text": "North-west"
+      },
+      {
+       "id": "c",
+       "text": "South-east"
+      },
+      {
+       "id": "d",
+       "text": "West"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Reverse direction."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Blue on map usually ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Forest"
+      },
+      {
+       "id": "b",
+       "text": "Water"
+      },
+      {
+       "id": "c",
+       "text": "Desert"
+      },
+      {
+       "id": "d",
+       "text": "Mountain"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Water symbol."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Community Development",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Community development improves welfare through collective action government NGOs self-help projects.",
+    "learning_objectives": [
+     "Define community development needs",
+     "Identify agents development projects",
+     "Explain participation maintenance projects"
+    ],
+    "sections": [
+     {
+      "heading": "Meaning needs",
+      "body": "Community people shared area interests. Development improves water roads schools health electricity sanitation livelihoods. Needs assessment prioritises urgent feasible projects resources. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Agents",
+      "body": "Community self-help labour contributions, local state federal government, NGOs donors, traditional religious leaders, private companies corporate responsibility. Town unions diaspora fund projects. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Participation",
+      "body": "Inclusive planning women youth disabled, transparency funds, maintenance committees user fees skills. Projects fail imposed without ownership. Volunteer sanitation security education. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Community",
+      "definition": "People shared area interests."
+     },
+     {
+      "term": "Self-help",
+      "definition": "Community contributing own development."
+     },
+     {
+      "term": "NGO",
+      "definition": "Non-governmental organisation."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Borehole project sustainability plan?",
+     "steps": [
+      "Community committee",
+      "Maintenance fund",
+      "Train caretaker"
+     ],
+     "answer": "Ownership maintenance."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Borehole project sustainability plan?",
+      "steps": [
+       "Community committee",
+       "Maintenance fund",
+       "Train caretaker"
+      ],
+      "answer": "Ownership maintenance."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Community development requires ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Participation"
+      },
+      {
+       "id": "b",
+       "text": "Exclusion"
+      },
+      {
+       "id": "c",
+       "text": "Secrecy"
+      },
+      {
+       "id": "d",
+       "text": "Force"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "People involvement."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "NGO means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Non-governmental organisation"
+      },
+      {
+       "id": "b",
+       "text": "National government office"
+      },
+      {
+       "id": "c",
+       "text": "New group order"
+      },
+      {
+       "id": "d",
+       "text": "Nigeria gas organisation"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Independent organisation."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Self-help project example ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Community hall built contributions"
+      },
+      {
+       "id": "b",
+       "text": "Foreign war"
+      },
+      {
+       "id": "c",
+       "text": "Private mansion"
+      },
+      {
+       "id": "d",
+       "text": "Tax evasion"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Collective effort."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Values: Honesty, Discipline and Hard Work",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Values guide behaviour character success, strengthening trust families schools workplaces nation.",
+    "learning_objectives": [
+     "Define values importance society",
+     "Demonstrate honesty discipline hard work",
+     "Explain consequences dishonesty indiscipline"
+    ],
+    "sections": [
+     {
+      "heading": "Values meaning",
+      "body": "Values principles considered important right: honesty respect responsibility patriotism tolerance. Learned family school religion society. Values influence decisions reputation leadership. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Demonstrating",
+      "body": "Honesty truthful exams money found property. Discipline punctual rules self-control study. Hard work diligence farming learning craft persistence. Role models mentors rewards reinforce. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Consequences",
+      "body": "Dishonesty cheating corruption destroys trust punishment. Indiscipline truancy violence poor results. Hard work integrity productivity national development. Restitution apology reform. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Value",
+      "definition": "Principle considered important."
+     },
+     {
+      "term": "Discipline",
+      "definition": "Self-control obeying rules."
+     },
+     {
+      "term": "Integrity",
+      "definition": "Honesty strong moral principles."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Found money school honest action?",
+     "steps": [
+      "Report teacher",
+      "Describe amount place",
+      "Return owner"
+     ],
+     "answer": "Honest reporting."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Found money school honest action?",
+      "steps": [
+       "Report teacher",
+       "Describe amount place",
+       "Return owner"
+      ],
+      "answer": "Honest reporting."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Honesty in examination means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Copying"
+      },
+      {
+       "id": "b",
+       "text": "Independent work"
+      },
+      {
+       "id": "c",
+       "text": "Leakage"
+      },
+      {
+       "id": "d",
+       "text": "Impersonation"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "No cheating."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Discipline example ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Punctuality"
+      },
+      {
+       "id": "b",
+       "text": "Truancy"
+      },
+      {
+       "id": "c",
+       "text": "Fighting"
+      },
+      {
+       "id": "d",
+       "text": "Noise"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Rule observance."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Corruption effect is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Development"
+      },
+      {
+       "id": "b",
+       "text": "Loss trust resources"
+      },
+      {
+       "id": "c",
+       "text": "Better services"
+      },
+      {
+       "id": "d",
+       "text": "Equality"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Harms society."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Government: Arms and Levels in Nigeria",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Government organises society through legislature executive judiciary at federal state local levels.",
+    "learning_objectives": [
+     "Explain functions arms government",
+     "Distinguish federal state local responsibilities",
+     "Explain separation powers checks balances"
+    ],
+    "sections": [
+     {
+      "heading": "Arms",
+      "body": "Legislature makes laws National Assembly State Houses. Executive implements president governors ministers. Judiciary interprets laws settles disputes courts. Separation prevents concentration power. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Levels",
+      "body": "Federal defence foreign currency immigration. State education health agriculture roads. Local primary healthcare markets motor parks waste grassroots. Concurrent shared responsibilities constitution lists. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Checks balances",
+      "body": "Legislature approves budgets oversight impeachment, executive assent veto appointments, judiciary judicial review declare unconstitutional. Independent media civil society accountability. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Legislature",
+      "definition": "Arm making laws."
+     },
+     {
+      "term": "Executive",
+      "definition": "Arm implementing policies laws."
+     },
+     {
+      "term": "Judiciary",
+      "definition": "Arm interpreting laws."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Governor refuses assent bill legislature option?",
+     "steps": [
+      "Override specified majority",
+      "Court review",
+      "Negotiate"
+     ],
+     "answer": "Checks balances process."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Governor refuses assent bill legislature option?",
+      "steps": [
+       "Override specified majority",
+       "Court review",
+       "Negotiate"
+      ],
+      "answer": "Checks balances process."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Law-making arm is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Executive"
+      },
+      {
+       "id": "b",
+       "text": "Legislature"
+      },
+      {
+       "id": "c",
+       "text": "Judiciary"
+      },
+      {
+       "id": "d",
+       "text": "Police"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Legislature laws."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Local government closest ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Grassroots people"
+      },
+      {
+       "id": "b",
+       "text": "Foreign countries"
+      },
+      {
+       "id": "c",
+       "text": "Army"
+      },
+      {
+       "id": "d",
+       "text": "Universities"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Local services."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Judiciary function ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Make budget"
+      },
+      {
+       "id": "b",
+       "text": "Interpret laws"
+      },
+      {
+       "id": "c",
+       "text": "Command army"
+      },
+      {
+       "id": "d",
+       "text": "Collect tax"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Courts adjudicate."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Democracy and Elections",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Democracy allows citizens choose leaders participate governance, elections expressing popular will peacefully.",
+    "learning_objectives": [
+     "Define democracy features",
+     "Explain electoral process INEC roles",
+     "Describe voter responsibilities peaceful elections"
+    ],
+    "sections": [
+     {
+      "heading": "Features",
+      "body": "Free fair periodic elections, rule law, fundamental rights, multiparty competition, majority rule minority rights, accountability transparency. Citizens sovereignty authority from people. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Electoral process",
+      "body": "Registration PVC, parties primaries campaigns, voting secret ballot accreditation counting collation declaration, tribunals disputes. INEC organises federal state elections, SIEC local. Observers monitor. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Responsibilities",
+      "body": "Register vote peacefully reject vote buying violence hate speech misinformation, accept lawful results challenge courts. Youth civic education participation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Democracy",
+      "definition": "Government by people representatives."
+     },
+     {
+      "term": "INEC",
+      "definition": "Independent National Electoral Commission."
+     },
+     {
+      "term": "Secret ballot",
+      "definition": "Voting privately choice."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Vote buying harm democracy how?",
+     "steps": [
+      "Leaders unaccountable",
+      "Poverty exploitation",
+      "Poor governance"
+     ],
+     "answer": "Undermines free choice."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Vote buying harm democracy how?",
+      "steps": [
+       "Leaders unaccountable",
+       "Poverty exploitation",
+       "Poor governance"
+      ],
+      "answer": "Undermines free choice."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "INEC conducts ___ elections.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Federal state"
+      },
+      {
+       "id": "b",
+       "text": "Family"
+      },
+      {
+       "id": "c",
+       "text": "School only"
+      },
+      {
+       "id": "d",
+       "text": "Traditional"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "National elections."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Democracy feature is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "One party forced"
+      },
+      {
+       "id": "b",
+       "text": "Free elections"
+      },
+      {
+       "id": "c",
+       "text": "Military rule"
+      },
+      {
+       "id": "d",
+       "text": "No rights"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Popular choice."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "PVC means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Permanent Voter Card"
+      },
+      {
+       "id": "b",
+       "text": "Public Voting Centre"
+      },
+      {
+       "id": "c",
+       "text": "Political Voters Council"
+      },
+      {
+       "id": "d",
+       "text": "Private Vote Card"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Voter card."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Constitution and Rule of Law",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Constitution supreme law Nigeria defining government rights, rule law ensuring everyone accountable.",
+    "learning_objectives": [
+     "Define constitution types functions",
+     "Explain supremacy constitution",
+     "Describe rule law principles"
+    ],
+    "sections": [
+     {
+      "heading": "Constitution",
+      "body": "Written document powers institutions rights amendment procedures. Nigeria 1999 Constitution as amended federal presidential. Rigid amendment special majorities protects stability rights. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Supremacy",
+      "body": "Any law action inconsistent constitution void. Government derive authority constitution, courts interpret. Citizens obey lawful authority challenge violations courts. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Rule law",
+      "body": "Equality before law, no arbitrary arrest punishment, fair hearing independent judiciary, government subject law. Due process presumption innocence legal representation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Constitution",
+      "definition": "Supreme fundamental law state."
+     },
+     {
+      "term": "Rule of law",
+      "definition": "Government citizens subject law."
+     },
+     {
+      "term": "Amendment",
+      "definition": "Formal change constitution."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Official disobeys court order implication?",
+     "steps": [
+      "Undermines rule law",
+      "Contempt consequences",
+      "Rights endangered"
+     ],
+     "answer": "Accountability required."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Official disobeys court order implication?",
+      "steps": [
+       "Undermines rule law",
+       "Contempt consequences",
+       "Rights endangered"
+      ],
+      "answer": "Accountability required."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Supreme law Nigeria is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Custom"
+      },
+      {
+       "id": "b",
+       "text": "Constitution"
+      },
+      {
+       "id": "c",
+       "text": "Decree"
+      },
+      {
+       "id": "d",
+       "text": "Party manifesto"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Constitution supreme."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rule law means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Leaders above law"
+      },
+      {
+       "id": "b",
+       "text": "Equality before law"
+      },
+      {
+       "id": "c",
+       "text": "No courts"
+      },
+      {
+       "id": "d",
+       "text": "Arbitrary arrest"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "All accountable."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rigid constitution amendment is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Easy"
+      },
+      {
+       "id": "b",
+       "text": "Special procedure"
+      },
+      {
+       "id": "c",
+       "text": "Impossible"
+      },
+      {
+       "id": "d",
+       "text": "Daily"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Entrenched process."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Human Rights and Child Rights",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Human rights protect dignity everyone, child rights ensure survival development protection participation.",
+    "learning_objectives": [
+     "List human rights categories",
+     "Explain Child Rights Act protections",
+     "Describe reporting rights violations"
+    ],
+    "sections": [
+     {
+      "heading": "Human rights",
+      "body": "Civil political life expression vote; economic social education health work; cultural. Universal inalienable indivisible. Government protect respect fulfil, citizens respect others. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Child rights",
+      "body": "Survival healthcare nutrition, development education play, protection abuse labour trafficking early marriage, participation views heard. Best interest child primary. Free compulsory basic education policy. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Violations reporting",
+      "body": "Abuse neglect exploitation discrimination. Tell trusted adult teacher social welfare police human rights commission NGOs. Documentation medical legal support, confidentiality safety. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Human rights",
+      "definition": "Inherent freedoms dignity all people."
+     },
+     {
+      "term": "Child",
+      "definition": "Person below 18 years."
+     },
+     {
+      "term": "Trafficking",
+      "definition": "Recruiting transporting exploitation people."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Child hawking school hours rights affected?",
+     "steps": [
+      "Education development",
+      "Protection labour",
+      "Health safety"
+     ],
+     "answer": "Rights violation intervention."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Child hawking school hours rights affected?",
+      "steps": [
+       "Education development",
+       "Protection labour",
+       "Health safety"
+      ],
+      "answer": "Rights violation intervention."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Child defined below age ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "16"
+      },
+      {
+       "id": "b",
+       "text": "18"
+      },
+      {
+       "id": "c",
+       "text": "21"
+      },
+      {
+       "id": "d",
+       "text": "12"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Under eighteen."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Right education is ___ right.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Social economic"
+      },
+      {
+       "id": "b",
+       "text": "Only political"
+      },
+      {
+       "id": "c",
+       "text": "Cultural only"
+      },
+      {
+       "id": "d",
+       "text": "None"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Social right."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Child labour harmful because ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Builds character always"
+      },
+      {
+       "id": "b",
+       "text": "Denies education health"
+      },
+      {
+       "id": "c",
+       "text": "Pays family"
+      },
+      {
+       "id": "d",
+       "text": "Teaches trade safely always"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Exploitation harm."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Population, Distribution and Migration",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Population size distribution movement affect housing jobs services resources planning Nigeria.",
+    "learning_objectives": [
+     "Explain population census density distribution",
+     "Identify factors migration effects",
+     "Describe population policies planning"
+    ],
+    "sections": [
+     {
+      "heading": "Population concepts",
+      "body": "Census official count planning. Density population per area high Lagos Kano low arid regions. Distribution influenced water soil jobs transport climate security. Age sex structure dependency. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Migration",
+      "body": "Internal rural-urban, international emigration immigration, forced displacement conflict disaster. Push factors unemployment insecurity; pull jobs education services. Effects remittances brain drain congestion pressure. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Planning",
+      "body": "Accurate data schools hospitals housing transport. Family planning voluntary spacing maternal health, education girls, rural development reduce distress migration. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Census",
+      "definition": "Official population count."
+     },
+     {
+      "term": "Population density",
+      "definition": "People per unit area."
+     },
+     {
+      "term": "Migration",
+      "definition": "Movement people reside elsewhere."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Rural youth migrate city push pull factors?",
+     "steps": [
+      "Few jobs push",
+      "Education jobs pull",
+      "Services attraction"
+     ],
+     "answer": "Push pull explanation."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Rural youth migrate city push pull factors?",
+      "steps": [
+       "Few jobs push",
+       "Education jobs pull",
+       "Services attraction"
+      ],
+      "answer": "Push pull explanation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Census used for ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Planning services"
+      },
+      {
+       "id": "b",
+       "text": "Tax only"
+      },
+      {
+       "id": "c",
+       "text": "Elections only"
+      },
+      {
+       "id": "d",
+       "text": "Weather"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Development planning."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "High density means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Few people area"
+      },
+      {
+       "id": "b",
+       "text": "Many people per area"
+      },
+      {
+       "id": "c",
+       "text": "No settlement"
+      },
+      {
+       "id": "d",
+       "text": "Large land"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Crowding measure."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Remittance is money sent by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Migrants home"
+      },
+      {
+       "id": "b",
+       "text": "Government abroad"
+      },
+      {
+       "id": "c",
+       "text": "Banks only"
+      },
+      {
+       "id": "d",
+       "text": "Tourists"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Migrant transfers."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Urbanisation and Rural Development",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Urbanisation growth towns cities creates opportunities challenges, rural development improves village livelihoods services.",
+    "learning_objectives": [
+     "Define urbanisation causes effects",
+     "Compare urban rural life",
+     "Explain rural development strategies"
+    ],
+    "sections": [
+     {
+      "heading": "Urbanisation",
+      "body": "Increasing proportion living urban areas migration natural increase. Causes jobs industries education services. Effects housing shortage slums traffic pollution crime unemployment strain infrastructure, innovation markets diversity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Urban rural",
+      "body": "Urban dense services formal jobs high cost pollution; rural agriculture space kinship limited infrastructure healthcare education. Linkages food labour remittances markets technology. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Rural development",
+      "body": "Roads electricity water schools clinics agricultural extension credit cooperatives agro-processing digital access. Integrated development reduces forced migration improves food security. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Urbanisation",
+      "definition": "Growth proportion urban population."
+     },
+     {
+      "term": "Slum",
+      "definition": "Overcrowded poor housing settlement."
+     },
+     {
+      "term": "Rural development",
+      "definition": "Improving rural welfare livelihoods."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Reduce urban slum growth measures?",
+     "steps": [
+      "Affordable housing",
+      "Rural jobs services",
+      "Urban planning"
+     ],
+     "answer": "Balanced development."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Reduce urban slum growth measures?",
+      "steps": [
+       "Affordable housing",
+       "Rural jobs services",
+       "Urban planning"
+      ],
+      "answer": "Balanced development."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Urbanisation caused mainly ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rural-urban migration"
+      },
+      {
+       "id": "b",
+       "text": "Farming"
+      },
+      {
+       "id": "c",
+       "text": "Rainfall"
+      },
+      {
+       "id": "d",
+       "text": "Tradition"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Movement cities."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Urban challenge is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Traffic congestion"
+      },
+      {
+       "id": "b",
+       "text": "Abundant land"
+      },
+      {
+       "id": "c",
+       "text": "Low population"
+      },
+      {
+       "id": "d",
+       "text": "No jobs"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Congestion."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rural development includes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Agricultural extension"
+      },
+      {
+       "id": "b",
+       "text": "Urban slums"
+      },
+      {
+       "id": "c",
+       "text": "Traffic"
+      },
+      {
+       "id": "d",
+       "text": "Pollution"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Farm support."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Resources and Agriculture in Nigeria",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nigeria resources land minerals oil water support agriculture industry exports, requiring sustainable management.",
+    "learning_objectives": [
+     "Identify natural human resources locations",
+     "Explain agriculture types importance problems",
+     "Describe resource conservation diversification"
+    ],
+    "sections": [
+     {
+      "heading": "Resources",
+      "body": "Natural land fertile soil rivers minerals petroleum gas solid minerals forests wildlife. Human skills labour entrepreneurship. Resources uneven distribution interdependence states trade. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Agriculture",
+      "body": "Subsistence commercial crop livestock fishing forestry. Food employment raw materials exports foreign exchange. Problems small farms finance mechanisation storage pests climate insecurity land tenure. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Management",
+      "body": "Diversify economy beyond oil, value addition processing, irrigation research extension, conservation mining reclamation, transparent revenue. Food security nutrition sovereignty. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Resource",
+      "definition": "Material useful human needs."
+     },
+     {
+      "term": "Subsistence farming",
+      "definition": "Growing mainly family consumption."
+     },
+     {
+      "term": "Diversification",
+      "definition": "Expanding varied economic activities."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Tomato farmers losses solution value chain?",
+     "steps": [
+      "Storage cold chain",
+      "Processing paste",
+      "Transport markets"
+     ],
+     "answer": "Reduce post-harvest loss."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Tomato farmers losses solution value chain?",
+      "steps": [
+       "Storage cold chain",
+       "Processing paste",
+       "Transport markets"
+      ],
+      "answer": "Reduce post-harvest loss."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Petroleum mainly Niger Delta is ___ resource.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Human"
+      },
+      {
+       "id": "b",
+       "text": "Natural"
+      },
+      {
+       "id": "c",
+       "text": "Capital only"
+      },
+      {
+       "id": "d",
+       "text": "Renewable"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Natural non-renewable."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Agriculture provides ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Food employment"
+      },
+      {
+       "id": "b",
+       "text": "Only exports"
+      },
+      {
+       "id": "c",
+       "text": "No raw materials"
+      },
+      {
+       "id": "d",
+       "text": "Minerals"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Multiple benefits."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mechanisation means using ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Hand only"
+      },
+      {
+       "id": "b",
+       "text": "Machines farming"
+      },
+      {
+       "id": "c",
+       "text": "Animals only"
+      },
+      {
+       "id": "d",
+       "text": "Chemicals"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Farm machinery."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Trade, Transport and Communication",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Trade transport communication connect producers consumers regions, promoting unity economic growth.",
+    "learning_objectives": [
+     "Explain internal external trade",
+     "Compare transport modes advantages problems",
+     "Describe communication ICT importance safety"
+    ],
+    "sections": [
+     {
+      "heading": "Trade",
+      "body": "Internal within Nigeria markets wholesale retail; external imports exports balance trade. Trade promotes specialisation employment revenue but smuggling fake goods harm. ECOWAS regional integration. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Transport",
+      "body": "Road flexible door-door accidents congestion; rail bulk long distance; water cheap bulky ports; air fast expensive perishable; pipeline oil gas. Infrastructure maintenance safety regulation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Communication",
+      "body": "Traditional town crier drums, postal telephone radio television internet mobile social media. Speed education business governance emergency. Misinformation fraud privacy addiction digital literacy. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Import",
+      "definition": "Goods bought from abroad."
+     },
+     {
+      "term": "Export",
+      "definition": "Goods sold abroad."
+     },
+     {
+      "term": "ECOWAS",
+      "definition": "Economic Community West African States."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Choose transport fresh fish Lagos Abuja urgent?",
+     "steps": [
+      "Air fast",
+      "Cold chain road alternative",
+      "Cost time"
+     ],
+     "answer": "Air for urgency."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Choose transport fresh fish Lagos Abuja urgent?",
+      "steps": [
+       "Air fast",
+       "Cold chain road alternative",
+       "Cost time"
+      ],
+      "answer": "Air for urgency."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Export means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Buy abroad"
+      },
+      {
+       "id": "b",
+       "text": "Sell abroad"
+      },
+      {
+       "id": "c",
+       "text": "Local market"
+      },
+      {
+       "id": "d",
+       "text": "Smuggling"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Foreign sales."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cheapest bulky goods long distance often ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Air"
+      },
+      {
+       "id": "b",
+       "text": "Water rail"
+      },
+      {
+       "id": "c",
+       "text": "Motorcycle"
+      },
+      {
+       "id": "d",
+       "text": "Foot"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Bulk transport."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "ICT benefit is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fast communication"
+      },
+      {
+       "id": "b",
+       "text": "Fraud"
+      },
+      {
+       "id": "c",
+       "text": "Addiction"
+      },
+      {
+       "id": "d",
+       "text": "Misinformation"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Connectivity."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Social Problems: Drug Abuse and Cultism",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Drug abuse cultism threaten youth health education security, prevention requires family school community action.",
+    "learning_objectives": [
+     "Define drug abuse effects substances",
+     "Explain cultism causes dangers",
+     "Describe prevention rehabilitation support"
+    ],
+    "sections": [
+     {
+      "heading": "Drug abuse",
+      "body": "Misuse alcohol cannabis tramadol codeine inhalants cocaine. Effects addiction brain damage mental illness accidents crime school failure death. Peer pressure curiosity stress availability causes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cultism",
+      "body": "Secret violent groups initiation rituals supremacy intimidation. Causes peer influence protection power poor supervision. Dangers injury death expulsion criminal record community fear. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Prevention",
+      "body": "Drug education counselling sports clubs religious values parental monitoring laws NDLEA enforcement rehabilitation treatment reintegration. Report threats trusted adults security, avoid secret groups. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Drug abuse",
+      "definition": "Harmful misuse substances."
+     },
+     {
+      "term": "Addiction",
+      "definition": "Compulsive dependence substance behaviour."
+     },
+     {
+      "term": "Rehabilitation",
+      "definition": "Treatment recovery reintegration."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Friend offers tramadol response?",
+     "steps": [
+      "Refuse leave",
+      "Tell trusted adult",
+      "Avoid group"
+     ],
+     "answer": "Safe refusal support."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Friend offers tramadol response?",
+      "steps": [
+       "Refuse leave",
+       "Tell trusted adult",
+       "Avoid group"
+      ],
+      "answer": "Safe refusal support."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Drug abuse effect includes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Better memory"
+      },
+      {
+       "id": "b",
+       "text": "Addiction"
+      },
+      {
+       "id": "c",
+       "text": "Good grades"
+      },
+      {
+       "id": "d",
+       "text": "Health"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Dependence harm."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "NDLEA combats ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Drug trafficking abuse"
+      },
+      {
+       "id": "b",
+       "text": "Road accidents"
+      },
+      {
+       "id": "c",
+       "text": "Exams"
+      },
+      {
+       "id": "d",
+       "text": "Farming"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Drug agency."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cultism danger is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Violence"
+      },
+      {
+       "id": "b",
+       "text": "Scholarship"
+      },
+      {
+       "id": "c",
+       "text": "Peace"
+      },
+      {
+       "id": "d",
+       "text": "Discipline"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Violent groups."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Conflict Resolution and Peace Building",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Conflict inevitable diverse society, peaceful resolution dialogue mediation justice prevents violence builds unity.",
+    "learning_objectives": [
+     "Define conflict causes types",
+     "Explain negotiation mediation arbitration",
+     "Describe peace building tolerance"
+    ],
+    "sections": [
+     {
+      "heading": "Conflict causes",
+      "body": "Disagreement resources land politics religion ethnicity values communication. Constructive conflict ideas improves decisions; destructive violence property lives. Early warning grievances inequality exclusion. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Resolution",
+      "body": "Negotiation parties discuss, mediation neutral third party facilitates, arbitration binding decision, litigation courts, traditional rulers elders reconciliation. Listen empathy compromise restorative justice. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Peace building",
+      "body": "Tolerance dialogue interfaith ethnic associations inclusive governance equitable resources education peace clubs. Forgiveness truth reparations post-conflict. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Conflict",
+      "definition": "Disagreement opposing interests."
+     },
+     {
+      "term": "Mediation",
+      "definition": "Neutral third party facilitating settlement."
+     },
+     {
+      "term": "Tolerance",
+      "definition": "Respecting differing beliefs practices."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Farmer herder dispute peaceful steps?",
+     "steps": [
+      "Dialogue leaders",
+      "Compensation grazing routes",
+      "Authorities mediation"
+     ],
+     "answer": "Negotiated lawful settlement."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Farmer herder dispute peaceful steps?",
+      "steps": [
+       "Dialogue leaders",
+       "Compensation grazing routes",
+       "Authorities mediation"
+      ],
+      "answer": "Negotiated lawful settlement."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Mediator role is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Take sides"
+      },
+      {
+       "id": "b",
+       "text": "Facilitate agreement"
+      },
+      {
+       "id": "c",
+       "text": "Punish"
+      },
+      {
+       "id": "d",
+       "text": "Ignore"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Neutral facilitator."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Peace building requires ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Exclusion"
+      },
+      {
+       "id": "b",
+       "text": "Dialogue inclusion"
+      },
+      {
+       "id": "c",
+       "text": "Violence"
+      },
+      {
+       "id": "d",
+       "text": "Rumours"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Inclusive processes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Arbitration decision is usually ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Binding"
+      },
+      {
+       "id": "b",
+       "text": "Optional joke"
+      },
+      {
+       "id": "c",
+       "text": "Secret"
+      },
+      {
+       "id": "d",
+       "text": "Violent"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Accepted settlement."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Nationalism and Nigerian Independence",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nationalists campaigned constitutional reforms self-government leading independence Britain 1 October 1960.",
+    "learning_objectives": [
+     "Explain nationalism factors colonial resistance",
+     "Identify nationalist leaders contributions",
+     "Describe independence significance challenges"
+    ],
+    "sections": [
+     {
+      "heading": "Nationalism",
+      "body": "Love country desire self-rule. Factors educated elite newspapers trade unions World War veterans discrimination economic exploitation Pan-African ideas. Constitutional conferences reforms regionalisation elections. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Leaders",
+      "body": "Herbert Macaulay, Nnamdi Azikiwe NCNC, Obafemi Awolowo Action Group, Ahmadu Bello NPC, Anthony Enahoro independence motion, Funmilayo Ransome-Kuti women rights, Margaret Ekpo. Strategies press parties petitions strikes negotiations. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Independence",
+      "body": "1 October 1960 sovereign nation, 1963 republic. Pride self-determination development responsibility. Challenges unity economy education infrastructure inherited colonial structures. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Nationalism",
+      "definition": "Devotion country self-government."
+     },
+     {
+      "term": "Colonialism",
+      "definition": "Foreign domination territory people."
+     },
+     {
+      "term": "Sovereignty",
+      "definition": "Supreme authority state govern itself."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Newspapers aided nationalism how?",
+     "steps": [
+      "Spread ideas",
+      "Criticised colonial policies",
+      "Mobilised public"
+     ],
+     "answer": "Political education mobilisation."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Newspapers aided nationalism how?",
+      "steps": [
+       "Spread ideas",
+       "Criticised colonial policies",
+       "Mobilised public"
+      ],
+      "answer": "Political education mobilisation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Nigeria independence date ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "1 Oct 1960"
+      },
+      {
+       "id": "b",
+       "text": "1 Jan 1914"
+      },
+      {
+       "id": "c",
+       "text": "29 May 1999"
+      },
+      {
+       "id": "d",
+       "text": "1 Oct 1963"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Independence 1960."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Azikiwe associated party ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "NCNC"
+      },
+      {
+       "id": "b",
+       "text": "NPC"
+      },
+      {
+       "id": "c",
+       "text": "Action Group"
+      },
+      {
+       "id": "d",
+       "text": "APC"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "NCNC leader."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Enahoro moved ___ motion.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Independence"
+      },
+      {
+       "id": "b",
+       "text": "Budget"
+      },
+      {
+       "id": "c",
+       "text": "Education"
+      },
+      {
+       "id": "d",
+       "text": "Trade"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "1953 motion."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Political Parties and Electoral Process",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Political parties organise choices policies candidates, credible elections legitimise democratic government.",
+    "learning_objectives": [
+     "Define political party functions types",
+     "Explain party formation manifesto campaign",
+     "Describe credible electoral process reforms"
+    ],
+    "sections": [
+     {
+      "heading": "Parties functions",
+      "body": "Aggregate interests recruit candidates educate voters formulate policies form government opposition accountability. Multiparty Nigeria APC PDP Labour NNPP others INEC registered. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Manifesto campaign",
+      "body": "Manifesto promises programme economy education security. Primaries select candidates, campaigns rallies media debates. Finance transparency internal democracy prevent imposition violence godfatherism. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Credible elections",
+      "body": "Independent INEC biometric BVAS result transmission security observers courts timely. Voter education inclusion women youth disability. Reforms electoral act prosecution offences. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Political party",
+      "definition": "Organisation seeking government power elections."
+     },
+     {
+      "term": "Manifesto",
+      "definition": "Party programme promises."
+     },
+     {
+      "term": "Opposition",
+      "definition": "Parties not in government scrutinising."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Judge party manifesto critically criteria?",
+     "steps": [
+      "Feasibility cost",
+      "Past record",
+      "Clear priorities"
+     ],
+     "answer": "Evidence-based choice."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Judge party manifesto critically criteria?",
+      "steps": [
+       "Feasibility cost",
+       "Past record",
+       "Clear priorities"
+      ],
+      "answer": "Evidence-based choice."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Party function includes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Recruit candidates"
+      },
+      {
+       "id": "b",
+       "text": "Judge cases"
+      },
+      {
+       "id": "c",
+       "text": "Command army"
+      },
+      {
+       "id": "d",
+       "text": "Print money"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Candidate selection."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Manifesto contains ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Promises programme"
+      },
+      {
+       "id": "b",
+       "text": "Court judgement"
+      },
+      {
+       "id": "c",
+       "text": "Census"
+      },
+      {
+       "id": "d",
+       "text": "Budget law"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Policy platform."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "BVAS used for ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Accreditation"
+      },
+      {
+       "id": "b",
+       "text": "Counting money"
+      },
+      {
+       "id": "c",
+       "text": "Campaign"
+      },
+      {
+       "id": "d",
+       "text": "Registration births"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Voter accreditation."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Federalism and Local Government",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Federalism shares power central regional governments accommodating Nigeria diversity size.",
+    "learning_objectives": [
+     "Define federalism features Nigeria",
+     "Explain revenue allocation fiscal federalism",
+     "Describe local government functions autonomy challenges"
+    ],
+    "sections": [
+     {
+      "heading": "Federal features",
+      "body": "Written rigid constitution division powers federal states, bicameral legislature, supreme court umpire, 36 states FCT. Unity diversity, large territory population, prevent concentration. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Fiscal federalism",
+      "body": "Revenue oil taxes customs federation account allocation formula derivation equality population need. Resource control debates, internally generated revenue states diversification accountability. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Local government",
+      "body": "774 LGAs grassroots primary health education markets roads waste. Challenges funding interference capacity corruption elections caretakers. Autonomy reforms service delivery. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Federalism",
+      "definition": "Power shared central constituent governments."
+     },
+     {
+      "term": "Revenue allocation",
+      "definition": "Sharing national income tiers."
+     },
+     {
+      "term": "Local government",
+      "definition": "Grassroots tier government."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "State demands resource control argument counter?",
+     "steps": [
+      "Derivation fairness",
+      "National unity redistribution",
+      "Environmental costs"
+     ],
+     "answer": "Balanced fiscal federalism."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "State demands resource control argument counter?",
+      "steps": [
+       "Derivation fairness",
+       "National unity redistribution",
+       "Environmental costs"
+      ],
+      "answer": "Balanced fiscal federalism."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Nigeria has ___ states.",
+     "options": [
+      {
+       "id": "a",
+       "text": "36"
+      },
+      {
+       "id": "b",
+       "text": "30"
+      },
+      {
+       "id": "c",
+       "text": "42"
+      },
+      {
+       "id": "d",
+       "text": "19"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "36 plus FCT."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Federal legislature is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Unicameral"
+      },
+      {
+       "id": "b",
+       "text": "Bicameral"
+      },
+      {
+       "id": "c",
+       "text": "No chamber"
+      },
+      {
+       "id": "d",
+       "text": "Traditional"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Senate Representatives."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Local governments number ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "774"
+      },
+      {
+       "id": "b",
+       "text": "36"
+      },
+      {
+       "id": "c",
+       "text": "109"
+      },
+      {
+       "id": "d",
+       "text": "360"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "774 LGAs."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Economy: Sectors, Unemployment and Poverty",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nigerian economy sectors agriculture industry services employ people, unemployment poverty require skills enterprise policies.",
+    "learning_objectives": [
+     "Identify economic sectors contributions",
+     "Explain unemployment causes effects",
+     "Describe poverty reduction strategies"
+    ],
+    "sections": [
+     {
+      "heading": "Sectors",
+      "body": "Primary agriculture mining fishing, secondary manufacturing construction, tertiary trade transport finance ICT public service. Informal economy large artisans traders. GDP value goods services. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Unemployment",
+      "body": "Joblessness willing able work, youth graduate underemployment disguised. Causes population skills mismatch weak industry power finance insecurity. Effects poverty crime frustration migration dependency. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Poverty reduction",
+      "body": "Quality education vocational skills SME credit infrastructure agriculture value chains social protection conditional cash transfers health. Inclusive growth jobs decent work. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "GDP",
+      "definition": "Total value goods services produced."
+     },
+     {
+      "term": "Unemployment",
+      "definition": "Willing able people without jobs."
+     },
+     {
+      "term": "Informal sector",
+      "definition": "Unregistered small economic activities."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Graduate skills mismatch remedy?",
+     "steps": [
+      "Vocational digital training",
+      "Internships entrepreneurship",
+      "Industry curriculum"
+     ],
+     "answer": "Skills employability."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Graduate skills mismatch remedy?",
+      "steps": [
+       "Vocational digital training",
+       "Internships entrepreneurship",
+       "Industry curriculum"
+      ],
+      "answer": "Skills employability."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Manufacturing belongs ___ sector.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Primary"
+      },
+      {
+       "id": "b",
+       "text": "Secondary"
+      },
+      {
+       "id": "c",
+       "text": "Tertiary"
+      },
+      {
+       "id": "d",
+       "text": "Informal only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Processing goods."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Underemployment means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "No work"
+      },
+      {
+       "id": "b",
+       "text": "Work below skill hours"
+      },
+      {
+       "id": "c",
+       "text": "Retirement"
+      },
+      {
+       "id": "d",
+       "text": "Study"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Inadequate work."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "SME means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Small medium enterprise"
+      },
+      {
+       "id": "b",
+       "text": "State ministry education"
+      },
+      {
+       "id": "c",
+       "text": "Social market economy"
+      },
+      {
+       "id": "d",
+       "text": "Single member election"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Business size."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Globalisation and International Organisations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Globalisation connects countries trade technology culture, international organisations address shared problems.",
+    "learning_objectives": [
+     "Define globalisation benefits challenges",
+     "Identify UN AU ECOWAS functions",
+     "Explain Nigeria role global affairs"
+    ],
+    "sections": [
+     {
+      "heading": "Globalisation",
+      "body": "Increasing interconnectedness trade investment migration internet media. Benefits markets technology ideas cheaper goods; challenges job losses cultural erosion inequality disease spread financial crises. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Organisations",
+      "body": "United Nations peace health UNICEF WHO development. African Union continental unity peace trade AfCFTA. ECOWAS West Africa free movement trade security. WTO IMF World Bank economic. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Nigeria role",
+      "body": "Peacekeeping Liberia Sierra Leone, AU ECOWAS leadership, oil trade diplomacy diaspora culture Nollywood music. Protect national interest citizens abroad. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Globalisation",
+      "definition": "World interconnectedness increasing."
+     },
+     {
+      "term": "United Nations",
+      "definition": "Global organisation peace cooperation."
+     },
+     {
+      "term": "AfCFTA",
+      "definition": "African Continental Free Trade Area."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Imported goods effect local producers balance?",
+     "steps": [
+      "Consumer choice prices",
+      "Competition jobs",
+      "Standards support local"
+     ],
+     "answer": "Trade policy balance."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Imported goods effect local producers balance?",
+      "steps": [
+       "Consumer choice prices",
+       "Competition jobs",
+       "Standards support local"
+      ],
+      "answer": "Trade policy balance."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "UN headquarters located ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "New York"
+      },
+      {
+       "id": "b",
+       "text": "London"
+      },
+      {
+       "id": "c",
+       "text": "Addis Ababa"
+      },
+      {
+       "id": "d",
+       "text": "Abuja"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "New York City."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "AU headquarters ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cairo"
+      },
+      {
+       "id": "b",
+       "text": "Addis Ababa"
+      },
+      {
+       "id": "c",
+       "text": "Lagos"
+      },
+      {
+       "id": "d",
+       "text": "Accra"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ethiopia capital."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "ECOWAS headquarters ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Abuja"
+      },
+      {
+       "id": "b",
+       "text": "Accra"
+      },
+      {
+       "id": "c",
+       "text": "Dakar"
+      },
+      {
+       "id": "d",
+       "text": "Abidjan"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Nigeria capital."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Environmental Issues in Nigeria",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Desertification erosion flooding pollution oil spills threaten Nigerian livelihoods ecosystems health.",
+    "learning_objectives": [
+     "Explain desertification erosion flooding causes effects",
+     "Describe oil pollution gas flaring impacts",
+     "Propose environmental management solutions"
+    ],
+    "sections": [
+     {
+      "heading": "Land water issues",
+      "body": "Desertification north overgrazing deforestation drought. Gully erosion south-east rainfall fragile soil deforestation. Flooding blocked drains building floodplains climate heavy rain. Displacement food insecurity infrastructure damage. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Oil pollution",
+      "body": "Spills pipelines bunkering contaminate water farmland fisheries health. Gas flaring waste emissions respiratory disease acid rain. Cleanup compensation regulation host communities livelihoods. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Management",
+      "body": "Great Green Wall afforestation, erosion control drainage planning, flood early warning relocation, environmental impact assessment enforcement polluter pays remediation renewable energy. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Desertification",
+      "definition": "Dryland degradation desert-like."
+     },
+     {
+      "term": "Gully erosion",
+      "definition": "Deep channel soil removal water."
+     },
+     {
+      "term": "Gas flaring",
+      "definition": "Burning associated gas oil production."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Coastal community oil spill response priorities?",
+     "steps": [
+      "Stop leak contain",
+      "Clean water health",
+      "Remediate compensate"
+     ],
+     "answer": "Emergency cleanup accountability."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Coastal community oil spill response priorities?",
+      "steps": [
+       "Stop leak contain",
+       "Clean water health",
+       "Remediate compensate"
+      ],
+      "answer": "Emergency cleanup accountability."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Great Green Wall combats ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Desertification"
+      },
+      {
+       "id": "b",
+       "text": "Flooding only"
+      },
+      {
+       "id": "c",
+       "text": "Oil spill"
+      },
+      {
+       "id": "d",
+       "text": "Noise"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Tree belt Sahel."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Gully erosion severe in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "South-East"
+      },
+      {
+       "id": "b",
+       "text": "North-West only"
+      },
+      {
+       "id": "c",
+       "text": "Delta only"
+      },
+      {
+       "id": "d",
+       "text": "Plateau only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Fragile soils rainfall."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Building floodplains increases ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Flood risk"
+      },
+      {
+       "id": "b",
+       "text": "Safety"
+      },
+      {
+       "id": "c",
+       "text": "Drainage"
+      },
+      {
+       "id": "d",
+       "text": "Rainfall"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Exposure flooding."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Gender Equality and Social Inclusion",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Gender equality inclusion ensure women men girls boys disabled minorities participate benefit development fairly.",
+    "learning_objectives": [
+     "Define gender equality equity inclusion",
+     "Identify barriers women girls disabled",
+     "Explain policies affirmative action empowerment"
+    ],
+    "sections": [
+     {
+      "heading": "Concepts",
+      "body": "Sex biological, gender social roles expectations. Equality equal rights opportunities; equity fairness addressing disadvantage. Inclusion participation regardless disability ethnicity religion age. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Barriers",
+      "body": "Early marriage girls education dropout, land inheritance restrictions, political underrepresentation, gender violence, inaccessible buildings information disabled, stereotypes occupations. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Policies empowerment",
+      "body": "Girls education scholarships, women political quotas advocacy, laws violence persons prohibition, disability inclusion accessibility assistive technology, economic credit skills. Men allies shared responsibilities. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Gender",
+      "definition": "Social roles expectations sexes."
+     },
+     {
+      "term": "Equity",
+      "definition": "Fairness addressing disadvantages."
+     },
+     {
+      "term": "Inclusion",
+      "definition": "Participation all groups society."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "School include wheelchair user measures?",
+     "steps": [
+      "Ramps accessible toilet",
+      "Inclusive sports materials",
+      "Anti-bullying"
+     ],
+     "answer": "Accessibility participation."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "School include wheelchair user measures?",
+      "steps": [
+       "Ramps accessible toilet",
+       "Inclusive sports materials",
+       "Anti-bullying"
+      ],
+      "answer": "Accessibility participation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Gender roles are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Biological only"
+      },
+      {
+       "id": "b",
+       "text": "Socially learned"
+      },
+      {
+       "id": "c",
+       "text": "Fixed universal"
+      },
+      {
+       "id": "d",
+       "text": "Genetic"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Cultural expectations."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Girls education benefit includes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Health income delayed marriage"
+      },
+      {
+       "id": "b",
+       "text": "Poverty"
+      },
+      {
+       "id": "c",
+       "text": "Illiteracy"
+      },
+      {
+       "id": "d",
+       "text": "Dependence"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Development gains."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Equity differs equality by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fair support needs"
+      },
+      {
+       "id": "b",
+       "text": "Same treatment always"
+      },
+      {
+       "id": "c",
+       "text": "Exclusion"
+      },
+      {
+       "id": "d",
+       "text": "Privilege"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Needs based fairness."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Civic Responsibilities and Taxation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Taxes fund public services infrastructure, civic duties sustain democracy community welfare.",
+    "learning_objectives": [
+     "Explain taxation types purposes",
+     "Describe citizens civic responsibilities",
+     "Explain accountability public funds"
+    ],
+    "sections": [
+     {
+      "heading": "Taxation",
+      "body": "Direct income company tax, indirect VAT customs excise. Federal state local tax authorities. Taxes fund roads schools hospitals security salaries. Tax evasion avoidance illegal unethical, informal sector registration fairness. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Civic duties",
+      "body": "Vote obey law pay tax protect property environment report crime participate community national service NYSC respect rights. Volunteering sanitation blood donation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Accountability",
+      "body": "Budgets procurement audits freedom information media civil society track projects. Citizens demand receipts services, officials transparent sanction corruption. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Tax",
+      "definition": "Compulsory payment government public purposes."
+     },
+     {
+      "term": "VAT",
+      "definition": "Value added tax consumption."
+     },
+     {
+      "term": "Accountability",
+      "definition": "Answerability use power resources."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Trader refuses tax but demands roads argument?",
+     "steps": [
+      "Taxes fund services",
+      "Fair contribution legal duty",
+      "Demand accountability"
+     ],
+     "answer": "Pay tax monitor spending."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Trader refuses tax but demands roads argument?",
+      "steps": [
+       "Taxes fund services",
+       "Fair contribution legal duty",
+       "Demand accountability"
+      ],
+      "answer": "Pay tax monitor spending."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "VAT is ___ tax.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Direct"
+      },
+      {
+       "id": "b",
+       "text": "Indirect"
+      },
+      {
+       "id": "c",
+       "text": "Property"
+      },
+      {
+       "id": "d",
+       "text": "Poll"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Consumption indirect."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "NYSC promotes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "National unity service"
+      },
+      {
+       "id": "b",
+       "text": "Tax evasion"
+      },
+      {
+       "id": "c",
+       "text": "Military rule"
+      },
+      {
+       "id": "d",
+       "text": "Isolation"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Youth service unity."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Tax evasion is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Legal"
+      },
+      {
+       "id": "b",
+       "text": "Illegal"
+      },
+      {
+       "id": "c",
+       "text": "Patriotic"
+      },
+      {
+       "id": "d",
+       "text": "Required"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Unlawful nonpayment."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Contemporary Issues: Corruption and Insecurity",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Corruption insecurity undermine development trust safety, requiring integrity institutions community cooperation.",
+    "learning_objectives": [
+     "Define corruption forms causes effects",
+     "Explain insecurity types impacts",
+     "Describe anti-corruption security strategies"
+    ],
+    "sections": [
+     {
+      "heading": "Corruption",
+      "body": "Bribery embezzlement nepotism fraud exam malpractice abuse office. Causes greed weak institutions low accountability poverty. Effects poor services infrastructure inequality distrust investment loss. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Insecurity",
+      "body": "Terrorism banditry kidnapping armed robbery communal clashes cybercrime. Impacts deaths displacement school closure farming trade fear. Causes unemployment ideology weak policing arms proliferation injustice. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Strategies",
+      "body": "EFCC ICPC courts asset recovery whistleblowing e-governance, police reform intelligence community policing border control, jobs education dialogue justice. Citizens report suspicious activities, integrity values. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Corruption",
+      "definition": "Abuse entrusted power private gain."
+     },
+     {
+      "term": "Insecurity",
+      "definition": "Lack safety threats violence."
+     },
+     {
+      "term": "Whistleblowing",
+      "definition": "Reporting wrongdoing authorities."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Exam malpractice corruption effects?",
+     "steps": [
+      "Unqualified graduates",
+      "Unfair advantage",
+      "Weak institutions"
+     ],
+     "answer": "Integrity education enforcement."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Exam malpractice corruption effects?",
+      "steps": [
+       "Unqualified graduates",
+       "Unfair advantage",
+       "Weak institutions"
+      ],
+      "answer": "Integrity education enforcement."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "EFCC fights ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Economic financial crimes"
+      },
+      {
+       "id": "b",
+       "text": "Road accidents"
+      },
+      {
+       "id": "c",
+       "text": "Disease"
+      },
+      {
+       "id": "d",
+       "text": "Exams only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Anti-corruption agency."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Nepotism means favouring ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Relatives"
+      },
+      {
+       "id": "b",
+       "text": "Merit"
+      },
+      {
+       "id": "c",
+       "text": "Strangers"
+      },
+      {
+       "id": "d",
+       "text": "Qualification"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Family favouritism."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Community policing improves ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Trust intelligence"
+      },
+      {
+       "id": "b",
+       "text": "Violence"
+      },
+      {
+       "id": "c",
+       "text": "Secrecy"
+      },
+      {
+       "id": "d",
+       "text": "Corruption"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Local cooperation."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "National Unity and Integration",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "National unity integration bind diverse Nigerians shared identity purpose despite ethnic religious regional differences.",
+    "learning_objectives": [
+     "Explain unity integration importance",
+     "Identify factors promoting threatening unity",
+     "Describe roles citizens institutions"
+    ],
+    "sections": [
+     {
+      "heading": "Unity meaning",
+      "body": "Oneness shared citizenship loyalty constitution symbols anthem flag. Integration groups participate equally national life retaining cultures. Unity strength development peace bargaining power. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Promoting threatening",
+      "body": "Promote NYSC federal character intermarriage trade sport education English lingua franca national festivals. Threaten ethnic religious intolerance hate speech marginalisation corruption insecurity divisive politics. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Roles",
+      "body": "Citizens respect diversity obey law reject stereotypes. Government equitable appointments infrastructure justice. Media responsible reporting, traditional religious leaders peace dialogue, schools civic education. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "National unity",
+      "definition": "Oneness shared national identity."
+     },
+     {
+      "term": "Integration",
+      "definition": "Inclusion groups national life."
+     },
+     {
+      "term": "Federal character",
+      "definition": "Fair representation groups government."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Hate speech online response responsible?",
+     "steps": [
+      "Do not share",
+      "Report platform",
+      "Promote factual dialogue"
+     ],
+     "answer": "Counter peacefully."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Hate speech online response responsible?",
+      "steps": [
+       "Do not share",
+       "Report platform",
+       "Promote factual dialogue"
+      ],
+      "answer": "Counter peacefully."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "NYSC established promote ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Unity integration"
+      },
+      {
+       "id": "b",
+       "text": "Division"
+      },
+      {
+       "id": "c",
+       "text": "Military"
+      },
+      {
+       "id": "d",
+       "text": "Tax"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "National service."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Federal character ensures ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fair representation"
+      },
+      {
+       "id": "b",
+       "text": "One group dominance"
+      },
+      {
+       "id": "c",
+       "text": "No appointments"
+      },
+      {
+       "id": "d",
+       "text": "Regional isolation"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Inclusive governance."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Threat unity is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tolerance"
+      },
+      {
+       "id": "b",
+       "text": "Hate speech"
+      },
+      {
+       "id": "c",
+       "text": "Trade"
+      },
+      {
+       "id": "d",
+       "text": "Intermarriage"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Divisive speech."
+    }
+   ]
+  }
+ ]
+}

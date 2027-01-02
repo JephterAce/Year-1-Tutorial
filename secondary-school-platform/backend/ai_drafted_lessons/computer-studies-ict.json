@@ -1,0 +1,3983 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Computer Studies/ICT",
+ "subject_slug": "computer-studies-ict",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Introduction to Computers and Their History",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "A computer is an electronic machine that accepts data, processes it and produces information. From counting tools to laptops, computers now support learning, banking and communication in Nigeria.",
+    "learning_objectives": [
+     "Explain what a computer does.",
+     "Describe brief history.",
+     "Discuss uses in Nigeria."
+    ],
+    "sections": [
+     {
+      "heading": "What a computer does",
+      "body": "A computer follows instructions to input, process, store and output data. A teacher enters scores, the computer calculates averages, stores them and displays a report. Data are raw facts; information is processed data that is meaningful. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Brief history",
+      "body": "Early aids included the abacus and mechanical calculators. Charles Babbage designed an analytical engine, while later electronic computers used vacuum tubes, transistors and integrated circuits. Each generation became smaller, faster and cheaper, leading to personal computers and smartphones. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Uses in Nigeria",
+      "body": "Computers help banks process transfers, hospitals keep records, farmers check weather and prices, and students learn online. They also support elections, transport and entertainment. Benefits depend on electricity, skills, affordable internet and responsible use. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Data",
+      "definition": "Raw facts and figures entered into a computer."
+     },
+     {
+      "term": "Information",
+      "definition": "Processed data that is meaningful."
+     },
+     {
+      "term": "Processing",
+      "definition": "Working on data to produce information."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Scores 70, 80 and 90 are entered and an average of 80 is displayed. Identify data and information.",
+      "steps": [
+       "Scores are raw data.",
+       "Average is processed information."
+      ],
+      "answer": "Data were processed into a meaningful average."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A computer mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "processes data into information"
+      },
+      {
+       "id": "b",
+       "text": "creates electricity"
+      },
+      {
+       "id": "c",
+       "text": "cooks food"
+      },
+      {
+       "id": "d",
+       "text": "repairs roads"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It inputs, processes, stores and outputs."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is information rather than raw data?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Single score entry"
+      },
+      {
+       "id": "b",
+       "text": "Average score"
+      },
+      {
+       "id": "c",
+       "text": "Unsorted names"
+      },
+      {
+       "id": "d",
+       "text": "Raw temperature readings"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "An average is processed and meaningful."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Charles Babbage is associated with",
+     "options": [
+      {
+       "id": "a",
+       "text": "television"
+      },
+      {
+       "id": "b",
+       "text": "aeroplane"
+      },
+      {
+       "id": "c",
+       "text": "analytical engine"
+      },
+      {
+       "id": "d",
+       "text": "telephone exchange"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "He designed an early computer concept."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Types and Classification of Computers",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Computers differ by size, purpose and power. A phone, school desktop, bank server and weather supercomputer are all computers but serve different needs.",
+    "learning_objectives": [
+     "Explain by size and power.",
+     "Describe by purpose.",
+     "Discuss choosing a computer."
+    ],
+    "sections": [
+     {
+      "heading": "By size and power",
+      "body": "Microcomputers include desktops, laptops, tablets and smartphones for personal use. Minicomputers and mainframes serve organisations with many users. Supercomputers perform extremely fast calculations for weather forecasting, research and simulations. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "By purpose",
+      "body": "General-purpose computers run many programs, such as word processors and browsers. Special-purpose computers are built for one task, like controlling a washing machine, ATM or traffic light. Embedded computers are hidden inside other devices. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Choosing a computer",
+      "body": "A student needs portability and battery life, while a cybercafé needs durability and networking. Consider cost, power supply, storage, speed, warranty and availability of repairs in Nigeria before buying. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Supercomputer",
+      "definition": "An extremely powerful computer for complex calculations."
+     },
+     {
+      "term": "Embedded computer",
+      "definition": "A computer built into another device for a specific task."
+     },
+     {
+      "term": "Server",
+      "definition": "A computer that provides services to other computers."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A bank needs many branches to access accounts at once. Which computer type is suitable?",
+      "steps": [
+       "Many users need shared service.",
+       "A powerful server/mainframe is suitable."
+      ],
+      "answer": "Central powerful systems serve many users."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A smartphone is best classified as a",
+     "options": [
+      {
+       "id": "a",
+       "text": "supercomputer"
+      },
+      {
+       "id": "b",
+       "text": "microcomputer"
+      },
+      {
+       "id": "c",
+       "text": "mainframe"
+      },
+      {
+       "id": "d",
+       "text": "special-purpose only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It is a personal microcomputer."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "An ATM contains mainly a",
+     "options": [
+      {
+       "id": "a",
+       "text": "supercomputer"
+      },
+      {
+       "id": "b",
+       "text": "typewriter"
+      },
+      {
+       "id": "c",
+       "text": "special-purpose computer"
+      },
+      {
+       "id": "d",
+       "text": "mainframe for weather"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It performs banking tasks."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Supercomputers are used for",
+     "options": [
+      {
+       "id": "a",
+       "text": "typing one letter"
+      },
+      {
+       "id": "b",
+       "text": "charging phones"
+      },
+      {
+       "id": "c",
+       "text": "printing receipts only"
+      },
+      {
+       "id": "d",
+       "text": "weather forecasting"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "They handle huge calculations."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Computer Hardware: Input and Output Devices",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Hardware is the physical part of a computer you can touch. Input devices send data in; output devices present results.",
+    "learning_objectives": [
+     "Explain input devices.",
+     "Describe output devices.",
+     "Discuss input-output devices."
+    ],
+    "sections": [
+     {
+      "heading": "Input devices",
+      "body": "Keyboards enter text, mice and touchpads control pointers, scanners convert paper to digital images, and microphones capture sound. Barcode readers help shops identify products, while cameras support online classes and photography. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Output devices",
+      "body": "Monitors display text and images, printers produce hard copies, speakers output sound and projectors enlarge displays for a class. Output quality depends on resolution, speed and cost of consumables such as ink and paper. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Input-output devices",
+      "body": "Touchscreens both display and accept touches. Headsets combine headphones and microphone. Storage devices can receive and send data. Correct classification depends on the direction of data flow in a task. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hardware",
+      "definition": "Physical components of a computer."
+     },
+     {
+      "term": "Input device",
+      "definition": "Hardware used to enter data or commands."
+     },
+     {
+      "term": "Output device",
+      "definition": "Hardware that presents processed information."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student scans a drawing and prints it. Classify the devices.",
+      "steps": [
+       "Scanner inputs image.",
+       "Printer outputs hard copy."
+      ],
+      "answer": "Scanner is input; printer is output."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is an input device?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Monitor"
+      },
+      {
+       "id": "b",
+       "text": "Speaker"
+      },
+      {
+       "id": "c",
+       "text": "Keyboard"
+      },
+      {
+       "id": "d",
+       "text": "Printer"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Keyboard enters data."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A projector is an",
+     "options": [
+      {
+       "id": "a",
+       "text": "input device"
+      },
+      {
+       "id": "b",
+       "text": "storage only"
+      },
+      {
+       "id": "c",
+       "text": "processor"
+      },
+      {
+       "id": "d",
+       "text": "output device"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It displays information."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A touchscreen is",
+     "options": [
+      {
+       "id": "a",
+       "text": "input and output"
+      },
+      {
+       "id": "b",
+       "text": "output only"
+      },
+      {
+       "id": "c",
+       "text": "input only"
+      },
+      {
+       "id": "d",
+       "text": "neither"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It displays and accepts touch."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "The System Unit, CPU and Memory",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "The system unit contains the motherboard, CPU, memory and storage. The CPU is the brain that carries out instructions.",
+    "learning_objectives": [
+     "Explain central Processing Unit.",
+     "Describe rAM and ROM.",
+     "Discuss motherboard and ports."
+    ],
+    "sections": [
+     {
+      "heading": "Central Processing Unit",
+      "body": "The CPU fetches, decodes and executes instructions. Its speed is measured in gigahertz, and modern CPUs have multiple cores to handle tasks simultaneously. A cooling fan prevents overheating during heavy work. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "RAM and ROM",
+      "body": "Random Access Memory temporarily holds programs and data in use; its contents are lost when power goes off. Read Only Memory holds start-up instructions. More RAM usually allows smoother multitasking. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Motherboard and ports",
+      "body": "The motherboard connects components and allows communication. Ports such as USB and HDMI connect external devices. Users should shut down properly and avoid forcing connectors, which can damage pins. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "CPU",
+      "definition": "Central Processing Unit that executes instructions."
+     },
+     {
+      "term": "RAM",
+      "definition": "Temporary memory for data and programs in use."
+     },
+     {
+      "term": "Motherboard",
+      "definition": "Main circuit board connecting computer components."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A computer slows when many programs are open. Which component may be insufficient?",
+      "steps": [
+       "Open programs use RAM.",
+       "Low RAM causes slow multitasking."
+      ],
+      "answer": "More RAM can improve multitasking."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The brain of the computer is the",
+     "options": [
+      {
+       "id": "a",
+       "text": "monitor"
+      },
+      {
+       "id": "b",
+       "text": "printer"
+      },
+      {
+       "id": "c",
+       "text": "mouse"
+      },
+      {
+       "id": "d",
+       "text": "CPU"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "CPU executes instructions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "RAM contents are lost when",
+     "options": [
+      {
+       "id": "a",
+       "text": "power goes off"
+      },
+      {
+       "id": "b",
+       "text": "file is saved"
+      },
+      {
+       "id": "c",
+       "text": "printer works"
+      },
+      {
+       "id": "d",
+       "text": "mouse moves"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "RAM is volatile."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "ROM mainly holds",
+     "options": [
+      {
+       "id": "a",
+       "text": "open documents"
+      },
+      {
+       "id": "b",
+       "text": "start-up instructions"
+      },
+      {
+       "id": "c",
+       "text": "printed pages"
+      },
+      {
+       "id": "d",
+       "text": "internet data"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It stores firmware/start-up code."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Computer Software and Its Types",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Software is the set of programs that tells hardware what to do. Without software, a computer cannot perform useful tasks.",
+    "learning_objectives": [
+     "Explain system software.",
+     "Describe application software.",
+     "Discuss licences and updates."
+    ],
+    "sections": [
+     {
+      "heading": "System software",
+      "body": "Operating systems such as Windows, Linux, Android and iOS manage hardware, files and programs. Utility programs help with antivirus protection, disk cleanup and backup. Device drivers allow the operating system to communicate with printers and other hardware. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Application software",
+      "body": "Applications help users do tasks: word processors for documents, spreadsheets for calculations, browsers for web pages and games for entertainment. Schools may use learning apps, while businesses use accounting and inventory software. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Licences and updates",
+      "body": "Software may be proprietary, open-source or freeware. Users must respect licences and avoid pirated copies that may contain malware. Updates fix security holes and improve features, so they should be installed from trusted sources. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Software",
+      "definition": "Programs and instructions that operate a computer."
+     },
+     {
+      "term": "Operating system",
+      "definition": "System software managing hardware and programs."
+     },
+     {
+      "term": "Application",
+      "definition": "Software designed for a user task."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Classify Windows and Microsoft Word.",
+      "steps": [
+       "Windows manages the computer: system software.",
+       "Word creates documents: application software."
+      ],
+      "answer": "They serve different software roles."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is system software?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Windows"
+      },
+      {
+       "id": "b",
+       "text": "Word processor"
+      },
+      {
+       "id": "c",
+       "text": "Game"
+      },
+      {
+       "id": "d",
+       "text": "Browser"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Windows is an operating system."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A spreadsheet is",
+     "options": [
+      {
+       "id": "a",
+       "text": "hardware"
+      },
+      {
+       "id": "b",
+       "text": "application software"
+      },
+      {
+       "id": "c",
+       "text": "ROM"
+      },
+      {
+       "id": "d",
+       "text": "input device"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It performs user calculations."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Pirated software is risky because it may contain",
+     "options": [
+      {
+       "id": "a",
+       "text": "extra RAM"
+      },
+      {
+       "id": "b",
+       "text": "electricity"
+      },
+      {
+       "id": "c",
+       "text": "malware"
+      },
+      {
+       "id": "d",
+       "text": "paper"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Illegal copies often carry malware."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Operating Systems and the Graphical User Interface",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "The operating system starts the computer and provides a way to interact with it. Icons, windows and menus make computers easier to use.",
+    "learning_objectives": [
+     "Explain booting and desktop.",
+     "Describe windows, icons and menus.",
+     "Discuss managing programs."
+    ],
+    "sections": [
+     {
+      "heading": "Booting and desktop",
+      "body": "When power is switched on, the computer performs checks and loads the operating system; this is booting. The desktop shows icons, taskbar and system tray. Users should wait for loading before opening many programs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Windows, icons and menus",
+      "body": "A graphical user interface uses pictures and pointers instead of typed commands only. Windows can be opened, resized, minimised and closed. Menus group commands such as File, Edit and View. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Managing programs",
+      "body": "Users can switch between open programs, adjust settings, install applications and shut down safely. Forcefully switching off during updates or saving can corrupt files. Passwords and user accounts protect personal work on shared computers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Booting",
+      "definition": "Starting a computer and loading the operating system."
+     },
+     {
+      "term": "Icon",
+      "definition": "A small picture representing a program or file."
+     },
+     {
+      "term": "GUI",
+      "definition": "Graphical User Interface using windows, icons and menus."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student clicks a folder picture to open it. What interface feature is used?",
+      "steps": [
+       "Picture represents folder.",
+       "That is an icon in a GUI."
+      ],
+      "answer": "Icons make commands visual."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Booting means",
+     "options": [
+      {
+       "id": "a",
+       "text": "printing"
+      },
+      {
+       "id": "b",
+       "text": "starting and loading OS"
+      },
+      {
+       "id": "c",
+       "text": "deleting files"
+      },
+      {
+       "id": "d",
+       "text": "charging battery"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It loads the operating system."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "GUI stands for",
+     "options": [
+      {
+       "id": "a",
+       "text": "General Utility Internet"
+      },
+      {
+       "id": "b",
+       "text": "Global User Input"
+      },
+      {
+       "id": "c",
+       "text": "Graphical User Interface"
+      },
+      {
+       "id": "d",
+       "text": "Graphic Unit Inside"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "GUI uses visual elements."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Safe shutdown helps prevent",
+     "options": [
+      {
+       "id": "a",
+       "text": "faster typing"
+      },
+      {
+       "id": "b",
+       "text": "more RAM"
+      },
+      {
+       "id": "c",
+       "text": "printing"
+      },
+      {
+       "id": "d",
+       "text": "file corruption"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It closes programs properly."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Keyboard and Mouse Skills",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good keyboard and mouse skills make computer work faster and safer. Correct posture prevents strain during long lessons.",
+    "learning_objectives": [
+     "Explain keyboard layout.",
+     "Describe mouse actions.",
+     "Discuss ergonomics."
+    ],
+    "sections": [
+     {
+      "heading": "Keyboard layout",
+      "body": "The alphanumeric keys type letters and numbers; Shift gives capital letters and symbols; Enter confirms or starts a new line; Backspace deletes left of cursor. Function and arrow keys perform special actions. Home-row finger placement improves touch typing. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Mouse actions",
+      "body": "Pointing moves the cursor, clicking selects, double-clicking opens, dragging moves items and right-clicking opens shortcut menus. A scroll wheel moves pages up or down. Users should click gently and keep the mouse on a clean surface. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Ergonomics",
+      "body": "Sit with back supported, feet flat, screen at eye level and wrists relaxed. Take breaks and look away from the screen regularly. In a crowded school lab, share equipment patiently and keep food and drinks away. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cursor",
+      "definition": "A movable marker showing where action will occur."
+     },
+     {
+      "term": "Drag",
+      "definition": "Move an item by holding a mouse button while moving."
+     },
+     {
+      "term": "Ergonomics",
+      "definition": "Designing work to fit the body safely."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "How do you move a file icon to another folder with a mouse?",
+      "steps": [
+       "Point to icon.",
+       "Hold left button and drag.",
+       "Release over folder."
+      ],
+      "answer": "Dragging moves the icon."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Backspace deletes character",
+     "options": [
+      {
+       "id": "a",
+       "text": "right of cursor"
+      },
+      {
+       "id": "b",
+       "text": "on printer"
+      },
+      {
+       "id": "c",
+       "text": "left of cursor"
+      },
+      {
+       "id": "d",
+       "text": "in ROM"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It removes preceding character."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Double-clicking usually",
+     "options": [
+      {
+       "id": "a",
+       "text": "deletes computer"
+      },
+      {
+       "id": "b",
+       "text": "prints"
+      },
+      {
+       "id": "c",
+       "text": "shuts down"
+      },
+      {
+       "id": "d",
+       "text": "opens an item"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It opens files/programs."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Good posture helps prevent",
+     "options": [
+      {
+       "id": "a",
+       "text": "strain"
+      },
+      {
+       "id": "b",
+       "text": "viruses"
+      },
+      {
+       "id": "c",
+       "text": "power failure"
+      },
+      {
+       "id": "d",
+       "text": "slow internet"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Ergonomics protects the body."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Files, Folders and Storage Organisation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Files store documents, pictures, music and programs. Folders organise files so work can be found quickly and backed up.",
+    "learning_objectives": [
+     "Explain files and extensions.",
+     "Describe folders and paths.",
+     "Discuss saving and backup."
+    ],
+    "sections": [
+     {
+      "heading": "Files and extensions",
+      "body": "A file has a name and often an extension showing its type, such as .docx for documents, .jpg for images and .mp3 for audio. Clear names like 'JSS1_Biology_Notes' are better than 'new file'. Avoid symbols that systems reject. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Folders and paths",
+      "body": "Folders can contain files and subfolders, like a school bag with compartments. A path shows location, for example Documents/JSS1/Computer. Organising by subject and term prevents confusion on shared school computers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Saving and backup",
+      "body": "Save work frequently and keep copies on another device or cloud storage where permitted. Backup protects against theft, damage and accidental deletion. Before removing a flash drive, eject it safely to avoid corruption. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "File",
+      "definition": "A named collection of data stored on a computer."
+     },
+     {
+      "term": "Folder",
+      "definition": "A container for organising files and subfolders."
+     },
+     {
+      "term": "Backup",
+      "definition": "A spare copy of data for recovery."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student cannot find assignments. Suggest an organisation system.",
+      "steps": [
+       "Create subject folders.",
+       "Use clear file names with dates.",
+       "Back up important work."
+      ],
+      "answer": "Folders, names and backup improve retrieval."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The extension .jpg usually indicates",
+     "options": [
+      {
+       "id": "a",
+       "text": "audio"
+      },
+      {
+       "id": "b",
+       "text": "document"
+      },
+      {
+       "id": "c",
+       "text": "program"
+      },
+      {
+       "id": "d",
+       "text": "image"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "JPG is an image format."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A folder is used to",
+     "options": [
+      {
+       "id": "a",
+       "text": "organise files"
+      },
+      {
+       "id": "b",
+       "text": "process data"
+      },
+      {
+       "id": "c",
+       "text": "display images"
+      },
+      {
+       "id": "d",
+       "text": "power computer"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It groups related files."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Backup protects against",
+     "options": [
+      {
+       "id": "a",
+       "text": "slow typing"
+      },
+      {
+       "id": "b",
+       "text": "data loss"
+      },
+      {
+       "id": "c",
+       "text": "bright screen"
+      },
+      {
+       "id": "d",
+       "text": "mouse failure"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Spare copies allow recovery."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Introduction to Word Processing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Word processors create neat letters, essays and projects. They allow editing, formatting, spelling checks and printing without rewriting whole pages.",
+    "learning_objectives": [
+     "Explain creating and editing text.",
+     "Describe formatting documents.",
+     "Discuss checking and printing."
+    ],
+    "sections": [
+     {
+      "heading": "Creating and editing text",
+      "body": "Users type, select, copy, cut, paste and delete text. Undo reverses mistakes. Word wrap automatically moves text to the next line. Saving early prevents loss if power fails, a common concern where supply is unstable. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Formatting documents",
+      "body": "Formatting includes font type and size, bold, italics, alignment, line spacing and bullet lists. Headings should stand out, while body text must be readable. Excessive colours and fonts make school work look unprofessional. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Checking and printing",
+      "body": "Spellcheck and grammar tools help but do not replace proofreading; Nigerian names may be flagged incorrectly. Print preview shows layout before wasting paper. Check page numbers, margins and printer selection before printing. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Word processor",
+      "definition": "Application for creating and editing documents."
+     },
+     {
+      "term": "Formatting",
+      "definition": "Changing appearance of text or document."
+     },
+     {
+      "term": "Undo",
+      "definition": "Reversing the last action."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student deletes a paragraph by mistake. What should she do first?",
+      "steps": [
+       "Use Undo immediately.",
+       "Check paragraph returns.",
+       "Save document."
+      ],
+      "answer": "Undo reverses accidental deletion."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Bold is an example of",
+     "options": [
+      {
+       "id": "a",
+       "text": "formatting"
+      },
+      {
+       "id": "b",
+       "text": "input"
+      },
+      {
+       "id": "c",
+       "text": "storage"
+      },
+      {
+       "id": "d",
+       "text": "booting"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It changes text appearance."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Print preview helps to",
+     "options": [
+      {
+       "id": "a",
+       "text": "increase RAM"
+      },
+      {
+       "id": "b",
+       "text": "check layout before printing"
+      },
+      {
+       "id": "c",
+       "text": "scan paper"
+      },
+      {
+       "id": "d",
+       "text": "connect internet"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It prevents wasted paper."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Undo is used to",
+     "options": [
+      {
+       "id": "a",
+       "text": "print faster"
+      },
+      {
+       "id": "b",
+       "text": "delete folder"
+      },
+      {
+       "id": "c",
+       "text": "reverse last action"
+      },
+      {
+       "id": "d",
+       "text": "open browser"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It cancels a mistake."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Computer Room Safety and Ethics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Computer rooms contain expensive equipment and electrical cables. Safety rules protect learners, data and machines.",
+    "learning_objectives": [
+     "Explain physical safety.",
+     "Describe care of equipment.",
+     "Discuss ethics and respect."
+    ],
+    "sections": [
+     {
+      "heading": "Physical safety",
+      "body": "Keep food and drinks away, do not pull cables, report damaged plugs and avoid overloading sockets. Bags should not block walkways. During thunderstorms or power faults, follow teacher instructions and switch off equipment safely. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Care of equipment",
+      "body": "Handle keyboards, mice and screens gently; do not insert foreign objects into ports. Log out after use, especially on shared computers. Report faults instead of opening the system unit without permission. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Ethics and respect",
+      "body": "Do not copy another student's work, access private files, install unauthorised software or use school internet for harmful content. Give credit for images and text from the internet. Respect time limits so others can learn. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ethics",
+      "definition": "Rules of right and wrong behaviour."
+     },
+     {
+      "term": "Log out",
+      "definition": "Ending a user session securely."
+     },
+     {
+      "term": "Unauthorised",
+      "definition": "Not permitted by authority."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student spills water near a socket. What should happen?",
+      "steps": [
+       "Move away from danger.",
+       "Inform teacher immediately.",
+       "Do not touch wet electrical parts."
+      ],
+      "answer": "Safety and reporting prevent shock."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Food and drinks near computers can cause",
+     "options": [
+      {
+       "id": "a",
+       "text": "faster speed"
+      },
+      {
+       "id": "b",
+       "text": "damage"
+      },
+      {
+       "id": "c",
+       "text": "more storage"
+      },
+      {
+       "id": "d",
+       "text": "better typing"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Spills damage equipment."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "After using a shared computer, you should",
+     "options": [
+      {
+       "id": "a",
+       "text": "leave account open"
+      },
+      {
+       "id": "b",
+       "text": "delete others' files"
+      },
+      {
+       "id": "c",
+       "text": "log out"
+      },
+      {
+       "id": "d",
+       "text": "remove cables"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Logging out protects privacy."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Copying another student's project without credit is",
+     "options": [
+      {
+       "id": "a",
+       "text": "backup"
+      },
+      {
+       "id": "b",
+       "text": "formatting"
+      },
+      {
+       "id": "c",
+       "text": "booting"
+      },
+      {
+       "id": "d",
+       "text": "unethical"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It is dishonest."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Storage Devices and Media",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Storage keeps data when power is off. Hard disks, solid-state drives, flash drives, memory cards and cloud storage differ in speed, size and durability.",
+    "learning_objectives": [
+     "Explain internal storage.",
+     "Describe portable storage.",
+     "Discuss cloud storage."
+    ],
+    "sections": [
+     {
+      "heading": "Internal storage",
+      "body": "Hard disk drives use spinning magnetic disks and offer large capacity at lower cost. Solid-state drives use flash memory, are faster and resist shock better. Storage capacity is measured in gigabytes and terabytes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Portable storage",
+      "body": "USB flash drives and memory cards move files between home and school but are easily lost or infected by malware. External hard drives back up large files. Always scan unknown devices and eject safely. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Cloud storage",
+      "body": "Cloud services store files on remote servers accessed through the internet. They help collaboration and backup but need connectivity, passwords and privacy care. Sensitive school records should only be uploaded to approved services. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "SSD",
+      "definition": "Solid-state drive using flash memory for storage."
+     },
+     {
+      "term": "Capacity",
+      "definition": "Amount of data a storage device can hold."
+     },
+     {
+      "term": "Cloud storage",
+      "definition": "Storing files on remote servers via internet."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A school wants fast start-up and shock resistance for laptops. HDD or SSD?",
+      "steps": [
+       "SSD has no spinning disk.",
+       "It is faster and more shock-resistant."
+      ],
+      "answer": "SSD is preferable if budget allows."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which storage is usually fastest?",
+     "options": [
+      {
+       "id": "a",
+       "text": "SSD"
+      },
+      {
+       "id": "b",
+       "text": "Floppy disk"
+      },
+      {
+       "id": "c",
+       "text": "CD"
+      },
+      {
+       "id": "d",
+       "text": "Paper tape"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "SSDs access data quickly."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Capacity is measured in",
+     "options": [
+      {
+       "id": "a",
+       "text": "volts"
+      },
+      {
+       "id": "b",
+       "text": "gigabytes"
+      },
+      {
+       "id": "c",
+       "text": "pixels"
+      },
+      {
+       "id": "d",
+       "text": "hertz only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Storage uses bytes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cloud storage requires",
+     "options": [
+      {
+       "id": "a",
+       "text": "printer"
+      },
+      {
+       "id": "b",
+       "text": "scanner"
+      },
+      {
+       "id": "c",
+       "text": "internet access"
+      },
+      {
+       "id": "d",
+       "text": "projector"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Files are on remote servers."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Data Representation and the Binary System",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Computers represent text, numbers, images and sound using binary digits 0 and 1. Bits combine into bytes to store characters and files.",
+    "learning_objectives": [
+     "Explain bits and bytes.",
+     "Describe binary numbers.",
+     "Discuss representing characters."
+    ],
+    "sections": [
+     {
+      "heading": "Bits and bytes",
+      "body": "A bit is the smallest unit, either 0 or 1. Eight bits make one byte. Kilobytes, megabytes, gigabytes and terabytes measure larger amounts. A short text file is small; a video file may be hundreds of megabytes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Binary numbers",
+      "body": "Binary uses place values powers of two: 1, 2, 4, 8, 16. Decimal 5 is 101 in binary because 4+1=5. Decimal 10 is 1010 because 8+2=10. Computers use binary because circuits can represent two states reliably. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Representing characters",
+      "body": "Coding systems such as ASCII and Unicode assign numbers to characters. Unicode represents many languages, including characters used in Nigerian languages. Images are stored as pixels with colour values, and sound as sampled numbers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Bit",
+      "definition": "Smallest unit of data, 0 or 1."
+     },
+     {
+      "term": "Byte",
+      "definition": "Eight bits grouped together."
+     },
+     {
+      "term": "Binary",
+      "definition": "Number system using only 0 and 1."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Convert decimal 13 to binary.",
+      "steps": [
+       "13=8+4+1.",
+       "Place values 8,4,2,1 give 1101."
+      ],
+      "answer": "13 in binary is 1101."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "How many bits make a byte?",
+     "options": [
+      {
+       "id": "a",
+       "text": "2"
+      },
+      {
+       "id": "b",
+       "text": "8"
+      },
+      {
+       "id": "c",
+       "text": "10"
+      },
+      {
+       "id": "d",
+       "text": "16"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "A byte has eight bits."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Binary 101 equals decimal",
+     "options": [
+      {
+       "id": "a",
+       "text": "3"
+      },
+      {
+       "id": "b",
+       "text": "7"
+      },
+      {
+       "id": "c",
+       "text": "5"
+      },
+      {
+       "id": "d",
+       "text": "10"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "4+1=5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Unicode is used to represent",
+     "options": [
+      {
+       "id": "a",
+       "text": "electricity"
+      },
+      {
+       "id": "b",
+       "text": "paper size"
+      },
+      {
+       "id": "c",
+       "text": "mouse speed"
+      },
+      {
+       "id": "d",
+       "text": "characters"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It encodes text characters."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "The Internet and the World Wide Web",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "The internet connects networks worldwide; the web is a service on it using pages and links. Email, messaging and streaming also use the internet.",
+    "learning_objectives": [
+     "Explain internet versus web.",
+     "Describe web addresses and browsers.",
+     "Discuss uses and challenges."
+    ],
+    "sections": [
+     {
+      "heading": "Internet versus web",
+      "body": "The internet is the global network infrastructure. The World Wide Web consists of websites accessed through browsers using URLs and hyperlinks. A browser such as Chrome or Firefox displays web pages. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Web addresses and browsers",
+      "body": "A URL identifies a resource, for example a school website address. Domain names are easier to remember than numeric IP addresses. Bookmarks, tabs and history help users return to pages, but shared computers need privacy care. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Uses and challenges",
+      "body": "Nigerians use the internet for learning, banking, business, news and communication. Challenges include cost of data, poor connectivity, misinformation and online fraud. Users should verify information and protect passwords. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Internet",
+      "definition": "Global network connecting computers and networks."
+     },
+     {
+      "term": "Browser",
+      "definition": "Program for accessing and displaying web pages."
+     },
+     {
+      "term": "URL",
+      "definition": "Address of a resource on the web."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student opens a browser and types a school URL. Which service is she using?",
+      "steps": [
+       "Browser accesses web pages.",
+       "She uses the World Wide Web over internet."
+      ],
+      "answer": "The web runs on the internet."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "The World Wide Web is",
+     "options": [
+      {
+       "id": "a",
+       "text": "same as a printer"
+      },
+      {
+       "id": "b",
+       "text": "a storage device"
+      },
+      {
+       "id": "c",
+       "text": "a service on the internet"
+      },
+      {
+       "id": "d",
+       "text": "an operating system"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Web pages are accessed via internet."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A browser is used to",
+     "options": [
+      {
+       "id": "a",
+       "text": "store electricity"
+      },
+      {
+       "id": "b",
+       "text": "print only"
+      },
+      {
+       "id": "c",
+       "text": "repair hardware"
+      },
+      {
+       "id": "d",
+       "text": "display web pages"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Browsers render websites."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "URL means",
+     "options": [
+      {
+       "id": "a",
+       "text": "web address"
+      },
+      {
+       "id": "b",
+       "text": "computer speed"
+      },
+      {
+       "id": "c",
+       "text": "file size"
+      },
+      {
+       "id": "d",
+       "text": "password"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It locates resources."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Electronic Mail and Online Communication",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Email sends messages and attachments across the internet. It is useful for school, business and official communication when written clearly.",
+    "learning_objectives": [
+     "Explain parts of an email.",
+     "Describe sending and receiving.",
+     "Discuss email etiquette and safety."
+    ],
+    "sections": [
+     {
+      "heading": "Parts of an email",
+      "body": "An email has recipient address, subject, body and optional attachments. The subject should summarise the message, such as 'JSS2 Computer Assignment'. Cc sends copies, while Bcc hides recipients from one another. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sending and receiving",
+      "body": "Users need an email account and internet access. Attachments should be scanned, named clearly and kept within size limits. Reply and forward functions continue conversations; check recipients before sending sensitive information. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Email etiquette and safety",
+      "body": "Use polite language, avoid capital letters that look like shouting, and proofread. Do not open suspicious attachments or links, and never share passwords or one-time codes. Phishing emails imitate banks or schools to steal information. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Attachment",
+      "definition": "A file sent with an email."
+     },
+     {
+      "term": "Phishing",
+      "definition": "Fraudulent messages trying to steal information."
+     },
+     {
+      "term": "Inbox",
+      "definition": "Folder where received emails arrive."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A message claiming to be a bank asks for your PIN. What should you do?",
+      "steps": [
+       "Do not reply or click.",
+       "Contact bank through official channel.",
+       "Delete/report phishing."
+      ],
+      "answer": "Banks should not request PINs by email."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Email subject should",
+     "options": [
+      {
+       "id": "a",
+       "text": "be blank always"
+      },
+      {
+       "id": "b",
+       "text": "contain password"
+      },
+      {
+       "id": "c",
+       "text": "be insulting"
+      },
+      {
+       "id": "d",
+       "text": "summarise message"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It tells recipient the topic."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bcc means recipients are",
+     "options": [
+      {
+       "id": "a",
+       "text": "hidden from each other"
+      },
+      {
+       "id": "b",
+       "text": "all visible"
+      },
+      {
+       "id": "c",
+       "text": "deleted"
+      },
+      {
+       "id": "d",
+       "text": "printed"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Blind copy hides addresses."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Suspicious attachments may contain",
+     "options": [
+      {
+       "id": "a",
+       "text": "RAM"
+      },
+      {
+       "id": "b",
+       "text": "malware"
+      },
+      {
+       "id": "c",
+       "text": "electricity"
+      },
+      {
+       "id": "d",
+       "text": "paper"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They can infect computers."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Search Engines and Online Research",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Search engines help find information among billions of web pages. Good keywords and source evaluation make research reliable.",
+    "learning_objectives": [
+     "Explain how search engines work.",
+     "Describe better searching.",
+     "Discuss evaluating sources."
+    ],
+    "sections": [
+     {
+      "heading": "How search engines work",
+      "body": "Search engines crawl pages, index words and rank results by relevance and quality. Users enter keywords; results show titles, links and snippets. Sponsored results are advertisements and should be identified. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Better searching",
+      "body": "Use specific phrases in quotation marks, add Nigeria or JSS2 to narrow results, and use minus sign to exclude words. For example, 'soil erosion Nigeria -advert' focuses results. Try synonyms if first results are poor. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Evaluating sources",
+      "body": "Check author, date, organisation and evidence. Government, university and reputable news sites are usually more reliable than anonymous posts. Cross-check facts, cite sources and do not copy whole paragraphs as your own work. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Search engine",
+      "definition": "Tool that finds web pages matching keywords."
+     },
+     {
+      "term": "Keyword",
+      "definition": "Word or phrase used in a search."
+     },
+     {
+      "term": "Citation",
+      "definition": "Acknowledging a source of information."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student searches 'computer' and gets too many results. Improve the search.",
+      "steps": [
+       "Add specific terms: JSS2 computer storage devices.",
+       "Use quotation marks for phrases.",
+       "Evaluate sources."
+      ],
+      "answer": "Specific keywords narrow results."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Quotation marks in search help find",
+     "options": [
+      {
+       "id": "a",
+       "text": "exact phrases"
+      },
+      {
+       "id": "b",
+       "text": "passwords"
+      },
+      {
+       "id": "c",
+       "text": "images only"
+      },
+      {
+       "id": "d",
+       "text": "emails"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "They match exact wording."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sponsored results are",
+     "options": [
+      {
+       "id": "a",
+       "text": "always best facts"
+      },
+      {
+       "id": "b",
+       "text": "advertisements"
+      },
+      {
+       "id": "c",
+       "text": "court orders"
+      },
+      {
+       "id": "d",
+       "text": "offline pages"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They are paid placements."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Reliable research requires",
+     "options": [
+      {
+       "id": "a",
+       "text": "copying first result"
+      },
+      {
+       "id": "b",
+       "text": "ignoring dates"
+      },
+      {
+       "id": "c",
+       "text": "checking sources"
+      },
+      {
+       "id": "d",
+       "text": "using rumours"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Evaluation improves accuracy."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Introduction to Spreadsheets",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Spreadsheets organise numbers in rows and columns and calculate automatically. They help schools record scores and businesses track sales.",
+    "learning_objectives": [
+     "Explain rows, columns and cells.",
+     "Describe entering and formatting data.",
+     "Discuss basic formulas."
+    ],
+    "sections": [
+     {
+      "heading": "Rows, columns and cells",
+      "body": "Columns are labelled with letters and rows with numbers; their intersection is a cell, such as B3. Cells contain text, numbers, dates or formulas. Worksheets can be renamed for subjects or terms. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Entering and formatting data",
+      "body": "Users enter scores, adjust column width, add borders, bold headings and format currency or percentages. Data validation and careful typing reduce errors. Freeze panes keep headings visible while scrolling. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Basic formulas",
+      "body": "Formulas begin with equals sign. =SUM(B2:B6) adds values, =AVERAGE(B2:B6) finds mean, and =MAX or =MIN finds highest or lowest. When data changes, results recalculate automatically. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cell",
+      "definition": "Intersection of a row and column in a spreadsheet."
+     },
+     {
+      "term": "Formula",
+      "definition": "Instruction that calculates a value."
+     },
+     {
+      "term": "Worksheet",
+      "definition": "A single sheet within a spreadsheet workbook."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Scores are in B2:B6. Write formulas for total and average.",
+      "steps": [
+       "Total: =SUM(B2:B6).",
+       "Average: =AVERAGE(B2:B6)."
+      ],
+      "answer": "Functions calculate automatically."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Cell B3 is at intersection of",
+     "options": [
+      {
+       "id": "a",
+       "text": "row B column 3"
+      },
+      {
+       "id": "b",
+       "text": "column B row 3"
+      },
+      {
+       "id": "c",
+       "text": "two files"
+      },
+      {
+       "id": "d",
+       "text": "printer and monitor"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Columns use letters, rows numbers."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A formula begins with",
+     "options": [
+      {
+       "id": "a",
+       "text": "#"
+      },
+      {
+       "id": "b",
+       "text": "@"
+      },
+      {
+       "id": "c",
+       "text": "="
+      },
+      {
+       "id": "d",
+       "text": "%"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Equals sign starts formulas."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "=SUM(A1:A4) will",
+     "options": [
+      {
+       "id": "a",
+       "text": "sort names"
+      },
+      {
+       "id": "b",
+       "text": "print sheet"
+      },
+      {
+       "id": "c",
+       "text": "delete cells"
+      },
+      {
+       "id": "d",
+       "text": "add A1 to A4"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "SUM totals a range."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Presentation Software",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Presentation software combines slides, text, images and charts to communicate ideas. Good slides support a speaker; they should not contain whole essays.",
+    "learning_objectives": [
+     "Explain planning slides.",
+     "Describe design and media.",
+     "Discuss presenting effectively."
+    ],
+    "sections": [
+     {
+      "heading": "Planning slides",
+      "body": "Start with title, outline main points and end with conclusion or questions. Each slide should focus on one idea. For a science project, use diagrams and short bullet points rather than long paragraphs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Design and media",
+      "body": "Use readable fonts, strong contrast and consistent colours. Images, charts, audio and video should be relevant and credited. Animations and transitions must be moderate so they do not distract the audience. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Presenting effectively",
+      "body": "Practise timing, speak clearly, face the audience and explain visuals. Keep a backup copy and test projector connections early. Answer questions honestly and admit when further research is needed. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Slide",
+      "definition": "A single page of a presentation."
+     },
+     {
+      "term": "Transition",
+      "definition": "Effect when moving between slides."
+     },
+     {
+      "term": "Bullet point",
+      "definition": "Short listed item on a slide."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A slide contains a full essay in tiny font. Improve it.",
+      "steps": [
+       "Keep one main idea.",
+       "Use short bullets and a diagram.",
+       "Increase font and contrast."
+      ],
+      "answer": "Readable slides support speaking."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Good slides should contain",
+     "options": [
+      {
+       "id": "a",
+       "text": "whole essays"
+      },
+      {
+       "id": "b",
+       "text": "tiny fonts"
+      },
+      {
+       "id": "c",
+       "text": "short main points"
+      },
+      {
+       "id": "d",
+       "text": "many distractions"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Concise points aid audience."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Transitions should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "constant and noisy"
+      },
+      {
+       "id": "b",
+       "text": "hidden"
+      },
+      {
+       "id": "c",
+       "text": "printed"
+      },
+      {
+       "id": "d",
+       "text": "moderate"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Excess distracts."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Before presenting, you should",
+     "options": [
+      {
+       "id": "a",
+       "text": "test equipment and backup"
+      },
+      {
+       "id": "b",
+       "text": "delete file"
+      },
+      {
+       "id": "c",
+       "text": "avoid practice"
+      },
+      {
+       "id": "d",
+       "text": "ignore audience"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Preparation prevents failure."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Computer Viruses and Security",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Malware can steal data, damage files or lock computers for ransom. Security combines software, passwords, updates and careful behaviour.",
+    "learning_objectives": [
+     "Explain types of malware.",
+     "Describe protection measures.",
+     "Discuss safe behaviour."
+    ],
+    "sections": [
+     {
+      "heading": "Types of malware",
+      "body": "Viruses attach to files, worms spread through networks, trojans disguise themselves as useful programs and ransomware encrypts files. Spyware secretly collects information. Infected flash drives are a common route in schools. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Protection measures",
+      "body": "Install reputable antivirus, update operating systems, scan attachments and avoid pirated software. Strong unique passwords and two-factor authentication protect accounts. Backups allow recovery if files are damaged. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Safe behaviour",
+      "body": "Do not click suspicious links, share one-time codes or use public Wi-Fi for banking without protection. Lock screens when leaving computers. Report strange pop-ups or messages to a teacher or IT officer. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Malware",
+      "definition": "Harmful software designed to damage or exploit systems."
+     },
+     {
+      "term": "Ransomware",
+      "definition": "Malware that locks files and demands payment."
+     },
+     {
+      "term": "Antivirus",
+      "definition": "Software that detects and removes malware."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A flash drive from a cybercafé is inserted into a school computer. What precaution is needed?",
+      "steps": [
+       "Scan drive with antivirus.",
+       "Do not open suspicious files.",
+       "Eject safely after use."
+      ],
+      "answer": "Scanning reduces infection risk."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ransomware mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "speeds computer"
+      },
+      {
+       "id": "b",
+       "text": "prints documents"
+      },
+      {
+       "id": "c",
+       "text": "teaches typing"
+      },
+      {
+       "id": "d",
+       "text": "locks files for payment"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It extorts victims."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Two-factor authentication adds",
+     "options": [
+      {
+       "id": "a",
+       "text": "extra identity check"
+      },
+      {
+       "id": "b",
+       "text": "more RAM"
+      },
+      {
+       "id": "c",
+       "text": "faster printing"
+      },
+      {
+       "id": "d",
+       "text": "larger screen"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It strengthens account security."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Strong passwords should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "your name"
+      },
+      {
+       "id": "b",
+       "text": "unique and hard to guess"
+      },
+      {
+       "id": "c",
+       "text": "123456"
+      },
+      {
+       "id": "d",
+       "text": "shared with friends"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Uniqueness limits breaches."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Computer Networks: LAN and WAN",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Networks connect computers to share files, printers and internet. A school lab LAN differs from the global internet WAN.",
+    "learning_objectives": [
+     "Explain network basics.",
+     "Describe lAN and WAN.",
+     "Discuss benefits and risks."
+    ],
+    "sections": [
+     {
+      "heading": "Network basics",
+      "body": "A network links devices through cables or wireless signals. Switches connect devices in a building, routers connect networks and direct traffic. Network interface cards allow computers to communicate. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "LAN and WAN",
+      "body": "A Local Area Network covers a small area such as a school or office. A Wide Area Network covers cities, countries or the world; the internet is the largest WAN. Banks use WANs to connect branches. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Benefits and risks",
+      "body": "Networks allow file sharing, central backup, shared printers and communication. Risks include unauthorised access, malware spread and privacy loss. Passwords, firewalls and user permissions reduce these risks. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "LAN",
+      "definition": "Local Area Network covering a small area."
+     },
+     {
+      "term": "WAN",
+      "definition": "Wide Area Network covering a large area."
+     },
+     {
+      "term": "Router",
+      "definition": "Device that connects networks and directs traffic."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Computers in one school lab share a printer. What network is this?",
+      "steps": [
+       "Small area.",
+       "Shared resources.",
+       "It is a LAN."
+      ],
+      "answer": "A lab network is local."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "LAN covers",
+     "options": [
+      {
+       "id": "a",
+       "text": "small area"
+      },
+      {
+       "id": "b",
+       "text": "whole world"
+      },
+      {
+       "id": "c",
+       "text": "only phones"
+      },
+      {
+       "id": "d",
+       "text": "no devices"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Local means limited area."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "The internet is an example of a",
+     "options": [
+      {
+       "id": "a",
+       "text": "LAN"
+      },
+      {
+       "id": "b",
+       "text": "WAN"
+      },
+      {
+       "id": "c",
+       "text": "printer"
+      },
+      {
+       "id": "d",
+       "text": "cell"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It spans the world."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A router mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "types text"
+      },
+      {
+       "id": "b",
+       "text": "stores paper"
+      },
+      {
+       "id": "c",
+       "text": "connects networks"
+      },
+      {
+       "id": "d",
+       "text": "cools CPU"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It directs traffic between networks."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Algorithms and Flowcharts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "An algorithm is a step-by-step method for solving a problem. Flowcharts show the steps with symbols before programming begins.",
+    "learning_objectives": [
+     "Explain meaning of algorithm.",
+     "Describe flowchart symbols.",
+     "Discuss testing algorithms."
+    ],
+    "sections": [
+     {
+      "heading": "Meaning of algorithm",
+      "body": "Algorithms must be clear, ordered and finite. A recipe for jollof rice and instructions for finding the largest score are algorithms. Good algorithms handle inputs, decisions and outputs without ambiguity. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Flowchart symbols",
+      "body": "Ovals show start/end, parallelograms input/output, rectangles processes and diamonds decisions. Arrows show flow. A flowchart for checking pass or fail asks 'Score >= 50?' and branches accordingly. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Testing algorithms",
+      "body": "Trace steps with sample data to find errors. Test normal, boundary and invalid inputs, such as score 50, 49 and -5. Clear algorithms make programming in Scratch or Python easier. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Algorithm",
+      "definition": "Step-by-step procedure for solving a problem."
+     },
+     {
+      "term": "Flowchart",
+      "definition": "Diagram showing steps of a process."
+     },
+     {
+      "term": "Decision",
+      "definition": "A point where a choice is made based on a condition."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write an algorithm to find if a number is even.",
+      "steps": [
+       "Input number.",
+       "Divide by 2 and check remainder.",
+       "If remainder is 0, output even; else odd."
+      ],
+      "answer": "The decision tests divisibility by two."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A diamond in a flowchart represents",
+     "options": [
+      {
+       "id": "a",
+       "text": "start"
+      },
+      {
+       "id": "b",
+       "text": "decision"
+      },
+      {
+       "id": "c",
+       "text": "input"
+      },
+      {
+       "id": "d",
+       "text": "process"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Diamonds ask questions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Algorithms should be",
+     "options": [
+      {
+       "id": "a",
+       "text": "vague"
+      },
+      {
+       "id": "b",
+       "text": "endless"
+      },
+      {
+       "id": "c",
+       "text": "clear and ordered"
+      },
+      {
+       "id": "d",
+       "text": "secret"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Precision prevents errors."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Testing with score 50 checks a",
+     "options": [
+      {
+       "id": "a",
+       "text": "printer"
+      },
+      {
+       "id": "b",
+       "text": "password"
+      },
+      {
+       "id": "c",
+       "text": "file name"
+      },
+      {
+       "id": "d",
+       "text": "boundary value"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "50 is pass boundary."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Advanced Word Processing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Advanced word processing produces professional reports, letters and projects with tables, headers, references and mail merge.",
+    "learning_objectives": [
+     "Explain styles and document structure.",
+     "Describe tables, images and references.",
+     "Discuss mail merge and proofreading."
+    ],
+    "sections": [
+     {
+      "heading": "Styles and document structure",
+      "body": "Styles apply consistent headings and body text and allow automatic table of contents. Headers, footers and page numbers help long documents. Sections can have different orientation for wide tables. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Tables, images and references",
+      "body": "Tables organise timetables and results; images need captions and credits. Footnotes and bibliographies acknowledge sources. Track changes and comments support group editing without losing earlier versions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Mail merge and proofreading",
+      "body": "Mail merge combines a letter template with a list of names to produce personalised letters for parents or customers. Before printing, proofread, check fields and preview several copies to avoid embarrassing errors. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Style",
+      "definition": "Predefined formatting for headings or text."
+     },
+     {
+      "term": "Mail merge",
+      "definition": "Combining a template with data to create personalised documents."
+     },
+     {
+      "term": "Bibliography",
+      "definition": "List of sources used in a document."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A school must send personalised letters to 200 parents. Which feature helps?",
+      "steps": [
+       "Create template letter.",
+       "Connect parent list.",
+       "Use mail merge and preview."
+      ],
+      "answer": "Mail merge personalises efficiently."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Styles help create",
+     "options": [
+      {
+       "id": "a",
+       "text": "automatic table of contents"
+      },
+      {
+       "id": "b",
+       "text": "viruses"
+      },
+      {
+       "id": "c",
+       "text": "networks"
+      },
+      {
+       "id": "d",
+       "text": "spreadsheets only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Headings feed contents."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mail merge combines template with",
+     "options": [
+      {
+       "id": "a",
+       "text": "printer ink"
+      },
+      {
+       "id": "b",
+       "text": "data list"
+      },
+      {
+       "id": "c",
+       "text": "mouse"
+      },
+      {
+       "id": "d",
+       "text": "RAM"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It personalises documents."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Track changes is useful for",
+     "options": [
+      {
+       "id": "a",
+       "text": "charging battery"
+      },
+      {
+       "id": "b",
+       "text": "scanning"
+      },
+      {
+       "id": "c",
+       "text": "group editing"
+      },
+      {
+       "id": "d",
+       "text": "booting"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It shows revisions."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Spreadsheet Formulas, Functions and Charts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Spreadsheets become powerful with formulas, functions and charts. They can analyse class results, budgets and business sales.",
+    "learning_objectives": [
+     "Explain functions and references.",
+     "Describe sorting, filtering and validation.",
+     "Discuss charts and interpretation."
+    ],
+    "sections": [
+     {
+      "heading": "Functions and references",
+      "body": "Functions include SUM, AVERAGE, COUNT, MAX, MIN and IF. Relative references change when copied; absolute references such as $B$1 stay fixed. An IF formula can display 'Pass' when a score is at least 50. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Sorting, filtering and validation",
+      "body": "Sorting arranges records alphabetically or by score; filtering shows only selected categories. Data validation restricts entries, for example scores between 0 and 100. Always keep headings with records when sorting. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Charts and interpretation",
+      "body": "Bar charts compare categories, line charts show trends and pie charts show proportions. Titles, axis labels and legends must be clear. A chart should not exaggerate differences with misleading scales. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Function",
+      "definition": "Built-in formula performing a calculation."
+     },
+     {
+      "term": "Absolute reference",
+      "definition": "Cell reference that does not change when copied."
+     },
+     {
+      "term": "Filter",
+      "definition": "Showing only records meeting conditions."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write a formula to show Pass if A2 is at least 50.",
+      "steps": [
+       "Use IF function.",
+       "=IF(A2>=50,\"Pass\",\"Fail\")"
+      ],
+      "answer": "IF tests the condition and returns text."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which function finds the highest value?",
+     "options": [
+      {
+       "id": "a",
+       "text": "MIN"
+      },
+      {
+       "id": "b",
+       "text": "MAX"
+      },
+      {
+       "id": "c",
+       "text": "COUNT"
+      },
+      {
+       "id": "d",
+       "text": "SUM"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "MAX returns largest."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "An absolute reference is written like",
+     "options": [
+      {
+       "id": "a",
+       "text": "B1"
+      },
+      {
+       "id": "b",
+       "text": "B-1"
+      },
+      {
+       "id": "c",
+       "text": "$B$1"
+      },
+      {
+       "id": "d",
+       "text": "1B"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Dollar signs fix row/column."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Line charts are best for",
+     "options": [
+      {
+       "id": "a",
+       "text": "proportions only"
+      },
+      {
+       "id": "b",
+       "text": "names"
+      },
+      {
+       "id": "c",
+       "text": "passwords"
+      },
+      {
+       "id": "d",
+       "text": "trends over time"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "They show change over time."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Database Concepts",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Databases store organised records for schools, banks and hospitals. They allow quick searching, updating and reporting of large amounts of data.",
+    "learning_objectives": [
+     "Explain tables, records and fields.",
+     "Describe queries and forms.",
+     "Discuss database advantages and care."
+    ],
+    "sections": [
+     {
+      "heading": "Tables, records and fields",
+      "body": "A table stores data about one subject, such as Students. Each row is a record for one student; each column is a field such as name, class or admission number. A primary key uniquely identifies each record. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Queries and forms",
+      "body": "Queries ask questions, such as listing JSS3 students who scored above 70. Forms make data entry easier and reduce errors. Reports present selected information for printing, like class lists. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Database advantages and care",
+      "body": "Databases reduce duplication, improve consistency and allow many users with permissions. Backups, passwords and validation protect data. Personal information must be handled according to privacy rules and school policy. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Database",
+      "definition": "Organised collection of related data."
+     },
+     {
+      "term": "Record",
+      "definition": "A row containing data about one item or person."
+     },
+     {
+      "term": "Primary key",
+      "definition": "Field that uniquely identifies each record."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "In a Students table, what is admission number likely to be?",
+      "steps": [
+       "It is unique per student.",
+       "It can serve as primary key."
+      ],
+      "answer": "Uniqueness identifies records."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A field is a",
+     "options": [
+      {
+       "id": "a",
+       "text": "whole database"
+      },
+      {
+       "id": "b",
+       "text": "printer"
+      },
+      {
+       "id": "c",
+       "text": "column in a table"
+      },
+      {
+       "id": "d",
+       "text": "query result only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Fields store attributes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A query is used to",
+     "options": [
+      {
+       "id": "a",
+       "text": "damage records"
+      },
+      {
+       "id": "b",
+       "text": "print blank pages"
+      },
+      {
+       "id": "c",
+       "text": "connect cables"
+      },
+      {
+       "id": "d",
+       "text": "retrieve selected data"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "It asks questions of data."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Primary keys must be",
+     "options": [
+      {
+       "id": "a",
+       "text": "unique"
+      },
+      {
+       "id": "b",
+       "text": "repeated"
+      },
+      {
+       "id": "c",
+       "text": "blank"
+      },
+      {
+       "id": "d",
+       "text": "secret passwords"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "They identify records uniquely."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Introduction to HTML and Web Pages",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "HTML structures web pages with tags for headings, paragraphs, links and images. Browsers interpret the code and display the page.",
+    "learning_objectives": [
+     "Explain hTML structure.",
+     "Describe links, images and lists.",
+     "Discuss good web practice."
+    ],
+    "sections": [
+     {
+      "heading": "HTML structure",
+      "body": "A page uses <!DOCTYPE html>, <html>, <head> and <body>. Headings use <h1> to <h6>, paragraphs <p>, and line breaks where needed. Tags usually open and close, such as <p>Text</p>. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Links, images and lists",
+      "body": "Links use <a href=\"...\">, images use <img src=\"...\" alt=\"...\"> and lists use <ul>, <ol> and <li>. Alt text helps users who cannot see images. File paths must be correct or media will not appear. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Good web practice",
+      "body": "Use clear headings, readable colours and mobile-friendly layout. Do not copy text or images without permission. Test pages in a browser and check links before publishing a school or business website. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "HTML",
+      "definition": "HyperText Markup Language for structuring web pages."
+     },
+     {
+      "term": "Tag",
+      "definition": "Code instruction enclosed in angle brackets."
+     },
+     {
+      "term": "Hyperlink",
+      "definition": "Clickable link to another page or resource."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write HTML for a heading 'My School' and a paragraph.",
+      "steps": [
+       "Use <h1>My School</h1>.",
+       "Use <p>Welcome.</p>."
+      ],
+      "answer": "Heading and paragraph tags structure content."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which tag creates a paragraph?",
+     "options": [
+      {
+       "id": "a",
+       "text": "<h1>"
+      },
+      {
+       "id": "b",
+       "text": "<img>"
+      },
+      {
+       "id": "c",
+       "text": "<a>"
+      },
+      {
+       "id": "d",
+       "text": "<p>"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "P stands for paragraph."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Alt text helps users who",
+     "options": [
+      {
+       "id": "a",
+       "text": "cannot see images"
+      },
+      {
+       "id": "b",
+       "text": "print faster"
+      },
+      {
+       "id": "c",
+       "text": "type quickly"
+      },
+      {
+       "id": "d",
+       "text": "store data"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It describes images accessibly."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A link tag uses attribute",
+     "options": [
+      {
+       "id": "a",
+       "text": "src only"
+      },
+      {
+       "id": "b",
+       "text": "href"
+      },
+      {
+       "id": "c",
+       "text": "alt only"
+      },
+      {
+       "id": "d",
+       "text": "title only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Href gives destination."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Programming Concepts with Scratch and Python",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Programming gives precise instructions to a computer. Scratch uses blocks; Python uses text commands, but both use sequence, selection and repetition.",
+    "learning_objectives": [
+     "Explain sequence, selection and loops.",
+     "Describe variables and data types.",
+     "Discuss debugging and good practice."
+    ],
+    "sections": [
+     {
+      "heading": "Sequence, selection and loops",
+      "body": "Sequence runs steps in order. Selection uses if/else to choose actions, such as displaying 'Pass' or 'Fail'. Loops repeat actions, for example printing numbers 1 to 10 without writing ten commands. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Variables and data types",
+      "body": "Variables store values that can change, such as score or name. Data types include integers, floats, strings and booleans. Clear variable names make programs easier to understand and debug. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Debugging and good practice",
+      "body": "Errors may be syntax, logic or runtime errors. Test with different inputs, read error messages and change one thing at a time. Save versions, comment code and respect others' work when collaborating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Variable",
+      "definition": "Named storage location for a value."
+     },
+     {
+      "term": "Loop",
+      "definition": "Structure that repeats instructions."
+     },
+     {
+      "term": "Debugging",
+      "definition": "Finding and fixing errors in a program."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Write pseudocode to print numbers 1 to 5.",
+      "steps": [
+       "Set count=1.",
+       "While count<=5, print count.",
+       "Increase count by 1."
+      ],
+      "answer": "A loop repeats printing and incrementing."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A loop is used to",
+     "options": [
+      {
+       "id": "a",
+       "text": "repeat instructions"
+      },
+      {
+       "id": "b",
+       "text": "store paper"
+      },
+      {
+       "id": "c",
+       "text": "display only"
+      },
+      {
+       "id": "d",
+       "text": "delete variables"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Loops repeat actions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a string?",
+     "options": [
+      {
+       "id": "a",
+       "text": "42"
+      },
+      {
+       "id": "b",
+       "text": "\"Ada\""
+      },
+      {
+       "id": "c",
+       "text": "3.5"
+      },
+      {
+       "id": "d",
+       "text": "True"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Text in quotes is a string."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Debugging means",
+     "options": [
+      {
+       "id": "a",
+       "text": "writing essays"
+      },
+      {
+       "id": "b",
+       "text": "printing code"
+      },
+      {
+       "id": "c",
+       "text": "fixing errors"
+      },
+      {
+       "id": "d",
+       "text": "buying computers"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It removes program errors."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Social Media and Digital Citizenship",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Social media connects people but also spreads rumours and exposes private information. Digital citizens act safely, respectfully and legally online.",
+    "learning_objectives": [
+     "Explain benefits and risks.",
+     "Describe respectful communication.",
+     "Discuss digital footprint."
+    ],
+    "sections": [
+     {
+      "heading": "Benefits and risks",
+      "body": "Platforms help learning, business promotion and keeping in touch with family. Risks include cyberbullying, addiction, scams, fake news and oversharing location or school details. Privacy settings reduce but do not remove risk. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Respectful communication",
+      "body": "Think before posting: Is it true, helpful, legal and kind? Do not forward insults, private chats or images without consent. Disagree with ideas without attacking tribe, religion or appearance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Digital footprint",
+      "body": "Posts, likes and searches create a digital footprint that schools and employers may later see. Delete is not always permanent because screenshots exist. Build a positive footprint through learning, creativity and respectful conduct. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Digital citizenship",
+      "definition": "Responsible and safe behaviour online."
+     },
+     {
+      "term": "Cyberbullying",
+      "definition": "Using digital tools to harass or intimidate someone."
+     },
+     {
+      "term": "Digital footprint",
+      "definition": "Trail of data left by online activity."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A friend posts an embarrassing photo of a classmate. What should you do?",
+      "steps": [
+       "Do not share it.",
+       "Ask friend to delete.",
+       "Report/support victim and tell adult if needed."
+      ],
+      "answer": "Refusing to spread harm protects the victim."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Digital footprint includes",
+     "options": [
+      {
+       "id": "a",
+       "text": "only printed work"
+      },
+      {
+       "id": "b",
+       "text": "posts and searches"
+      },
+      {
+       "id": "c",
+       "text": "shoes"
+      },
+      {
+       "id": "d",
+       "text": "offline thoughts"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Online activity leaves data."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Before posting, check if content is",
+     "options": [
+      {
+       "id": "a",
+       "text": "insulting"
+      },
+      {
+       "id": "b",
+       "text": "private"
+      },
+      {
+       "id": "c",
+       "text": "true and kind"
+      },
+      {
+       "id": "d",
+       "text": "false"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Responsible posting filters harm."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Privacy settings",
+     "options": [
+      {
+       "id": "a",
+       "text": "make sharing fully safe"
+      },
+      {
+       "id": "b",
+       "text": "delete internet"
+      },
+      {
+       "id": "c",
+       "text": "stop screenshots"
+      },
+      {
+       "id": "d",
+       "text": "reduce but do not remove risk"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Caution is still needed."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "E-Commerce and Online Safety",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "E-commerce allows buying and selling through websites and apps. Convenience must be balanced with fraud prevention and consumer rights.",
+    "learning_objectives": [
+     "Explain forms of e-commerce.",
+     "Describe safe shopping.",
+     "Discuss fraud and protection."
+    ],
+    "sections": [
+     {
+      "heading": "Forms of e-commerce",
+      "body": "Businesses sell through websites, social media and marketplaces; customers pay by transfer, card or cash on delivery where available. Digital products such as e-books are delivered online, while physical goods need logistics. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Safe shopping",
+      "body": "Buy from reputable sellers, check reviews, total cost and return policy. Avoid deals that are too good to be true and do not pay into personal accounts for unknown sellers. Keep receipts, order numbers and screenshots. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Fraud and protection",
+      "body": "Phishing sites imitate banks and shops; check web addresses and avoid public Wi-Fi for payments. Use strong passwords, two-factor authentication and bank alerts. Report fraud quickly to the bank and appropriate authorities. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "E-commerce",
+      "definition": "Buying and selling goods or services online."
+     },
+     {
+      "term": "Marketplace",
+      "definition": "Platform where many sellers offer products."
+     },
+     {
+      "term": "Logistics",
+      "definition": "Organising transport and delivery of goods."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "An unknown seller demands full payment to a personal account for a very cheap phone. What is safest?",
+      "steps": [
+       "Recognise fraud warning.",
+       "Verify seller and return policy.",
+       "Use safer payment or refuse."
+      ],
+      "answer": "Too-good deals and personal accounts are risky."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "E-commerce means trading",
+     "options": [
+      {
+       "id": "a",
+       "text": "only in markets"
+      },
+      {
+       "id": "b",
+       "text": "by barter"
+      },
+      {
+       "id": "c",
+       "text": "online"
+      },
+      {
+       "id": "d",
+       "text": "without money"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It uses digital platforms."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Before paying online, check",
+     "options": [
+      {
+       "id": "a",
+       "text": "only advert colour"
+      },
+      {
+       "id": "b",
+       "text": "rumours"
+      },
+      {
+       "id": "c",
+       "text": "password sharing"
+      },
+      {
+       "id": "d",
+       "text": "seller reputation and total cost"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Verification prevents fraud."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bank alerts help users",
+     "options": [
+      {
+       "id": "a",
+       "text": "notice unauthorised transactions"
+      },
+      {
+       "id": "b",
+       "text": "increase prices"
+      },
+      {
+       "id": "c",
+       "text": "delete orders"
+      },
+      {
+       "id": "d",
+       "text": "avoid receipts"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Alerts enable quick reporting."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Emerging Technologies: AI, Robotics and IoT",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Artificial intelligence, robotics and connected devices are changing work and learning. Students should understand benefits, limits and ethical concerns.",
+    "learning_objectives": [
+     "Explain artificial intelligence.",
+     "Describe robotics and automation.",
+     "Discuss internet of Things."
+    ],
+    "sections": [
+     {
+      "heading": "Artificial intelligence",
+      "body": "AI systems learn patterns from data to recognise speech, recommend videos, translate languages or answer questions. They can be wrong or biased if data are poor. Human judgement remains necessary, especially in health, law and education. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Robotics and automation",
+      "body": "Robots perform tasks in factories, warehouses, hospitals and farms. Automation can improve safety and speed but may change jobs, requiring workers to learn new skills. Robots follow programming and sensors; they do not think like humans. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Internet of Things",
+      "body": "IoT connects devices such as smart meters, watches, cameras and farm sensors to networks. Data can save energy and improve irrigation, but weak passwords and privacy breaches are risks. Devices should be updated and secured. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Artificial intelligence",
+      "definition": "Systems performing tasks requiring human-like intelligence."
+     },
+     {
+      "term": "Robot",
+      "definition": "Machine that senses, decides and acts automatically."
+     },
+     {
+      "term": "IoT",
+      "definition": "Network of physical devices connected to the internet."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A farm sensor sends soil moisture to a phone. Which technology is shown?",
+      "steps": [
+       "Device is connected and sends data.",
+       "It is Internet of Things."
+      ],
+      "answer": "Connected sensors are IoT."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "AI can be biased when",
+     "options": [
+      {
+       "id": "a",
+       "text": "humans check results"
+      },
+      {
+       "id": "b",
+       "text": "data are diverse"
+      },
+      {
+       "id": "c",
+       "text": "it is offline"
+      },
+      {
+       "id": "d",
+       "text": "training data are poor"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Biased data produce biased outputs."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "IoT devices need",
+     "options": [
+      {
+       "id": "a",
+       "text": "strong passwords and updates"
+      },
+      {
+       "id": "b",
+       "text": "no security"
+      },
+      {
+       "id": "c",
+       "text": "paper records only"
+      },
+      {
+       "id": "d",
+       "text": "manual typing"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Connected devices are attack targets."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Automation may require workers to",
+     "options": [
+      {
+       "id": "a",
+       "text": "stop learning"
+      },
+      {
+       "id": "b",
+       "text": "learn new skills"
+      },
+      {
+       "id": "c",
+       "text": "avoid computers"
+      },
+      {
+       "id": "d",
+       "text": "work unsafely"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Jobs change with technology."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Computer Careers and Entrepreneurship",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "ICT offers careers in programming, networking, data, design, support and digital business. Skills, integrity and continuous learning matter.",
+    "learning_objectives": [
+     "Explain iCT careers.",
+     "Describe skills and qualifications.",
+     "Discuss digital entrepreneurship."
+    ],
+    "sections": [
+     {
+      "heading": "ICT careers",
+      "body": "Programmers build software, network administrators maintain connections, data analysts interpret information, UI designers improve user experience and cybersecurity specialists protect systems. Technicians repair hardware and support users in schools and offices. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Skills and qualifications",
+      "body": "Employers value problem-solving, communication, mathematics, English and practical projects. Certificates help, but portfolios and experience prove ability. Students can start with school clubs, free courses and small projects for local businesses. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Digital entrepreneurship",
+      "body": "Entrepreneurs may offer website design, social media management, printing, phone repairs or online tutoring. They need business registration where required, honest pricing, records and customer care. Technology lowers start-up cost but competition is high. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cybersecurity",
+      "definition": "Protecting systems and data from digital attacks."
+     },
+     {
+      "term": "Portfolio",
+      "definition": "Collection of work showing skills."
+     },
+     {
+      "term": "Entrepreneur",
+      "definition": "Person who starts and runs a business."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A student wants a programming career. Suggest a preparation plan.",
+      "steps": [
+       "Learn Scratch/Python basics.",
+       "Build small projects.",
+       "Create portfolio and join coding club."
+      ],
+      "answer": "Practice and evidence of work build readiness."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "A data analyst mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "interprets information"
+      },
+      {
+       "id": "b",
+       "text": "repairs printers"
+      },
+      {
+       "id": "c",
+       "text": "sells phones"
+      },
+      {
+       "id": "d",
+       "text": "types letters"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Analysis supports decisions."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A portfolio helps to",
+     "options": [
+      {
+       "id": "a",
+       "text": "hide work"
+      },
+      {
+       "id": "b",
+       "text": "show practical skills"
+      },
+      {
+       "id": "c",
+       "text": "avoid learning"
+      },
+      {
+       "id": "d",
+       "text": "replace honesty"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Employers see evidence."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cybersecurity specialists protect against",
+     "options": [
+      {
+       "id": "a",
+       "text": "rain"
+      },
+      {
+       "id": "b",
+       "text": "power cuts only"
+      },
+      {
+       "id": "c",
+       "text": "digital attacks"
+      },
+      {
+       "id": "d",
+       "text": "paper loss"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "They secure systems/data."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Computer Troubleshooting and Maintenance",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Troubleshooting solves computer problems step by step. Regular maintenance prevents data loss, overheating and sudden failure.",
+    "learning_objectives": [
+     "Explain troubleshooting method.",
+     "Describe common problems.",
+     "Discuss preventive maintenance."
+    ],
+    "sections": [
+     {
+      "heading": "Troubleshooting method",
+      "body": "Identify the problem, check power and cables, note error messages, test simple causes first and change one thing at a time. Restarting solves some software faults. Document what worked for future reference. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Common problems",
+      "body": "A blank screen may be power, cable or brightness; slow performance may be low storage, malware or too many start-up programs. Printer faults include paper jam, empty ink and wrong default printer. Seek technician help for internal hardware faults. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Preventive maintenance",
+      "body": "Update software, run antivirus scans, clean dust safely, organise files, back up data and use surge protectors where possible. Keep liquids away and shut down properly. Maintenance schedules are cheaper than emergency repairs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Troubleshooting",
+      "definition": "Systematic process of finding and solving problems."
+     },
+     {
+      "term": "Surge protector",
+      "definition": "Device protecting equipment from voltage spikes."
+     },
+     {
+      "term": "Preventive maintenance",
+      "definition": "Regular care to avoid breakdowns."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "A monitor is blank but CPU light is on. What checks come first?",
+      "steps": [
+       "Check monitor power.",
+       "Check display cable.",
+       "Try brightness/input source."
+      ],
+      "answer": "Simple external checks precede internal repair."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "First troubleshooting step is to",
+     "options": [
+      {
+       "id": "a",
+       "text": "replace CPU"
+      },
+      {
+       "id": "b",
+       "text": "identify problem"
+      },
+      {
+       "id": "c",
+       "text": "delete files"
+      },
+      {
+       "id": "d",
+       "text": "open system unit"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Diagnosis guides action."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Slow performance may be caused by",
+     "options": [
+      {
+       "id": "a",
+       "text": "bright screen"
+      },
+      {
+       "id": "b",
+       "text": "new mouse"
+      },
+      {
+       "id": "c",
+       "text": "low storage or malware"
+      },
+      {
+       "id": "d",
+       "text": "clean keyboard"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Resource and malware issues slow systems."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Backups are part of",
+     "options": [
+      {
+       "id": "a",
+       "text": "printing"
+      },
+      {
+       "id": "b",
+       "text": "typing"
+      },
+      {
+       "id": "c",
+       "text": "networking only"
+      },
+      {
+       "id": "d",
+       "text": "preventive maintenance"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "They prevent data loss."
+    }
+   ]
+  }
+ ]
+}

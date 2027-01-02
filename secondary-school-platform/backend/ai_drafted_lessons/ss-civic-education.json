@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Civic Education",
+  "subject_slug": "ss-civic-education",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Citizenship and national identity",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Citizenship connects individuals to Nigeria with rights, duties and shared identity beyond ethnic or religious groups. Understanding citizenship promotes unity, patriotism and responsible participation.",
+        "learning_objectives": [
+          "Define citizenship and explain ways of acquiring Nigerian citizenship.",
+          "Distinguish citizen from alien and dual citizenship rules.",
+          "Explain importance of national identity and patriotism."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and acquisition",
+            "body": "Citizenship is legal membership of a country with rights and obligations. Nigerian citizenship is acquired by birth to Nigerian parents or grandparents, by registration for spouses and certain persons, and by naturalisation after long residence and good character. Citizenship by birth cannot be renounced in same way as others under constitution."
+          },
+          {
+            "heading": "Citizen, alien and dual citizenship",
+            "body": "Citizens enjoy full political rights such as voting and contesting elections, while aliens are foreigners with limited rights and require permits to reside and work. Nigerians by birth may hold dual citizenship, but naturalised citizens face restrictions. Loyalty to Nigeria remains duty regardless of other nationality held. In Nigerian schools and workplaces, applying citizen, alien and dual citizenship carefully helps learners connect citizenship and national identity to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "National identity",
+            "body": "National identity symbols include flag, coat of arms, national anthem, pledge and currency, reminding citizens of shared destiny. Patriotism means love and commitment to country shown through honesty, service, respect for laws and defence of unity. It differs from blind loyalty that excuses corruption or injustice. Students should note common misconceptions about national identity, compare similar concepts carefully and practise explaining citizenship and national identity with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Citizenship",
+            "definition": "Legal membership of a country with rights and duties."
+          },
+          {
+            "term": "Naturalisation",
+            "definition": "Granting citizenship to foreigner after meeting legal requirements."
+          },
+          {
+            "term": "Patriotism",
+            "definition": "Love, loyalty and commitment to one's country."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A child born in London to Nigerian parents claims Nigerian citizenship. On what basis?",
+            "steps": [
+              "Parents are Nigerian citizens.",
+              "Citizenship by birth through descent.",
+              "Place of birth abroad does not remove entitlement."
+            ],
+            "answer": "Citizenship by birth through Nigerian parentage."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Citizenship by naturalisation is granted to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "foreigners meeting legal requirements"
+            },
+            {
+              "id": "b",
+              "text": "all visitors"
+            },
+            {
+              "id": "c",
+              "text": "children of citizens only"
+            },
+            {
+              "id": "d",
+              "text": "diplomats only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Naturalisation follows residence and character conditions."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Patriotism means supporting corruption by leaders from one's ethnic group.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "True patriotism upholds honesty and national interest."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Class has 45 students; 38 recite national pledge correctly. How many do not?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "45 − 38 = 7 students."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Rights, duties and obligations of citizens",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Rights protect human dignity and freedom, while duties ensure society functions. Nigerian citizens must balance enjoying rights with respecting others' rights and obeying laws.",
+        "learning_objectives": [
+          "Identify fundamental human rights in Nigerian constitution.",
+          "Explain duties and obligations of citizens.",
+          "Distinguish rights from privileges and limitations on rights."
+        ],
+        "sections": [
+          {
+            "heading": "Fundamental rights",
+            "body": "Chapter Four of 1999 Constitution guarantees rights to life, dignity, personal liberty, fair hearing, privacy, freedom of thought, conscience and religion, expression, assembly, association, movement, freedom from discrimination and property ownership. These rights protect citizens against arbitrary government action. A useful revision approach for fundamental rights is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of rights, duties and obligations of citizens."
+          },
+          {
+            "heading": "Duties and obligations",
+            "body": "Citizens must obey laws, pay taxes, respect national symbols, protect public property, vote responsibly, serve community, assist law enforcement and defend country when required. Parents must educate children; citizens should keep environment clean and promote peace. Rights without duties lead to disorder. A useful revision approach for duties and obligations is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of rights, duties and obligations of citizens."
+          },
+          {
+            "heading": "Limitations",
+            "body": "Rights are not absolute: freedom of expression does not permit defamation or incitement to violence; movement may be restricted during emergencies or court orders. Limitations must be lawful, reasonable and justifiable in democratic society. Courts enforce rights and citizens may seek redress when violated. Careful note-making on limitations, with headings, examples and key terms, gives learners a reliable revision base for rights, duties and obligations of citizens and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Fundamental human rights",
+            "definition": "Basic rights guaranteed by constitution to all persons."
+          },
+          {
+            "term": "Duty",
+            "definition": "Obligation citizens owe to state and society."
+          },
+          {
+            "term": "Fair hearing",
+            "definition": "Right to be heard impartially before decision affecting rights."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A citizen criticises government policy peacefully but spreads false claim destroying a person's reputation. Which rights and limits apply?",
+            "steps": [
+              "Freedom of expression protects peaceful criticism.",
+              "Defamation limits expression harming reputation.",
+              "Courts balance rights of both parties."
+            ],
+            "answer": "Expression is protected but defamation is unlawful."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is a duty of citizens?",
+          "options": [
+            {
+              "id": "a",
+              "text": "owning property"
+            },
+            {
+              "id": "b",
+              "text": "paying taxes"
+            },
+            {
+              "id": "c",
+              "text": "freedom of movement"
+            },
+            {
+              "id": "d",
+              "text": "fair hearing"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Tax payment funds public services."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Fundamental rights are absolute without any limitation.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Rights may be limited lawfully to protect others and public order."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Town has 1,200 eligible taxpayers; 900 pay tax. How many do not pay?",
+          "answer_key": {
+            "value": 300
+          },
+          "explanation": "1,200 − 900 = 300 taxpayers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Constitution and rule of law",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Constitution is supreme law guiding government and citizens, while rule of law means nobody is above law. Both protect democracy and prevent abuse of power in Nigeria.",
+        "learning_objectives": [
+          "Define constitution and explain its features and supremacy.",
+          "Explain principles of rule of law.",
+          "State importance of constitution and constitutionalism."
+        ],
+        "sections": [
+          {
+            "heading": "Constitution meaning",
+            "body": "Constitution is body of fundamental rules and principles governing a state, defining organs of government, powers, citizens' rights and amendment procedures. Nigerian constitution is written, rigid and supreme: any law inconsistent with it is void. It provides framework for federal system and democratic governance. In Nigerian schools and workplaces, applying constitution meaning carefully helps learners connect constitution and rule of law to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Rule of law",
+            "body": "Rule of law means supremacy of law, equality before law, protection of human rights and independent judiciary. Government officials must act according to law, citizens are punished only for offences defined by law, and courts check abuse of power. Rule of law differs from rule by force or personal whims."
+          },
+          {
+            "heading": "Constitutionalism",
+            "body": "Constitutionalism means government limited by constitution and accountable to people. It requires respect for court judgments, separation of powers, free elections and protection of rights. When leaders obey constitution even when inconvenient, democracy deepens and citizens trust institutions. In Nigerian schools and workplaces, applying constitutionalism carefully helps learners connect constitution and rule of law to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Constitution",
+            "definition": "Fundamental law governing a state and limiting government power."
+          },
+          {
+            "term": "Rule of law",
+            "definition": "Principle that law is supreme and all persons are equal before it."
+          },
+          {
+            "term": "Constitutionalism",
+            "definition": "Government limited and guided by constitution."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A governor orders detention of journalist without court process for criticising policy. Which principles are violated?",
+            "steps": [
+              "Right to personal liberty and fair hearing.",
+              "Rule of law requiring lawful procedure.",
+              "Constitutional limits on executive power."
+            ],
+            "answer": "Rule of law and fundamental rights are violated."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Supremacy of constitution means.",
+          "options": [
+            {
+              "id": "a",
+              "text": "president is above constitution"
+            },
+            {
+              "id": "b",
+              "text": "custom overrides constitution"
+            },
+            {
+              "id": "c",
+              "text": "laws inconsistent with it are void"
+            },
+            {
+              "id": "d",
+              "text": "courts cannot interpret it"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Constitution is highest law."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Rule of law requires independent judiciary.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Courts must check abuse without government interference."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Constitution amendment requires approval by 24 of 36 state assemblies in a model. What percentage is that?",
+          "answer_key": {
+            "value": 66.67
+          },
+          "explanation": "24 ÷ 36 × 100 is about 66.67 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Democracy and democratic values",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Democracy gives people power to choose leaders and hold them accountable through elections, rule of law and freedoms. Nigeria's democracy needs active citizens, credible elections and tolerant opposition.",
+        "learning_objectives": [
+          "Define democracy and explain its features.",
+          "Identify democratic values and institutions.",
+          "Evaluate challenges to democracy in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Features of democracy",
+            "body": "Democracy is government of the people, by the people and for the people, featuring free and fair elections, universal adult suffrage, multiparty system, separation of powers, independent judiciary, freedom of press and respect for human rights. Leaders derive authority from citizens' consent and can be removed peacefully. In Nigerian schools and workplaces, applying features of democracy carefully helps learners connect democracy and democratic values to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Democratic values",
+            "body": "Values include tolerance, accountability, transparency, equality, majority rule with minority rights, participation and respect for constitution. Opposition parties criticise government constructively without violence; citizens accept election results after lawful challenges. Democratic culture grows through civic education and practice in schools and associations. In Nigerian schools and workplaces, applying democratic values carefully helps learners connect democracy and democratic values to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Challenges in Nigeria",
+            "body": "Challenges include electoral violence, vote buying, corruption, weak institutions, ethnic and religious intolerance, low voter turnout and disrespect for court orders. Solutions include electoral reform, voter education, independent judiciary, anti-corruption enforcement and youth participation in governance beyond social media criticism. A useful revision approach for challenges in Nigeria is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of democracy and democratic values."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Democracy",
+            "definition": "System of government where people choose leaders through elections."
+          },
+          {
+            "term": "Universal adult suffrage",
+            "definition": "Right of all adults to vote regardless of status."
+          },
+          {
+            "term": "Accountability",
+            "definition": "Obligation of leaders to explain actions and accept consequences."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why is tolerance of opposition important in democracy?",
+            "steps": [
+              "Opposition checks government excesses.",
+              "Citizens hear alternative policies.",
+              "Peaceful criticism prevents violence."
+            ],
+            "answer": "Tolerance enables accountability and peaceful competition."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Majority rule in democracy must respect.",
+          "options": [
+            {
+              "id": "a",
+              "text": "only ruling party"
+            },
+            {
+              "id": "b",
+              "text": "military orders"
+            },
+            {
+              "id": "c",
+              "text": "ethnic dominance"
+            },
+            {
+              "id": "d",
+              "text": "minority rights"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Minority rights protect all citizens."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Vote buying strengthens democracy.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It corrupts choice and accountability."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Polling unit has 800 registered voters; 520 vote. What is turnout in percent?",
+          "answer_key": {
+            "value": 65
+          },
+          "explanation": "520 ÷ 800 × 100 = 65 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Human rights and protection",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Human rights belong to every person by virtue of being human, regardless of tribe, religion, gender or wealth. Protecting them is duty of government, institutions and citizens.",
+        "learning_objectives": [
+          "Explain categories of human rights.",
+          "Identify human rights violations and protection mechanisms.",
+          "State roles of courts, NHRC and civil society."
+        ],
+        "sections": [
+          {
+            "heading": "Categories of rights",
+            "body": "Civil and political rights include life, liberty, fair hearing, expression and voting. Economic, social and cultural rights include education, health, work and adequate living standard. Collective rights include development, peace and clean environment. All rights are interrelated: ill health and illiteracy limit political participation. Careful note-making on categories of rights, with headings, examples and key terms, gives learners a reliable revision base for human rights and protection and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Violations",
+            "body": "Violations include unlawful detention, torture, discrimination, child labour, forced marriage, denial of education, extrajudicial killing and suppression of press. Violations may be committed by state agents, individuals, companies or armed groups. Victims need access to justice, compensation and protection from retaliation. In Nigerian schools and workplaces, applying violations carefully helps learners connect human rights and protection to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Protection mechanisms",
+            "body": "Constitution and courts enforce rights; National Human Rights Commission investigates complaints and promotes rights education; civil society organisations document abuses and provide legal aid; media exposes violations. Citizens protect rights by respecting others, reporting abuses and supporting lawful institutions. For everyday life in Nigeria, protection mechanisms matters because sound decisions about human rights and protection affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Human rights",
+            "definition": "Rights inherent to all human beings without discrimination."
+          },
+          {
+            "term": "National Human Rights Commission",
+            "definition": "Nigerian institution promoting and protecting human rights."
+          },
+          {
+            "term": "Discrimination",
+            "definition": "Unfair treatment based on characteristics such as gender or ethnicity."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A girl is denied school admission because of gender while boys are admitted. Which rights are violated?",
+            "steps": [
+              "Right to education.",
+              "Freedom from discrimination.",
+              "Equality of opportunity."
+            ],
+            "answer": "Education and non-discrimination rights are violated."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which body investigates human rights complaints in Nigeria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "National Human Rights Commission"
+            },
+            {
+              "id": "b",
+              "text": "INEC"
+            },
+            {
+              "id": "c",
+              "text": "EFCC only"
+            },
+            {
+              "id": "d",
+              "text": "Customs Service"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "NHRC promotes and protects rights."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Human rights apply only to citizens, not foreigners.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Basic human rights belong to every person."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "School enrols 450 boys and 390 girls. How many more boys than girls?",
+          "answer_key": {
+            "value": 60
+          },
+          "explanation": "450 − 390 = 60."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "National values: integrity, honesty and discipline",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Values shape character and national development. Integrity, honesty, discipline, hard work and respect for elders help Nigerians build trustworthy institutions and peaceful communities.",
+        "learning_objectives": [
+          "Explain national values and their importance.",
+          "Distinguish integrity, honesty and discipline.",
+          "Suggest ways to promote values in school and society."
+        ],
+        "sections": [
+          {
+            "heading": "Core national values",
+            "body": "Nigerian national values include integrity, honesty, discipline, hard work, patriotism, self-reliance, respect for human dignity and social justice. Values guide behaviour when laws are absent: a cashier returning excess change, student refusing examination malpractice and official rejecting bribe demonstrate values in action. For everyday life in Nigeria, core national values matters because sound decisions about national values: integrity, honesty and discipline affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Integrity, honesty, discipline",
+            "body": "Honesty means truthfulness in words and actions. Integrity means consistency between values and conduct even when nobody watches. Discipline means self-control, punctuality and obedience to rules for personal and collective good. Together they build trust essential for business, governance and relationships. Teachers can deepen understanding of integrity, honesty, discipline through discussion, local case examples and short exercises that require students to apply national values: integrity, honesty and discipline rather than merely memorise definitions."
+          },
+          {
+            "heading": "Promoting values",
+            "body": "Values are promoted through family upbringing, school civic education, religious teaching, role models, rewards for good conduct and punishment for corruption. Leaders must exemplify values; citizens should celebrate honest Nigerians rather than wealth without source. Media and youth organisations can reinforce positive norms. In Nigerian schools and workplaces, applying promoting values carefully helps learners connect national values: integrity, honesty and discipline to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Integrity",
+            "definition": "Consistency between moral values and actions."
+          },
+          {
+            "term": "Discipline",
+            "definition": "Self-control and obedience to rules and standards."
+          },
+          {
+            "term": "Social justice",
+            "definition": "Fair distribution of opportunities, rights and resources."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student finds wallet with money and returns it to owner despite needing transport fare. Which values are shown?",
+            "steps": [
+              "Honesty in not keeping money.",
+              "Integrity acting rightly without supervision.",
+              "Discipline resisting temptation."
+            ],
+            "answer": "Honesty, integrity and discipline are demonstrated."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Integrity means doing right.",
+          "options": [
+            {
+              "id": "a",
+              "text": "only for reward"
+            },
+            {
+              "id": "b",
+              "text": "even when nobody is watching"
+            },
+            {
+              "id": "c",
+              "text": "only before leaders"
+            },
+            {
+              "id": "d",
+              "text": "when laws force compliance"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Integrity is internal consistency."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Examination malpractice reflects discipline and honesty.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "It violates both values."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Class of 50 students; 42 arrive punctually. What percentage are punctual?",
+          "answer_key": {
+            "value": 84
+          },
+          "explanation": "42 ÷ 50 × 100 = 84 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Cultism and social vices prevention",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Cultism, drug abuse, examination malpractice, internet fraud and violence destroy youths' futures and school safety. Prevention requires values, vigilance, counselling and lawful enforcement.",
+        "learning_objectives": [
+          "Define cultism and explain causes and effects.",
+          "Identify other social vices affecting youths.",
+          "Suggest prevention and rehabilitation measures."
+        ],
+        "sections": [
+          {
+            "heading": "Cultism causes and effects",
+            "body": "Cultism is secret group activity involving oath-taking, violence and criminal behaviour, common in some schools and communities. Causes include peer pressure, desire for protection, power, revenge and poor parental supervision. Effects include death, injury, expulsion, imprisonment, fear on campus and destroyed academic careers. For everyday life in Nigeria, cultism causes and effects matters because sound decisions about cultism and social vices prevention affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Other social vices",
+            "body": "Social vices include drug abuse, examination malpractice, internet fraud, prostitution, armed robbery, vandalism and truancy. They undermine education, health, economy and national image. Youths seeking quick wealth without work fall into fraud and crime, risking prison and loss of future opportunities. When answering WAEC-style questions on other social vices, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in cultism and social vices prevention."
+          },
+          {
+            "heading": "Prevention",
+            "body": "Prevention involves parental guidance, school counselling, moral and civic education, sports and clubs providing belonging, strict but fair discipline, security vigilance and rehabilitation for repentant members. Students should report threats confidentially, choose positive friends and focus on skills and legitimate ambitions. Teachers can deepen understanding of prevention through discussion, local case examples and short exercises that require students to apply cultism and social vices prevention rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Cultism",
+            "definition": "Secret violent group activity involving oath and criminal behaviour."
+          },
+          {
+            "term": "Social vice",
+            "definition": "Immoral or criminal behaviour harmful to society."
+          },
+          {
+            "term": "Rehabilitation",
+            "definition": "Helping offenders reform and reintegrate into society."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A new student is pressured to join secret group for protection. What should he do?",
+            "steps": [
+              "Refuse and avoid secret meetings.",
+              "Report threat to school authority or counsellor confidentially.",
+              "Join legitimate clubs and seek positive friends."
+            ],
+            "answer": "Refuse, report and seek legitimate support."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "A major effect of cultism in schools is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "improved academic performance"
+            },
+            {
+              "id": "b",
+              "text": "national unity"
+            },
+            {
+              "id": "c",
+              "text": "violence and insecurity"
+            },
+            {
+              "id": "d",
+              "text": "better discipline"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Cultism endangers lives and learning."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Peer pressure can lead youths into cultism.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Desire for acceptance influences behaviour."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "School counselling reaches 320 of 400 students. How many are not reached?",
+          "answer_key": {
+            "value": 80
+          },
+          "explanation": "400 − 320 = 80 students."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Drug abuse and prevention",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Drug abuse damages brain, health, family and academic performance, and fuels crime. Nigerian youths need accurate information, refusal skills and access to treatment without stigma.",
+        "learning_objectives": [
+          "Define drug abuse and identify commonly abused substances.",
+          "Explain causes and effects of drug abuse.",
+          "Suggest prevention, treatment and roles of NDLEA."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and substances",
+            "body": "Drug abuse is misuse of substances for non-medical purposes or in excessive quantities. Commonly abused substances include cannabis, tramadol, codeine syrup, alcohol, tobacco, cocaine and inhalants. Even prescription medicines become abuse when taken without medical direction or beyond dosage. For everyday life in Nigeria, meaning and substances matters because sound decisions about drug abuse and prevention affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Causes and effects",
+            "body": "Causes include peer pressure, curiosity, stress, unemployment, family breakdown, easy availability and desire for performance or pleasure. Effects include addiction, mental illness, organ damage, accidents, poor grades, violence, crime and death. Families suffer financial and emotional burdens; society bears health and security costs. When answering WAEC-style questions on causes and effects, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in drug abuse and prevention."
+          },
+          {
+            "heading": "Prevention and treatment",
+            "body": "Prevention involves drug education, parental monitoring, sports and skills engagement, enforcement against traffickers by NDLEA and regulation of pharmacies. Treatment includes counselling, medical detoxification, rehabilitation and family support. Addicts need help, not only punishment, to recover and reintegrate. For everyday life in Nigeria, prevention and treatment matters because sound decisions about drug abuse and prevention affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Drug abuse",
+            "definition": "Misuse of substances for non-medical purposes or excessive use."
+          },
+          {
+            "term": "Addiction",
+            "definition": "Compulsive dependence on substance despite harmful effects."
+          },
+          {
+            "term": "NDLEA",
+            "definition": "National Drug Law Enforcement Agency combating drug trafficking and abuse."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A student is offered tramadol to stay awake for examination. What is risk and better alternative?",
+            "steps": [
+              "Tramadol misuse risks addiction and health damage.",
+              "Better alternative is planned revision, sleep and healthy food.",
+              "Refuse and seek teacher or counsellor support."
+            ],
+            "answer": "Refuse drug; use study planning and rest instead."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which agency combats drug trafficking in Nigeria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "INEC"
+            },
+            {
+              "id": "b",
+              "text": "NHRC"
+            },
+            {
+              "id": "c",
+              "text": "SON"
+            },
+            {
+              "id": "d",
+              "text": "NDLEA"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "NDLEA enforces drug laws."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Prescription medicine can be abused if taken without medical direction.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Misuse of legal drugs is still abuse."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Rehabilitation centre admits 120 patients; 84 complete programme. How many do not complete?",
+          "answer_key": {
+            "value": 36
+          },
+          "explanation": "120 − 84 = 36 patients."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Electoral process and INEC",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Credible elections transfer power peacefully and legitimise government. INEC conducts elections, but citizens, parties, security agencies and courts share responsibility for integrity.",
+        "learning_objectives": [
+          "Explain electoral process from registration to declaration.",
+          "State functions of INEC.",
+          "Identify electoral malpractices and remedies."
+        ],
+        "sections": [
+          {
+            "heading": "Electoral process",
+            "body": "Electoral process includes voter registration, display of register, party primaries, campaigning, accreditation, voting by secret ballot, counting, collation and declaration of results. Permanent voter cards and biometric accreditation reduce impersonation. Results are announced at polling units and collated transparently. Students should note common misconceptions about electoral process, compare similar concepts carefully and practise explaining electoral process and INEC with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Functions of INEC",
+            "body": "Independent National Electoral Commission registers voters and political parties, conducts federal and state elections, delimits constituencies, monitors party finances, educates voters and issues certificates of return. Its independence, funding and professionalism affect election credibility. In Nigerian schools and workplaces, applying functions of INEC carefully helps learners connect electoral process and INEC to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Malpractices and remedies",
+            "body": "Malpractices include vote buying, ballot snatching, thuggery, falsification of results, underage voting and intimidation. Remedies include voter education, electronic transmission of results, security, prosecution of offenders, election petitions in courts and citizens refusing to sell votes for temporary gain. A useful revision approach for malpractices and remedies is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of electoral process and INEC."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "INEC",
+            "definition": "Independent National Electoral Commission conducting elections in Nigeria."
+          },
+          {
+            "term": "Secret ballot",
+            "definition": "Voting privately without revealing choice."
+          },
+          {
+            "term": "Electoral malpractice",
+            "definition": "Illegal acts undermining free and fair elections."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why is secret ballot important in elections?",
+            "steps": [
+              "Protects voters from intimidation.",
+              "Ensures free choice of candidates.",
+              "Reduces vote buying verification."
+            ],
+            "answer": "Secrecy protects free and independent choice."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "INEC is responsible for.",
+          "options": [
+            {
+              "id": "a",
+              "text": "conducting elections"
+            },
+            {
+              "id": "b",
+              "text": "judging election petitions finally"
+            },
+            {
+              "id": "c",
+              "text": "commanding armed forces"
+            },
+            {
+              "id": "d",
+              "text": "collecting taxes"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "INEC organises elections."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Vote buying is electoral malpractice.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It corrupts voters' free choice."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Registered voters 1,500; accredited voters 975. How many registered voters did not vote?",
+          "answer_key": {
+            "value": 525
+          },
+          "explanation": "1,500 − 975 = 525 voters."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Political parties and pressure groups",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Political parties seek power through elections, while pressure groups influence policy without contesting elections. Both connect citizens to government and shape public debate.",
+        "learning_objectives": [
+          "Define political party and explain functions.",
+          "Distinguish pressure groups from political parties.",
+          "Evaluate roles of parties and pressure groups in democracy."
+        ],
+        "sections": [
+          {
+            "heading": "Political parties",
+            "body": "Political party is organised group seeking to win elections and control government based on ideology and manifesto. Functions include nominating candidates, mobilising voters, formulating policies, educating citizens, providing opposition and linking people to government. Nigeria operates multiparty system with parties registered by INEC. Students should note common misconceptions about political parties, compare similar concepts carefully and practise explaining political parties and pressure groups with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Pressure groups",
+            "body": "Pressure groups are associations influencing government policy in members' interest without seeking political power directly, such as labour unions, professional associations, student unions and civil society organisations. Methods include lobbying, petitions, strikes, campaigns and litigation. Linking pressure groups to current Nigerian experience makes political parties and pressure groups easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Democratic roles and problems",
+            "body": "Parties and pressure groups promote participation, accountability and policy debate. Problems include party indiscipline, godfatherism, ethnic mobilisation, lack of ideology and pressure group selfishness or violence. Internal democracy, transparent funding and issue-based campaigns strengthen their contribution. Careful note-making on democratic roles and problems, with headings, examples and key terms, gives learners a reliable revision base for political parties and pressure groups and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Political party",
+            "definition": "Organised group seeking to win elections and control government."
+          },
+          {
+            "term": "Pressure group",
+            "definition": "Association influencing policy without contesting elections."
+          },
+          {
+            "term": "Manifesto",
+            "definition": "Document stating party policies and programmes if elected."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Labour union negotiates minimum wage with government but does not contest elections. What type of group is it?",
+            "steps": [
+              "It influences policy for workers.",
+              "It does not seek government power through elections.",
+              "It is a pressure group."
+            ],
+            "answer": "It is a pressure group."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Main aim of political party is to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "influence policy only"
+            },
+            {
+              "id": "b",
+              "text": "win elections and control government"
+            },
+            {
+              "id": "c",
+              "text": "organise strikes only"
+            },
+            {
+              "id": "d",
+              "text": "provide charity"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Parties seek political power."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Pressure groups contest elections to form government.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They influence policy without seeking power directly."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Party wins 180 of 360 legislative seats. What percentage of seats?",
+          "answer_key": {
+            "value": 50
+          },
+          "explanation": "180 ÷ 360 × 100 = 50 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Arms and tiers of government and federalism",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria's federal system divides power among federal, state and local governments, and among legislature, executive and judiciary. Separation prevents concentration and abuse of power.",
+        "learning_objectives": [
+          "Distinguish arms of government and their functions.",
+          "Explain tiers of government and federalism features.",
+          "State advantages and challenges of Nigerian federalism."
+        ],
+        "sections": [
+          {
+            "heading": "Arms of government",
+            "body": "Legislature makes laws and oversees executive; executive implements laws and policies; judiciary interprets laws and settles disputes. Separation of powers with checks and balances prevents tyranny: legislature can impeach executive, executive assents bills, judiciary declares unconstitutional actions void. Linking arms of government to current Nigerian experience makes arms and tiers of government and federalism easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Tiers and federalism",
+            "body": "Federalism divides powers between central and state governments under constitution. Nigeria has federal, 36 state and local governments. Exclusive list covers defence and currency for federal government; concurrent list shares education and health; residual powers belong to states. Local governments handle primary education, markets and sanitation. When answering WAEC-style questions on tiers and federalism, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in arms and tiers of government and federalism."
+          },
+          {
+            "heading": "Advantages and challenges",
+            "body": "Federalism accommodates diversity, brings government closer to people, encourages healthy competition and prevents over-centralisation. Challenges include revenue allocation disputes, duplication, weak local governments, state dependence on federal allocation and calls for restructuring to strengthen true federalism. Careful note-making on advantages and challenges, with headings, examples and key terms, gives learners a reliable revision base for arms and tiers of government and federalism and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Separation of powers",
+            "definition": "Division of government functions among legislature, executive and judiciary."
+          },
+          {
+            "term": "Federalism",
+            "definition": "System dividing powers between central and state governments."
+          },
+          {
+            "term": "Exclusive list",
+            "definition": "Matters only federal government can legislate on."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Defence and currency are handled by federal government. Which legislative list applies?",
+            "steps": [
+              "Matters reserved for federal government.",
+              "Exclusive legislative list.",
+              "States cannot legislate on them."
+            ],
+            "answer": "Exclusive legislative list applies."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Judiciary mainly.",
+          "options": [
+            {
+              "id": "a",
+              "text": "makes laws"
+            },
+            {
+              "id": "b",
+              "text": "implements policies"
+            },
+            {
+              "id": "c",
+              "text": "interprets laws and settles disputes"
+            },
+            {
+              "id": "d",
+              "text": "conducts elections"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Courts interpret laws."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Nigeria has federal, state and local tiers of government.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Three tiers operate under constitution."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Nigeria has 36 states; 12 are in a model region group. What percentage?",
+          "answer_key": {
+            "value": 33.33
+          },
+          "explanation": "12 ÷ 36 × 100 is about 33.33 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Public service and civil service",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Public servants implement government policies and deliver services in ministries, schools, hospitals and agencies. Professional, neutral and accountable service is essential for development.",
+        "learning_objectives": [
+          "Distinguish public service from civil service.",
+          "Explain functions and qualities of public servants.",
+          "Identify problems and reforms in Nigerian public service."
+        ],
+        "sections": [
+          {
+            "heading": "Public and civil service",
+            "body": "Public service includes all government employees in ministries, agencies, parastatals, armed forces, police and public institutions. Civil service is core administrative staff in ministries and departments, recruited through civil service commission, permanent and politically neutral, serving successive governments loyally. Students should note common misconceptions about public and civil service, compare similar concepts carefully and practise explaining public service and civil service with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Functions and qualities",
+            "body": "Public servants formulate and implement policies, deliver education, health, security and infrastructure, collect revenue, keep records and advise political leaders. Qualities include integrity, competence, neutrality, accountability, courtesy and dedication. They must not use office for personal enrichment or partisan advantage. When answering WAEC-style questions on functions and qualities, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in public service and civil service."
+          },
+          {
+            "heading": "Problems and reforms",
+            "body": "Problems include corruption, nepotism, inefficiency, poor remuneration, inadequate training, political interference and ghost workers. Reforms include merit recruitment, performance management, digital records, anti-corruption enforcement, training and improved welfare to attract skilled professionals. Teachers can deepen understanding of problems and reforms through discussion, local case examples and short exercises that require students to apply public service and civil service rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Civil service",
+            "definition": "Permanent administrative staff of government ministries and departments."
+          },
+          {
+            "term": "Political neutrality",
+            "definition": "Public servants serving government impartially regardless of party."
+          },
+          {
+            "term": "Parastatal",
+            "definition": "Government-owned agency or corporation performing specific functions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why must civil servants remain politically neutral?",
+            "steps": [
+              "They serve successive governments of different parties.",
+              "Neutrality ensures impartial policy implementation.",
+              "Public trust requires fairness to all citizens."
+            ],
+            "answer": "Neutrality ensures continuity and impartial service."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Civil servants are expected to be.",
+          "options": [
+            {
+              "id": "a",
+              "text": "party campaigners in office"
+            },
+            {
+              "id": "b",
+              "text": "above the law"
+            },
+            {
+              "id": "c",
+              "text": "temporary political appointees only"
+            },
+            {
+              "id": "d",
+              "text": "politically neutral"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Neutrality is core principle."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Ghost workers waste public funds.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Nonexistent workers draw salaries fraudulently."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Ministry has 850 staff; 34 are ghost workers removed. How many genuine staff remain?",
+          "answer_key": {
+            "value": 816
+          },
+          "explanation": "850 − 34 = 816 staff."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Conflict resolution and peaceful coexistence",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Conflicts arise from scarce resources, misunderstanding, ethnic and religious differences. Peaceful resolution through dialogue, mediation and justice sustains unity in diverse Nigeria.",
+        "learning_objectives": [
+          "Explain causes and types of conflict.",
+          "Distinguish negotiation, mediation, arbitration and litigation.",
+          "Suggest ways to promote peaceful coexistence."
+        ],
+        "sections": [
+          {
+            "heading": "Causes of conflict",
+            "body": "Conflicts arise from competition for land, water and jobs, political rivalry, ethnic and religious intolerance, injustice, rumours and poor communication. Farmer-herder clashes, communal disputes and electoral violence illustrate resource and identity conflicts. Early warning and fair resource management prevent escalation. Careful note-making on causes of conflict, with headings, examples and key terms, gives learners a reliable revision base for conflict resolution and peaceful coexistence and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Resolution methods",
+            "body": "Negotiation involves parties discussing directly; mediation uses neutral third party to facilitate agreement; arbitration uses third party whose decision binds parties; litigation resolves through courts. Traditional rulers, religious leaders and community elders often mediate local disputes effectively. Teachers can deepen understanding of resolution methods through discussion, local case examples and short exercises that require students to apply conflict resolution and peaceful coexistence rather than merely memorise definitions."
+          },
+          {
+            "heading": "Peaceful coexistence",
+            "body": "Peaceful coexistence requires tolerance, respect for diversity, justice, equitable development, intergroup dialogue, civic education and punishment of violent offenders regardless of identity. Nigerians share markets, schools and workplaces across ethnic lines; emphasising common humanity strengthens unity. In Nigerian schools and workplaces, applying peaceful coexistence carefully helps learners connect conflict resolution and peaceful coexistence to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Conflict resolution",
+            "definition": "Process of settling disputes peacefully."
+          },
+          {
+            "term": "Mediation",
+            "definition": "Neutral third party facilitating agreement between disputants."
+          },
+          {
+            "term": "Tolerance",
+            "definition": "Respecting differences in beliefs, culture and opinions."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Two communities dispute farmland boundary. Suggest peaceful resolution steps.",
+            "steps": [
+              "Dialogue between community leaders.",
+              "Mediation by traditional ruler or neutral committee.",
+              "Survey boundary and document agreement, court if needed."
+            ],
+            "answer": "Dialogue, mediation and documented boundary settlement."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Mediation involves.",
+          "options": [
+            {
+              "id": "a",
+              "text": "neutral third party facilitating agreement"
+            },
+            {
+              "id": "b",
+              "text": "forceful imposition by army"
+            },
+            {
+              "id": "c",
+              "text": "ignoring dispute"
+            },
+            {
+              "id": "d",
+              "text": "secret violence"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Mediator helps parties agree."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Tolerance promotes peaceful coexistence.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Respect for diversity reduces conflict."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Peace committee has 24 members; 18 attend meeting. How many are absent?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "24 − 18 = 6 members."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Youth empowerment and employment",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Youths are Nigeria's greatest resource but face unemployment and limited opportunities. Empowerment through education, skills, credit and mentorship turns youthful energy into development.",
+        "learning_objectives": [
+          "Explain youth empowerment and its importance.",
+          "Identify challenges facing Nigerian youths.",
+          "Suggest empowerment programmes and youth responsibilities."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and importance",
+            "body": "Youth empowerment equips young people with education, skills, resources and opportunities to participate in economic, social and political life. Empowered youths create businesses, innovate technology, lead communities and reduce dependence. Nigeria's large youth population can drive growth if productively engaged. When answering WAEC-style questions on meaning and importance, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in youth empowerment and employment."
+          },
+          {
+            "heading": "Challenges",
+            "body": "Challenges include unemployment, poor quality education, lack of capital, drug abuse, cultism, political manipulation and limited mentorship. Many graduates lack practical and digital skills employers need. Rural youths face fewer opportunities and migrate to cities, increasing urban pressure. In Nigerian schools and workplaces, applying challenges carefully helps learners connect youth empowerment and employment to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Programmes and responsibilities",
+            "body": "Programmes include vocational training, entrepreneurship support, digital skills, agricultural schemes, student loans and youth service through NYSC. Youths must embrace learning, integrity, hard work and legitimate enterprise, reject violence and fraud, and participate peacefully in governance. Careful note-making on programmes and responsibilities, with headings, examples and key terms, gives learners a reliable revision base for youth empowerment and employment and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Youth empowerment",
+            "definition": "Equipping youths with skills and opportunities for productive participation."
+          },
+          {
+            "term": "NYSC",
+            "definition": "National Youth Service Corps programme for graduate national service."
+          },
+          {
+            "term": "Entrepreneurship",
+            "definition": "Creating and managing business ventures bearing risk."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A graduate learns solar installation and starts business employing three youths. How is this empowerment?",
+            "steps": [
+              "Skill acquisition enables self-employment.",
+              "Business creates jobs for others.",
+              "Youth contributes to economy and community."
+            ],
+            "answer": "Skills and enterprise empower youth and community."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "NYSC mainly promotes.",
+          "options": [
+            {
+              "id": "a",
+              "text": "party politics"
+            },
+            {
+              "id": "b",
+              "text": "national unity and youth service"
+            },
+            {
+              "id": "c",
+              "text": "military training only"
+            },
+            {
+              "id": "d",
+              "text": "foreign employment"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Service fosters unity and development."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Youth unemployment can fuel crime and unrest.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Idle frustrated youths are vulnerable to manipulation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Training programme enrols 500 youths; 425 graduate. How many do not graduate?",
+          "answer_key": {
+            "value": 75
+          },
+          "explanation": "500 − 425 = 75 youths."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Environmental sanitation and civic responsibility",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Clean environment prevents disease, flooding and pollution. Citizens, communities and government share responsibility for waste disposal, drainage and protection of natural resources.",
+        "learning_objectives": [
+          "Explain importance of environmental sanitation.",
+          "Identify causes and effects of poor sanitation.",
+          "State roles of citizens and government in environmental protection."
+        ],
+        "sections": [
+          {
+            "heading": "Importance",
+            "body": "Environmental sanitation involves proper waste disposal, clean water, drainage maintenance and control of pollution. It prevents cholera, malaria, typhoid and flooding, improves quality of life and protects ecosystems. Clean markets and schools attract business and learning. Students should note common misconceptions about importance, compare similar concepts carefully and practise explaining environmental sanitation and civic responsibility with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Causes and effects",
+            "body": "Poor sanitation results from indiscriminate dumping, blocked drains, inadequate waste collection, open defecation and industrial pollution. Effects include disease outbreaks, flooding when drains block, unpleasant odour, water contamination and loss of tourism and property value. When answering WAEC-style questions on causes and effects, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in environmental sanitation and civic responsibility."
+          },
+          {
+            "heading": "Shared responsibility",
+            "body": "Citizens should use waste bins, avoid dumping in drains, participate in sanitation exercises and report pollution. Government provides waste management, drainage, laws and enforcement through environmental agencies. Schools and communities can organise clean-up and tree planting for sustainable environment. A useful revision approach for shared responsibility is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of environmental sanitation and civic responsibility."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Environmental sanitation",
+            "definition": "Maintaining clean surroundings through proper waste and drainage management."
+          },
+          {
+            "term": "Pollution",
+            "definition": "Contamination of environment harmful to health and ecosystems."
+          },
+          {
+            "term": "Open defecation",
+            "definition": "Defecating in open spaces instead of toilets."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Residents dump refuse in drainage before rainy season. Predict consequences and solution.",
+            "steps": [
+              "Blocked drainage causes flooding.",
+              "Stagnant water breeds mosquitoes and disease.",
+              "Clear drains and provide waste collection points."
+            ],
+            "answer": "Flooding and disease; clear drains and manage waste properly."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Blocked drains commonly cause.",
+          "options": [
+            {
+              "id": "a",
+              "text": "better sanitation"
+            },
+            {
+              "id": "b",
+              "text": "clean water"
+            },
+            {
+              "id": "c",
+              "text": "flooding"
+            },
+            {
+              "id": "d",
+              "text": "reduced mosquitoes"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Water cannot flow when drains block."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Citizens share responsibility for clean environment.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Government alone cannot maintain sanitation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Community collects 900 bags of waste; 675 recycled. How many bags are not recycled?",
+          "answer_key": {
+            "value": 225
+          },
+          "explanation": "900 − 675 = 225 bags."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Road safety and public order",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Road crashes kill and injure many Nigerians through speeding, reckless driving and poor vehicle maintenance. Road safety education and enforcement save lives and property.",
+        "learning_objectives": [
+          "Identify causes of road accidents.",
+          "Explain road safety rules and FRSC functions.",
+          "State responsibilities of drivers, passengers and pedestrians."
+        ],
+        "sections": [
+          {
+            "heading": "Causes of accidents",
+            "body": "Accidents result from over-speeding, drunk driving, phone use while driving, overloading, poor vehicle maintenance, bad roads, disobedience to traffic signs and pedestrian carelessness. Commercial drivers under pressure to make trips may drive recklessly, endangering passengers. When answering WAEC-style questions on causes of accidents, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in road safety and public order."
+          },
+          {
+            "heading": "Safety rules and FRSC",
+            "body": "Rules include obeying speed limits, wearing seat belts and helmets, avoiding alcohol and phone use, maintaining vehicles and respecting traffic lights and zebra crossings. Federal Road Safety Corps educates public, enforces traffic laws, rescues crash victims and issues driver's licences. Linking safety rules and FRSC to current Nigerian experience makes road safety and public order easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Shared responsibilities",
+            "body": "Drivers must be licensed, alert and courteous; passengers should avoid distracting drivers and insist on safe speed; pedestrians use crossings and look both ways. Government maintains roads, signs and lighting. Public order requires obeying laws and respecting others in shared spaces. For everyday life in Nigeria, shared responsibilities matters because sound decisions about road safety and public order affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "FRSC",
+            "definition": "Federal Road Safety Corps promoting road safety in Nigeria."
+          },
+          {
+            "term": "Seat belt",
+            "definition": "Safety strap reducing injury during vehicle crash."
+          },
+          {
+            "term": "Public order",
+            "definition": "Peaceful and lawful condition in society."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A driver speeds, uses phone and passengers wear no seat belts. Identify safety violations.",
+            "steps": [
+              "Over-speeding violates speed limit.",
+              "Phone use distracts driver.",
+              "No seat belts increases injury risk."
+            ],
+            "answer": "Speeding, phone distraction and seat belt violations."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which agency promotes road safety in Nigeria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "INEC"
+            },
+            {
+              "id": "b",
+              "text": "NDLEA"
+            },
+            {
+              "id": "c",
+              "text": "NHRC"
+            },
+            {
+              "id": "d",
+              "text": "FRSC"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "FRSC enforces road safety."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Wearing seat belt reduces injury in crashes.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Belts restrain occupants during impact."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Road safety campaign reaches 2,400 drivers; 1,800 pledge safe driving. How many do not pledge?",
+          "answer_key": {
+            "value": 600
+          },
+          "explanation": "2,400 − 1,800 = 600 drivers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Nigerian constitutional development",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria's constitutions evolved from colonial ordinances to independence and republican constitutions and current 1999 Constitution. Understanding history explains federal structure and democratic struggles.",
+        "learning_objectives": [
+          "Outline major constitutional developments in Nigeria.",
+          "Explain features of independence and republican constitutions.",
+          "State features and criticisms of 1999 Constitution."
+        ],
+        "sections": [
+          {
+            "heading": "Colonial constitutions",
+            "body": "Clifford Constitution of 1922 introduced elective principle; Richards Constitution of 1946 regionalised Nigeria; Macpherson Constitution of 1951 expanded representation; Lyttleton Constitution of 1954 established federal system. Each step increased Nigerian participation while Britain retained control. Students should note common misconceptions about colonial constitutions, compare similar concepts carefully and practise explaining nigerian constitutional development with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Independence and republic",
+            "body": "Independence Constitution of 1960 made Nigeria sovereign with Queen as head of state represented by Governor-General, parliamentary system and federal structure. Republican Constitution of 1963 made President head of state, removed British judicial appeals and strengthened sovereignty. Careful note-making on independence and republic, with headings, examples and key terms, gives learners a reliable revision base for nigerian constitutional development and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "1999 Constitution",
+            "body": "1999 Constitution established presidential system, federal structure with 36 states, fundamental rights, separation of powers and independent judiciary. Criticisms include military origin, excessive federal power, revenue allocation disputes and weak local government autonomy, prompting amendment and restructuring debates. Students should note common misconceptions about 1999 Constitution, compare similar concepts carefully and practise explaining nigerian constitutional development with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Elective principle",
+            "definition": "Allowing citizens to elect representatives to legislature."
+          },
+          {
+            "term": "Republican constitution",
+            "definition": "Constitution making country republic with elected head of state."
+          },
+          {
+            "term": "Presidential system",
+            "definition": "System where president is head of state and government."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Which constitution established federal system in Nigeria?",
+            "steps": [
+              "Lyttleton Constitution of 1954.",
+              "Introduced federal structure.",
+              "Regions gained autonomy."
+            ],
+            "answer": "Lyttleton Constitution of 1954 established federalism."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Nigeria became republic in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "1963"
+            },
+            {
+              "id": "b",
+              "text": "1960"
+            },
+            {
+              "id": "c",
+              "text": "1954"
+            },
+            {
+              "id": "d",
+              "text": "1999"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Republican constitution took effect in 1963."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: 1999 Constitution provides presidential system of government.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "President heads executive branch."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "From 1960 independence to 1999 constitution is how many years?",
+          "answer_key": {
+            "value": 39
+          },
+          "explanation": "1999 − 1960 = 39 years."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Federalism, revenue allocation and resource control",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "How Nigeria shares oil revenue among federal, state and local governments affects development and unity. Resource control debates concern producing communities' benefits and environmental costs.",
+        "learning_objectives": [
+          "Explain revenue allocation principles and formula.",
+          "Identify arguments for and against resource control.",
+          "Suggest ways to promote fiscal federalism and diversification."
+        ],
+        "sections": [
+          {
+            "heading": "Revenue allocation",
+            "body": "Revenue allocation distributes federation account funds among tiers of government based on principles such as equality of states, population, land mass, internal revenue effort and derivation. Derivation gives oil-producing states extra share recognising resource origin and environmental burden. When answering WAEC-style questions on revenue allocation, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in federalism, revenue allocation and resource control."
+          },
+          {
+            "heading": "Resource control debate",
+            "body": "Proponents argue producing communities should control resources and receive greater benefits to address pollution and underdevelopment. Opponents fear weakening national unity, inequality among states and reduced federal capacity. Niger Delta agitation highlights need for fairness, environmental clean-up and development. A useful revision approach for resource control debate is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of federalism, revenue allocation and resource control."
+          },
+          {
+            "heading": "Fiscal federalism",
+            "body": "True fiscal federalism requires states generating more internal revenue, controlling more responsibilities and reducing dependence on monthly allocation. Diversifying economy beyond oil, transparent allocation and investing derivation funds in infrastructure and education promote equity and stability. Careful note-making on fiscal federalism, with headings, examples and key terms, gives learners a reliable revision base for federalism, revenue allocation and resource control and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Revenue allocation",
+            "definition": "Distribution of national revenue among tiers of government."
+          },
+          {
+            "term": "Derivation principle",
+            "definition": "Allocating extra revenue to area where resource is produced."
+          },
+          {
+            "term": "Resource control",
+            "definition": "Demand that producing communities control and benefit more from resources."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Oil-producing state receives derivation allocation. What principle justifies extra share?",
+            "steps": [
+              "Resource originates from state territory.",
+              "Community bears environmental costs.",
+              "Derivation principle recognises origin and burden."
+            ],
+            "answer": "Derivation principle justifies extra allocation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Derivation principle benefits mainly.",
+          "options": [
+            {
+              "id": "a",
+              "text": "non-producing areas only"
+            },
+            {
+              "id": "b",
+              "text": "resource-producing areas"
+            },
+            {
+              "id": "c",
+              "text": "foreign countries"
+            },
+            {
+              "id": "d",
+              "text": "local governments only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Producing areas receive extra share."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: States depending solely on federal allocation practise strong fiscal federalism.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Fiscal federalism requires internal revenue generation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Federation account ₦900 billion shared; states receive ₦240 billion in model. How much remains for other tiers in billions?",
+          "answer_key": {
+            "value": 660
+          },
+          "explanation": "900 − 240 = ₦660 billion."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Human trafficking and child protection",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Human trafficking exploits victims through force, fraud and deception for labour, sex or organ removal. Children deserve protection from abuse, exploitation and harmful practices.",
+        "learning_objectives": [
+          "Define human trafficking and identify forms.",
+          "Explain causes, effects and legal protections.",
+          "State roles of NAPTIP and citizens in prevention."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning and forms",
+            "body": "Human trafficking is recruitment, transportation or harbouring of persons through force, fraud or coercion for exploitation. Forms include forced labour, sexual exploitation, domestic servitude, child begging, forced marriage and organ harvesting. Victims may be deceived with false job or education promises abroad. Students should note common misconceptions about meaning and forms, compare similar concepts carefully and practise explaining human trafficking and child protection with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Causes and effects",
+            "body": "Causes include poverty, unemployment, ignorance, family breakdown, demand for cheap labour and weak border enforcement. Effects include physical and psychological trauma, disease, death, lost education and stigma. Trafficking violates human dignity and rights to liberty and security. Linking causes and effects to current Nigerian experience makes human trafficking and child protection easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Protection and NAPTIP",
+            "body": "Laws prohibit trafficking and child abuse; National Agency for Prohibition of Trafficking in Persons investigates, prosecutes traffickers, rescues and rehabilitates victims and educates public. Citizens should verify job offers, report suspicious recruitment and support victims without blame. When answering WAEC-style questions on protection and NAPTIP, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in human trafficking and child protection."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Human trafficking",
+            "definition": "Exploiting persons through force, fraud or coercion."
+          },
+          {
+            "term": "NAPTIP",
+            "definition": "Agency prohibiting trafficking in persons and protecting victims."
+          },
+          {
+            "term": "Child labour",
+            "definition": "Work depriving children of education, health and development."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A girl is promised schooling abroad but forced into domestic servitude. What crime has occurred?",
+            "steps": [
+              "Deception used to recruit and transport victim.",
+              "Exploitation through forced labour.",
+              "Human trafficking has occurred."
+            ],
+            "answer": "Human trafficking for forced labour."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which agency combats human trafficking in Nigeria?",
+          "options": [
+            {
+              "id": "a",
+              "text": "INEC"
+            },
+            {
+              "id": "b",
+              "text": "FRSC"
+            },
+            {
+              "id": "c",
+              "text": "NAPTIP"
+            },
+            {
+              "id": "d",
+              "text": "SON"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "NAPTIP prohibits trafficking."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Trafficking victims should be blamed for deception.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Victims deserve protection and rehabilitation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Agency rescues 180 victims; 135 receive rehabilitation. How many are yet to receive?",
+          "answer_key": {
+            "value": 45
+          },
+          "explanation": "180 − 135 = 45 victims."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Corruption and anti-corruption agencies",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Corruption diverts resources from schools, hospitals and roads into private pockets, undermining trust and development. Fighting it requires enforcement, transparency and citizen integrity.",
+        "learning_objectives": [
+          "Define corruption and identify forms.",
+          "Explain causes and effects of corruption in Nigeria.",
+          "State functions of EFCC, ICPC and citizen roles."
+        ],
+        "sections": [
+          {
+            "heading": "Forms of corruption",
+            "body": "Corruption is abuse of entrusted power for private gain, including bribery, embezzlement, nepotism, favouritism, fraud, extortion and conflict of interest. Grand corruption involves large public funds; petty corruption involves small bribes for services citizens deserve free. Careful note-making on forms of corruption, with headings, examples and key terms, gives learners a reliable revision base for corruption and anti-corruption agencies and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Causes and effects",
+            "body": "Causes include greed, weak institutions, low salaries, lack of transparency, cultural pressure and impunity. Effects include poor infrastructure, low investment, inequality, loss of trust, brain drain and underdevelopment. Money stolen from health budget translates into preventable deaths. For everyday life in Nigeria, causes and effects matters because sound decisions about corruption and anti-corruption agencies affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Agencies and citizens",
+            "body": "Economic and Financial Crimes Commission investigates financial crimes; Independent Corrupt Practices Commission prevents and prosecutes corruption in public service; Code of Conduct Bureau monitors public officers' assets. Citizens fight corruption by refusing bribes, reporting offences and demanding accountability. Teachers can deepen understanding of agencies and citizens through discussion, local case examples and short exercises that require students to apply corruption and anti-corruption agencies rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Corruption",
+            "definition": "Abuse of entrusted power for private gain."
+          },
+          {
+            "term": "EFCC",
+            "definition": "Economic and Financial Crimes Commission investigating financial crimes."
+          },
+          {
+            "term": "Nepotism",
+            "definition": "Favouring relatives in appointments or benefits."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An official demands bribe before releasing file citizens entitled to free. Identify corruption form and citizen response.",
+            "steps": [
+              "Bribery and extortion abuse office.",
+              "Citizen should refuse and report to anti-corruption agency.",
+              "Document evidence safely."
+            ],
+            "answer": "Bribery/extortion; refuse and report."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "EFCC mainly investigates.",
+          "options": [
+            {
+              "id": "a",
+              "text": "elections"
+            },
+            {
+              "id": "b",
+              "text": "road accidents"
+            },
+            {
+              "id": "c",
+              "text": "drug abuse only"
+            },
+            {
+              "id": "d",
+              "text": "financial crimes"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "EFCC tackles economic and financial crimes."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Corruption diverts resources from public services.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Stolen funds reduce development spending."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Budget ₦500 million; ₦75 million diverted corruptly. How much remains for project in millions?",
+          "answer_key": {
+            "value": 425
+          },
+          "explanation": "500 − 75 = ₦425 million."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "International organisations: UN, AU and ECOWAS",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria participates in global and regional organisations to promote peace, trade, health and development. International cooperation addresses problems no country can solve alone.",
+        "learning_objectives": [
+          "Explain aims and organs of United Nations.",
+          "State functions of African Union and ECOWAS.",
+          "Evaluate benefits of Nigeria's membership."
+        ],
+        "sections": [
+          {
+            "heading": "United Nations",
+            "body": "United Nations promotes international peace, security, human rights, development and cooperation. Organs include General Assembly, Security Council, Economic and Social Council, International Court of Justice and Secretariat. Specialised agencies like WHO, UNICEF and UNESCO support health, children and education in Nigeria. Teachers can deepen understanding of united Nations through discussion, local case examples and short exercises that require students to apply international organisations: UN, AU and ECOWAS rather than merely memorise definitions."
+          },
+          {
+            "heading": "African Union and ECOWAS",
+            "body": "African Union promotes unity, peace, development and integration across Africa, with organs including Assembly, Commission and Peace and Security Council. ECOWAS promotes West African economic integration, free movement, trade and regional peacekeeping. Both mediate conflicts and coordinate responses to terrorism and disease. Careful note-making on african Union and ECOWAS, with headings, examples and key terms, gives learners a reliable revision base for international organisations: UN, AU and ECOWAS and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Benefits and challenges",
+            "body": "Membership brings development aid, trade opportunities, peacekeeping roles, technical support and global voice for Nigeria. Challenges include membership dues, sovereignty concerns, slow decision-making and dominance by powerful states. Active diplomacy maximises benefits while protecting national interest. Teachers can deepen understanding of benefits and challenges through discussion, local case examples and short exercises that require students to apply international organisations: UN, AU and ECOWAS rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "United Nations",
+            "definition": "Global organisation promoting peace, rights and development."
+          },
+          {
+            "term": "African Union",
+            "definition": "Continental organisation promoting African unity and development."
+          },
+          {
+            "term": "ECOWAS",
+            "definition": "West African community promoting economic integration and peace."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Which UN agency focuses on children's welfare?",
+            "steps": [
+              "UNICEF.",
+              "Supports child health, education and protection.",
+              "Works with governments and communities."
+            ],
+            "answer": "UNICEF focuses on children."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "ECOWAS promotes integration in.",
+          "options": [
+            {
+              "id": "a",
+              "text": "West Africa"
+            },
+            {
+              "id": "b",
+              "text": "East Africa"
+            },
+            {
+              "id": "c",
+              "text": "North Africa"
+            },
+            {
+              "id": "d",
+              "text": "Southern Africa"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "ECOWAS is West African body."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: International organisations help solve cross-border problems.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Disease, trade and security require cooperation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Organisation has 193 members; 150 approve resolution. How many do not approve?",
+          "answer_key": {
+            "value": 43
+          },
+          "explanation": "193 − 150 = 43 members."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Peacebuilding, national unity and integration",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Nigeria's diversity is strength when managed with justice and inclusion. Peacebuilding addresses root causes of conflict and rebuilds trust after violence.",
+        "learning_objectives": [
+          "Explain national unity and integration.",
+          "Identify threats to unity and peacebuilding measures.",
+          "State roles of NYSC, education and intergroup programmes."
+        ],
+        "sections": [
+          {
+            "heading": "Unity and integration",
+            "body": "National unity means citizens of diverse ethnic, religious and regional backgrounds identify as one nation with shared destiny. Integration involves removing barriers and promoting interaction, equitable opportunities and common institutions. Unity does not require cultural uniformity; diversity enriches national life. Students should note common misconceptions about unity and integration, compare similar concepts carefully and practise explaining peacebuilding, national unity and integration with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Threats and peacebuilding",
+            "body": "Threats include ethnic and religious intolerance, injustice, unequal development, hate speech, political manipulation and resource conflicts. Peacebuilding involves dialogue, justice for victims, disarmament, reintegration of ex-combatants, equitable development and trauma healing to prevent recurrence. A useful revision approach for threats and peacebuilding is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of peacebuilding, national unity and integration."
+          },
+          {
+            "heading": "Promoting integration",
+            "body": "NYSC posts graduates across regions, federal schools admit students nationally, intermarriage, trade, sports and media promote interaction. Civic education teaches tolerance and patriotism. Leaders must distribute appointments and projects fairly and punish violence impartially to build trust. Teachers can deepen understanding of promoting integration through discussion, local case examples and short exercises that require students to apply peacebuilding, national unity and integration rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "National unity",
+            "definition": "Shared identity and cohesion among diverse citizens."
+          },
+          {
+            "term": "Peacebuilding",
+            "definition": "Addressing root causes of conflict and rebuilding trust."
+          },
+          {
+            "term": "Hate speech",
+            "definition": "Speech inciting hatred or violence against group."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "How does NYSC promote national integration?",
+            "steps": [
+              "Graduates serve outside home regions.",
+              "Interaction with other cultures builds understanding.",
+              "Shared service creates national identity."
+            ],
+            "answer": "Cross-regional service fosters unity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which programme promotes national integration through graduate service across regions?",
+          "options": [
+            {
+              "id": "a",
+              "text": "INEC"
+            },
+            {
+              "id": "b",
+              "text": "NYSC"
+            },
+            {
+              "id": "c",
+              "text": "EFCC"
+            },
+            {
+              "id": "d",
+              "text": "NDLEA"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "NYSC posts graduates outside home regions to foster unity."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Hate speech threatens national unity.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It incites division and violence."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Unity programme brings 300 youths from 6 zones equally. How many per zone?",
+          "answer_key": {
+            "value": 50
+          },
+          "explanation": "300 ÷ 6 = 50 youths."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Gender, social inclusion and disability rights",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Inclusive society ensures women, youths, elderly and persons with disabilities participate fully in education, economy and governance. Discrimination wastes human potential and violates rights.",
+        "learning_objectives": [
+          "Explain gender equality and social inclusion.",
+          "Identify barriers facing women and persons with disabilities.",
+          "Suggest measures promoting inclusion in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Gender and inclusion",
+            "body": "Gender equality means women and men have equal rights, opportunities and treatment, not identical roles in every situation. Social inclusion ensures marginalised groups access education, health, employment, political participation and public services without discrimination. Linking gender and inclusion to current Nigerian experience makes gender, social inclusion and disability rights easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Barriers",
+            "body": "Barriers include cultural stereotypes, early marriage, limited girls' education, gender-based violence, inaccessible buildings for persons with disabilities, stigma and under-representation in leadership. Economic dependence and discriminatory laws or practices further limit participation. When answering WAEC-style questions on barriers, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in gender, social inclusion and disability rights."
+          },
+          {
+            "heading": "Promoting inclusion",
+            "body": "Measures include girls' education, laws against discrimination and violence, accessible infrastructure, assistive technology, affirmative action where appropriate, economic empowerment and representation in decision-making. Families, schools and religious institutions should challenge harmful stereotypes and value every person's dignity. Linking promoting inclusion to current Nigerian experience makes gender, social inclusion and disability rights easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Gender equality",
+            "definition": "Equal rights and opportunities for women and men."
+          },
+          {
+            "term": "Social inclusion",
+            "definition": "Ensuring all groups participate fully in society."
+          },
+          {
+            "term": "Disability rights",
+            "definition": "Rights of persons with disabilities to accessibility and non-discrimination."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A public building has only stairs, excluding wheelchair users. What inclusion measure is needed?",
+            "steps": [
+              "Install ramps or lifts for accessibility.",
+              "Persons with disabilities have right to access public services.",
+              "Inclusive design benefits elderly and others too."
+            ],
+            "answer": "Provide ramps/lifts for accessibility."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Gender equality means.",
+          "options": [
+            {
+              "id": "a",
+              "text": "women dominating men"
+            },
+            {
+              "id": "b",
+              "text": "identical roles always"
+            },
+            {
+              "id": "c",
+              "text": "equal rights and opportunities"
+            },
+            {
+              "id": "d",
+              "text": "excluding men"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Equality concerns rights and opportunities."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Persons with disabilities deserve accessible public buildings.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Accessibility enables full participation."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Legislature has 100 seats; women hold 22. What percentage do women hold?",
+          "answer_key": {
+            "value": 22
+          },
+          "explanation": "22 ÷ 100 × 100 = 22 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Civic engagement and political participation",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Democracy thrives when citizens vote, join associations, monitor government and engage peacefully between elections. Political apathy allows poor leaders and policies to persist.",
+        "learning_objectives": [
+          "Explain forms of civic and political participation.",
+          "Identify causes and effects of political apathy.",
+          "Suggest ways youths can engage responsibly in governance."
+        ],
+        "sections": [
+          {
+            "heading": "Forms of participation",
+            "body": "Participation includes voting, contesting elections, joining political parties and civil society, attending town halls, contacting representatives, peaceful protest, community development and monitoring public projects. Digital engagement through social media can raise awareness but must be factual and lawful. Students should note common misconceptions about forms of participation, compare similar concepts carefully and practise explaining civic engagement and political participation with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Political apathy",
+            "body": "Political apathy is indifference toward politics and governance, caused by distrust, poverty, illiteracy, electoral fraud, violence and belief votes do not count. Effects include low turnout, unaccountable leaders, poor policies and manipulation by few active interests. Linking political apathy to current Nigerian experience makes civic engagement and political participation easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Youth engagement",
+            "body": "Youths can register and vote, join student and community associations, volunteer, run for local office, track budgets, fact-check information and engage representatives respectfully. Responsible engagement rejects violence, hate speech and vote selling, focusing on issues affecting education, jobs and security. In Nigerian schools and workplaces, applying youth engagement carefully helps learners connect civic engagement and political participation to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Political participation",
+            "definition": "Citizen involvement in governance and public affairs."
+          },
+          {
+            "term": "Political apathy",
+            "definition": "Indifference toward politics and governance."
+          },
+          {
+            "term": "Civil society",
+            "definition": "Organisations outside government promoting public interests."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Youths track local government project spending and question officials peacefully at town hall. What civic role is this?",
+            "steps": [
+              "Monitoring government and demanding accountability.",
+              "Peaceful political participation.",
+              "Civic engagement beyond voting."
+            ],
+            "answer": "Accountability-focused civic engagement."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Political apathy leads to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "better accountability"
+            },
+            {
+              "id": "b",
+              "text": "credible elections always"
+            },
+            {
+              "id": "c",
+              "text": "active citizenship"
+            },
+            {
+              "id": "d",
+              "text": "low voter turnout"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Apathy reduces participation."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Voting is only form of political participation.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Participation includes monitoring, association and advocacy."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Youth forum has 600 members; 450 register to vote. What percentage register?",
+          "answer_key": {
+            "value": 75
+          },
+          "explanation": "450 ÷ 600 × 100 = 75 percent."
+        }
+      ]
+    }
+  ]
+}

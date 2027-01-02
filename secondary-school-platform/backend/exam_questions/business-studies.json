@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "Business Studies",
+  "subject_slug": "business-studies",
+  "questions": [
+    {
+      "id": "bus-bece-001",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Meaning and Scope of Business Studies",
+      "prompt": "Business activity mainly aims to satisfy needs and earn",
+      "options": [
+        "profit",
+        "loss",
+        "tax",
+        "debt"
+      ],
+      "answer_index": 0,
+      "explanation": "Profit sustains enterprise."
+    },
+    {
+      "id": "bus-bece-002",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Occupation, Work and Career Choices",
+      "prompt": "Career choice should be based mainly on",
+      "options": [
+        "friends' choices",
+        "interest and ability",
+        "fashion",
+        "luck"
+      ],
+      "answer_index": 1,
+      "explanation": "Fit for success."
+    },
+    {
+      "id": "bus-bece-003",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Commerce and Aids to Trade",
+      "prompt": "Which is an aid to trade?",
+      "options": [
+        "Farming",
+        "Manufacturing",
+        "Warehousing",
+        "Mining"
+      ],
+      "answer_index": 2,
+      "explanation": "Storage supports distribution."
+    },
+    {
+      "id": "bus-bece-004",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Home Trade and Foreign Trade",
+      "prompt": "Retailers sell goods mainly to",
+      "options": [
+        "wholesalers",
+        "producers",
+        "exporters",
+        "final consumers"
+      ],
+      "answer_index": 3,
+      "explanation": "Small quantities."
+    },
+    {
+      "id": "bus-bece-005",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Production and Factors of Production",
+      "prompt": "Reward for capital as factor of production is",
+      "options": [
+        "interest",
+        "rent",
+        "wages",
+        "profit"
+      ],
+      "answer_index": 0,
+      "explanation": "Capital earns interest."
+    },
+    {
+      "id": "bus-bece-006",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Sole Proprietorship",
+      "prompt": "Unlimited liability is a disadvantage of",
+      "options": [
+        "limited company",
+        "sole proprietorship",
+        "co-operative",
+        "public corporation"
+      ],
+      "answer_index": 1,
+      "explanation": "Owner personally liable."
+    },
+    {
+      "id": "bus-bece-007",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Partnerships and Limited Companies",
+      "prompt": "Shareholders' liability in a limited company is",
+      "options": [
+        "unlimited",
+        "zero always",
+        "limited to investment",
+        "paid by customers"
+      ],
+      "answer_index": 2,
+      "explanation": "Protection."
+    },
+    {
+      "id": "bus-bece-008",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Office Organisation and Functions",
+      "prompt": "Confidentiality in office work protects",
+      "options": [
+        "furniture",
+        "visitors",
+        "equipment",
+        "sensitive information"
+      ],
+      "answer_index": 3,
+      "explanation": "Privacy/trust."
+    },
+    {
+      "id": "bus-bece-009",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Filing, Correspondence and Office Documents",
+      "prompt": "Arranging files by surname is",
+      "options": [
+        "alphabetical filing",
+        "numerical filing",
+        "geographical filing",
+        "subject filing"
+      ],
+      "answer_index": 0,
+      "explanation": "Name order."
+    },
+    {
+      "id": "bus-bece-010",
+      "class_level": "JSS1",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Money and Introduction to Banking",
+      "prompt": "Barter is difficult because it requires",
+      "options": [
+        "money",
+        "double coincidence of wants",
+        "banks",
+        "transport"
+      ],
+      "answer_index": 1,
+      "explanation": "Matching needs."
+    },
+    {
+      "id": "bus-bece-011",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Bookkeeping and Double Entry Principle",
+      "prompt": "Buying goods for cash is recorded as debit Purchases and credit",
+      "options": [
+        "Sales",
+        "Capital",
+        "Cash",
+        "Bank only"
+      ],
+      "answer_index": 2,
+      "explanation": "Cash given."
+    },
+    {
+      "id": "bus-bece-012",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Ledger Accounts and Trial Balance",
+      "prompt": "Trial balance is prepared to check",
+      "options": [
+        "profit only",
+        "stock only",
+        "cash only",
+        "debit/credit equality"
+      ],
+      "answer_index": 3,
+      "explanation": "Arithmetic accuracy."
+    },
+    {
+      "id": "bus-bece-013",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "Cash Book and Bank Transactions",
+      "prompt": "Depositing cash into bank in cash book is a",
+      "options": [
+        "contra entry",
+        "credit sale",
+        "discount",
+        "overdraft"
+      ],
+      "answer_index": 0,
+      "explanation": "Cash/bank columns."
+    },
+    {
+      "id": "bus-bece-014",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Bank Services, Cheques and Electronic Payments",
+      "prompt": "Crossing a cheque improves safety by requiring payment into",
+      "options": [
+        "cash hand",
+        "bank account",
+        "foreign currency",
+        "goods"
+      ],
+      "answer_index": 1,
+      "explanation": "Reduces theft."
+    },
+    {
+      "id": "bus-bece-015",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Insurance and Risk Management",
+      "prompt": "Insurance premium is paid by",
+      "options": [
+        "insurer",
+        "government",
+        "policyholder",
+        "beneficiary only"
+      ],
+      "answer_index": 2,
+      "explanation": "Insured buys cover."
+    },
+    {
+      "id": "bus-bece-016",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Advertising and Sales Promotion",
+      "prompt": "Free samples to stimulate sales are",
+      "options": [
+        "advertising only",
+        "public relations",
+        "personal selling",
+        "sales promotion"
+      ],
+      "answer_index": 3,
+      "explanation": "Incentive."
+    },
+    {
+      "id": "bus-bece-017",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Transport and Communication in Business",
+      "prompt": "Air transport is most suitable for",
+      "options": [
+        "urgent light goods",
+        "bulk cement",
+        "timber logs",
+        "crude oil"
+      ],
+      "answer_index": 0,
+      "explanation": "Speed."
+    },
+    {
+      "id": "bus-bece-018",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Warehousing and Stock Control",
+      "prompt": "Reorder level indicates when to",
+      "options": [
+        "sell business",
+        "place new stock order",
+        "count profit",
+        "hire staff"
+      ],
+      "answer_index": 1,
+      "explanation": "Prevent stockout."
+    },
+    {
+      "id": "bus-bece-019",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2021,
+      "topic": "Consumer Protection and Rights",
+      "prompt": "SON is responsible for",
+      "options": [
+        "elections",
+        "bank regulation",
+        "product standards",
+        "tax collection"
+      ],
+      "answer_index": 2,
+      "explanation": "Standards Organisation."
+    },
+    {
+      "id": "bus-bece-020",
+      "class_level": "JSS2",
+      "exam": "BECE",
+      "year_style": 2022,
+      "topic": "Entrepreneurship Qualities and Small Business",
+      "prompt": "Entrepreneur bears risk in expectation of",
+      "options": [
+        "wages",
+        "rent",
+        "interest",
+        "profit"
+      ],
+      "answer_index": 3,
+      "explanation": "Risk/reward."
+    },
+    {
+      "id": "bus-bece-021",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2023,
+      "topic": "Business Documents: Invoices, Receipts and Orders",
+      "prompt": "Credit note is issued when customer",
+      "options": [
+        "returns goods",
+        "orders goods",
+        "pays cash",
+        "requests catalogue"
+      ],
+      "answer_index": 0,
+      "explanation": "Reduces amount owed."
+    },
+    {
+      "id": "bus-bece-022",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2024,
+      "topic": "Profit, Loss and Financial Statements Basics",
+      "prompt": "If sales are N400,000 and cost of goods N250,000, gross profit is",
+      "options": [
+        "N650,000",
+        "N150,000",
+        "N250,000",
+        "N100,000"
+      ],
+      "answer_index": 1,
+      "explanation": "Sales minus cost."
+    },
+    {
+      "id": "bus-bece-023",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2025,
+      "topic": "Business Budgeting and Cash Flow",
+      "prompt": "A profitable business may fail from poor",
+      "options": [
+        "advertising only",
+        "location only",
+        "cash flow",
+        "packaging only"
+      ],
+      "answer_index": 2,
+      "explanation": "Cash timing."
+    },
+    {
+      "id": "bus-bece-024",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2026,
+      "topic": "Marketing Mix and Market Research",
+      "prompt": "Place in marketing mix refers to",
+      "options": [
+        "price",
+        "promotion",
+        "product design",
+        "distribution/location"
+      ],
+      "answer_index": 3,
+      "explanation": "Availability."
+    },
+    {
+      "id": "bus-bece-025",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2015,
+      "topic": "E-Commerce and Digital Business",
+      "prompt": "Protecting customer data in e-commerce builds",
+      "options": [
+        "trust",
+        "fraud",
+        "returns",
+        "competition"
+      ],
+      "answer_index": 0,
+      "explanation": "Security."
+    },
+    {
+      "id": "bus-bece-026",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2016,
+      "topic": "Business Ethics and Law",
+      "prompt": "Honest measures and advertising reflect business",
+      "options": [
+        "taxation",
+        "ethics",
+        "insurance",
+        "warehousing"
+      ],
+      "answer_index": 1,
+      "explanation": "Moral conduct."
+    },
+    {
+      "id": "bus-bece-027",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2017,
+      "topic": "Taxation and Public Finance",
+      "prompt": "VAT is classified as",
+      "options": [
+        "direct tax",
+        "customs duty",
+        "indirect tax",
+        "property rate"
+      ],
+      "answer_index": 2,
+      "explanation": "Consumption tax."
+    },
+    {
+      "id": "bus-bece-028",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2018,
+      "topic": "Co-operative Societies",
+      "prompt": "One member one vote in co-operative ensures",
+      "options": [
+        "profit",
+        "limited liability",
+        "bulk buying",
+        "democratic control"
+      ],
+      "answer_index": 3,
+      "explanation": "Equality."
+    },
+    {
+      "id": "bus-bece-029",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2019,
+      "topic": "Careers in Business and Office Practice",
+      "prompt": "Auditor's main duty is to examine",
+      "options": [
+        "financial records",
+        "products",
+        "buildings",
+        "advertisements"
+      ],
+      "answer_index": 0,
+      "explanation": "Verification."
+    },
+    {
+      "id": "bus-bece-030",
+      "class_level": "JSS3",
+      "exam": "BECE",
+      "year_style": 2020,
+      "topic": "Business Plan and Starting a Small Business",
+      "prompt": "Business plan financial projections estimate",
+      "options": [
+        "past sales only",
+        "future income/expenses",
+        "weather",
+        "staff names"
+      ],
+      "answer_index": 1,
+      "explanation": "Forecast."
+    }
+  ]
+}

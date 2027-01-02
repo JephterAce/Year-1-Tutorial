@@ -1,0 +1,487 @@
+{
+  "label": "Original practice questions in BECE style - not past questions",
+  "subject": "English Studies",
+  "subject_slug": "english-studies",
+  "questions": [
+    {
+      "id": "es-bece-001",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS1",
+      "topic": "Nouns and Pronouns",
+      "prompt": "Which pronoun correctly completes: 'This umbrella is ___.'",
+      "options": [
+        "my",
+        "mine",
+        "me",
+        "I"
+      ],
+      "answer_index": 1,
+      "explanation": "Mine is a possessive pronoun standing alone."
+    },
+    {
+      "id": "es-bece-002",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS1",
+      "topic": "Verbs and the Present Tense",
+      "prompt": "Which is a linking verb in 'The mango tastes sweet'?",
+      "options": [
+        "Mango",
+        "Tastes",
+        "Sweet",
+        "The"
+      ],
+      "answer_index": 1,
+      "explanation": "Tastes links mango to its description."
+    },
+    {
+      "id": "es-bece-003",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS1",
+      "topic": "Adjectives and Adverbs",
+      "prompt": "'She seldom misses school.' Seldom is an adverb of ___.",
+      "options": [
+        "Place",
+        "Manner",
+        "Frequency",
+        "Time"
+      ],
+      "answer_index": 2,
+      "explanation": "Seldom tells how often."
+    },
+    {
+      "id": "es-bece-004",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS1",
+      "topic": "Sentence Types and Punctuation",
+      "prompt": "Where is a comma needed? 'After lunch we played football.'",
+      "options": [
+        "After, lunch",
+        "After lunch,",
+        "We, played",
+        "Played, football"
+      ],
+      "answer_index": 1,
+      "explanation": "A comma follows the introductory phrase."
+    },
+    {
+      "id": "es-bece-005",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS1",
+      "topic": "Reading Comprehension Skills",
+      "prompt": "A literal question asks for ___.",
+      "options": [
+        "Your opinion",
+        "Information stated in the passage",
+        "A new story",
+        "A prediction"
+      ],
+      "answer_index": 1,
+      "explanation": "Literal answers are directly stated."
+    },
+    {
+      "id": "es-bece-006",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS1",
+      "topic": "Summary Writing Basics",
+      "prompt": "If the limit is 50 words, you should ___.",
+      "options": [
+        "Write 80",
+        "Count and keep within it",
+        "Ignore it",
+        "Write 10"
+      ],
+      "answer_index": 1,
+      "explanation": "Word limits must be obeyed."
+    },
+    {
+      "id": "es-bece-007",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS1",
+      "topic": "Narrative Writing",
+      "prompt": "A good ending should ___.",
+      "options": [
+        "Introduce a new hero",
+        "Resolve the main problem",
+        "Stop mid-sentence",
+        "Repeat the title"
+      ],
+      "answer_index": 1,
+      "explanation": "It resolves the conflict."
+    },
+    {
+      "id": "es-bece-008",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS1",
+      "topic": "Descriptive Writing",
+      "prompt": "Descriptive writing mainly ___.",
+      "options": [
+        "Argues a case",
+        "Paints a picture with words",
+        "Gives instructions",
+        "Lists dates"
+      ],
+      "answer_index": 1,
+      "explanation": "It creates vivid impressions."
+    },
+    {
+      "id": "es-bece-009",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS1",
+      "topic": "Informal Letter Writing",
+      "prompt": "Which tone is suitable?",
+      "options": [
+        "Cold and official",
+        "Warm and friendly",
+        "Angry",
+        "Legal"
+      ],
+      "answer_index": 1,
+      "explanation": "Informal letters are friendly."
+    },
+    {
+      "id": "es-bece-010",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS1",
+      "topic": "Synonyms, Antonyms and Homophones",
+      "prompt": "'Your' shows ___.",
+      "options": [
+        "Possession",
+        "Place",
+        "You are",
+        "Direction"
+      ],
+      "answer_index": 0,
+      "explanation": "Your indicates belonging."
+    },
+    {
+      "id": "es-bece-011",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS2",
+      "topic": "Subject-Verb Concord",
+      "prompt": "'Ada and Chidi ___ cousins.'",
+      "options": [
+        "is",
+        "are",
+        "was",
+        "has"
+      ],
+      "answer_index": 1,
+      "explanation": "Joined subjects are plural."
+    },
+    {
+      "id": "es-bece-012",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS2",
+      "topic": "Past and Future Tenses",
+      "prompt": "Which is correct?",
+      "options": [
+        "I have seen him yesterday.",
+        "I saw him yesterday.",
+        "I have saw him yesterday.",
+        "I see him yesterday."
+      ],
+      "answer_index": 1,
+      "explanation": "Yesterday needs simple past."
+    },
+    {
+      "id": "es-bece-013",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS2",
+      "topic": "Prepositions and Conjunctions",
+      "prompt": "Choose: 'He depends ___ his parents.'",
+      "options": [
+        "in",
+        "on",
+        "at",
+        "for"
+      ],
+      "answer_index": 1,
+      "explanation": "Depend pairs with on."
+    },
+    {
+      "id": "es-bece-014",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS2",
+      "topic": "Active and Passive Voice",
+      "prompt": "Past participle of 'write' is ___.",
+      "options": [
+        "Wrote",
+        "Written",
+        "Writing",
+        "Writes"
+      ],
+      "answer_index": 1,
+      "explanation": "Write-wrote-written."
+    },
+    {
+      "id": "es-bece-015",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS2",
+      "topic": "Direct and Indirect Speech",
+      "prompt": "In indirect speech, 'today' becomes ___.",
+      "options": [
+        "Tomorrow",
+        "That day",
+        "Yesterday",
+        "Now"
+      ],
+      "answer_index": 1,
+      "explanation": "Time words shift back."
+    },
+    {
+      "id": "es-bece-016",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS2",
+      "topic": "Comprehension: Inference",
+      "prompt": "Mood is created mainly by ___.",
+      "options": [
+        "Word choice",
+        "Page number",
+        "Font size",
+        "Chapter length"
+      ],
+      "answer_index": 0,
+      "explanation": "Words create feeling."
+    },
+    {
+      "id": "es-bece-017",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS2",
+      "topic": "Formal Letter Writing",
+      "prompt": "The first paragraph should ___.",
+      "options": [
+        "Tell a story",
+        "State the purpose",
+        "Thank the reader",
+        "Give your name only"
+      ],
+      "answer_index": 1,
+      "explanation": "Purpose comes first."
+    },
+    {
+      "id": "es-bece-018",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS2",
+      "topic": "Argumentative Writing",
+      "prompt": "Each paragraph should contain ___.",
+      "options": [
+        "Many points",
+        "One main point",
+        "No examples",
+        "A new position"
+      ],
+      "answer_index": 1,
+      "explanation": "One point per paragraph is clear."
+    },
+    {
+      "id": "es-bece-019",
+      "exam": "BECE",
+      "year_style": 2021,
+      "class_level": "JSS2",
+      "topic": "Figures of Speech",
+      "prompt": "Saying 'Nice weather!' in a storm is ___.",
+      "options": [
+        "Simile",
+        "Irony",
+        "Metaphor",
+        "Alliteration"
+      ],
+      "answer_index": 1,
+      "explanation": "Meaning is opposite."
+    },
+    {
+      "id": "es-bece-020",
+      "exam": "BECE",
+      "year_style": 2022,
+      "class_level": "JSS2",
+      "topic": "Oral English: Sounds of English",
+      "prompt": "Th in 'think' is ___.",
+      "options": [
+        "Voiced",
+        "Voiceless",
+        "Silent",
+        "A vowel"
+      ],
+      "answer_index": 1,
+      "explanation": "Think has voiceless th."
+    },
+    {
+      "id": "es-bece-021",
+      "exam": "BECE",
+      "year_style": 2023,
+      "class_level": "JSS3",
+      "topic": "Clauses and Complex Sentences",
+      "prompt": "'The man whose car was stolen reported it.' Whose shows ___.",
+      "options": [
+        "Place",
+        "Possession",
+        "Time",
+        "Reason"
+      ],
+      "answer_index": 1,
+      "explanation": "Whose indicates belonging."
+    },
+    {
+      "id": "es-bece-022",
+      "exam": "BECE",
+      "year_style": 2024,
+      "class_level": "JSS3",
+      "topic": "Conditional Sentences",
+      "prompt": "Choose correct.",
+      "options": [
+        "If he will come, tell me.",
+        "If he comes, tell me.",
+        "If he came tomorrow, tell me.",
+        "If he would come, tell me."
+      ],
+      "answer_index": 1,
+      "explanation": "Present tense in if-clause."
+    },
+    {
+      "id": "es-bece-023",
+      "exam": "BECE",
+      "year_style": 2025,
+      "class_level": "JSS3",
+      "topic": "Question Tags and Indirect Questions",
+      "prompt": "Choose polite question.",
+      "options": [
+        "Tell me where is he.",
+        "Could you tell me where he is?",
+        "Where he is tell me?",
+        "You tell where is he?"
+      ],
+      "answer_index": 1,
+      "explanation": "Statement order in indirect question."
+    },
+    {
+      "id": "es-bece-024",
+      "exam": "BECE",
+      "year_style": 2026,
+      "class_level": "JSS3",
+      "topic": "Phrasal Verbs and Idioms",
+      "prompt": "Choose correct.",
+      "options": [
+        "Turn off it.",
+        "Turn it off.",
+        "Off turn it.",
+        "Turn it of."
+      ],
+      "answer_index": 1,
+      "explanation": "Pronoun goes between verb and particle."
+    },
+    {
+      "id": "es-bece-025",
+      "exam": "BECE",
+      "year_style": 2015,
+      "class_level": "JSS3",
+      "topic": "Reading for Main Idea and Tone",
+      "prompt": "Supporting details ___.",
+      "options": [
+        "Replace main idea",
+        "Explain or prove main idea",
+        "Are always opinions",
+        "Come first"
+      ],
+      "answer_index": 1,
+      "explanation": "Details support the centre."
+    },
+    {
+      "id": "es-bece-026",
+      "exam": "BECE",
+      "year_style": 2016,
+      "class_level": "JSS3",
+      "topic": "Summary Writing for BECE",
+      "prompt": "Before writing, you should ___.",
+      "options": [
+        "List points",
+        "Write conclusion",
+        "Add opinion",
+        "Copy passage"
+      ],
+      "answer_index": 0,
+      "explanation": "Listing ensures completeness."
+    },
+    {
+      "id": "es-bece-027",
+      "exam": "BECE",
+      "year_style": 2017,
+      "class_level": "JSS3",
+      "topic": "Expository Writing",
+      "prompt": "Technical terms should be ___.",
+      "options": [
+        "Avoided",
+        "Defined when first used",
+        "Hidden",
+        "Repeated only"
+      ],
+      "answer_index": 1,
+      "explanation": "Definitions aid readers."
+    },
+    {
+      "id": "es-bece-028",
+      "exam": "BECE",
+      "year_style": 2018,
+      "class_level": "JSS3",
+      "topic": "Debate and Speech Writing",
+      "prompt": "Repetition in speeches creates ___.",
+      "options": [
+        "Confusion",
+        "Emphasis",
+        "Silence",
+        "Errors"
+      ],
+      "answer_index": 1,
+      "explanation": "It emphasises ideas."
+    },
+    {
+      "id": "es-bece-029",
+      "exam": "BECE",
+      "year_style": 2019,
+      "class_level": "JSS3",
+      "topic": "Literature: Prose, Poetry and Drama",
+      "prompt": "Prose is written in ___.",
+      "options": [
+        "Lines only",
+        "Sentences and paragraphs",
+        "Stage directions",
+        "Verses only"
+      ],
+      "answer_index": 1,
+      "explanation": "Prose uses paragraphs."
+    },
+    {
+      "id": "es-bece-030",
+      "exam": "BECE",
+      "year_style": 2020,
+      "class_level": "JSS3",
+      "topic": "Examination Skills: Comprehension and Lexis",
+      "prompt": "Time should be spent ___.",
+      "options": [
+        "All on one question",
+        "In proportion to marks",
+        "Only on essays",
+        "Randomly"
+      ],
+      "answer_index": 1,
+      "explanation": "Marks guide allocation."
+    }
+  ]
+}

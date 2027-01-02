@@ -1,0 +1,4297 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Basic Science",
+ "subject_slug": "basic-science",
+ "lessons": [
+  {
+   "class_level": "JSS1",
+   "title": "Living and Non-living Things",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Everything around a Nigerian home or school is either living or non-living, and scientists classify them by observable characteristics.",
+    "learning_objectives": [
+     "List characteristics of living things",
+     "Distinguish living, dead and non-living things",
+     "Explain importance of living things"
+    ],
+    "sections": [
+     {
+      "heading": "Characteristics of life",
+      "body": "Living things move, respire, respond to stimuli, feed, grow, reproduce and excrete, remembered as MRS GREN. A goat moves and feeds; a mango tree grows and responds to light though it cannot walk. All characteristics together distinguish life. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Living, dead, non-living",
+      "body": "A living dog breathes and grows. A dead log was once alive but no longer carries out life processes. A stone was never alive. Seeds may appear lifeless yet germinate when watered, showing they are alive but dormant. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Importance",
+      "body": "Plants provide food, oxygen, shade and timber. Animals provide meat, milk, labour and pollination. Microorganisms decompose waste and enrich soil, though some cause disease. Protecting living things sustains farming, water and climate. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Organism",
+      "definition": "A living thing."
+     },
+     {
+      "term": "Stimulus",
+      "definition": "A change that causes response."
+     },
+     {
+      "term": "Dormant",
+      "definition": "Alive but inactive for a period."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Is a dry bean seed living?",
+     "steps": [
+      "It can germinate with water",
+      "It respires slowly",
+      "It grows when conditions suit"
+     ],
+     "answer": "Yes, it is living but dormant."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Is a dry bean seed living?",
+      "steps": [
+       "It can germinate with water",
+       "It respires slowly",
+       "It grows when conditions suit"
+      ],
+      "answer": "Yes, it is living but dormant."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a characteristic of living things?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rustling"
+      },
+      {
+       "id": "b",
+       "text": "Reproduction"
+      },
+      {
+       "id": "c",
+       "text": "Melting"
+      },
+      {
+       "id": "d",
+       "text": "Shining"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Living things reproduce."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A stone is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Living"
+      },
+      {
+       "id": "b",
+       "text": "Dead"
+      },
+      {
+       "id": "c",
+       "text": "Non-living"
+      },
+      {
+       "id": "d",
+       "text": "Dormant"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It was never alive."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "MRS GREN: R stands for ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Running"
+      },
+      {
+       "id": "b",
+       "text": "Respiration"
+      },
+      {
+       "id": "c",
+       "text": "Resting"
+      },
+      {
+       "id": "d",
+       "text": "Raining"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "R is respiration and reproduction."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Cells and Microscopes",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Cells are the building blocks of all living things, too small to see clearly without a microscope in the school laboratory.",
+    "learning_objectives": [
+     "Describe plant and animal cell parts",
+     "Use a microscope safely and correctly",
+     "Compare plant and animal cells"
+    ],
+    "sections": [
+     {
+      "heading": "Cell structure",
+      "body": "All cells have cell membrane controlling entry, cytoplasm where reactions occur, and usually a nucleus controlling activities and containing hereditary material. Plant cells also have cell wall for support, chloroplasts for photosynthesis and a large permanent vacuole. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Using microscope",
+      "body": "Carry with both hands, place slide on stage, start with low power objective, focus with coarse knob while watching from side, then fine focus. Never use direct sunlight with mirror. Draw what you see with labels and magnification. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Plant versus animal",
+      "body": "Animal cells lack cell wall and chloroplasts and have small temporary vacuoles. Plant cells are more regular in shape. Both respire and contain mitochondria releasing energy. Specialised cells like red blood cells and root hair cells suit their functions. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cell",
+      "definition": "Basic unit of life."
+     },
+     {
+      "term": "Nucleus",
+      "definition": "Control centre of cell."
+     },
+     {
+      "term": "Chloroplast",
+      "definition": "Site of photosynthesis."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why start microscope on low power?",
+     "steps": [
+      "Wider field of view",
+      "Easier to find specimen",
+      "Less risk of breaking slide"
+     ],
+     "answer": "To locate specimen safely."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why start microscope on low power?",
+      "steps": [
+       "Wider field of view",
+       "Easier to find specimen",
+       "Less risk of breaking slide"
+      ],
+      "answer": "To locate specimen safely."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Photosynthesis occurs in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Nucleus"
+      },
+      {
+       "id": "b",
+       "text": "Chloroplast"
+      },
+      {
+       "id": "c",
+       "text": "Vacuole"
+      },
+      {
+       "id": "d",
+       "text": "Membrane"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Chloroplasts contain chlorophyll."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Cell wall is found in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Animal cells"
+      },
+      {
+       "id": "b",
+       "text": "Plant cells"
+      },
+      {
+       "id": "c",
+       "text": "Both equally"
+      },
+      {
+       "id": "d",
+       "text": "Neither"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Only plant cells have wall."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Control centre of cell is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cytoplasm"
+      },
+      {
+       "id": "b",
+       "text": "Nucleus"
+      },
+      {
+       "id": "c",
+       "text": "Vacuole"
+      },
+      {
+       "id": "d",
+       "text": "Wall"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Nucleus controls activities."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Classification of Living Things",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Classification groups organisms by shared features, helping farmers, doctors and conservationists identify species across Nigeria.",
+    "learning_objectives": [
+     "Classify organisms into kingdoms broadly",
+     "Use simple keys to identify organisms",
+     "Distinguish vertebrates and invertebrates"
+    ],
+    "sections": [
+     {
+      "heading": "Why classify",
+      "body": "Millions of species exist; grouping by shared features makes study manageable and shows relationships. Main groups include animals, plants, fungi, bacteria and protoctists. Scientific names avoid confusion from different local names for same organism. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Keys",
+      "body": "Dichotomous keys offer paired choices: has wings or no wings, then further choices until identification. Work carefully one step at a time using observable features, not guesses. Keys identify insects, leaves or pond organisms in fieldwork. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Vertebrates and invertebrates",
+      "body": "Vertebrates have backbones: fish, amphibians, reptiles, birds and mammals. Invertebrates lack backbones: insects, worms, snails and spiders. Insects have six legs and three body parts; spiders have eight legs and are not insects. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Classification",
+      "definition": "Grouping organisms by shared features."
+     },
+     {
+      "term": "Vertebrate",
+      "definition": "Animal with backbone."
+     },
+     {
+      "term": "Dichotomous key",
+      "definition": "Paired choices for identification."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Classify a bat: bird or mammal?",
+     "steps": [
+      "Has fur",
+      "Feeds young with milk",
+      "Gives birth live"
+     ],
+     "answer": "Mammal, despite flying."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Classify a bat: bird or mammal?",
+      "steps": [
+       "Has fur",
+       "Feeds young with milk",
+       "Gives birth live"
+      ],
+      "answer": "Mammal, despite flying."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which is a vertebrate?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Snail"
+      },
+      {
+       "id": "b",
+       "text": "Earthworm"
+      },
+      {
+       "id": "c",
+       "text": "Tilapia"
+      },
+      {
+       "id": "d",
+       "text": "Butterfly"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Fish have backbones."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Insects have ___ legs.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Six"
+      },
+      {
+       "id": "b",
+       "text": "Eight"
+      },
+      {
+       "id": "c",
+       "text": "Four"
+      },
+      {
+       "id": "d",
+       "text": "Ten"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Six legs define insects."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "A key uses ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Guesses"
+      },
+      {
+       "id": "b",
+       "text": "Paired choices"
+      },
+      {
+       "id": "c",
+       "text": "Colours only"
+      },
+      {
+       "id": "d",
+       "text": "Names only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Dichotomous choices."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Human Body Systems Overview",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Body systems work together like departments in a school, each performing functions that keep us alive and healthy.",
+    "learning_objectives": [
+     "Name major body systems and organs",
+     "Explain how systems work together",
+     "Describe keeping body systems healthy"
+    ],
+    "sections": [
+     {
+      "heading": "Major systems",
+      "body": "Digestive system breaks down food; respiratory system exchanges gases; circulatory system transports blood; nervous system coordinates; skeletal and muscular systems support and move; excretory system removes waste; reproductive system produces offspring. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Working together",
+      "body": "After eating rice, digestive system absorbs glucose, respiratory system supplies oxygen, circulatory system carries both to cells for respiration, and nervous system coordinates chewing and swallowing. Failure in one system affects others, as asthma limits oxygen for muscles. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Keeping healthy",
+      "body": "Balanced diet, exercise, sleep, clean water and avoiding smoking and drug abuse protect systems. Regular handwashing prevents infections entering digestive and respiratory systems. Seek medical care early rather than self-medicating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "System",
+      "definition": "Group of organs working together."
+     },
+     {
+      "term": "Organ",
+      "definition": "Structure with specific function."
+     },
+     {
+      "term": "Circulatory system",
+      "definition": "Heart and blood vessels transporting blood."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Trace oxygen from air to muscle.",
+     "steps": [
+      "Nose to lungs",
+      "Blood absorbs oxygen",
+      "Heart pumps to muscle"
+     ],
+     "answer": "Respiratory then circulatory delivery."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Trace oxygen from air to muscle.",
+      "steps": [
+       "Nose to lungs",
+       "Blood absorbs oxygen",
+       "Heart pumps to muscle"
+      ],
+      "answer": "Respiratory then circulatory delivery."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Gas exchange occurs in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Liver"
+      },
+      {
+       "id": "b",
+       "text": "Lungs"
+      },
+      {
+       "id": "c",
+       "text": "Kidney"
+      },
+      {
+       "id": "d",
+       "text": "Stomach"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Lungs exchange gases."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Blood is pumped by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Brain"
+      },
+      {
+       "id": "b",
+       "text": "Heart"
+      },
+      {
+       "id": "c",
+       "text": "Lung"
+      },
+      {
+       "id": "d",
+       "text": "Bone"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Heart pumps blood."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Waste urine is formed in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kidneys"
+      },
+      {
+       "id": "b",
+       "text": "Heart"
+      },
+      {
+       "id": "c",
+       "text": "Lungs"
+      },
+      {
+       "id": "d",
+       "text": "Skin only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Kidneys filter blood."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Food and Nutrition",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good nutrition from Nigerian foods like beans, fish, vegetables and fruits supports growth, energy and resistance to disease.",
+    "learning_objectives": [
+     "Identify food classes and sources",
+     "Plan balanced meals from local foods",
+     "Explain malnutrition and its prevention"
+    ],
+    "sections": [
+     {
+      "heading": "Food classes",
+      "body": "Carbohydrates from yam, rice and garri give energy. Proteins from beans, fish, egg and meat build body. Fats from palm oil and groundnuts store energy. Vitamins and minerals from fruits and vegetables protect health; water and fibre aid digestion. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Balanced diet",
+      "body": "A balanced meal contains all classes in right proportions: rice, beans, fish, vegetable soup and orange. Variety across week matters more than expensive foods. Children, pregnant women and athletes need extra protein or energy. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Malnutrition",
+      "body": "Too little food causes underweight and kwashiorkor from protein lack, with swollen belly and hair changes. Too much fatty sugary food causes obesity and diabetes risk. Nutrition education, school gardens and breastfeeding prevent malnutrition. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Balanced diet",
+      "definition": "Diet containing all food classes rightly."
+     },
+     {
+      "term": "Protein",
+      "definition": "Food class for growth and repair."
+     },
+     {
+      "term": "Malnutrition",
+      "definition": "Poor nutrition from lack or excess."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Plan balanced lunch from local foods.",
+     "steps": [
+      "Carbohydrate rice",
+      "Protein beans and fish",
+      "Vegetables and fruit"
+     ],
+     "answer": "Rice, beans, fish, vegetables, orange."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Plan balanced lunch from local foods.",
+      "steps": [
+       "Carbohydrate rice",
+       "Protein beans and fish",
+       "Vegetables and fruit"
+      ],
+      "answer": "Rice, beans, fish, vegetables, orange."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Main energy food class is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Protein"
+      },
+      {
+       "id": "b",
+       "text": "Carbohydrate"
+      },
+      {
+       "id": "c",
+       "text": "Vitamin"
+      },
+      {
+       "id": "d",
+       "text": "Mineral"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Carbohydrates give energy."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Beans are rich in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Protein"
+      },
+      {
+       "id": "b",
+       "text": "Fat only"
+      },
+      {
+       "id": "c",
+       "text": "Water only"
+      },
+      {
+       "id": "d",
+       "text": "Vitamin C only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Beans supply protein."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Kwashiorkor results from lack of ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Protein"
+      },
+      {
+       "id": "b",
+       "text": "Water"
+      },
+      {
+       "id": "c",
+       "text": "Salt"
+      },
+      {
+       "id": "d",
+       "text": "Fibre"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Protein deficiency causes it."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "States of Matter",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Matter exists as solid, liquid and gas; heating and cooling change states, as ice melts and water boils in the kitchen.",
+    "learning_objectives": [
+     "Describe properties of solids liquids gases",
+     "Explain changes of state",
+     "Use particle theory to explain behaviour"
+    ],
+    "sections": [
+     {
+      "heading": "Properties",
+      "body": "Solids keep shape and volume, particles packed tightly vibrating in place. Liquids keep volume but take container shape, particles sliding past each other. Gases fill container, particles far apart moving rapidly, easily compressed like air in a bicycle tyre. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Changes of state",
+      "body": "Melting turns solid to liquid, evaporation liquid to gas, condensation gas to liquid, freezing liquid to solid. Sublimation turns solid directly to gas, as camphor disappears. Changes are physical and reversible; mass stays same. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Particle explanations",
+      "body": "Heating gives particles energy to move faster and spread, causing expansion. Cooling slows them. Diffusion of perfume across room shows gas particles move. Brownian motion evidences particle movement. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Matter",
+      "definition": "Anything with mass and volume."
+     },
+     {
+      "term": "Evaporation",
+      "definition": "Liquid changing to gas at surface."
+     },
+     {
+      "term": "Diffusion",
+      "definition": "Spreading of particles from high to low concentration."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why does wet cloth dry faster on windy sunny day?",
+     "steps": [
+      "Heat gives particles energy",
+      "Wind removes vapour",
+      "More evaporation"
+     ],
+     "answer": "Faster evaporation."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why does wet cloth dry faster on windy sunny day?",
+      "steps": [
+       "Heat gives particles energy",
+       "Wind removes vapour",
+       "More evaporation"
+      ],
+      "answer": "Faster evaporation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Gas particles are ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Fixed"
+      },
+      {
+       "id": "b",
+       "text": "Far apart and moving fast"
+      },
+      {
+       "id": "c",
+       "text": "Packed tightly"
+      },
+      {
+       "id": "d",
+       "text": "Absent"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Gases spread out."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Condensation is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Gas to liquid"
+      },
+      {
+       "id": "b",
+       "text": "Liquid to gas"
+      },
+      {
+       "id": "c",
+       "text": "Solid to liquid"
+      },
+      {
+       "id": "d",
+       "text": "Liquid to solid"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Vapour condenses."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Which keeps definite shape?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Water"
+      },
+      {
+       "id": "b",
+       "text": "Air"
+      },
+      {
+       "id": "c",
+       "text": "Stone"
+      },
+      {
+       "id": "d",
+       "text": "Steam"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Solids keep shape."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Energy Forms and Transformations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Energy makes things happen, from sunlight growing crops to electricity powering fans and phones in Nigerian homes.",
+    "learning_objectives": [
+     "Identify forms of energy",
+     "Trace energy transformations",
+     "Explain energy conservation and saving"
+    ],
+    "sections": [
+     {
+      "heading": "Forms of energy",
+      "body": "Light, heat, sound, electrical, chemical, kinetic, potential and nuclear are forms. Food and fuel store chemical energy. A raised bucket has gravitational potential energy; moving bicycle has kinetic energy. Sun is main source for Earth. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Transformations",
+      "body": "Torch: chemical in battery to electrical to light and heat. Hydroelectric dam: potential of stored water to kinetic to electrical. Burning firewood: chemical to heat and light. Energy changes form but total is conserved, though some wastes as heat. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Saving energy",
+      "body": "Switch off lights, use LED bulbs, cook with lids, and use solar where possible. Efficient stoves save firewood and reduce smoke. Energy saving cuts costs and pollution, preserving resources for future. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Kinetic energy",
+      "definition": "Energy of movement."
+     },
+     {
+      "term": "Potential energy",
+      "definition": "Stored energy due to position."
+     },
+     {
+      "term": "Transformation",
+      "definition": "Change of energy form."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Trace energy in electric fan.",
+     "steps": [
+      "Electrical input",
+      "Motor kinetic",
+      "Moving air kinetic, some heat"
+     ],
+     "answer": "Electrical to kinetic and heat."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Trace energy in electric fan.",
+      "steps": [
+       "Electrical input",
+       "Motor kinetic",
+       "Moving air kinetic, some heat"
+      ],
+      "answer": "Electrical to kinetic and heat."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Energy stored in food is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Kinetic"
+      },
+      {
+       "id": "b",
+       "text": "Chemical"
+      },
+      {
+       "id": "c",
+       "text": "Sound"
+      },
+      {
+       "id": "d",
+       "text": "Light"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Food stores chemical energy."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Raised stone has ___ energy.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Potential"
+      },
+      {
+       "id": "b",
+       "text": "Sound"
+      },
+      {
+       "id": "c",
+       "text": "Electrical"
+      },
+      {
+       "id": "d",
+       "text": "Light"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Height gives potential."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Burning wood transforms chemical to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Heat and light"
+      },
+      {
+       "id": "b",
+       "text": "Only sound"
+      },
+      {
+       "id": "c",
+       "text": "Potential"
+      },
+      {
+       "id": "d",
+       "text": "Nuclear"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Combustion releases heat light."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Water and Air",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Clean water and air are essential for life, yet pollution and poor sanitation threaten health in many communities.",
+    "learning_objectives": [
+     "Describe water cycle and purification",
+     "State composition and uses of air",
+     "Explain water and air pollution control"
+    ],
+    "sections": [
+     {
+      "heading": "Water cycle",
+      "body": "Sun evaporates water from seas, rivers and leaves; vapour condenses into clouds; precipitation falls as rain; water collects in rivers and groundwater. The cycle renews fresh water but distribution varies, causing drought or flood. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Purification",
+      "body": "Filtration removes suspended dirt; boiling kills germs; chlorination disinfects; sedimentation and alum settle particles. Clear water may still contain germs, so treatment matters. Store treated water in clean covered containers with tap or ladle. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Air",
+      "body": "Air is mixture: about 78% nitrogen, 21% oxygen, small carbon dioxide and noble gases. Oxygen supports respiration and burning. Smoke, dust and exhaust pollute air causing cough and asthma; trees and clean cooking reduce pollution. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Evaporation",
+      "definition": "Liquid to vapour."
+     },
+     {
+      "term": "Purification",
+      "definition": "Making water safe to drink."
+     },
+     {
+      "term": "Pollution",
+      "definition": "Contamination harming health or environment."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Make stream water safer at home.",
+     "steps": [
+      "Filter through cloth",
+      "Boil several minutes",
+      "Store covered"
+     ],
+     "answer": "Filter, boil, store safely."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Make stream water safer at home.",
+      "steps": [
+       "Filter through cloth",
+       "Boil several minutes",
+       "Store covered"
+      ],
+      "answer": "Filter, boil, store safely."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Oxygen percentage in air is about ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "78"
+      },
+      {
+       "id": "b",
+       "text": "21"
+      },
+      {
+       "id": "c",
+       "text": "1"
+      },
+      {
+       "id": "d",
+       "text": "50"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "About 21 percent."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Boiling water mainly ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Removes salt"
+      },
+      {
+       "id": "b",
+       "text": "Kills germs"
+      },
+      {
+       "id": "c",
+       "text": "Adds oxygen"
+      },
+      {
+       "id": "d",
+       "text": "Colours it"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Heat kills microbes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Rain formation involves ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Condensation"
+      },
+      {
+       "id": "b",
+       "text": "Freezing only"
+      },
+      {
+       "id": "c",
+       "text": "Filtration"
+      },
+      {
+       "id": "d",
+       "text": "Burning"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Vapour condenses in clouds."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Soil and Farming",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Soil supports crops that feed Nigeria; understanding soil types and fertility helps farmers obtain better harvests.",
+    "learning_objectives": [
+     "Identify soil types and components",
+     "Explain soil fertility and erosion",
+     "Describe improving and conserving soil"
+    ],
+    "sections": [
+     {
+      "heading": "Soil types and components",
+      "body": "Soil contains mineral particles, humus from decayed organisms, water, air and living organisms. Sandy soil drains fast; clay holds water but is heavy; loamy soil mixes both and suits most crops. Test texture by feel and drainage. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Fertility and erosion",
+      "body": "Fertile soil has nutrients nitrogen, phosphorus, potassium and humus. Erosion by water and wind removes topsoil, worsened by deforestation and overgrazing. Gullies in South-East show severe erosion damage to farms and roads. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Improvement and conservation",
+      "body": "Add compost and manure, rotate crops, plant legumes fixing nitrogen, mulch to retain moisture, terrace slopes and plant cover crops and trees. Avoid bush burning which destroys humus and organisms. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Humus",
+      "definition": "Decayed organic matter in soil."
+     },
+     {
+      "term": "Erosion",
+      "definition": "Wearing away of topsoil."
+     },
+     {
+      "term": "Loam",
+      "definition": "Soil mixing sand silt clay."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Improve sandy school garden soil.",
+     "steps": [
+      "Add compost",
+      "Mulch surface",
+      "Plant legumes"
+     ],
+     "answer": "Organic matter and mulch improve retention."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Improve sandy school garden soil.",
+      "steps": [
+       "Add compost",
+       "Mulch surface",
+       "Plant legumes"
+      ],
+      "answer": "Organic matter and mulch improve retention."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Best soil for most crops is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sandy"
+      },
+      {
+       "id": "b",
+       "text": "Clay"
+      },
+      {
+       "id": "c",
+       "text": "Loamy"
+      },
+      {
+       "id": "d",
+       "text": "Rocky"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Loam balances drainage retention."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Humus comes from ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Rocks"
+      },
+      {
+       "id": "b",
+       "text": "Decayed organisms"
+      },
+      {
+       "id": "c",
+       "text": "Plastic"
+      },
+      {
+       "id": "d",
+       "text": "Salt"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Organic decay forms humus."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Erosion is worsened by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tree planting"
+      },
+      {
+       "id": "b",
+       "text": "Deforestation"
+      },
+      {
+       "id": "c",
+       "text": "Mulching"
+      },
+      {
+       "id": "d",
+       "text": "Terracing"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Removing trees exposes soil."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS1",
+   "title": "Personal Hygiene and Disease Prevention",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Simple hygiene habits prevent many diseases that keep Nigerian pupils away from school.",
+    "learning_objectives": [
+     "Explain personal hygiene practices",
+     "Distinguish communicable diseases and transmission",
+     "Describe immunisation and sanitation"
+    ],
+    "sections": [
+     {
+      "heading": "Personal hygiene",
+      "body": "Bathe daily, brush teeth twice, wash hands with soap after toilet and before eating, keep nails short, wear clean clothes and cover coughs. Menstrual hygiene needs clean materials, privacy and safe disposal. Hygiene protects self and others. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Transmission",
+      "body": "Communicable diseases spread by air droplets, contaminated water and food, vectors like mosquitoes, and contact. Cholera spreads through unsafe water; malaria through mosquito bites; tuberculosis through air. Breaking transmission chain prevents outbreaks. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Immunisation and sanitation",
+      "body": "Vaccines train immunity against measles, polio and other diseases; complete childhood schedule. Use latrines, dispose refuse properly, drain stagnant water and use insecticide-treated nets. Report unusual illness early to health workers. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Hygiene",
+      "definition": "Practices maintaining health and cleanliness."
+     },
+     {
+      "term": "Vector",
+      "definition": "Organism transmitting disease."
+     },
+     {
+      "term": "Immunisation",
+      "definition": "Protection by vaccine."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Prevent cholera in community.",
+     "steps": [
+      "Safe water",
+      "Handwashing",
+      "Proper latrines"
+     ],
+     "answer": "Clean water sanitation hygiene."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Prevent cholera in community.",
+      "steps": [
+       "Safe water",
+       "Handwashing",
+       "Proper latrines"
+      ],
+      "answer": "Clean water sanitation hygiene."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Malaria is transmitted by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Housefly"
+      },
+      {
+       "id": "b",
+       "text": "Mosquito"
+      },
+      {
+       "id": "c",
+       "text": "Tick only"
+      },
+      {
+       "id": "d",
+       "text": "Water"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Anopheles mosquito spreads malaria."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Handwashing is most important ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "After eating only"
+      },
+      {
+       "id": "b",
+       "text": "Before eating and after toilet"
+      },
+      {
+       "id": "c",
+       "text": "Once weekly"
+      },
+      {
+       "id": "d",
+       "text": "Before sleeping only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Key times prevent infection."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Vaccine provides ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Immunity"
+      },
+      {
+       "id": "b",
+       "text": "Food"
+      },
+      {
+       "id": "c",
+       "text": "Energy"
+      },
+      {
+       "id": "d",
+       "text": "Antibiotics"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "It trains immune system."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Photosynthesis and Plant Nutrition",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Photosynthesis is how green plants make food using sunlight, sustaining nearly all life and oxygen in air.",
+    "learning_objectives": [
+     "State photosynthesis equation and conditions",
+     "Test leaf for starch",
+     "Explain limiting factors and mineral nutrition"
+    ],
+    "sections": [
+     {
+      "heading": "Equation and conditions",
+      "body": "Photosynthesis: carbon dioxide + water, using light and chlorophyll, produces glucose + oxygen. Leaves are adapted flat and thin with stomata for gas exchange and veins transporting water. Variegated leaf test shows chlorophyll needed. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Starch test",
+      "body": "Boil leaf in water to kill cells, then in alcohol to remove chlorophyll, rinse, add iodine. Blue-black colour shows starch present, proving photosynthesis occurred. Alcohol is flammable; heat with water bath, never direct flame. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Limiting factors and minerals",
+      "body": "Light intensity, carbon dioxide and temperature limit rate. Plants also need mineral salts: nitrates for protein, phosphates for roots, potassium for health, magnesium for chlorophyll. Fertilizers supply these but excess pollutes water. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Photosynthesis",
+      "definition": "Making food using light energy."
+     },
+     {
+      "term": "Chlorophyll",
+      "definition": "Green pigment absorbing light."
+     },
+     {
+      "term": "Stomata",
+      "definition": "Pores for gas exchange."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why destarch plant before photosynthesis experiment?",
+     "steps": [
+      "Remove stored starch",
+      "Ensure new starch from experiment",
+      "Keep in dark 48 hours"
+     ],
+     "answer": "So starch found was newly made."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why destarch plant before photosynthesis experiment?",
+      "steps": [
+       "Remove stored starch",
+       "Ensure new starch from experiment",
+       "Keep in dark 48 hours"
+      ],
+      "answer": "So starch found was newly made."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Photosynthesis produces ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Carbon dioxide"
+      },
+      {
+       "id": "b",
+       "text": "Glucose and oxygen"
+      },
+      {
+       "id": "c",
+       "text": "Nitrogen"
+      },
+      {
+       "id": "d",
+       "text": "Starch only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Glucose and oxygen products."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Iodine turns starch ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Red"
+      },
+      {
+       "id": "b",
+       "text": "Blue-black"
+      },
+      {
+       "id": "c",
+       "text": "Green"
+      },
+      {
+       "id": "d",
+       "text": "Colourless"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Blue-black indicates starch."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Gas needed for photosynthesis is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Oxygen"
+      },
+      {
+       "id": "b",
+       "text": "Carbon dioxide"
+      },
+      {
+       "id": "c",
+       "text": "Nitrogen"
+      },
+      {
+       "id": "d",
+       "text": "Hydrogen"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "CO2 is raw material."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Respiration and Breathing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Respiration releases energy in cells, while breathing moves air in and out of lungs to supply oxygen.",
+    "learning_objectives": [
+     "Distinguish respiration from breathing",
+     "Describe breathing mechanism",
+     "Compare aerobic and anaerobic respiration"
+    ],
+    "sections": [
+     {
+      "heading": "Respiration versus breathing",
+      "body": "Breathing is physical movement of air; respiration is chemical reaction in cells releasing energy from glucose. Aerobic respiration uses oxygen producing carbon dioxide, water and much energy. All living cells respire day and night. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Breathing mechanism",
+      "body": "Inhaling: diaphragm contracts and flattens, ribs move up and out, chest volume increases, air enters. Exhaling reverses. Alveoli have thin moist walls and rich blood supply for efficient gas exchange by diffusion. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Anaerobic respiration",
+      "body": "Without oxygen, yeast produces ethanol and carbon dioxide in fermentation for bread and drinks; muscles produce lactic acid causing fatigue. Anaerobic releases far less energy. Exercise increases breathing and heart rate to supply oxygen and remove carbon dioxide. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Aerobic respiration",
+      "definition": "Respiration using oxygen."
+     },
+     {
+      "term": "Alveoli",
+      "definition": "Tiny air sacs for gas exchange."
+     },
+     {
+      "term": "Fermentation",
+      "definition": "Anaerobic respiration in yeast."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why breathing rate rises during football?",
+     "steps": [
+      "Muscles need more oxygen",
+      "Remove more carbon dioxide",
+      "Release more energy"
+     ],
+     "answer": "To meet increased respiration."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why breathing rate rises during football?",
+      "steps": [
+       "Muscles need more oxygen",
+       "Remove more carbon dioxide",
+       "Release more energy"
+      ],
+      "answer": "To meet increased respiration."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Respiration occurs in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Lungs only"
+      },
+      {
+       "id": "b",
+       "text": "All living cells"
+      },
+      {
+       "id": "c",
+       "text": "Blood only"
+      },
+      {
+       "id": "d",
+       "text": "Muscles only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "All cells respire."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Gas exchange surface is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bronchi"
+      },
+      {
+       "id": "b",
+       "text": "Alveoli"
+      },
+      {
+       "id": "c",
+       "text": "Trachea"
+      },
+      {
+       "id": "d",
+       "text": "Diaphragm"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Alveoli exchange gases."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Anaerobic respiration in yeast produces ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Oxygen"
+      },
+      {
+       "id": "b",
+       "text": "Ethanol and CO2"
+      },
+      {
+       "id": "c",
+       "text": "Lactic acid only"
+      },
+      {
+       "id": "d",
+       "text": "Glucose"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Fermentation products."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Digestion and Enzymes",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Digestion breaks large food molecules into small soluble ones that blood can carry to cells.",
+    "learning_objectives": [
+     "Describe digestive system organs",
+     "Explain enzyme action and conditions",
+     "Explain absorption and assimilation"
+    ],
+    "sections": [
+     {
+      "heading": "Digestive journey",
+      "body": "Mouth chews and salivary amylase starts starch digestion. Stomach churns food with acid and pepsin digesting protein. Small intestine completes digestion with pancreatic and intestinal enzymes; bile from liver emulsifies fats. Large intestine absorbs water. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Enzymes",
+      "body": "Enzymes are biological catalysts speeding reactions, specific to substrates, affected by temperature and pH. Amylase digests starch to maltose, protease protein to amino acids, lipase fats to fatty acids and glycerol. Boiling denatures enzymes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Absorption",
+      "body": "Villi in small intestine have large surface, thin walls and blood capillaries absorbing glucose and amino acids; lacteals absorb fats. Assimilation uses absorbed nutrients for energy, growth and repair. Fibre prevents constipation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Enzyme",
+      "definition": "Biological catalyst."
+     },
+     {
+      "term": "Villi",
+      "definition": "Finger-like projections absorbing food."
+     },
+     {
+      "term": "Bile",
+      "definition": "Liquid emulsifying fats."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why villi aid absorption?",
+     "steps": [
+      "Large surface area",
+      "Thin walls",
+      "Rich blood supply"
+     ],
+     "answer": "Efficient absorption into blood."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why villi aid absorption?",
+      "steps": [
+       "Large surface area",
+       "Thin walls",
+       "Rich blood supply"
+      ],
+      "answer": "Efficient absorption into blood."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Starch digestion begins in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Stomach"
+      },
+      {
+       "id": "b",
+       "text": "Mouth"
+      },
+      {
+       "id": "c",
+       "text": "Large intestine"
+      },
+      {
+       "id": "d",
+       "text": "Liver"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Salivary amylase acts."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Bile is produced by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Pancreas"
+      },
+      {
+       "id": "b",
+       "text": "Liver"
+      },
+      {
+       "id": "c",
+       "text": "Stomach"
+      },
+      {
+       "id": "d",
+       "text": "Kidney"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Liver makes bile."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Lipase digests ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Protein"
+      },
+      {
+       "id": "b",
+       "text": "Starch"
+      },
+      {
+       "id": "c",
+       "text": "Fats"
+      },
+      {
+       "id": "d",
+       "text": "Fibre"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Lipase acts on fats."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Reproduction in Plants",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Flowering plants reproduce sexually through pollination and fertilisation, and asexually through cuttings and tubers farmers use.",
+    "learning_objectives": [
+     "Identify flower parts and functions",
+     "Explain pollination and fertilisation",
+     "Compare sexual and asexual reproduction"
+    ],
+    "sections": [
+     {
+      "heading": "Flower parts",
+      "body": "Sepals protect bud, petals attract insects, stamens produce pollen in anthers, carpel contains stigma, style and ovary with ovules. Bisexual flowers have both male and female parts; unisexual have one, as in maize and pawpaw. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Pollination and fertilisation",
+      "body": "Pollination transfers pollen to stigma by insects, wind, water or animals. Insect-pollinated flowers are colourful, scented, sticky pollen; wind-pollinated are dull with feathery stigma. Fertilisation joins male nucleus with ovule forming seed; ovary becomes fruit. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Asexual reproduction",
+      "body": "Cuttings of cassava stem, yam tubers, potato tubers, runners and grafting produce clones identical to parent, preserving good qualities and maturing fast, but disease spreads easily and no variation for adaptation. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pollination",
+      "definition": "Transfer of pollen to stigma."
+     },
+     {
+      "term": "Fertilisation",
+      "definition": "Fusion of male and female nuclei."
+     },
+     {
+      "term": "Ovule",
+      "definition": "Structure becoming seed after fertilisation."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why cassava planted by stem cuttings?",
+     "steps": [
+      "Faster maturity",
+      "Preserves variety",
+      "No seeds needed"
+     ],
+     "answer": "Asexual reproduction advantages."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why cassava planted by stem cuttings?",
+      "steps": [
+       "Faster maturity",
+       "Preserves variety",
+       "No seeds needed"
+      ],
+      "answer": "Asexual reproduction advantages."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Pollen is produced in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Stigma"
+      },
+      {
+       "id": "b",
+       "text": "Anther"
+      },
+      {
+       "id": "c",
+       "text": "Ovary"
+      },
+      {
+       "id": "d",
+       "text": "Petal"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Anthers make pollen."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Ovary develops into ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Seed"
+      },
+      {
+       "id": "b",
+       "text": "Fruit"
+      },
+      {
+       "id": "c",
+       "text": "Root"
+      },
+      {
+       "id": "d",
+       "text": "Leaf"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Ovary becomes fruit."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Wind-pollinated flowers have ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bright petals"
+      },
+      {
+       "id": "b",
+       "text": "Feathery stigma"
+      },
+      {
+       "id": "c",
+       "text": "Scent"
+      },
+      {
+       "id": "d",
+       "text": "Nectar"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Feathery stigma catches pollen."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Acids, Bases and Indicators",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Acids and bases are in foods, cleaning agents and soil; indicators reveal their nature by colour change.",
+    "learning_objectives": [
+     "Identify properties of acids and bases",
+     "Use indicators and pH scale",
+     "Explain neutralisation applications"
+    ],
+    "sections": [
+     {
+      "heading": "Properties",
+      "body": "Acids taste sour, turn blue litmus red, react with metals releasing hydrogen and carbonates releasing carbon dioxide. Bases taste bitter, feel soapy, turn red litmus blue. Alkalis are soluble bases like sodium hydroxide. Handle corrosive substances carefully. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Indicators and pH",
+      "body": "Litmus, methyl orange and universal indicator show acidity. pH scale 0-14: below 7 acidic, 7 neutral, above 7 alkaline. Lemon juice pH about 2, pure water 7, soap solution about 10. Hibiscus extract can act as local indicator. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Neutralisation",
+      "body": "Acid + base gives salt + water. Farmers lime acidic soil, antacid neutralises excess stomach acid, toothpaste neutralises mouth acids, factory waste treated before discharge. Titration measures exact neutralisation volumes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Acid",
+      "definition": "Substance with pH below 7."
+     },
+     {
+      "term": "Alkali",
+      "definition": "Soluble base."
+     },
+     {
+      "term": "Neutralisation",
+      "definition": "Acid reacting with base to form salt water."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Soil too acidic for maize. Remedy?",
+     "steps": [
+      "Test pH",
+      "Add lime (base)",
+      "Neutralise acidity"
+     ],
+     "answer": "Apply lime in measured amount."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Soil too acidic for maize. Remedy?",
+      "steps": [
+       "Test pH",
+       "Add lime (base)",
+       "Neutralise acidity"
+      ],
+      "answer": "Apply lime in measured amount."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "pH of neutral solution is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "0"
+      },
+      {
+       "id": "b",
+       "text": "7"
+      },
+      {
+       "id": "c",
+       "text": "14"
+      },
+      {
+       "id": "d",
+       "text": "1"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Neutral is 7."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Acid turns blue litmus ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Blue"
+      },
+      {
+       "id": "b",
+       "text": "Red"
+      },
+      {
+       "id": "c",
+       "text": "Green"
+      },
+      {
+       "id": "d",
+       "text": "Colourless"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Acids redden blue litmus."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Antacid works by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Adding acid"
+      },
+      {
+       "id": "b",
+       "text": "Neutralising acid"
+      },
+      {
+       "id": "c",
+       "text": "Cooling"
+      },
+      {
+       "id": "d",
+       "text": "Diluting only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Base neutralises stomach acid."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Heat and Temperature",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Heat energy flows from hot to cold, affecting cooking, weather and expansion of materials in bridges and rails.",
+    "learning_objectives": [
+     "Distinguish heat from temperature",
+     "Explain conduction convection radiation",
+     "Explain expansion and thermometers"
+    ],
+    "sections": [
+     {
+      "heading": "Heat versus temperature",
+      "body": "Temperature measures hotness in degrees Celsius; heat is energy transferred due to temperature difference, measured in joules. A bucket of warm water has more heat than a cup of boiling water though lower temperature. Thermometers use expansion of liquid or electronic sensors."
+     },
+     {
+      "heading": "Heat transfer",
+      "body": "Conduction through solids by particle vibration, metals best. Convection in fluids by density currents, as hot air rises. Radiation travels as waves without medium, sunlight warming Earth. Vacuum flask minimises all three to keep drinks hot or cold. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Expansion",
+      "body": "Heating expands solids liquids gases; gases most. Railway lines have gaps, bridges expansion joints, bimetallic strips in thermostats bend. Water unusually expands on freezing, bursting pipes and floating ice insulating ponds. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Conduction",
+      "definition": "Heat transfer through solid."
+     },
+     {
+      "term": "Convection",
+      "definition": "Heat transfer by fluid movement."
+     },
+     {
+      "term": "Radiation",
+      "definition": "Heat transfer by waves."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why metal spoon in hot soup feels hot quickly?",
+     "steps": [
+      "Metal conducts heat",
+      "Particles vibrate faster",
+      "Heat travels to hand"
+     ],
+     "answer": "Conduction through metal."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why metal spoon in hot soup feels hot quickly?",
+      "steps": [
+       "Metal conducts heat",
+       "Particles vibrate faster",
+       "Heat travels to hand"
+      ],
+      "answer": "Conduction through metal."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Heat from sun reaches Earth by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Conduction"
+      },
+      {
+       "id": "b",
+       "text": "Convection"
+      },
+      {
+       "id": "c",
+       "text": "Radiation"
+      },
+      {
+       "id": "d",
+       "text": "Diffusion"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Radiation needs no medium."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Best conductor is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Wood"
+      },
+      {
+       "id": "b",
+       "text": "Plastic"
+      },
+      {
+       "id": "c",
+       "text": "Copper"
+      },
+      {
+       "id": "d",
+       "text": "Air"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Metals conduct well."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Temperature unit commonly is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Joule"
+      },
+      {
+       "id": "b",
+       "text": "Degree Celsius"
+      },
+      {
+       "id": "c",
+       "text": "Litre"
+      },
+      {
+       "id": "d",
+       "text": "Newton"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Celsius measures temperature."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Light and Reflection",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Light travels in straight lines, reflects from mirrors and enables sight, periscopes and solar cookers.",
+    "learning_objectives": [
+     "Explain light travels straight and shadows",
+     "Apply laws of reflection",
+     "Describe plane mirror images and uses"
+    ],
+    "sections": [
+     {
+      "heading": "Straight-line travel",
+      "body": "Light travels straight at 300,000 km per second in vacuum. Opaque objects block light forming shadows; umbra total shadow, penumbra partial. Pinhole camera forms inverted image proving straight travel. Eclipses occur when sun earth moon align. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Reflection laws",
+      "body": "Angle of incidence equals angle of reflection, measured from normal. Incident ray, reflected ray and normal lie in same plane. Smooth surfaces give regular reflection; rough surfaces scatter light diffusely enabling us see objects. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Plane mirrors",
+      "body": "Image is virtual, upright, same size, laterally inverted and same distance behind mirror. Uses include dressing mirrors, periscopes in submarines and kaleidoscopes. Curved mirrors focus or diverge light in torches and vehicle mirrors. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Reflection",
+      "definition": "Bouncing of light from surface."
+     },
+     {
+      "term": "Normal",
+      "definition": "Line perpendicular to mirror."
+     },
+     {
+      "term": "Virtual image",
+      "definition": "Image not formed on screen."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Ray hits mirror at 30 degrees to normal. Reflection angle?",
+     "steps": [
+      "Law equality",
+      "30 degrees",
+      "From normal"
+     ],
+     "answer": "30 degrees."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Ray hits mirror at 30 degrees to normal. Reflection angle?",
+      "steps": [
+       "Law equality",
+       "30 degrees",
+       "From normal"
+      ],
+      "answer": "30 degrees."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Plane mirror image is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Inverted real"
+      },
+      {
+       "id": "b",
+       "text": "Upright virtual"
+      },
+      {
+       "id": "c",
+       "text": "Magnified"
+      },
+      {
+       "id": "d",
+       "text": "Diminished"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Virtual upright same size."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Shadows form because light travels ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "In curves"
+      },
+      {
+       "id": "b",
+       "text": "Straight lines"
+      },
+      {
+       "id": "c",
+       "text": "Slowly"
+      },
+      {
+       "id": "d",
+       "text": "Through opaque"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Opaque blocks straight light."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Angle of incidence equals ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "90"
+      },
+      {
+       "id": "b",
+       "text": "Angle of reflection"
+      },
+      {
+       "id": "c",
+       "text": "0"
+      },
+      {
+       "id": "d",
+       "text": "180"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Reflection law."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Sound",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Sound is produced by vibrations, travels through media and is used in communication, music and medical scans.",
+    "learning_objectives": [
+     "Explain production and transmission of sound",
+     "Compare speed in solids liquids gases",
+     "Describe pitch loudness and echo"
+    ],
+    "sections": [
+     {
+      "heading": "Production and travel",
+      "body": "Vibrating objects produce sound: vocal cords, drum skin, guitar string. Sound needs medium; no sound in vacuum. It travels as longitudinal waves of compressions and rarefactions. Ear detects vibrations and brain interprets. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Speed",
+      "body": "Sound travels fastest in solids, slower liquids, slowest gases: about 343 m/s in air. Lightning seen before thunder because light much faster. Distance of storm estimated by time between flash and thunder. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Pitch loudness echo",
+      "body": "Pitch depends frequency: high frequency high pitch. Loudness depends amplitude. Echo is reflected sound from distant surface, used in sonar and ultrasound scans. Noise pollution damages hearing; avoid loud earphones. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Vibration",
+      "definition": "Rapid back-and-forth movement."
+     },
+     {
+      "term": "Frequency",
+      "definition": "Vibrations per second."
+     },
+     {
+      "term": "Echo",
+      "definition": "Reflected sound heard again."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why see lightning before thunder?",
+     "steps": [
+      "Light faster than sound",
+      "Both start together",
+      "Sound delayed"
+     ],
+     "answer": "Light speed greater."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why see lightning before thunder?",
+      "steps": [
+       "Light faster than sound",
+       "Both start together",
+       "Sound delayed"
+      ],
+      "answer": "Light speed greater."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sound cannot travel through ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Water"
+      },
+      {
+       "id": "b",
+       "text": "Air"
+      },
+      {
+       "id": "c",
+       "text": "Vacuum"
+      },
+      {
+       "id": "d",
+       "text": "Steel"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Needs medium."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Pitch depends on ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Amplitude"
+      },
+      {
+       "id": "b",
+       "text": "Frequency"
+      },
+      {
+       "id": "c",
+       "text": "Speed only"
+      },
+      {
+       "id": "d",
+       "text": "Distance"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Frequency determines pitch."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sound travels fastest in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Air"
+      },
+      {
+       "id": "b",
+       "text": "Water"
+      },
+      {
+       "id": "c",
+       "text": "Steel"
+      },
+      {
+       "id": "d",
+       "text": "Vacuum"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Solids fastest."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Electricity Basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Electricity powers homes and industries; understanding circuits, current and safety prevents shocks and fires.",
+    "learning_objectives": [
+     "Identify circuit components and symbols",
+     "Distinguish series and parallel circuits",
+     "Explain electrical safety and fuses"
+    ],
+    "sections": [
+     {
+      "heading": "Circuits",
+      "body": "Complete circuit needs source, conductors, switch and load. Current flows from positive to negative conventionally. Voltage pushes current, resistance opposes, measured amperes volts ohms. Conductors allow current; insulators like plastic prevent. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Series and parallel",
+      "body": "Series components share same current; one bulb fails all go out; voltage divides. Parallel branches each get full voltage; house wiring is parallel so appliances work independently. Adding parallel resistors reduces total resistance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Safety",
+      "body": "Fuse melts breaking circuit when current excessive; earth wire carries fault current safely; circuit breakers reset. Never touch switches with wet hands, overload sockets or use damaged cables. Switch off mains before repairs. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Current",
+      "definition": "Flow of electric charge."
+     },
+     {
+      "term": "Voltage",
+      "definition": "Electrical push."
+     },
+     {
+      "term": "Fuse",
+      "definition": "Safety wire melting at excess current."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why house bulbs in parallel?",
+     "steps": [
+      "Each gets full voltage",
+      "One failure others stay",
+      "Independent control"
+     ],
+     "answer": "Parallel advantages."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why house bulbs in parallel?",
+      "steps": [
+       "Each gets full voltage",
+       "One failure others stay",
+       "Independent control"
+      ],
+      "answer": "Parallel advantages."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Current unit is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Volt"
+      },
+      {
+       "id": "b",
+       "text": "Ampere"
+      },
+      {
+       "id": "c",
+       "text": "Ohm"
+      },
+      {
+       "id": "d",
+       "text": "Watt"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Amperes measure current."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Fuse protects by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Increasing current"
+      },
+      {
+       "id": "b",
+       "text": "Melting to break circuit"
+      },
+      {
+       "id": "c",
+       "text": "Cooling"
+      },
+      {
+       "id": "d",
+       "text": "Storing charge"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It melts at excess current."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "In series circuit current is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Different each part"
+      },
+      {
+       "id": "b",
+       "text": "Same throughout"
+      },
+      {
+       "id": "c",
+       "text": "Zero"
+      },
+      {
+       "id": "d",
+       "text": "Doubled"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Single path same current."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS2",
+   "title": "Ecosystems and Food Chains",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Ecosystems link living organisms with environment; food chains show energy flow from producers to consumers.",
+    "learning_objectives": [
+     "Define ecosystem habitat niche",
+     "Construct food chains and webs",
+     "Explain balance and human effects"
+    ],
+    "sections": [
+     {
+      "heading": "Ecosystem terms",
+      "body": "Ecosystem is community of organisms interacting with physical environment. Habitat is where organism lives; niche its role. Producers make food, consumers eat others, decomposers break dead matter recycling nutrients. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Food chains",
+      "body": "Grass to grasshopper to frog to snake to hawk. Arrows point to eater showing energy flow. Food webs interconnect chains; removing one species affects many. Only about ten percent energy passes each level, limiting chain length. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Balance and humans",
+      "body": "Predators control prey; disease and food limit populations. Deforestation, pollution, overfishing and poaching disrupt balance. Conservation, reforestation and protected areas restore ecosystems and livelihoods. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Ecosystem",
+      "definition": "Organisms interacting with environment."
+     },
+     {
+      "term": "Producer",
+      "definition": "Organism making its own food."
+     },
+     {
+      "term": "Decomposer",
+      "definition": "Organism breaking dead matter."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Construct chain: maize, rat, snake, eagle.",
+     "steps": [
+      "Producer maize",
+      "Herbivore rat",
+      "Predators snake eagle"
+     ],
+     "answer": "Maize to rat to snake to eagle."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Construct chain: maize, rat, snake, eagle.",
+      "steps": [
+       "Producer maize",
+       "Herbivore rat",
+       "Predators snake eagle"
+      ],
+      "answer": "Maize to rat to snake to eagle."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Producers are mainly ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Animals"
+      },
+      {
+       "id": "b",
+       "text": "Green plants"
+      },
+      {
+       "id": "c",
+       "text": "Fungi"
+      },
+      {
+       "id": "d",
+       "text": "Bacteria only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Plants photosynthesise."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Arrows in food chain show ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Movement"
+      },
+      {
+       "id": "b",
+       "text": "Energy flow to eater"
+      },
+      {
+       "id": "c",
+       "text": "Size"
+      },
+      {
+       "id": "d",
+       "text": "Age"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Arrow points to consumer."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Decomposers include ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Lions"
+      },
+      {
+       "id": "b",
+       "text": "Bacteria and fungi"
+      },
+      {
+       "id": "c",
+       "text": "Grasses"
+      },
+      {
+       "id": "d",
+       "text": "Eagles"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "They decay matter."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Human Reproduction and Adolescent Health",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Puberty brings physical and emotional changes; understanding reproduction and health helps adolescents make safe responsible decisions.",
+    "learning_objectives": [
+     "Describe puberty changes in boys and girls",
+     "Explain fertilisation pregnancy and birth basics",
+     "Describe menstrual hygiene and STI prevention"
+    ],
+    "sections": [
+     {
+      "heading": "Puberty",
+      "body": "Hormones trigger growth spurt, voice deepening and sperm production in boys; breast development, widening hips and menstruation in girls. Pubic hair, acne and mood changes occur. Timing varies; these changes are normal development, not illness. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Fertilisation and pregnancy",
+      "body": "Sperm from testes fertilises ovum in fallopian tube forming zygote implanting in uterus. Placenta supplies nutrients and oxygen, removes waste. Pregnancy lasts about 40 weeks. Balanced diet, antenatal care and avoiding alcohol drugs protect mother baby. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Health and safety",
+      "body": "Menstrual hygiene requires clean pads changed regularly, washing and safe disposal. Sexually transmitted infections including HIV spread through unprotected sex and infected blood; abstinence, fidelity and condoms reduce risk. Seek trusted adult or health worker for guidance; report abuse. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Puberty",
+      "definition": "Stage of sexual maturity development."
+     },
+     {
+      "term": "Fertilisation",
+      "definition": "Fusion of sperm and ovum."
+     },
+     {
+      "term": "Placenta",
+      "definition": "Organ exchanging materials mother baby."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why antenatal care important?",
+     "steps": [
+      "Monitor mother baby",
+      "Detect complications early",
+      "Nutrition advice"
+     ],
+     "answer": "Safer pregnancy and delivery."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why antenatal care important?",
+      "steps": [
+       "Monitor mother baby",
+       "Detect complications early",
+       "Nutrition advice"
+      ],
+      "answer": "Safer pregnancy and delivery."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Fertilisation normally occurs in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Uterus"
+      },
+      {
+       "id": "b",
+       "text": "Fallopian tube"
+      },
+      {
+       "id": "c",
+       "text": "Ovary"
+      },
+      {
+       "id": "d",
+       "text": "Vagina"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Tube is fertilisation site."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Sperm produced in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Testes"
+      },
+      {
+       "id": "b",
+       "text": "Ovary"
+      },
+      {
+       "id": "c",
+       "text": "Uterus"
+      },
+      {
+       "id": "d",
+       "text": "Kidney"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Testes produce sperm."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Menstruation is shedding of ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ovary"
+      },
+      {
+       "id": "b",
+       "text": "Uterus lining"
+      },
+      {
+       "id": "c",
+       "text": "Placenta"
+      },
+      {
+       "id": "d",
+       "text": "Egg only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Lining sheds monthly."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Genetics and Heredity Basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Heredity explains why children resemble parents yet differ, through genes passed in gametes.",
+    "learning_objectives": [
+     "Define gene chromosome DNA and alleles",
+     "Explain dominant and recessive traits",
+     "Use simple genetic crosses"
+    ],
+    "sections": [
+     {
+      "heading": "Genes and chromosomes",
+      "body": "DNA in nucleus carries instructions; genes are sections coding traits; chromosomes are DNA threads. Humans have 46 chromosomes in body cells, 23 in gametes. Alleles are alternative forms of gene, such as tall and short. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Dominant recessive",
+      "body": "Dominant allele shows even with one copy; recessive shows only with two copies. Genotype is genetic makeup; phenotype observable trait. Environment also affects phenotype, as nutrition influences height despite genes. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Simple crosses",
+      "body": "Cross Tt x Tt gives TT, Tt, Tt, tt: three tall phenotype to one short if T dominant. Punnett square predicts probabilities, not certainties for individual children. Sex determined by X Y chromosomes from father. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Gene",
+      "definition": "Section of DNA coding trait."
+     },
+     {
+      "term": "Allele",
+      "definition": "Alternative form of gene."
+     },
+     {
+      "term": "Genotype",
+      "definition": "Genetic makeup of organism."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Cross Tt with tt offspring phenotypes?",
+     "steps": [
+      "Half Tt tall",
+      "Half tt short",
+      "Punnett square"
+     ],
+     "answer": "50 percent tall 50 percent short."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Cross Tt with tt offspring phenotypes?",
+      "steps": [
+       "Half Tt tall",
+       "Half tt short",
+       "Punnett square"
+      ],
+      "answer": "50 percent tall 50 percent short."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Human body cells have ___ chromosomes.",
+     "options": [
+      {
+       "id": "a",
+       "text": "23"
+      },
+      {
+       "id": "b",
+       "text": "46"
+      },
+      {
+       "id": "c",
+       "text": "92"
+      },
+      {
+       "id": "d",
+       "text": "12"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "46 chromosomes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Recessive trait shows when ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "One copy"
+      },
+      {
+       "id": "b",
+       "text": "Two copies"
+      },
+      {
+       "id": "c",
+       "text": "No copies"
+      },
+      {
+       "id": "d",
+       "text": "Dominant present"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Needs homozygous recessive."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Phenotype means ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Genes"
+      },
+      {
+       "id": "b",
+       "text": "Observable trait"
+      },
+      {
+       "id": "c",
+       "text": "Chromosome number"
+      },
+      {
+       "id": "d",
+       "text": "DNA only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Expressed characteristic."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Microorganisms and Disease",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Microorganisms include bacteria viruses fungi and protozoa, some useful in food production, others causing disease.",
+    "learning_objectives": [
+     "Classify microorganisms and examples",
+     "Explain useful and harmful effects",
+     "Describe disease prevention and treatment principles"
+    ],
+    "sections": [
+     {
+      "heading": "Types",
+      "body": "Bacteria single-celled, some cause cholera tuberculosis. Viruses need living cells, cause measles HIV influenza. Fungi include yeast moulds causing athlete foot. Protozoa cause malaria amoebic dysentery. Most microbes harmless or helpful. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Useful effects",
+      "body": "Yeast ferments bread and drinks, bacteria make yoghurt cheese vinegar, decomposers recycle nutrients, gut bacteria aid digestion and vitamin production, microbes produce antibiotics and insulin through biotechnology. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Prevention treatment",
+      "body": "Hygiene, safe water, vaccination, vector control and isolation break spread. Antibiotics treat bacterial infections only, not viruses; misuse creates resistance. Complete prescribed doses and seek diagnosis rather than self-medicating. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Microorganism",
+      "definition": "Organism too small seen clearly unaided."
+     },
+     {
+      "term": "Virus",
+      "definition": "Particle replicating inside living cells."
+     },
+     {
+      "term": "Antibiotic",
+      "definition": "Medicine killing or stopping bacteria."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why antibiotics not cure common cold?",
+     "steps": [
+      "Cold caused virus",
+      "Antibiotics target bacteria",
+      "No effect virus"
+     ],
+     "answer": "Viral infection needs supportive care."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why antibiotics not cure common cold?",
+      "steps": [
+       "Cold caused virus",
+       "Antibiotics target bacteria",
+       "No effect virus"
+      ],
+      "answer": "Viral infection needs supportive care."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Malaria caused by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bacterium"
+      },
+      {
+       "id": "b",
+       "text": "Protozoan"
+      },
+      {
+       "id": "c",
+       "text": "Fungus"
+      },
+      {
+       "id": "d",
+       "text": "Virus"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Plasmodium protozoan."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Yeast used in ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Bread making"
+      },
+      {
+       "id": "b",
+       "text": "Plastic"
+      },
+      {
+       "id": "c",
+       "text": "Glass"
+      },
+      {
+       "id": "d",
+       "text": "Soap only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Fermentation raises dough."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Antibiotics treat ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Viruses"
+      },
+      {
+       "id": "b",
+       "text": "Bacterial infections"
+      },
+      {
+       "id": "c",
+       "text": "All diseases"
+      },
+      {
+       "id": "d",
+       "text": "Fractures"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Only bacteria."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Chemical Reactions and Equations",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Chemical reactions form new substances with different properties, from rusting iron to burning cooking gas.",
+    "learning_objectives": [
+     "Distinguish physical and chemical changes",
+     "Write word and symbol equations",
+     "Explain types and rates of reactions"
+    ],
+    "sections": [
+     {
+      "heading": "Physical chemical",
+      "body": "Physical changes alter state shape without new substance: melting ice dissolving salt. Chemical changes form new substances with signs colour change gas bubbles precipitate temperature change: burning wood rusting iron cooking egg. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Equations",
+      "body": "Word equation: methane + oxygen gives carbon dioxide + water. Symbol equation balances atoms: CH4+2O2=CO2+2H2O. Atoms conserved; coefficients balance, subscripts never changed. State symbols show solid liquid gas aqueous. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Types and rates",
+      "body": "Combustion, neutralisation, precipitation, decomposition, displacement are types. Rate increases with temperature concentration surface area catalyst. Catalyst speeds reaction unchanged, enzymes in body and industry. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Chemical reaction",
+      "definition": "Process forming new substances."
+     },
+     {
+      "term": "Catalyst",
+      "definition": "Substance speeding reaction unchanged."
+     },
+     {
+      "term": "Precipitate",
+      "definition": "Insoluble solid formed in solution."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Balance H2+O2=H2O.",
+     "steps": [
+      "Need 2H2",
+      "Plus O2",
+      "Gives 2H2O"
+     ],
+     "answer": "2H2+O2=2H2O."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Balance H2+O2=H2O.",
+      "steps": [
+       "Need 2H2",
+       "Plus O2",
+       "Gives 2H2O"
+      ],
+      "answer": "2H2+O2=2H2O."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Rusting is ___ change.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Physical"
+      },
+      {
+       "id": "b",
+       "text": "Chemical"
+      },
+      {
+       "id": "c",
+       "text": "Reversible melting"
+      },
+      {
+       "id": "d",
+       "text": "Dissolving"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "New substance iron oxide."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Burning methane produces ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "CO2 and water"
+      },
+      {
+       "id": "b",
+       "text": "Oxygen"
+      },
+      {
+       "id": "c",
+       "text": "Methane"
+      },
+      {
+       "id": "d",
+       "text": "Salt"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Complete combustion products."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Catalyst effect is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Slow reaction"
+      },
+      {
+       "id": "b",
+       "text": "Speed reaction"
+      },
+      {
+       "id": "c",
+       "text": "Stop reaction"
+      },
+      {
+       "id": "d",
+       "text": "Change products"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Speeds without consumption."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Atoms, Elements and Compounds",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "All matter consists atoms of elements combining into compounds with properties different from constituents.",
+    "learning_objectives": [
+     "Define atom element compound mixture",
+     "Use symbols and periodic table basics",
+     "Distinguish elements compounds mixtures"
+    ],
+    "sections": [
+     {
+      "heading": "Atoms elements",
+      "body": "Atom smallest particle of element retaining properties, with protons neutrons nucleus electrons around. Element contains one type atom: oxygen iron gold. Symbols one or two letters: O Fe Au. Periodic table arranges by atomic number. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Compounds",
+      "body": "Compounds chemically combine elements fixed ratio: water H2O hydrogen oxygen, carbon dioxide CO2, sodium chloride NaCl. Properties differ: sodium reactive metal chlorine poisonous gas form table salt. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Mixtures",
+      "body": "Mixtures physically combine variable proportions separable by filtration evaporation magnetism distillation: air, soil, salt solution. Compounds need chemical methods separate. Alloys like brass steel are mixtures improving properties. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Element",
+      "definition": "Substance of one type atom."
+     },
+     {
+      "term": "Compound",
+      "definition": "Elements chemically combined fixed ratio."
+     },
+     {
+      "term": "Mixture",
+      "definition": "Substances physically combined."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Classify air water oxygen.",
+     "steps": [
+      "Air mixture",
+      "Water compound",
+      "Oxygen element"
+     ],
+     "answer": "Mixture compound element respectively."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Classify air water oxygen.",
+      "steps": [
+       "Air mixture",
+       "Water compound",
+       "Oxygen element"
+      ],
+      "answer": "Mixture compound element respectively."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Symbol for iron is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Ir"
+      },
+      {
+       "id": "b",
+       "text": "Fe"
+      },
+      {
+       "id": "c",
+       "text": "In"
+      },
+      {
+       "id": "d",
+       "text": "I"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Fe from ferrum."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Water formula H2O shows ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "2 hydrogen 1 oxygen"
+      },
+      {
+       "id": "b",
+       "text": "2 oxygen"
+      },
+      {
+       "id": "c",
+       "text": "Mixture"
+      },
+      {
+       "id": "d",
+       "text": "Element"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Subscripts show atoms."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Mixture separated by filtration is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Salt solution"
+      },
+      {
+       "id": "b",
+       "text": "Sand and water"
+      },
+      {
+       "id": "c",
+       "text": "Air"
+      },
+      {
+       "id": "d",
+       "text": "Brass"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Insoluble sand filtered."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Forces, Motion and Friction",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Forces push pull twist objects, changing speed direction shape; friction can help walking or waste energy in machines.",
+    "learning_objectives": [
+     "Define force and effects",
+     "Calculate speed and interpret motion graphs",
+     "Explain friction advantages disadvantages reduction"
+    ],
+    "sections": [
+     {
+      "heading": "Force effects",
+      "body": "Force measured newtons with spring balance. Forces start stop speed slow change direction deform objects. Balanced forces no acceleration; unbalanced cause acceleration. Gravity pulls masses, magnetism and electrostatic act at distance. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Speed graphs",
+      "body": "Speed=distance/time. Runner 100m in 20s averages 5m/s. Distance-time graph gradient is speed; horizontal line stationary. Velocity includes direction; acceleration change velocity per time. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Friction",
+      "body": "Friction opposes motion between surfaces, enables walking gripping tyres braking, but wears parts heats engines. Reduce with lubricants ball bearings smooth surfaces streamlining. Increase with rough soles tread sand on slippery roads. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Force",
+      "definition": "Push or pull measured newtons."
+     },
+     {
+      "term": "Friction",
+      "definition": "Force opposing relative motion."
+     },
+     {
+      "term": "Acceleration",
+      "definition": "Change velocity per unit time."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Car travels 150km in 3 hours speed?",
+     "steps": [
+      "Speed distance/time",
+      "150/3",
+      "50km/h"
+     ],
+     "answer": "50 km per hour."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Car travels 150km in 3 hours speed?",
+      "steps": [
+       "Speed distance/time",
+       "150/3",
+       "50km/h"
+      ],
+      "answer": "50 km per hour."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Force unit is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Joule"
+      },
+      {
+       "id": "b",
+       "text": "Newton"
+      },
+      {
+       "id": "c",
+       "text": "Watt"
+      },
+      {
+       "id": "d",
+       "text": "Pascal"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Newtons measure force."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Speed of 60m in 12s is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "5m/s"
+      },
+      {
+       "id": "b",
+       "text": "72m/s"
+      },
+      {
+       "id": "c",
+       "text": "0.2m/s"
+      },
+      {
+       "id": "d",
+       "text": "48m/s"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "60/12=5."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Friction helps ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Walking"
+      },
+      {
+       "id": "b",
+       "text": "Sliding forever"
+      },
+      {
+       "id": "c",
+       "text": "Perpetual motion"
+      },
+      {
+       "id": "d",
+       "text": "Floating"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Grip enables walking."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Magnetism and Electromagnetism",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Magnets and electromagnets power compasses motors generators bells and scrapyard cranes lifting steel.",
+    "learning_objectives": [
+     "Describe magnetic poles and fields",
+     "Make and strengthen electromagnet",
+     "Explain motor generator principles"
+    ],
+    "sections": [
+     {
+      "heading": "Magnets",
+      "body": "Magnets attract iron steel nickel cobalt. Like poles repel unlike attract. Magnetic field lines go north to south outside magnet. Earth acts giant magnet compass needle aligns north-south. Demagnetise by heating hammering alternating current. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Electromagnet",
+      "body": "Current through coil around iron core creates electromagnet, switched off stops magnetism. Strengthen with more turns current soft iron core. Uses electric bell relay crane magnetic separator. Temporary nature is advantage. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Motors generators",
+      "body": "Motor converts electrical to kinetic using force on current-carrying coil in magnetic field. Generator reverses: rotating coil cuts field inducing current, in power stations bicycles dynamos. Transformers change AC voltage for transmission. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Magnetic pole",
+      "definition": "End where magnetism strongest."
+     },
+     {
+      "term": "Electromagnet",
+      "definition": "Magnet created by electric current."
+     },
+     {
+      "term": "Induction",
+      "definition": "Generating current by moving magnet coil."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Strengthen school electromagnet two ways.",
+     "steps": [
+      "More coil turns",
+      "Increase current",
+      "Soft iron core"
+     ],
+     "answer": "More turns and current."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Strengthen school electromagnet two ways.",
+      "steps": [
+       "More coil turns",
+       "Increase current",
+       "Soft iron core"
+      ],
+      "answer": "More turns and current."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Like magnetic poles ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Attract"
+      },
+      {
+       "id": "b",
+       "text": "Repel"
+      },
+      {
+       "id": "c",
+       "text": "Neutralise"
+      },
+      {
+       "id": "d",
+       "text": "Melt"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Like repel."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Electromagnet core best material is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Wood"
+      },
+      {
+       "id": "b",
+       "text": "Soft iron"
+      },
+      {
+       "id": "c",
+       "text": "Plastic"
+      },
+      {
+       "id": "d",
+       "text": "Copper only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Soft iron magnetises easily."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Generator converts ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Electrical to kinetic"
+      },
+      {
+       "id": "b",
+       "text": "Kinetic to electrical"
+      },
+      {
+       "id": "c",
+       "text": "Heat to sound"
+      },
+      {
+       "id": "d",
+       "text": "Light to chemical"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Mechanical to electrical."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Refraction, Lenses and the Eye",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Refraction bends light through water and lenses, explaining apparent depth, spectacles, cameras and human vision.",
+    "learning_objectives": [
+     "Explain refraction and apparent depth",
+     "Distinguish converging diverging lenses",
+     "Describe eye defects and correction"
+    ],
+    "sections": [
+     {
+      "heading": "Refraction",
+      "body": "Light bends changing speed entering different medium. Pencil in water appears bent broken; pool appears shallower. Entering denser medium bends toward normal; leaving bends away. Total internal reflection used fibre optics. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Lenses",
+      "body": "Convex converging lens thick centre focuses parallel rays focal point, magnifies close objects. Concave diverging lens thin centre spreads rays. Lens power measured dioptres. Cameras microscopes telescopes combine lenses. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Eye defects",
+      "body": "Eye lens focuses image retina. Short sight distant blur corrected concave lens; long sight near blur convex lens. Cataract clouds lens treatable surgery. Protect eyes from injury excessive screen strain, eat vitamin A foods. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Refraction",
+      "definition": "Bending light changing medium."
+     },
+     {
+      "term": "Convex lens",
+      "definition": "Converging lens thick at centre."
+     },
+     {
+      "term": "Retina",
+      "definition": "Light-sensitive layer in eye."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Why swimming pool looks shallower?",
+     "steps": [
+      "Light refracts leaving water",
+      "Bends away normal",
+      "Brain assumes straight"
+     ],
+     "answer": "Apparent depth less real."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Why swimming pool looks shallower?",
+      "steps": [
+       "Light refracts leaving water",
+       "Bends away normal",
+       "Brain assumes straight"
+      ],
+      "answer": "Apparent depth less real."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Short sight corrected by ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Convex lens"
+      },
+      {
+       "id": "b",
+       "text": "Concave lens"
+      },
+      {
+       "id": "c",
+       "text": "Mirror"
+      },
+      {
+       "id": "d",
+       "text": "Prism only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Diverging lens spreads rays."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Image formed on ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Cornea"
+      },
+      {
+       "id": "b",
+       "text": "Retina"
+      },
+      {
+       "id": "c",
+       "text": "Iris"
+      },
+      {
+       "id": "d",
+       "text": "Lens"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Retina receives image."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Convex lens ___ light.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Diverges"
+      },
+      {
+       "id": "b",
+       "text": "Converges"
+      },
+      {
+       "id": "c",
+       "text": "Blocks"
+      },
+      {
+       "id": "d",
+       "text": "Reflects only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "It focuses rays."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Environmental Pollution and Conservation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Pollution of air water land threatens health and livelihoods; conservation protects resources for present future generations.",
+    "learning_objectives": [
+     "Identify pollution sources effects",
+     "Explain greenhouse effect ozone depletion",
+     "Describe conservation measures"
+    ],
+    "sections": [
+     {
+      "heading": "Pollution types",
+      "body": "Air pollution smoke exhaust dust; water pollution sewage oil chemicals plastics; land pollution refuse mining; noise pollution traffic generators. Effects disease, fish kills, crop damage, flooding from blocked drains, climate change. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Global issues",
+      "body": "Greenhouse gases carbon dioxide methane trap heat causing global warming sea rise extreme weather. Chlorofluorocarbons depleted ozone layer increasing ultraviolet; international bans helped recovery. Deforestation worsens carbon and erosion. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Conservation",
+      "body": "Reduce reuse recycle, plant trees, protect wetlands wildlife, treat sewage industrial waste, use clean energy public transport, enforce laws educate communities. Sustainable use meets needs without destroying future resources. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pollution",
+      "definition": "Harmful contamination environment."
+     },
+     {
+      "term": "Greenhouse effect",
+      "definition": "Trapping heat by atmospheric gases."
+     },
+     {
+      "term": "Conservation",
+      "definition": "Protecting managing resources sustainably."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Reduce plastic pollution school two actions.",
+     "steps": [
+      "Reuse bottles",
+      "Recycle collection",
+      "Ban single-use"
+     ],
+     "answer": "Reuse and recycling programme."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Reduce plastic pollution school two actions.",
+      "steps": [
+       "Reuse bottles",
+       "Recycle collection",
+       "Ban single-use"
+      ],
+      "answer": "Reuse and recycling programme."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Main greenhouse gas from burning fuels is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Oxygen"
+      },
+      {
+       "id": "b",
+       "text": "Carbon dioxide"
+      },
+      {
+       "id": "c",
+       "text": "Nitrogen"
+      },
+      {
+       "id": "d",
+       "text": "Hydrogen"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "CO2 traps heat."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Oil spill mainly pollutes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Water"
+      },
+      {
+       "id": "b",
+       "text": "Air only"
+      },
+      {
+       "id": "c",
+       "text": "Soil only"
+      },
+      {
+       "id": "d",
+       "text": "Noise"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Aquatic pollution."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Deforestation causes ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "More rainfall always"
+      },
+      {
+       "id": "b",
+       "text": "Erosion and habitat loss"
+      },
+      {
+       "id": "c",
+       "text": "Cleaner air"
+      },
+      {
+       "id": "d",
+       "text": "More soil"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Trees removal harms."
+    }
+   ]
+  },
+  {
+   "class_level": "JSS3",
+   "title": "Renewable Energy and Climate",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nigeria has abundant sun wind water biomass; renewable energy can power homes while reducing climate harm.",
+    "learning_objectives": [
+     "Compare renewable non-renewable sources",
+     "Explain solar wind hydro biomass energy",
+     "Describe climate change adaptation"
+    ],
+    "sections": [
+     {
+      "heading": "Energy sources",
+      "body": "Renewable replenish naturally solar wind hydro geothermal biomass. Non-renewable coal oil gas finite polluting. Nigeria relies oil gas but solar potential high especially north, hydro dams Niger Benue, biomass widespread. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Technologies",
+      "body": "Solar panels convert light electricity, solar heaters warm water. Wind turbines kinetic electrical. Hydro dam potential kinetic electrical. Biogas from waste cooking lighting reduces firewood smoke. Storage batteries address intermittency. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     },
+     {
+      "heading": "Climate adaptation",
+      "body": "Climate change brings heat flood drought shifting rains affecting farming. Adapt drought-resistant crops irrigation drainage early warning tree planting resilient buildings. Mitigate emissions clean energy efficiency public transport. Think of a familiar Nigerian example, explain it in your own words, and check how it connects with the main idea of this topic before you move on."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Renewable energy",
+      "definition": "Energy replenished naturally."
+     },
+     {
+      "term": "Biogas",
+      "definition": "Gas from decaying organic waste."
+     },
+     {
+      "term": "Adaptation",
+      "definition": "Adjusting to climate effects."
+     }
+    ],
+    "worked_example": {
+     "title": "Worked example",
+     "problem": "Choose energy for rural clinic refrigeration.",
+     "steps": [
+      "Solar panels",
+      "Battery storage",
+      "Reliable clean"
+     ],
+     "answer": "Solar with battery storage."
+    },
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Choose energy for rural clinic refrigeration.",
+      "steps": [
+       "Solar panels",
+       "Battery storage",
+       "Reliable clean"
+      ],
+      "answer": "Solar with battery storage."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Renewable source is ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Coal"
+      },
+      {
+       "id": "b",
+       "text": "Solar"
+      },
+      {
+       "id": "c",
+       "text": "Petrol"
+      },
+      {
+       "id": "d",
+       "text": "Natural gas"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Sun replenishes."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Solar panel converts light to ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Sound"
+      },
+      {
+       "id": "b",
+       "text": "Electricity"
+      },
+      {
+       "id": "c",
+       "text": "Heat only"
+      },
+      {
+       "id": "d",
+       "text": "Motion"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Photovoltaic electricity."
+    },
+    {
+     "question_type": "single_choice",
+     "prompt": "Biogas produced from ___.",
+     "options": [
+      {
+       "id": "a",
+       "text": "Plastic"
+      },
+      {
+       "id": "b",
+       "text": "Organic waste"
+      },
+      {
+       "id": "c",
+       "text": "Sand"
+      },
+      {
+       "id": "d",
+       "text": "Metal"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Anaerobic decay waste."
+    }
+   ]
+  }
+ ]
+}

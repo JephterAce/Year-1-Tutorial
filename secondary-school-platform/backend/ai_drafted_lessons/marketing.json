@@ -1,0 +1,2335 @@
+{
+  "label": "AI-drafted, unofficial, not NERDC-authorised",
+  "subject": "Marketing",
+  "subject_slug": "marketing",
+  "lessons": [
+    {
+      "class_level": "SS1",
+      "title": "Introduction to marketing",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Marketing identifies customer needs and satisfies them profitably through product, price, place and promotion. It is more than selling or advertising; it begins before production and continues after purchase.",
+        "learning_objectives": [
+          "Define marketing and distinguish it from selling.",
+          "Explain marketing concepts and orientations.",
+          "State importance of marketing to businesses and consumers in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Meaning of marketing",
+            "body": "Marketing is process of identifying, anticipating and satisfying customer needs profitably through creation, communication, delivery and exchange of value. Selling focuses on pushing existing products, while marketing starts with researching what customers want. A Nigerian food processor studying taste, price and packaging preferences before launching snacks practises marketing."
+          },
+          {
+            "heading": "Marketing orientations",
+            "body": "Production orientation emphasises cheap mass production; product orientation emphasises quality features; selling orientation emphasises aggressive promotion; marketing orientation emphasises customer satisfaction; societal orientation balances profit, consumer needs and society welfare. Modern firms combine customer focus with social responsibility, such as reducing plastic waste. Linking marketing orientations to current Nigerian experience makes introduction to marketing easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Importance",
+            "body": "Marketing creates employment, informs consumers, expands markets, encourages innovation, improves living standards and helps firms survive competition. It guides production toward goods people actually need, reducing waste. For Nigeria, effective marketing helps local manufacturers compete with imports and exporters reach foreign buyers. Students should note common misconceptions about importance, compare similar concepts carefully and practise explaining introduction to marketing with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Marketing",
+            "definition": "Identifying and satisfying customer needs profitably through exchange of value."
+          },
+          {
+            "term": "Marketing mix",
+            "definition": "Combination of product, price, place and promotion."
+          },
+          {
+            "term": "Societal marketing",
+            "definition": "Balancing profit, consumer satisfaction and society welfare."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A drinks company researches students' taste and price before launching smaller affordable bottles. Why is this marketing not just selling?",
+            "steps": [
+              "Research identifies customer need first.",
+              "Product and price designed for target market.",
+              "Promotion and distribution follow customer insight."
+            ],
+            "answer": "It starts with customer needs, which is marketing orientation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Marketing begins with.",
+          "options": [
+            {
+              "id": "a",
+              "text": "identifying customer needs"
+            },
+            {
+              "id": "b",
+              "text": "disposing unsold stock"
+            },
+            {
+              "id": "c",
+              "text": "fixing highest price"
+            },
+            {
+              "id": "d",
+              "text": "hiring salespeople only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Customer needs guide marketing decisions."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Marketing and advertising mean exactly the same thing.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Advertising is one promotional tool within marketing."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A firm surveys 400 consumers; 260 prefer smaller packs. How many do not prefer smaller packs?",
+          "answer_key": {
+            "value": 140
+          },
+          "explanation": "400 − 260 = 140 consumers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Marketing environment",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Businesses operate within forces they cannot fully control: economy, technology, laws, culture and competition. Scanning environment helps Nigerian firms adapt before changes destroy sales.",
+        "learning_objectives": [
+          "Distinguish micro and macro marketing environment.",
+          "Explain effects of economic, technological and legal forces.",
+          "Suggest how firms respond to environmental changes."
+        ],
+        "sections": [
+          {
+            "heading": "Micro environment",
+            "body": "Micro environment includes actors close to firm: customers, suppliers, competitors, distributors, employees and financiers. A bakery depends on flour suppliers, neighbourhood customers and rival bakeries. Managing relationships with these actors affects daily operations, costs and reputation directly. Careful note-making on micro environment, with headings, examples and key terms, gives learners a reliable revision base for marketing environment and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Macro environment",
+            "body": "Macro environment comprises broader forces: demographic, economic, natural, technological, political-legal and socio-cultural. Inflation reduces purchasing power, smartphone growth enables mobile marketing, government bans affect imports, and cultural festivals raise demand for fabrics and food. Firms cannot control these forces but must adapt strategies. Linking macro environment to current Nigerian experience makes marketing environment easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Responding to change",
+            "body": "Firms scan environment through market research, news, competitor monitoring and customer feedback, then adjust products, prices and channels. During fuel price rises, Nigerian logistics firms redesign routes; during rainy season, umbrella and raincoat sellers increase stock. Early adaptation turns threats into opportunities. When answering WAEC-style questions on responding to change, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in marketing environment."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Micro environment",
+            "definition": "Actors close to firm affecting its ability to serve customers."
+          },
+          {
+            "term": "Macro environment",
+            "definition": "Broad societal forces affecting all businesses."
+          },
+          {
+            "term": "Environmental scanning",
+            "definition": "Monitoring external forces to identify opportunities and threats."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Inflation rises and customers buy smaller quantities. How should a provisions manufacturer respond?",
+            "steps": [
+              "Recognise economic force reducing purchasing power.",
+              "Introduce smaller affordable pack sizes.",
+              "Maintain quality while adjusting price architecture."
+            ],
+            "answer": "Adapt pack sizes and pricing to reduced purchasing power."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is macro environmental force?",
+          "options": [
+            {
+              "id": "a",
+              "text": "supplier"
+            },
+            {
+              "id": "b",
+              "text": "technology"
+            },
+            {
+              "id": "c",
+              "text": "customer"
+            },
+            {
+              "id": "d",
+              "text": "distributor"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Technology affects whole society and industry."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Firms can fully control macro environment.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They adapt to macro forces rather than control them."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Market size falls from 10,000 to 8,500 buyers. By how many buyers did it fall?",
+          "answer_key": {
+            "value": 1500
+          },
+          "explanation": "10,000 − 8,500 = 1,500 buyers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Consumer behaviour",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Why do Nigerians choose one phone, soap or school over another? Consumer behaviour studies personal, social, cultural and psychological influences on buying decisions.",
+        "learning_objectives": [
+          "Explain factors influencing consumer buying behaviour.",
+          "Outline consumer decision-making process.",
+          "Apply consumer insights to marketing decisions."
+        ],
+        "sections": [
+          {
+            "heading": "Influencing factors",
+            "body": "Cultural factors include values, religion and ethnic preferences; social factors include family, friends and reference groups; personal factors include age, income, occupation and lifestyle; psychological factors include motivation, perception, learning and attitudes. A student buying sneakers is influenced by peers, income, brand image and comfort. When answering WAEC-style questions on influencing factors, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in consumer behaviour."
+          },
+          {
+            "heading": "Decision process",
+            "body": "Consumer decision process involves recognising need, searching information, evaluating alternatives, purchase decision and post-purchase behaviour. For expensive items like cars, search and evaluation are extensive; for routine soap purchase, habit dominates. Post-purchase satisfaction determines repeat buying and recommendations to others. Linking decision process to current Nigerian experience makes consumer behaviour easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Marketing implications",
+            "body": "Marketers segment by behaviour, design messages for influencers, provide information at evaluation stage and ensure after-sales service to reduce dissatisfaction. Understanding Nigerian family decision roles helps target messages: parents may pay school fees while children influence school choice through preferences. For everyday life in Nigeria, marketing implications matters because sound decisions about consumer behaviour affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Consumer behaviour",
+            "definition": "Study of how individuals select, buy, use and dispose of products."
+          },
+          {
+            "term": "Reference group",
+            "definition": "Group influencing a person's attitudes and buying behaviour."
+          },
+          {
+            "term": "Post-purchase behaviour",
+            "definition": "Consumer actions and feelings after buying a product."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A graduate compares three laptops online, asks friends, buys one and recommends it. Identify decision stages.",
+            "steps": [
+              "Need recognition for laptop.",
+              "Information search and evaluation of alternatives.",
+              "Purchase followed by positive post-purchase behaviour."
+            ],
+            "answer": "Stages are need, search, evaluation, purchase and post-purchase."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Peer influence on buying is example of.",
+          "options": [
+            {
+              "id": "a",
+              "text": "demographic factor only"
+            },
+            {
+              "id": "b",
+              "text": "technological factor"
+            },
+            {
+              "id": "c",
+              "text": "social factor"
+            },
+            {
+              "id": "d",
+              "text": "legal factor"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Reference groups are social influences."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Routine purchases usually involve extensive information search.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Habitual purchases involve little search."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Of 250 buyers surveyed, 175 researched online before purchase. How many did not?",
+          "answer_key": {
+            "value": 75
+          },
+          "explanation": "250 − 175 = 75 buyers."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Market segmentation, targeting and positioning",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "No firm can satisfy everyone equally well. Segmentation divides market into groups with similar needs, targeting selects attractive segments and positioning creates distinct image in customers' minds.",
+        "learning_objectives": [
+          "Explain bases for market segmentation.",
+          "Distinguish targeting strategies.",
+          "Explain positioning and differentiation."
+        ],
+        "sections": [
+          {
+            "heading": "Segmentation bases",
+            "body": "Markets can be segmented geographically by region or urban-rural location, demographically by age, gender, income and education, psychographically by lifestyle and values, and behaviourally by usage rate, loyalty and benefits sought. A Nigerian bank may segment students, traders, salary earners and high-net-worth clients differently. A useful revision approach for segmentation bases is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of market segmentation, targeting and positioning."
+          },
+          {
+            "heading": "Targeting strategies",
+            "body": "Undifferentiated marketing offers one product to whole market, suitable for basic commodities. Differentiated marketing serves several segments with tailored offers. Concentrated or niche marketing focuses on one segment, such as luxury skincare for affluent women. Choice depends on resources, competition and segment attractiveness. When answering WAEC-style questions on targeting strategies, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in market segmentation, targeting and positioning."
+          },
+          {
+            "heading": "Positioning",
+            "body": "Positioning is creating distinct, valued place in target customers' minds relative to competitors, through quality, price, convenience, heritage or innovation. Differentiation makes offer meaningfully different. A local airline positioning on punctuality must deliver reliably, otherwise advertising claims damage trust. Teachers can deepen understanding of positioning through discussion, local case examples and short exercises that require students to apply market segmentation, targeting and positioning rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Market segmentation",
+            "definition": "Dividing market into groups with similar needs or characteristics."
+          },
+          {
+            "term": "Target market",
+            "definition": "Segment selected for focused marketing effort."
+          },
+          {
+            "term": "Positioning",
+            "definition": "Creating distinct image of product in customers' minds."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A cosmetics firm targets young urban women seeking affordable natural skincare. Identify segmentation bases used.",
+            "steps": [
+              "Demographic age and gender.",
+              "Geographic urban location.",
+              "Psychographic natural lifestyle preference."
+            ],
+            "answer": "Demographic, geographic and psychographic bases are used."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Niche marketing focuses on.",
+          "options": [
+            {
+              "id": "a",
+              "text": "whole market"
+            },
+            {
+              "id": "b",
+              "text": "all competitors"
+            },
+            {
+              "id": "c",
+              "text": "government only"
+            },
+            {
+              "id": "d",
+              "text": "one specific segment"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Concentrated marketing serves a niche."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Positioning is what firm does to customers' minds, not just product.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Positioning concerns perceived image relative to competitors."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Market of 12,000 people has target segment of 3,600. What percentage is target segment?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "3,600 ÷ 12,000 × 100 = 30 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Product and branding",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Product is anything offered to satisfy need, including goods, services, ideas and experiences. Branding distinguishes products and builds trust, loyalty and premium pricing.",
+        "learning_objectives": [
+          "Explain product levels and classification.",
+          "Distinguish brand, trademark and packaging functions.",
+          "Explain branding strategies and benefits."
+        ],
+        "sections": [
+          {
+            "heading": "Product levels and types",
+            "body": "Core product is main benefit, such as cleanliness from soap; actual product includes quality, features, design and brand; augmented product adds warranty, delivery and after-sales service. Consumer products include convenience, shopping, specialty and unsought goods; industrial products include raw materials, equipment and supplies. Linking product levels and types to current Nigerian experience makes product and branding easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Branding",
+            "body": "Brand is name, term, sign or design identifying seller's product and differentiating it from competitors. Trademark is legally protected brand. Strong brands like trusted Nigerian food and telecom brands reduce buyer risk, command premium prices and ease new product introduction. Brand equity is added value from brand reputation."
+          },
+          {
+            "heading": "Packaging and labelling",
+            "body": "Packaging protects product, facilitates handling and storage, communicates information and promotes sales through attractive design. Labelling provides name, ingredients, weight, expiry date, directions and manufacturer details, required for consumer safety. Excessive packaging raises cost and environmental waste, requiring balance. Students should note common misconceptions about packaging and labelling, compare similar concepts carefully and practise explaining product and branding with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Brand",
+            "definition": "Name or symbol identifying and differentiating a seller's product."
+          },
+          {
+            "term": "Trademark",
+            "definition": "Legally protected brand or part of brand."
+          },
+          {
+            "term": "Augmented product",
+            "definition": "Additional services and benefits beyond core and actual product."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Identify core, actual and augmented levels for a smartphone.",
+            "steps": [
+              "Core benefit is communication and connectivity.",
+              "Actual product includes design, camera, memory and brand.",
+              "Augmented includes warranty, updates and repair service."
+            ],
+            "answer": "Core is communication; actual is device features; augmented is support services."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Legal protection of brand is called.",
+          "options": [
+            {
+              "id": "a",
+              "text": "trademark"
+            },
+            {
+              "id": "b",
+              "text": "packaging"
+            },
+            {
+              "id": "c",
+              "text": "labelling"
+            },
+            {
+              "id": "d",
+              "text": "positioning"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Trademark protects brand legally."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Convenience goods are bought frequently with little effort.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Examples include soap, bread and recharge cards."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "A pack contains 24 sachets; retailer sells 17. How many remain?",
+          "answer_key": {
+            "value": 7
+          },
+          "explanation": "24 − 17 = 7 sachets."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Pricing strategies",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Price is only marketing mix element generating revenue; others cost money. Pricing must cover costs, reflect value, match competition and suit target customers' purchasing power.",
+        "learning_objectives": [
+          "Explain factors affecting pricing decisions.",
+          "Distinguish pricing strategies.",
+          "Calculate mark-up, margin and break-even price."
+        ],
+        "sections": [
+          {
+            "heading": "Pricing factors",
+            "body": "Pricing is influenced by cost of production and distribution, demand and price elasticity, competition, product life cycle stage, government regulation and company objectives. Luxury brands price high for prestige; basic foods face pressure to remain affordable. Nigerian firms must consider exchange rate and fuel costs affecting inputs. A useful revision approach for pricing factors is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of pricing strategies."
+          },
+          {
+            "heading": "Pricing strategies",
+            "body": "Cost-plus pricing adds mark-up to cost. Penetration pricing sets low initial price to gain market share. Price skimming sets high initial price for innovative products, lowering later. Psychological pricing uses ₦999 instead of ₦1,000. Promotional pricing temporarily discounts to stimulate sales; discriminatory pricing charges different segments differently. When answering WAEC-style questions on pricing strategies, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in pricing strategies."
+          },
+          {
+            "heading": "Mark-up and margin",
+            "body": "Mark-up is profit as percentage of cost; margin is profit as percentage of selling price. If cost is ₦800 and selling price ₦1,000, profit ₦200 is 25 percent mark-up but 20 percent margin. Confusing them causes pricing errors and losses for traders. Teachers can deepen understanding of mark-up and margin through discussion, local case examples and short exercises that require students to apply pricing strategies rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Price penetration",
+            "definition": "Setting low initial price to gain market share quickly."
+          },
+          {
+            "term": "Price skimming",
+            "definition": "Setting high initial price for new product, lowering over time."
+          },
+          {
+            "term": "Mark-up",
+            "definition": "Profit expressed as percentage of cost."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Cost per unit ₦1,600, desired mark-up 25 percent. Calculate selling price.",
+            "steps": [
+              "Mark-up amount is 25 percent of ₦1,600, equal to ₦400.",
+              "Add to cost.",
+              "Selling price is ₦2,000."
+            ],
+            "answer": "Selling price is ₦2,000."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Setting low price to enter market is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "skimming"
+            },
+            {
+              "id": "b",
+              "text": "penetration pricing"
+            },
+            {
+              "id": "c",
+              "text": "prestige pricing"
+            },
+            {
+              "id": "d",
+              "text": "cost-plus only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Penetration gains share quickly."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Margin and mark-up percentages are always equal.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "Margin uses selling price base; mark-up uses cost base."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Selling price ₦2,500, cost ₦2,000. What is margin in percent?",
+          "answer_key": {
+            "value": 20
+          },
+          "explanation": "Profit ₦500 ÷ ₦2,500 × 100 = 20 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Place: distribution channels",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Place decisions ensure products are available where and when customers want them. Distribution channels link producers to consumers through wholesalers, retailers, agents and online platforms.",
+        "learning_objectives": [
+          "Explain distribution channel levels and functions.",
+          "Distinguish intensive, selective and exclusive distribution.",
+          "Evaluate channel choice factors in Nigeria."
+        ],
+        "sections": [
+          {
+            "heading": "Channel levels",
+            "body": "Direct channel sells producer to consumer through shops, farms or websites. One-level channel uses retailer; two-level uses wholesaler and retailer; longer channels add agents. Intermediaries break bulk, store, transport, finance, provide information and bear risk, reducing transactions between many producers and consumers. Teachers can deepen understanding of channel levels through discussion, local case examples and short exercises that require students to apply place: distribution channels rather than merely memorise definitions."
+          },
+          {
+            "heading": "Distribution intensity",
+            "body": "Intensive distribution places product in as many outlets as possible, suitable for convenience goods like soft drinks. Selective distribution uses limited outlets, suitable for shopping goods like electronics. Exclusive distribution grants sole rights in area, suitable for luxury cars and prestige brands requiring service quality. When answering WAEC-style questions on distribution intensity, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in place: distribution channels."
+          },
+          {
+            "heading": "Channel choice",
+            "body": "Choice depends on product perishability, value, technical complexity, market size, customer habits, cost and control desired. Nigerian perishable foods need short fast channels; industrial machinery needs direct selling with technical support. Poor roads, insecurity and power affect warehousing and delivery reliability. Careful note-making on channel choice, with headings, examples and key terms, gives learners a reliable revision base for place: distribution channels and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Distribution channel",
+            "definition": "Path through which goods move from producer to consumer."
+          },
+          {
+            "term": "Intensive distribution",
+            "definition": "Placing product in as many outlets as possible."
+          },
+          {
+            "term": "Exclusive distribution",
+            "definition": "Granting sole selling rights in a territory."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why does soft drink manufacturer use intensive distribution while luxury car dealer uses exclusive?",
+            "steps": [
+              "Soft drinks are convenience goods bought frequently everywhere.",
+              "Luxury cars are expensive specialty goods needing service.",
+              "Distribution intensity matches buying behaviour."
+            ],
+            "answer": "Product nature and buying behaviour determine intensity."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Direct channel means producer sells to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "wholesaler only"
+            },
+            {
+              "id": "b",
+              "text": "agent only"
+            },
+            {
+              "id": "c",
+              "text": "consumer without intermediaries"
+            },
+            {
+              "id": "d",
+              "text": "government only"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "No middlemen in direct channel."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Intermediaries increase number of transactions always.",
+          "answer_key": {
+            "value": "false"
+          },
+          "explanation": "They reduce transactions by linking many producers and consumers efficiently."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Producer supplies 40 retailers directly instead of through 5 wholesalers. How many more outlets does producer manage?",
+          "answer_key": {
+            "value": 35
+          },
+          "explanation": "40 − 5 = 35 more outlets."
+        }
+      ]
+    },
+    {
+      "class_level": "SS1",
+      "title": "Promotion mix basics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Promotion communicates value to target customers through advertising, personal selling, sales promotion, public relations and direct marketing. Integrated promotion ensures consistent message across channels.",
+        "learning_objectives": [
+          "Explain elements of promotion mix.",
+          "Distinguish push and pull strategies.",
+          "Explain integrated marketing communication."
+        ],
+        "sections": [
+          {
+            "heading": "Promotion elements",
+            "body": "Advertising is paid non-personal communication; personal selling is face-to-face persuasion; sales promotion offers short-term incentives; public relations builds goodwill through unpaid publicity and events; direct marketing communicates directly via email, SMS, social media and telemarketing. Each element suits different objectives and budgets. Linking promotion elements to current Nigerian experience makes promotion mix basics easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Push and pull",
+            "body": "Push strategy promotes to intermediaries to stock and push product to consumers through trade discounts and salesforce effort. Pull strategy promotes to final consumers creating demand that pulls product through channel, as when children demand advertised snacks and retailers must stock them. Many firms combine both. Teachers can deepen understanding of push and pull through discussion, local case examples and short exercises that require students to apply promotion mix basics rather than merely memorise definitions."
+          },
+          {
+            "heading": "Integrated communication",
+            "body": "Integrated marketing communication coordinates all promotional tools to deliver clear, consistent message about brand. Nigerian telecom campaigns align television, radio, social media, billboards and retail outlets around same theme. Inconsistent messages confuse consumers and waste resources. Linking integrated communication to current Nigerian experience makes promotion mix basics easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Promotion mix",
+            "definition": "Combination of advertising, personal selling, sales promotion, public relations and direct marketing."
+          },
+          {
+            "term": "Push strategy",
+            "definition": "Promoting to intermediaries to push product to consumers."
+          },
+          {
+            "term": "Pull strategy",
+            "definition": "Promoting to consumers to create demand through channel."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A biscuit maker advertises to children and gives retailers trade discount. Identify strategies used.",
+            "steps": [
+              "Advertising to children creates consumer demand, pull strategy.",
+              "Trade discount encourages retailers to stock, push strategy.",
+              "Both strategies combined."
+            ],
+            "answer": "Pull and push strategies are both used."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Face-to-face persuasion by salesperson is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "advertising"
+            },
+            {
+              "id": "b",
+              "text": "publicity"
+            },
+            {
+              "id": "c",
+              "text": "sales promotion"
+            },
+            {
+              "id": "d",
+              "text": "personal selling"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Personal selling involves direct interaction."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Public relations aims to build goodwill.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "PR manages reputation and stakeholder relationships."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Promotion budget ₦2,000,000; advertising takes 45 percent. How much is advertising in naira?",
+          "answer_key": {
+            "value": 900000
+          },
+          "explanation": "45 percent of ₦2,000,000 is ₦900,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Extended marketing mix for services",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Services are intangible, inseparable, variable and perishable, requiring people, process and physical evidence beyond product, price, place and promotion. Banks, hotels and schools in Nigeria depend on service quality.",
+        "learning_objectives": [
+          "Explain characteristics of services.",
+          "Explain people, process and physical evidence.",
+          "Apply extended mix to a Nigerian service business."
+        ],
+        "sections": [
+          {
+            "heading": "Service characteristics",
+            "body": "Services are intangible, cannot be touched before purchase; inseparable, produced and consumed simultaneously; variable, quality depends on provider; perishable, unused capacity cannot be stored, such as empty hotel rooms. These characteristics create marketing challenges of trust, consistency and capacity management. Linking service characteristics to current Nigerian experience makes extended marketing mix for services easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "People, process, physical evidence",
+            "body": "People are employees and customers influencing service experience; trained courteous staff differentiate banks and hospitals. Process is procedure for delivering service, such as account opening steps or online booking. Physical evidence includes premises, uniforms, brochures and website design reassuring customers about quality. Students should note common misconceptions about people, process, physical evidence, compare similar concepts carefully and practise explaining extended marketing mix for services with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Application",
+            "body": "A Nigerian private school markets through teachers' competence (people), admission and learning processes (process), and clean classrooms, laboratories and uniforms (physical evidence), alongside fees, location and promotion. Managing all seven elements creates consistent service experience and loyalty. Teachers can deepen understanding of application through discussion, local case examples and short exercises that require students to apply extended marketing mix for services rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Intangibility",
+            "definition": "Service cannot be seen or touched before purchase."
+          },
+          {
+            "term": "Physical evidence",
+            "definition": "Tangible cues indicating service quality."
+          },
+          {
+            "term": "Service process",
+            "definition": "Procedures through which service is delivered."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why can empty seats on today's flight not be sold tomorrow?",
+            "steps": [
+              "Services are perishable.",
+              "Unused capacity is lost.",
+              "Airline must manage demand and pricing to fill seats."
+            ],
+            "answer": "Service perishability means unused capacity cannot be stored."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is physical evidence in a bank?",
+          "options": [
+            {
+              "id": "a",
+              "text": "clean banking hall and uniforms"
+            },
+            {
+              "id": "b",
+              "text": "interest rate only"
+            },
+            {
+              "id": "c",
+              "text": "loan approval process only"
+            },
+            {
+              "id": "d",
+              "text": "staff courtesy only"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Premises and uniforms are tangible cues."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Services are produced and consumed simultaneously.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Inseparability characterises many services."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Hotel has 80 rooms; 62 occupied tonight. How many rooms are empty?",
+          "answer_key": {
+            "value": 18
+          },
+          "explanation": "80 − 62 = 18 rooms."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Product life cycle",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Products pass through introduction, growth, maturity and decline stages with different sales, profit and marketing strategies. Recognising stage helps firms invest, defend or withdraw wisely.",
+        "learning_objectives": [
+          "Explain stages of product life cycle.",
+          "State marketing strategies at each stage.",
+          "Distinguish product life cycle from fad and fashion."
+        ],
+        "sections": [
+          {
+            "heading": "Stages",
+            "body": "Introduction stage has low sales, high promotion cost and little profit as customers learn product. Growth stage sees rapid sales, rising profit and competitors entering. Maturity stage sales peak and slow, competition intense and profits stabilise or fall. Decline stage sales and profit fall due to obsolescence or changing tastes."
+          },
+          {
+            "heading": "Strategies",
+            "body": "Introduction requires awareness building and trial incentives. Growth emphasises brand preference, distribution expansion and quality improvement. Maturity requires differentiation, price deals, new uses and market modification to defend share. Decline requires harvesting remaining profit, reducing costs or discontinuing product and replacing it. Linking strategies to current Nigerian experience makes product life cycle easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Fads, fashions and styles",
+            "body": "Fads rise and fall quickly, such as viral novelty items. Fashions follow cycles of popularity in clothing and music. Styles are basic distinctive modes lasting long, such as formal suits. Nigerian marketers must avoid over-investing in fads mistaken for lasting demand. Linking fads, fashions and styles to current Nigerian experience makes product life cycle easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Product life cycle",
+            "definition": "Stages product passes through from introduction to decline."
+          },
+          {
+            "term": "Maturity stage",
+            "definition": "Stage where sales peak and growth slows amid intense competition."
+          },
+          {
+            "term": "Fad",
+            "definition": "Product with very short life cycle of rapid rise and fall."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Sales grow rapidly, competitors enter and profit rises. Which life cycle stage and strategy?",
+            "steps": [
+              "Rapid growth indicates growth stage.",
+              "Strategy emphasises brand preference and distribution expansion.",
+              "Improve quality to sustain growth."
+            ],
+            "answer": "Growth stage; build preference and expand distribution."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "In introduction stage, profit is usually.",
+          "options": [
+            {
+              "id": "a",
+              "text": "highest"
+            },
+            {
+              "id": "b",
+              "text": "low or negative"
+            },
+            {
+              "id": "c",
+              "text": "stable forever"
+            },
+            {
+              "id": "d",
+              "text": "equal to sales"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "High launch costs limit profit."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Maturity stage is characterised by intense competition.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Many rivals fight for slowing market."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Sales rise from 20,000 to 26,000 units. What is percentage increase?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "6,000 ÷ 20,000 × 100 = 30 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Packaging, labelling and product support",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Good packaging protects, informs and sells, while warranties and after-sales service reassure buyers. Nigerian manufacturers must meet labelling standards for safety and export acceptance.",
+        "learning_objectives": [
+          "Explain functions of packaging and labelling.",
+          "State information required on labels.",
+          "Explain warranties and after-sales service importance."
+        ],
+        "sections": [
+          {
+            "heading": "Packaging functions",
+            "body": "Packaging protects against damage, contamination and tampering, facilitates transport and storage, provides convenience in use and disposal, communicates brand identity and promotes sales on shelf. Innovative packaging, such as resealable pouches for garri or detergent, adds value and differentiates product. In Nigerian schools and workplaces, applying packaging functions carefully helps learners connect packaging, labelling and product support to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Labelling requirements",
+            "body": "Labels should show product name, brand, ingredients or contents, net weight, manufacturer name and address, manufacturing and expiry dates, batch number, directions for use and warnings. Accurate labelling protects consumers, satisfies regulators like NAFDAC and SON, and builds trust, especially for food and medicines. Linking labelling requirements to current Nigerian experience makes packaging, labelling and product support easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Product support",
+            "body": "Warranties promise repair, replacement or refund if product fails within period. After-sales service includes installation, maintenance, spare parts and customer support. Reliable support reduces buyer risk for electronics, vehicles and machinery, encouraging premium pricing and repeat purchase. Careful note-making on product support, with headings, examples and key terms, gives learners a reliable revision base for packaging, labelling and product support and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Packaging",
+            "definition": "Materials and design protecting and presenting product."
+          },
+          {
+            "term": "Labelling",
+            "definition": "Information attached to product or package."
+          },
+          {
+            "term": "Warranty",
+            "definition": "Promise to repair or replace faulty product within period."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why must expiry date appear on packaged food label?",
+            "steps": [
+              "Protects consumer health and safety.",
+              "Helps retailers rotate stock.",
+              "Satisfies regulatory requirements."
+            ],
+            "answer": "Expiry date ensures safety and informed choice."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which information belongs on label?",
+          "options": [
+            {
+              "id": "a",
+              "text": "competitor price"
+            },
+            {
+              "id": "b",
+              "text": "advertising budget"
+            },
+            {
+              "id": "c",
+              "text": "expiry date"
+            },
+            {
+              "id": "d",
+              "text": "factory rent"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Expiry date informs consumers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: After-sales service reduces buyer risk.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Support reassures buyers of help if problems arise."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Carton holds 36 packs; 5 cartons packed. How many packs in total?",
+          "answer_key": {
+            "value": 180
+          },
+          "explanation": "36 × 5 = 180 packs."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Advertising media and message",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Choosing right medium and crafting memorable message determine advertising effectiveness. Nigerian advertisers balance television reach, radio intimacy, outdoor visibility and social media targeting.",
+        "learning_objectives": [
+          "Compare advertising media advantages and limitations.",
+          "Explain elements of effective advertising message.",
+          "Evaluate advertising effectiveness measures."
+        ],
+        "sections": [
+          {
+            "heading": "Media comparison",
+            "body": "Television combines sight, sound and motion with wide reach but high cost. Radio is cheap, intimate and reaches rural and illiterate audiences. Newspapers allow detail and permanence but declining readership. Billboards provide repeated outdoor exposure. Social media offers targeting, interaction and measurable response, especially among youths. Teachers can deepen understanding of media comparison through discussion, local case examples and short exercises that require students to apply advertising media and message rather than merely memorise definitions."
+          },
+          {
+            "heading": "Message design",
+            "body": "Effective message gains attention, arouses interest, creates desire and prompts action, known as AIDA model. It should be clear, credible, relevant to target needs, distinctive and culturally sensitive. Appeals may be rational, emphasising quality and savings, or emotional, emphasising family, pride and enjoyment. A useful revision approach for message design is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of advertising media and message."
+          },
+          {
+            "heading": "Measuring effectiveness",
+            "body": "Effectiveness measured through awareness surveys, recall tests, sales changes, website clicks, coupon redemption and brand attitude studies. Sales alone may reflect price or distribution changes, so controlled tests help isolate advertising effect. Continuous evaluation prevents wasting budget on ineffective media. Teachers can deepen understanding of measuring effectiveness through discussion, local case examples and short exercises that require students to apply advertising media and message rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "AIDA model",
+            "definition": "Attention, interest, desire and action stages of advertising response."
+          },
+          {
+            "term": "Advertising medium",
+            "definition": "Channel carrying advertising message to audience."
+          },
+          {
+            "term": "Rational appeal",
+            "definition": "Advertising emphasising logical benefits like quality and savings."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A radio jingle for soap stresses germ killing and low price for rural mothers. Identify medium advantage and appeal.",
+            "steps": [
+              "Radio reaches rural listeners cheaply in local language.",
+              "Germ killing and low price are rational benefits.",
+              "Message suits target audience."
+            ],
+            "answer": "Radio medium with rational appeal."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which medium best reaches rural illiterate audience cheaply?",
+          "options": [
+            {
+              "id": "a",
+              "text": "newspaper"
+            },
+            {
+              "id": "b",
+              "text": "magazine"
+            },
+            {
+              "id": "c",
+              "text": "billboard with long text"
+            },
+            {
+              "id": "d",
+              "text": "radio"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Radio uses sound and local languages."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: AIDA stands for attention, interest, desire and action.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It describes advertising response stages."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Advert reaches 500,000 people; 40,000 recall brand. What is recall rate in percent?",
+          "answer_key": {
+            "value": 8
+          },
+          "explanation": "40,000 ÷ 500,000 × 100 = 8 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Personal selling and salesforce management",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Personal selling builds relationships, demonstrates products and handles objections, especially for expensive or technical goods. Managing salesforce involves recruitment, training, motivation and evaluation.",
+        "learning_objectives": [
+          "Explain personal selling process.",
+          "State qualities of good salesperson.",
+          "Explain salesforce management activities."
+        ],
+        "sections": [
+          {
+            "heading": "Selling process",
+            "body": "Personal selling process includes prospecting for customers, pre-approach research, approach, presentation and demonstration, handling objections, closing sale and follow-up. A Nigerian insurance agent explains policy benefits, addresses fears about premium payment and follows up after sale to build trust and referrals. In Nigerian schools and workplaces, applying selling process carefully helps learners connect personal selling and salesforce management to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Salesperson qualities",
+            "body": "Good salespeople have product knowledge, communication skills, integrity, empathy, persistence, neat appearance and ability to listen. They focus on solving customer problems rather than forcing unsuitable products, because long-term relationships and reputation generate repeat business. Students should note common misconceptions about salesperson qualities, compare similar concepts carefully and practise explaining personal selling and salesforce management with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Salesforce management",
+            "body": "Management recruits and selects salespeople, trains them on products and ethics, assigns territories and quotas, compensates through salary and commission, motivates through recognition and evaluates performance by sales, new accounts and customer satisfaction. Poor supervision encourages false claims and neglect of remote customers. For everyday life in Nigeria, salesforce management matters because sound decisions about personal selling and salesforce management affect families, businesses, communities and public institutions in practical and measurable ways."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Personal selling",
+            "definition": "Face-to-face communication to persuade customers to buy."
+          },
+          {
+            "term": "Prospecting",
+            "definition": "Identifying potential customers for product."
+          },
+          {
+            "term": "Sales quota",
+            "definition": "Target sales amount assigned to salesperson or territory."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A customer objects that generator is too expensive. How should salesperson respond?",
+            "steps": [
+              "Listen and acknowledge concern.",
+              "Explain fuel efficiency, warranty and instalment options.",
+              "Relate benefits to customer's needs rather than arguing."
+            ],
+            "answer": "Handle objection by emphasising value and payment options."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "First step in personal selling process is.",
+          "options": [
+            {
+              "id": "a",
+              "text": "prospecting"
+            },
+            {
+              "id": "b",
+              "text": "closing"
+            },
+            {
+              "id": "c",
+              "text": "follow-up"
+            },
+            {
+              "id": "d",
+              "text": "handling objections"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Prospecting identifies potential buyers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Commission motivates salespeople to increase sales.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Pay linked to performance encourages effort."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Salesperson earns 5 percent commission on ₦1,200,000 sales. How much commission in naira?",
+          "answer_key": {
+            "value": 60000
+          },
+          "explanation": "5 percent of ₦1,200,000 is ₦60,000."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Sales promotion and public relations",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Sales promotion stimulates immediate purchase through incentives, while public relations builds long-term goodwill. Both complement advertising in Nigerian marketing campaigns.",
+        "learning_objectives": [
+          "Distinguish sales promotion tools for consumers and trade.",
+          "Explain public relations tools and functions.",
+          "Evaluate advantages and limitations of both."
+        ],
+        "sections": [
+          {
+            "heading": "Consumer and trade promotion",
+            "body": "Consumer promotions include samples, coupons, discounts, premiums, contests and loyalty programmes. Trade promotions include trade discounts, free goods, display allowances and sales contests for retailers and wholesalers. Promotion should be temporary; constant discounts train customers to wait for deals and erode brand value. Students should note common misconceptions about consumer and trade promotion, compare similar concepts carefully and practise explaining sales promotion and public relations with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Public relations",
+            "body": "Public relations manages communication between organisation and publics to build goodwill and mutual understanding. Tools include press releases, sponsorship, community projects, events, publications and crisis management. A company sponsoring school science competition in Nigeria gains favourable publicity and community trust. A useful revision approach for public relations is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of sales promotion and public relations."
+          },
+          {
+            "heading": "Advantages and limitations",
+            "body": "Sales promotion produces quick measurable sales lift but may not build loyalty. Public relations is credible and cost-effective but control over media coverage is limited. Both work best integrated with advertising and quality product; promotion cannot save poor product for long. When answering WAEC-style questions on advantages and limitations, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in sales promotion and public relations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Sales promotion",
+            "definition": "Short-term incentives encouraging immediate purchase."
+          },
+          {
+            "term": "Public relations",
+            "definition": "Managing communication to build goodwill and mutual understanding."
+          },
+          {
+            "term": "Sponsorship",
+            "definition": "Supporting event or activity in exchange for publicity."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A drink firm sponsors youth football tournament and offers buy-one-get-one-free in shops. Classify activities.",
+            "steps": [
+              "Sponsorship is public relations building goodwill.",
+              "Buy-one-get-one-free is sales promotion.",
+              "Both support brand differently."
+            ],
+            "answer": "Sponsorship is PR; free offer is sales promotion."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which is trade promotion tool?",
+          "options": [
+            {
+              "id": "a",
+              "text": "free sample to consumers"
+            },
+            {
+              "id": "b",
+              "text": "display allowance to retailers"
+            },
+            {
+              "id": "c",
+              "text": "coupon in newspaper"
+            },
+            {
+              "id": "d",
+              "text": "loyalty card"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Display allowance motivates retailers."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Public relations coverage is more credible than advertising because it appears unpaid.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Editorial coverage carries third-party credibility."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Promotion increases sales from 8,000 to 10,400 units. What is percentage increase?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "2,400 ÷ 8,000 × 100 = 30 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "Market research",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Market research systematically gathers information about customers, competitors and market trends to reduce decision risk. Nigerian firms use surveys, interviews, observation and sales data.",
+        "learning_objectives": [
+          "Explain market research process.",
+          "Distinguish primary and secondary data and research methods.",
+          "State uses and limitations of market research."
+        ],
+        "sections": [
+          {
+            "heading": "Research process",
+            "body": "Market research process involves defining problem and objectives, developing research plan, collecting data, analysing findings and presenting recommendations. Clear problem definition prevents collecting irrelevant data. A firm investigating falling soap sales must determine whether cause is price, quality, distribution or competitor promotion. Teachers can deepen understanding of research process through discussion, local case examples and short exercises that require students to apply market research rather than merely memorise definitions."
+          },
+          {
+            "heading": "Data and methods",
+            "body": "Primary data collected firsthand through surveys, interviews, focus groups, observation and experiments. Secondary data already exists in sales records, government statistics, publications and internet sources. Primary data is specific but costly; secondary data is cheap and quick but may be outdated or irrelevant. For everyday life in Nigeria, data and methods matters because sound decisions about market research affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Uses and limitations",
+            "body": "Research helps identify opportunities, understand customers, test products and advertisements, set prices and forecast demand. Limitations include cost, time, respondent bias, poor sampling and rapidly changing market conditions. Research reduces risk but does not guarantee success; judgement still matters. In Nigerian schools and workplaces, applying uses and limitations carefully helps learners connect market research to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Market research",
+            "definition": "Systematic gathering and analysis of information about market."
+          },
+          {
+            "term": "Primary data",
+            "definition": "Data collected firsthand for specific research purpose."
+          },
+          {
+            "term": "Secondary data",
+            "definition": "Existing data collected for another purpose."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A firm wants to know why students reject its snack. Suggest suitable research method.",
+            "steps": [
+              "Survey or focus group with students.",
+              "Primary data reveals taste, price and packaging reasons.",
+              "Analyse findings before changing product."
+            ],
+            "answer": "Student survey or focus group provides primary insight."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Sales records inside firm are example of.",
+          "options": [
+            {
+              "id": "a",
+              "text": "primary data"
+            },
+            {
+              "id": "b",
+              "text": "experiment"
+            },
+            {
+              "id": "c",
+              "text": "secondary data"
+            },
+            {
+              "id": "d",
+              "text": "observation"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Existing records are secondary data."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Focus group is qualitative research method.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "It explores opinions and motivations in depth."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Sample of 600 consumers; 90 refuse interview. How many respond?",
+          "answer_key": {
+            "value": 510
+          },
+          "explanation": "600 − 90 = 510 respondents."
+        }
+      ]
+    },
+    {
+      "class_level": "SS2",
+      "title": "E-marketing and social media",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Digital marketing uses websites, social media, email, search and mobile apps to reach customers interactively. Nigerian brands engage youths on Instagram, TikTok, X and WhatsApp.",
+        "learning_objectives": [
+          "Explain forms of e-marketing.",
+          "State benefits and challenges of social media marketing.",
+          "Explain content, engagement and analytics basics."
+        ],
+        "sections": [
+          {
+            "heading": "Forms of e-marketing",
+            "body": "E-marketing includes website marketing, search engine optimisation, pay-per-click advertising, email marketing, social media marketing, influencer marketing, affiliate marketing and mobile marketing through SMS and apps. WhatsApp business catalogues help small Nigerian traders display products and chat with customers directly. For everyday life in Nigeria, forms of e-marketing matters because sound decisions about e-marketing and social media affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Benefits and challenges",
+            "body": "Benefits include precise targeting, lower cost than television, interactive engagement, measurable results and global reach. Challenges include negative comments spreading quickly, fake followers, data costs, privacy concerns, algorithm changes and need for constant fresh content. Trust and prompt customer service remain essential. For everyday life in Nigeria, benefits and challenges matters because sound decisions about e-marketing and social media affect families, businesses, communities and public institutions in practical and measurable ways."
+          },
+          {
+            "heading": "Content and analytics",
+            "body": "Effective content educates, entertains or solves problems rather than only selling, using videos, stories, testimonials and live sessions. Analytics track reach, engagement, clicks, conversions and cost per acquisition, guiding budget allocation. Marketers test headlines, images and posting times to improve performance. Linking content and analytics to current Nigerian experience makes e-marketing and social media easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "E-marketing",
+            "definition": "Using digital channels to promote products and engage customers."
+          },
+          {
+            "term": "Influencer marketing",
+            "definition": "Using popular online personalities to promote products."
+          },
+          {
+            "term": "Conversion rate",
+            "definition": "Percentage of visitors who take desired action such as buying."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "An online advert gets 20,000 views, 1,000 clicks and 50 purchases. Calculate click and conversion rates.",
+            "steps": [
+              "Click rate is 1,000 divided by 20,000, equal to 5 percent.",
+              "Conversion from clicks is 50 divided by 1,000, equal to 5 percent.",
+              "Overall conversion is 0.25 percent of views."
+            ],
+            "answer": "Click rate 5 percent; click-to-purchase conversion 5 percent."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which metric measures percentage of visitors buying?",
+          "options": [
+            {
+              "id": "a",
+              "text": "reach"
+            },
+            {
+              "id": "b",
+              "text": "impressions"
+            },
+            {
+              "id": "c",
+              "text": "followers"
+            },
+            {
+              "id": "d",
+              "text": "conversion rate"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Conversion rate tracks desired action."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Social media marketing allows two-way interaction with customers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Customers comment, share and message brands directly."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Email sent to 5,000 people; 750 open it. What is open rate in percent?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "750 ÷ 5,000 × 100 = 15 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Marketing planning and strategy",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Marketing plan translates objectives into actions, budgets and controls. Strategic planning aligns firm strengths with market opportunities for long-term survival in competitive Nigerian environment.",
+        "learning_objectives": [
+          "Explain marketing planning process and plan contents.",
+          "Distinguish strategic, tactical and operational plans.",
+          "Explain setting SMART marketing objectives."
+        ],
+        "sections": [
+          {
+            "heading": "Planning process",
+            "body": "Marketing planning involves analysing situation, setting objectives, developing strategies, implementing programmes and controlling performance. Situation analysis examines market, customers, competitors and firm resources. Strategies cover target market and marketing mix; implementation assigns responsibilities, timelines and budgets. A useful revision approach for planning process is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of marketing planning and strategy."
+          },
+          {
+            "heading": "Plan contents and levels",
+            "body": "Marketing plan contains executive summary, situation analysis, objectives, strategies, action programmes, budgets and controls. Strategic plans are long-term corporate direction; tactical plans are medium-term departmental actions; operational plans are short-term detailed activities. Plans must be flexible to respond to economic and competitor changes. Teachers can deepen understanding of plan contents and levels through discussion, local case examples and short exercises that require students to apply marketing planning and strategy rather than merely memorise definitions."
+          },
+          {
+            "heading": "SMART objectives",
+            "body": "Marketing objectives should be specific, measurable, achievable, relevant and time-bound, such as increasing market share from 15 to 20 percent within one year. Vague objectives like sell more cannot guide action or evaluation. Objectives should align with overall company goals and available resources. Careful note-making on sMART objectives, with headings, examples and key terms, gives learners a reliable revision base for marketing planning and strategy and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Marketing plan",
+            "definition": "Document detailing objectives, strategies, actions, budgets and controls."
+          },
+          {
+            "term": "Strategic planning",
+            "definition": "Long-term planning aligning firm with market opportunities."
+          },
+          {
+            "term": "SMART objective",
+            "definition": "Specific, measurable, achievable, relevant and time-bound objective."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Rewrite vague objective sell more soap as SMART objective.",
+            "steps": [
+              "Specify product and market.",
+              "Set measurable sales increase and time period.",
+              "Example increase soap sales by 20 percent in Lagos within six months."
+            ],
+            "answer": "Increase soap sales by 20 percent in Lagos within six months."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "SMART objectives must be.",
+          "options": [
+            {
+              "id": "a",
+              "text": "measurable and time-bound"
+            },
+            {
+              "id": "b",
+              "text": "vague and general"
+            },
+            {
+              "id": "c",
+              "text": "unachievable always"
+            },
+            {
+              "id": "d",
+              "text": "secret from staff"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Measurability enables evaluation."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Marketing plan includes budgets and controls.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Plans allocate resources and monitor performance."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Market share target rises from 18 to 24 percent. By how many percentage points?",
+          "answer_key": {
+            "value": 6
+          },
+          "explanation": "24 − 18 = 6 percentage points."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "SWOT and competitor analysis",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "SWOT analysis examines internal strengths and weaknesses and external opportunities and threats. Competitor analysis reveals rivals' strategies so firm can differentiate and defend market position.",
+        "learning_objectives": [
+          "Conduct SWOT analysis for a business.",
+          "Explain competitor analysis and competitive advantage.",
+          "Develop strategies from SWOT findings."
+        ],
+        "sections": [
+          {
+            "heading": "SWOT components",
+            "body": "Strengths and weaknesses are internal factors such as brand reputation, skilled staff, high costs or weak distribution. Opportunities and threats are external: growing demand, new technology, rising competition, regulation or economic downturn. Honest assessment avoids overestimating strengths and ignoring weaknesses. Linking sWOT components to current Nigerian experience makes sWOT and competitor analysis easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Competitor analysis",
+            "body": "Competitor analysis identifies direct and indirect rivals, their products, prices, distribution, promotion, strengths and likely reactions. Sources include advertisements, websites, customer feedback, trade fairs and salesforce reports. Understanding competitors helps firm find gaps and avoid head-on battles it cannot win. Careful note-making on competitor analysis, with headings, examples and key terms, gives learners a reliable revision base for sWOT and competitor analysis and builds confidence for class tests and final examinations."
+          },
+          {
+            "heading": "Strategy development",
+            "body": "Strategies match strengths to opportunities, correct weaknesses blocking opportunities, use strengths against threats and minimise weaknesses exposed to threats. A Nigerian bakery with strong local brand but weak delivery can partner with logistics riders to exploit online ordering opportunity. Teachers can deepen understanding of strategy development through discussion, local case examples and short exercises that require students to apply sWOT and competitor analysis rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "SWOT analysis",
+            "definition": "Analysis of strengths, weaknesses, opportunities and threats."
+          },
+          {
+            "term": "Competitive advantage",
+            "definition": "Superior value offered relative to competitors."
+          },
+          {
+            "term": "Direct competitor",
+            "definition": "Firm offering similar product to same target market."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Classify: strong brand, high production cost, growing online demand, new foreign competitor.",
+            "steps": [
+              "Strong brand is strength, high cost is weakness.",
+              "Growing online demand is opportunity.",
+              "New foreign competitor is threat."
+            ],
+            "answer": "Strength, weakness, opportunity and threat respectively."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Weak distribution network is example of.",
+          "options": [
+            {
+              "id": "a",
+              "text": "opportunity"
+            },
+            {
+              "id": "b",
+              "text": "weakness"
+            },
+            {
+              "id": "c",
+              "text": "threat"
+            },
+            {
+              "id": "d",
+              "text": "strength"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Internal limitation is weakness."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Opportunities and threats are external factors.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "They arise outside firm control."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Firm has 5 strengths, 3 weaknesses, 4 opportunities, 2 threats listed. How many SWOT factors in total?",
+          "answer_key": {
+            "value": 14
+          },
+          "explanation": "5 + 3 + 4 + 2 = 14 factors."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Services marketing and customer satisfaction",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Satisfied customers return, recommend and forgive occasional mistakes. Service firms must manage quality gaps between customer expectations and actual delivery.",
+        "learning_objectives": [
+          "Explain customer satisfaction and loyalty.",
+          "Identify service quality dimensions.",
+          "Explain handling complaints and service recovery."
+        ],
+        "sections": [
+          {
+            "heading": "Satisfaction and loyalty",
+            "body": "Customer satisfaction results when perceived performance meets or exceeds expectations. Satisfied customers show loyalty through repeat purchase, resistance to competitor offers and positive word of mouth. Dissatisfied customers may switch silently or spread negative reviews, especially on social media. In Nigerian schools and workplaces, applying satisfaction and loyalty carefully helps learners connect services marketing and customer satisfaction to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Service quality dimensions",
+            "body": "Service quality dimensions include reliability, responsiveness, assurance, empathy and tangibles. Reliability means performing promised service accurately; responsiveness means prompt help; assurance means staff knowledge and courtesy inspiring trust; empathy means caring individual attention; tangibles are physical facilities and appearance. When answering WAEC-style questions on service quality dimensions, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in services marketing and customer satisfaction."
+          },
+          {
+            "heading": "Complaints and recovery",
+            "body": "Complaints provide feedback and chance to recover service through apology, correction, compensation and follow-up. Well-handled failure can increase loyalty, known as service recovery paradox. Firms should make complaining easy, train frontline staff to resolve problems and analyse complaint patterns to fix root causes. In Nigerian schools and workplaces, applying complaints and recovery carefully helps learners connect services marketing and customer satisfaction to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Customer loyalty",
+            "definition": "Commitment to repurchase and recommend despite competitor offers."
+          },
+          {
+            "term": "Service quality",
+            "definition": "Degree to which service meets customer expectations."
+          },
+          {
+            "term": "Service recovery",
+            "definition": "Actions taken to correct service failure and restore satisfaction."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A bank customer waits long and receives wrong debit. Suggest service recovery steps.",
+            "steps": [
+              "Apologise and listen empathetically.",
+              "Reverse wrong debit promptly and explain cause.",
+              "Follow up to confirm resolution and prevent recurrence."
+            ],
+            "answer": "Apology, prompt correction and follow-up restore trust."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Reliability in service quality means.",
+          "options": [
+            {
+              "id": "a",
+              "text": "beautiful building only"
+            },
+            {
+              "id": "b",
+              "text": "low price only"
+            },
+            {
+              "id": "c",
+              "text": "performing promised service accurately"
+            },
+            {
+              "id": "d",
+              "text": "advertising frequently"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "Reliability is dependable performance."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Satisfied customers are more likely to recommend firm.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Positive word of mouth follows satisfaction."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Survey of 800 customers; 680 satisfied. What is satisfaction rate in percent?",
+          "answer_key": {
+            "value": 85
+          },
+          "explanation": "680 ÷ 800 × 100 = 85 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Retail and wholesale marketing",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Retailers and wholesalers perform marketing functions beyond selling: assortment, information, credit and location convenience. Modern retail in Nigeria blends open markets, supermarkets and online stores.",
+        "learning_objectives": [
+          "Explain marketing functions of retailers and wholesalers.",
+          "Distinguish retail formats and trends.",
+          "Evaluate challenges facing Nigerian retailers."
+        ],
+        "sections": [
+          {
+            "heading": "Functions",
+            "body": "Retailers provide assortment, break bulk, offer location convenience, information, credit and after-sales service. Wholesalers assemble goods from producers, store, finance retailers, provide market information and bear risk. Both add value by making products available in right quantities, places and times. Students should note common misconceptions about functions, compare similar concepts carefully and practise explaining retail and wholesale marketing with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Retail formats",
+            "body": "Formats include open market stalls, kiosks, convenience stores, supermarkets, department stores, specialty shops, chain stores, franchises and online retailers. Nigerian retail trends include modern malls, e-commerce, mobile payments, private labels and experiential shopping, coexisting with traditional markets serving price-sensitive customers. A useful revision approach for retail formats is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of retail and wholesale marketing."
+          },
+          {
+            "heading": "Challenges",
+            "body": "Challenges include high rent, unreliable power requiring generators, multiple taxation, theft, counterfeit goods, supply chain disruption and changing consumer income. Retailers respond with inventory technology, loyalty programmes, local sourcing, smaller pack sizes and online ordering with pickup options. Linking challenges to current Nigerian experience makes retail and wholesale marketing easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Retail marketing",
+            "definition": "Activities of selling goods and services to final consumers."
+          },
+          {
+            "term": "Franchising",
+            "definition": "Granting right to operate business using franchisor brand and system."
+          },
+          {
+            "term": "Private label",
+            "definition": "Retailer's own brand products."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Why do supermarkets introduce private label products?",
+            "steps": [
+              "Higher margins than manufacturer brands.",
+              "Differentiation and customer loyalty.",
+              "Control over quality and pricing."
+            ],
+            "answer": "Private labels improve margin and differentiation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Franchisee operates business using.",
+          "options": [
+            {
+              "id": "a",
+              "text": "own unknown brand only"
+            },
+            {
+              "id": "b",
+              "text": "government brand"
+            },
+            {
+              "id": "c",
+              "text": "competitor brand"
+            },
+            {
+              "id": "d",
+              "text": "franchisor brand and system"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "Franchising licenses brand and methods."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Wholesalers provide credit to retailers.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Credit is key wholesale function."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Retailer stocks 1,500 items; 225 are private label. What percentage are private label?",
+          "answer_key": {
+            "value": 15
+          },
+          "explanation": "225 ÷ 1,500 × 100 = 15 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "International marketing and exporting",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Exporting Nigerian products requires adapting to foreign tastes, standards, languages and regulations. International marketing expands markets but increases risk and complexity.",
+        "learning_objectives": [
+          "Explain reasons for international marketing.",
+          "Distinguish market entry modes.",
+          "Identify export documentation and adaptation needs."
+        ],
+        "sections": [
+          {
+            "heading": "Reasons and challenges",
+            "body": "Firms enter foreign markets to increase sales, spread risk, use excess capacity, follow customers abroad and gain prestige. Challenges include cultural differences, language, legal requirements, currency risk, tariffs, logistics and political instability. Researching target market prevents costly mistakes. A useful revision approach for reasons and challenges is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of international marketing and exporting."
+          },
+          {
+            "heading": "Entry modes",
+            "body": "Entry modes include indirect exporting through agents, direct exporting, licensing foreign producer, franchising, joint venture with local partner and wholly owned subsidiary. Choice balances control, investment, risk and speed. Small Nigerian exporters often start indirect through export houses or diaspora distributors. Students should note common misconceptions about entry modes, compare similar concepts carefully and practise explaining international marketing and exporting with clear examples before attempting timed examination questions."
+          },
+          {
+            "heading": "Adaptation and documents",
+            "body": "Product, packaging, labelling, price and promotion may need adaptation to foreign standards and tastes, such as language, sizes, voltage and religious requirements. Export documents include commercial invoice, packing list, certificate of origin, bill of lading and quality certificates. Meeting standards opens premium markets. In Nigerian schools and workplaces, applying adaptation and documents carefully helps learners connect international marketing and exporting to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "International marketing",
+            "definition": "Marketing activities across national boundaries."
+          },
+          {
+            "term": "Licensing",
+            "definition": "Granting foreign firm right to produce or sell product for royalty."
+          },
+          {
+            "term": "Joint venture",
+            "definition": "Partnership with foreign firm to operate in its market."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A Nigerian snack maker wants low-risk entry into Ghana. Suggest entry mode and reason.",
+            "steps": [
+              "Indirect or direct exporting through distributor.",
+              "Low investment and risk.",
+              "Learn market before deeper commitment."
+            ],
+            "answer": "Exporting through distributor offers low-risk entry."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Licensing involves granting right to use.",
+          "options": [
+            {
+              "id": "a",
+              "text": "brand or technology for royalty"
+            },
+            {
+              "id": "b",
+              "text": "government office"
+            },
+            {
+              "id": "c",
+              "text": "customs warehouse"
+            },
+            {
+              "id": "d",
+              "text": "competitor customers"
+            }
+          ],
+          "answer_key": {
+            "value": "a"
+          },
+          "explanation": "Licensee pays royalty for rights."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Product adaptation may be needed for foreign standards.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Tastes, laws and usage differ across countries."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Export sales rise from ₦40 million to ₦52 million. What is percentage increase?",
+          "answer_key": {
+            "value": 30
+          },
+          "explanation": "12 ÷ 40 × 100 = 30 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Marketing ethics and consumer protection",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Ethical marketing builds trust and long-term profit, while deception, fake products and exploitative pricing destroy reputation and invite sanctions. Consumers deserve safety, honesty and fair treatment.",
+        "learning_objectives": [
+          "Explain ethical issues in marketing.",
+          "State consumer rights and protection agencies.",
+          "Suggest ethical marketing practices for Nigerian firms."
+        ],
+        "sections": [
+          {
+            "heading": "Ethical issues",
+            "body": "Ethical issues include false advertising, bait-and-switch, fake and substandard products, price gouging during scarcity, targeting vulnerable children with unhealthy products, invasion of privacy through data misuse and environmental harm from packaging. Short-term gains from deception destroy brand trust. A useful revision approach for ethical issues is to state the main idea in your own words, give a Nigerian example, and check how it links with the wider topic of marketing ethics and consumer protection."
+          },
+          {
+            "heading": "Consumer rights and agencies",
+            "body": "Consumers have rights to safety, information, choice, be heard, redress and healthy environment. Agencies include Federal Competition and Consumer Protection Commission, NAFDAC, Standards Organisation of Nigeria and advertising regulatory bodies. Courts and consumer associations also protect buyers. In Nigerian schools and workplaces, applying consumer rights and agencies carefully helps learners connect marketing ethics and consumer protection to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Ethical practices",
+            "body": "Ethical firms provide accurate labels, honour warranties, avoid misleading claims, protect customer data, price fairly, recall unsafe products and support community welfare. Corporate social responsibility, such as scholarships and clean water projects, should complement, not substitute for, honest core business practices. Students should note common misconceptions about ethical practices, compare similar concepts carefully and practise explaining marketing ethics and consumer protection with clear examples before attempting timed examination questions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Marketing ethics",
+            "definition": "Moral principles guiding marketing decisions and behaviour."
+          },
+          {
+            "term": "Bait-and-switch",
+            "definition": "Advertising low price to attract buyers then pushing expensive alternative."
+          },
+          {
+            "term": "Corporate social responsibility",
+            "definition": "Business commitment to society welfare beyond profit."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "During scarcity, a trader triples price of essential medicine. Discuss ethical concern.",
+            "steps": [
+              "Exploits vulnerable consumers in emergency.",
+              "Damages trust and invites regulation.",
+              "Fair pricing and rationing are ethical alternatives."
+            ],
+            "answer": "Price gouging during scarcity is unethical exploitation."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "False advertising violates consumer right to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "choice only"
+            },
+            {
+              "id": "b",
+              "text": "information"
+            },
+            {
+              "id": "c",
+              "text": "safety only"
+            },
+            {
+              "id": "d",
+              "text": "redress only"
+            }
+          ],
+          "answer_key": {
+            "value": "b"
+          },
+          "explanation": "Consumers deserve truthful information."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Ethical marketing builds long-term trust.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Honesty sustains reputation and loyalty."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Company recalls 2,400 defective units; 1,950 returned. How many remain outstanding?",
+          "answer_key": {
+            "value": 450
+          },
+          "explanation": "2,400 − 1,950 = 450 units."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Customer relationship management and service quality",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Acquiring new customers costs more than retaining existing ones. Customer relationship management uses data and personalised service to build profitable long-term relationships.",
+        "learning_objectives": [
+          "Explain customer relationship management and its benefits.",
+          "Identify CRM tools and customer data uses.",
+          "Explain measuring customer lifetime value and retention."
+        ],
+        "sections": [
+          {
+            "heading": "CRM meaning and benefits",
+            "body": "Customer relationship management is strategy and technology for managing interactions with current and potential customers to improve satisfaction, retention and profitability. Benefits include personalised offers, faster service, cross-selling, reduced churn and better product development from customer feedback. When answering WAEC-style questions on cRM meaning and benefits, define key terms first, support each point with a relevant example and avoid mixing it up with related ideas in customer relationship management and service quality."
+          },
+          {
+            "heading": "Tools and data",
+            "body": "CRM tools include customer databases, loyalty programmes, call centres, email and social media engagement, salesforce automation and analytics. Data on purchase history, preferences and complaints must be collected with consent and protected under data protection law. Nigerian banks and telecoms use CRM for targeted offers. Teachers can deepen understanding of tools and data through discussion, local case examples and short exercises that require students to apply customer relationship management and service quality rather than merely memorise definitions."
+          },
+          {
+            "heading": "Lifetime value and retention",
+            "body": "Customer lifetime value estimates total profit from customer over relationship duration. Retention rate measures percentage customers kept over period. Small improvement in retention greatly increases profit because loyal customers buy more, cost less to serve and refer others. Firms should identify and nurture valuable segments. Careful note-making on lifetime value and retention, with headings, examples and key terms, gives learners a reliable revision base for customer relationship management and service quality and builds confidence for class tests and final examinations."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Customer relationship management",
+            "definition": "Strategy and systems for managing customer interactions to build loyalty."
+          },
+          {
+            "term": "Customer lifetime value",
+            "definition": "Estimated total profit from customer over relationship."
+          },
+          {
+            "term": "Churn rate",
+            "definition": "Percentage of customers lost over a period."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "A telecom firm offers loyal customers data bonuses based on usage history. How does this reflect CRM?",
+            "steps": [
+              "Uses customer data to personalise offer.",
+              "Rewards loyalty to improve retention.",
+              "Builds long-term relationship beyond single sale."
+            ],
+            "answer": "Personalised loyalty offer demonstrates CRM."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "CRM mainly helps a firm to.",
+          "options": [
+            {
+              "id": "a",
+              "text": "avoid all customer contact"
+            },
+            {
+              "id": "b",
+              "text": "increase churn"
+            },
+            {
+              "id": "c",
+              "text": "build profitable long-term customer relationships"
+            },
+            {
+              "id": "d",
+              "text": "hide customer data from service staff"
+            }
+          ],
+          "answer_key": {
+            "value": "c"
+          },
+          "explanation": "CRM manages interactions to improve satisfaction and retention."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Retaining customers is generally cheaper than acquiring new ones.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Acquisition costs exceed retention costs."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Firm starts year with 10,000 customers and retains 8,500. What is retention rate in percent?",
+          "answer_key": {
+            "value": 85
+          },
+          "explanation": "8,500 ÷ 10,000 × 100 = 85 percent."
+        }
+      ]
+    },
+    {
+      "class_level": "SS3",
+      "title": "Marketing careers, entrepreneurship and digital analytics",
+      "content": {
+        "label": "AI-drafted, unofficial, not NERDC-authorised",
+        "intro": "Marketing offers careers in sales, advertising, research, digital media, brand management and entrepreneurship. Digital analytics skills increasingly determine employability and business success.",
+        "learning_objectives": [
+          "Identify marketing career opportunities and required skills.",
+          "Explain entrepreneurship opportunities in marketing services.",
+          "Explain digital analytics metrics and decision use."
+        ],
+        "sections": [
+          {
+            "heading": "Careers and skills",
+            "body": "Careers include sales representative, brand manager, market researcher, advertising executive, public relations officer, digital marketer, product manager and retail manager. Required skills include communication, creativity, analytical thinking, digital literacy, customer empathy and integrity. Professional bodies and certifications enhance credibility. Linking careers and skills to current Nigerian experience makes marketing careers, entrepreneurship and digital analytics easier to remember, because abstract ideas become concrete when tied to familiar people, places and institutions."
+          },
+          {
+            "heading": "Entrepreneurship opportunities",
+            "body": "Entrepreneurs can start marketing agencies, content creation studios, market research firms, e-commerce stores, logistics and delivery services, event marketing and social media management for small businesses. Low startup cost of digital services suits Nigerian youths with skills, smartphone and internet access. In Nigerian schools and workplaces, applying entrepreneurship opportunities carefully helps learners connect marketing careers, entrepreneurship and digital analytics to real decisions, avoid common errors and explain their reasoning clearly in examinations and practical tasks."
+          },
+          {
+            "heading": "Digital analytics",
+            "body": "Analytics metrics include traffic, engagement rate, click-through rate, conversion rate, cost per acquisition, return on advertising spend and customer lifetime value. Data guides budget allocation, content improvement and audience targeting. Marketers must interpret metrics in business context, not chase vanity followers without sales. Teachers can deepen understanding of digital analytics through discussion, local case examples and short exercises that require students to apply marketing careers, entrepreneurship and digital analytics rather than merely memorise definitions."
+          }
+        ],
+        "key_terms": [
+          {
+            "term": "Brand manager",
+            "definition": "Person responsible for developing and promoting a brand."
+          },
+          {
+            "term": "Return on advertising spend",
+            "definition": "Revenue generated per naira spent on advertising."
+          },
+          {
+            "term": "Cost per acquisition",
+            "definition": "Marketing cost divided by number of new customers acquired."
+          }
+        ],
+        "worked_examples": [
+          {
+            "title": "Worked example",
+            "problem": "Campaign spends ₦500,000, gains 250 customers and ₦2,000,000 revenue. Calculate cost per acquisition and return on ad spend.",
+            "steps": [
+              "Cost per acquisition equals 500,000 divided by 250, equal to ₦2,000.",
+              "Return on ad spend equals revenue divided by spend.",
+              "2,000,000 divided by 500,000 equals 4 to 1."
+            ],
+            "answer": "Cost per acquisition ₦2,000; return on ad spend 4:1."
+          }
+        ]
+      },
+      "practice_questions": [
+        {
+          "question_type": "single_choice",
+          "prompt": "Which metric shows revenue per advertising naira?",
+          "options": [
+            {
+              "id": "a",
+              "text": "reach"
+            },
+            {
+              "id": "b",
+              "text": "impressions"
+            },
+            {
+              "id": "c",
+              "text": "followers"
+            },
+            {
+              "id": "d",
+              "text": "return on advertising spend"
+            }
+          ],
+          "answer_key": {
+            "value": "d"
+          },
+          "explanation": "ROAS measures revenue efficiency."
+        },
+        {
+          "question_type": "true_false",
+          "prompt": "True or false: Digital skills improve marketing employability.",
+          "answer_key": {
+            "value": "true"
+          },
+          "explanation": "Employers demand analytics and social media competence."
+        },
+        {
+          "question_type": "numeric",
+          "prompt": "Website visits 40,000, purchases 800. What is conversion rate in percent?",
+          "answer_key": {
+            "value": 2
+          },
+          "explanation": "800 ÷ 40,000 × 100 = 2 percent."
+        }
+      ]
+    }
+  ]
+}

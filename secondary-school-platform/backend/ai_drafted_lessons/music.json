@@ -1,0 +1,2335 @@
+{
+ "label": "AI-drafted, unofficial, not NERDC-authorised",
+ "subject": "Music",
+ "subject_slug": "music",
+ "lessons": [
+  {
+   "class_level": "SS1",
+   "title": "Meaning, branches and careers in music",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Music organises sound in time through melody, rhythm, harmony and timbre to express, worship, celebrate, teach and entertain.",
+    "learning_objectives": [
+     "Explain the main ideas in meaning, branches and careers in music using correct subject vocabulary.",
+     "Apply meaning, branches and careers in music to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on meaning, branches and careers in music with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Elements of music",
+      "body": "Melody is tune, rhythm pattern of durations, harmony simultaneous notes, timbre tone colour, dynamics loudness, tempo speed, texture layers, and form structure. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Branches",
+      "body": "Performance, composition, theory, musicology, education, production and therapy are branches. Nigerian music includes traditional, religious, popular and art music. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Careers",
+      "body": "Performers, composers, teachers, producers, sound engineers, DJs, choir directors, instrument makers and music journalists build careers, often combining skills. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Melody",
+      "definition": "Sequence of pitched notes forming tune."
+     },
+     {
+      "term": "Timbre",
+      "definition": "Tone colour distinguishing sounds."
+     },
+     {
+      "term": "Dynamics",
+      "definition": "Loudness or softness of music."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Two instruments play same note but sound different. Which element explains?",
+      "steps": [
+       "Pitch same, timbre differs.",
+       "Instrument construction affects tone colour.",
+       "Dynamics may also differ."
+      ],
+      "answer": "Timbre distinguishes instruments."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Which element is speed of music?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Tempo"
+      },
+      {
+       "id": "b",
+       "text": "Timbre"
+      },
+      {
+       "id": "c",
+       "text": "Harmony"
+      },
+      {
+       "id": "d",
+       "text": "Form"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Tempo is speed."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Music careers are only performing on stage.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "Teaching, production, therapy and more exist."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Choir has 12 sopranos, 10 altos, 8 tenors, 6 basses. Total singers?",
+     "answer_key": {
+      "value": 36
+     },
+     "explanation": "12+10+8+6=36 singers."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Sound, pitch and staff notation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Staff notation records pitch and duration so music can be read, shared and preserved across generations.",
+    "learning_objectives": [
+     "Explain the main ideas in sound, pitch and staff notation using correct subject vocabulary.",
+     "Apply sound, pitch and staff notation to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on sound, pitch and staff notation with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Sound and pitch",
+      "body": "Sound from vibration; pitch depends on frequency, higher frequency higher pitch. Musical notes named A-G repeat in octaves. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Staff, clefs and notes",
+      "body": "Five-line staff with treble/bass clefs locates pitches. Lines/spaces, ledger lines, note heads, stems, beams and flags show pitch/duration. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Accidentals",
+      "body": "Sharps raise, flats lower, naturals cancel by semitone. Key signatures apply accidentals throughout piece unless cancelled. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Pitch",
+      "definition": "Highness or lowness of sound."
+     },
+     {
+      "term": "Clef",
+      "definition": "Symbol fixing pitch of staff lines."
+     },
+     {
+      "term": "Ledger line",
+      "definition": "Short line extending staff."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Note on first ledger line below treble staff is?",
+      "steps": [
+       "Middle C sits below treble staff.",
+       "Ledger line through note.",
+       "Pitch is C4."
+      ],
+      "answer": "Middle C."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sharp sign raises pitch by",
+     "options": [
+      {
+       "id": "a",
+       "text": "tone"
+      },
+      {
+       "id": "b",
+       "text": "octave"
+      },
+      {
+       "id": "c",
+       "text": "fourth"
+      },
+      {
+       "id": "d",
+       "text": "semitone"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Sharp raises semitone."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Bass clef suits low pitches.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "It centres lower range."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Octave contains how many semitones?",
+     "answer_key": {
+      "value": 12
+     },
+     "explanation": "12 semitones per octave."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Rhythm, metre and time signatures",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Rhythm patterns durations against regular beat; metre groups beats, shown by time signature.",
+    "learning_objectives": [
+     "Explain the main ideas in rhythm, metre and time signatures using correct subject vocabulary.",
+     "Apply rhythm, metre and time signatures to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on rhythm, metre and time signatures with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Note values",
+      "body": "Semibreve whole note, minim half, crotchet quarter, quaver eighth, semiquaver sixteenth. Dots add half value; ties join durations. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Time signatures",
+      "body": "Top number beats per bar, bottom note value of beat. 4/4 four crotchet beats; 3/4 waltz; 6/8 compound two dotted beats. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Syncopation and polyrhythm",
+      "body": "Syncopation accents off-beats; African polyrhythm layers contrasting rhythms, e.g. bell pattern against drums, creating dance energy. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Metre",
+      "definition": "Grouping of beats into bars."
+     },
+     {
+      "term": "Syncopation",
+      "definition": "Accent on normally weak beat/off-beat."
+     },
+     {
+      "term": "Polyrhythm",
+      "definition": "Simultaneous contrasting rhythms."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Bar in 3/4 has minim + crotchet. Complete?",
+      "steps": [
+       "Minim 2 beats + crotchet 1 =3.",
+       "Bar complete.",
+       "No rest needed."
+      ],
+      "answer": "Complete bar."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "In 4/4, minim lasts how many crotchet beats?",
+     "options": [
+      {
+       "id": "a",
+       "text": "3"
+      },
+      {
+       "id": "b",
+       "text": "4"
+      },
+      {
+       "id": "c",
+       "text": "1"
+      },
+      {
+       "id": "d",
+       "text": "2"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Minim equals two crotchets."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Dotted note adds half its value.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Dot extends duration by half."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Quavers in one semibreve: how many?",
+     "answer_key": {
+      "value": 8
+     },
+     "explanation": "Semibreve = 8 quavers."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Major scales and scale degrees",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Major scale pattern tone-tone-semitone-tone-tone-tone-semitone creates bright sound central to many songs.",
+    "learning_objectives": [
+     "Explain the main ideas in major scales and scale degrees using correct subject vocabulary.",
+     "Apply major scales and scale degrees to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on major scales and scale degrees with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Construction",
+      "body": "C major uses white keys C-D-E-F-G-A-B-C. Other majors need sharps/flats to preserve pattern, e.g. G major F sharp. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Scale degrees",
+      "body": "Tonic 1 home, supertonic 2, mediant 3, subdominant 4, dominant 5, submediant 6, leading note 7 pulling to tonic. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Singing and playing scales",
+      "body": "Sing with sol-fa doh-re-mi, play evenly, listen intonation, practise ascending/descending and in thirds for musicianship. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Tonic",
+      "definition": "First/home note of scale."
+     },
+     {
+      "term": "Leading note",
+      "definition": "Seventh degree pulling to tonic."
+     },
+     {
+      "term": "Semitone",
+      "definition": "Smallest pitch step in Western scale."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Build G major scale ascending.",
+      "steps": [
+       "Pattern T-T-S-T-T-T-S.",
+       "G A B C D E F# G.",
+       "F# preserves final semitone."
+      ],
+      "answer": "G A B C D E F# G."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Major scale semitones occur between degrees",
+     "options": [
+      {
+       "id": "a",
+       "text": "4-5 only"
+      },
+      {
+       "id": "b",
+       "text": "3-4 and 7-8"
+      },
+      {
+       "id": "c",
+       "text": "1-2 and 5-6"
+      },
+      {
+       "id": "d",
+       "text": "2-3 and 6-7"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Pattern places semitones there."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: C major has no sharps/flats.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "All white keys."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Scale degrees from tonic to octave inclusive count?",
+     "answer_key": {
+      "value": 8
+     },
+     "explanation": "Degrees 1 to 8."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Intervals: measuring pitch distance",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Interval is distance between two notes, named by number and quality: unison, second, third, up to octave.",
+    "learning_objectives": [
+     "Explain the main ideas in intervals: measuring pitch distance using correct subject vocabulary.",
+     "Apply intervals: measuring pitch distance to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on intervals: measuring pitch distance with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Number and quality",
+      "body": "Count letter names inclusive for number; semitones determine major/minor/perfect. C-E major third, C-Eb minor third, C-G perfect fifth. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Melodic and harmonic intervals",
+      "body": "Melodic intervals sound successively, harmonic simultaneously. Ear training links intervals to familiar songs. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Inversion",
+      "body": "Inverting interval moves lower note up octave; number adds to nine, major becomes minor, perfect stays perfect. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Interval",
+      "definition": "Distance between two pitches."
+     },
+     {
+      "term": "Perfect fifth",
+      "definition": "Interval of seven semitones, e.g. C-G."
+     },
+     {
+      "term": "Inversion",
+      "definition": "Reversing order of interval notes."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Interval C up to G is?",
+      "steps": [
+       "Count C-D-E-F-G = fifth.",
+       "Seven semitones = perfect.",
+       "Perfect fifth."
+      ],
+      "answer": "Perfect fifth."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "C to Eb is",
+     "options": [
+      {
+       "id": "a",
+       "text": "major third"
+      },
+      {
+       "id": "b",
+       "text": "minor third"
+      },
+      {
+       "id": "c",
+       "text": "perfect fourth"
+      },
+      {
+       "id": "d",
+       "text": "major second"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Three semitones, letter count three."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Octave inverts to unison.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "8+1=9 rule."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Semitones in perfect fourth?",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "Perfect fourth = 5 semitones."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Nigerian traditional instruments",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Talking drums, gongs, xylophones, flutes, lutes and rattles carry language, ceremony, dance and identity across Nigerian cultures.",
+    "learning_objectives": [
+     "Explain the main ideas in nigerian traditional instruments using correct subject vocabulary.",
+     "Apply nigerian traditional instruments to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on nigerian traditional instruments with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Membranophones and idiophones",
+      "body": "Drums with membranes: dundun talking drum, bata, ogene gong and shekere rattle. Pitch, rhythm and timbre signal messages and dance steps. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Aerophones and chordophones",
+      "body": "Flutes, horns, algaita oboe, goje fiddle and molo lute produce melody. Materials include wood, calabash, skin, metal and string. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Cultural roles",
+      "body": "Instruments accompany festivals, worship, storytelling, praise singing and rites of passage; master drummers encode proverbs in drum language. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Membranophone",
+      "definition": "Instrument sounding by vibrating membrane."
+     },
+     {
+      "term": "Idiophone",
+      "definition": "Instrument body itself vibrates."
+     },
+     {
+      "term": "Talking drum",
+      "definition": "Hourglass drum imitating speech tones."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Dundun drum imitates Yoruba speech how?",
+      "steps": [
+       "Squeezing cords changes pitch.",
+       "Tonal language patterns reproduced.",
+       "Drummer encodes proverbs."
+      ],
+      "answer": "Variable pitch mimics speech tones."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Shekere is classified as",
+     "options": [
+      {
+       "id": "a",
+       "text": "aerophone"
+      },
+      {
+       "id": "b",
+       "text": "chordophone"
+      },
+      {
+       "id": "c",
+       "text": "keyboard"
+      },
+      {
+       "id": "d",
+       "text": "idiophone/rattle"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Beads/gourd vibrate as idiophone."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Traditional instruments have ceremonial roles.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "They mark festivals and rites."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Ensemble: 3 drums, 2 gongs, 1 flute, 4 rattles. Total instruments?",
+     "answer_key": {
+      "value": 10
+     },
+     "explanation": "3+2+1+4=10 instruments."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Singing, voice production and choral skills",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Healthy singing uses breath support, resonance, diction and listening to blend in unison and harmony.",
+    "learning_objectives": [
+     "Explain the main ideas in singing, voice production and choral skills using correct subject vocabulary.",
+     "Apply singing, voice production and choral skills to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on singing, voice production and choral skills with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Voice production",
+      "body": "Diaphragm/abdominal support, relaxed throat, open mouth, forward resonance. Warm up, hydrate, avoid shouting and singing outside range. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Voice types and parts",
+      "body": "Soprano/alto female, tenor/bass male ranges; children's voices unchanged. Choral parts balance melody and harmony. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Diction and blend",
+      "body": "Clear vowels/consonants in English and Nigerian languages, unified vowels, listening across parts, watching conductor for entries/dynamics. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Resonance",
+      "definition": "Amplification of tone in cavities."
+     },
+     {
+      "term": "Blend",
+      "definition": "Voices combining into unified sound."
+     },
+     {
+      "term": "Range",
+      "definition": "Span of pitches singer can produce."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Singer strains on high notes. Advice?",
+      "steps": [
+       "Warm up, support breath, relax jaw.",
+       "Sing within range, transpose song.",
+       "Hydrate, avoid shouting."
+      ],
+      "answer": "Support, relaxation, suitable key."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Highest female voice type is",
+     "options": [
+      {
+       "id": "a",
+       "text": "tenor"
+      },
+      {
+       "id": "b",
+       "text": "bass"
+      },
+      {
+       "id": "c",
+       "text": "alto"
+      },
+      {
+       "id": "d",
+       "text": "soprano"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Soprano highest."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Shouting is good vocal warm-up.",
+     "answer_key": {
+      "value": "false"
+     },
+     "explanation": "It strains vocal folds."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Song in 4 parts, 5 singers each part. Total singers?",
+     "answer_key": {
+      "value": 20
+     },
+     "explanation": "4x5=20 singers."
+    }
+   ]
+  },
+  {
+   "class_level": "SS1",
+   "title": "Listening, appreciation and musical forms in everyday life",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Active listening identifies elements, form, style, instruments and cultural context in music heard daily.",
+    "learning_objectives": [
+     "Explain the main ideas in listening, appreciation and musical forms in everyday life using correct subject vocabulary.",
+     "Apply listening, appreciation and musical forms in everyday life to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on listening, appreciation and musical forms in everyday life with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Listening skills",
+      "body": "Follow melody, beat, bass, harmony, timbre, dynamics and structure; compare sections and recognise repetition/contrast. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Everyday functions",
+      "body": "Music aids worship, celebration, protest, advertising, film emotion, work rhythm and memory. Lyrics and context shape meaning. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Responding critically",
+      "body": "Describe evidence, interpret mood/message, evaluate performance/composition respectfully, support opinion with musical terms. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Texture",
+      "definition": "Layers of sound and their relationship."
+     },
+     {
+      "term": "Form",
+      "definition": "Structure/organisation of music."
+     },
+     {
+      "term": "Context",
+      "definition": "Cultural/historical setting of music."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Advert jingle is short and repetitive. Why?",
+      "steps": [
+       "Memorability for brand.",
+       "Repetition aids recall.",
+       "Simple melody sings easily."
+      ],
+      "answer": "Repetition makes jingle memorable."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Texture describes",
+     "options": [
+      {
+       "id": "a",
+       "text": "pitch"
+      },
+      {
+       "id": "b",
+       "text": "layers of sound"
+      },
+      {
+       "id": "c",
+       "text": "speed"
+      },
+      {
+       "id": "d",
+       "text": "loudness"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Texture is layering."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Music can communicate protest messages.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Songs carry social commentary."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Song sections verse-chorus-verse-chorus-bridge-chorus: chorus count?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "Chorus appears three times."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Minor scales and key signatures",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Minor scales create darker mood; natural, harmonic and melodic forms differ in sixth/seventh degrees.",
+    "learning_objectives": [
+     "Explain the main ideas in minor scales and key signatures using correct subject vocabulary.",
+     "Apply minor scales and key signatures to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on minor scales and key signatures with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Natural minor",
+      "body": "Pattern T-S-T-T-S-T-T, relative minor shares key signature with major a minor third above, e.g. A minor/C major. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Harmonic/melodic minor",
+      "body": "Harmonic raises 7th for leading note; melodic raises 6th/7th ascending, lowers descending in classical practice. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Key signatures",
+      "body": "Order of sharps F C G D A E B; flats B E A D G C F. Identify key from signature and final/tonic emphasis. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Relative minor",
+      "definition": "Minor sharing key signature with major."
+     },
+     {
+      "term": "Harmonic minor",
+      "definition": "Minor with raised seventh degree."
+     },
+     {
+      "term": "Key signature",
+      "definition": "Sharps/flats at staff beginning."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Relative minor of G major?",
+      "steps": [
+       "G major one sharp.",
+       "Minor third below G is E.",
+       "E minor."
+      ],
+      "answer": "E minor."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Harmonic minor raises which degree?",
+     "options": [
+      {
+       "id": "a",
+       "text": "6th"
+      },
+      {
+       "id": "b",
+       "text": "7th"
+      },
+      {
+       "id": "c",
+       "text": "3rd"
+      },
+      {
+       "id": "d",
+       "text": "4th"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Raised seventh creates leading note."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: A natural minor has no sharps/flats.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Relative of C major."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Sharps in D major key signature count?",
+     "answer_key": {
+      "value": 2
+     },
+     "explanation": "F# and C#."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Chords, triads and inversions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Triads stack thirds on scale degrees; primary chords I, IV, V harmonise most simple songs.",
+    "learning_objectives": [
+     "Explain the main ideas in chords, triads and inversions using correct subject vocabulary.",
+     "Apply chords, triads and inversions to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on chords, triads and inversions with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Triad construction",
+      "body": "Root, third, fifth. Major triad major+minor third; minor triad minor+major; diminished minor+minor; augmented major+major. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Primary chords",
+      "body": "In major key I, IV, V are major; ii, iii, vi minor; vii diminished. Cadential V-I gives closure. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Inversions",
+      "body": "First inversion third in bass, second inversion fifth in bass; figured bass 6 and 6/4. Inversions smooth bass line. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Triad",
+      "definition": "Three-note chord of root, third, fifth."
+     },
+     {
+      "term": "Root position",
+      "definition": "Chord with root in bass."
+     },
+     {
+      "term": "Inversion",
+      "definition": "Chord with third/fifth in bass."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Build V chord in C major.",
+      "steps": [
+       "Dominant root G.",
+       "G-B-D triad.",
+       "Major chord."
+      ],
+      "answer": "G-B-D."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Triad consists of root, third and",
+     "options": [
+      {
+       "id": "a",
+       "text": "seventh"
+      },
+      {
+       "id": "b",
+       "text": "ninth"
+      },
+      {
+       "id": "c",
+       "text": "octave"
+      },
+      {
+       "id": "d",
+       "text": "fifth"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Root-third-fifth."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: First inversion has third in bass.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Bass note is chord third."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Notes in four triads total, counting each chord tones?",
+     "answer_key": {
+      "value": 12
+     },
+     "explanation": "4x3=12 chord tones."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Melody writing and phrasing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Good melodies balance repetition, sequence, climax, rhythm and singable range, shaped into phrases like sentences.",
+    "learning_objectives": [
+     "Explain the main ideas in melody writing and phrasing using correct subject vocabulary.",
+     "Apply melody writing and phrasing to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on melody writing and phrasing with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Melodic shape",
+      "body": "Stepwise motion smooth, leaps add excitement then resolve by step. Contour rises to climax and falls to cadence. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Phrases and cadences",
+      "body": "Question phrase ends imperfect, answer perfect cadence. Breathing marks, dynamics and articulation shape phrasing. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Motif and sequence",
+      "body": "Motif short idea repeated/sequenced at different pitch, developed by rhythm/melody variation while retaining identity. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Motif",
+      "definition": "Short recurring musical idea."
+     },
+     {
+      "term": "Sequence",
+      "definition": "Pattern repeated at different pitch."
+     },
+     {
+      "term": "Phrase",
+      "definition": "Musical sentence ending with cadence/breath."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Melody leaps widely every note and is hard to sing. Improve?",
+      "steps": [
+       "Use more stepwise motion.",
+       "Balance leaps with stepwise resolution.",
+       "Limit range, repeat motif."
+      ],
+      "answer": "Stepwise balance and motif repetition."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Question phrase often ends with",
+     "options": [
+      {
+       "id": "a",
+       "text": "silence"
+      },
+      {
+       "id": "b",
+       "text": "repeat"
+      },
+      {
+       "id": "c",
+       "text": "imperfect cadence"
+      },
+      {
+       "id": "d",
+       "text": "perfect cadence"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "It sounds unfinished."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Sequence repeats pattern at different pitch.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "That defines sequence."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Melody range C4 to C5 span in octaves?",
+     "answer_key": {
+      "value": 1
+     },
+     "explanation": "C to next C is one octave."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Harmony, cadences and part writing basics",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Harmony supports melody with chords; cadences punctuate phrases; part writing keeps voices smooth and independent.",
+    "learning_objectives": [
+     "Explain the main ideas in harmony, cadences and part writing basics using correct subject vocabulary.",
+     "Apply harmony, cadences and part writing basics to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on harmony, cadences and part writing basics with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Cadence types",
+      "body": "Perfect V-I final, plagal IV-I amen, imperfect ends on V, interrupted V-vi surprise. Identify by last two chords. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Voice leading",
+      "body": "Keep common notes, move other parts by step, avoid parallel fifths/octaves, resolve leading note to tonic in outer parts. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Harmonising melody",
+      "body": "Choose chords fitting strong beats, bass line purposeful, primary chords first, check melody note is chord tone or passing note. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Cadence",
+      "definition": "Chord progression ending phrase."
+     },
+     {
+      "term": "Voice leading",
+      "definition": "Smooth movement of individual parts."
+     },
+     {
+      "term": "Parallel fifths",
+      "definition": "Consecutive perfect fifths, avoided in strict style."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Chords V-vi at phrase end: cadence?",
+      "steps": [
+       "V expects I.",
+       "vi substitutes unexpectedly.",
+       "Interrupted cadence."
+      ],
+      "answer": "Interrupted cadence."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Perfect cadence is",
+     "options": [
+      {
+       "id": "a",
+       "text": "V-vi"
+      },
+      {
+       "id": "b",
+       "text": "IV-I"
+      },
+      {
+       "id": "c",
+       "text": "V-I"
+      },
+      {
+       "id": "d",
+       "text": "I-V"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Dominant to tonic."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Parallel octaves are avoided in strict part writing.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "They weaken independence."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Cadences in 8 phrases, 2 per phrase end count?",
+     "answer_key": {
+      "value": 8
+     },
+     "explanation": "One cadence per phrase: 8."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Musical forms: binary, ternary, rondo, variation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Form organises repetition and contrast: binary AB, ternary ABA, rondo ABACA, theme and variations.",
+    "learning_objectives": [
+     "Explain the main ideas in musical forms: binary, ternary, rondo, variation using correct subject vocabulary.",
+     "Apply musical forms: binary, ternary, rondo, variation to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on musical forms: binary, ternary, rondo, variation with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Binary and ternary",
+      "body": "Binary two sections, often A then B with repeats; ternary ABA return of opening after contrasting middle, common in songs/minuets. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Rondo and variation",
+      "body": "Rondo refrain returns between episodes ABACA. Variation keeps theme recognisable while changing rhythm, harmony, texture or ornament. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Strophic and through-composed",
+      "body": "Strophic songs repeat music for verses; through-composed changes music continuously following text, as in some art songs. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Binary form",
+      "definition": "Two-section form AB."
+     },
+     {
+      "term": "Ternary form",
+      "definition": "Three-section form ABA."
+     },
+     {
+      "term": "Rondo",
+      "definition": "Refrain alternating with episodes."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Form ABACA is?",
+      "steps": [
+       "Refrain A returns.",
+       "Episodes B and C contrast.",
+       "Rondo form."
+      ],
+      "answer": "Rondo."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Ternary form pattern is",
+     "options": [
+      {
+       "id": "a",
+       "text": "AB"
+      },
+      {
+       "id": "b",
+       "text": "ABA"
+      },
+      {
+       "id": "c",
+       "text": "ABACA"
+      },
+      {
+       "id": "d",
+       "text": "AAAA"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "ABA return structure."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Strophic song repeats music for verses.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Same tune, new words."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Rondo ABACA sections count?",
+     "answer_key": {
+      "value": 5
+     },
+     "explanation": "A-B-A-C-A = 5 sections."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "African and Nigerian popular music styles",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Highlife, jùjú, fújì, Afrobeat, hip-hop and gospel blend indigenous rhythms, languages and global instruments.",
+    "learning_objectives": [
+     "Explain the main ideas in african and nigerian popular music styles using correct subject vocabulary.",
+     "Apply african and nigerian popular music styles to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on african and nigerian popular music styles with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Highlife and jùjú",
+      "body": "Highlife mixes Ghanaian/Nigerian dance rhythms, guitars, horns; jùjú uses talking drums, guitars, praise singing in Yoruba social events. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Afrobeat and fújì",
+      "body": "Fela Kuti's Afrobeat fused highlife, jazz, funk, call-response and political lyrics. Fújì from Yoruba Muslim ajísààrì, percussion and vocals. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Contemporary popular",
+      "body": "Afrobeats, hip-hop, gospel and R&B use digital production, Nigerian languages/pidgin, global streaming; distinguish Afrobeat (Fela) from Afrobeats umbrella. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Highlife",
+      "definition": "West African dance music with guitars/horns."
+     },
+     {
+      "term": "Afrobeat",
+      "definition": "Fela Kuti fusion of highlife, jazz, funk, politics."
+     },
+     {
+      "term": "Call and response",
+      "definition": "Leader phrase answered by chorus/instruments."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Afrobeat vs Afrobeats difference?",
+      "steps": [
+       "Afrobeat specific Fela style.",
+       "Afrobeats broad contemporary pop umbrella.",
+       "Related but not identical."
+      ],
+      "answer": "Specific style vs umbrella term."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Jùjú music prominently features",
+     "options": [
+      {
+       "id": "a",
+       "text": "only piano"
+      },
+      {
+       "id": "b",
+       "text": "opera choir"
+      },
+      {
+       "id": "c",
+       "text": "bagpipes"
+      },
+      {
+       "id": "d",
+       "text": "talking drums and guitars"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Talking drum/guitar central."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Call and response is common in African music.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Leader-chorus exchange widespread."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Band: 4 horns, 3 guitars, 5 percussion, 2 singers. Total members?",
+     "answer_key": {
+      "value": 14
+     },
+     "explanation": "4+3+5+2=14 members."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Orchestral, band and ensemble instruments",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Ensembles group strings, woodwind, brass, percussion and keyboards; Nigerian bands adapt these with local instruments.",
+    "learning_objectives": [
+     "Explain the main ideas in orchestral, band and ensemble instruments using correct subject vocabulary.",
+     "Apply orchestral, band and ensemble instruments to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on orchestral, band and ensemble instruments with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Orchestral families",
+      "body": "Strings violin/viola/cello/bass; woodwind flute/oboe/clarinet/bassoon; brass trumpet/horn/trombone/tuba; percussion timpani/drums. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Bands and ensembles",
+      "body": "Concert band winds/percussion, jazz band rhythm/horns, choir, string quartet, traditional ensemble. Balance and tuning unify sound. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Score reading",
+      "body": "Conductor score aligns staves; transposing instruments sound different pitch than written, e.g. B-flat clarinet. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "String quartet",
+      "definition": "Two violins, viola, cello."
+     },
+     {
+      "term": "Transposing instrument",
+      "definition": "Sounds different pitch from written note."
+     },
+     {
+      "term": "Score",
+      "definition": "All parts shown together."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "B-flat clarinet plays written C, sounds?",
+      "steps": [
+       "Tone lower.",
+       "B-flat pitch.",
+       "Transposing instrument."
+      ],
+      "answer": "Sounds B-flat."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Viola belongs to which family?",
+     "options": [
+      {
+       "id": "a",
+       "text": "Woodwind"
+      },
+      {
+       "id": "b",
+       "text": "Percussion"
+      },
+      {
+       "id": "c",
+       "text": "Strings"
+      },
+      {
+       "id": "d",
+       "text": "Brass"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Viola is bowed string."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: String quartet has two violins.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Plus viola and cello."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Orchestra sections 20 strings, 10 woodwind, 8 brass, 4 percussion. Total players?",
+     "answer_key": {
+      "value": 42
+     },
+     "explanation": "20+10+8+4=42 players."
+    }
+   ]
+  },
+  {
+   "class_level": "SS2",
+   "title": "Music technology, recording and production",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Digital audio workstations, microphones, mixing and mastering shape modern recording; copyright and safe listening matter.",
+    "learning_objectives": [
+     "Explain the main ideas in music technology, recording and production using correct subject vocabulary.",
+     "Apply music technology, recording and production to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on music technology, recording and production with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Recording chain",
+      "body": "Microphone/interface captures sound, DAW records/edits tracks, effects, mixing balances levels/pan/EQ, mastering prepares release loudness/format. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "MIDI and sampling",
+      "body": "MIDI records performance data not audio, controlling virtual instruments. Sampling reuses recordings; clear rights before commercial release. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Safe production",
+      "body": "Monitor at moderate volume, back up files, label tracks, credit collaborators, register works, avoid plagiarism. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "DAW",
+      "definition": "Digital audio workstation software."
+     },
+     {
+      "term": "MIDI",
+      "definition": "Data protocol for musical performance."
+     },
+     {
+      "term": "Mixing",
+      "definition": "Balancing recorded tracks/effects."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Sampled famous song released without permission. Risk?",
+      "steps": [
+       "Copyright infringement.",
+       "Clear sample/master/publishing rights.",
+       "Or replay/interpolate with licence."
+      ],
+      "answer": "Legal liability; clear rights."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "MIDI records mainly",
+     "options": [
+      {
+       "id": "a",
+       "text": "lyrics"
+      },
+      {
+       "id": "b",
+       "text": "performance data"
+      },
+      {
+       "id": "c",
+       "text": "audio waveform"
+      },
+      {
+       "id": "d",
+       "text": "video"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "MIDI is note/control data."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Backing up project files is essential.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Prevents loss from failure."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Song tempo 120 beats per minute; beats in 30 seconds?",
+     "answer_key": {
+      "value": 60
+     },
+     "explanation": "120/2=60 beats."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Modulation and transposition",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Modulation changes key within piece for contrast; transposition shifts music to new key for singer/instrument range.",
+    "learning_objectives": [
+     "Explain the main ideas in modulation and transposition using correct subject vocabulary.",
+     "Apply modulation and transposition to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on modulation and transposition with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Modulation methods",
+      "body": "Pivot chord common to both keys, chromatic alteration, direct shift. Closely related keys: dominant, subdominant, relative major/minor. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Transposition",
+      "body": "Move every note same interval, adjust key signature/accidentals, keep rhythm. Singers transpose songs to comfortable tessitura. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Recognising modulation",
+      "body": "New accidentals, cadence in new key, tonic emphasis signal modulation rather than brief tonicisation. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Modulation",
+      "definition": "Change of key within piece."
+     },
+     {
+      "term": "Transposition",
+      "definition": "Shifting music to another key."
+     },
+     {
+      "term": "Pivot chord",
+      "definition": "Chord common to old/new keys."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Transpose melody in C up major second: new key?",
+      "steps": [
+       "C up tone = D.",
+       "Adjust key signature two sharps.",
+       "All notes up tone."
+      ],
+      "answer": "Key of D major."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Closely related key to C major is",
+     "options": [
+      {
+       "id": "a",
+       "text": "G major"
+      },
+      {
+       "id": "b",
+       "text": "E major"
+      },
+      {
+       "id": "c",
+       "text": "B major"
+      },
+      {
+       "id": "d",
+       "text": "F# major"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Dominant key G."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Transposition keeps intervals same.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "All notes shift equally."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "A melody is transposed up a minor third. By how many semitones does each note rise?",
+     "answer_key": {
+      "value": 3
+     },
+     "explanation": "A minor third equals 3 semitones."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Counterpoint and part writing",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Counterpoint combines independent melodic lines harmoniously; strict rules train smooth voice leading.",
+    "learning_objectives": [
+     "Explain the main ideas in counterpoint and part writing using correct subject vocabulary.",
+     "Apply counterpoint and part writing to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on counterpoint and part writing with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Species basics",
+      "body": "Note-against-note, two/four notes against one, suspensions resolve by step. Consonances on strong beats, dissonances prepared/resolved. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Imitation and canon",
+      "body": "Imitation repeats motif in another voice; canon strict imitation at fixed interval/time, e.g. rounds. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "SATB writing",
+      "body": "Soprano/alto/tenor/bass ranges, spacing, doubling tonic/fifth, avoid crossing/overlap and parallels. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Counterpoint",
+      "definition": "Combining independent melodic lines."
+     },
+     {
+      "term": "Canon",
+      "definition": "Strict imitation between voices."
+     },
+     {
+      "term": "Suspension",
+      "definition": "Held note creating dissonance resolving by step."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Suspension 4-3 resolves how?",
+      "steps": [
+       "Prepared consonance held over.",
+       "Becomes dissonant fourth.",
+       "Resolves down step to third."
+      ],
+      "answer": "Resolves down by step."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Canon is strict",
+     "options": [
+      {
+       "id": "a",
+       "text": "harmony"
+      },
+      {
+       "id": "b",
+       "text": "rhythm"
+      },
+      {
+       "id": "c",
+       "text": "form"
+      },
+      {
+       "id": "d",
+       "text": "imitation"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Voices imitate exactly."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Parallel fifths avoided in strict counterpoint.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "They reduce independence."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Four voices each sing 16 notes. Total notes?",
+     "answer_key": {
+      "value": 64
+     },
+     "explanation": "4x16=64 notes."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Composition and arrangement techniques",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Composers develop motifs into complete works; arrangers adapt music for new voices, instruments and styles.",
+    "learning_objectives": [
+     "Explain the main ideas in composition and arrangement techniques using correct subject vocabulary.",
+     "Apply composition and arrangement techniques to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on composition and arrangement techniques with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Planning composition",
+      "body": "Decide purpose, forces, key, tempo, form, length; sketch motifs, harmony, structure before detailed notation. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Development techniques",
+      "body": "Repetition, sequence, inversion, augmentation/diminution, fragmentation, modulation and texture change develop ideas. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Arranging",
+      "body": "Assign melody/harmony/bass/rhythm to suitable ranges/timbres, write introductions/transitions/endings, respect copyright for others' works. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Augmentation",
+      "definition": "Lengthening note values of motif."
+     },
+     {
+      "term": "Arrangement",
+      "definition": "Adaptation of music for different forces."
+     },
+     {
+      "term": "Texture change",
+      "definition": "Altering layers/density of sound."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Motif notes doubled in length: technique?",
+      "steps": [
+       "Values lengthened.",
+       "Augmentation.",
+       "Creates broader statement."
+      ],
+      "answer": "Augmentation."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Arranger adapts music for",
+     "options": [
+      {
+       "id": "a",
+       "text": "silence"
+      },
+      {
+       "id": "b",
+       "text": "exams"
+      },
+      {
+       "id": "c",
+       "text": "different forces"
+      },
+      {
+       "id": "d",
+       "text": "same only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "New voices/instruments."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Composition planning includes form and forces.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Structure guides writing."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Piece 32 bars, intro 4, outro 4. Main body bars?",
+     "answer_key": {
+      "value": 24
+     },
+     "explanation": "32-4-4=24 bars."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "History of Western music periods",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Medieval chant, Renaissance polyphony, Baroque counterpoint, Classical balance, Romantic expression and modern experimentation shaped Western art music.",
+    "learning_objectives": [
+     "Explain the main ideas in history of western music periods using correct subject vocabulary.",
+     "Apply history of western music periods to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on history of western music periods with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Medieval to Baroque",
+      "body": "Gregorian chant monophonic, Renaissance polyphony, Baroque basso continuo, opera, Bach/Handel counterpoint and ornament. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Classical and Romantic",
+      "body": "Classical clarity, sonata form, Haydn/Mozart/Beethoven; Romantic emotion, larger orchestra, Chopin, Wagner, programme music. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Modern period",
+      "body": "Impressionism, atonality, minimalism, electronic music challenge tonality/form; global influences reshape contemporary composition. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Polyphony",
+      "definition": "Multiple independent melodic lines."
+     },
+     {
+      "term": "Basso continuo",
+      "definition": "Baroque continuous bass accompaniment."
+     },
+     {
+      "term": "Sonata form",
+      "definition": "Exposition-development-recapitulation structure."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Bach and Handel belong to which period?",
+      "steps": [
+       "Baroque counterpoint/continuo.",
+       "Early 18th century.",
+       "Baroque period."
+      ],
+      "answer": "Baroque."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Gregorian chant is",
+     "options": [
+      {
+       "id": "a",
+       "text": "electronic"
+      },
+      {
+       "id": "b",
+       "text": "monophonic"
+      },
+      {
+       "id": "c",
+       "text": "polyphonic"
+      },
+      {
+       "id": "d",
+       "text": "orchestral"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Single melodic line."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Romantic music emphasises emotion.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Expression and individuality central."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Periods listed medieval, Renaissance, Baroque, Classical, Romantic, modern: count?",
+     "answer_key": {
+      "value": 6
+     },
+     "explanation": "Six periods."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Nigerian art music composers and choral traditions",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Nigerian composers integrate folk melodies, languages, rhythms and Western harmony in choral, piano and orchestral works.",
+    "learning_objectives": [
+     "Explain the main ideas in nigerian art music composers and choral traditions using correct subject vocabulary.",
+     "Apply nigerian art music composers and choral traditions to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on nigerian art music composers and choral traditions with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Pioneers",
+      "body": "Fela Sowande, Ayo Bankole, Lazarus Ekwueme, Sam Akpabot and others composed art music drawing on Nigerian heritage and church/choral traditions. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Choral traditions",
+      "body": "Church choirs, school choirs and cultural troupes perform hymns, anthems, folk arrangements in indigenous languages with dance/drumming. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Analysis",
+      "body": "Identify folk source, language, rhythm, harmony, texture and form; respect cultural ownership and performance practice. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Art music",
+      "definition": "Composed music for concert/study, often notated."
+     },
+     {
+      "term": "Folk arrangement",
+      "definition": "Adaptation of traditional song."
+     },
+     {
+      "term": "Anthem",
+      "definition": "Choral composition, often sacred/ceremonial."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Nigerian art composer using folk melody in piano work shows?",
+      "steps": [
+       "Cultural synthesis.",
+       "Folk material in Western form.",
+       "Preserves heritage."
+      ],
+      "answer": "Synthesis of heritage and art form."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Fela Sowande is known as Nigerian",
+     "options": [
+      {
+       "id": "a",
+       "text": "composer/organist"
+      },
+      {
+       "id": "b",
+       "text": "footballer"
+      },
+      {
+       "id": "c",
+       "text": "painter only"
+      },
+      {
+       "id": "d",
+       "text": "drummer only"
+      }
+     ],
+     "answer_key": {
+      "value": "a"
+     },
+     "explanation": "Composer and organist."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Choral music in indigenous languages preserves culture.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Language and stories transmitted."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Choir performs 5 folk arrangements and 7 anthems. Total pieces?",
+     "answer_key": {
+      "value": 12
+     },
+     "explanation": "5+7=12 pieces."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Performance practice, conducting and ensemble skills",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Confident performance needs technique, interpretation, rehearsal discipline, stage presence and responsive ensemble listening.",
+    "learning_objectives": [
+     "Explain the main ideas in performance practice, conducting and ensemble skills using correct subject vocabulary.",
+     "Apply performance practice, conducting and ensemble skills to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on performance practice, conducting and ensemble skills with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Conducting",
+      "body": "Beat patterns 2/4, 3/4, 4/4, 6/8, cues, dynamics, tempo changes, fermata; clear preparatory beat sets tempo/breath. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     },
+     {
+      "heading": "Rehearsal technique",
+      "body": "Warm up, tune, sectional practice, slow difficult passages, record/listen, mark scores, build stamina and memorisation strategies. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Performance etiquette",
+      "body": "Punctuality, dress, instrument care, acknowledgement of audience/composer, copyright/programme notes, managing nerves. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Fermata",
+      "definition": "Pause/hold on note or rest."
+     },
+     {
+      "term": "Cue",
+      "definition": "Signal for entry."
+     },
+     {
+      "term": "Preparatory beat",
+      "definition": "Beat before first note setting tempo."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Conductor gives unclear upbeat; ensemble entry ragged. Fix?",
+      "steps": [
+       "Clear preparatory beat in tempo.",
+       "Eye contact and breath cue.",
+       "Rehearse entries."
+      ],
+      "answer": "Clear upbeat and cue."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Conducting pattern for 3/4 has beats",
+     "options": [
+      {
+       "id": "a",
+       "text": "2"
+      },
+      {
+       "id": "b",
+       "text": "4"
+      },
+      {
+       "id": "c",
+       "text": "6"
+      },
+      {
+       "id": "d",
+       "text": "3"
+      }
+     ],
+     "answer_key": {
+      "value": "d"
+     },
+     "explanation": "Three beats per bar."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Tuning before performance is essential.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Ensemble must agree pitch."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Rehearsal 90 minutes, breaks 15. Playing time minutes?",
+     "answer_key": {
+      "value": 75
+     },
+     "explanation": "90-15=75 minutes."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Music business, copyright and digital distribution",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Musicians earn through performance, streaming, sync licensing, teaching and merchandise; contracts and rights protect income.",
+    "learning_objectives": [
+     "Explain the main ideas in music business, copyright and digital distribution using correct subject vocabulary.",
+     "Apply music business, copyright and digital distribution to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on music business, copyright and digital distribution with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Rights and royalties",
+      "body": "Composition publishing rights and master recording rights separate; register works, split sheets for collaborators, collecting societies track royalties. Watch for conditions and exceptions: the same principle may give a different result when materials, weather, cost, safety or the people involved change. Practise with a local example, check your answer against the key terms below, and correct any step you cannot justify with evidence or a rule."
+     },
+     {
+      "heading": "Digital distribution",
+      "body": "Aggregators deliver to streaming platforms; metadata, cover art, release planning, social promotion and playlist pitching matter. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Contracts",
+      "body": "Read terms on advances, ownership, term, territory, recoupment; seek legal advice before signing; keep records. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Royalty",
+      "definition": "Payment for use of music/recording."
+     },
+     {
+      "term": "Master rights",
+      "definition": "Rights in sound recording."
+     },
+     {
+      "term": "Sync licence",
+      "definition": "Permission to use music with visuals."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Producer and singer co-write song without split sheet. Risk?",
+      "steps": [
+       "Ownership shares disputed.",
+       "Agree splits in writing early.",
+       "Register work accurately."
+      ],
+      "answer": "Dispute risk; document splits."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Sync licence covers use in",
+     "options": [
+      {
+       "id": "a",
+       "text": "teaching"
+      },
+      {
+       "id": "b",
+       "text": "practice"
+      },
+      {
+       "id": "c",
+       "text": "film/advert visuals"
+      },
+      {
+       "id": "d",
+       "text": "live only"
+      }
+     ],
+     "answer_key": {
+      "value": "c"
+     },
+     "explanation": "Music paired with picture."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Master and publishing rights are distinct.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Recording vs composition."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Streaming pays 0.5 units per 1,000 plays; 20,000 plays pay how many units?",
+     "answer_key": {
+      "value": 10
+     },
+     "explanation": "20 x 0.5 = 10 units."
+    }
+   ]
+  },
+  {
+   "class_level": "SS3",
+   "title": "Aural skills, sight singing and WAEC practical preparation",
+   "content": {
+    "label": "AI-drafted, unofficial, not NERDC-authorised",
+    "intro": "Aural training identifies intervals, chords, cadences, rhythm and errors; sight singing applies sol-fa and rhythm reading fluently.",
+    "learning_objectives": [
+     "Explain the main ideas in aural skills, sight singing and waec practical preparation using correct subject vocabulary.",
+     "Apply aural skills, sight singing and waec practical preparation to a realistic Nigerian school, home or community situation.",
+     "Answer practice and WAEC-style questions on aural skills, sight singing and waec practical preparation with reasons, not guesses."
+    ],
+    "sections": [
+     {
+      "heading": "Aural identification",
+      "body": "Sing back melodies/rhythms, identify intervals/chords/cadences, spot wrong notes, dictate short phrases with tonic reference. For examination success, underline the command word in each question, plan your points before writing, and use precise subject vocabulary. Link the idea to safety, cost and quality where relevant, because applied questions often ask a candidate to choose a method and defend that choice sensibly."
+     },
+     {
+      "heading": "Sight singing",
+      "body": "Scan key/time, tonic chord, difficult intervals/rhythms; keep pulse, sol-fa or neutral syllable, recover without stopping. In a Nigerian school or community setting, connect this idea to a real example you can observe, measure or discuss, rather than memorising the words alone. When you revise, state the point in your own words, give one example, and note one common mistake to avoid in class tests and WAEC-style questions."
+     },
+     {
+      "heading": "Practical preparation",
+      "body": "Choose suitable pieces, practise scales/arpeggios, accompaniment, presentation, theory questions; record mock performances and evaluate. A good way to master this is to sketch, tabulate or demonstrate the idea and then explain it to a classmate without reading your notes. Examiners reward clear definitions, correct order of steps, labelled examples and reasons, so always say not only what happens but also why it matters."
+     }
+    ],
+    "key_terms": [
+     {
+      "term": "Dictation",
+      "definition": "Writing music heard."
+     },
+     {
+      "term": "Sight singing",
+      "definition": "Singing unseen music at first sight."
+     },
+     {
+      "term": "Arpeggio",
+      "definition": "Chord notes played/sung successively."
+     }
+    ],
+    "worked_examples": [
+     {
+      "title": "Worked example",
+      "problem": "Sight singer stops after mistake. Better strategy?",
+      "steps": [
+       "Keep pulse and continue.",
+       "Recover at next phrase/bar.",
+       "Scan ahead while singing."
+      ],
+      "answer": "Maintain pulse and recover."
+     }
+    ]
+   },
+   "practice_questions": [
+    {
+     "question_type": "single_choice",
+     "prompt": "Aural dictation requires writing",
+     "options": [
+      {
+       "id": "a",
+       "text": "form"
+      },
+      {
+       "id": "b",
+       "text": "heard music"
+      },
+      {
+       "id": "c",
+       "text": "essay"
+      },
+      {
+       "id": "d",
+       "text": "lyrics only"
+      }
+     ],
+     "answer_key": {
+      "value": "b"
+     },
+     "explanation": "Transcribe heard sounds."
+    },
+    {
+     "question_type": "true_false",
+     "prompt": "True or false: Keeping pulse aids sight singing.",
+     "answer_key": {
+      "value": "true"
+     },
+     "explanation": "Continuity matters."
+    },
+    {
+     "question_type": "numeric",
+     "prompt": "Practice 25 minutes daily for 6 days: total minutes?",
+     "answer_key": {
+      "value": 150
+     },
+     "explanation": "25x6=150 minutes."
+    }
+   ]
+  }
+ ]
+}

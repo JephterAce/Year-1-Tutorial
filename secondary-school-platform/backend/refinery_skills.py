@@ -4,15 +4,10 @@ Student section name is "Refinery" (Emmanuel, 2026-12-29). This is
 different from the admin REFINERY at /admin/refinery; student routes live
 at /refinery and /api/v1/refinery/*.
 
-Pricing (Emmanuel refined 2026-12-29, one-time per level path, per skill):
-  Basic    NGN 9,999  - inspiration and head knowledge, no certificate,
-                        external links only to Alison/Coursera/Udemy
-                        courses WITHOUT certification
-  Advanced NGN 24,999 - Basic + Advanced, provider certificate courses
-                        + Think Tank certificate (double certificate)
-  Pro      NGN 49,999 - Basic + Advanced + Pro, best possible, bonus
-                        section for Emmanuel's curated links, double
-                        certificate (BEST VALUE)
+Pricing: Basic NGN 9,999 / Advanced NGN 24,999 / Pro NGN 49,999
+one-time per skill. Multi-app bundles, automated helps, locked
+Pro reserve: refinery_capacity.py (Alison/Coursera removed
+2027-01-02).
 Free tasting: first lesson of each Basic module, signed-in students.
 Think Tank certificate is automated to the student's site email on
 Advanced/Pro completion (queued in refinery_certificate_emails and
@@ -39,51 +34,45 @@ PLANS = {
               "days": None, "per": "one-time", "needs_skill": True,
               "levels": ["basic"], "certificate": False,
               "community": False,
-              "blurb": "Inspiration and head knowledge to know if this "
-                       "skill is for you. Honestly not detailed enough "
-                       "to master it. No certificate, no community. "
-                       "External links are free Alison/Coursera/Udemy "
-                       "courses without certification."},
+              "blurb": "Foundation across many apps, not one app alone. "
+                       "All Basic bundle links included free. No Think "
+                       "Tank certificate, no community. Automated "
+                       "reminders and summaries included."},
     "advanced": {"plan": "advanced", "label": "Advanced",
                  "amount_kobo": 2499900, "days": None, "per": "one-time",
                  "needs_skill": True, "levels": ["basic", "advanced"],
                  "certificate": True, "community": True,
-                 "blurb": "Basic plus Advanced. Certificate courses "
-                          "from Alison/Coursera/Udemy plus your Think "
-                          "Tank certificate sent to your site email: "
-                          "double certificate. Refinery community, and a few of "
-                          "Emmanuel's curated links."},
+                 "blurb": "Basic plus Advanced, many apps with a "
+                          "specialisation. All free bundle links, Think "
+                          "Tank certificate after practical assessment, "
+                          "external certificates/badges where marked, "
+                          "community, reminders and summaries. Recommended."},
     "pro": {"plan": "pro", "label": "Pro", "amount_kobo": 4999900,
             "days": None, "per": "one-time", "needs_skill": True,
             "levels": ["basic", "advanced", "pro"], "certificate": True,
             "best_value": True, "bonus": True, "community": True,
-            "blurb": "Everything: Basic, Advanced and Pro, the best "
-                     "possible path, bonus section with ALL of "
-                     "Emmanuel's curated links, Refinery community, "
-                     "and double "
-                     "certificate. Best value."},
+            "blurb": "Everything: Basic, Advanced and Pro, many apps, "
+                     "specialisation, all free bundle links plus one "
+                     "paid Udemy course inside the cap paid from your "
+                     "locked reserve, portfolio/CV help, community. "
+                     "Best value."},
 }
 PRODUCT_CODE = "refinery_skills"
 
-# Verified 2026-12-29 free-course catalog/search pages (provider-labelled).
-# Alison courses are free to study; Coursera/Udemy free items vary, so the
-# copy tells students to pick items marked free on the provider page.
-# Basic external links: courses WITHOUT certification only (labelled).
-# Advanced/Pro external links: provider certificate courses (labelled;
-# provider may charge for its own certificate - students are told).
-EXTERNAL_FREE = [
-    {"provider": "Alison", "label": "Alison free Graphic Design courses",
-     "url": "https://alison.com/tag/graphic-design", "skills": ["graphic-design"], "levels": ["basic"], "certification": False},
-    {"provider": "Alison", "label": "Alison free Data Analytics courses",
-     "url": "https://alison.com/courses?page=5&query=data analytics",
-     "skills": ["data-analysis"], "levels": ["basic"], "certification": False},
-    {"provider": "Coursera", "label": "Coursera free courses (pick ones marked free)",
-     "url": "https://www.coursera.org/courses?query=free&productDifficultyLevel=Beginner&productTypeDescription=Specializations",
-     "skills": list(SKILL_SLUGS), "levels": ["advanced","pro"], "certification": "provider"},
-    {"provider": "Udemy", "label": "Udemy free AI video creation course",
-     "url": "https://www.udemy.com/course/master-ai-video-creation-for-free-unlock-your-creativity/",
-     "skills": ["video-editing", "ai-automation"], "levels": ["basic"], "certification": False},
-]
+# Multi-app bundles live in refinery_capacity.BUNDLES (2027-01-02).
+# Alison/Coursera removed completely. EXTERNAL_FREE kept as a derived
+# view of the free Basic bundle links for older callers.
+def _external_free():
+    from refinery_capacity import BUNDLES
+    out=[]
+    for slug,b in BUNDLES.items():
+        for l in b["basic"]:
+            out.append({"provider":l["provider"],"label":l["label"],
+                        "url":l["url"],"skills":[slug],
+                        "levels":["basic","advanced","pro"],
+                        "certification":l["award"]})
+    return out
+EXTERNAL_FREE=_external_free()
 
 # Free Fun Zone tasting (Emmanuel 2026-12-29): signed-in non-paying
 # students get a small daily taste, then a clear upsell. Anti-abuse:
@@ -202,8 +191,8 @@ def require_community_access(entitlements):
             "The Refinery community is for Advanced and Pro students. "
             "Advanced is NGN 24,999 one-time per skill and includes "
             "the community, Ask Emmanuel live Wednesdays 7:00 to "
-            "8:00pm, a few of Emmanuel's curated links and the double "
-            "certificate. Pro NGN 49,999 includes everything.", 402)
+            "8:00pm and the Think Tank certificate. Pro NGN 49,999 "
+            "includes everything.", 402)
 
 
 def visible_curated_links(entitlements, curated_links, skill):
@@ -251,8 +240,8 @@ def level_lesson_ids(skill, level_slug):
 
 
 def certificate_ready(skill, completed_ids, level_slug="pro"):
-    # Basic never certifies. Advanced and Pro do (double certificate:
-    # provider certificate course + this Think Tank certificate).
+    # Basic: no Think Tank certificate. Advanced/Pro: Think Tank
+    # certificate after assessment + external awards where marked.
     if level_slug == "basic":
         return False
     needed = set(level_lesson_ids(skill, level_slug))
@@ -278,6 +267,16 @@ def _community_info(entitlements):
             "locked_message": ("" if access else
                                "Community opens with Advanced or Pro."),
             "rules": COMMUNITY_RULES}
+
+
+def _bundle_preview(slug, entitlements):
+    from refinery_capacity import bundle_for
+    owned = [lv for lv in LEVELS if access_covers(entitlements, slug, lv)]
+    tier = ("pro" if "pro" in owned else "advanced" if "advanced" in owned
+            else "basic" if "basic" in owned else None)
+    return {"owned_plan": tier,
+            "plans": {plan: bundle_for(slug, plan)
+                      for plan in ("basic", "advanced", "pro")}}
 
 
 def catalog(entitlements=None, completed=None, curated_links=None,
@@ -337,7 +336,8 @@ def catalog(entitlements=None, completed=None, curated_links=None,
             "advanced_certificate_ready": certificate_ready(
                 slug, completed, "advanced"),
             "external_free": [e for e in EXTERNAL_FREE
-                              if slug in e["skills"]]})
+                              if slug in e["skills"]],
+            "bundle": _bundle_preview(slug, entitlements)})
     return {"section": "Refinery", "students_only": True,
             "plans": [dict(PLANS[k]) for k in ("basic", "advanced", "pro")],
             "community": _community_info(entitlements),
@@ -363,8 +363,8 @@ def lesson_detail(entitlements, lid, signed_in=True):
             "refinery_plan_required",
             "This lesson needs a Refinery path for this skill: Basic "
             "NGN 9,999, Advanced NGN 24,999, or Pro NGN 49,999 "
-            "one-time (best value, bonus curated links, double "
-            "certificate). The first lesson of each Basic module is "
+            "one-time (multi-app bundle, automated helps). The "
+            "first lesson of each Basic module is "
             "free to taste.", 402)
     content = _content()[skill]
     level = [l for l in content["levels"] if l["slug"] == level_slug][0]
@@ -457,9 +457,8 @@ def issue_certificate(student_id, skill, display_name=None, level_slug="pro", em
     if level_slug == "basic":
         raise RefineryError(
             "basic_no_certificate",
-            "Basic is inspiration and head knowledge, with no "
-            "certificate. Advanced and Pro carry the double "
-            "certificate.", 409)
+            "Basic has no Think Tank certificate. Advanced and Pro "
+            "carry the Think Tank certificate after assessment.", 409)
     if not certificate_ready(skill, completed_for(student_id), level_slug):
         raise RefineryError(
             "level_not_complete",
@@ -506,8 +505,7 @@ def issue_certificate(student_id, skill, display_name=None, level_slug="pro", em
         email_status = "queued_unverified"
     return {"skill": skill, "skill_title": title, "level": level_slug,
             "certificate_html": html, "email_status": email_status,
-            "double_certificate": ("Provider certificate course plus "
-                                   "this Think Tank certificate."),
+            "external_awards": "External certificates/badges where marked in your bundle.",
             "certificate_code": row["certificate_code"],
             "issued_at": row["issued_at"].isoformat()
             if hasattr(row["issued_at"], "isoformat")
@@ -533,7 +531,7 @@ def validate_curated_link(data):
         raise RefineryError("invalid_title", "Give the course a clear title.")
     if not 2 <= len(provider) <= 80:
         raise RefineryError("invalid_provider",
-                            "Name the provider, for example Alison.")
+                            "Name the provider.")
     if not re.fullmatch(r"https://[^\s]{4,500}", url):
         raise RefineryError("invalid_url",
                             "Paste the full https link to the course.")

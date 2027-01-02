@@ -2514,6 +2514,69 @@ def refinery_checkout():
         app.logger.exception("Refinery checkout failed")
         return jsonify({"error": "checkout_unavailable"}), 503
 
+
+@app.get("/api/v1/refinery/dashboard")
+def refinery_dashboard():
+    from refinery_capacity import dashboard
+    from refinery_skills import completed_for, entitlements_for
+    student=_current_student()
+    if not student: return jsonify({"error":"sign_in_first"}),401
+    sid=student["student_id"]
+    return jsonify(dashboard(sid, entitlements_for(sid), completed_for(sid))),200
+
+@app.post("/api/v1/refinery/checklist")
+def refinery_checklist_tick():
+    from refinery_capacity import tick_checklist
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    d=request.get_json(silent=True) or {}
+    try: return jsonify(tick_checklist(student["student_id"], d.get("enrollment_id"), d.get("item"), bool(d.get("done",True)))),200
+    except Exception:
+        app.logger.exception("Refinery checklist failed")
+        return jsonify({"error":"refinery_unavailable"}),503
+
+@app.post("/api/v1/refinery/proof")
+def refinery_proof_submit():
+    from refinery_capacity import submit_proof
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    d=request.get_json(silent=True) or {}
+    try: return jsonify(submit_proof(student["student_id"], d.get("skill"), student.get("display_name"), d.get("proof_name"), d.get("url"), d.get("provider") or "")),201
+    except Exception:
+        app.logger.exception("Refinery proof failed")
+        return jsonify({"error":"refinery_unavailable"}),503
+
+@app.post("/api/v1/refinery/receipt")
+def refinery_receipt_submit():
+    from refinery_capacity import submit_receipt
+    student=_current_student(require_csrf=True)
+    if not student: return jsonify({"error":"unauthenticated_or_csrf_failed"}),401
+    d=request.get_json(silent=True) or {}
+    try: return jsonify(submit_receipt(student["student_id"], d.get("enrollment_id"), student.get("display_name"), student.get("email"), d)),201
+    except Exception:
+        app.logger.exception("Refinery receipt failed")
+        return jsonify({"error":"refinery_unavailable"}),503
+
+@app.get("/api/v1/admin/refinery-problems")
+def admin_refinery_problems():
+    session,error=_broadcast_admin()
+    if error: return error
+    from refinery_capacity import admin_problems, queue_due_helps
+    try:
+        helps=queue_due_helps()
+        return jsonify(dict(admin_problems(), helps_queued=helps)),200
+    except Exception:
+        app.logger.exception("Refinery problems failed")
+        return jsonify({"error":"refinery_unavailable"}),503
+
+@app.post("/api/v1/admin/refinery-receipts/<receipt_id>/decide")
+def admin_refinery_receipt_decide(receipt_id):
+    session,error=_broadcast_admin(require_csrf=True)
+    if error: return error
+    from refinery_capacity import admin_decide_receipt
+    d=request.get_json(silent=True) or {}
+    return jsonify(admin_decide_receipt(receipt_id, d.get("action"))),200
+
 @app.get("/api/v1/admin/refinery-links")
 def admin_refinery_links_list():
     session, error = _broadcast_admin()

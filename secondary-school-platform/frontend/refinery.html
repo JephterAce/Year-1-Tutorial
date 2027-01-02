@@ -26,22 +26,22 @@ a{color:#217b58;font-weight:700}
 <p><a href="/">Think Tank home</a> · <a href="/fun">Fun Zone</a></p>
 <section class="hero">
 <h1>Refinery — learn a tech skill, step by step</h1>
-<p>For Think Tank students only. Five skills, three levels each: <b>Basic</b>, then <b>Advanced</b>, then <b>Pro</b>. Deep notes in every lesson, audio and video slots streaming here as recordings are ready, free courses from Alison, Coursera and Udemy, and your own Think Tank certificate when you finish Advanced or Pro.</p>
+<p>For Think Tank students only. Five skills, three levels each: <b>Basic</b>, then <b>Advanced</b>, then <b>Pro</b>. Deep notes in every lesson, audio and video slots streaming here as recordings are ready, many apps in every skill (never one app alone), all bundle links for your level, automated reminders and summaries, and your Think Tank certificate when you finish Advanced or Pro.</p>
 <p class="muted">Step 1: taste the free Basic lessons. Step 2: pick a plan. Step 3: learn, practise, finish your level, collect your certificate.</p>
 <p id="msg" class="muted" aria-live="polite">Loading your Refinery…</p>
 </section>
 
 <section class="plans" aria-label="Refinery plans">
 <div class="plan"><h2>Basic</h2><p class="price">₦9,999<span class="muted"> one-time, per skill</span></p>
-<p>Inspiration and head knowledge, to know if this skill is for you. Honestly not detailed enough to master it. No certificate, no community. External links are free Alison, Coursera and Udemy courses <b>without</b> certification.</p>
+<p>Foundation across many apps. All Basic bundle links included free, each labelled Certificate, Badge or Learning only. No Think Tank certificate, no community. Reminders and summaries included.</p>
 <label>Skill <select id="skillBasic"></select></label>
 <p><button data-plan="basic" data-select="skillBasic">Start Basic</button></p></div>
 <div class="plan"><h2>Advanced</h2><p class="price">₦24,999<span class="muted"> one-time, per skill</span></p>
-<p>Basic plus Advanced. Certificate courses from Alison, Coursera and Udemy, plus your Think Tank certificate sent to your site email. <b>Double certificate.</b> Refinery community, and a few of Emmanuel's curated links.</p>
+<p>Basic plus Advanced, many apps and a specialisation. All free bundle links, Think Tank certificate after practical assessment, external certificates/badges where marked, community, reminders, summaries and certificate countdown. <b>Recommended.</b></p>
 <label>Skill <select id="skillAdvanced"></select></label>
 <p><button data-plan="advanced" data-select="skillAdvanced">Start Advanced</button></p></div>
 <div class="plan best"><span class="badge">BEST VALUE</span><h2>Pro</h2><p class="price">₦49,999<span class="muted"> one-time, per skill</span></p>
-<p>Everything: Basic, Advanced and Pro, the best possible path, a <b>bonus section with ALL of Emmanuel's curated links</b>, Refinery community, and double certificate.</p>
+<p>Everything: Basic, Advanced and Pro, many apps, specialisation, all free bundle links plus <b>one paid Udemy course inside the cap</b> paid from your locked reserve after receipt check, portfolio/CV help and community.</p>
 <label>Skill <select id="skillPro"></select></label>
 <p><button data-plan="pro" data-select="skillPro">Start Pro</button></p></div>
 </section>
@@ -100,6 +100,12 @@ async function load(){
    if(s.bonus_curated_links&&s.bonus_curated_links.length)h+="<p><b>Pro bonus, all curated links:</b> "+s.bonus_curated_links.map(c=>"<a href='"+esc(c.url)+"' target='_blank' rel='noopener'>"+esc(c.title)+" ("+esc(c.provider)+")</a>").join(" · ")+"</p>";
    if(s.curated_links_locked)h+="<p class='muted'>"+s.curated_links_locked+" more curated link(s) unlock with Advanced (a few) and Pro (everything).</p>";
    h+="<p>Free courses: "+s.external_free.map(e=>"<a href='"+esc(e.url)+"' target='_blank' rel='noopener'>"+esc(e.label)+"</a>").join(" · ")+"</p>";
+   if(s.bundle){const tier=s.bundle.owned_plan||"basic";const b=s.bundle.plans[tier];
+    h+="<p><b>Apps you will learn:</b> "+b.apps.map(esc).join(", ")+"</p>"
+     +"<p><b>Your "+tier+" bundle links (all available):</b><br>"
+     +b.links.map(l=>"<a href='"+esc(l.url)+"' target='_blank' rel='noopener'>"+esc(l.label)+"</a> <span class='muted'>["+esc(l.award_label)+", free]</span>").join("<br>")
+     +(b.paid_course?"<br><a href='"+esc(b.paid_course.url)+"' target='_blank' rel='noopener'>"+esc(b.paid_course.label)+"</a> <span class='muted'>["+esc(b.paid_course.award_label)+"; buy only when we say the price is inside your cap, then upload receipt for reimbursement]</span>":"")
+     +"</p><p class='muted'>"+esc(b.honest_note)+" Automated helps: reminders Day 1/3/7 then weekly, module summaries, certificate countdown.</p>";}
    for(const lv of s.levels){h+="<div class='level'><h3>"+esc(lv.title)+"</h3><p class='muted'>"+esc(lv.summary)+"</p>";
     for(const m of lv.modules){h+="<h4>"+esc(m.title)+"</h4>";
      for(const l of m.lessons){h+="<div class='lesson'><span>"+(l.completed?"Done: ":"")+esc(l.title)+" <span class='muted'>("+esc(l.minutes)+" min)</span> "

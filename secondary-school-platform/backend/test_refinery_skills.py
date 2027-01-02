@@ -87,10 +87,9 @@ class RefinerySkillsTest(unittest.TestCase):
     def test_external_links_labelled(self):
         for link in r.EXTERNAL_FREE:
             self.assertTrue(link["url"].startswith("https://"))
-            self.assertIn(link["provider"],
-                          ("Alison", "Coursera", "Udemy"))
-            if "basic" in link["levels"]:
-                self.assertFalse(link["certification"])
+            self.assertNotIn(link["provider"], ("Alison", "Coursera"))
+            self.assertIn(link["certification"],
+                          ("certificate", "badge", "learning"))
 
 
     def test_catalog_no_duplicate_curated_field(self):

@@ -390,6 +390,18 @@ def fulfil_verified_payment(reference, verified_transaction):
                    ON CONFLICT DO NOTHING""",
                 (payment["student_id"], refinery_terms["skill"],
                  refinery_terms["plan"], str(payment["id"])))
+            try:
+                conn.execute("SAVEPOINT refinery_capacity")
+                from refinery_capacity import ensure_enrollment_conn
+                _stu = conn.execute("SELECT email FROM students WHERE id=%s",
+                                    (payment["student_id"],)).fetchone()
+                ensure_enrollment_conn(
+                    conn, payment["student_id"], refinery_terms["skill"],
+                    refinery_terms["plan"], str(payment["id"]),
+                    to_email=(_stu or {}).get("email"))
+                conn.execute("RELEASE SAVEPOINT refinery_capacity")
+            except Exception:
+                conn.execute("ROLLBACK TO SAVEPOINT refinery_capacity")
             product_label = "Think Tank Refinery - %s" % refinery_terms["label"]
             if refinery_terms["skill"]:
                 product_label += " (%s)" % refinery_terms["skill"]
